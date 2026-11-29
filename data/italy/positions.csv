@@ -32,105 +32,62 @@ O00170,A0270,B0001,Member of Parliament,Partito Democratico - Italia Democratica
 O00171,A0274,B0001,Member of Parliament,Partito Democratico - Italia Democratica e Progressista,G0001,,,y,306412,2026-11-29,https://www.camera.it/deputati/elenco/19-306412
 O00172,A0358,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307394,2026-11-29,https://www.camera.it/deputati/elenco/19-307394
 O00173,A0359,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305575_17
-O00174,A0360,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305518_17
-O00175,A0361,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308872,2026-11-29,https://www.camera.it/deputati/elenco/19-308872
-O00176,A0362,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306115_17
-O00177,A0363,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302979_16
-O00178,A0364,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308001,2026-11-29,https://www.camera.it/deputati/elenco/19-308001
-O00179,A0365,B0001,Member of Parliament,Partito Democratico,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302200_17
-O00180,A0366,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306268_17
-O00181,A0367,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,308857,2026-11-29,https://www.camera.it/deputati/elenco/19-308857
-O00182,A0368,B0001,Member of Parliament,,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306881_17
-O00183,A0369,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305609_17
-O00184,A0370,B0001,Member of Parliament,Unione di Centro,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302046_16
-O00185,A0371,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d50015_16
-O00186,A0372,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,306352,2026-11-29,https://www.camera.it/deputati/elenco/19-306352
-O00187,A0373,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305868_17
-O00188,A0374,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308820,2026-11-29,https://www.camera.it/deputati/elenco/19-308820
-O00189,A0375,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308844,2026-11-29,https://www.camera.it/deputati/elenco/19-308844
-O00190,A0376,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306226_17
-O00191,A0377,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305525_18
-O00192,A0378,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d50044_16
-O00193,A0379,B0001,Member of Parliament,Liberi e Uguali,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d307541_18
-O00194,A0380,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305588_17
-O00195,A0381,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306074_17
-O00196,A0382,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306131_17
-O00197,A0383,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305674_18
-O00198,A0384,B0001,Member of Parliament,Liberi e Uguali,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d307192_18
-O00199,A0385,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307790,2026-11-29,https://www.camera.it/deputati/elenco/19-307790
-O00200,A0386,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307210,2026-11-29,https://www.camera.it/deputati/elenco/19-307210
-O00201,A0387,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d200331_16
-O00202,A0388,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301576_17
-O00203,A0389,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d303280_16
-O00204,A0390,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307348,2026-11-29,https://www.camera.it/deputati/elenco/19-307348
-O00205,A0391,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,307634,2026-11-29,https://www.camera.it/deputati/elenco/19-307634
-O00206,A0392,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302058_17
-O00207,A0393,B0001,Member of Parliament,Partito Democratico,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302781_16
-O00208,A0394,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d33020_16
-O00209,A0395,B0001,Member of Parliament,Partito Democratico - Italia Democratica e Progressista,G0001,,,y,308893,2026-11-29,https://www.camera.it/deputati/elenco/19-308893
-O00210,A0396,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302985_16
-O00211,A0397,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2026-11-29,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d307804_19
-O00212,A0398,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,309140,2026-11-29,https://www.camera.it/deputati/elenco/19-309140
-O00213,A0399,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305978_17
-O00214,A0400,B0001,Member of Parliament,Italia dei Valori,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d300541_17
-O00215,A0401,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305706_17
-O00216,A0402,B0001,Member of Parliament,MISTO,G0001,,,y,308861,2026-11-29,https://www.camera.it/deputati/elenco/19-308861
-O00217,A0403,B0001,Member of Parliament,Iniziativa Responsabile,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d300247_16
-O00218,A0404,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306294_17
-O00219,A0405,B0001,Member of Parliament,Partito Democratico,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301562_16
-O00220,A0406,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305821_17
-O00221,A0407,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307531,2026-11-29,https://www.camera.it/deputati/elenco/19-307531
-O00222,A0408,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306261_17
-O00223,A0409,B0001,Member of Parliament,Partito Democratico,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302891_18
-O00224,A0410,B0001,Member of Parliament,,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306861_17
-O00225,A0411,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306274_17
-O00226,A0412,B0001,Member of Parliament,Partito Democratico,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301510_16
-O00227,A0413,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,308869,2026-11-29,https://www.camera.it/deputati/elenco/19-308869
-O00228,A0414,B0001,Member of Parliament,,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305887_17
-O00229,A0415,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d33730_17
-O00230,A0416,B0001,Member of Parliament,Partito Democratico,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d50025_16
-O00231,A0417,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302986_16
-O00232,A0418,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302164_18
-O00233,A0419,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302987_16
-O00234,A0420,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301555_16
-O00235,A0421,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301515_17
-O00236,A0422,B0001,Member of Parliament,Partito Democratico,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301408_17
-O00237,A0423,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306282_17
-O00238,A0424,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302989_16
-O00239,A0425,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302156_16
-O00240,A0426,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305883_17
-O00241,A0427,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308221,2026-11-29,https://www.camera.it/deputati/elenco/19-308221
-O00242,A0428,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306278_17
-O00243,A0429,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306232_17
-O00244,A0430,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302993_16
-O00245,A0431,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305921_17
-O00246,A0432,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306298_17
-O00247,A0433,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302994_16
-O00248,A0434,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306280_17
-O00249,A0435,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308896,2026-11-29,https://www.camera.it/deputati/elenco/19-308896
-O00250,A0436,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307406,2026-11-29,https://www.camera.it/deputati/elenco/19-307406
-O00251,A0437,B0001,Member of Parliament,Futuro e Libertà per l'Italia,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d300486_16
-O00252,A0438,B0001,Member of Parliament,Unione di Centro,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301059_16
-O00253,A0439,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308853,2026-11-29,https://www.camera.it/deputati/elenco/19-308853
-O00254,A0440,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306284_17
-O00255,A0441,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305796_18
-O00256,A0442,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307418,2026-11-29,https://www.camera.it/deputati/elenco/19-307418
-O00257,A0443,B0001,Member of Parliament,Partito Democratico - Italia Democratica e Progressista,G0001,,,y,302069,2026-11-29,https://www.camera.it/deputati/elenco/19-302069
-O00258,A0444,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305524_17
-O00259,A0445,B0001,Member of Parliament,MISTO,G0001,,,y,308929,2026-11-29,https://www.camera.it/deputati/elenco/19-308929
-O00260,A0446,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307202,2026-11-29,https://www.camera.it/deputati/elenco/19-307202
-O00261,A0447,B0001,Member of Parliament,Partito Democratico,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302129_16
-O00262,A0448,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307234,2026-11-29,https://www.camera.it/deputati/elenco/19-307234
-O00263,A0449,B0001,Member of Parliament,Partito Democratico,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302807_16
-O00264,A0450,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307726,2026-11-29,https://www.camera.it/deputati/elenco/19-307726
-O00265,A0451,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306091_18
-O00266,A0452,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,300469,2026-11-29,https://www.camera.it/deputati/elenco/19-300469
-O00267,A0453,B0001,Member of Parliament,Italia dei Valori,G0001,,2013-03-14,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302898_16
-O00268,A0154,B0002,Member of Parliament,Misto,G7209,,,y,36437,2026-11-29,http://dati.senato.it/senatore/36437
-O00269,A0271,B0002,Member of Parliament,M5S,G5166,,,y,32726,2026-11-29,http://dati.senato.it/senatore/32726
-O00270,A0277,B0002,Member of Parliament,,G7581,,,n,,2026-11-29,https://dati.senato.it/sparql
-O00271,A0278,B0002,Member of Parliament,Misto,G7383,,,y,36390,2026-11-29,http://dati.senato.it/senatore/36390
-O00272,A0409,B0002,Member of Parliament,PD-IDP,G0001,,,y,18055,2026-11-29,http://dati.senato.it/senatore/18055
+O00174,A0361,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308872,2026-11-29,https://www.camera.it/deputati/elenco/19-308872
+O00175,A0364,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308001,2026-11-29,https://www.camera.it/deputati/elenco/19-308001
+O00176,A0366,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306268_17
+O00177,A0367,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,308857,2026-11-29,https://www.camera.it/deputati/elenco/19-308857
+O00178,A0368,B0001,Member of Parliament,,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306881_17
+O00179,A0372,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,306352,2026-11-29,https://www.camera.it/deputati/elenco/19-306352
+O00180,A0374,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308820,2026-11-29,https://www.camera.it/deputati/elenco/19-308820
+O00181,A0375,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308844,2026-11-29,https://www.camera.it/deputati/elenco/19-308844
+O00182,A0379,B0001,Member of Parliament,Liberi e Uguali,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d307541_18
+O00183,A0380,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305588_17
+O00184,A0382,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306131_17
+O00185,A0384,B0001,Member of Parliament,Liberi e Uguali,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d307192_18
+O00186,A0385,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307790,2026-11-29,https://www.camera.it/deputati/elenco/19-307790
+O00187,A0386,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307210,2026-11-29,https://www.camera.it/deputati/elenco/19-307210
+O00188,A0388,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301576_17
+O00189,A0390,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307348,2026-11-29,https://www.camera.it/deputati/elenco/19-307348
+O00190,A0391,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,307634,2026-11-29,https://www.camera.it/deputati/elenco/19-307634
+O00191,A0392,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302058_17
+O00192,A0395,B0001,Member of Parliament,Partito Democratico - Italia Democratica e Progressista,G0001,,,y,308893,2026-11-29,https://www.camera.it/deputati/elenco/19-308893
+O00193,A0397,B0001,Member of Parliament,Movimento 5 Stelle,G0001,,2026-11-29,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d307804_19
+O00194,A0398,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,309140,2026-11-29,https://www.camera.it/deputati/elenco/19-309140
+O00195,A0399,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305978_17
+O00196,A0401,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305706_17
+O00197,A0402,B0001,Member of Parliament,MISTO,G0001,,,y,308861,2026-11-29,https://www.camera.it/deputati/elenco/19-308861
+O00198,A0404,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306294_17
+O00199,A0406,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305821_17
+O00200,A0407,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307531,2026-11-29,https://www.camera.it/deputati/elenco/19-307531
+O00201,A0408,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306261_17
+O00202,A0410,B0001,Member of Parliament,,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306861_17
+O00203,A0411,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306274_17
+O00204,A0413,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,308869,2026-11-29,https://www.camera.it/deputati/elenco/19-308869
+O00205,A0414,B0001,Member of Parliament,,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305887_17
+O00206,A0415,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d33730_17
+O00207,A0418,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2022-10-12,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d302164_18
+O00208,A0421,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d301515_17
+O00209,A0423,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306282_17
+O00210,A0426,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d305883_17
+O00211,A0427,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308221,2026-11-29,https://www.camera.it/deputati/elenco/19-308221
+O00212,A0428,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306278_17
+O00213,A0432,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306298_17
+O00214,A0434,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306280_17
+O00215,A0435,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308896,2026-11-29,https://www.camera.it/deputati/elenco/19-308896
+O00216,A0436,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307406,2026-11-29,https://www.camera.it/deputati/elenco/19-307406
+O00217,A0439,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,308853,2026-11-29,https://www.camera.it/deputati/elenco/19-308853
+O00218,A0440,B0001,Member of Parliament,Sinistra Ecologia Libertà,G0001,,2018-03-22,n,,2026-11-29,http://dati.camera.it/ocd/deputato.rdf/d306284_17
+O00219,A0442,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307418,2026-11-29,https://www.camera.it/deputati/elenco/19-307418
+O00220,A0443,B0001,Member of Parliament,Partito Democratico - Italia Democratica e Progressista,G0001,,,y,302069,2026-11-29,https://www.camera.it/deputati/elenco/19-302069
+O00221,A0445,B0001,Member of Parliament,MISTO,G0001,,,y,308929,2026-11-29,https://www.camera.it/deputati/elenco/19-308929
+O00222,A0446,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307202,2026-11-29,https://www.camera.it/deputati/elenco/19-307202
+O00223,A0448,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307234,2026-11-29,https://www.camera.it/deputati/elenco/19-307234
+O00224,A0450,B0001,Member of Parliament,MoVimento 5 Stelle,G0001,,,y,307726,2026-11-29,https://www.camera.it/deputati/elenco/19-307726
+O00225,A0452,B0001,Member of Parliament,Alleanza Verdi e Sinistra,G0001,,,y,300469,2026-11-29,https://www.camera.it/deputati/elenco/19-300469
+O00226,A0154,B0002,Member of Parliament,Misto,G7209,,,y,36437,2026-11-29,http://dati.senato.it/senatore/36437
+O00227,A0271,B0002,Member of Parliament,M5S,G5166,,,y,32726,2026-11-29,http://dati.senato.it/senatore/32726
+O00228,A0277,B0002,Member of Parliament,,G7581,,,n,,2026-11-29,https://dati.senato.it/sparql
+O00229,A0278,B0002,Member of Parliament,Misto,G7383,,,y,36390,2026-11-29,http://dati.senato.it/senatore/36390
 O00036,A0317,B0001,Deputy,Partito Democratico,G0018,2013-03-15,2014-06-25,n,,2026-11-20,https://it.wikipedia.org/wiki/Antonio_Decaro
 O00037,A0328,B0002,Senator,Partito Democratico,G0014,2006-04-28,2013-05-14,n,,2026-11-20,https://it.wikipedia.org/wiki/Ignazio_Marino
 O00038,A0331,B0001,Deputy,Partito Democratico,G0011,2013-03-15,2014-06-18,n,,2026-11-20,https://it.wikipedia.org/wiki/Dario_Nardella
