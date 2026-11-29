@@ -98,3 +98,7 @@ Cosponsor check (1 November 2026): the popular-initiative text (unpercentoequo.i
 - Left out: amendments taxing real estate alone (Partito Democratico, September 2011; Montagnoli, December 2011), the 2009 one-off tax on property, the 2011 charge on repatriated assets and fund-level levies. Guglielmo Epifani signed qualifying texts and has since died (`exclusions.csv`).
 - One status change proposed by the seat refresh was not applied: Giuseppe De Cristofaro was not matched on today's Senate list; check the spelling before changing it.
 - Not searched: Senate amendments, amendments worded without the searched phrases, regional and city council motions.
+
+## Run R019 (29 November 2026): resource pages and one correction
+
+- Order of the day 9/2790-bis-AR/69, voted down on 27 December 2020, asks for one ordinary progressive tax on net wealth in place of IMU and the stamp duty, with no rates. The 1% contribution above EUR 1.5m recorded for it in E00187 to E00204 is the text of the next order, 9/2790-bis-AR/70 (Fornaro). In the Chamber's annex each order's number follows its text. The speech moving order 69 says it proposes no figures and no dates.
