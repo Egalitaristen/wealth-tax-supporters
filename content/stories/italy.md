@@ -38,6 +38,9 @@ timeline:
   - year: 1992
     text: The government takes 0.6% of bank and postal deposits in a one-off levy.
     source: 6
+  - year: 2011
+    text: Twenty-eight deputies file a bill for a progressive tax on large holdings of property and other assets.
+    source: 23
   - year: 2020
     text: An amendment for a yearly tax on large fortunes is withdrawn. A motion on it falls 462 to 19.
     source: 15
@@ -45,8 +48,8 @@ timeline:
     text: A manifesto by Italian economists calls for a progressive tax on the richest 0.1%.
     source: 10
   - year: 2026
-    text: The 1% Equo popular bill passes the signature threshold and its promoters take it to the Senate.
-    source: 19
+    text: The 1% Equo popular bill reaches the Senate as bill 2102, and nine deputies file a wealth tax amendment to the 2027 budget.
+    source: 24
 charts:
   - id: shares
     type: bars
@@ -139,6 +142,27 @@ sources:
   - id: 22
     title: Quotidiano Nazionale, the Izi poll shown on La7 (7 November 2025)
     url: https://www.quotidiano.net/politica/sondaggio-patrimoniale-italiani-favorevoli-16ea7a3e
+  - id: 23
+    title: Camera dei deputati, bill A.C. 4678 of 10 October 2011, tax on large movable and immovable wealth
+    url: https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=16&codice=16PDL0054330
+  - id: 24
+    title: Senate of the Republic, open data on bill S. 2102, Imposta grandi patrimoni (read 29 November 2026)
+    url: https://dati.senato.it/ddl/60617
+  - id: 25
+    title: Camera dei deputati, amendment 2.019 to A.C. 2112-bis, temporary solidarity tax on great fortunes (15 November 2024)
+    url: https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.2112-bis&tipoSeduta=1&sedeEsame=referente&urnTestoRiferimento=urn:leg:19:2112:bis:null:com:05:referente&dataSeduta=20241115&idPropostaEmendativa=2.019.
+  - id: 26
+    title: Camera dei deputati, amendment 41.012 to A.C. 3174-bis, the 2027 budget bill (23 November 2026)
+    url: https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&tipoSeduta=1&sedeEsame=referente&urnTestoRiferimento=urn:leg:19:3174:bis:null:com:05:referente&dataSeduta=20261123&idPropostaEmendativa=41.012.
+  - id: 27
+    title: Camera dei deputati, Bollettino delle Giunte e Commissioni no. 768, Budget Committee, 23 November 2026
+    url: https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/11/23/leg.19.bol0768.data20261123.com05.pdf
+  - id: 28
+    title: Adnkronos, Meloni on the left and the wealth tax (18 November 2026)
+    url: https://www.adnkronos.com/politica/patrimoniale-meloni-sinistra_3yASwNcfBw3XEwTwxpEqX6
+  - id: 29
+    title: Il Giornale, the 2027 budget amendments and Schlein's tax on the super rich (23 November 2026)
+    url: https://www.ilgiornale.it/news/politica-economica/manovra-2027-al-via-il-vaglio-dei-quasi-7mila-emendamenti-la-lega-rilancia-sul-condono-schlein-propone-la-tassa-sui-super-ricchi/
 ---
 The richest 5% of Italian households own half of the country's net wealth.[7] At the end of 2010 they owned 40%. Over the same years the share of the poorer half of households fell from 9% to 7%.[9] The richest tenth now hold 61%.[8]
 
@@ -180,11 +204,17 @@ In December 2020 [Nicola Fratoianni](/italy/A0151) and [Matteo Orfini](/italy/A0
 
 ## The proposals on the table {#proposals}
 
+Deputies have put a wealth tax into the Chamber's papers again and again. A bill of 2011, signed by 28 deputies, proposed a progressive tax on large holdings of property, luxury vehicles and unlisted securities.[23] In 2024 [Movimento 5 Stelle](/italy/A0007) deputies filed amendments for a temporary tax on net wealth above EUR 4.5 million, at 1% rising to 3.5% above EUR 100 million.[25]
+
+On 23 November 2026 [Nicola Fratoianni](/italy/A0151), [Angelo Bonelli](/italy/A0152) and seven colleagues from Alleanza Verdi e Sinistra filed an amendment to the 2027 budget for a yearly tax. It would start above EUR 5.4 million of net wealth, with 1.7% on the first EUR 2.1 million above that line, 2.1% on the next EUR 2.5 million and 3.5% on everything beyond.[26] The main home would be exempt up to EUR 500,000, existing taxes on the same assets would be deducted, and people who move abroad would owe 26% on large unrealised gains.[26] The amendment was not among those the committee chair ruled inadmissible that day.[27]
+
+On 18 November Prime Minister Giorgia Meloni attacked the left over its plans for a new wealth tax.[28] Five days later the Democratic Party leader [Elly Schlein](/italy/A0159) renewed her call for a minimum tax of 2% on fortunes above EUR 100 million.[29]
+
 In 2024 more than 130 economists, among them [Andrea Roventini](/italy/A0042), backed a progressive tax on the richest 0.1%, those with more than EUR 5.4 million.[10][20] The proposal described in June 2026 charges 1.7% from EUR 5.4 million, rising to 3.5% on the largest fortunes, for about EUR 15.7 billion a year from roughly 50,000 people.[20]
 
 In November 2025 [Maurizio Landini](/italy/A0172) of the [CGIL](/italy/A0008), a trade union confederation, asked for 1.5% on net wealth above EUR 2 million. He put the number of payers at 500,000 and the yield at about EUR 26 billion a year, for health care, schools, care for dependent people and housing.[16]
 
-In October 2026 Alleanza Verdi e Sinistra presented a yearly tax above EUR 5.4 million, worth an estimated EUR 15.9 billion, together with a 26% exit tax on unrealised gains and an income tax cut for 98% of taxpayers.[17] A working group for Fondazione Demo, the cultural foundation of the Democratic Party, led by [Emanuele Felice](/italy/A0023) and the former finance minister [Vincenzo Visco](/italy/A0148), drafted a tax of 2% to 3% above EUR 100 million, for about 2,500 people and some EUR 8 billion. It is not yet the party's programme.[17]
+Alleanza Verdi e Sinistra put the yield of its October 2026 plan at EUR 15.9 billion, to go with an income tax cut for 98% of taxpayers.[17] A working group for Fondazione Demo, the cultural foundation of the Democratic Party, led by [Emanuele Felice](/italy/A0023) and the former finance minister [Vincenzo Visco](/italy/A0148), drafted a tax of 2% to 3% above EUR 100 million, for about 2,500 people and some EUR 8 billion. It is not yet the party's programme.[17]
 
 ## The 1% Equo bill {#equo}
 
@@ -192,7 +222,7 @@ The widest campaign is a popular initiative bill, a law that voters put before P
 
 On EUR 3 million that is EUR 10,000 a year. On EUR 10 million it is EUR 123,000, and on EUR 100 million about EUR 3.1 million.[18] You can [try the scale in the calculator](/calculator?w=10000000&b=2000000:1,5000000:1.7,8000000:2.1,20000000:3.5&c=%E2%82%AC). The campaign expects it to raise between EUR 26 billion and EUR 65 billion a year, earmarked for public services and lower taxes on work.[18]
 
-The bill needed 50,000 signatures. The Ministry of Justice counted 70,978 online when collection closed.[18] The promoters report more than 100,000 including those gathered on paper, and took them to the Senate on 19 November 2026.[19] Parliament has to take the bill up before it can become law, and no vote on it had been reported by 20 November.[19]
+The bill needed 50,000 signatures. The Ministry of Justice counted 70,978 online when collection closed.[18] The promoters report more than 100,000 including those gathered on paper, and took them to the Senate on 19 November 2026.[19] It is now Senate bill 2102 and is waiting to be assigned to a committee.[24] Parliament has to take it up and pass it before it becomes law.
 
 ## What Italians say {#polls}
 
@@ -208,7 +238,7 @@ Support runs from economists and the CGIL union confederation to parties on the 
 
 ## What Italy shows {#lessons}
 
-The 1940 tax exempted government bonds, bank savings and cash,[1] so a new tax should count every asset. The 1992 levy fell on every depositor,[6] so a new tax needs a high threshold. The flat price for newcomers shows that a rate which shrinks as income grows is a gift to the top,[12] so the rate should rise with the fortune. An exit tax on gains not yet taxed keeps a move abroad from wiping out the bill.[17]
+The 1940 tax exempted government bonds, bank savings and cash,[1] so a new tax should count every asset. The 1992 levy fell on every depositor,[6] so a new tax needs a high threshold. The flat price for newcomers shows that a rate which shrinks as income grows is a gift to the top,[12] so the rate should rise with the fortune. An exit tax on gains not yet taxed keeps a move abroad from wiping out the bill.[26]
 
 Half of the country's wealth is held by one household in twenty,[7] and the very top pays a lower rate than the rest of the country.[10] [Europe repealed it](/arguments/europe-repealed-it) shows what other countries gave up when they dropped their taxes.
 

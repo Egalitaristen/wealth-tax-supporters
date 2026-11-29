@@ -88,3 +88,12 @@ Cosponsor check (1 November 2026): the popular-initiative text (unpercentoequo.i
 
 ## Taxes in force that are outside the definition
 - **IVIE and IVAFE:** annual levies on property held abroad (IVIE) and on foreign financial assets (IVAFE). They are property and financial-asset taxes, not a tax on net wealth, so they are outside the definition. `[verify: stated from general knowledge, not read from the law for this note]`
+
+## Run R018 (29 November 2026): the Chamber's own record
+
+- Searched the Chamber's amendment database (legislatures XVI to XIX) and opened each matching amendment on `documenti.camera.it`. Added 96 actors and 165 evidence rows; all 165 quotes were found on their pages by `wtdb.py checkquotes`.
+- Designs found: Italia dei Valori and Movimento 5 Stelle, progressive tax on selected assets above EUR 1.5m (2011 bill A.C. 4678; amendments 2011 to 2014); Sinistra Ecologia Libertà, net wealth tax above EUR 3m or EUR 800,000 (2014 to 2015); Liberi e Uguali, contribution above EUR 3m (2018) and EUR 1.5m (2020); Alleanza Verdi e Sinistra, from EUR 500,000, EUR 2m, EUR 5.4m and a one-off 5% above EUR 25m (2020 to 2026); Movimento 5 Stelle, temporary tax on net wealth above EUR 4.5m (2024 to 2025).
+- The Movimento 5 Stelle amendments of 2024 and 2025 are full national net wealth taxes signed by 21 deputies. Section 4 above, which describes the party's 2026 programme as a partial levy, does not cover them. Giuseppe Conte's own exclusion row is unchanged.
+- Left out: amendments taxing real estate alone (Partito Democratico, September 2011; Montagnoli, December 2011), the 2009 one-off tax on property, the 2011 charge on repatriated assets and fund-level levies. Antonio Borghesi, Guglielmo Epifani and Mario Pepe signed qualifying texts and have since died (`exclusions.csv`).
+- One status change proposed by the seat refresh was not applied: Giuseppe De Cristofaro was not matched on today's Senate list; check the spelling before changing it.
+- Not searched: Senate amendments, amendments worded without the searched phrases, regional and city council motions.
