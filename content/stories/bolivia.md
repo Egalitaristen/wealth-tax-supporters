@@ -1,7 +1,7 @@
 ---
 title: Bolivia's wealth tax raised 2.3 times its forecast in its first year, and the repeal announced in 2025 has not passed
 standfirst: Since December 2020 Bolivia charges 1.4% to 2.4% a year on net fortunes above Bs 30 million. The first year brought in Bs 241 million against a forecast of Bs 105 million. A new president promised to scrap the tax in November 2025, and on 14 November 2026 it is still the law.
-updated: 2026-11-14
+updated: 2026-11-29
 layout: article
 status: draft
 card_figure: 2.3×
@@ -57,6 +57,9 @@ timeline:
     text: On 24 March the tax authority extends the 2025 filing deadline to 30 April.
     source: 5
   - year: 2026
+    text: On 10 April President Paz promulgates Ley 1717, which abolishes the financial transactions tax and leaves the IGF in place.
+    source: 23
+  - year: 2026
     text: On 14 November the authority's list of laws still carries Ley 1357, with no law that repeals it.
     source: 6
 sources:
@@ -111,6 +114,30 @@ sources:
   - id: 17
     title: BAE Negocios, Avanza en Bolivia impuesto anual y permanente a grandes fortunas (10 December 2020)
     url: https://www.baenegocios.com/amp/Avanza-en-Bolivia-impuesto-anual-y-permanente-a-grandes-fortunas-20201210-0060/
+  - id: 18
+    title: Servicio de Impuestos Nacionales, Memoria Anual 2021, section 1.5 (204 registered taxpayers)
+    url: https://www.impuestos.gob.bo/wp-content/uploads/2025/02/memoria-2021.pdf
+  - id: 19
+    title: Servicio de Impuestos Nacionales, Memoria Anual 2022, section 1.4 (225 registered taxpayers)
+    url: https://www.impuestos.gob.bo/wp-content/uploads/2025/02/memoria-2022.pdf
+  - id: 20
+    title: Servicio de Impuestos Nacionales, Memoria Anual 2023, section 1.4 (240 registered taxpayers)
+    url: https://www.impuestos.gob.bo/wp-content/uploads/2025/09/memoria2023.pdf
+  - id: 21
+    title: Servicio de Impuestos Nacionales, Memoria Anual 2024, section 1.4 (260 registered taxpayers)
+    url: https://www.impuestos.gob.bo/wp-content/uploads/2025/02/memoria2024-2.pdf
+  - id: 22
+    title: La Nación (Paraguay) / AFP, Bolivia instaura un impuesto a los 152 más ricos del país (29 December 2020)
+    url: https://www.lanacion.com.py/mundo/2020/12/29/bolivia-instaura-un-impuesto-a-los-152-mas-ricos-del-pais
+  - id: 23
+    title: Ley 1717 of 10 April 2026, abrogating the Impuesto a las Transacciones Financieras, Gaceta Oficial text for consultation, Servicio de Impuestos Nacionales
+    url: https://www.impuestos.gob.bo/wp-content/uploads/2026/04/L17172033NCPP.pdf
+  - id: 24
+    title: SWI swissinfo.ch / EFE, Paz dice que normas como el impuesto a las grandes fortunas hicieron de Bolivia una isla (26 November 2025)
+    url: https://www.swissinfo.ch/spa/paz-dice-que-normas-como-el-impuesto-a-las-grandes-fortunas-hicieron-de-bolivia-una-%22isla%22/90516264
+  - id: 25
+    title: Visión 360, 263 contribuyentes pagaron Bs 162 millones por el impuesto a las grandes fortunas hasta octubre (25 November 2025)
+    url: https://www.vision360.bo/noticias/2025/11/25/35936-263-contribuyentes-pagaron-bs-162-millones-por-el-impuesto-a-las-grandes-fortunas-hasta-octubre
 charts:
   - id: collected
     type: bars
@@ -169,7 +196,9 @@ The bill estimated Bs 105 million a year, about US$15 million.[3] The tax author
 
 {{chart: forecast}}
 
-Collection then slid 30% between 2021 and 2024 under an unchanged scale.[4] The law has no indexation, and the fix is one clause that adjusts the scale each year. Repeal would throw away the money that still arrives, Bs 169 million in 2024.[4]
+The number of registered taxpayers rose. President Arce expected the tax to reach 152 people when he signed it.[22] The tax authority had 204 registered at the end of 2021, 225 a year later, 240 in 2023, 260 in 2024 and 263 on 31 October 2025.[18][19][20][21][4]
+
+Collection slid 30% between 2021 and 2024 under an unchanged scale.[4] The law has no indexation, and the fix is one clause that adjusts the scale each year. Repeal would throw away the money that still arrives, Bs 169 million in 2024.[4]
 
 Oxfam counts about 200 people who actually pay.[7] A few hundred people, in a country where salaried workers give up 13% of their income, supply a sum the state can count on every year.
 
@@ -183,19 +212,19 @@ The register lists [Luis Arce](/bolivia/A0003) and Montenegro as signatories of 
 
 ## The repeal that stalled {#repeal}
 
-On 25 November 2025 Paz and Economy Minister José Gabriel Espinoza announced a bill to repeal four taxes, the IGF among them.[9][11] Paz said the tax had driven about US$2,500 million out of Bolivia and that he wanted the dollars back.[8] The IGF itself collected nearly US$140 million in five years.[4] Where money wants to leave, an exit charge and reporting rules answer it, as the page on [why they will leave](/arguments/they-will-leave) sets out, and the 2020 bill already asked for the authority to request financial data on holdings in low-tax countries.[3] A fortune that stays and pays nothing helps nobody.
+On 25 November 2025 Paz and Economy Minister José Gabriel Espinoza announced a bill to repeal four taxes, the IGF among them.[9][11] Paz put the money that the tax had driven out of Bolivia at more than US$2,000 million that day and at US$2,500 million over three years the next, and said he wanted the dollars back.[25][24][8] The IGF itself collected nearly US$140 million in five years.[4] Where money wants to leave, an exit charge and reporting rules answer it, as the page on [why they will leave](/arguments/they-will-leave) sets out, and the 2020 bill already asked for the authority to request financial data on holdings in low-tax countries.[3] A fortune that stays and pays nothing helps nobody.
 
 Espinoza said the tax discouraged investment and that its revenue did not cover its costs, and Minister of the Presidency José Luis Lupo said it does not contribute to the national treasury.[11][9] Neither gave a cost figure. The authority's table shows Bs 958 million paid in, all of it going to the treasury.[4][1]
 
 [Oxfam en Bolivia](/bolivia/A0001) answered the next day. It said the tax falls on about 200 people, that repeal would benefit the richest 0.001% of the country, and that the state needs the money while 4 million people live below the poverty line.[7]
 
-On 11 February 2026 the Chamber reported that its planning committee, chaired by Raúl Párraga, had approved the repeal of the financial transactions tax and had not reached consensus on the IGF. The Executive would have to bring a new proposal with technical support.[10] Lupo answered that the government would insist.[9] The plenary approved the other repeal that day, and the tax authority's list of laws now carries Ley 1717, which abrogates the financial transactions tax law.[9][6] The tax authority moved the 2025 filing deadline to 30 April for residents and 29 May for non-residents, so the IGF was still being collected that spring.[5]
+On 11 February 2026 the Chamber reported that its planning committee, chaired by Raúl Párraga, had approved the repeal of the financial transactions tax and had not reached consensus on the IGF. The Executive would have to bring a new proposal with technical support.[10] Lupo answered that the government would insist.[9] The plenary approved the other repeal that day. The Assembly sanctioned it on 31 March, and Paz promulgated it on 10 April as Ley 1717.[9][23] The tax authority moved the 2025 filing deadline to 30 April for residents and 29 May for non-residents, so the IGF was still being collected that spring.[5]
 
 As of 14 November 2026 the authority's list still carries Ley 1357. The newest tax laws on it are Ley 1717, Ley 1718 and Ley 1733, and none repeals or amends the IGF.[6] This site argues for keeping the tax, and for the two fixes below.
 
 ## What the opponents say {#objections}
 
-Capital flight, discouraged investment and a cost that exceeds the yield are the three claims the government made. The first is Paz's US$2,500 million, a figure the press report of his speech gives without a source.[8] The page on [they will leave](/arguments/they-will-leave) answers it with Norway's record, and [hurts growth](/arguments/hurts-growth) answers the claim about investment. The second and third are answered by the tax authority's own table, which counts Bs 958 million collected and no cost figure from the ministers.[4][11]
+Capital flight, discouraged investment and a cost that exceeds the yield are the three claims the government made. The first is Paz's US$2,500 million, for which the reports of his speeches give no study or data series.[8][24] The page on [they will leave](/arguments/they-will-leave) answers it with Norway's record, and [hurts growth](/arguments/hurts-growth) answers the claim about investment. The second and third are answered by the tax authority's own table, which counts Bs 958 million collected and no cost figure from the ministers.[4][11]
 
 [Europe repealed it](/arguments/europe-repealed-it) shows what repeal cost in the countries that tried it.
 
