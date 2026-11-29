@@ -9,16 +9,17 @@
   "polls": [
     {
       "support": 51,
-      "support_text": "51 per cent would support an extraordinary tax on the sectors with the greatest wealth; support was 77 per cent among Frente Amplio voters.",
-      "scope": "Uruguay, adults",
-      "sample": "",
-      "url": "https://mercado.com.ar/noticias/la-imposicion-a-la-franja-mas-pudiente-suma-respaldo-social-en-uruguay/",
-      "question": "Would you support an extraordinary tax on the sectors with the greatest wealth (paraphrase as reported)",
-      "question_original": "",
+      "oppose": 39,
+      "support_text": "51 per cent agreed with a specific tax on the 1 per cent with the most wealth, 39 per cent did not and 10 per cent did not know or did not answer. Among Frente Amplio voters 77 per cent agreed; among voters of the Coalición Republicana 20 per cent did.",
+      "scope": "Uruguay, adults aged 18 and over",
+      "sample": "500 people representative of the national population aged 18 and over, with sex and age strata; answers collected by automated WhatsApp protocol and monitored by telephone",
+      "url": "https://usina.com.uy/21-8-25-el-63-de-la-poblacion-piensa-que-aumentar-impuestos-es-perjudicial-para-la-economia-pero-la-mitad-esta-de-acuerdo-con-gravar-al-1-mas-rico-segun-la-usina/",
+      "question": "Do you agree that a specific tax be introduced, aimed at the 1% of the population with the most wealth in Uruguay?",
+      "question_original": "¿Estás de acuerdo con que se implemente un impuesto específico dirigido al 1% de la población con mayor patrimonio en Uruguay?",
       "pollster": "Usina de Percepción Ciudadana",
       "commissioned_by": "",
       "fieldwork": "2025-08-08 to 2025-08-12",
-      "published": "2025-08"
+      "published": "2025-08-21"
     }
   ]
 }

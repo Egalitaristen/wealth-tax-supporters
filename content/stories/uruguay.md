@@ -1,7 +1,7 @@
 ---
 title: Uruguay's wealth tax raised US$700 million in 2024, and individuals paid 1.2% of it
 standfirst: Uruguay taxes wealth, but the people it was meant to reach barely pay. In 2024 companies paid UYU 29 billion and individuals UYU 360 million, about US$8 million. A union proposal would charge the top 1% up to 1.5%. The government says not in this term.
-updated: 2026-11-14
+updated: 2026-11-29
 layout: article
 status: draft
 card_figure: 1.2%
@@ -35,7 +35,7 @@ facts:
     value: 2% raises about US$260 million, 0.4% of GDP
     source: 5
   - label: Poll, August 2025
-    value: 51% support an extraordinary tax on the greatest wealth
+    value: 51% agree with a specific tax on the 1% with the most wealth
     source: 14
   - label: Government position, June 2026
     value: Not a discussion for this term
@@ -115,8 +115,11 @@ sources:
     title: Dirección General Impositiva, Boletín Estadístico 2024 (section 1.8 and Anexo 1, collections in thousands of current pesos)
     url: https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/2025-09/DGI_Bolet%C3%ADn%20Estad%C3%ADstico_2024_0.pdf
   - id: 14
-    title: Revista Mercado, La imposición a la franja más pudiente suma respaldo social en Uruguay, on the Usina de Percepción Ciudadana poll of 8 to 12 August 2025
-    url: https://mercado.com.ar/noticias/la-imposicion-a-la-franja-mas-pudiente-suma-respaldo-social-en-uruguay/
+    title: Usina de Percepción Ciudadana, release of 21 August 2025 on its poll of 8 to 12 August 2025 (500 adults)
+    url: https://usina.com.uy/21-8-25-el-63-de-la-poblacion-piensa-que-aumentar-impuestos-es-perjudicial-para-la-economia-pero-la-mitad-esta-de-acuerdo-con-gravar-al-1-mas-rico-segun-la-usina/
+  - id: 15
+    title: El Observador, El FA logró un Congreso sin fisuras, with the full motion on the 1% (20 October 2026)
+    url: https://www.elobservador.com.uy/nacional/congreso-del-frente-amplio-desactivo-tensiones-el-impuesto-los-ricos-y-blindo-al-gobierno-orsi-n6061005
 charts:
   - id: who-pays
     type: bars
@@ -195,11 +198,11 @@ The common objections are about evasion and flight. The economists reviewed the 
 
 The idea has been in the Frente Amplio for years. In March 2025 six senators, among them [Óscar Andrade](/uruguay/A0010) and [Alejandro Sánchez](/uruguay/A0011), now Secretary of the Presidency, reintroduced a bill from 2022 for a 25% surcharge on the wealth tax, to feed the national housing fund. In November 2023 Housing Minister Raúl Lozano had rejected it, citing the coalition's pledge of no new taxes.[6] The bill is in the Senate housing committee. Its last recorded hearing was on 9 September 2025, and it has had no vote (the register read the Parliament's record on 12 November 2026). The Frente Amplio programme, as Montevideo Portal quoted it in 2024, says the party will strengthen taxation of income, big capital and wealth.[10]
 
-The executive has said no. On 10 June 2026 Economy Minister Gabriel Oddone repeated that the tax is not for this term.[8] President Yamandú Orsi said in August 2025 that programmes are guides.[11] The party has moved. On 18 October 2026 the press reported that the Frente Amplio congress approved a motion, negotiated among all its sectors, that values the PIT-CNT proposal as a contribution to tax justice and says the tax debate cannot be taboo for the left. It aims at agreements in 2027 to bring to the government.[7]
+The executive has said no. On 10 June 2026 Economy Minister Gabriel Oddone repeated that the tax is not for this term.[8] President Yamandú Orsi said in August 2025 that programmes are guides.[11] The party has moved. On 18 October 2026 the press reported that the Frente Amplio congress approved a motion, negotiated among all its sectors.[7] It says that those with more wealth and income must contribute more to the common effort. It calls the PIT-CNT proposal a relevant contribution to the debate on tax justice and shares its aim against inequality and child poverty. It says the tax debate cannot be taboo for the left, calls for agreements in the party's bodies during 2027, and asks that money raised this way help end child poverty.[15]
 
 ## Who supports it {#who-supports}
 
-In August 2025 the Usina de Percepción Ciudadana ([poll page](/resources/uruguay-poll-usina-de-percepcion-2025)) found that 51% of Uruguayans would support an extraordinary tax on the sectors with the greatest wealth, and 77% of Frente Amplio voters.[14] Support also comes from the labour movement, the left of the Frente Amplio and the economists who built the numbers. The [PIT-CNT](/uruguay/A0001) and its president [Marcelo Abdala](/uruguay/A0002) lead the campaign. The [Partido Socialista](/uruguay/A0004) insisted at its 51st congress, and Senator [Gustavo González](/uruguay/A0005) promotes a bill for a tax on the richest 1%. He told the press that without money the programme cannot be carried out.[12] Communist deputy [Bruno Giometti](/uruguay/A0029) said in August 2025 that the programme does not allow doing nothing on taxes.[11] The [Frente Amplio](/uruguay/A0016) congress endorsed the debate.[7] On the evidence side, [Mauricio De Rosa](/uruguay/A0019) and [Joan Vilá](/uruguay/A0022) sit on the commission, and [Vicente Silva](/uruguay/A0026) wrote the brief on the minimum tax.[3][5]
+In August 2025 the Usina de Percepción Ciudadana ([poll page](/resources/uruguay-poll-usina-de-percepcion-2025)) asked adults about a specific tax aimed at the 1% with the most wealth. 51% agreed and 39% disagreed. Among Frente Amplio voters 77% agreed, and among voters of the opposition Coalición Republicana 20% did.[14] Support also comes from the labour movement, the left of the Frente Amplio and the economists who built the numbers. The [PIT-CNT](/uruguay/A0001) and its president [Marcelo Abdala](/uruguay/A0002) lead the campaign. The [Partido Socialista](/uruguay/A0004) insisted at its 51st congress, and Senator [Gustavo González](/uruguay/A0005) promotes a bill for a tax on the richest 1%. He told the press that without money the programme cannot be carried out.[12] Communist deputy [Bruno Giometti](/uruguay/A0029) said in August 2025 that the programme does not allow doing nothing on taxes.[11] The [Frente Amplio](/uruguay/A0016) congress shared the aim of the proposal.[15] On the evidence side, [Mauricio De Rosa](/uruguay/A0019) and [Joan Vilá](/uruguay/A0022) sit on the commission, and [Vicente Silva](/uruguay/A0026) wrote the brief on the minimum tax.[3][5]
 
 {{supporters}}
 
@@ -215,7 +218,7 @@ Nobody repealed the tax. The law cut it year after year until individuals paid 0
 
 ### The government is the obstacle {#obstacle}
 
-University economists, a union confederation and the congress of the governing party all back the surcharge. Oddone's answer on 10 June 2026 was that the tax is not contemplated for this term.[8] The party's own 2027 timetable is the next date to push.[7]
+University economists helped design the surcharge, the union confederation proposes it, and the congress of the governing party shares its aim.[3][15] Oddone's answer on 10 June 2026 was that the tax is not contemplated for this term.[8] The party's own 2027 timetable is the next date to push.[7]
 
 ### The neighbours {#neighbours}
 
