@@ -130,7 +130,7 @@ When an owner does leave, their firm usually closes: employment drops by 33%, in
 
 Switzerland and Norway tax wealth, and they are among the richest countries in the world. In 2024 GDP per person at constant 2015 prices was $93,018 in Switzerland and $83,487 in Norway, against $66,857 in the United States and $40,701 across the OECD.[9] Uruguay, which taxes wealth, grew faster than the OECD between 1995 and 2024: 2.31% a year, against 1.44%. Colombia, which also taxes it, grew 1.72%.[9][10] None of this shows that the tax causes growth. It shows that a country with a wealth tax is not shut out of it.
 
-The register counts 11 countries with a wealth tax and 14 that used to have one.[10] Take the six repeals that are ten years or more old and ask whether growth took off afterwards. Sweden repealed in 2007, Finland in 2006, the Netherlands in 2001, Germany in 1997 (the tax has not been levied since), Denmark in 1997 and Austria in 1994.[10]
+The register counts 11 countries with a wealth tax and 14 that used to have one.[10] Take six of the repeals that are ten years or more old and ask whether growth took off afterwards. Sweden repealed in 2007, Finland in 2006, the Netherlands in 2001, Germany in 1997 (the tax has not been levied since), Denmark in 1997 and Austria in 1994.[10]
 
 {{chart: repeal-growth}}
 
