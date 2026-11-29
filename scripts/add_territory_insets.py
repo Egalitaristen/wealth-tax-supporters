@@ -213,12 +213,12 @@ def fr(folder):
                 reg.add(communes[k][0], "council", "circonscription territoriale" if dep == "986" else "commune", parent, k)
         for k in mine:
             c.add("units", communes[k][0], k, communes[k][1], xy)
-    c.b["source"] = ("Commune, département and region outlines: Etalab contours administratifs 2025 (1000 m). Metropolitan France, "
-                     "derived from IGN Admin Express, under the Licence Ouverte 2.0. Overseas departments and collectivities (insets "
-                     "west of the map, not to a common scale), from IGN Admin Express, OpenStreetMap (© OpenStreetMap contributors) "
-                     "and the French Polynesian and New Caledonian authorities' data; data.gouv.fr publishes the dataset under the "
-                     "ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).")
-    c.b["licence"] = "Licence-Ouverte-2.0 (metropolitan) and ODbL-1.0 (overseas)"
+    c.b["source"] = ("Commune, département and region outlines: Etalab contours administratifs 2025 (1000 m), published on "
+                     "data.gouv.fr under the ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Metropolitan France is derived "
+                     "from IGN Admin Express; the overseas departments and collectivities (insets west of the map, not to a common "
+                     "scale) from IGN Admin Express, OpenStreetMap (© OpenStreetMap contributors) and the French Polynesian and New "
+                     "Caledonian authorities' data.")
+    c.b["licence"] = "ODbL-1.0"
     c.b["licence_url"] = "https://www.data.gouv.fr/datasets/contours-administratifs"
     finish("france", c, reg, 20)
 
