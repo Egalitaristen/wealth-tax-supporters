@@ -32,7 +32,7 @@ facts:
     value: Up 72%, from NOK 18.5 billion to NOK 31.8 billion
     source: 16
   - label: Countries with a wealth tax in force
-    value: 10 now, 13 more had one
+    value: 11 now, 14 more had one
     source: 23
 sources:
   - id: 1
