@@ -38,4 +38,4 @@ QA on the initial map: all 2,478 local paths and 32 region paths nonempty; exact
 
 ## Reading the official record
 
-The Gaceta Parlamentaria (`gaceta.diputados.gob.mx`), SIL and the Senate's sites cannot be opened directly from outside Mexico by scripts: read the Gaceta through the Wayback Machine's raw copies (`https://web.archive.org/web/2026id_/https://gaceta.diputados.gob.mx/...`, `curl --compressed`, one request per 10 seconds). The routes, quirks and a coverage log are in `references/records/mx.md`.
+The Gaceta Parlamentaria (`gaceta.diputados.gob.mx`) and the Senate's sites cannot be opened directly from outside Mexico by scripts. For the Senate, use the Interior Ministry's SIL over plain `http` (slowly). Read the Gaceta through the Wayback Machine's raw copies (`https://web.archive.org/web/2026id_/https://gaceta.diputados.gob.mx/...`, `curl --compressed`, one request per 10 seconds). The routes, quirks and a coverage log are in `references/records/mx.md`.
