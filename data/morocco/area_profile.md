@@ -122,3 +122,12 @@ Searched (Arabic, French, English): Chamber of Representatives finance bill amen
 Leads not listed:
 - PPS and PJD amendments to the 2025 and 2026 finance bills (al3omk.com reports); outcome per press: rejected by the government, but no vote record seen.
 - Oxfam, Un Maroc egalitaire, une taxation juste (January 2019): read; it recommends a progressive tax on wealth held and transmitted among many tax measures, so it is a whole-tax report and was left out.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in Arabic and French (ضريبة الثروة with استطلاع; impôt sur la fortune with sondage, Sunergia, Afrobaromètre): party proposals and press debate, no poll. Tamazight was not searched.
+- Searched the text of the English regional questionnaires of Arab Barometer Waves I to IX (arabbarometer.org data page; Wave VI in three parts) for wealth tax, wealth, the rich, fortune and net worth. No wealth-tax question. Wave III has a 0 to 10 scale on higher or lower taxes on the rich, which is not a wealth tax. These are the source questionnaires, not the country versions, and not every wave covered this country.
+- Searched the text of Afrobarometer's own Morocco questionnaires for Round 9 and Round 10 for wealth, the rich, fortune and net worth, and looked through the lines mentioning tax. No wealth-tax question.
+- Oxfam, *Un Maroc égalitaire, une taxation juste* (2019): no poll on a wealth tax found in its text.

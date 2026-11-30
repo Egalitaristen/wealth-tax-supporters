@@ -73,3 +73,12 @@ Save as `data/malawi/area_profile.md`. Updated 2026-10-31 (Deepening pass R002).
 
 ## Audit — R003
 - All 8 quotes were found on their pages (the two Oxfam rows after dropping a footnote marker from the quote). The "0.7%" in the earlier notes is a revenue estimate in the Oxfam profile ($70 million, 0.7% of GDP), which the Nation article misreads as a rate; no rate is recorded. Because the evidence is a reporter's description or an example in a report, the ECAMA and CfSC rows and the Oxfam and MEJN rows are B. The Malawi Congress of Trade Unions stays C.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in English and one in Chichewa (wealth tax, msonkho wa chuma, with survey and kafukufuku): no poll.
+- Searched the text of Afrobarometer's own Malawi questionnaires for Round 9 and Round 10 for wealth, the rich, fortune and net worth, and looked through the lines mentioning tax. No wealth-tax question.
+- The search on the website of the Institute for Public Opinion and Research (ipormw.org) showed no wealth-tax item; its survey reports were not opened.
+- Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.

@@ -121,3 +121,11 @@ Save as `data/niger/area_profile.md`. Seed pass and follow-up discovery passes c
 14. Secours Catholique, "Niger : la loi de finances 2018 alourdit la pression fiscale sur les plus pauvres", `https://www.secours-catholique.org`.
 15. ActuNiger, "Hassoumi Massoudou : 'D'abord, nous n'entendons pas augmenter les impôts'", `https://actuniger.com`.
 16. ANP, "La Haute Autorité du Waqf sensibilise les acteurs sur la fiscalité des waqfs", `https://www.anp.ne`.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in French (impôt sur la fortune with sondage and enquête; LASDEL, ROTAB) and one in Hausa (harajin dukiya, shared with Nigeria): no poll.
+- Searched the text of Afrobarometer's own Niger questionnaires for Round 9 and Round 10 for fortune, patrimoine and riche, and looked through the lines mentioning tax. No wealth-tax question.
+- Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.

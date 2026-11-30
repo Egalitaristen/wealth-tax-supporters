@@ -272,3 +272,10 @@ Algeria has a bicameral Parliament (*Parlement algérien* / البرلمان ا�
 ## Review corrections
 
 Removed Tarek Tridi, Lynda Nacer, Maghreb Émergent, Nabil Djemaa, Amel Abdellatif and the Direction Générale des Impôts (rows were narration, statistics complaints, data-sharing or audit powers rather than wealth-tax statements); listed as exclusions X0014-X0019. Regraded E00001, E00002, E00007, E00008, E00009, E00017, E00022, E00027, E00028, E00035, E00036, E00049 from A to B (journalist narration or ambiguous quote) and E00042, E00054 from B to C.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in French and Arabic (impôt sur la fortune, ضريبة الثروة, with sondage, enquête, استطلاع, استبيان): coverage of the existing tax and the 2027 finance bill, no opinion poll and no taxpayer survey. Tamazight was not searched.
+- Searched the text of the English regional questionnaires of Arab Barometer Waves I to IX (arabbarometer.org data page; Wave VI in three parts) for wealth tax, wealth, the rich, fortune and net worth. No wealth-tax question. Wave III has a 0 to 10 scale on higher or lower taxes on the rich, which is not a wealth tax. These are the source questionnaires, not the country versions, and not every wave covered this country.
