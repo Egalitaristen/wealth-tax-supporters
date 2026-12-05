@@ -1,7 +1,7 @@
 ---
 title: The United States has never taxed wealth federally, and the Constitution leaves the door open
-standfirst: The Constitution says "direct" taxes must be divided among the states by population, and the Supreme Court has never ruled on a tax on net worth. Since 2021 Senator Elizabeth Warren's Ultra-Millionaire Tax Act has proposed 2% above US$50 million and 3% above US$1 billion. California's one-time 5% billionaire tax, Proposition 40, was on the 3 November 2026 ballot, and the result is pending.
-updated: 2026-11-08
+standfirst: The Constitution says "direct" taxes must be divided among the states by population, and the Supreme Court has never ruled on a tax on net worth. Since 2021 Senator Elizabeth Warren's Ultra-Millionaire Tax Act has proposed 2% above US$50 million and 3% above US$1 billion. California voted on a one-time 5% billionaire tax on 3 November 2026. More than 6.3 million people said yes, and the measure lost with 48% in the count of 3 December.
+updated: 2026-12-05
 layout: article
 status: draft
 facts:
@@ -24,8 +24,11 @@ facts:
     value: US$2.1 trillion over 2022 to 2031, conventional score
     source: 15
   - label: California Proposition 40
-    value: On the 3 November 2026 ballot; result pending as of 8 November
-    source: 20
+    value: Rejected, 48.0% yes to 52.0% no; count of 3 December 2026, certification due 11 December
+    source: 29
+  - label: California Proposition 42
+    value: Passed, 51.1% to 48.9%; bans new state taxes on financial assets and other personal property
+    source: 29
   - label: Support for 2% and 3% tax, nationally (2026)
     value: About 8 in 10
     source: 23
@@ -49,8 +52,8 @@ timeline:
     text: Warren, Jayapal and Sanders reintroduce federal wealth taxes; the Minnesota and Washington bills are filed.
     source: 7
   - year: 2026
-    text: Proposition 40, a one-time 5% tax on billionaires, is on the California ballot on 3 November; the count is not final on 8 November.
-    source: 20
+    text: On 3 November California votes down Proposition 40, a one-time 5% tax on billionaires, and passes Proposition 42, a ban on new state taxes on wealth.
+    source: 29
 sources:
   - id: 1
     title: National Archives, The Constitution of the United States, transcript (Article I, sections 2 and 9)
@@ -109,9 +112,6 @@ sources:
   - id: 19
     title: California Secretary of State, news release announcing the measure eligible for the 3 November 2026 ballot
     url: https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-announces-new-measure-eligible-november-2026-general-election-ballot-imposes-one
-  - id: 20
-    title: California Secretary of State, Qualified Statewide Ballot Measures (3 November 2026 general election)
-    url: https://www.sos.ca.gov/elections/ballot-measures/qualified-ballot-measures
   - id: 21
     title: California Official Voter Information Guide, November 2026, Proposition 42, title, summary and Legislative Analyst's analysis
     url: https://vig.cdn.sos.ca.gov/2026/general/pdf/prop42-title-summ-analysis.pdf
@@ -136,8 +136,23 @@ sources:
   - id: 27
     title: Minnesota HF 4616 (2026), bill status and authors
     url: https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4616&ssn=0&y=2026
+  - id: 29
+    title: California Secretary of State, statewide ballot measure returns, 3 November 2026 (reporting time 3 December 2026)
+    url: https://api.sos.ca.gov/returns/ballot-measures
+  - id: 30
+    title: California Secretary of State, General Election, 3 November 2026 (county results due 3 December, certification 11 December)
+    url: https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+  - id: 31
+    title: CalMatters, on the defeat of Proposition 40 (9 November 2026)
+    url: https://calmatters.org/politics/elections/2026/11/prop-40-billionaire-tax-defeated/
+  - id: 32
+    title: Nobel Laureates' Support Letter for California Billionaire Tax, 19 September 2026 (posted by TaxProf Blog, 22 September 2026)
+    url: https://taxprofblog.aals.org/2026/09/22/nobel-laureates-support-letter-for-california-billionaire-tax/
+  - id: 33
+    title: Truthout, Taxing the Wealthy in California Got Harder, But It's Far From Impossible (5 December 2026)
+    url: https://truthout.org/articles/taxing-the-wealthy-in-california-got-harder-but-its-far-from-impossible/
 ---
-The United States has never had a federal tax on net worth, and the reason is a single clause. Article I of the Constitution says "direct taxes" must be shared among the states by population.[1] Nobody knows whether a wealth tax counts as direct, because the Supreme Court has never ruled on one. In 2024 it went out of its way to say that question was still open.[3] Congress has bills on the table, and California put the first statewide wealth tax on its 3 November 2026 ballot. The result is pending.[20]
+The United States has never had a federal tax on net worth, and the reason is a single clause. Article I of the Constitution says "direct taxes" must be shared among the states by population.[1] Nobody knows whether a wealth tax counts as direct, because the Supreme Court has never ruled on one. In 2024 it went out of its way to say that question was still open.[3] Congress has bills on the table. In California, more than 6.3 million people voted on 3 November 2026 for a one-time tax on billionaires' wealth.[29]
 
 ## What the Constitution says {#constitution}
 
@@ -165,13 +180,37 @@ Estimates differ because they rest on different guesses about avoidance. Kyle Po
 
 ## California's Proposition 40 {#california}
 
-Proposition 40 is a one-time tax of 5% on the net worth of people with more than US$1 billion who lived in California on 1 January 2026, due in 2027. Real estate, pensions and retirement accounts are excluded, and 90% of the money goes to health care.[17] Its text taxes net worth in full at US$1.1 billion and phases the rate down by 0.1 point for every US$2 million below that. Payers can spread it over five years at a 7.5% yearly charge.[18] The Legislative Analyst expected "tens of billions of dollars" over several years.[17]
+California has about 250 billionaires, and together they are worth US$2.3 trillion. From 2019 to 2025 their wealth grew by US$1.4 trillion. The California income tax they paid in those years equals 1.6% of that gain.[32] Income tax counts wages in full, but a rise in the value of shares is not income until they are sold.
 
-Suzanne Jimenez filed it in 2025, and in June 2026 the Secretary of State declared it eligible after enough signatures were collected.[18][19] The healthcare workers' union [SEIU-UHW](/united-states/A0023) funded the campaign, and the economist [Joseph Stiglitz](/united-states/A0525) signed the Nobel laureates' letter for it.
+Proposition 40 asked them to pay once. It was a 5% tax on the net worth of people with more than US$1 billion who lived in California on 1 January 2026, due in 2027. Real estate, pensions and retirement accounts were generally left out, and 90% of the money was for health care.[17] Six Nobel prize winners in economics, [Joseph Stiglitz](/united-states/A0525) among them, put the yield at about US$100 billion, as much as a 5% income tax on every California taxpayer.[32] The state's own Legislative Analyst expected tens of billions of dollars over several years.[17]
 
-Proposition 40 was on the 3 November 2026 ballot, and the result is pending. Before the vote, a Berkeley IGS poll in August had 48% yes to 41% no among likely voters, and the Public Policy Institute of California's survey of 16 to 22 October had 46% yes.[22][24]
+Congress cut funding for Medicaid, the health insurance program for people on low incomes, in 2025.[32] The cuts are expected to take health insurance from 2 million Californians.[31]
 
-Two rival measures sat on the same ballot. Proposition 42 would ban new state taxes on personal property, including business interests, intellectual property and financial assets, for any new tax taking effect on or after 1 January 2026.[21] Proposition 41 would bar new state taxes that exclude their revenue from the spending limit.[28] Under the voter guide, if either gets more yes votes than a conflicting measure, the conflicting measure is void. The Legislative Analyst says Proposition 40 could be stopped from becoming law even with a majority of yes votes.[21][28]
+Its text taxed net worth in full at US$1.1 billion and phased the rate down by 0.1 point for every US$2 million below that. Payers could spread the bill over five years at a 7.5% yearly charge.[18] Suzanne Jimenez filed the measure in 2025, and it qualified for the ballot in June 2026.[18][19] The healthcare workers' union [SEIU-UHW](/united-states/A0023) led the campaign.[31]
+
+## The vote and the money against it {#california-vote}
+
+Proposition 40 lost. The count of 3 December has 6,303,852 votes for it (48.0%) and 6,836,153 against (52.0%).[29] These totals are not yet certified. The Secretary of State is due to certify the results on 11 December 2026.[30]
+
+Opponents put US$378.4 million into stopping the tax, against the US$33.5 million raised by the yes campaign, more than eleven dollars for every one. Google co-founder Sergey Brin alone gave US$102 million to the committee he set up to fight it, and moved out of state.[31] Some of the opposition money also paid for two rival measures on the same ballot, Propositions 41 and 42.[31][33]
+
+Opponents said billionaires would leave and take their income tax with them.[31] The tax fixed residence on 1 January 2026, so a move after that date did not remove the bill.[17][32] The Legislative Analyst put the possible loss of income tax at less than US$1 billion a year, set against a wealth tax worth tens of billions.[17]
+
+On the same day, 60.9% of voters passed Proposition 3, which extends higher tax rates on high incomes to fund schools and health care.[29]
+
+## What Proposition 42 changes {#california-ban}
+
+Proposition 42 passed with 6,661,449 votes (51.1%) to 6,362,091 (48.9%), also awaiting certification.[29][30] It prohibits new state taxes on personal property, which includes shares, other financial assets, business interests and intellectual property. It covers new taxes enacted or taking effect from 1 January 2026, and it limits retroactive taxes.[21] A house is real estate and keeps paying property tax. The shares that make up a billionaire's fortune get the protection of the state constitution against any new tax on owning them once the result is certified.[21][30]
+
+Proposition 41, which would have barred new state taxes whose revenue sits outside the spending limit, failed with 55.3% against.[28][29]
+
+## What comes next in California {#california-next}
+
+The Legislature cannot pass a wealth tax on its own under Proposition 42, but voters can still change the constitution by ballot measure.[33] SEIU-UHW's leaders said on election day that they will return in 2028 if the Legislature fails to deliver a real solution for health care funding.[31] [Christina Livingston](/united-states/A0949) of the community group [ACCE](/united-states/A0029) said it was too soon to set a date but that the campaign would go to the ballot again at some point.[33]
+
+A new measure can lift the ban for the largest fortunes and levy the tax in the same text, and more than 6.3 million Californians have already voted for such a tax once.[29]
+
+Before this vote, a Berkeley IGS poll in August had 48% yes to 41% no among likely voters, and the Public Policy Institute of California's survey of 16 to 22 October had 46% yes.[22][24]
 
 ## Other states {#states}
 
@@ -183,13 +222,13 @@ Most Americans, including most Republicans, back a tax on the super-rich when th
 
 ## Who supports it {#who-supports}
 
-[Elizabeth Warren](/united-states/A0001), Jayapal, Boyle and Sanders lead in Congress, and 39 House members signed on to the 2026 bill.[7] The economists [Emmanuel Saez](/united-states/A0675) and [Gabriel Zucman](/united-states/A0679) wrote the revenue estimates, and the law professor [David Gamage](/united-states/A0676) testified for the tax in 2021.[13][14] The register holds 886 people. The [seats page](/united-states/seats) shows who sits in Congress and the legislatures, and the [directory](/united-states/directory) lists every entry.
+[Elizabeth Warren](/united-states/A0001), Jayapal, Boyle and Sanders lead in Congress, and 39 House members signed on to the 2026 bill.[7] The economists [Emmanuel Saez](/united-states/A0675) and [Gabriel Zucman](/united-states/A0679) wrote the revenue estimates, and the law professor [David Gamage](/united-states/A0676) testified for the tax in 2021.[13][14] The [seats page](/united-states/seats) shows who sits in Congress and the legislatures, and the [directory](/united-states/directory) lists every entry.
 
 {{supporters}}
 
 ## Four ways around the Constitution {#case}
 
-The direct-tax clauses bind Congress. They do not reach a state legislature. And because the Court has left the federal question open, there are four routes.
+The direct-tax clauses bind Congress. They do not reach the states. And because the Court has left the federal question open, there are four routes.
 
 ### Write a tax that is not direct {#design}
 
@@ -205,7 +244,7 @@ Congress and the states answered *Pollock* with the Sixteenth Amendment, ratifie
 
 ### Start in the states {#states-route}
 
-Proposition 40 shows the state route in use, and the Washington and Minnesota bills are in committee.[17][25][27] Propositions 41 and 42 show what a state campaign has to plan for: a conflicting measure is void if it gets more yes votes.[21][28]
+Proposition 40 took the state route to the voters, and Washington and Minnesota have bills of their own.[17][25][27] California's Proposition 42 shows what a state campaign has to plan for: a rival measure written to ban the tax.[21]
 
 ## Where to look next {#next}
 

@@ -4,7 +4,7 @@ kind: argument
 objection: "It's a fringe idea. No serious economist backs a wealth tax."
 answer: Eight winners of the Nobel prize in economics have put their names to a tax on the biggest fortunes, in public letters to France, to California and to the G20. Their prizes cover markets, trade, poverty and why countries get rich.
 standfirst: In July 2025 seven economics laureates wrote to France asking for a minimum tax of 2% a year on billionaire wealth. In September 2026 six of them, with Peter Diamond, wrote to California voters. Between them they hold prizes for work on information, trade, poverty, labour markets and institutions.
-updated: 2026-11-12
+updated: 2026-12-05
 layout: article
 status: draft
 facts:
@@ -55,7 +55,7 @@ sources:
     title: Tax extreme wealth, G20 open letter, list of signatures (September 2023)
     url: https://taxextremewealth.com/signatures
   - id: 11
-    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result reported on 9 November 2026
+    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the Secretary of State count of 3 December 2026
     url: https://wealthtaxsupporters.com/resources/united-states-california-billionaire-tax-act
 ---
 Economists do not often agree on tax. So it matters when the winners of the economics Nobel, a prize given for work on how economies actually behave, sign the same page and ask for a tax on the biggest fortunes. Eight of them have done it, on the record.
@@ -84,7 +84,7 @@ The letter set out what is at stake. About 250 Californian billionaires are wort
 
 They also made a point about power. Billionaires gave about 1% of federal election donations in 2000 and about 19% in 2024, and several of the biggest newspapers and social platforms belong to billionaires.[7] Their closing line is the one to remember: voters' choice "may well come to be seen as a turning point in the battle between democracy and oligarchy."[7]
 
-Voters said no on 3 November, 52.8% to 47.2%, in a campaign where one billionaire had already spent more than $100 million against it.[7][11] Nearly half of California voted for the measure the laureates backed, in the face of that spending.
+Voters said no on 3 November, 52.0% to 48.0% in the count of 3 December, in a campaign where one billionaire had already spent more than $100 million against it.[7][11] Nearly half of California voted for the measure the laureates backed, in the face of that spending.
 
 ## Earlier statements {#earlier}
 
