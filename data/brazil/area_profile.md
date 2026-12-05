@@ -68,3 +68,7 @@ Not listed, and why:
 - The Zucman report for the G20 under Brazil's presidency (June 2024), a 2% minimum tax on billionaires' wealth: global, not read in full here.
 - Polls: the existing Ipsos / Earth4All entry is linked to Poder360's coverage, not to Ipsos (replace with the Ipsos release); a 2021 Ipsos poll and a CASB poll are known from press only; the Oxfam/Datafolha series asks about the rich paying more tax in general, not a wealth tax.
 - The Senate's Consultoria Legislativa study on the IGF (hosted on conjur.com.br, not read).
+
+## Records pass (R007, 5 December 2026)
+
+How to read the official record is in `skill/references/records/br.md`; the documents opened are in `documents.csv`. Added from committee reports and one amendment: Regis de Oliveira (2010, PLP 277/2008), Jandira Feghali (2011, PLP 48/2011), Veneziano Vital do Rêgo (2022, PLP 183/2019) and Rose de Freitas (2020, PLP 50/2020). Excluded: Benedito de Lira (favourable report of 2015, died 2025), João Dado (favourable opinion before 2010) and Dr. Paulo César (opposes). The Constitution and Justice Committee approved the opinion on PLP 277/2008 on 9 June 2010 (the run log above says July for the interview that followed); the open data records it as unanimous and names no members. Not counted: requests to put IGF bills on the agenda, and the March 2020 urgency request for PLP 183/2019. Bill texts, hearings and speeches were not read, so this does not show there are no further statements.
