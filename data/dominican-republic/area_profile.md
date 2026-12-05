@@ -34,3 +34,7 @@ Seed pass of 2026-11-13 (run R001). Thin result: after about ten searches in Spa
 ## Run R002 (2026-11-28): grow pass
 
 Searched in Spanish for large-estate and net-wealth taxes, commentary on the June 2026 reform, unions and civil society. Two opinion writers were added: Jesús Reolid (January 2026, a tax on estates above US$5 million) and Orlando Beltré (February 2026, a progressive tax on large estates). Civil-society statements read ask for fairer capital and estate taxation without naming a wealth tax. No poll was found. Not read: the 2024 civil-society pact text (the known copy answers 404), party programmes and Congress records.
+
+## Run R003 (2026-12-05): grow pass
+
+No new supporter or evidence row. Rosa Cañete Alonso's December 2020 work for Latin America and the Caribbean as a whole recommends wealth taxation but was not added, because it does not address this country (open lead D0005). The 2024 civil-society pact was read the same way: it names no tax on net wealth. One 2020 column by an accountant living in Miami is left as an open lead (D0004). No poll found. Not read: party programmes, church bodies, Congress records.

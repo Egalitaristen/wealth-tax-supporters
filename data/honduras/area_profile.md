@@ -33,3 +33,7 @@ Seed pass of 2026-11-13 (run R001). Thin result: the 2023 to 2025 tax debate was
 ## Run R002 (2026-11-28): grow pass
 
 Added the Libre government plan for 2022-2026, which lists a tax on large fortunes among its fiscal proposals (the plan says "único", which may mean one-off or a single tax), and a second statement by Ramón Barrios (his own post of 23 February 2023). Searched Spanish sources for unions, campesino organisations, FOSDEH, CESPAD and columnists: no further supporter found. Not read: the Libre 2025 platform text, union and campesino sites, Congress records.
+
+## Run R003 (2026-12-05): grow pass
+
+No new supporter. Searched in Spanish for union centrals, FOSDEH, campesino organisations, Icefi, columnists, Libre's 2021 and 2025 campaigns and polls. Near-misses are in `exclusions.csv`. ICEFI's analyses of the 2021 government plans report Libre's single tax on large fortunes without taking a position on it. No poll found. Not read: the primary text of the Libre 2025 plan, Congress records.
