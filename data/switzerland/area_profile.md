@@ -83,3 +83,7 @@ Leads not yet listed:
 - Vaud 20_MOT_159 (2021), 25_MOT_51 (28 October 2025) and 26_INI_13 (3 November 2026 sitting): vd.ch page not reachable (404); outcomes not read.
 - Neuchâtel POP initiative (rejected 15 May 2022), Aargau "Millionärssteuer" (2018), St. Gallen progressive-scale initiative (2015): proposals to raise an existing cantonal wealth tax, official pamphlets not readable.
 - "Wealth and Inheritance in 21st-Century Switzerland" (Brülhart and colleagues, 2026): describes effects; not read as a proposal of a wealth tax.
+
+## Official record pass (R004, 2026-12-05)
+
+Read: the business records and National Council debates of motions 20.3174, 20.3203, 20.3335 and 23.3361; the IN 185 text and reports 185-A and 185-B (committee votes and the two minority reports; hearings not read); the Geneva Grand Conseil sitting of 26 January 2023 and its named vote (37 yes, 57 no, 2 abstentions). Added the four movers' speeches, five Geneva speeches, two minority reports and the 37 named votes. Full list of documents in `documents.csv`; method in `skill/references/records/switzerland.md`. Not re-read: the StHG and LIPP texts.
