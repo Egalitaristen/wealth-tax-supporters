@@ -51,3 +51,7 @@ Added ZIMCODD (a redistributive wealth tax, January 2022) and Development Financ
 ## Review corrections (2026-11-28)
 
 `E00009` moved to the Fight Inequality Alliance Zimbabwe (`A0001`): the wealth-tax recommendation in ZIMCODD's newsletter of 14 January 2022 is the alliance's. ZIMCODD is removed as a supporter and its lead (`D0002`) is open again.
+
+## Run R003 (2026-12-05): grow pass
+
+Added Brian Dube (grade C), then MP for Gweru Urban and chair of the Public Accounts Committee, from Business Times of 9 June 2022; the quote was checked on the page. The seat (2018 to 2023) is from Open Parly and Wikipedia, not the Parliament's own list. Left out: the AFRODAD policy brief, a passing mention by Pride Mkono and a satirical column on the property levy (exclusions). Not read: parlzim.gov.zw, fightinequality.org, Pindula and the moved NewsDay and Zimbabwe Independent columns. The run stopped early after a permission refusal. No Shona or Ndebele search was made and no poll was found; the seat chart and map were not worked on.

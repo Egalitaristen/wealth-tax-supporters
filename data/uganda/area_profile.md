@@ -50,3 +50,7 @@ Seed pass of 2026-11-13 (run R001). Web-search summaries were only used to find 
 ## Run R002 (2026-11-28): grow pass
 
 Added the World Bank (grade C): its Uganda Economic Update of September 2025 asks for a net wealth tax to be considered as an alternative to higher top income-tax rates. Searched civil society, parliament and parties, with one Swahili and Luganda search that returned nothing local. The NUP 2026-2031 manifesto has no wealth tax wording. Still unread: the Uganda Radio Network report of June 2020, Hansard and committee reports, FDC and DP manifestos, the Opposition's alternative budget compendium. No poll on a wealth tax was found (the Afrobarometer question is about higher rates for the rich).
+
+## Run R003 (2026-12-05): grow pass
+
+No new supporter. A campaign message signed with presidential candidate Willy Mayambala's name asks for a wealth tax, but it is a reader comment whose authorship is not verified (open lead). The NRM 2026-2031 manifesto has no "wealth tax" wording. Not read: Uganda Radio Network, Daily Monitor, the FDC manifesto reports on allAfrica and the civil society tax paper for FY 2024/25. The run stopped early after a permission refusal. No Luganda or Swahili search was made and no poll was found; the seat table and map were not worked on.
