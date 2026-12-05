@@ -112,6 +112,37 @@ Bill-tracker pages, press snippets and search results under-report what a legisl
 
 **Per-country records guide.** Each country gets `references/records/<folder>.md` (template: `records/_template.md`): where its bills, debates, roll calls and member lists are, how to get all of them, what was read when, and what is still open. Read it before researching a country; if it is missing, write it as the first step of the run. Track each bill, debate, vote list and report in the country's `documents.csv` (`read_status`, who read it, how, what it produced, what is left); `scripts/records_status.py` shows the state of every country.
 
+## Votes recorded by party (show of hands)
+
+The normal rule: a vote row quotes the member's own entry in a per-member list (`definition-and-grades.md` section 4). Some parliaments record a show-of-hands vote only per party group. There is **one project decision** that departs from the rule, made for the Netherlands (`records/netherlands.md` section 2b): the group's vote is applied to its members. It has not been decided for any other country; ask the maintainer before applying it elsewhere.
+
+**When it applies** (all of these):
+- the official record states which party groups voted for, and has no per-member list;
+- the motion or amendment is **specifically about an actual wealth tax** (an annual or one-off net-wealth levy, introduced or called for). Not: a shift of tax from labour to capital, a solidarity levy on income or windfalls, a deemed-return change (Dutch box 3), an exit tax, or a request to study. If the text is ambiguous, or asks the government to lobby for or make progress on a tax abroad, do not apply it: log it in `documents.csv` `gaps` for a decision;
+- the group voted *for*, and the membership of the group on the vote date can be established from an official source.
+
+**How:**
+1. Take the vote result per group and the vote date (not the date the motion was filed) from the official record.
+2. **Quote** the printed line that names the groups voting for, from the official report of proceedings.
+3. **Seat list:** the official membership data with start and end dates, filtered to the vote date (compare calendar dates, so members leaving that day are kept). De-duplicate people listed more than once, and check the count against the group size recorded for the vote. If the counts do not match, resolve it before adding rows.
+4. **Leave out dissenters and absentees:** anyone recorded as voting differently, and anyone not on the sitting's attendance list. A show of hands usually records neither, so attendance is only a floor; say so in the coverage log.
+5. Each row: grade A, `evidence_type=vote`, and a `grading_note` that begins **"Fraction vote applied to the fraction's members"**, then names the vote, the group, the date and the sources of membership and attendance, and ends **"Not an individual roll call."** Record the party at the vote date. A deceased member goes to `exclusions.csv`.
+
+**Other countries**, as the records guides stood when this was written (not a decision to apply the rule to any of them; re-check before relying on it):
+
+| Country | How votes are recorded, per its records guide | Membership data for seat lists |
+|---|---|---|
+| Netherlands | Per party group on a show of hands; rule applied | Tweede Kamer open data `FractieZetelPersoon`; Eerste Kamer is not in it (`eerstekamer.nl/oud_leden`) |
+| Belgium | Recorded votes have names; sitting-and-standing votes (urgency, consideration) give none | Chamber member list (`seats.py` adapter, needs a browser) |
+| Germany | The guide covers named votes (2013 roll call); how unnamed votes are reported is not documented there | Bundestag open data (member biographies) |
+| Spain | Named and electronic roll calls | `congreso.es/es/opendata/diputados` |
+| Switzerland | Federal named votes per member; Geneva **committee** votes are printed by party | Federal `MemberCouncil` (join and leave dates); Geneva `histo-deputes` by legislature |
+| Austria | Show of hands or standing, no per-member list; the guide rules out attributing party totals to members | See `records/austria.md` |
+| Norway | Counted votes are recorded per member | `data.stortinget.no` |
+| Sweden | Motions mostly rejected by acclamation, which records no vote; divisions are per member | Riksdag `personlista` |
+| Denmark | Minutes print party totals, but the open data has per-member votes: use those | `oda.ft.dk/api/Aktør` |
+| Finland | Recorded roll calls are per member | `avoindata.eduskunta.fi` `MemberOfParliament` |
+
 ## Local sweep pack (for sampled units, and for every unit only at Exhaustive depth)
 
 1. `"{TERM}" "{UNIT}" council motion`

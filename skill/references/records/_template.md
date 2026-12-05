@@ -16,6 +16,7 @@ Rules for writing it: test every URL and method before listing it. Say what fail
 - **Plenary and committee records**: URL pattern, format (HTML, PDF, scanned), whether they are searchable, how long after a sitting they appear, what the speaker labels look like (`Palabras del Senador X`, `Hon. Member for Y`).
 - **Roll calls**: where named votes are published (per-member list, open data, PDF annex), their format, and how to read the result line. Note if only totals are published.
 - **How articles are numbered across versions** (government bill, committee text, final law) and how to find the wealth-tax article in each.
+- **Votes recorded only by party group** (show of hands): say whether they occur, where the group result is printed, where dated group membership and attendance lists are, and how large each group was. A member's row from a group vote is an exception decided per country (`source-playbook.md`, "Votes recorded by party"); so far only the Netherlands. If this country has such votes on a wealth tax, ask the maintainer before adding rows.
 - **Block and package votes**: how this legislature groups articles, and where amendments to delete or change the wealth-tax article are voted separately (those are article-specific; block votes are not).
 
 ## 3. Members, parties, seats
