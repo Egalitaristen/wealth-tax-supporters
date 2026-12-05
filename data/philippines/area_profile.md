@@ -66,3 +66,11 @@ Leads not yet listed:
 - UP CIDS Policy Brief 2022-07, "Tax the Rich! Nine Reasons for a Wealth Tax" (Tadem): an extract of the monograph; the publication month is not on the brief.
 - Wealth tax campaign material from APMDD (August 2022, "Tax the rich, not the poor") and the University of the Philippines School of Economics study "Wealth tax: cross-country analysis and implications for the Philippines" (selib.upd.edu.ph): not read.
 - Senate bills: the Senate legislative database refused scripts (403), so no Senate bill was checked.
+
+## R011: Senate bills, Journals and unchecked quotes (5 December 2026)
+
+Claude did this run. Senate Bill 2364 (Legarda, 30 July 2026) imposes a one-time solidarity tax on net assets from PHP 1 billion when a crisis is declared; Loren Legarda is added. Senate Bill 2020 (Bayanihan 3) only asks the finance department to assess such a levy and is not used as evidence. The Senate title search covered bills and resolutions, 20th to 13th Congress, and returned no other wealth-tax measure. The House Journals confirm the first-reading entries of the five House bills; they do not print the later co-authors of HB 4304. "Yap ( G.)" is John Geesnell Yap, whose member page lists the bill.
+
+Of 30 quotations the checker skipped, 29 were found by hand in a browser (24 on the HB 4304 history page, five on news and party pages). One was not checked: E00031 (Walden Bello, TV5), whose page showed only a bot check and had no Wayback copy. The other 46 older quotations were found by the checker. The two new quotations were read by hand (E00077 on the scanned page image, E00078 on the history page).
+
+Not read: about 25 image-only Senate Journals, 19th and earlier Journals apart from one 18th Congress sitting, Congressional Records and committee hearings. No poll was searched for in this run.
