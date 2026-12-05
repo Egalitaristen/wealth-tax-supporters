@@ -1,7 +1,7 @@
 ---
 title: Colombia's wealth tax raised COP 1.22 trillion in 2025, and the richest paid 72% of it
-standfirst: In 2025, 34,229 Colombians paid the wealth tax and fortunes above 239,000 tax units, about COP 11.9 billion or US$3.2 million in 2025, paid 72% of it. The law already ends its top rate after 2026, and a government bill filed on 29 October 2026 would shrink the tax further. It has not passed.
-updated: 2026-11-14
+standfirst: For 2025, Colombians filed 34,229 wealth-tax returns, and fortunes above 239,000 tax units, about COP 11.9 billion or US$3.2 million in 2025, owed 72% of the tax. On 3 and 4 December 2026 the economic committees of Congress approved on first debate a bill that repeals the tax from 2027. Both chambers still have to vote.
+updated: 2026-12-05
 layout: article
 status: draft
 card_figure: 72%
@@ -19,18 +19,18 @@ facts:
   - label: Home exclusion
     value: First 12,000 UVT of the home you live in, COP 628 million (about US$167,000)
     source: 1
-  - label: People who paid, 2025
+  - label: Wealth-tax returns, tax year 2025
     value: 34,229
-    source: 5
-  - label: Revenue, 2025
+    source: 24
+  - label: Tax declared on those returns
     value: COP 1.22 trillion (about US$325 million)
-    source: 5
+    source: 24
   - label: Share paid by wealth above 239,000 UVT, 2025
     value: 72% (COP 878 billion)
-    source: 5
-  - label: Government bill 477 of 2026, filed 29 October
-    value: Tax for 2027 to 2030 only; starts at 95,500 UVT; rates 0.5% and 1%
-    source: 13
+    source: 24
+  - label: Bill 477 of 2026, after first debate (3 and 4 December)
+    value: Repeals the tax from 2027; not yet law
+    source: 27
   - label: Constitutional Court
     value: Declined to decide two challenges, in September 2024 and February 2025
     source: 8
@@ -74,6 +74,12 @@ timeline:
   - year: 2026
     text: On 3 November the president sends Congress a message of urgency for the bill.
     source: 14
+  - year: 2026
+    text: On 2 December the rapporteurs' report for first debate proposes repealing the tax from 1 January 2027.
+    source: 26
+  - year: 2026
+    text: On 3 and 4 December the joint economic committees approve the bill on first debate, with the repeal in it.
+    source: 28
 sources:
   - id: 1
     title: Ley 2277 de 2022, articles 35 to 39 (impuesto al patrimonio, Estatuto Tributario arts. 292-3 to 297-3), DIAN normograma
@@ -144,15 +150,30 @@ sources:
   - id: 23
     title: El Espectador, Reforma tributaria en la Cámara de Representantes, live coverage of the second debate session (3 November 2022)
     url: https://www.elespectador.com/economia/macroeconomia/reforma-tributaria-camara-de-representantes-comienza-segunda-sesion-del-debate/
+  - id: 24
+    title: DIAN, Agregados tributarios del impuesto al patrimonio, tax year 2025 (returns on Form 420, cut-off 5 February 2026)
+    url: https://www.dian.gov.co/dian/cifras/EstadsticasTDIAN/Impuesto-al-Patrimonio-2025.xlsx
+  - id: 25
+    title: DIAN, Recaudo anual por tipo de impuesto 1970-2026 (updated to October 2026)
+    url: https://www.dian.gov.co/dian/cifras/EstadisticasRecaudo/Recaudo-anual-por-tipo-de-impuesto-1970-2026.zip
+  - id: 26
+    title: La República, Ponencia de Ley de Rescate Económico propone eliminar el impuesto al patrimonio (2 December 2026)
+    url: https://www.larepublica.co/economia/ponencia-de-ley-de-rescate-economico-propone-eliminar-el-impuesto-al-patrimonio-4539169
+  - id: 27
+    title: Actualícese, Proyecto de Ley de Rescate Económico en primer debate, qué aprobaron las comisiones económicas (4 December 2026)
+    url: https://actualicese.com/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/
+  - id: 28
+    title: El Espectador, live coverage of the first debate in the joint economic committees (3 and 4 December 2026)
+    url: https://www.elespectador.com/economia/primer-debate-de-la-reforma-tributaria-en-vivo-asi-va-la-discusion-en-comisiones-economicas/
 charts:
   - id: collected
     type: bars
     title: Colombia's wealth taxes, collected by DIAN, COP trillion
-    desc: Collections were COP 5.51 trillion in 2015, 5.06 trillion in 2016, 0.073 trillion in 2022, 1.47 trillion in 2024 and 1.22 trillion in 2025.
-    caption: DIAN figures for the wealth taxes in force each year. The 2015 and 2016 years are the highest of the 20 since 2006, and 2022 the lowest.[4] The 2024 and 2025 years are the permanent tax.[5][6]
+    desc: Collections were COP 5.51 trillion in 2015, 5.06 trillion in 2016, 0.073 trillion in 2022, 1.47 trillion in 2024 and 1.24 trillion in 2025.
+    caption: DIAN figures for the wealth taxes in force each year. The 2015 and 2016 years are the highest of the 20 since 2006, and 2022 the lowest.[4] The 2024 and 2025 years are the permanent tax.[25]
     unit: " trillion"
     max: 6
-    data: 2015|5.51|muted; 2016|5.06|muted; 2022|0.073|muted; 2024|1.47|signal; 2025|1.22|signal
+    data: 2015|5.51|muted; 2016|5.06|muted; 2022|0.073|muted; 2024|1.47|signal; 2025|1.24|signal
   - id: bands
     type: bars
     title: Where each rate starts, in US$ million
@@ -164,17 +185,17 @@ charts:
   - id: owed
     type: bars
     title: What a fortune of 300,000 UVT owes, in UVT
-    desc: A net wealth of 300,000 UVT, COP 15.7 billion, owes 2,335 UVT under the 2026 scale, 2,030 UVT under the scale the law gives from 2027, and 1,795 UVT under government bill 477.
-    caption: Computed from the rate tables in the law[1] and in the bill,[12][13] after debts and the home exclusion. 2,335 UVT is COP 122 million.[2]
+    desc: A net wealth of 300,000 UVT, COP 15.7 billion, owes 2,335 UVT under the 2026 scale, 2,030 UVT under the scale the law gives from 2027, and 1,795 UVT under government bill 477 as filed. The committee text of December repeals the tax.
+    caption: Computed from the rate tables in the law[1] and in the bill as filed,[12][13] after debts and the home exclusion. 2,335 UVT is COP 122 million.[2]
     unit: " UVT"
     max: 2500
-    data: Law, 2026|2335|ink|2,335 UVT; Law, from 2027|2030|ink|2,030 UVT; Bill 477, 2027 to 2030|1795|signal|1,795 UVT
+    data: Law, 2026|2335|ink|2,335 UVT; Law, from 2027|2030|ink|2,030 UVT; Bill 477 as filed|1795|signal|1,795 UVT
 ---
-In 2025, 34,229 Colombians paid a wealth tax and it raised COP 1.22 trillion, about US$325 million.[5][3] The richest paid most of it: fortunes above 239,000 tax units, COP 11.9 billion or about US$3.2 million in 2025, paid COP 878 billion, 72% of the total.[5] Below 72,000 units, COP 3.77 billion or about US$1.0 million in 2026, nobody pays anything.[1][2] Dollar figures here use COP 3,757 per dollar, the rate on 31 December 2025.[3]
+For 2025, 34,229 wealth-tax returns were filed in Colombia, declaring COP 1.22 trillion of tax, about US$325 million.[24][3] The richest owed most of it: 3,317 returns with fortunes above 239,000 tax units, COP 11.9 billion or about US$3.2 million in 2025, carried COP 878 billion, 72% of the total.[24][5] Below 72,000 units, COP 3.77 billion or about US$1.0 million in 2026, nobody pays anything.[1][2] Dollar figures here use COP 3,757 per dollar, the rate on 31 December 2025.[3]
 
 Why tax wealth when Colombia already taxes income? Because the biggest fortunes grow without ever showing up as income. A share that doubles, a company that keeps its profit, a building that gains value: none of it is taxed until it is sold, and the owner can borrow against it in the meantime. The [pillar page](/arguments/why-tax-wealth#unrealised) follows the money step by step. José Antonio Ocampo, the finance minister who wrote the 2022 reform, said that the worst-distributed thing in Colombia is wealth.[9]
 
-That is the tax the new government wants to shrink. President Abelardo de la Espriella said in August 2026 that it would be eliminated.[6] The bill his government filed on 29 October does not do that. It keeps the tax for individuals in 2027 to 2030, lifts the line to 95,500 units, and has not passed: on 10 November the joint economic committees were still naming the rapporteurs for its first debate.[12][13][15] The law of 2022 had already set the 1.5% top rate, the one that drew most of that 72%, to end after 2026.[1]
+That is the tax Congress is now voting to remove. President Abelardo de la Espriella said in August 2026 that it would be eliminated.[6] The bill his government filed on 29 October kept the tax for individuals in 2027 to 2030 above a higher line of 95,500 units.[12][13] The rapporteurs turned that into a repeal from 1 January 2027, and on 3 and 4 December the joint economic committees approved it on first debate. It is not law: the two chambers have still to vote.[26][27][28] The law of 2022 had already set the 1.5% top rate, the one that drew most of that 72%, to end after 2026.[1]
 
 {{chart: collected}}
 
@@ -195,11 +216,11 @@ Take a fortune of 300,000 units after debts and the home exclusion, COP 15.7 bil
 
 ## What it raises {#revenue}
 
-Spread over the people who paid, the tax is small: COP 1.22 trillion from 34,229 payers is about COP 36 million each, roughly US$9,500 a year.[5][3] The weight sits at the top. Wealth above COP 11.9 billion paid COP 878 billion, 72% of everything.[5] So the top rate carries the tax.
+Spread over the returns, the tax is small: COP 1.22 trillion over 34,229 returns is about COP 36 million each, roughly US$9,500 a year.[24][3] The weight sits at the top. Wealth above COP 11.9 billion owed COP 878 billion, 72% of everything.[24] So the top rate carries the tax.
 
-In 2024 the tax raised COP 1.47 trillion, 0.55% of everything DIAN collected, and in 2025 COP 1.22 trillion, 0.40%.[6][5] Earlier wealth taxes raised much more. The record year was 2015, with COP 5.51 trillion, and 2016 followed with 5.06 trillion, while 2022 was the weakest of the 20 years, with COP 73 billion.[4]
+DIAN collected COP 1.47 trillion from the tax during 2024, 0.55% of its gross collections, and COP 1.24 trillion during 2025, 0.42%.[25] Earlier wealth taxes raised much more. The record year was 2015, with COP 5.51 trillion, and 2016 followed with 5.06 trillion, while 2022 was the weakest of the 20 years, with COP 73 billion.[4]
 
-Companies show what the base can bear. In 2026 the government used an economic emergency to charge an extraordinary wealth tax on companies with equity of 200,000 units or more, COP 10.5 billion. The general rate was 0.5%, and 1.6% for banks, insurers and the coal and oil industries.[11] It raised COP 5.1 trillion in two instalments, April and May 2026, more than four times what the tax on individuals raised in all of 2025.[10][5] The government had aimed at COP 8.3 trillion. César Cermeño of the Universidad de los Andes attributes the shortfall to the separate 1.6% rate for the financial and extraction sectors, which he says reduced the base collected from them.[10] A rate set by decree is a rate the next decree can change.
+Companies show what the base can bear. In 2026 the government used an economic emergency to charge an extraordinary wealth tax on companies with equity of 200,000 units or more, COP 10.5 billion. The general rate was 0.5%, and 1.6% for banks, insurers and the coal and oil industries.[11] It raised COP 5.1 trillion in two instalments, April and May 2026, more than four times what the permanent wealth tax brought in during all of 2025.[10][25] The government had aimed at COP 8.3 trillion. César Cermeño of the Universidad de los Andes attributes the shortfall to the separate 1.6% rate for the financial and extraction sectors, which he says reduced the base collected from them.[10] A rate set by decree is a rate the next decree can change.
 
 ## How the tax came back {#history}
 
@@ -233,11 +254,11 @@ Colombia voted on 21 June 2026. Iván Cepeda, who signed the 2020 request to exp
 
 The outgoing government had gone the other way. On 20 July 2026 its Finance Minister, Germán Ávila, filed a reform, bill 004, that would lower the line from 72,000 to 40,000 units.[16][17] It sits in the Chamber's third committee, and its rapporteur's report recommends rejecting it.[16]
 
-The new government's bill is number 477 of 2026 in the Chamber, the Ley de Rescate Económico, filed on 29 October.[12][14] For individuals it keeps the tax for 2027 to 2030 and raises the line from 72,000 to 95,500 units, COP 5.0 billion at the 2026 unit and about US$1.3 million. Rates would be 0.5% from 95,500 to 145,500 units and 1% above.[12][13][2][3] The homes exclusion stays as it is.[13] The same fortune of 300,000 units would owe 1,795 units, 235 units less than under the law as it stands for 2027, and everyone between 72,000 and 95,500 units would owe nothing.
+The new government's bill is number 477 of 2026 in the Chamber, the Ley de Rescate Económico, filed on 29 October.[12][14] As filed, it kept the tax for individuals for 2027 to 2030 and raised the line from 72,000 to 95,500 units, COP 5.0 billion at the 2026 unit and about US$1.3 million. Rates would have been 0.5% from 95,500 to 145,500 units and 1% above.[12][13][2][3] The home exclusion stayed as it was.[13] The same fortune of 300,000 units would have owed 1,795 units, 235 units less than under the law as it stands for 2027, and everyone between 72,000 and 95,500 units would have owed nothing.
 
 {{chart: owed}}
 
-On 3 November the president sent a message of urgency, which sets a 30-day limit on each chamber and gives the bill priority. It does not make the bill law.[14] The schedule reported on 10 November put its first debate, in the joint economic committees of both chambers, in the last week of November, and the session ends in the week of 14 to 17 December.[15] Until a law is published, the 2022 law stands.
+On 3 November the president sent a message of urgency, which sets a 30-day limit on each chamber and gives the bill priority. It does not make the bill law.[14] On 2 December the report for first debate went further and proposed repeal from 1 January 2027.[26] The joint economic committees approved the majority report on 3 December by 55 votes to 14, and in the early hours of 4 December passed its last article, which lists the wealth tax among the rules repealed.[27][28] The plenaries of the Senate and the Chamber vote next, with ordinary sessions ending on 16 December.[27] Until a law is published, the 2022 law stands.
 
 In a column in August, Ocampo asked the president not to repeal the tax, which he called the most progressive of all taxes, and said it could help pay for rebuilding after the earthquake of 10 August.[20] Senator [Kevin Gómez Paz](/colombia/A0006) says repeal gives relief to those who need it least.[19]
 
@@ -255,11 +276,11 @@ The scale is in tax units, so the pesos move with DIAN's unit each year.[2] This
 
 ### Revenue sits at the top {#top}
 
-Wealth above 239,000 units paid 72% of the 2025 revenue.[5] This site argues for removing the end date of the 1.5% band, so that the tax on the largest fortunes stays where Congress put it.
+Wealth above 239,000 units owed 72% of the tax declared for 2025.[24] This site argues for removing the end date of the 1.5% band, so that the tax on the largest fortunes stays where Congress put it.
 
 ### Repeal needs a vote {#repeal}
 
-The 2022 law ended the cycle of temporary versions. Changing it takes an act of Congress, and bill 477 has not passed.[12][15] This site argues against both changes in it: the end date of 2030 and the line at 95,500 units.
+The 2022 law ended the cycle of temporary versions. Repealing it takes an act of Congress, and bill 477 has passed only its first debate.[27] This site argues for the plenaries to strike the repeal and keep the tax.
 
 ### The neighbours {#neighbours}
 

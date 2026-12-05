@@ -84,3 +84,14 @@ E00121-E00126 (signed a basic-income bill whose motives, not its text, pledge a 
 **Not used:** the Cámara plenary (Gaceta 175/2023) voted articles 5, 6, 31, 69 and 70 as one block (136 Sí, 35 No), so no member's vote is article-specific; its speeches that mention the tax are against it (Uscátegui, Manzur). The committee record (Gaceta 1616/2022) has no article-specific vote on it. Nobody in the register is added from them.
 
 **Checks:** the 65 vote rows and 3 speeches were checked with `checkquotes` against the PDF (69 of 69 found). Death check by Wikidata where the person has an entry; people without one were not found to have died, but no obituary search was made for each. Sandra Ramírez Lobo Silva on the list is the register's Criselda Lobo (same person, merged).
+
+## DIAN figures and the repeal vote (R016, 5 December 2026)
+
+- **Payers:** DIAN's wealth-tax workbooks (Form 420) count 32,118 returns for tax year 2023, 32,397 for 2024 and 34,229 for 2025. The 32,397 in bill 004's explanatory statement (p. 21) matches. A return is not always a payment: 2,164 returns for 2025 fall below 72,000 UVT of adjusted net wealth and declare no tax.
+- **Returns and cash differ:** tax declared for 2025 is COP 1.218 trillion (1.220 balance due); cash collected during 2025 is COP 1.240 trillion (annual revenue series), 0.42% of DIAN's gross total.
+- **El Tiempo's 29,033 legal entities and 275 individuals:** no DIAN table splitting by person type was found. The labels look swapped: domestic companies are not subject to the permanent tax, and La República (2 December 2026) gives 29,244 individuals and 231 legal entities as having made payments in 2025. Neither figure is used.
+- **Bill 477:** approved on first debate on 3 and 4 December 2026 with a repeal from 2027 (Actualícese, El Espectador). Not law.
+- **Bill 004:** the Cámara page read on 5 December still shows it in committee with a negative report. Its rates, 105,332 filers and COP 1.9 trillion for 2027 match the bill PDF.
+- **Poll:** searches in Spanish for Invamer, Cifras y Conceptos and Oxfam Colombia found no wealth-tax poll.
+- **Germán Ávila's party:** search results mention an M-19 past and a former Polo post; the Cambio profile returned 403 and no page read states a current party, so it stays blank. No CUT statement of its own on the tax was found.
+- **documents.csv:** started with the documents identifiable from earlier runs and this one. It is not the full list of the 24 gazette PDFs of R013, whose URLs were not recorded.
