@@ -99,3 +99,7 @@ Leads not listed:
 - Bai Yanfeng and Yuan Guibo, 全球最低财富税发展脉络及中国应对措施 (财政科学 2024 no. 4), read in full at http://ipft.ruc.edu.cn/yjcg/sdpl/c4477742d9064feb8b5935ef6396a194.htm: about the global minimum wealth tax and China, but the page is http only (https fails) and the journal's own page was not found, so no https url could be listed.
 - The 23 November 2023 Southwestern University of Finance and Economics seminar on net wealth measurement and a wealth tax (spft.swufe.edu.cn): a news item about a seminar, no document read.
 - The 2021 Bloomberg report on Li Shi and Yang Yixin's Economic Daily article (paywalled, abstract only; mentions property and inheritance tax alongside).
+
+## Poll search (5 December 2026)
+
+Searched for a published poll on a tax on net wealth (issue #557); none that qualifies was found, so `meta.json` has no poll. Web search in Chinese (财富税, 富人税, 问卷调查, 受访者) and English. The polls that turned up (2010 and 2013, China Youth Daily; seen in search results only) asked about an inheritance tax, which does not count. The search tool's summary says the 2025 eleven-country survey by Fabre does not include China (paper not read). Not checked: CGSS, Asian Barometer and Pew questionnaires.

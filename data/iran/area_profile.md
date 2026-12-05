@@ -83,3 +83,7 @@ Searched (Persian and English): Majlis bills, Tax Organisation drafts, papers, p
 Leads not listed:
 - A report that the economy minister said a draft "wealth tax bill" was prepared at the Tax Organisation, to go to the Majlis after the fifth development plan (jamejamonline.ir, undated in the result; the draft itself not seen).
 - The capital gains (speculation) tax bill and the Majlis measure taxing houses over 20 billion tomans and luxury cars: property and gains taxes, not net wealth.
+
+## Poll search (5 December 2026)
+
+Searched for a published poll on a tax on net wealth (issue #558); none that qualifies was found, so `meta.json` has no poll. Web search in Persian (مالیات بر ثروت, نظرسنجی, ایسپا) and English. Read the economic-attitudes volume of the fourth wave of *Values and Attitudes of Iranians* (1402), from the Iran Data Portal (https://irandataportal.syr.edu): the tax statements found there concern religious dues replacing tax, whether current tax collection is unfair, running the country on tax instead of oil money, and whether tax improves services. None asks about a tax on wealth. Not checked: the other volumes, ISPA's archive and GAMAAN's reports.

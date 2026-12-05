@@ -197,3 +197,7 @@ Added former Move Forward leader Pita Limjaroenrat: a 13 March 2023 report attri
 Found an explicit 2023 statement by Theepakorn supporting a wealth tax on substantial net assets, alongside other tax reforms: https://www.isranews.org/article/isranews-scoop/115254-forecast-budget-national-pension-3000-BAHT-policy-report.html. No frequency or numerical threshold is specified. Added a 2026 We Fair joint-statement source: https://theactive.thaipbs.or.th/news/welfare-20260316.
 
 Saved housing association president Suntorn Sathaporn as D0004: https://reic.or.th/News/RealEstate/469278 names a wealth tax next to a windfall tax, while https://www.prachachat.net/hilight-prachachat/news-1717097 describes higher taxation of income from wealth. The sources do not establish a tax on the stock of wealth, so do not add him without clarification. Labour representatives were not attributed We Fair's forum proposal merely by appearing at the same event.
+
+## Poll search (5 December 2026)
+
+Searched for a published poll on a tax on net wealth (issue #562); none that qualifies was found, so `meta.json` has no poll. Web search in Thai (ภาษีความมั่งคั่ง, โพล, เศรษฐี) and English. Results were pre-election voting-intention polls and polls on other taxes and welfare, none on a tax on wealth. Not checked: the full NIDA Poll, Suan Dusit and Asian Barometer archives.

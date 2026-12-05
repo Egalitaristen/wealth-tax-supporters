@@ -86,3 +86,7 @@
 4. **Monitor legislative drafting:** the Ministry of Finance's Real Estate Tax draft (*Dự thảo Luật Thuế bất động sản*), for any net wealth element.
 5. **Academic and journal scan:** signed pieces in *Tạp chí Cộng sản*, *Tạp chí Tài chính*, *Kinh tế & Phát triển*, and VJOL articles.
 6. **Provincial and Front layer:** sample two or three city People's Councils (Hà Nội, TP. Hồ Chí Minh) and Fatherland Front consultation pages; expected yield is low because they cannot levy taxes.
+
+## Poll search (5 December 2026)
+
+Searched for a published poll on a tax on net wealth (issue #563); none that qualifies was found, so `meta.json` has no poll. Web search in Vietnamese (thuế tài sản ròng, người siêu giàu, khảo sát, thăm dò) and English. Results were proposals on inheritance and property tax and reports of surveys held outside Vietnam, with no domestic poll. Not checked: Asian Barometer and Ipsos Vietnam questionnaires.
