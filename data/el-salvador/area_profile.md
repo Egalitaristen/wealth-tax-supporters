@@ -35,3 +35,7 @@ Seed pass of 2026-11-13 (run R001). Six rows from five actors, all dated 2018 to
 ## Run R002 (2026-11-28): grow pass
 
 Added the FMLN (2018-2021 legislative platform: a tax on large estates; news report read on the Internet Archive) and Lorena Peña (May 2017: a net-wealth tax from US$500,000). Both quotes were checked by hand on the page text; the checker could not read either. Unread: the platform text, the initiative Peña announced and its co-signers, the FUDECEN study, union sites. No poll found.
+
+## Run R003 (2026-12-05): grow pass
+
+Added COLPROCE (November 2016: asked the Assembly for a wealth tax and a property tax) and its then president Alfonso Goitia (2016 and 2024). Left out for the maintainer to judge: the IMF's 2016 Article IV report, which lists a wealth tax as one of several options. The mh.gob.sv, elfaro.net and imf.org pages refused scripted requests (the IMF report was read on the Internet Archive). No poll found. Unread: the FUDECEN study, the FMLN platform, union sites.
