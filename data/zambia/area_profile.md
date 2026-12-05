@@ -50,3 +50,7 @@ The 2025 Zambia country profile of the Commitment to Reducing Inequality Index r
 ## Review corrections (2026-11-28)
 
 `E00007` (Norwegian Church Aid and DanChurchAid Zambia, publisher and co-funder of the 2025 profile) lowered from A to B: the recommendation is written by the report's research authors.
+
+## Run R003 (2026-12-05): grow pass
+
+Added Nalucha Nganga Ziba, ActionAid Zambia's Country Director, on her signed 2020 pre-budget piece (the same piece already recorded for ActionAid). That quote was checked by hand against the page text because the script could not read it. No other new supporter found. fightinequality.org answered 403; the 2022 Options report read on an archive copy has no wealth tax wording found.

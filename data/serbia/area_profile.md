@@ -50,3 +50,10 @@ See `runs.csv` R001 `notes_next`: the Student List programme once the Assembly f
 ## Run R002 (2026-11-28): grow pass
 
 Searched in Serbian (Latin and Cyrillic) and English: parties of the left and green opposition, unions, economists, the Student List programme of November 2026 and left-wing outlets. No new qualifying supporter was found. The Student List proposes aggregating one owner's real estate for property tax and a higher tax on large inheritances; both are outside the definition. Wikidata ids were added for Ne davimo Beograd, Zeleno-levi front, Dušan Pavlović and Tamara Milenković Kerković (no safe match for Vladimir Simović). No poll on a wealth tax was found. Not read: Assembly stenograms and union congress texts.
+
+## Run R003 (2026-12-05): grow pass
+
+Added the Party of Freedom and Justice and its vice-president Dušan Nikezić, both grade C: the Centre for Emancipatory Politics reported in December 2023 that he said the party stands for progressive taxation of wealth and inheritance. It is a third party's account and could mean property taxation; the party's own text was not found. No poll found. Danas, Peščanik and Nova refused scripted site search. Not read: Assembly stenograms, union congress texts. The seat is not lit: his position is in the 14th convocation (Wikipedia list).
+
+## Review corrections (5 December 2026)
+- Removed the Party of Freedom and Justice (A0006, E00006) and Dušan Nikezić (A0007, E00007): a think tank account of "progressive taxation of wealth and inheritance" is too thin to show a net wealth tax. The paragraph above that adds them no longer applies.

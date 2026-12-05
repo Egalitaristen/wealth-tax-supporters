@@ -30,3 +30,7 @@
 ## Run R002 (2026-11-28): grow pass
 
 Searched in French, English and (once) Wolof for PASTEF figures, unions (CNTS, UNSAS), Forum Civil, Oxfam, economists and opinion pieces, and read the signatory list of the November 2025 Africa open letter to President Ramaphosa. No new supporter was found. The 2016 Fair Tax Monitor study states that Senegal has no wealth tax in the strict sense and does not recommend one in the passages read. Not read: the PASTEF programme text, the union grievance books, Assembly debate records and the full Vatican speech of A0001 (the site served a bot check).
+
+## Run R003 (2026-12-05): grow pass
+
+No new supporter found. Searched in French on the web and on the sites of Le Soleil, Xalima and Financial Afrik. The 2024 "Diomaye President" programme (Le Projet, IPAR copy) was searched as text for wealth and fortune terms: no wealth tax. SenePlus, Dakaractu, PressAfrik and EnquêtePlus could not be site searched. Not read: union grievance books, Assembly budget debates.
