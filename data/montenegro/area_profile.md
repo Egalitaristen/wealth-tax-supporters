@@ -53,3 +53,7 @@ Pre-PR review: Pepić was removed from actors and evidence under the rule exclud
 ## Review corrections (2026-11-07)
 
 - Removed Sandra Obradović (evidence E00006): the source attributes the positive view to the unionists collectively and records her own scepticism; no statement of her own in favour (exclusion X0006, insufficient_evidence). This also clears the validate warning that placed her at the country root as a legislator.
+
+## Polls (5 December 2026)
+
+No published opinion poll on a wealth tax found; none added to `meta.json`. Web searches in Montenegrin and Serbian (porez na bogatstvo, istraživanje, anketa) and an English search for the Western Balkans (surveys on tax policy only) showed no poll on a net wealth tax. The post search on cedem.me (porez na bogatstvo, porez na imovinu, bogati) and institut-alternativa.org (porez na bogatstvo) returned no poll on one. Search results and site-search titles were read; no report was opened, so this does not show that no poll exists. Still untried: CEDEM Politbarometar PDF reports (the site search does not read PDFs).

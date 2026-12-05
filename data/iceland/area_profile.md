@@ -47,3 +47,7 @@ Wider sweep through civil society and federation leadership:
 
 ## Next runs
 Iceland dataset is comprehensive, balanced, and verified across all political, labour, and civil society sectors. Monitor future legislative initiatives in Alþingi.
+
+## Polls (5 December 2026)
+
+No published opinion poll on a wealth tax found; none added to `meta.json`. Web searches in Icelandic for polls on auðlegðarskattur and stóreignaskattur (Maskína, Prósent, Gallup, MMR, Fréttablaðið; including reintroduction in 2025-26) showed polls on other subjects and a revenue estimate. The post search on maskina.is (auðlegðarskatt, eignaskatt, stóreignaskatt) and on prosent.is (auðlegðarskatt) returned nothing. gallup.is offers no such search and was not searched directly. Search results and site-search titles were read; no report was opened, so this does not show that no poll exists. Still untried: Gallup Iceland releases and client polls published in the press.

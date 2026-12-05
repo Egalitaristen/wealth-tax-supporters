@@ -32,3 +32,7 @@ Search the parliament registries directly; read party programmes (SDP Plan 10, N
 
 ## Round 2 (2026-11-04)
 Added the Klix reports of the SDP BiH statements (11 Feb and 3 Apr 2018) and Damir Nikšić's 2023 remark (C). Still no named signatories for the SDP initiative, nothing from Naša stranka, Narod i pravda, Lijevi savez, Dosta, Levica, unions (only Bajramović 2016, ungraded) or economists' institutes (Ekonomski institut Sarajevo, Fiskalno vijeće found nothing). Republika Srpska: only the excluded assets-of-unproven-origin law. Eurostat GISCO LAU has no BA/ME units.
+
+## Polls (5 December 2026)
+
+No published opinion poll on a wealth tax found; none added to `meta.json`. Web searches in Bosnian, Croatian and Serbian (porez na bogatstvo, istraživanje javnog mnijenja, anketa) and an English search for the Western Balkans (surveys on tax policy only) showed no poll on a net wealth tax. Attempts to search promocija.ba and ba.fes.de directly failed (no search endpoint, address not found). Search results and site-search titles were read; no report was opened, so this does not show that no poll exists. Still untried: Pollster and FES Sarajevo publications read by hand.
