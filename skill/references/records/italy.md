@@ -29,6 +29,7 @@ One file per country, keeping track of where the Italian Parliament (Camera dei 
 ## 4. Other official records
 
 - **Autonomous Province of Bolzano (Südtiroler Landtag)**: Motions (*Voti* / *Begehrensanträge*) are published as open PDFs on `api-idap.landtag-bz.org/doc/IDAP_<id>.pdf` (e.g. `IDAP_773272.pdf` for Voto n. 39/25 *"Tax the Rich"*).
+- **Florence city council**: committee agendas with signed minutes are at `https://commissioni.comune.fi.it/lavori?page=<N>` (newest first, so page numbers drift; cite the minutes PDF, not the list). The minutes show whether a resolution was voted, postponed or suspended.
 
 ## 5. Access notes
 
@@ -40,6 +41,7 @@ One file per country, keeping track of where the Italian Parliament (Camera dei 
 | Date | Run | Documents read (title, number, date) | Result (rows added, votes found) | Not read / open |
 |---|---|---|---|---|
 | 2026-11-14 | R003 | `M0001` Proposta di legge di iniziativa popolare "Imposta grandi patrimoni" (1% Equo, 2026-05-07); `M0003` OdG 9/2790-bis-AR/69 Allegato A (2020-12-27); `M0004` Camera Seduta 446 stenografico (2020-12-27); `M0005` Camera roll call `vs18_446_008` (2020-12-27); `M0006` Bolzano Voto n. 39/25 PDF (2025-08-27) | 19 `Favorevole` votes + 10 signatories on `9/2790-bis-AR/69` + Fassina speech; 1% Equo bill text verified | `M0007` A.C. 4678 full text PDF; Bolzano Voto n. 39/25 roll-call stenographic PDF; Leg 19 2024–2025 Budget Committee amendment texts |
+| 2026-12-05 | R020 | `M0014` Florence Commission 1 minutes n. 40 (27 October 2026) and n. 42 (10 November 2026) on Risoluzione 870/2026 | E00316 re-sourced; no vote on the resolution | Text of the resolution; council databases elsewhere; Modena acts of 2012 and 2020 (site did not connect) |
 
 ## 7. Known gaps and next steps
 

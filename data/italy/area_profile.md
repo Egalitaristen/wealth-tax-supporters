@@ -102,3 +102,10 @@ Cosponsor check (1 November 2026): the popular-initiative text (unpercentoequo.i
 ## Run R019 (29 November 2026): resource pages and one correction
 
 - Order of the day 9/2790-bis-AR/69, voted down on 27 December 2020, asks for one ordinary progressive tax on net wealth in place of IMU and the stamp duty, with no rates. The 1% contribution above EUR 1.5m recorded for it in E00187 to E00204 is the text of the next order, 9/2790-bis-AR/70 (Fornaro). In the Chamber's annex each order's number follows its text. The speech moving order 69 says it proposes no figures and no dates.
+
+## Run R020 (5 December 2026): council motions
+
+- Florence: Dmitrij Palagi's Resolution 870/2026 supporting the 1% Equo bill was illustrated in Commission 1 on 27 October 2026 and postponed ([minutes](https://commissioni.comune.fi.it/sites/commissioni.comune.fi.it/files/verbali/2026/11/Verbale%20n.%2040%20del%2027.10.2026_signed.pdf)). On 10 November the committee suspended it for Palagi to reword; it was not voted on ([minutes](https://commissioni.comune.fi.it/sites/commissioni.comune.fi.it/files/verbali/2026/11/Verbale%20n.%2042%20del%2010.11.2026_signed.pdf)). E00316 now cites those minutes in place of a paginated agenda list.
+- Not recorded: the same minutes report Councillor Pizzolo asking for the other bill, which they call Oxfam's and say AVS backs, to be added to the text. It is a third-person summary of a request to amend, with no statement of support for either text.
+- Naples: the AVS motion before the council in November 2026 concerns property, so it does not count (`exclusions.csv`, from press reports).
+- Not covered: council act databases outside Florence, regional council databases, and two older Modena acts (2012 and 2020) that a web search surfaced and that could not be opened.
