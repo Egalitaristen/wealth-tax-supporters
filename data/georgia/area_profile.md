@@ -50,3 +50,7 @@ See `runs.csv` R006 `notes_next`. Prioritise the 2018 questionnaire and Labour e
 ## Run R007 (2026-11-28): grow pass
 
 Searched in Georgian and English and closed five open leads: no new supporter. Recent debate concerns the household-income threshold of the property tax, which is outside the definition. Not read: Labour Party programmes, Social Justice Center publications (bot check), parliament.ge bills. No poll found.
+
+## Run R008 (2026-12-05): grow pass
+
+No new supporter. The Georgian Labour Party's current programme (labour.ge/ka/program; overview and five of its step pages) names no tax on wealth. prezidenti.ge did not answer and has no archive copy of the 2018 questionnaire. Not read: Social Justice Center publications (bot check), parliament.ge bills. No poll found.
