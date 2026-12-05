@@ -130,3 +130,9 @@ Official records deep-dive executed per `skill/SKILL.md` legislative records wor
 - **Quote normalization:** Resolved Aspose soft-hyphen HTML word-splitting (`miljardärs</span><span>&#xad;</span><span>skatt`) in `skill/scripts/wtdb.py` and updated quotes for 10 Left Party signatories (E00033–E00042) to include the full tax phrase, successfully passing `checkquotes`.
 - **Networking:** Enforced IPv4 socket preference in `se_riksdag_scan.py` and `wtdb.py` to prevent Windows IPv6 connection resets on `data.riksdagen.se`.
 - **QA:** Ran `wtdb.py validate`, `wtdb.py dedupe`, `wtdb.py checkquotes`, and `review_scan.py`; 0 validation errors, 0 duplicates, all targeted quotes pass.
+
+## After the 2026 election (R033, 5 December 2026)
+- Result of 13 September 2026 (Valmyndigheten's decision of 19 September, annex 1): S 28.02% (99 seats), M 19.85% (70), SD 17.48% (62), V 8.40% (30), C 7.03% (25), KD 6.17% (22), MP 6.12% (22), L 5.34% (19).
+- Government: Ulf Kristersson approved as Prime Minister on 30 November 2026 (127 yes, 158 no, 63 abstain, 1 absent); M, C, KD and L form the government (statement of government policy, 4 December).
+- Motions: all 2026/27 numbers up to 2987 scanned in full text (H0014). 2165 and 2926 (V) ask for a billionaire-tax inquiry, 2726 (MP, Marcus Friberg) for a progressive wealth and capital tax. Not counted: 2940 (MP budget motion) and 2946 (S).
+- Rate history from 1911: Du Rietz and Henrekson, IFN Working Paper 1000, tables 1-33. Separate thresholds for singles and couples appear from 2001.

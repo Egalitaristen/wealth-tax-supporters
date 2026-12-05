@@ -21,12 +21,15 @@
     {
       "support": 56,
       "scope": "Adults in Sweden (Flash Eurobarometer 562, 27 EU countries, n=25,793 in total)",
-      "question": "Support for a minimum tax based on wealth for the wealthiest individuals (top 0.001%)",
+      "question": "A minimum level of tax based on wealth applied to the wealthiest individuals (top 0.001%) in Sweden: support, or do not support because it has too many drawbacks",
       "pollster": "Ipsos European Public Affairs",
       "commissioned_by": "European Commission, DG Taxation and Customs Union",
       "fieldwork": "2025-04-09 to 2025-04-17",
       "published": "2025-08",
-      "url": "https://doi.org/10.2778/6066713"
+      "url": "https://doi.org/10.2778/6066713",
+      "oppose": 31,
+      "support_text": "56% support the tax, 31% do not, 13% do not know (report page 30 and annex table on page 73, question Q8)",
+      "question_original": "What is your opinion on a minimum level of tax based on wealth applied to the wealthiest individuals (top 0.001%) in (YOUR COUNTRY)?"
     }
   ]
 }

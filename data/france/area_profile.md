@@ -41,3 +41,6 @@ Leads not yet listed:
 ## Review corrections (2026-11-07)
 
 - Regraded E00762 (Dossus), E00763 (Kanner) and E00764 (Gontard) from A to B: the cited sentences show a group initiative, the Prime Minister's stance and a general tax-justice line, not their own tax design; the articles around them show they back the Zucman tax.
+
+## Holdings tax of 2026 (R021, 5 December 2026)
+Article 7 of loi n° 2026-103 of 19 February 2026 (new article 235 ter C CGI), read in full on Légifrance in a browser. Rate 20% (IV). Base (II): hunting and fishing property, non-business vehicles including yachts and aircraft, jewellery and precious metals, racehorses, wines and spirits, and dwellings the owner keeps for their own use. Companies caught: assets of EUR 5 million or more, a person holding at least 50% or in fact in control, passive income above 50% (I). Financial years closed from 31 December 2026. It taxes selected assets, so it is outside the register's definition: no rows and no resource page.

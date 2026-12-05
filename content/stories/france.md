@@ -1,7 +1,7 @@
 ---
 title: France replaced its wealth tax with a real-estate tax in 2018 and now gives up more than €4 billion a year
 standfirst: Two thirds of the households that paid the ISF in 2017 owed nothing the next year. The state's evaluators put the yearly loss at more than €4 billion by 2022. A 2% minimum tax on fortunes above €100 million passed the Assemblée once and has been voted down since.
-updated: 2026-11-14
+updated: 2026-12-05
 layout: article
 status: draft
 card_figure: €4 billion
@@ -60,7 +60,7 @@ timeline:
     text: On 31 October the Assemblée rejects the same tax as an amendment to the 2026 budget, 172 to 228. On 28 November the Sénat rejects it too.
     source: 9
   - year: 2026
-    text: On 19 February the 2026 finance law is promulgated with a tax on the assets of holding companies, but no floor tax.
+    text: On 19 February the 2026 finance law is promulgated with a 20% tax on luxury goods and private homes held in wealth holding companies, but no floor tax.
     source: 19
   - year: 2026
     text: On 16 October the Assemblée rejects three versions of the floor tax in the 2027 budget, each with 35 votes in favour.
@@ -124,7 +124,7 @@ sources:
     title: Sénat, dossier législatif of the projet de loi de finances pour 2026 (stages and promulgation of loi n° 2026-103)
     url: https://www.senat.fr/dossier-legislatif/pjlf2026.html
   - id: 19
-    title: Légifrance, LOI n° 2026-103 du 19 février 2026 de finances pour 2026, article 7 (paragraph II)
+    title: Légifrance, LOI n° 2026-103 du 19 février 2026 de finances pour 2026, article 7
     url: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053508155
   - id: 20
     title: Assemblée nationale, amendment I-2566 (Coquerel and the La France insoumise group) and amendment I-38 (Sas and the Écologiste et Social group) to the finance bill for 2027
@@ -215,7 +215,7 @@ The sums are small too. Households that came back in 2021 paid about €5.5 mill
 
 ## The holdings tax of 2026 {#holdings}
 
-The government did try something in the 2026 budget. Article 7 of the finance law of 19 February 2026 sets a tax on the assets of holding companies that are not used in an operating business, due for financial years closed from 31 December 2026.[17][19] The Conseil constitutionnel reviewed the law on 19 February 2026 and did not strike the article down.[17] The tax falls on companies, not on households. It asks nothing of a household whose wealth sits outside a holding, and it sets no minimum on what a fortune pays. The floor tax counts the whole net wealth of the household.
+The government did try something in the 2026 budget. Article 7 of the finance law of 19 February 2026 charges 20% a year on seven kinds of asset held by wealth holding companies: hunting and fishing property, cars, yachts and aircraft not used for a business, jewellery and precious metals, racehorses, wine and spirits, and homes the owner keeps for their own use.[19] A company is caught when its assets are worth €5 million or more, a person holds at least half of it or in fact runs it, and passive income such as dividends, interest and rent is more than half of its revenue. The tax is due for financial years closed from 31 December 2026.[19] The Conseil constitutionnel reviewed the law on 19 February 2026 and did not strike the article down.[17] Shares, cash and securities are not on the list. A holding based in France pays the tax itself, and for a holding based abroad the owner living in France pays it.[19] It asks nothing of a household whose wealth sits in shares, and it sets no minimum on what a fortune pays. The floor tax counts the whole net wealth of the household.
 
 ## The taxe Zucman {#zucman}
 
