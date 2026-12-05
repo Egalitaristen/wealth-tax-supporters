@@ -54,3 +54,9 @@ Added: nine further signatories of the October 2019 economists' statement that c
 ## Review corrections (2026-11-28)
 
 Removed two entries. Samir Daher (`E00023`): the only quote was a column headline, and the part of the column read does not call for the tax; lead `D0001` is open again. Oxfam (`E00021`): a four-country statement, not one about Lebanon alone. The run summary above predates these removals.
+
+## Run R003 (2026-12-05): grow pass
+
+Added seven supporters and nine evidence rows: Oxfam and the authors of its October 2020 paper on Lebanon and the IMF (read from the Internet Archive copy), the authors of an Issam Fares Institute policy brief (December 2020) and a November 2022 Al-Akhbar opinion column by Lour Shadrawi (read on the page image of the printed issue). The Oxfam and institute texts both say "a tax on extreme wealth, specifically large deposits" and illustrate it with a 2% net wealth tax; they are recorded as an unspecified wealth tax.
+
+Not counted: the Institut des Finances brief, which lists a wealth tax among possible features of a new system. Not found: any statement from Citizens in a State, Sabaa, Li Haqqi, Taqaddom, the trade union confederation or the MPs searched. Not read: the Arabic original of the 2019 statement, the LCPS 2019 piece (no archive copy), the 2021 bill on the Parliament site. No poll found.
