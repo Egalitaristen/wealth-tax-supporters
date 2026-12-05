@@ -1,4 +1,7 @@
 exclusion_id,name,reason,detail,source_url,run_id
 X0001,Assis Carvalho,deceased,Federal deputy; death date 2020-07-05 in the Câmara register (author of PL 924/2020 and PLP 130/2012),https://dadosabertos.camara.leg.br/api/v2/deputados/159237,R001
 X0002,Guilherme Klein / Made-USP,insufficient_evidence,Made/USP study estimates a 2% tax on the wealth of the top 0.2% (R$ 41.9bn a year); Klein is quoted on regressivity only. Look for his own statement or paper before adding.,https://fpabramo.org.br/taxacao-de-2-sobre-super-ricos/,R001
-X0003,Major Olimpio,deceased,Senator who gave a favourable report on PLP 183/2019 in the CAE in 2020 (from a search summary of the bill page [verify]); died in March 2021 [verify date].,https://www25.senado.leg.br/web/atividade/materias/-/materia/137929,R003
+X0003,Major Olimpio,deceased,Senator who filed a favourable report on PLP 183/2019 in the economic affairs committee on 25 March 2020; the next rapporteur's report calls him the late senator.,https://www25.senado.leg.br/web/atividade/materias/-/materia/137929,R003
+X0004,Benedito de Lira,deceased,Senator whose report of 19 May 2015 in the social affairs committee voted to approve PLS 534/2011; died 14 January 2025.,https://www.camara.leg.br/noticias/1126568-morre-ex-deputado-federal-benedito-de-lira-pai-de-arthur-lira/,R007
+X0005,João Dado,pre_2010_only,Finance committee rapporteur whose favourable opinion and substitute on PLP 277/2008 date from December 2008 and May 2009.,https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=653530,R007
+X0006,Dr. Paulo César,opposes,Separate vote of May 2012 for rejecting PLP 48/2011.,https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=989675,R007
