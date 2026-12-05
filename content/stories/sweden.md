@@ -1,7 +1,7 @@
 ---
 title: Sweden scrapped its wealth tax in 2007 instead of closing its loopholes
 standfirst: Sweden gave up SEK 6.89 billion of revenue when a new government deleted the wealth tax in 2007. The fortunes the tax missed, shares in private companies, were exempt from it. The Left Party and the Greens now propose a tax without those holes, and 53% of Swedes backed a billionaire tax in a May 2026 poll.
-updated: 2026-11-14
+updated: 2026-12-05
 layout: article
 status: draft
 card_figure: SEK 6.89 bn
@@ -34,9 +34,9 @@ facts:
   - label: Billionaire tax poll, May 2026
     value: 53% of Swedes say it is a good proposal
     source: 11
-  - label: Government, 14 November 2026
-    value: Caretaker government; no new prime minister elected since the 13 September election
-    source: 12
+  - label: Government, 5 December 2026
+    value: Ulf Kristersson, elected prime minister on 30 November, leads the Moderates, Centre, Christian Democrats and Liberals
+    source: 15
 timeline:
   - year: 1911
     text: Modern Swedish wealth taxation begins.
@@ -63,8 +63,14 @@ timeline:
     text: The Left Party and the Green Party table billionaire-tax motions in the spring. The finance committee recommends rejecting both on 4 June.
     source: 13
   - year: 2026
-    text: After the 13 September election the Riksdag rejects the first candidate for prime minister on 3 November. A caretaker government stays in office.
+    text: After the 13 September election the Riksdag rejects the first candidate for prime minister on 3 November.
     source: 12
+  - year: 2026
+    text: In late November the Left Party tables two motions for an inquiry into a billionaire tax, and a Green MP one for a progressive wealth tax.
+    source: 17
+  - year: 2026
+    text: On 30 November the Riksdag elects Ulf Kristersson prime minister, by 127 votes to 158 with 63 abstentions.
+    source: 14
 sources:
   - id: 1
     title: Lag (1997:323) om statlig förmögenhetsskatt, as in force until repeal (Riksdag, Svensk författningssamling)
@@ -105,6 +111,24 @@ sources:
   - id: 13
     title: Finansutskottets betänkande 2025/26:FiU20, Riktlinjer för den ekonomiska politiken och budgetpolitiken (4 June 2026)
     url: https://data.riksdagen.se/dokument/HD01FiU20.html
+  - id: 14
+    title: Riksdag, Ulf Kristersson (Mod) approved as Prime Minister (30 November 2026)
+    url: https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/
+  - id: 15
+    title: Government Offices of Sweden, Statement of Government Policy (4 December 2026)
+    url: https://www.government.se/speeches/2026/12/statement-of-government-policy-2026/
+  - id: 16
+    title: Valmyndigheten, decision on the Riksdag election of 13 September 2026 (19 September 2026), annex 1
+    url: https://val.se/download/18.7faaad3f1a0b0c300e4282/1789822515986/beslutsprotokoll-resultat-riksdagen-2026.pdf
+  - id: 17
+    title: Motion 2026/27:2926 by Nooshi Dadgostar and others (V), För ett mer jämlikt Sverige
+    url: https://data.riksdagen.se/dokument/HE022926.html
+  - id: 18
+    title: Motion 2026/27:2165 by Frida Tånghag and others (V), Ett rättvist skattesystem
+    url: https://data.riksdagen.se/dokument/HE022165.html
+  - id: 19
+    title: Motion 2026/27:2726 by Marcus Friberg (MP), Ett rättvist skattesystem för grön omställning och minskade klyftor
+    url: https://data.riksdagen.se/dokument/HE022726.html
 charts:
   - id: costings
     type: bars
@@ -131,7 +155,7 @@ The Swedish tax was thin because the law exempted so much: it brought in 0.16% o
 
 ## What the tax was {#tax}
 
-Lag (1997:323) charged households a flat 1.5% on net wealth above a threshold. The last version set the threshold at SEK 1.5 million for a single person and SEK 3 million for couples taxed jointly.[1] Modern Swedish wealth taxation began in 1911.[5] The threshold climbed over the years, from SEK 800,000 in 1991 to SEK 3 million in 2006. In 1999 every household above the 92nd percentile of wealth paid. By 2006 a couple had to be in the top 2%, and a single person in the top 8%.[6]
+Lag (1997:323) charged households a flat 1.5% on net wealth above a threshold. The last version set the threshold at SEK 1.5 million for a single person and SEK 3 million for couples taxed jointly.[1] Modern Swedish wealth taxation began in 1911.[5] The tax was progressive for most of its life. The top rate was 1.8% from 1948, 2.5% from 1971, 4% in 1983 and 3% from 1984. From 1992 there was a single rate of 1.5%.[5] The threshold was SEK 800,000 in 1991 and SEK 900,000 from 1996. A separate, higher threshold for couples came in 2001, at SEK 1.5 million against SEK 1 million for singles. It rose to SEK 2 million in 2002, and in 2005 the two became SEK 3 million and SEK 1.5 million.[5] In 1999 every household above the 92nd percentile of wealth paid. By 2006 a couple had to be in the top 2%, and a single person in the top 8%.[6]
 
 A couple with taxable net wealth of SEK 5 million in 2006 paid 1.5% on SEK 2 million, which is SEK 30,000, or 0.6% of the fortune. A single person with the same wealth paid 1.5% on SEK 3.5 million, SEK 52,500.[1] The [calculator](/calculator?w=5000000&b=3000000:1.5&c=kr) gives the couple's figure.
 
@@ -179,7 +203,11 @@ Since 2007 Sweden has not counted wealth at all. The Green motion of 2026 points
 
 The Left Party moved a costed design in 2021: a household tax of 1% on net wealth from SEK 6 million to 10 million, 3% to 20 million and 5% above, worth SEK 10.9 billion a year from 2023.[8] It says all assets belong in the base.[8] Its 2026 spring motion asks for an inquiry into a billionaire tax and notes that Sweden's property taxes bring in 1% of GDP, against about 2% across the OECD.[9] The Green motion of the same year asks for a new tax on billionaires and cites the research service for revenue of as much as SEK 50 billion. It builds on Gabriel Zucman's minimum tax for the super-rich, which charges the difference when a fortune's income and capital taxes fall below a floor.[10] The [pillar page](/arguments/why-tax-wealth#minimum) explains how the minimum works.
 
-Neither motion became law. The finance committee recommended rejecting both on 4 June 2026.[13] Sweden voted on 13 September 2026 and has not yet formed a government: Ulf Kristersson's caretaker government stays in office, and on 3 November the Riksdag rejected the first candidate for prime minister, Elisabeth Thand Ringqvist, by 324 votes to 25.[12] The Left Party holds 30 seats and the Greens 22.[12]
+Neither spring motion became law. The finance committee recommended rejecting both on 4 June 2026.[13]
+
+Sweden voted on 13 September 2026. The Social Democrats took 28.0% of the vote, the Moderates 19.9%, the Sweden Democrats 17.5%, the Left Party 8.4%, the Centre Party 7.0%, the Christian Democrats 6.2%, the Greens 6.1% and the Liberals 5.3%. The Left Party won 30 seats and the Greens 22.[16] The Riksdag rejected the first candidate for prime minister, Elisabeth Thand Ringqvist, on 3 November.[12] On 30 November it elected Ulf Kristersson, by 127 votes to 158 with 63 abstentions, since a candidate passes unless 175 members vote no.[14] The Moderates, the Centre Party, the Christian Democrats and the Liberals form the government.[15]
+
+The tax is back before the new Riksdag. [Nooshi Dadgostar](/sweden/A0016) and other Left Party members ask for a government inquiry into a billionaire tax,[17] and a second Left Party motion asks the same.[18] [Marcus Friberg](/sweden/A0157) of the Greens asks for a progressive tax on wealth and capital that reaches the very richest.[19] No decision had been taken on 5 December.
 
 ## Who supports it {#who-supports}
 
