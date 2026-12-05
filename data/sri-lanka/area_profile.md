@@ -3,7 +3,7 @@
 Seed pass R001, 13 November 2026.
 
 ## 1. Scope
-- Area: Sri Lanka (country). Depth: seed. National debate only, in English; Sinhala and Tamil not yet searched.
+- Area: Sri Lanka (country). Depth: seed. National debate only. English searches (R001, R002) and Sinhala and Tamil web searches (R002); Hansard not searched.
 - Geography: country root, Parliament, 9 provinces and 25 districts (OCHA COD-AB, CC BY-IGO 3.0, Survey Department boundaries). The district is the map tier. The 331 divisional secretariats and 341 local authorities are not loaded.
 - Languages to search in: English, Sinhala, Tamil.
 
@@ -36,3 +36,13 @@ Seed pass R001, 13 November 2026.
 
 ## 10. Plan for the next runs
 See `runs.csv` R001 `notes_next`: Sinhala and Tamil searches; IMF and World Bank primary documents; unsigned columnists; HRW's expert interviewees; budget-debate speeches; match MPs to the register.
+
+## 11. Pass R002, 5 December 2026
+- Added: Ahilan Kadirgamar, Devaka Gunawardena, Sinthuja Sritharan, Priyanga Dunusinghe, the Feminist Collective for Economic Justice, Charith Gunawardena and Sugath Amarasekera.
+- Sinhala and Tamil web searches found explainers and reports on the IMF measure, and one Sinhala interview with support (Dunusinghe). No NPP, JVP, SJB, Tamil party or trade-union statement for a wealth tax was found. This is a web search only, not a search of Hansard.
+- Polls: none found that asks about a wealth tax. The Institute for Health Policy has polled on income tax rates (not a wealth tax; its site showed a bot check). The 2024 National Taxpayer Perception Study (UNDP and Ceylon Chamber of Commerce) has no wealth tax result in its text.
+- IPS: its State of the Economy 2026 report (October 2026), as reported by [Daily FT](https://www.ft.lk/business/IPS-calls-for-targeted-wealth-taxation-says-VAT-cuts-premature/34-798935), says wealth taxation should not be a comprehensive net wealth tax. The row was removed in review.
+- Wikidata: ids added for IPS and Kadirgamar. None certain or found for Arutha, the collective and the other new people.
+
+## Review corrections (5 December 2026)
+- Removed the Institute of Policy Studies of Sri Lanka (A0005, E00008): its 2026 State of the Economy report rejects a comprehensive net wealth tax in favour of targeted measures ([Daily FT](https://www.ft.lk/business/IPS-calls-for-targeted-wealth-taxation-says-VAT-cuts-premature/34-798935)).
