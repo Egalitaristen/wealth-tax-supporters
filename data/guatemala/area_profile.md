@@ -34,3 +34,7 @@ Seed pass of 2026-11-13 (run R001). Thin result: three supporters. Guatemala's f
 ## Run R002 (2026-11-28): grow pass
 
 Searched Spanish sources on unions, ICEFI, columnists and the 2015 CICIG debate. No new qualifying supporter. The UNE initiative 5003 of December 2015 cites the CICIG proposal of a tax on large estates but amends income tax, so it is excluded. No poll found. Unread: ICEFI 2012-2016 papers, 2015-2016 session journals, union sites.
+
+## Run R003 (2026-12-05): grow pass
+
+No new supporter. Searched columnists, unions and campesino organisations, ICEFI and the 2015 debate; two columns rejected (see exclusions). agg.org.gt refused a scripted request. No poll found. Unread: ICEFI 2012-2016 papers, 2015-2016 session journals, union sites.
