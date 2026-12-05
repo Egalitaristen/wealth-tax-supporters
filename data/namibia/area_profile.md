@@ -48,3 +48,7 @@ Seed pass of 2026-11-13 (run R001). Web-search summaries were only used to find 
 ## Run R002 (2026-11-28): grow pass
 
 Added Tangeni Iijambo, then president of SWANU and a member of the National Assembly, who called in February 2021 for a wealth tax to be introduced immediately (read on an Internet Archive copy). The BIG Coalition's 2024 submission stays an open lead: the Namibian Sun article is paywalled beyond its lede. Searched in English and once in Afrikaans and German. Not read: party manifestos other than NEFC, Hansard on the 2015-16 solidarity tax.
+
+## Run R003 (2026-12-05): grow pass
+
+Site searches of Namibian papers found named calls the earlier web searches missed. Added Herbert Jauch and Rinaani Musutua (2021), Mitchell Van Wyk (2020), Ndumba Kamwanyah (2020) and Claudius Riruako (2026, grade C), and a grade A statement for Shaun Whittaker and Harry Boesak (one-off levy, 2021). So the register is no longer only two grade C rows, and the earlier description of it as nearly empty is out of date. Alive checks: one web search found no death report; no individual obituary search. Left: bylines of the Marxist Group columns (D0007), the BIG Coalition submission, Hansard, manifestos.
