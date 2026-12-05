@@ -1597,3 +1597,30 @@ P01599,A0403,linkedin,https://www.linkedin.com/in/alexritchie,linked from https:
 P01600,A0069,official_page,https://members.parliament.uk/member/4755/contact,"web search: page not readable by our reader (ERR 403); identity from the title the agent saw: Mick Whitley – UK Parliament; Found via web search (mickwhitleyforbirkenhead.com returned 404); official UK Parliament profile (HTTP 403 to automated fetch, identity clear from search results).",2026-11-17
 P01601,A0084,official_page,https://members.parliament.uk/member/4443/career,"web search: page not readable by our reader (ERR 403); identity from the title the agent saw: UK Parliament - Carol Monaghan Profile; Found via web search (carol.monaghan.scot DNS failed, snp.org profile 404); official UK Parliament profile (HTTP 403 to automated fetch, identity clear from search results).",2026-11-17
 P01602,A0099,official_page,https://members.parliament.uk/member/4633/career,"web search: page not readable by our reader (ERR 403); identity from the title the agent saw: UK Parliament – Paul Girvan Profile; Found via web search (no personal site found in two searches); official UK Parliament profile (HTTP 403 to automated fetch, identity clear from search results).",2026-11-17
+P01603,A0295,wikipedia,https://en.wikipedia.org/wiki/L%C3%A9once_Ndikumana,Wikidata Q21694721,2026-12-05
+P01604,A0625,wikipedia,https://en.wikipedia.org/wiki/Colin_Crouch,Wikidata Q45424,2026-12-05
+P01605,A0626,bluesky,https://bsky.app/profile/danielagabor.bsky.social,Wikidata Q133251699,2026-12-05
+P01606,A0627,website,https://www.markgraham.space/,Wikidata Q55673782,2026-12-05
+P01607,A0627,x,https://x.com/geoplace,Wikidata Q55673782,2026-12-05
+P01608,A0627,mastodon,https://mastodon.social/@geo,Wikidata Q55673782,2026-12-05
+P01609,A0628,wikipedia,https://en.wikipedia.org/wiki/Tim_Ingold,Wikidata Q2073266,2026-12-05
+P01610,A0629,website,https://timjackson.org.uk,Wikidata Q509730,2026-12-05
+P01611,A0629,wikipedia,https://en.wikipedia.org/wiki/Tim_Jackson_%28economist%29,Wikidata Q509730,2026-12-05
+P01612,A0630,x,https://x.com/maxkasy,Wikidata Q28933338,2026-12-05
+P01613,A0631,website,https://marianamazzucato.com/,Wikidata Q15127513,2026-12-05
+P01614,A0631,x,https://x.com/MazzucatoM,Wikidata Q15127513,2026-12-05
+P01615,A0631,bluesky,https://bsky.app/profile/mazzucatom.bsky.social,Wikidata Q15127513,2026-12-05
+P01616,A0631,wikipedia,https://en.wikipedia.org/wiki/Mariana_Mazzucato,Wikidata Q15127513,2026-12-05
+P01617,A0632,x,https://x.com/LinseyMcgoey,Wikidata Q59765513,2026-12-05
+P01618,A0632,wikipedia,https://en.wikipedia.org/wiki/Linsey_McGoey,Wikidata Q59765513,2026-12-05
+P01619,A0633,website,https://www.kateraworth.com,Wikidata Q37424557,2026-12-05
+P01620,A0633,x,https://x.com/KateRaworth,Wikidata Q37424557,2026-12-05
+P01621,A0633,bluesky,https://bsky.app/profile/kateraworth.bsky.social,Wikidata Q37424557,2026-12-05
+P01622,A0633,wikipedia,https://en.wikipedia.org/wiki/Kate_Raworth,Wikidata Q37424557,2026-12-05
+P01623,A0634,x,https://x.com/ceciliarikap,Wikidata Q133251650,2026-12-05
+P01624,A0634,wikipedia,https://en.wikipedia.org/wiki/Cecilia_Rikap,Wikidata Q133251650,2026-12-05
+P01625,A0635,website,https://leaypi.com,Wikidata Q109453577,2026-12-05
+P01626,A0635,x,https://x.com/lea_ypi,Wikidata Q109453577,2026-12-05
+P01627,A0635,instagram,https://www.instagram.com/lea.ypi/,Wikidata Q109453577,2026-12-05
+P01628,A0635,facebook,https://www.facebook.com/Lea.L.Ypi,Wikidata Q109453577,2026-12-05
+P01629,A0635,wikipedia,https://en.wikipedia.org/wiki/Lea_Ypi,Wikidata Q109453577,2026-12-05

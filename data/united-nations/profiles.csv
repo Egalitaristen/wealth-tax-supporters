@@ -3,3 +3,9 @@ P00002,A0004,website,https://www.presidencia.gov.co,"web search: Guessed obvious
 P00003,A0005,website,https://www.argentina.gob.ar,"web search: Guessed obvious domain, opened it; official portal of the Argentine State (Presidencia de la Nación).",2026-11-16
 P00004,A0007,website,https://www.regjeringen.no/no/,"web search: Seen in search results (regjeringen.no, Norwegian government site with Støre government pages); direct fetch gave 403.",2026-11-16
 P00005,A0008,website,https://www.gob.cl,"web search: Search says gob.cl is the Chilean government portal (guessed domain); direct fetch gave 403, so not opened.",2026-11-16
+P00006,A0010,website,https://www.srfood.org/,Wikidata Q2204748,2026-12-05
+P00007,A0010,x,https://x.com/DeSchutterO,Wikidata Q2204748,2026-12-05
+P00008,A0010,facebook,https://www.facebook.com/DeSchutterOlivier,Wikidata Q2204748,2026-12-05
+P00009,A0010,youtube,https://www.youtube.com/channel/UCFp5Q2KgZjpFIf7Hn4EbkzQ,Wikidata Q2204748,2026-12-05
+P00010,A0010,wikipedia,https://en.wikipedia.org/wiki/Olivier_De_Schutter,Wikidata Q2204748,2026-12-05
+P00011,A0012,wikipedia,https://en.wikipedia.org/wiki/Mar%C3%ADa_Magdalena_Sep%C3%BAlveda_Carmona,Wikidata Q126889274,2026-12-05
