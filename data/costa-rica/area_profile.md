@@ -74,3 +74,6 @@ Seed pass of 2026-11-03 (run R001). Lines marked `[verify]` come from a search s
 - Searched, nothing found: a bishops' or archbishop's call for a wealth tax; a poll on a wealth tax; any 2022 to 2026 bill on net wealth; positions of APSE and Rerum Novarum (ANDE only objected to the IMF package); G20 billionaire-tax statements by a Costa Rican official.
 - Left out on purpose: Eduardo Cruickshank (died 2025); the UCR open letter to 100 business owners (asks for a voluntary solidarity fund); Paola Vega's own bill (income surcharge).
 - How the quotes were checked: all 15 rows pass `wtdb.py checkquotes`; 6 of the 15 rows have a Wayback copy, the other sources had none.
+
+## Poll search (5 December 2026)
+No poll on a wealth tax was found, so none was added. One web search in Spanish found only surveys on taxes in general (University of Costa Rica 2024, TEC 2022, as reported in search results). The LAPOP AmericasBarometer 2025-26 core questionnaire has no wealth-tax question. No Costa Rica country questionnaire for 2023 was found.

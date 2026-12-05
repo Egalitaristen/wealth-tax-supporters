@@ -71,3 +71,6 @@ Seed pass of 2026-11-03 (run R001). Every line has a source; lines marked `[veri
 ## 12. Searched, nothing found
 - Wealth-tax statements by: Asamblea deputies (Prado, Cedeño, Richards, Vega, Pérez Barboni), President Mulino, the Universidad de Panamá, the Catholic Church, Alianza Pueblo Unido por la Vida, CONATO, CONUSI, Frenadeso, SUNTRACS. No Panamanian signatory of an international letter (G20 billionaire tax) was found.
 - The one evidence row was checked by script (quote found in the report PDF). It has no archive copy: the Wayback upload was not run.
+
+## Poll search (5 December 2026)
+No poll on a wealth tax was found, so none was added. One web search in Spanish, and a text search of the CIEPS III survey report (2023): no wealth-tax item. The LAPOP AmericasBarometer 2025-26 core questionnaire has no wealth-tax question. The Panama 2023 questionnaire asks about raising income tax, including on the richest, which is not a wealth tax.

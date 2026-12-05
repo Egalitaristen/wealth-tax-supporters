@@ -123,3 +123,6 @@
 ## R010 pre-PR review (14 Nov 2026)
 - Removed A0014/E00017 and A0015/E00018 under the geographic inclusion rule: the commentators live and work in the Netherlands. Their Suriname-focused statements are kept as cross-area leads D0015-D0016. The R006 and R007 accounts above are historical run notes, not the current register.
 - Updated the draft country story to describe the competing official rate figures and the 2025 Asabina abolition position, and to avoid the unverified D0011 article.
+
+## Poll search (5 December 2026)
+No poll on a wealth tax was found, so none was added. One web search in Dutch; text searches of the government "Suriname 3.0" perception survey report (July 2026) and of the Suriname 2023 AmericasBarometer questionnaire (in Sranan; searched for Dutch and Sranan words for wealth and the rich): no wealth-tax item found. The LAPOP AmericasBarometer 2025-26 core questionnaire has no wealth-tax question.
