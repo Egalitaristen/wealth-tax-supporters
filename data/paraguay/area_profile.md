@@ -69,3 +69,6 @@
 ## Review corrections (10 Nov 2026)
 - E00014 (OTEP-SN) and E00015 (Decidamos) downgraded to grade B.
 - data/resources.json restored to the one-entry-per-line format used on main, with only the two new Paraguayan bills added (the PR had rewritten the whole file pretty-printed, 5,900 changed lines).
+
+## Poll search (5 December 2026)
+No poll on a wealth tax was found, so none was added. One web search in Spanish, plus one on Latin American surveys. The LAPOP AmericasBarometer 2025-26 core questionnaire has no wealth-tax question. The Paraguay 2023 questionnaire asks about raising income tax, including on the richest, which is not a wealth tax. The August 2021 CELAG item on taxing "the richest" stays excluded (see issue #581).

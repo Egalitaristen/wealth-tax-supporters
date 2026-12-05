@@ -19,7 +19,7 @@ Updated 2026-11-10 (Expansion pass 2, R003). First pass 2026-11-10 (Seed pass, R
 - **Asma Jahangir Memorial Lecture (2023):** Former Planning Commission Chief Economist Dr. Pervez Tahir (`A0014`) called for re-imposing wealth tax, inheritance tax, and estate duties while halting regressive indirect taxes ([Dawn](https://www.dawn.com/news/1737397)).
 - **Jamaat-e-Islami Revenue Replacement Proposal (2026):** JI presented a comprehensive economic charter to replace the regressive petroleum levy (generating Rs 1.5 trillion), proposing a 1% annual wealth tax on documented net movable and immovable assets exceeding Rs 100 million, alongside a capital value tax on foreign assets and agricultural income taxation, formally circulated by the Ministry of Planning to Finance, FBR, and SBP ([Business Recorder](https://www.brecorder.com/news/40439134/around-rs15trn-revenue-gap-govt-mulls-pl-replacement-with-new-tax-steps)). Party Emir Hafiz Naeem ur Rehman (`A0020`) spearheaded the initiative.
 - **Section 7E Deemed Income Tax (Finance Act 2022):** Introduced a deemed income tax of 1% on fair market value of vacant or unutilized immovable property over Rs 25 million. This was challenged in high courts and struck down as ultra vires by the Supreme Court in 2026. (Excluded from the core register as property taxation).
-- **FBR 2024–2025 Budget Proposal:** The Federal Board of Revenue proposed a wealth tax / capital value tax on movable assets and gold in 2024 budget planning. The IMF rejected the proposal during loan negotiations, instructing Pakistan to focus on personal income tax and GST ([Tribune](https://tribune.com.pk/story/2471676/imf-rejects-wealth-tax-proposal)).
+- **FBR 2025-26 budget proposal:** Officials wanted to bring back a wealth tax as a capital value tax on movable assets, excluding shares of listed companies; the IMF did not endorse it, holding that income and not wealth should be taxed ([The Express Tribune, 4 June 2025](https://tribune.com.pk/story/2549398/1), citing FBR sources).
 - **Public Opinion (2024–2025):** Nationwide survey of 7,500 Pakistani adults conducted by ICTD (Max Gallien, Vanessa van den Boogaard) and LUMS (Dr. Umair Javed) published in ICTD Policy Brief 17 (June 2025) found 42% support for a general wealth tax, with support exceeding 70% when progressive thresholds protect ordinary families and revenues are earmarked for poverty relief ([Dawn](https://www.dawn.com/news/1919276), [ICTD](https://ictd.ac/publication/public-support-for-wealth-and-progressive-taxes-in-pakistan/)).
 
 ## 3. Legislatures and where their records are
@@ -82,6 +82,6 @@ Updated 2026-11-10 (Expansion pass 2, R003). First pass 2026-11-10 (Seed pass, R
 
 ## 10. Plan for the next runs
 - Follow open leads:
-  1. `D0001`: Inspect FBR 2024–2025 budget working papers regarding wealth tax on movable assets and gold.
+  1. `D0001`: Inspect FBR 2025-26 budget working papers on a wealth tax on movable assets.
   - Closed leads: `D0002` (Jamaat-e-Islami economic proposal) harvested in R003 (`A0019`, `A0020`); `D0003` (Senate Standing Committee on Finance minutes) harvested in R003 (`A0021`).
 - Provincial assemblies: Review Punjab and Sindh Assembly debates on agricultural income tax and urban property taxation for any cross-over motions calling on the federal government to revive the Wealth Tax Act.
