@@ -41,5 +41,8 @@ See `runs.csv` R001 `notes_next`: Sinhala and Tamil searches; IMF and World Bank
 - Added: Ahilan Kadirgamar, Devaka Gunawardena, Sinthuja Sritharan, Priyanga Dunusinghe, the Feminist Collective for Economic Justice, Charith Gunawardena and Sugath Amarasekera.
 - Sinhala and Tamil web searches found explainers and reports on the IMF measure, and one Sinhala interview with support (Dunusinghe). No NPP, JVP, SJB, Tamil party or trade-union statement for a wealth tax was found. This is a web search only, not a search of Hansard.
 - Polls: none found that asks about a wealth tax. The Institute for Health Policy has polled on income tax rates (not a wealth tax; its site showed a bot check). The 2024 National Taxpayer Perception Study (UNDP and Ceylon Chamber of Commerce) has no wealth tax result in its text.
-- IPS: its State of the Economy 2026 report (October 2026), as reported by [Daily FT](https://www.ft.lk/business/IPS-calls-for-targeted-wealth-taxation-says-VAT-cuts-premature/34-798935), says wealth taxation should not be a comprehensive net wealth tax. The existing support row is left for the maintainer to decide.
+- IPS: its State of the Economy 2026 report (October 2026), as reported by [Daily FT](https://www.ft.lk/business/IPS-calls-for-targeted-wealth-taxation-says-VAT-cuts-premature/34-798935), says wealth taxation should not be a comprehensive net wealth tax. The row was removed in review.
 - Wikidata: ids added for IPS and Kadirgamar. None certain or found for Arutha, the collective and the other new people.
+
+## Review corrections (5 December 2026)
+- Removed the Institute of Policy Studies of Sri Lanka (A0005, E00008): its 2026 State of the Economy report rejects a comprehensive net wealth tax in favour of targeted measures ([Daily FT](https://www.ft.lk/business/IPS-calls-for-targeted-wealth-taxation-says-VAT-cuts-premature/34-798935)).
