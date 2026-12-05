@@ -1,4 +1,58 @@
 {
+  "2026-12-05": {
+    "summary": "128 first signatories of the Paris Manifesto joined the register, with new bills, records work and a correction on Tunisia.",
+    "items": [
+      {"kind": "added", "text": "128 new supporters from the first signatories of the Paris Manifesto of 21 November, which calls for a minimum tax on the ultra-rich, and a new statement for 40 people already listed. The manifesto is on the Resources page as an open petition."},
+      {"kind": "added", "text": "Supporters read from official parliamentary records, among them in Switzerland, Belgium, Sweden, Tunisia, Canada, Spain, Germany, Brazil and the Philippines."},
+      {"kind": "added", "text": "More supporters in Lebanon, Sri Lanka, Namibia, Serbia, Zambia, El Salvador and Zimbabwe."},
+      {"kind": "improved", "text": "Colombia's story and bill pages cover the committee vote to repeal the wealth tax from 2027; France's and Sweden's stories are updated."},
+      {"kind": "corrected", "text": "Tunisia: the 30 to 69 vote of 1 December 2025 was on deputies' amendment with rates of 1% and 3%, not on the government's article, which a committee had already dropped."},
+      {"kind": "corrected", "text": "Fixes to dates, rates and sources in Guyana, Pakistan, Mexico, Argentina, Uruguay, Venezuela and Bolivia."}
+    ]
+  },
+  "2026-11-29": {
+    "summary": "Italy gained a story about its wealth tax of 1940 to 1948 and 54 supporters from parliamentary records.",
+    "items": [
+      {"kind": "added", "text": "A draft story on Italy, which taxed net wealth every year from 1940 to 1948."},
+      {"kind": "added", "text": "54 supporters in Italy from official parliamentary records, with two bills and 13 new resource pages."},
+      {"kind": "improved", "text": "Maps for United States, French and British territories, and Norfolk Island on the Australian map."},
+      {"kind": "corrected", "text": "The world map now shows Italy as a country that used to have a wealth tax."}
+    ]
+  },
+  "2026-11-28": {
+    "summary": "Country addresses now use full names, and several small registers grew.",
+    "items": [
+      {"kind": "improved", "text": "Country pages moved from two-letter codes to full names, such as /united-kingdom. Old addresses redirect."},
+      {"kind": "added", "text": "More supporters in Lebanon, Dominican Republic, El Salvador, Zambia, Honduras and other countries."},
+      {"kind": "added", "text": "Wealth-tax polls for Russia and the Philippines."},
+      {"kind": "corrected", "text": "Quotes in Finland, Sweden, Denmark, Norway, Uruguay and Austria were checked and replaced where they did not show enough."}
+    ]
+  },
+  "2026-11-22": {
+    "summary": "697 supporters and more than 1,700 statements joined the register in one large harvest.",
+    "items": [
+      {"kind": "added", "text": "A large combined harvest across 31 countries, with open letters, campaign lists and parliamentary records, led by Spain and Ecuador."},
+      {"kind": "added", "text": "Signers of a 2020 open letter in Costa Rica and the organisations behind Brazil's Taxar os Super-ricos campaign."},
+      {"kind": "added", "text": "The paper Wealth Taxes Against Oligarchy and its two authors."}
+    ]
+  },
+  "2026-11-20": {
+    "summary": "251 Members of the European Parliament joined from three roll-call votes, each with a page listing who voted for.",
+    "items": [
+      {"kind": "added", "text": "251 MEPs from three European Parliament votes on wealth taxes and levies, with an updated seat chart."},
+      {"kind": "added", "text": "One page for each of the three votes, listing every member who voted for."},
+      {"kind": "improved", "text": "Many of the new MEPs gained links, places and statements of their own."},
+      {"kind": "corrected", "text": "Two entries that treated a vote against one amendment as a retraction were removed."}
+    ]
+  },
+  "2026-11-19": {
+    "summary": "The home page now shows a new set of quotes each day, and new polls and statements were added.",
+    "items": [
+      {"kind": "improved", "text": "Home page quotes change daily, with an English line under quotes in other languages."},
+      {"kind": "added", "text": "Wealth-tax polls for countries in Europe and Latin America."},
+      {"kind": "added", "text": "New supporters and statements from the news watch and from open leads, including Montana Representative-elect Sam Forstag."}
+    ]
+  },
   "2026-11-18": {
     "summary": "Petitions you can sign arrived on the Resources page and on country overviews, and the register gained an Other type.",
     "items": [

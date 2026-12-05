@@ -398,6 +398,23 @@ def page_card(out, kicker, title, line, points=()):
     return cached(out, ["page", kicker, title, line, [list(q) for q in points]], draw)
 
 
+def changelog_card(out, entries):
+    """The changelog: the latest days that have notes, each as its date and the start of its summary. entries: (date, text), newest first."""
+    def draw(path):
+        img, dr = _canvas()
+        dr.text((60 * S, 54 * S), "CHANGELOG", font=SANS(20, 500), fill=INK3)
+        dr.text((56 * S, 90 * S), "What changed lately", font=SERIF(68), fill=INK)
+        for i, (day, text) in enumerate(entries[:3]):
+            y = 206 + i * 116
+            dr.line((60 * S, (y - 16) * S, (W - 60) * S, (y - 16) * S), fill=RULE, width=2)
+            dr.text((60 * S, y * S), day, font=SERIF(34), fill=SIGNAL)
+            for j, ln in enumerate(_wrap(dr, text, SANS(27), 800, 2)):
+                dr.text((340 * S, (y + 4 + j * 37) * S), ln, font=SANS(27), fill=INK)
+        _footer(dr)
+        _save(img, path)
+    return cached(out, ["changelog", [list(e) for e in entries[:3]]], draw)
+
+
 def argument_card(out, objection, answer, number=0, figure=None):
     """An argument page: the objection in quotes as the headline, the one-line answer under it, and a small 'answered with sources' foot.
     With figure=(number, label) the text moves left and the number stands big in a panel at the right (the pillar page uses it)."""

@@ -1621,11 +1621,15 @@ def share_pages(out, base, countries, full, unique=None, bodies=(), resources=()
           "about", "About Wealth Tax Supporters", lambda o: cards.page_card(o, "About", "A register of who says so", "Open, sourced and made in public.",
                                     [(f"{tot['supporters']:,}", "supporters on the record"), (f"{tot['countries']}", "countries so far"), (f"{tot['evidence']:,}", "sourced statements")]),
           body=sp.about_body(tot, sum(x[1] for c in list(countries) + list(bodies) for x in (c.get("chambers") or []))))
+    log_days = json.loads((DATA / "changelog.json").read_text(encoding="utf-8")) if (DATA / "changelog.json").exists() else []
+    def day_label(iso):
+        d = datetime.date.fromisoformat(iso)
+        return f"{d.day} {d:%B}"
+    latest = [(day_label(e["date"]), e["summary"]) for e in log_days if e.get("summary")][:3]
     write("/changelog", "Changelog · Wealth Tax Supporters",
           "What changed in the register each day: supporters and statements added by country, new countries, stories and corrections.",
-          "changelog", "Changelog", lambda o: cards.page_card(o, "Changelog", "What changed, day by day", "Supporters, statements and stories added, by country.",
-                                    [(f"{tot['supporters']:,}", "supporters on the record"), (f"{tot['countries']}", "countries so far"), (f"{tot['evidence']:,}", "sourced statements")]),
-          body=sp.changelog_body(json.loads((DATA / "changelog.json").read_text(encoding="utf-8")) if (DATA / "changelog.json").exists() else []))
+          "changelog", "Changelog: " + " ".join(f"{d}: {t}" for d, t in latest), lambda o: cards.changelog_card(o, latest),
+          body=sp.changelog_body(log_days))
     write("/contribute", "Contribute and suggest a supporter · Wealth Tax Supporters",
           "Suggest a public figure or organisation who has backed a wealth tax, help check the entries already here, or start a register for your country.",
           "contribute", "Help build the register", lambda o: cards.page_card(o, "Contribute", "Help build the register", "Suggest a supporter, help check entries, or start a country.",
