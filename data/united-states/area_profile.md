@@ -121,3 +121,7 @@ Guide: `skill/references/records/us.md`. Documents and their read status: `data/
 **Decision needed (not changed in this run):** earlier runs recorded the Billionaires Income Tax and Billionaire Minimum Income Tax bills (H.R. 8558, 6498, 5427, S. 3367, 2845) and the New York, Illinois and Vermont mark-to-market bills as `unrealised_gains`. The pilot brief says mark-to-market and minimum income taxes do not count. They remain in the files; the PR lists the sources.
 
 **Not read:** Congress.gov full-text Congressional Record search (blocked to scripts) so floor speeches of 2019-2021 are missing; vote-a-rama amendment texts; House committee hearings; state committee hearings and floor debate (video); Massachusetts, Connecticut, Illinois and Colorado bill lists; JCT and CBO (403). Open leads D0001 to D0007.
+
+## California ballot result (checked 2026-12-05)
+- Prop 40 rejected: 48.0% yes, 52.0% no (Secretary of State count reported 3 December; [returns](https://api.sos.ca.gov/returns/ballot-measures)). Certification is due 11 December and was not out when checked ([election page](https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026)).
+- Prop 42 passed 51.1% to 48.9%: no new state taxes on financial assets or other personal property enacted or taking effect from 1 January 2026 ([voter guide](https://vig.cdn.sos.ca.gov/2026/general/pdf/prop42-title-summ-analysis.pdf)). A new California state wealth tax now needs a constitutional change by ballot measure. Prop 41 failed (55.3% no).
