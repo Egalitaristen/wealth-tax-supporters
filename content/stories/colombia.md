@@ -1,5 +1,5 @@
 ---
-title: Colombia's wealth tax raised COP 1.22 trillion in 2025, and the richest paid 72% of it
+title: Colombia's wealth tax raised COP 1.24 trillion in 2025, and a repeal has passed first debate
 standfirst: For 2025, Colombians filed 34,229 wealth-tax returns, and fortunes above 239,000 tax units, about COP 11.9 billion or US$3.2 million in 2025, owed 72% of the tax. On 3 and 4 December 2026 the economic committees of Congress approved on first debate a bill that repeals the tax from 2027. Both chambers still have to vote.
 updated: 2026-12-05
 layout: article
