@@ -22,5 +22,6 @@
 |---|---|---|---|
 | 2026-11-14 | R046–R047 | Brandenburg 7/3405 and 8/3319; Hande speech extract | Group motions and statements recorded; 2026 outcome was not then known. |
 | 2026-11-14 | R048 | Bundestag 19/94 and 20/4307; Brandenburg BePr 7/44 and BePr 8/37; 2013 roll-call result | Both Brandenburg motions rejected; 2022 Bundestag motion rejected. Decision items read, not complete debate transcripts; 2013 named vote requires layout-aware review. |
+| 2026-12-05 | R059 | Signature blocks of the 12 bills on the Resources page | Bundestag motions carry two sets of names: the members listed under 'der Abgeordneten' and, at the foot of the demands, whoever signs 'und Fraktion'. Record both. Added the missing foot signatures and the signers of Berlin 19/1952, Saxony-Anhalt 7/845 and Hesse 19/4497. Plenary minutes marked partial were not reread. |
 
 `data/germany/documents.csv` contains additional earlier readings; do not interpret absent documents as a negative search result. Continue the unread or partial core records, remaining Bundestag terms, state legislatures and Bundesrat; check 21/4029 and 21/8267 final outcomes at DIP. No municipality-wide sweep was conducted.
