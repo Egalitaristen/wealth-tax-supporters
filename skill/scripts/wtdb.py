@@ -17,19 +17,84 @@ Commands
   status   DIR                      counts, coverage grid, sweep progress, next targets
   export   DIR [--out FILE]         write the xlsx report
 """
-import argparse, csv, datetime as dt, difflib, json, os, re, socket, sys, unicodedata
+import argparse, csv, datetime as dt, difflib, http.client, json, os, re, socket, sys, unicodedata
+import urllib.parse, urllib.request
 from pathlib import Path
 from collections import Counter, defaultdict
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import countries  # noqa: E402
 
-# Prefer IPv4 to avoid broken IPv6 routes to government hosts (e.g. data.riksdagen.se)
-_orig_getaddrinfo = socket.getaddrinfo
-def _ipv4_first_getaddrinfo(*args, **kwargs):
-    res = _orig_getaddrinfo(*args, **kwargs)
-    v4 = [r for r in res if r[0] == socket.AF_INET]
-    return v4 if v4 else res
-socket.getaddrinfo = _ipv4_first_getaddrinfo
+# Per-host fetch settings. Add a host only when it is known to need it, and say why.
+# Hosts whose IPv6 route is broken from some networks: try their IPv4 addresses first (IPv6 stays as the fallback).
+IPV4_FIRST_HOSTS = {"data.riksdagen.se"}
+# Hosts that answer 403 to the script's own User-Agent (records/uruguay.md, access notes). Subdomains included.
+BROWSER_UA_HOSTS = ("parlamento.gub.uy",)
+USER_AGENT = "Mozilla/5.0 (wtdb quote check)"
+BROWSER_USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+
+def _connect_ipv4_first(address, timeout=socket._GLOBAL_DEFAULT_TIMEOUT, source_address=None, **kwargs):
+    """socket.create_connection, but trying the host's IPv4 addresses before its IPv6 ones."""
+    host, port = address
+    err = OSError(f"no address for {host}")
+    for family, kind, proto, _, sockaddr in sorted(socket.getaddrinfo(host, port, 0, socket.SOCK_STREAM), key=lambda r: r[0] != socket.AF_INET):
+        sock = None
+        try:
+            sock = socket.socket(family, kind, proto)
+            if timeout is not socket._GLOBAL_DEFAULT_TIMEOUT:
+                sock.settimeout(timeout)
+            if source_address:
+                sock.bind(source_address)
+            sock.connect(sockaddr)
+            return sock
+        except OSError as e:
+            err = e
+            if sock:
+                sock.close()
+    raise err
+
+
+def _prefer_ipv4(conn):
+    if conn.host in IPV4_FIRST_HOSTS:
+        conn._create_connection = _connect_ipv4_first  # http.client's per-connection hook
+    return conn
+
+
+class _HTTPConnection(http.client.HTTPConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        _prefer_ipv4(self)
+
+
+class _HTTPSConnection(http.client.HTTPSConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        _prefer_ipv4(self)
+
+
+class _HTTPHandler(urllib.request.HTTPHandler):
+    def http_open(self, req):
+        return self.do_open(_HTTPConnection, req)
+
+
+class _HTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(_HTTPSConnection, req)
+
+
+_OPENER = urllib.request.build_opener(_HTTPHandler, _HTTPSHandler)
+
+
+def urlopen(req, timeout=25):
+    """urllib.request.urlopen with the IPv4 preference for the hosts in IPV4_FIRST_HOSTS (redirects included)."""
+    return _OPENER.open(req, timeout=timeout)
+
+
+def _headers_for(url):
+    host = urllib.parse.urlsplit(url).hostname or ""
+    browser = any(host == h or host.endswith("." + h) for h in BROWSER_UA_HOSTS)
+    return {"User-Agent": BROWSER_USER_AGENT if browser else USER_AGENT,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"}
 
 SCHEMA = {
     "actors": ["actor_id", "name", "kind", "actor_type", "other_types", "role", "affiliation", "party", "affiliation_actor_id", "country",
@@ -1141,8 +1206,8 @@ def _kokkai_text(u, timeout):
     if not m:
         return None
     api = f"https://kokkai.ndl.go.jp/api/speech?recordPacking=json&issueID={m.group(1)}" + (f"&speechNumber={m.group(2)}" if m.group(2) else "")
-    req = urllib.request.Request(api, headers={"User-Agent": "Mozilla/5.0 (wtdb quote check)"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    req = urllib.request.Request(api, headers={"User-Agent": USER_AGENT})
+    with urlopen(req, timeout=timeout) as resp:
         data = json.loads(resp.read().decode("utf-8"))
     return " ".join(r.get("speech", "") for r in data.get("speechRecord", []))
 
@@ -1168,15 +1233,8 @@ def _fetch_for_check(u, timeout):
         text = _kokkai_text(u, timeout) if "kokkai.ndl.go.jp/txt/" in u else None
         if text:
             return _plain(text, tags=False)
-        req = urllib.request.Request(
-            u,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-                "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
-            },
-        )
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        req = urllib.request.Request(u, headers=_headers_for(u))
+        with urlopen(req, timeout=timeout) as resp:
             raw = resp.read()
             ctype = resp.headers.get("Content-Type", "").lower()
             charset = resp.headers.get_content_charset()
@@ -1190,8 +1248,9 @@ def _fetch_for_check(u, timeout):
             m_pdf = re.search(r'iframe\s+[^>]*src=[\'"]([^\'"]+\.pdf[^\'"]*)[\'"]', raw.decode("utf-8", errors="ignore"), re.I)
             if m_pdf:
                 try:
-                    req_pdf = urllib.request.Request(m_pdf.group(1), headers=req.headers)
-                    with urllib.request.urlopen(req_pdf, timeout=timeout) as resp_pdf:
+                    pdf_url = m_pdf.group(1)
+                    req_pdf = urllib.request.Request(pdf_url, headers=_headers_for(pdf_url))
+                    with urlopen(req_pdf, timeout=timeout) as resp_pdf:
                         pdf_text = _pdf_to_text(resp_pdf.read())
                         if pdf_text:
                             return _plain(pdf_text, tags=False)

@@ -21,7 +21,7 @@ import argparse, collections, datetime as dt, html.parser, os, random, re, socke
 from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import wtdb  # noqa: E402  (sets the IPv4-first resolver the other scripts use)
+import wtdb  # noqa: E402
 import countries  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent.parent

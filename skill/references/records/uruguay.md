@@ -66,7 +66,7 @@ Written in run R004 (2026-11-09) by reading the official records of the Parlamen
 
 ## 5. Access notes
 
-- **CloudFront anti-bot protection:** Plain Python `urllib` requests without browser headers receive HTTP 403 Forbidden. Requests MUST specify standard browser headers (`User-Agent`, `Accept`, `Accept-Language`).
+- **CloudFront anti-bot protection:** `parlamento.gub.uy` answers HTTP 403 to a script's own `User-Agent`; a browser `User-Agent` with an `Accept` header is read (no `Accept-Language` needed, checked 2026-12-05). `wtdb.py checkquotes` sends it to this host only (`BROWSER_UA_HOSTS`).
 - **Temporary PDF links (`/temporales/<uuid>.PDF`):** When viewing a document (Distribuido, Diario de Sesiones, or Versión Taquigráfica), the Drupal frontend generates a dynamic temporary PDF located on `https://infolegislativa.parlamento.gub.uy/temporales/<uuid>.PDF` and embeds it in an `iframe id="documento"`. Plain links to older `/temporales/` URLs return HTTP 404 after the server session expires. To fetch any PDF programmatically:
   1. Request the canonical permalink on `parlamento.gub.uy` (e.g. `/documentos-comision/senadores/50/79/0`).
   2. Parse the HTML to extract the `src` attribute of `iframe id="documento"`.

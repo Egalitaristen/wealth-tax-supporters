@@ -30,7 +30,7 @@ UA = {"User-Agent": "Mozilla/5.0"}  # some parliaments (ourcommons.ca) refuse an
 def fetch_raw(url, headers=None):
     """The page's bytes. Some sites (ourcommons.ca) refuse Python's connection but answer curl: fall back to it on a 403."""
     try:
-        return urllib.request.urlopen(urllib.request.Request(url, headers={**UA, **(headers or {})}), timeout=180).read()
+        return wtdb.urlopen(urllib.request.Request(url, headers={**UA, **(headers or {})}), timeout=180).read()
     except urllib.error.HTTPError as e:
         import shutil, subprocess
         curl = shutil.which("curl") or shutil.which("curl.exe")
