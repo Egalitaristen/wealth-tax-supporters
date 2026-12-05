@@ -129,7 +129,7 @@ Worked notes from the Morocco research passes (`R001` seed pass, `R002` wider di
   - **Illicit enrichment campaigns (out_of_definition):** Association Marocaine de Protection des Biens Publics (`X0012`) focuses on anti-corruption criminalization ('من أين لك هذا؟') rather than net wealth taxation.
   - **Unproductive asset taxes (out_of_definition):** Mohamed Benmoussa (`X0013`) advocates specifically for solidarity taxes on idle land/speculative assets rather than general net wealth.
 
-## Seats (15 November 2026)
+## Seats (5 December 2026)
 
 **Chambre des Représentants (395 seats, 2026-2031 term):** `chambredesrepresentants.ma` refuses scripts (403) and renders in a browser. The directory `https://www.chambredesrepresentants.ma/ar/دليل-أعضاء-مجلس-النواب/2026-2031` is a Drupal view, 12 cards per page (`.q-b1-2-s-item`: `.q-name a` name and member link `/m/<slug>`, then the party), `?page=0..31`. In a browser console on the site, fetch the 32 pages, save `[name, party, member link]` rows as JSON and run:
 
@@ -141,4 +141,8 @@ python skill/scripts/seats.py data/morocco --fix-status --local "https://www.cha
 
 **Chambre des Conseillers (120 seats):** not charted. `chambredesconseillers.ma` publishes only the group chairs (`/ar/الفرق-والمجموعات-البرلمانية-2021-2027`) and a PDF of seats by electoral college; no per-member list was found.
 
-Two register rows were left alone: `A0019` (Driss Sentissi, "Haraki group president") and `A0020` (Rachid Hamouni, PPS group president) are not in the directory; an `ادريس السنتيسي` from Salé sits for the Istiqlal, which may be the same person with a new party: not confirmed.
+Register supporters on 5 December 2026: Nabila Mounib (Casablanca-Anfa) and Driss Sentissi (Salé-Médina, now Istiqlal: he left the Mouvement Populaire in mid-2026) sit. Rachid Hamouni was re-elected for Boulmane and lost the seat on 4 November 2026 on joining the government (Constitutional Court decision 294/26). Fatima Tamni and Omar Balafrej are not listed. Mohamed Nabil Benabdallah said before the vote that he would not stand and is not listed.
+
+**Members who lost their seat:** `https://www.chambredesrepresentants.ma/ar/Decheance2026-2031` (name, constituency, group, court decision, date). Read it with the directory: the adapter does not, so an end date has to be set with `wtdb.py set ... positions`. The adapter also resets a position's `role` and `start` (to `2026`): put the seat and `2026-09-23` back after each run.
+
+**Alliance de la Gauche group (8, by the directory):** Omar Mahmoud Benjelloun, Nabila Jalal, Fatima Zahra Abdoun, Souad Friqech, Sanaa Fouzi, Rachid Mchich (FGD); Mounia Rachachi, Nabila Mounib (PSU). The group tabled net wealth and inheritance tax amendments to the 2027 finance bill (Al Quds Al Arabi, 12 November 2026). A web search on 5 December 2026 found no statement of their own for the seven besides Mounib (not a full per-person pass).
