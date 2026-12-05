@@ -21,7 +21,11 @@ Written in run R009 (2026-11-12). Country guide for maps and seats: `skill/refer
 
 ## 2. Debates and votes
 
-Not read. House Journal, Order of Business and committee hearing records for Ways and Means were not opened. The four bills below had no committee action beyond referral on the House search page on 2026-11-12.
+**House Journals (work from a script).** The list at `https://www.congress.gov.ph/legislative-documents/house-journals?congress=20&session=1` (browser) links PDFs on `docs.congress.hrep.online/legisdocs/journals_<congress>/`, which `curl` downloads. They have text; run `pdftotext` without `-layout` before searching. First-reading entries give bill number, title, authors and committee. Later co-authors are approved "in the list to be submitted by the Committee on Rules" and are not printed.
+
+**Senate bills and Journals.** In the browser, `GET /lis/documents_v2?document_type=journal&congress=20th%20Congress&page=1` (the type is `journal`; 50 a page) gives each `file_path`; the PDF is `https://senate.gov.ph/legacy/lis_bills/<file_path>`, which `curl` downloads. A bill's PDF address is what its "View PDF" button opens. Bill PDFs and some Journals are scans: extract the JPEG pages and run `tesseract`, then check quotes against the image.
+
+Order of Business and committee hearing records for Ways and Means have not been opened. The four bills below had no committee action beyond referral on the House search page on 2026-11-12.
 
 ## 3. Members, parties, seats
 
@@ -41,17 +45,20 @@ House: `/house-members` (official id, name, district or party-list). Party for d
 | HB 8860 PATAS Act (income tax relief, solidarity wealth tax, windfall tax) | 20th | 2026-04-14 | Mendoza | Ways and Means since 2026-05-04 |
 | HB 9274 Ultra-Wealth Tax | 20th | 2026-05-18 | De Lima | Ways and Means since 2026-05-20 |
 
-No House bill from the 8th to 17th Congresses and no 19th Congress bill matched; no Senate bill matched (searches in section 1; the Senate sweep was cut short by throttling).
+| SBN 2364 Alay para sa Bayan (one-off, per crisis) | 20th, Senate | 2026-07-30 | Legarda | Ways and Means and two others since 2026-08-17 (checked 2026-12-05) |
+| SBN 2020 Bayanihan 3 (study of a one-off levy only) | 20th, Senate | 2026-04-06 | Legarda | Finance and two others since 2026-05-04 |
+
+No House bill from the 8th to 17th Congresses and no 19th Congress bill matched. Title searches do not catch every bill: SBN 2364 has no "wealth" in its title and was found with "solidarity" and "bayanihan".
 
 ## 6. Coverage log
 
 | Date | Run | Documents read | Result | Not read / open |
 |---|---|---|---|---|
 | 2026-11-12 | R009 | HB 4304, 8123, 8860, 9274 (20th) and HB 10253 (18th), filed texts, full text; House history pages of the same five; House members list | Five bills identified; referral and status found; 25 HB 4304 co-authors printed on the history page | Resource pages for HB 4304, 8123, 9274, 10253 rewritten and HB 8860 added; 24 co-author supporters (A0051-A0074, E00053-E00076) added from the history page; `checkquotes` skipped them (the page needs a browser) so the quotes were taken from the page text in Chrome |
+| 2026-12-05 | R011 | Senate title sweep (bills and resolutions, 20th to 13th); SBN 2364 and 2020 (parts, OCR); House Journals 20th; Senate Journals 20th; HB 4304, 8123, 8860, 9274 history pages; Yap member pages | One Senate wealth-tax bill and one study clause; "Yap ( G.)" is John Geesnell Yap; no new House bill in a title search for wealth, solidarity, affluent | About 25 image-only Senate Journals; committee hearings; Congressional Records |
 
 ## 7. Known gaps and next steps
 
-- Finish the Senate sweep (terms with `tax`, Filipino terms, resolutions); the endpoint throttled after about 130 searches.
-- Read the House Journal and Ways and Means hearing records for the five bills.
-- HB 4304 co-author "Yap (G.)" is ambiguous between three members and is not in the register; `Gonzales (A.)` was read as Alexandria Gonzales and `Gonzales (A. M.)` as Alyssa Michaela Gonzales.
-- Party names of the co-authors come from Wikipedia's list of current members, not from the House site.
+- OCR the image-only Senate Journals; read Ways and Means hearing records for the House bills.
+- Search 19th and earlier Journals of both chambers.
+- Party names of House members come from Wikipedia, not from the House site.
