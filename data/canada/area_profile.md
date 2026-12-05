@@ -79,3 +79,9 @@ Leads not yet listed, because the pollster's own page or the document was not re
 - The PBO's September 2021 election costing of an annual net wealth tax (cited as the method source in the 2025 costing).
 - A 2019 Abacus poll for North99 (2% above $50 million), and a 2021 Yahoo/Maru poll, known only from press coverage.
 - Better Way Alberta's 2022 revenue report and the Newfoundland and Labrador *Big Reset* report (both already evidence rows) and the Quebec National Assembly motion of May 2025 (a study motion, nine yeas).
+
+## 13. R017 official record read (5 December 2026)
+
+Read for the three Commons motions (issue #377): the Vote 22 per-member list, the motion pages for M-43 (both sessions) and M-68, the Journals entries for the motion and the division, and the passages of the 5 November 2020 Debates on the motion that matched a keyword screen. Ten rows added: eight speeches for the motion and the two joint seconders of M-68. The record guide is `skill/references/records/canada.md`; documents are in `documents.csv`.
+
+Left out: Nathaniel Erskine-Smith's interventions of 5 November ask about the tax without endorsing it (the member voted nay, and sponsored M-68 later). Adam Vaughan said they did not disagree with the ideas in the motion and voted nay. Jagmeet Singh's passages read speak of the wealthy paying a fair share; Singh's Vote 22 row stands.
