@@ -54,3 +54,6 @@ Searched in Serbian (Latin and Cyrillic) and English: parties of the left and gr
 ## Run R003 (2026-12-05): grow pass
 
 Added the Party of Freedom and Justice and its vice-president Dušan Nikezić, both grade C: the Centre for Emancipatory Politics reported in December 2023 that he said the party stands for progressive taxation of wealth and inheritance. It is a third party's account and could mean property taxation; the party's own text was not found. No poll found. Danas, Peščanik and Nova refused scripted site search. Not read: Assembly stenograms, union congress texts. The seat is not lit: his position is in the 14th convocation (Wikipedia list).
+
+## Review corrections (5 December 2026)
+- Removed the Party of Freedom and Justice (A0006, E00006) and Dušan Nikezić (A0007, E00007): a think tank account of "progressive taxation of wealth and inheritance" is too thin to show a net wealth tax. The paragraph above that adds them no longer applies.

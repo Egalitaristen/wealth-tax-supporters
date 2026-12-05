@@ -52,3 +52,6 @@ Added Tangeni Iijambo, then president of SWANU and a member of the National Asse
 ## Run R003 (2026-12-05): grow pass
 
 Site searches of Namibian papers found named calls the earlier web searches missed. Added Herbert Jauch and Rinaani Musutua (2021), Mitchell Van Wyk (2020), Ndumba Kamwanyah (2020) and Claudius Riruako (2026, grade C), and a grade A statement for Shaun Whittaker and Harry Boesak (one-off levy, 2021). So the register is no longer only two grade C rows, and the earlier description of it as nearly empty is out of date. Alive checks: one web search found no death report; no individual obituary search. Left: bylines of the Marxist Group columns (D0007), the BIG Coalition submission, Hansard, manifestos.
+
+## Review corrections (5 December 2026)
+- Removed Claudius Riruako (A0008, E00010): "wealth taxes on luxury assets" is a tax on selected assets. The mention of Riruako above no longer applies.
