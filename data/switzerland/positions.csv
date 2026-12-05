@@ -1,7 +1,7 @@
 position_id,actor_id,body_id,role,party,geo_unit_id,start,end,current,member_ref,checked,source_url
-O00084,A0104,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,,,,,https://ge.ch/grandconseil/memorial/seances/020503/19/4
-O00085,A0105,B0003,Member of the Grand Conseil,Green Party,G0026,,,,,,https://ge.ch/grandconseil/memorial/seances/020503/19/4
-O00086,A0106,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,,,,https://ge.ch/grandconseil/memorial/seances/020503/19/4
+O00084,A0104,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00085,A0105,B0003,Member of the Grand Conseil,Green Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00086,A0106,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
 O00171,A0120,B0004,Member of the Grand Conseil,Ensemble à Gauche,G0023,,,,,,https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/22a8324a-4186-4262-894b-4d368222a4ac/meeting/1033714
 O00172,A0121,B0004,Member of the Grand Conseil,Social Democratic Party,G0023,,,,,,https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/997a4955-563d-442d-99a3-e37ba4bb05ca/meeting/1029640
 O00173,A0122,B0004,Member of the Grand Conseil,Green Party,G0023,,,,,,https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/997a4955-563d-442d-99a3-e37ba4bb05ca/meeting/1029640
@@ -139,3 +139,37 @@ O00304,A0032,B0002,Member of the Council of States,Social Democratic Party,G0025
 O00305,A0038,B0002,Member of the Council of States,Social Democratic Party,G0023,2023-12-04,,y,491,2026-10-31,https://www.parlament.ch/de/biografie?CouncillorId=491
 O00306,A0059,B0002,Member of the Council of States,Social Democratic Party,G0012,2023-12-04,,y,4283,2026-10-31,https://www.parlament.ch/de/biografie?CouncillorId=4283
 O00307,A0075,B0002,Member of the Council of States,Social Democratic Party,G0003,2023-12-04,,y,4224,2026-10-31,https://www.parlament.ch/de/biografie?CouncillorId=4224
+O00308,A0184,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00309,A0185,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00310,A0186,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00311,A0187,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00312,A0188,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00313,A0189,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00314,A0190,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00315,A0191,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00316,A0192,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00317,A0193,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00318,A0194,B0003,Member of the Grand Conseil,Green Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00319,A0195,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00320,A0196,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00321,A0197,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00322,A0198,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00323,A0199,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00324,A0200,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00325,A0201,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00326,A0202,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00327,A0203,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00328,A0204,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00329,A0205,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00330,A0206,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00331,A0207,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00332,A0208,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00333,A0209,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00334,A0210,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00335,A0211,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00336,A0212,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00337,A0213,B0003,Member of the Grand Conseil,Ensemble à Gauche,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00338,A0214,B0003,Substitute member of the Grand Conseil,Social Democratic Party,G0026,,,,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00339,A0215,B0003,Member of the Grand Conseil,Green Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
+O00340,A0216,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,,y,,2026-12-05,https://ge.ch/grandconseil/gc/deputes/
+O00341,A0217,B0003,Member of the Grand Conseil,Social Democratic Party,G0026,,2023,n,,2026-12-05,https://ge.ch/grandconseil/gc/histo-deputes/
