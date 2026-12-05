@@ -6,7 +6,7 @@
 
 ## 2. Wealth-tax proposals
 - A live proposal by José Luis Sánchez González would levy a progressive tax on individuals' net wealth above MXN100m: [PT parliamentary page](https://www.ptdiputados.org.mx/iniciativa.php?id=406).
-- Amalia García Medina's April 2026 proposal would create annual 2–6% taxation of net wealth above MXN100m, according to a contemporaneous [legal analysis](https://www.perezllorca.com/es-mx/actualidad/nota-juridica/propuesta-de-reforma-fiscal-impuesto-a-las-herencias-y-grandes-fortunas/). The primary Senate material was unavailable when checked.
+- Senator Amalia García Medina's [initiative of 22 April 2026](http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/04/asun_5077060_20260422_1776873626.pdf) would tax individuals' net wealth every year from MXN100m: its rate table starts at 1% and runs to 6% above MXN1,000m (press and law-firm notes say 2–6%, the range used in the initiative's revenue estimate).
 - Oxfam México, Fundar, Movimiento Ciudadano and the Alianza contra la Desigualdad have each published qualifying support. Fundar recommends an annual 3.5% tax on net wealth above MXN10,746m in its [2025 report](https://fundar.org.mx/wp-content/uploads/2026/04/Recomendaciones_justicia_fiscal-2004-2026.pdf).
 
 ## 3. Records and geography
@@ -86,3 +86,7 @@ Juventud Revolucionaria, the youth section of Grupo de Acción Revolucionaria, e
 ## R019: pre-PR attribution review (8 November 2026)
 
 The R016 and R017 entries above record the decisions made during those runs, not the final inclusion decisions. Subsequent review removed Noelia Méndez Santolaria as an Argentina-based individual and removed the two OECD chapter contributors because modelling a tax in a chapter does not establish their personal support. The Argentina-based co-publisher ACIJ remains because its joint report specifically advocates a wealth tax for Mexico. Automated quote checking could not access the sources in this environment; quotations opened during the research runs were reviewed manually, but a complete independent recheck remains outstanding.
+
+## R022: the Senate record (30 November 2026)
+
+The Interior Ministry's Sistema de Información Legislativa answers over plain `http` and lists each Senate session with its items and their documents. Senator García Medina's 22 April 2026 initiative was read there as a 35-page scan (OCR, with the rate table, the quoted article and the signature page checked on the page images); evidence E00016 now rests on it instead of a law-firm note. It is signed by her alone, so no new supporter follows from it. The titles and summaries of 11,817 items from Senate sessions of 11 February to 25 November 2026, and 1,509 items from sessions of 7 February to 30 April 2012, were searched by script: no other wealth-tax item. Attached PDFs were not searched, and a summary can leave the tax out (hers does not name it), so this is not proof that none exists. SIL's firewall then began answering with an error page and the scan was stopped. Not read: all other Senate sessions since 2010 and the Comisión Permanente. No earlier Senate initiative was found by web search, and no new poll was searched for.
