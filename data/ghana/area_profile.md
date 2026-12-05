@@ -53,3 +53,12 @@ Seed pass of 2026-11-03 (run R001). Every line has a source; web-search summarie
 
 ## Yield, honestly
 6 actors: one economist, three Ghana-based organisations, two campaigners (one an Oxfam International researcher who spoke at a Ghana forum). No legislator, party, union or church voice. GCAP Ghana and the Northern Recovery Project are on a signatory list only and stay grade B.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in English (wealth tax with poll, survey, Global InfoAnalytics, CDD): no poll. The CDD-Ghana website refused the script reader (403).
+- Searched the text of Afrobarometer's own Ghana questionnaires for Round 9 and Round 10 for wealth, the rich, fortune and net worth, and looked through the lines mentioning tax. No wealth-tax question.
+- Asuming and others, IGC working paper on a survey of about 3,000 Ghanaian households (October 2023): the text never uses the word wealth; it covers other taxes, including property tax.
+- Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.

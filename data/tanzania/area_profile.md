@@ -53,3 +53,13 @@ Searched (English and Swahili): Parliament bills, reports, polls (Afrobarometer,
 Leads not listed:
 - UNCTAD, Combating inequality and poverty in the United Republic of Tanzania (December 2024, published 2025): read; recommends introducing "a small wealth tax" in one bullet of a broad inequality report, so left out as a whole-report mention.
 - Policy Forum Tanzania brief on taxing the wealthiest, the UDSM Tanzanian Economic Review article (2024) and the 2022 SADC inequality report: not read in full or only partly about wealth tax.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in Swahili and English (kodi ya utajiri with utafiti and maoni; wealth tax with survey): no poll.
+- Searched the text of Afrobarometer's own Tanzania questionnaires for Round 9 and Round 10 for wealth, the rich, fortune and net worth, and looked through the lines mentioning tax. No wealth-tax question.
+- Site searches: twaweza.org returned one anniversary article for "wealth tax" and nothing for "kodi ya utajiri"; the repoa.or.tz results showed no wealth-tax poll. Sauti za Wananchi round questionnaires and data were not opened.
+- Balozi Morwa Mollel, *The Case for a Wealth Tax in Tanzania* (FES, December 2025): no opinion poll found in its text.
+- Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.

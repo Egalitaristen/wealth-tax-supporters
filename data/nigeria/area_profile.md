@@ -59,3 +59,13 @@ Leads not yet listed:
 - Oxfam, CARE, CISLAC and others, "Income and Wealth Inequality in Nigeria: Trends and Drivers" (2024; already an evidence source): recommends a progressive net wealth tax but is a whole inequality report, so it is not listed.
 - Occhiali, Kangave and Khan, "Taxing high-net-worth individuals in Nigeria" (ICTD Working Paper 188, 2024; Development Policy Review 2025): about taxing wealthy individuals under the existing taxes, not a net wealth tax; not read in full.
 - Raji in ThisDay, 14 December 2024, on a one-off 2% levy: an opinion piece, not a paper.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in English and one in Hausa (net wealth tax with poll, survey, NOIPolls, Africa Polling Institute, ITUC): no poll.
+- Searched the text of Afrobarometer's own Nigeria questionnaires for Round 9 and Round 10 for wealth, the rich, fortune and net worth, and looked through the lines mentioning tax. No wealth-tax question.
+- Read the text of the NOIPolls release on the new tax policy (fieldwork week of 2 March 2026): searched for wealth, the rich and net worth, found no such item.
+- Oxfam and partners, *Taxing the Rich* (Nigerian Fair Tax Monitor, October 2024): no opinion poll found in its text.
+- Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.

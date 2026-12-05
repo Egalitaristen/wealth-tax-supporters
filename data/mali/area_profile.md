@@ -82,3 +82,12 @@ Save as `data/mali/area_profile.md`. Seed and wider research passes completed 20
 ## Resources pass (1 November 2026)
 
 Searched (French and English): National Transition Council, ministry of finance, reports, polls (Afrobarometer). No bill, report or poll about an impot sur la fortune in Mali was found; nothing listed.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in French (impôt sur la fortune, taxe sur les grandes fortunes, with sondage and enquête), one of them with a few Bambara words added: no poll.
+- Searched the text of Afrobarometer's own Mali questionnaires for Round 9 and Round 10 for fortune, patrimoine and riche, and looked through the lines mentioning tax. No wealth-tax question.
+- Searched the text of Friedrich-Ebert-Stiftung Mali-Mètre files (eight, October 2020 to July 2026, including a 2022 thematic volume) and its October 2025 analysis of inequality from Mali-Mètre data for fortune, patrimoine and "les riches": nothing. Editions before 2020 were not searched.
+- Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.

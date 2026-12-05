@@ -45,3 +45,10 @@ Leads not listed:
 - The April 2017 National Planning Institute study proposing a one-off wealth tax to repay debt: known only from a news report (elbalad).
 - Oxfam's October 2023 Middle East and North Africa gap report: regional, not about Egypt alone.
 - MP proposals reported in the press (December 2017 1% levy; March 2026 call to turn the built-property tax into a wealth tax): no bill text or number seen.
+
+## Poll search (30 November 2026)
+
+No published poll on a wealth tax found, so `meta.json` has none.
+
+- Web searches in Arabic and English (ضريبة الثروة and ضريبة على الأغنياء with استطلاع; wealth tax with poll, Baseera, Ipsos): no poll on a wealth tax. A 2010 poll on the property tax appeared in the results (not opened); it would not count.
+- Searched the text of the English regional questionnaires of Arab Barometer Waves I to IX (arabbarometer.org data page; Wave VI in three parts) for wealth tax, wealth, the rich, fortune and net worth. No wealth-tax question. Wave III has a 0 to 10 scale on higher or lower taxes on the rich, which is not a wealth tax. These are the source questionnaires, not the country versions, and not every wave covered this country.
