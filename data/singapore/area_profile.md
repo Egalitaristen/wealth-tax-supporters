@@ -73,3 +73,7 @@
 Listed on the Resources page: the Adjournment Motion of 1 November 2021 on "Taxation for a Dynamic and Fair 21st Century Economy", read in the Official Report on sprs.parl.gov.sg. An adjournment motion ends without a vote on its proposal, so its `state` is `pending` by inference, not because a page says so.
 
 Searched for polls on a wealth tax in Singapore (IPS, YouGov, Blackbox, Milieu): none found; the only tax-attitude survey found (IPS, 2018) is about higher taxes for elderly support, not a wealth tax. No bill, other motion or official report on a wealth tax was found. Lead not listed: the 2021 NUS and RICE commentaries (op-eds, already evidence rows).
+
+## Poll search (5 December 2026)
+
+Searched for a published poll on a tax on net wealth (issue #561); none that qualifies was found, so `meta.json` has no poll. Web search in English, Chinese, Malay and Tamil. The closest result is a February 2022 Blackbox Research poll on higher income tax for the top 1% and luxury-car levies (press reporting only), which is not a wealth tax. A Chinese article (https://new.qq.com/rain/a/20220627A03M2400) was reported by the search tool as mentioning a 1,000-person poll on tax rises for the rich; the page no longer loads, so neither the country nor the question could be checked. Not checked: IPS questionnaires and YouGov Singapore archives (YouGov's wealth-tax topic page returned no poll text).

@@ -51,3 +51,7 @@ See `runs.csv` `notes_next` (R002). In short: a browser pass on pages that answe
 - Resources page: the Task Force report and the CPD presentation are added. The NBR draft and the FY2026-27 budget speech could not be opened, so they are not listed.
 
 **What was checked by hand:** all 31 quotes are on their pages (`checkquotes`: 31 of 31 found), including Bengali rows (the quote is copied from the page text, which uses decomposed letters such as ় ). Each source was read as raw page text, not as a summary.
+
+## Poll search (5 December 2026)
+
+Searched for a published poll on a tax on net wealth (issue #556); none that qualifies was found, so `meta.json` has no poll. Web search in Bangla (সম্পদ কর, জরিপ, জনমত) and a multi-country English search. Results were wealth-concentration figures and reporting on a proposed wealth tax, with no opinion poll. Not checked: Asian Barometer questionnaires, BIGD and Oxfam Bangladesh survey files.

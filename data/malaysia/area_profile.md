@@ -119,3 +119,7 @@ Searched in English and Malay (cukai kekayaan) for bills, motions, reports and p
 - No think-tank or academic paper on a net wealth tax: REFSA's May 2023 page mentions a high-exemption wealth tax in passing; ISIS's Budget 2025 note is a whole-budget note.
 
 Leads not listed: the Sunway Stories piece "Is Wealth Tax the Right Fit for Malaysia?" (1 July 2026), a short commentary built on one interview, with no data, so not a paper; PSM's statement "Despicable to even think of GST!" (18 December 2020) proposing 2% to 10% on fortunes of RM1 billion and above, a party press statement rather than a report; PSM's July 2020 post-COVID paper and Aliran's October 2023 revenue piece, not read in full.
+
+## Poll search (5 December 2026)
+
+Searched for a published poll on a tax on net wealth (issue #559); none that qualifies was found, so `meta.json` has no poll. Web search in Malay (cukai kekayaan, tinjauan, kaji selidik) and English. One consultancy blog (mm2h.global) says a 2026 Merdeka Center survey found 71% believe the wealthy should pay more taxes; it gives no link, wording, dates or sample, and the wording as reported is not about a tax on wealth. The Merdeka Center page found for its March-April 2026 survey report showed no report text when fetched. Not counted.
