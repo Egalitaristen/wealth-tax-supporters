@@ -1,7 +1,7 @@
 ---
 title: Argentina's 515 largest wealth-tax returns hold 82% abroad, and the tax falls to 0.25%
 standfirst: In 2020 Argentina asked its richest 10,000 people for one payment of 2% to 3.5% and raised AR$247.5 billion in a year. The yearly wealth tax, in force since 1991, is cut in steps by a 2024 law, from a top rate of 1.5% for 2023 to 0.75% for 2026 and a flat 0.25% for 2027.
-updated: 2026-11-14
+updated: 2026-11-30
 layout: article
 status: draft
 card_figure: 82%
@@ -66,8 +66,8 @@ timeline:
     text: In July the Salta federal appeals court sends the Douthat case on the levy to the Supreme Court.
     source: 12
   - year: 2026
-    text: In July one chamber of the federal administrative appeals court upholds the levy; on 3 September another strikes it down, two votes to one.
-    source: 16
+    text: On 2 July Sala V of the federal administrative appeals court upholds the levy; on 3 September Sala I strikes it down for one taxpayer, two votes to one.
+    source: 22
 sources:
   - id: 1
     title: Ley 27.605, Aporte Solidario y Extraordinario (articles 1 to 9), ARCA legal library
@@ -132,6 +132,9 @@ sources:
   - id: 21
     title: Senado de la Nación, expediente 49/20 CD, Aporte Solidario y Extraordinario (sanction, decree 1024/2020 and Boletín Oficial of 18 December 2020)
     url: https://www.senado.gob.ar/parlamentario/comisiones/verExp/49.20/CD/PL
+  - id: 22
+    title: Palabras del Derecho, report of 16 July 2026 on Cámara Contencioso Administrativo Federal, Sala V, CAF 2012/2023, D.A.J.E. c/ EN-AFIP-Ley 27.605, ruling of 2 July 2026
+    url: https://www.palabrasdelderecho.com.ar/articulo/6874/Impuesto-a-las-Grandes-Fortunas-la-Camara-Contencioso-Administrativo-Federal-confirmo-su-validez-constitucional-
 charts:
   - id: top-rate
     type: bars
@@ -206,7 +209,7 @@ By December 2021 the Ministry of Economy counted AR$247.5 billion from about 10,
 
 ## The courts {#courts}
 
-Judges have split. In August 2022 a federal court in Corrientes struck the levy down for one taxpayer, whose income from his assets did not cover the bill.[14] In May 2024 the federal appeals court in Bahía Blanca upheld the law. The levy came to 2.19% of that taxpayer's assets, and the old rulings on confiscation were about taxes that recur every year, not a single payment.[13] In July 2026 one chamber of the federal administrative appeals court upheld it, because the taxpayer had not proved confiscation. On 3 September 2026 another struck it down for one taxpayer, two votes to one, and the tax authority can appeal.[16][15]
+Judges have split. In August 2022 a federal court in Corrientes struck the levy down for one taxpayer, whose income from his assets did not cover the bill.[14] In May 2024 the federal appeals court in Bahía Blanca upheld the law. The levy came to 2.19% of that taxpayer's assets, and the old rulings on confiscation were about taxes that recur every year, not a single payment.[13] On 2 July 2026 Sala V of the federal administrative appeals court upheld it, because the taxpayer had not proved confiscation.[16][22] On 3 September 2026 Sala I struck it down for one taxpayer, two votes to one, and the tax authority can appeal.[15]
 
 In July 2025 the Salta appeals court sent the Supreme Court the case Douthat c. AFIP-DGI, which challenges the levy.[12] Each ruling decides one taxpayer's case, and the Supreme Court has the last word.
 
