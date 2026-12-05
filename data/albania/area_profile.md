@@ -17,3 +17,7 @@ One party at grade C and one economist (Majlind Lazimi, 2020 op-ed: 1% on net we
 
 ## 10. Plan for the next runs
 See `runs.csv` notes_next and `leads.csv`.
+
+## Polls (5 December 2026)
+
+No published opinion poll on a wealth tax found; none added to `meta.json`. Web searches in Albanian (sondazh, pasuria, tatim, solidarity tax) and an English search for the Western Balkans (surveys on tax policy only) showed no poll on a net wealth tax. The post search on idmalbania.org (pasurinë, wealth tax) returned no poll on one. idrainstitute.org and mjaft.org could not be searched this way. Search results and site-search titles were read; no report was opened, so this does not show that no poll exists. Still untried: IDRA and Mjaft publications read by hand.

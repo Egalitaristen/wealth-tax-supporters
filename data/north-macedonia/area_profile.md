@@ -17,3 +17,7 @@ Two parties and one politician (round 2 added Levica's 2020 election programme, 
 
 ## 10. Plan for the next runs
 See `runs.csv` notes_next and `leads.csv`.
+
+## Polls (5 December 2026)
+
+No published opinion poll on a wealth tax found; none added to `meta.json`. Web searches in Macedonian and Albanian (данок на богатство, анкета; tatim mbi pasurinë) and an English search for the Western Balkans (surveys on tax policy only) showed no poll on a net wealth tax; the nearest items concerned progressive income tax. The post search on idscs.org.mk (данок на богатство, wealth tax) returned nothing, and on financethink.mk returned two analyses whose titles are not about a wealth-tax poll. ipis.mk (address not found) and ssm.org.mk (no search endpoint) were not searched. Search results and site-search titles were read; no report was opened, so this does not show that no poll exists. Still untried: IDSCS and IPIS survey questionnaires.

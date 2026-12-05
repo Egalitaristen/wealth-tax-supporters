@@ -42,3 +42,7 @@ Leads not listed:
 - The Cabinet's 2012 bill on taxing wealth and luxury (flats over 200 square metres), reported as no. 10558 or 10588 by UNIAN: a property and luxury tax, parliament page not read.
 - Krysovatyi, Fedosov and Yarenko, Taxation of wealth: challenges for Ukraine (2017): the abstract does not say it concerns a net wealth tax.
 - KIIS and Razumkov polls on higher taxes in general: not about a wealth tax.
+
+## Polls (5 December 2026)
+
+No published opinion poll on a wealth tax found; none added to `meta.json`. Web searches in Ukrainian (податок на багатство, податок на надбагатих; Info Sapiens, Rating, Razumkov) showed polls on general tax rises and on household welfare only. ratinggroup.ua, razumkov.org.ua and kiis.com.ua offer no post search to scripts and were not searched directly. Search results and site-search titles were read; no report was opened, so this does not show that no poll exists. Still untried: KIIS, Rating Group and Razumkov omnibus releases read by hand.
