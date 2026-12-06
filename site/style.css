@@ -1432,3 +1432,18 @@ body:not(.ready) .foot { visibility: hidden; }
 .cert-actions { text-align: center; margin-top: 22px; }
 @media print { header.top, footer.foot, .cert-actions, .skip { display: none !important; } .cert { box-shadow: none; } body { background: #fff; } }
 @media (max-width: 640px) { .cert { padding: 40px 22px 26px; outline-offset: -10px; } .cert-title { font-size: 34px; } .cert-name { font-size: 36px; } .cert-foot { grid-template-columns: 1fr; justify-items: center; } .cert-foot div { width: 100%; } .cert-seal { order: -1; } }
+
+/* Volunteer form (/volunteer) */
+.suggest .vol-roles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.suggest .vol-roles legend { grid-column: 1 / -1; }
+.suggest .vol-roles label { align-items: flex-start; }
+.suggest .vol-roles label > span { display: block; color: var(--ink-2); font-size: 14px; }
+.suggest .vol-roles label b { display: block; color: var(--ink); font-weight: 500; font-size: 15px; }
+.suggest .vol-roles label small { display: block; color: var(--ink-3); font-size: 13px; margin-top: 3px; }
+@media (max-width: 640px) { .suggest .vol-roles { grid-template-columns: 1fr; } }
+.vol-conduct { border: 1px solid var(--rule-2); background: var(--card); padding: 18px 22px; margin: 6px 0 4px; }
+.vol-conduct h3 { font: 400 22px/1.2 var(--serif); margin: 0 0 8px; }
+.vol-conduct ol { margin: 0; padding-left: 20px; color: var(--ink-2); font-size: 14.5px; }
+.vol-conduct li { margin: 6px 0; }
+.suggest .check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; font-size: 14.5px; color: var(--ink-2); }
+.suggest .check input { margin-top: 4px; }

@@ -6,6 +6,7 @@
 
 import {newPath} from './redirects.js';
 import {quizApi} from './quiz.js';
+import {volunteerApi} from './volunteer.js';
 
 const LIMITS = {name: 200, country: 80, place: 200, links: 2000, said: 3000, page: 300};
 const PER_DAY = 20;  // suggestions one sender can make in a day
@@ -105,6 +106,7 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname.startsWith('/api/quiz/')) return quizApi(req, env, url.pathname);
+    if (url.pathname === '/api/volunteer' || url.pathname.startsWith('/api/volunteer/')) return volunteerApi(req, env, url.pathname);
     if (url.pathname === '/api/suggest') {
       try { return await suggest(req, env); } catch (e) { return json({error: 'Something went wrong on our side. Please try again later, or use Discord.'}, 500); }
     }

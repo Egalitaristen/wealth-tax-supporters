@@ -47,3 +47,19 @@ npx wrangler d1 execute wts-suggestions --remote --command "UPDATE certificates 
 ```
 
 A revoked certificate stops verifying. Delete a person's row on request (their name is the only personal data).
+
+## The volunteer application (`/volunteer`)
+
+The second gate. A person enters the code of their certificate; `GET /api/volunteer/check` confirms it and returns the name on it, and the form
+opens. `POST /api/volunteer` stores the application (`worker/volunteer.js`, table in `infra/d1/volunteers.sql`). One application per certificate.
+The certificate page links to `/volunteer?code=...`, which opens the form directly.
+
+- **Fields:** name, email, optional Discord and GitHub names, place, languages, roles (proofreading, research, outreach, events, social media,
+  translation, design and video, code and data, other), hours a week, motivation, experience, connections to disclose, how they may be named on the
+  site (not at all, first name, full name), agreement to the code of conduct and consent to keep the details.
+- **Code of conduct and privacy wording** live in `site/app.js` (`VOLUNTEER_CONDUCT` and the consent line). `CONSENT_VERSION` in `worker/volunteer.js`
+  is stored with each application; change it when that wording changes materially.
+- **Personal data:** email and the free text are personal data, stored in D1 only. Unsuccessful applications are to be deleted after 12 months, and any
+  application on request (`DELETE FROM volunteer_applications WHERE id = ...`).
+- **Review:** `python scripts/suggestions.py volunteers` lists new applications; `python scripts/suggestions.py vmark ID accepted|declined|waitlist|new [NOTE]` records the decision.
+- **Switching it on:** `npx wrangler d1 execute wts-suggestions --remote --file infra/d1/volunteers.sql`, then deploy. It needs the certificates table and `HASH_KEY` too.

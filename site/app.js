@@ -159,13 +159,14 @@ async function render(fresh) {
     else if (parts[0] === 'feedback' && parts.length === 1) feedbackPage(params);
     else if (parts[0] === 'report' && parts.length === 1) reportPage(params);
     else if (parts[0] === 'quiz' && parts.length === 1) await quizPage();
+    else if (parts[0] === 'volunteer' && parts.length === 1) await volunteerPage(params);
     else if (parts[0] === 'certificate' && parts.length === 1) await certificatePage(params);
     else if (country && parts.length === 1) await countryPage(country.slug, params);
     else if (country && parts.length === 2 && SECTIONS[parts[1]]) await countryPage(country.slug, params, parts[1]);
     else if (country && parts.length === 3 && parts[1] === 'seats') { params.set('level', parts[2]); await countryPage(country.slug, params, 'seats'); }
     else if (country && parts.length === 2) await personPage(country.slug, parts[1]);
     else notFound();
-    const navKey = {countries: '/countries', parliaments: '/parliaments', directory: '/directory', arguments: '/arguments', resources: '/resources', calculator: '/calculator', method: '/method', about: '/about', changelog: '/changelog', contribute: '/contribute', suggest: '/contribute', feedback: '/feedback', report: '/feedback', quiz: '/quiz', certificate: '/quiz'}[parts[0]] || null;
+    const navKey = {countries: '/countries', parliaments: '/parliaments', directory: '/directory', arguments: '/arguments', resources: '/resources', calculator: '/calculator', method: '/method', about: '/about', changelog: '/changelog', contribute: '/contribute', suggest: '/contribute', feedback: '/feedback', report: '/feedback', quiz: '/quiz', certificate: '/quiz', volunteer: '/quiz'}[parts[0]] || null;
     if (navKey) $$('.nav a, .fb-link').forEach(a => { if (a.getAttribute('href') === navKey) a.setAttribute('aria-current', 'page'); });
   } catch (err) {
     console.error(err);
@@ -2391,9 +2392,123 @@ async function certificatePage(params) {
       <p class="cert-fine">Verify this certificate at wealthtaxsupporters.com/certificate</p>
       <p class="cert-fine">An open-book test on the arguments published at wealthtaxsupporters.com. Issued by wealthtaxsupporters.com; not an accredited qualification.</p>
     </div>
-    <p class="cert-actions"><button class="btn" id="cert-print">Print or save as PDF</button> <button class="btn ghost" id="cert-copy">Copy the link</button> <a class="btn ghost" href="/quiz">Take it again</a></p></div>`;
+    <p class="cert-actions"><button class="btn" id="cert-print">Print or save as PDF</button> <button class="btn ghost" id="cert-copy">Copy the link</button> <a class="btn ghost" href="/quiz">Take it again</a></p>
+    <p class="cert-actions fine">Want to help? <a href="/volunteer?code=${encodeURIComponent(c.code)}">Apply to volunteer →</a></p></div>`;
   $('#cert-print').addEventListener('click', () => window.print());
   $('#cert-copy').addEventListener('click', async e => { try { await navigator.clipboard.writeText(location.href); e.target.textContent = 'Link copied'; } catch { e.target.textContent = location.href; } });
+}
+
+// ---------- volunteer application ----------
+const VOLUNTEER_ROLES = [
+  ['proofreading', 'Proofreading and fact-checking', 'Read the arguments, stories and entries for errors and check them against their sources.'],
+  ['research', 'Research', 'Find public statements, votes and bills by supporters and add them, with sources, to the register.'],
+  ['outreach', 'Outreach', 'Write to groups, journalists, unions and politicians who should know about the register.'],
+  ['events', 'Events', 'Plan or host a talk, screening or meet-up and let us advertise it. Events are paid for and run by the organiser.'],
+  ['social', 'Social media', 'Share the case and the register where you are active.'],
+  ['translation', 'Translation', 'Help the site reach readers in other languages.'],
+  ['design', 'Design and video', 'Graphics, share cards, short videos.'],
+  ['code', 'Code and data', 'Work on the site and the data on GitHub.'],
+  ['other', 'Something else', 'Tell us in the box below.'],
+];
+const VOLUNTEER_CONDUCT = [
+  'Be accurate. Say only what the register and its sources support, and correct a mistake in public as soon as you see it.',
+  'Make the case with confidence and without insults. Take on arguments, not people.',
+  'Speak for yourself. Do not present yourself as speaking for Wealth Tax Supporters, in public or to the press, unless a maintainer has agreed to it for that task.',
+  'Respect privacy. Never publish or pass on anyone\'s private details, and do not message people in bulk.',
+  'No harassment, threats, doxxing or spam, in the Discord, on GitHub or anywhere you act as a volunteer.',
+  'No money in the site\'s name. Do not collect funds, sign contracts, book venues or spend money for the project unless a maintainer has agreed in writing.',
+  'Say what you are connected to. Tell us about any party, campaign, employer or outlet we should know about, so we can avoid conflicts.',
+  'Maintainers can pause or end a volunteer role at any time, and we will tell you why.',
+];
+
+async function volunteerPage(params) {
+  setTitle('Volunteer');
+  main.innerHTML = `
+  <div class="wrap page-head fade"><div class="kicker">Volunteer</div><h1>Help make the case. <em>Join the volunteers.</em></h1>
+    <p class="lede" style="margin-top:18px">The register is built by volunteers: people who check, find, write, translate, organise and spread the word. Volunteers here know the case, so the first step is the <a href="/quiz">knowledge test</a>. Pass it, then apply with your certificate code.</p></div>
+  <div class="wrap two" style="margin-top:36px">
+    <div id="vol-box">
+      <form class="suggest" id="vol-code-form" novalidate>
+        <label><span>Your certificate code <b>*</b></span><input class="field" name="code" maxlength="12" placeholder="XXXXX-XXXXX" autocomplete="off" value="${esc((params.get('code') || '').trim())}"></label>
+        <div class="suggest-foot"><button class="btn" type="submit" id="vol-check">Continue</button><span class="sg-msg" id="vol-code-msg" role="status"></span></div>
+        <p class="fine">No code yet? <a href="/quiz">Take the knowledge test</a>. It is open book, about 15 minutes, and free.</p>
+      </form></div>
+    <aside class="aside-card"><h3>What volunteers do</h3>
+      <p>Pick what suits you and the time you have. Most roles take an hour or two a week. We will talk first, then start with a small task.</p>
+      <p style="margin-top:12px">Volunteers coordinate on <a href="${DISCORD}" target="_blank" rel="noopener">Discord</a> and GitHub.</p>
+      <p class="fine" style="margin-top:12px">Your details go to the maintainers only. Nothing about you is shown on the site unless you say it may be.</p></aside>
+  </div>`;
+  const box = $('#vol-box'), cf = $('#vol-code-form'), cmsg = $('#vol-code-msg');
+  cf.addEventListener('submit', async e => {
+    e.preventDefault();
+    const code = new FormData(cf).get('code').trim();
+    if (!code) { cmsg.textContent = 'Please enter your certificate code.'; cmsg.className = 'sg-msg err'; return; }
+    cmsg.textContent = 'Checking…'; cmsg.className = 'sg-msg';
+    try {
+      const r = await fetch(`/api/volunteer/check?code=${encodeURIComponent(code)}`);
+      const o = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(o.error || 'Could not check the code. Please try again.');
+      if (o.applied) { box.innerHTML = '<div class="sg-done"><h2>You have already applied.</h2><p>We have your application and will be in touch by email. If something has changed, write to us on Discord.</p></div>'; return; }
+      volunteerForm(box, code, o.name);
+    } catch (err) { cmsg.textContent = err.message; cmsg.className = 'sg-msg err'; }
+  });
+  if ((params.get('code') || '').trim()) cf.requestSubmit();
+}
+
+function volunteerForm(box, code, certName) {
+  box.innerHTML = `<form class="suggest" id="vol-form" novalidate>
+    <p style="margin:0 0 6px">Certificate verified for <b>${esc(certName)}</b>. Now tell us a little about yourself.</p>
+    <div class="pair">
+      <label><span>Your name <b>*</b></span><input class="field" name="name" maxlength="80" required value="${esc(certName)}" autocomplete="name"></label>
+      <label><span>Email <b>*</b></span><input class="field" name="email" type="email" maxlength="200" required autocomplete="email"><small>Only maintainers see it. We will use it to reply.</small></label>
+    </div>
+    <div class="pair">
+      <label><span>Discord name</span><input class="field" name="discord" maxlength="60" placeholder="Optional" autocomplete="off"></label>
+      <label><span>GitHub name</span><input class="field" name="github" maxlength="60" placeholder="Optional" autocomplete="off"></label>
+    </div>
+    <div class="pair">
+      <label><span>Where are you?</span><input class="field" name="country" maxlength="120" placeholder="Country, and city or region if you like" autocomplete="off"></label>
+      <label><span>Languages you can work in</span><input class="field" name="languages" maxlength="200" placeholder="For example English, Spanish" autocomplete="off"></label>
+    </div>
+    <fieldset class="kinds vol-roles"><legend>What would you like to help with? <b>*</b></legend>
+      ${VOLUNTEER_ROLES.map(([id, label, hint]) => `<label><input type="checkbox" name="roles" value="${id}"> <span><b>${esc(label)}</b><small>${esc(hint)}</small></span></label>`).join('')}
+    </fieldset>
+    <label><span>About how many hours a week could you give?</span><select class="field" name="hours"><option value="">Choose one</option><option value="1-2">1 to 2</option><option value="3-5">3 to 5</option><option value="6-10">6 to 10</option><option value="10+">More than 10</option></select></label>
+    <label><span>Why do you want to help? <b>*</b></span><textarea class="field" name="motivation" rows="6" maxlength="2000" required placeholder="A few sentences: why a wealth tax, and why this project."></textarea></label>
+    <label><span>Anything relevant you have done</span><textarea class="field" name="experience" rows="4" maxlength="1500" placeholder="Optional: organising, writing, research, languages, tools, a skill we should know about."></textarea></label>
+    <label><span>Connections we should know about</span><textarea class="field" name="affiliations" rows="3" maxlength="800" placeholder="Optional: any party, campaign, employer or media outlet you work for or belong to."></textarea></label>
+    <fieldset class="kinds"><legend>May we name you on the site as a volunteer?</legend>
+      <label><input type="radio" name="credit" value="none" checked> No, keep me private</label>
+      <label><input type="radio" name="credit" value="first_name"> First name only</label>
+      <label><input type="radio" name="credit" value="full_name"> Full name</label>
+    </fieldset>
+    <div class="vol-conduct"><h3>Volunteer code of conduct</h3><ol>${VOLUNTEER_CONDUCT.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>
+    <label class="check"><input type="checkbox" name="conduct" value="1"> <span>I have read the code of conduct and agree to follow it. <b>*</b></span></label>
+    <label class="check"><input type="checkbox" name="consent" value="1"> <span>I agree that Wealth Tax Supporters stores what I have written here to consider my application. Only the maintainers see it. It is deleted after 12 months if I am not accepted, and at any time if I ask. <b>*</b></span></label>
+    <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+    <div class="suggest-foot"><button class="btn" type="submit" id="vol-send">Send my application</button><span class="sg-msg" id="vol-msg" role="status"></span></div>
+    <p class="fine">Wealth Tax Supporters is run by one person for now. We will reply by email, but it can take a little while.</p>
+  </form>`;
+  const form = $('#vol-form'), msg = $('#vol-msg'), send = $('#vol-send');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const data = Object.fromEntries(fd);
+    data.roles = fd.getAll('roles'); data.code = code; data.conduct = !!data.conduct; data.consent = !!data.consent;
+    const fail = t => { msg.textContent = t; msg.className = 'sg-msg err'; };
+    if (!data.roles.length) return fail('Please choose at least one thing you would like to help with.');
+    if (String(data.motivation).trim().length < 40) return fail('Please tell us a little more about why you want to help.');
+    if (!data.conduct || !data.consent) return fail('Please agree to the code of conduct and to how we keep your details.');
+    send.disabled = true; msg.textContent = 'Sending…'; msg.className = 'sg-msg';
+    try {
+      const r = await fetch('/api/volunteer', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(data)});
+      const o = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(o.error || 'Could not send it. Please try again, or write to us on Discord.');
+      box.innerHTML = `<div class="sg-done"><h2>Thank you.</h2><p>We have your application and will write to you at the email you gave. In the meantime, join us on <a href="${DISCORD}" target="_blank" rel="noopener">Discord</a>.</p>
+        <p style="margin-top:18px"><a class="btn" href="/arguments">Read the arguments</a></p></div>`;
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    } catch (err) { fail(err.message); send.disabled = false; }
+  });
 }
 
 // ---------- report a mistake ----------
