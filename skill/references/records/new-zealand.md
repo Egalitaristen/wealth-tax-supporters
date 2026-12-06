@@ -1,0 +1,45 @@
+# New Zealand: where the official record is and how to read it
+
+Written in run R006 (2026-12-06) from the New Zealand Parliament's bills site, the Hansard host and the Parliament's daily Hansard PDFs, 2010 to September 2026. Country guide for maps and seats: `skill/references/countries/new-zealand.md`. Nothing here is a source for a claim in the register; the register's own sources are. Every URL below was tested on 2026-12-06; what failed is stated.
+
+## 1. Bills, motions and proposals
+
+**Bills register (works from a script).** `https://bills.parliament.nz/` is a JavaScript app over a JSON API that answers a plain `POST https://bills.parliament.nz/api/data/search` with `Content-Type: application/json` and a body such as `{"id":null,"documentPreset":1,"keyword":"tax","selectCommittee":null,"status":[],"documentTypes":[],"documentSubtypes":[],"beforeCommittee":null,"billStages":[],"billTab":"All","billId":null,"includeBillStages":true,"subject":null,"person":null,"parliament":null,"dateFrom":null,"dateTo":null,"datePeriod":null,"restrictedFrom":null,"restrictedTo":null,"terminatedReason":null,"prettyTerminatedReason":null,"terminatedReasons":[],"column":17,"direction":1,"pageSize":100,"page":1}` (read from the page's own request with a `fetch` hook in the browser pane). The answer lists `results[{id, title, billNumber, itemType (Government / Member's / Private / Local), status, parliamentNumber, lastStageDate}]` and `totalResults`. The keyword matches the **title**. Bill pages: `https://bills.parliament.nz/bill/<id>` (not opened). Historical bills 1854-2008: NZLII (not opened). `documentPreset` values other than 1 were tried and failed (500 or empty): proposed members' bills and the ballot were not reachable this way.
+**Result.** Keywords tax, wealth, billionaire, inherit, capital, levy, rich, asset, trust, equity, revenue, fair (the 49th to 54th Parliaments, 2008-2026): **no bill, member's or Government, has "wealth", "billionaire", "inheritance" or "rich" in its title.** The tax bills are Government Taxation and annual-rates bills, member's bills on GST on food (Rawiri Waititi, 16-1), income tax ranges (25-1) and ACC payments, all terminated or enacted without a wealth tax. The Green Party's wealth-tax policy has been put in the House by speech, not by a bill.
+**Parliament site (blocked to scripts).** `www.parliament.nz` and `hansard.parliament.nz` pages answer 200 with a Radware bot challenge to `curl`, and the Claude browser pane gets the hCaptcha page ("We apologize for the inconvenience... you are a bot", incident id shown). It was **not solved or bypassed**. That includes the Hansard transcript pages `hansard.parliament.nz/hansard-transcript/<yyyy-mm-dd>` and the old `www.parliament.nz/en/pb/hansard-debates/rhr/...` pages, the MP list and the members' bill pages. Wayback has a capture of the 2024-03-20 Hansard page and of `bills.parliament.nz`; the one members'-bills page tried had none.
+**Select committee submissions, Treasury and Inland Revenue.** The Tax Working Group (2018-2019) and the 2023 Inland Revenue high-wealth-individuals report were not read in this run.
+**Search terms** (English; te reo Māori is used for greetings only): wealth tax, tax on wealth, taxing wealth, wealth levy, net wealth, billionaire tax, wealth and inheritance, annual wealth, capital gains tax (for context only, not a wealth tax), inheritance tax, gift duty, estate duty. Beware: "wealth tax" is used by National, ACT and NZ First as an attack ("a wealth tax and a capital gains tax"), by ministers ruling it out, and for the foreign investment fund rules ("a form of wealth tax"); read each hit and take only the speaker's own call for it.
+
+## 2. Debates and votes
+
+**Hansard daily PDFs (works from a script).** `https://hansard.parliament.nz/api/resources/daily/related/<yyyy-mm-dd>/<yyyy-mm-dd>-daily.pdf` returns the whole sitting day's Hansard as a PDF (HTTP 200, `application/pdf`, 0.6-6 MB, text layer) for sitting days and 404 for other dates. The same host's HTML pages are behind the bot challenge, but this resource path answered plain `curl`/`urllib` with an ordinary browser user agent; no challenge was solved, and the requests were kept to four at a time. The header of these files reads "Subject to Revision" (unrevised daily Hansard): the register's rows cite them for the speaker's words, and the corrected volume may differ in wording. Layout: `pdftotext -layout` gives two columns that interleave; **plain `pdftotext` (no `-layout`) keeps reading order, with the speaker label inline** (`CHLöE SWARBRICK (Green--Auckland Central): ...`; from 2026 labels carry the time, `Dr LAWRENCE XU-NAN (Green) (10:40):`). Macrons come out as a replacement character, so search for stems and not for "Chlöe". To find the speaker of a hit take the nearest preceding label of any form (party and time in parentheses are optional); a regex that requires `):` right after the party misattributes 2026 speeches to the previous speaker (found and fixed in this run).
+**Sweep.** Every Monday to Thursday from 2010-01-01 to 2026-12-05 was requested (the House normally sits Tuesday to Thursday; Fridays and weekends were not requested): 1,313 sitting-day PDFs with text, by year 2010: 82, 2011: 66, 2012: 89, 2013: 85, 2014: 69, 2015: 88, 2016: 87, 2017: 74, 2018: 95, 2019: 88, 2020: 58, 2021: 84, 2022: 85, 2023: 55, 2024: 75, 2025: 74, 2026: 59 (last sitting day found: 23 Sept 2026). Searched with `wealth tax`, taxes/taxing/tax on (super) wealth, wealth levy, wealth and inheritance, annual wealth, billionaire tax: 264 hits on 107 sitting days (2020 onwards dominate). Findings: the Green Party (Swarbrick, Genter, Davidson, Logie, Sage, Xu-Nan) and Te Pāti Māori (Waititi, Ngarewa-Packer) call for a wealth tax by name in general debates, Budget debates and bills' readings; Labour ministers (Robertson, Hipkins, Parker, Sepuloni, Edmonds) rule it out or answer National's questions about it; National and NZ First ministers attack it. David Parker's 2023 answers to National's questions on why he was "disappointed" are in Hansard (20 Jul 2023) but record answers, not a call.
+**Votes.** Not tested how the Hansard prints votes (party totals or names). No division on a wealth tax was looked for, since no bill proposed one.
+**Written and oral questions.** Oral questions are inside the daily PDF; written questions are on the Parliament site (blocked).
+
+## 3. Members, parties, seats
+
+- MP list and former MPs: `https://www3.parliament.nz/en/mps-and-electorates/members-of-parliament` and `.../former-members-of-parliament/` (blocked to scripts; the seats adapter reads them through a text reader, see the country guide). In this run the party of a speaker is taken from the Hansard label (`(Green)`, `(Co-Leader--Te Pāti Māori)`) and not from the Parliament's list.
+- Electorate versus list status is not in the speaker label for list MPs; the register places list MPs at the country root.
+
+## 4. Other official records
+
+- Inland Revenue and Treasury papers (high-wealth individuals research 2023; Tax Working Group 2019): not read. Electoral Commission party lists: not read.
+
+## 5. Access notes
+
+- `bills.parliament.nz/api/...` and `hansard.parliament.nz/api/resources/daily/...` work from a script. `www.parliament.nz`, `www3.parliament.nz` and the Hansard HTML pages are behind a Radware challenge (hCaptcha in the browser pane): do not retry them; use the daily PDFs or Wayback.
+- Search-engine results for Hansard (not a source) point to `hansard.parliament.nz/hansard-transcript/<date>` pages; those dates give the PDF name.
+
+## 6. Coverage log
+
+| Date | Run | Documents read | Result | Not read / open |
+|---|---|---|---|---|
+| 2026-12-06 | R006 | Bills register by title (12 keywords, 2008-2026); 1,313 daily Hansard PDFs, 2010-01-01 to 2026-09-23 (Mon-Thu), full-text for wealth-tax phrases; the 107 days with hits re-read in plain text | No wealth-tax bill; 8 evidence rows (speeches), 4 new actors: Jan Logie, Eugenie Sage, Debbie Ngarewa-Packer, Dr Lawrence Xu-Nan | Friday sittings; proposed members' bills and ballot; bill pages; select committee submissions; written questions; the corrected Hansard volumes; Wade-Brown, Hernandez, Tuiono and other Green MPs' speeches that mention taxing wealth without the phrase (not added: generic wording) |
+
+## 7. Known gaps and next steps
+
+1. Search the same 1,313 days for the looser phrases ("tax capital", "tax the wealthy", "tax on the very wealthy", "asset tax", "inheritance tax") and read for Labour, Green and Te Pāti Māori speakers whose words name wealth without "wealth tax".
+2. Add the Green and Te Pāti Māori MPs of 2026 who spoke in the Budget 2026 and Taxation bills debates (23 Jun 2026 Budget debate and 24 Mar 2026 Taxation bill have Green and TPM speeches; only the phrase hits were read).
+3. Proposed members' bills and the ballot (`documentPreset` other than 1 failed): ask the browser pane for the list once the bot challenge allows it, or use Wayback.
+4. Party votes: print the vote lines for bills on which a wealth-tax amendment (supplementary order paper) was moved; none was found with the phrase.
