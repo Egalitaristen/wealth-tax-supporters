@@ -27,6 +27,8 @@ jobs:
             python skill/scripts/wtdb.py validate "$d" || status=1
           done
           exit $status
+      - name: The knowledge test questions match the argument pages
+        run: python scripts/check_quiz.py
       - name: Build the site
         run: python scripts/build_site.py
 

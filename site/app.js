@@ -158,6 +158,8 @@ async function render(fresh) {
     else if (parts[0] === 'calculator' && parts.length === 1) calcPage(params);
     else if (parts[0] === 'feedback' && parts.length === 1) feedbackPage(params);
     else if (parts[0] === 'report' && parts.length === 1) reportPage(params);
+    else if (parts[0] === 'quiz' && parts.length === 1) await quizPage();
+    else if (parts[0] === 'certificate' && parts.length === 1) await certificatePage(params);
     else if (country && parts.length === 1) await countryPage(country.slug, params);
     else if (country && parts.length === 2 && SECTIONS[parts[1]]) await countryPage(country.slug, params, parts[1]);
     else if (country && parts.length === 3 && parts[1] === 'seats') { params.set('level', parts[2]); await countryPage(country.slug, params, 'seats'); }
@@ -2260,6 +2262,138 @@ function feedbackPage(params) {
       msg.textContent = err.message; msg.className = 'sg-msg err'; send.disabled = false;
     }
   });
+}
+
+// ---------- the knowledge test and its certificate ----------
+async function quizPage() {
+  setTitle('The wealth tax knowledge test');
+  main.innerHTML = `
+  <div class="wrap page-head fade"><div class="kicker">Knowledge test</div><h1>Know the case. <em>Earn the certificate.</em></h1>
+    <p class="lede" style="margin-top:18px">Twenty questions drawn at random from the arguments on this site. It is open book: read the <a href="/arguments">arguments</a> first, then answer. Get 16 right and you can claim a certificate with your name on it. Anyone can take it, and it is the first step to volunteering.</p></div>
+  <div class="wrap two" style="margin-top:36px">
+    <div id="quiz-box"><p><button class="btn" id="quiz-go">Start the test</button></p>
+      <p class="fine" style="margin-top:14px">It takes 10 to 15 minutes. There is no account and no email. Nothing is stored unless you claim a certificate.</p></div>
+    <aside class="aside-card"><h3>How it works</h3>
+      <p>Each question links to the argument page that settles it. After you submit you see every answer, so a failed attempt still teaches you the case. Try again as often as you like.</p>
+      <p style="margin-top:12px">The certificate is issued by Wealth Tax Supporters. It shows you know the arguments; it is not an accredited qualification.</p>
+      <p style="margin-top:12px"><a class="btn sm ghost" href="/arguments">Read the arguments →</a></p></aside>
+  </div>`;
+  const box = $('#quiz-box');
+  $('#quiz-go').addEventListener('click', () => runQuiz(box));
+}
+
+async function runQuiz(box) {
+  box.innerHTML = '<p class="fine">Loading the questions…</p>';
+  let t;
+  try { const r = await fetch('/api/quiz/start'); t = await r.json(); if (!r.ok) throw new Error(t.error || 'Could not load the test.'); }
+  catch (err) { box.innerHTML = `<p class="sg-msg err">${esc(err.message)}</p><p><button class="btn" id="quiz-retry">Try again</button></p>`; $('#quiz-retry').addEventListener('click', () => runQuiz(box)); return; }
+  box.innerHTML = `<form class="quiz" id="quiz-form" novalidate>
+    ${t.questions.map((q, i) => `<fieldset class="quiz-q"><legend><span class="quiz-n">${i + 1} of ${t.total}</span>${esc(q.text)}</legend>
+      ${q.options.map(o => `<label><input type="radio" name="${esc(q.id)}" value="${esc(o.id)}"> <span>${esc(o.text)}</span></label>`).join('')}</fieldset>`).join('')}
+    <div class="suggest-foot"><button class="btn" type="submit" id="quiz-send">Submit my answers</button><span class="sg-msg" id="quiz-msg" role="status"></span></div>
+  </form>`;
+  const form = $('#quiz-form'), msg = $('#quiz-msg'), send = $('#quiz-send');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const answers = {};
+    for (const q of t.questions) { const v = form.elements[q.id].value; if (v) answers[q.id] = v; }
+    if (Object.keys(answers).length < t.total) { msg.textContent = `Please answer every question (${Object.keys(answers).length} of ${t.total} so far).`; msg.className = 'sg-msg err'; return; }
+    send.disabled = true; msg.textContent = 'Marking…'; msg.className = 'sg-msg';
+    try {
+      const r = await fetch('/api/quiz/submit', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({token: t.token, answers})});
+      const out = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(out.error || 'Could not send your answers. Please try again.');
+      showQuizResult(box, t, answers, out);
+    } catch (err) { msg.textContent = err.message; msg.className = 'sg-msg err'; send.disabled = false; }
+  });
+}
+
+function showQuizResult(box, t, answers, out) {
+  const byId = Object.fromEntries(t.questions.map(q => [q.id, q]));
+  const review = out.results.map((r, i) => {
+    const q = byId[r.id], pick = o => (o ? esc(o.text) : 'No answer');
+    const right = q.options.find(o => o.id === r.answer), given = q.options.find(o => o.id === r.given);
+    return `<li class="quiz-r ${r.correct ? 'ok' : 'no'}"><b>${i + 1}. ${esc(q.text)}</b>
+      <p>${r.correct ? 'Correct' : `Your answer: ${pick(given)}`}. ${r.correct ? '' : `Right answer: <b>${pick(right)}</b>.`}</p>
+      <p class="fine">${esc(r.explain)} <a href="/arguments/${esc(r.page)}">Read the argument →</a></p></li>`;
+  }).join('');
+  box.innerHTML = `<div class="quiz-score ${out.passed ? 'ok' : 'no'}"><div class="quiz-big">${out.score}<small> of ${out.total}</small></div>
+      <p>${out.passed ? 'You passed. You know the case.' : `You need ${out.pass} to pass. Read the explanations below, then take it again: the questions are drawn at random.`}</p></div>
+    ${out.passed ? `<form class="suggest" id="claim-form" novalidate style="margin:24px 0">
+      <h2 style="font:400 28px/1.1 var(--serif);margin-bottom:10px">Claim your certificate</h2>
+      <label><span>The name to put on it <b>*</b></span><input class="field" name="name" maxlength="60" required autocomplete="name" placeholder="A pseudonym is fine"><small>Anyone with the link can see the name, your score and the date. We store nothing else about you: no email, no account.</small></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="suggest-foot"><button class="btn" type="submit" id="claim-send">Get my certificate</button><span class="sg-msg" id="claim-msg" role="status"></span></div></form>` : `<p><button class="btn" id="quiz-again">Take it again</button></p>`}
+    <h2 style="font:400 26px/1.1 var(--serif);margin:28px 0 8px">Your answers</h2><ol class="quiz-rev">${review}</ol>`;
+  window.scrollTo({top: 0, behavior: 'smooth'});
+  if (!out.passed) $('#quiz-again').addEventListener('click', () => runQuiz(box));
+  else {
+    const cf = $('#claim-form'), cmsg = $('#claim-msg'), csend = $('#claim-send');
+    cf.addEventListener('submit', async e => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(cf));
+      if (String(d.name || '').trim().length < 2) { cmsg.textContent = 'Please give a name.'; cmsg.className = 'sg-msg err'; return; }
+      csend.disabled = true; cmsg.textContent = 'Making it…'; cmsg.className = 'sg-msg';
+      try {
+        const r = await fetch('/api/quiz/claim', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({claim: out.claim, name: d.name, website: d.website})});
+        const o = await r.json().catch(() => ({}));
+        if (!r.ok || !o.code) throw new Error(o.error || 'Could not make the certificate. Please try again.');
+        location.href = `/certificate?code=${encodeURIComponent(o.code)}`;
+      } catch (err) { cmsg.textContent = err.message; cmsg.className = 'sg-msg err'; csend.disabled = false; }
+    });
+  }
+}
+
+async function certificatePage(params) {
+  setTitle('Wealth tax knowledge certificate');
+  const code = (params.get('code') || '').trim();
+  const lookup = `<form class="suggest" id="cert-form" novalidate style="max-width:420px">
+      <label><span>Certificate code</span><input class="field" name="code" maxlength="12" placeholder="XXXXX-XXXXX" autocomplete="off"></label>
+      <div class="suggest-foot"><button class="btn" type="submit">Check it</button></div></form>`;
+  if (!code) {
+    main.innerHTML = `<div class="wrap page-head fade"><div class="kicker">Certificate</div><h1>Check a <em>certificate.</em></h1>
+      <p class="lede" style="margin-top:18px">Enter the code printed on a Wealth Tax Supporters certificate to see who earned it and when.</p></div>
+      <div class="wrap" style="margin-top:28px">${lookup}<p class="fine" style="margin-top:18px">Haven't got one? <a href="/quiz">Take the knowledge test.</a></p></div>`;
+    $('#cert-form').addEventListener('submit', e => { e.preventDefault(); const c = new FormData(e.target).get('code'); location.href = `/certificate?code=${encodeURIComponent(String(c).trim())}`; });
+    return;
+  }
+  main.innerHTML = '<div class="wrap page-head"><p class="fine">Looking it up…</p></div>';
+  let c;
+  try { const r = await fetch(`/api/quiz/certificate?code=${encodeURIComponent(code)}`); c = await r.json(); if (!r.ok) throw new Error(c.error || 'No certificate with that code.'); }
+  catch (err) {
+    main.innerHTML = `<div class="wrap page-head fade"><div class="kicker">Certificate</div><h1>We could not <em>find that one.</em></h1>
+      <p class="lede" style="margin-top:18px">${esc(err.message)} Check the code and try again.</p></div><div class="wrap" style="margin-top:28px">${lookup}</div>`;
+    $('#cert-form').addEventListener('submit', e => { e.preventDefault(); const v = new FormData(e.target).get('code'); location.href = `/certificate?code=${encodeURIComponent(String(v).trim())}`; });
+    return;
+  }
+  const date = new Date(c.date + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
+  const mark = '<path d="M4 58 L4 57 C30 57 42 56.5 47 53 C52 49.5 54 42 54 30 C54.27 27.3 54.61 24.6 55.03 21.94 L60 21.94 L60 58 Z" fill="#f3efe6"/><path d="M55.03 16.94 C56.15 9.75 57.81 2.84 60 -3 L60 16.94 Z" fill="#ff6a3d"/>';
+  const seal = `<svg class="cert-seal" viewBox="0 0 100 100" role="img" aria-label="Seal of Wealth Tax Supporters">
+      <circle cx="50" cy="50" r="47" fill="none" stroke="#d9431e" stroke-width="1.6"/>
+      <circle cx="50" cy="50" r="43" fill="none" stroke="#d9431e" stroke-width="1.2" stroke-dasharray="1.2 3"/>
+      <circle cx="50" cy="50" r="37" fill="#17150f"/>
+      <g transform="translate(26 28) scale(.75)">${mark}</g></svg>`;
+  main.innerHTML = `<div class="wrap" style="margin-top:36px"><div class="cert fade">
+      <i class="cert-c tl"></i><i class="cert-c tr"></i><i class="cert-c bl"></i><i class="cert-c br"></i>
+      <svg class="cert-logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#17150f"/><g transform="translate(2 4) scale(.94)">${mark}</g></svg>
+      <div class="cert-kicker">Wealth Tax Supporters</div>
+      <h1 class="cert-title">Certificate of knowledge</h1>
+      <div class="cert-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+      <p class="cert-line">This certifies that</p>
+      <p class="cert-name">${esc(c.name)}</p>
+      <p class="cert-line cert-body">has shown a thorough knowledge of the case for a wealth tax by passing the wealth tax knowledge test.</p>
+      <div class="cert-foot">
+        <div><b>${esc(date)}</b><span>Date</span></div>
+        ${seal}
+        <div><b>${esc(c.code)}</b><span>Certificate number</span></div>
+      </div>
+      <p class="cert-fine">Verify this certificate at wealthtaxsupporters.com/certificate</p>
+      <p class="cert-fine">An open-book test on the arguments published at wealthtaxsupporters.com. Issued by wealthtaxsupporters.com; not an accredited qualification.</p>
+    </div>
+    <p class="cert-actions"><button class="btn" id="cert-print">Print or save as PDF</button> <button class="btn ghost" id="cert-copy">Copy the link</button> <a class="btn ghost" href="/quiz">Take it again</a></p></div>`;
+  $('#cert-print').addEventListener('click', () => window.print());
+  $('#cert-copy').addEventListener('click', async e => { try { await navigator.clipboard.writeText(location.href); e.target.textContent = 'Link copied'; } catch { e.target.textContent = location.href; } });
 }
 
 // ---------- report a mistake ----------
