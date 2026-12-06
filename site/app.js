@@ -2368,14 +2368,28 @@ async function certificatePage(params) {
     return;
   }
   const date = new Date(c.date + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
+  const mark = '<path d="M4 58 L4 57 C30 57 42 56.5 47 53 C52 49.5 54 42 54 30 C54.27 27.3 54.61 24.6 55.03 21.94 L60 21.94 L60 58 Z" fill="#f3efe6"/><path d="M55.03 16.94 C56.15 9.75 57.81 2.84 60 -3 L60 16.94 Z" fill="#ff6a3d"/>';
+  const seal = `<svg class="cert-seal" viewBox="0 0 100 100" role="img" aria-label="Seal of Wealth Tax Supporters">
+      <circle cx="50" cy="50" r="47" fill="none" stroke="#d9431e" stroke-width="1.6"/>
+      <circle cx="50" cy="50" r="43" fill="none" stroke="#d9431e" stroke-width="1.2" stroke-dasharray="1.2 3"/>
+      <circle cx="50" cy="50" r="37" fill="#17150f"/>
+      <g transform="translate(26 28) scale(.75)">${mark}</g></svg>`;
   main.innerHTML = `<div class="wrap" style="margin-top:36px"><div class="cert fade">
+      <i class="cert-c tl"></i><i class="cert-c tr"></i><i class="cert-c bl"></i><i class="cert-c br"></i>
+      <svg class="cert-logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#17150f"/><g transform="translate(2 4) scale(.94)">${mark}</g></svg>
       <div class="cert-kicker">Wealth Tax Supporters</div>
       <h1 class="cert-title">Certificate of knowledge</h1>
+      <div class="cert-rule" aria-hidden="true"><span></span><i></i><span></span></div>
       <p class="cert-line">This certifies that</p>
       <p class="cert-name">${esc(c.name)}</p>
-      <p class="cert-line">passed the wealth tax knowledge test with <b>${c.score} of ${c.total}</b> correct, on ${esc(date)}.</p>
-      <p class="cert-fine">Verify at wealthtaxsupporters.com/certificate · Code <b>${esc(c.code)}</b></p>
-      <p class="cert-fine">An open-book test on the arguments published at wealthtaxsupporters.com. Issued by Wealth Tax Supporters; not an accredited qualification.</p>
+      <p class="cert-line cert-body">has shown a thorough knowledge of the case for a wealth tax by passing the wealth tax knowledge test.</p>
+      <div class="cert-foot">
+        <div><b>${esc(date)}</b><span>Date</span></div>
+        ${seal}
+        <div><b>${esc(c.code)}</b><span>Certificate number</span></div>
+      </div>
+      <p class="cert-fine">Verify this certificate at wealthtaxsupporters.com/certificate</p>
+      <p class="cert-fine">An open-book test on the arguments published at wealthtaxsupporters.com. Issued by wealthtaxsupporters.com; not an accredited qualification.</p>
     </div>
     <p class="cert-actions"><button class="btn" id="cert-print">Print or save as PDF</button> <button class="btn ghost" id="cert-copy">Copy the link</button> <a class="btn ghost" href="/quiz">Take it again</a></p></div>`;
   $('#cert-print').addEventListener('click', () => window.print());
