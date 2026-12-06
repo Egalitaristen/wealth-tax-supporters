@@ -2402,7 +2402,7 @@ async function certificatePage(params) {
 const VOLUNTEER_ROLES = [
   ['proofreading', 'Proofreading and fact-checking', 'Read the arguments, stories and entries for errors and check them against their sources.'],
   ['research', 'Research', 'Find public statements, votes and bills by supporters and add them, with sources, to the register.'],
-  ['outreach', 'Outreach', 'Write to groups, journalists, unions and politicians who should know about the register.'],
+  ['outreach', 'Outreach', 'Write to groups, journalists, unions and politicians who should know about the register. Done with approved messages and a maintainer\'s go-ahead.'],
   ['events', 'Events', 'Plan or host a talk, screening or meet-up and let us advertise it. Events are paid for and run by the organiser.'],
   ['social', 'Social media', 'Share the case and the register where you are active.'],
   ['translation', 'Translation', 'Help the site reach readers in other languages.'],
@@ -2418,7 +2418,7 @@ const VOLUNTEER_CONDUCT = [
   'No harassment, threats, doxxing or spam, in the Discord, on GitHub or anywhere you act as a volunteer.',
   'No money in the site\'s name. Do not collect funds, sign contracts, book venues or spend money for the project unless a maintainer has agreed in writing.',
   'Say what you are connected to. Tell us about any party, campaign, employer or outlet we should know about, so we can avoid conflicts.',
-  'Maintainers can pause or end a volunteer role at any time, and we will tell you why.',
+  'Maintainers can pause or end a volunteer role at any time, and will explain the decision where we can.',
 ];
 
 async function volunteerPage(params) {
@@ -2477,14 +2477,14 @@ function volunteerForm(box, code, certName) {
     <label><span>Why do you want to help? <b>*</b></span><textarea class="field" name="motivation" rows="6" maxlength="2000" required placeholder="A few sentences: why a wealth tax, and why this project."></textarea></label>
     <label><span>Anything relevant you have done</span><textarea class="field" name="experience" rows="4" maxlength="1500" placeholder="Optional: organising, writing, research, languages, tools, a skill we should know about."></textarea></label>
     <label><span>Connections we should know about</span><textarea class="field" name="affiliations" rows="3" maxlength="800" placeholder="Optional: any party, campaign, employer or media outlet you work for or belong to."></textarea></label>
-    <fieldset class="kinds"><legend>May we name you on the site as a volunteer?</legend>
+    <fieldset class="kinds"><legend>May we name you on the site as a volunteer? <small>We do not list volunteers yet. If we do, we will use only what you choose here.</small></legend>
       <label><input type="radio" name="credit" value="none" checked> No, keep me private</label>
       <label><input type="radio" name="credit" value="first_name"> First name only</label>
       <label><input type="radio" name="credit" value="full_name"> Full name</label>
     </fieldset>
     <div class="vol-conduct"><h3>Volunteer code of conduct</h3><ol>${VOLUNTEER_CONDUCT.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>
     <label class="check"><input type="checkbox" name="conduct" value="1"> <span>I have read the code of conduct and agree to follow it. <b>*</b></span></label>
-    <label class="check"><input type="checkbox" name="consent" value="1"> <span>I agree that Wealth Tax Supporters stores what I have written here to consider my application. Only the maintainers see it. It is deleted after 12 months if I am not accepted, and at any time if I ask. <b>*</b></span></label>
+    <label class="check"><input type="checkbox" name="consent" value="1"> <span>I agree that Wealth Tax Supporters stores what I have written here to consider my application. Only the maintainers see it. It is deleted after 12 months if I am not accepted, and at any time if I ask through the <a href="/feedback">feedback form</a> or on Discord. <b>*</b></span></label>
     <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
     <div class="suggest-foot"><button class="btn" type="submit" id="vol-send">Send my application</button><span class="sg-msg" id="vol-msg" role="status"></span></div>
     <p class="fine">Wealth Tax Supporters is run by one person for now. We will reply by email, but it can take a little while.</p>

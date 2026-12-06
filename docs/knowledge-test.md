@@ -62,4 +62,6 @@ The certificate page links to `/volunteer?code=...`, which opens the form direct
 - **Personal data:** email and the free text are personal data, stored in D1 only. Unsuccessful applications are to be deleted after 12 months, and any
   application on request (`DELETE FROM volunteer_applications WHERE id = ...`).
 - **Review:** `python scripts/suggestions.py volunteers` lists new applications; `python scripts/suggestions.py vmark ID accepted|declined|waitlist|new [NOTE]` records the decision.
+- **Deletion:** the form promises deletion after 12 months for anyone not accepted, and on request through the feedback form or Discord. Run `python scripts/suggestions.py vold` now and then (monthly is enough) to list the expired ones, and `python scripts/suggestions.py vdelete ID` to remove one.
+- **Rules kept on purpose:** volunteers do not speak for the site in public or to the press without a maintainer's agreement for that task (outreach runs on approved messages); the form asks no stance question, since the test and the motivation box cover it; names on the site are stored as a preference only until volunteers are listed.
 - **Switching it on:** `npx wrangler d1 execute wts-suggestions --remote --file infra/d1/volunteers.sql`, then deploy. It needs the certificates table and `HASH_KEY` too.
