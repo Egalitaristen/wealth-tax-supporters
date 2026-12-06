@@ -28,6 +28,7 @@ First written 2026-10-22 (run R001). Seed pass, national level focus with comple
   - *Glocalities / Millionaires for Humanity Poll (May 2021):* Found 79% support among Indonesian respondents for a 1% annual wealth tax on fortunes above IDR 140 billion ($10 million).
 
 ## 3. Legislatures and where their records are
+- Records run R006 (2026-12-06, guide `skill/references/records/indonesia.md`): the DPR portal's title search shows no RUU on a net-wealth, inheritance or super-rich tax, and 36 DPR e-media news articles from twelve search terms contain no wealth-tax proposal. Not read: the Komisi XI and plenary risalah PDFs (`berkas.dpr.go.id` blocks scripts), speeches, the members tab, Prolegnas lists, committee hearings.
 - **Dewan Perwakilan Rakyat Republik Indonesia (DPR RI):**
   - Official Portal: `https://www.dpr.go.id/`
   - Legislative Information & Bills (SILEG): `https://www.dpr.go.id/uu/prolegnas`
