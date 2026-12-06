@@ -1121,7 +1121,7 @@ def referenced_countries():
     return out
 
 
-PAGE_ROUTES = {"/", "/countries", "/parliaments", "/directory", "/resources", "/method", "/about", "/contribute", "/calculator", "/feedback", "/report", "/arguments", "/changelog"}
+PAGE_ROUTES = {"/", "/countries", "/parliaments", "/directory", "/resources", "/method", "/about", "/contribute", "/calculator", "/feedback", "/report", "/quiz", "/certificate", "/arguments", "/changelog"}
 
 
 def check_argument_links(args, full, stories, preview):
@@ -1660,6 +1660,15 @@ def share_pages(out, base, countries, full, unique=None, bodies=(), resources=()
           "Something broken, confusing or missing? Send feedback or report a bug. No account needed.",
           "feedback", "Feedback and bug reports", lambda o: cards.page_card(o, "Feedback", "Tell us what to fix or improve", "Feedback, ideas and bug reports. No account needed.",
                                     [("1", "Report a bug"), ("2", "Suggest an improvement"), ("3", "Flag a mistake")]))
+
+    write("/quiz", "The wealth tax knowledge test · Wealth Tax Supporters",
+          "Twenty open-book questions on the arguments for a wealth tax. Pass and claim a certificate with your name on it.",
+          "quiz", "The wealth tax knowledge test", lambda o: cards.page_card(o, "Knowledge test", "Know the case. Earn the certificate.", "Twenty open-book questions on the arguments for a wealth tax. Pass and claim a certificate.",
+                                    [("1", "Read the arguments"), ("2", "Answer twenty questions"), ("3", "Claim your certificate")]))
+    write("/certificate", "Wealth tax knowledge certificate · Wealth Tax Supporters",
+          "Check a Wealth Tax Supporters knowledge certificate by its code.",
+          "certificate", "Wealth tax knowledge certificate", lambda o: cards.page_card(o, "Certificate", "Check a certificate", "Enter a certificate code to see who earned it and when.",
+                                    [("1", "Enter the code"), ("2", "See the name and date")]))
 
     write("/calculator", "Wealth tax bracket calculator · Wealth Tax Supporters",
           "Try real wealth taxes, in force, ended and proposed, from Spain and Norway to the US and Germany, or set your own brackets. Only the part above each line is taxed.",

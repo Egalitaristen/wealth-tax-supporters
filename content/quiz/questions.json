@@ -1,0 +1,1659 @@
+{
+ "version": 1,
+ "draw": 20,
+ "pass": 16,
+ "questions": [
+  {
+   "id": "q001",
+   "page": "why-tax-wealth",
+   "kind": "fact",
+   "fact": "Billionaire wealth, growth a year",
+   "check": "7.1%",
+   "text": "Since 1987, about how fast has billionaire wealth grown each year after inflation, compared with average income?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 7.1% a year, against 1.3% for average income"
+    },
+    {
+     "id": "b",
+     "text": "About 3% a year, the same as average income"
+    },
+    {
+     "id": "c",
+     "text": "About 1.3% a year, against 7.1% for average income"
+    },
+    {
+     "id": "d",
+     "text": "About 12% a year, against 6% for average income"
+    }
+   ],
+   "answer": "a",
+   "explain": "Fortunes at the top compound more than five times as fast as the income most people live on."
+  },
+  {
+   "id": "q002",
+   "page": "why-tax-wealth",
+   "kind": "fact",
+   "fact": "Tax paid by billionaires today",
+   "check": "0.3%",
+   "text": "About how much of their wealth do billionaires pay in individual taxes each year today?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 3%"
+    },
+    {
+     "id": "b",
+     "text": "About 12%"
+    },
+    {
+     "id": "c",
+     "text": "About 25%"
+    },
+    {
+     "id": "d",
+     "text": "About 0.3%"
+    }
+   ],
+   "answer": "d",
+   "explain": "About 0.3% of their wealth, about 4% of their income. A teacher or a nurse pays far more of what they own."
+  },
+  {
+   "id": "q003",
+   "page": "why-tax-wealth",
+   "kind": "fact",
+   "fact": "The 25 richest Americans",
+   "check": "13.6",
+   "text": "Between 2014 and 2018 the wealth of the 25 richest Americans rose by $401 billion. About how much federal income tax did they pay over the same years?",
+   "options": [
+    {
+     "id": "a",
+     "text": "$250 billion"
+    },
+    {
+     "id": "b",
+     "text": "$401 billion"
+    },
+    {
+     "id": "c",
+     "text": "$13.6 billion"
+    },
+    {
+     "id": "d",
+     "text": "$100 billion"
+    }
+   ],
+   "answer": "c",
+   "explain": "Their fortunes grew as shares that were never sold, so almost none of the growth showed up as taxable income."
+  },
+  {
+   "id": "q004",
+   "page": "why-tax-wealth",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "Why does an income tax miss the largest fortunes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Billionaires hide it all in offshore accounts that no country can see"
+    },
+    {
+     "id": "b",
+     "text": "Income tax rates are always set too low by law"
+    },
+    {
+     "id": "c",
+     "text": "Billionaires earn nothing and so owe nothing"
+    },
+    {
+     "id": "d",
+     "text": "Their growth is mostly unsold shares and their owners live on loans, so little of it ever counts as income"
+    }
+   ],
+   "answer": "d",
+   "explain": "Income tax sees only what is paid out to you. Unsold shares and borrowing against them never show up as income."
+  },
+  {
+   "id": "q005",
+   "page": "why-tax-wealth",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "Which is the stronger reply to \"Why tax wealth at all? We already tax income, spending and property\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is true that we already tax enough, but a wealth tax is fairer"
+    },
+    {
+     "id": "b",
+     "text": "Because other countries do it too"
+    },
+    {
+     "id": "c",
+     "text": "Because billionaires can afford to pay more"
+    },
+    {
+     "id": "d",
+     "text": "Each of those taxes misses the thing a wealth tax is built to reach: fortunes that grow without being paid out"
+    }
+   ],
+   "answer": "d",
+   "explain": "The case is about what the existing taxes cannot see, not about who can afford it or what others do."
+  },
+  {
+   "id": "q006",
+   "page": "why-tax-wealth",
+   "kind": "fact",
+   "fact": "Wealth of the richest 0.0001%",
+   "check": "13%",
+   "text": "The wealth of the richest 0.0001% of households has gone from 3% of world GDP in 1987 to more than what share in 2024?",
+   "options": [
+    {
+     "id": "a",
+     "text": "13%"
+    },
+    {
+     "id": "b",
+     "text": "5%"
+    },
+    {
+     "id": "c",
+     "text": "8%"
+    },
+    {
+     "id": "d",
+     "text": "20%"
+    }
+   ],
+   "answer": "a",
+   "explain": "A tiny group now holds a share of world output that has more than quadrupled in about 40 years."
+  },
+  {
+   "id": "q007",
+   "page": "double-taxation",
+   "kind": "fact",
+   "fact": "US billionaire wealth that is unrealised gains",
+   "check": "2.7",
+   "text": "In 2021, how much of US billionaires' $4.25 trillion of wealth was unrealised gains, shares and assets that had never been sold or taxed?",
+   "options": [
+    {
+     "id": "a",
+     "text": "$2.7 trillion"
+    },
+    {
+     "id": "b",
+     "text": "$0.4 trillion"
+    },
+    {
+     "id": "c",
+     "text": "$1.1 trillion"
+    },
+    {
+     "id": "d",
+     "text": "$4.0 trillion"
+    }
+   ],
+   "answer": "a",
+   "explain": "More than half of billionaire wealth is gains nobody has sold, so it has never been taxed once, let alone twice."
+  },
+  {
+   "id": "q008",
+   "page": "double-taxation",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What is the best answer to \"A wealth tax is double taxation, because the money was already taxed when it was earned\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wealth taxes only apply to income that has already been taxed twice"
+    },
+    {
+     "id": "b",
+     "text": "The money was earned illegally, so double taxation is fair"
+    },
+    {
+     "id": "c",
+     "text": "Most of a billionaire's growth was never taxed at all, and every tax, from sales tax to property tax, falls on money taxed before"
+    },
+    {
+     "id": "d",
+     "text": "It is double taxation, but the revenue is worth it"
+    }
+   ],
+   "answer": "c",
+   "explain": "The argument fails on facts and on logic: the gains were never taxed, and by this logic every tax would be double taxation."
+  },
+  {
+   "id": "q009",
+   "page": "double-taxation",
+   "kind": "fact",
+   "fact": "The minimum tax",
+   "check": "owes nothing extra",
+   "text": "Under the billionaire minimum tax described on the site, what does a person owe who already pays 2% of their wealth in income tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Another 2%"
+    },
+    {
+     "id": "b",
+     "text": "Half the minimum tax"
+    },
+    {
+     "id": "c",
+     "text": "A flat fee of $1 million"
+    },
+    {
+     "id": "d",
+     "text": "Nothing extra"
+    }
+   ],
+   "answer": "d",
+   "explain": "The minimum tax credits what is already paid, so only people paying less than the floor pay the difference."
+  },
+  {
+   "id": "q010",
+   "page": "double-taxation",
+   "kind": "fact",
+   "fact": "Share of pre-tax profit the 400 richest",
+   "check": "19%",
+   "text": "What share of the pre-tax profit of the 400 richest Americans' listed companies was paid out as dividends in 2018 to 2020?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Almost none"
+    },
+    {
+     "id": "b",
+     "text": "About 19%"
+    },
+    {
+     "id": "c",
+     "text": "About 60%"
+    },
+    {
+     "id": "d",
+     "text": "About 90%"
+    }
+   ],
+   "answer": "b",
+   "explain": "Most profit stays inside the company, where the owner's wealth grows untaxed."
+  },
+  {
+   "id": "q011",
+   "page": "double-taxation",
+   "kind": "fact",
+   "fact": "A 1% tax on the stock",
+   "check": "20%",
+   "text": "A 1% annual tax on a stock raises the same as what tax on a 5% return?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A 5% tax on the return"
+    },
+    {
+     "id": "b",
+     "text": "A 1% tax on the return"
+    },
+    {
+     "id": "c",
+     "text": "A 50% tax on the return"
+    },
+    {
+     "id": "d",
+     "text": "A 20% tax on the return"
+    }
+   ],
+   "answer": "d",
+   "explain": "1% of the stock is one fifth of a 5% return, which is why a small wealth tax can match a large tax on income."
+  },
+  {
+   "id": "q012",
+   "page": "europe-repealed-it",
+   "kind": "fact",
+   "fact": "OECD countries with a net wealth tax",
+   "check": "12 in 1990",
+   "text": "How many OECD countries had a net wealth tax in 1990, and how many in 2017?",
+   "options": [
+    {
+     "id": "a",
+     "text": "12 in 1990 and 4 in 2017"
+    },
+    {
+     "id": "b",
+     "text": "4 in 1990 and 12 in 2017"
+    },
+    {
+     "id": "c",
+     "text": "20 in 1990 and 15 in 2017"
+    },
+    {
+     "id": "d",
+     "text": "12 in 1990 and 12 in 2017"
+    }
+   ],
+   "answer": "a",
+   "explain": "Many European governments scrapped their wealth taxes. The register's reading: the old designs were riddled with exemptions, so they gave them up instead of fixing them."
+  },
+  {
+   "id": "q013",
+   "page": "europe-repealed-it",
+   "kind": "fact",
+   "fact": "France, revenue lost by replacing it",
+   "check": "3.1 billion",
+   "text": "According to the state's own evaluators, how much revenue did France lose in 2018 by replacing its wealth tax with a real estate tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About €30 billion"
+    },
+    {
+     "id": "b",
+     "text": "About €3.1 billion"
+    },
+    {
+     "id": "c",
+     "text": "About €0.3 billion"
+    },
+    {
+     "id": "d",
+     "text": "Nothing, the new tax raised more"
+    }
+   ],
+   "answer": "b",
+   "explain": "The wealth tax had raised €4.2 billion in 2017. Replacing it cost the budget billions every year."
+  },
+  {
+   "id": "q014",
+   "page": "europe-repealed-it",
+   "kind": "fact",
+   "fact": "France, rate paid by the richest 0.001%",
+   "check": "0.1%",
+   "text": "Under the old French wealth tax, with a top rate of 1.5%, what share of their wealth did the richest 0.001% actually pay in 2017?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 1.5%"
+    },
+    {
+     "id": "b",
+     "text": "About 0.75%"
+    },
+    {
+     "id": "c",
+     "text": "About 3%"
+    },
+    {
+     "id": "d",
+     "text": "About 0.1%"
+    }
+   ],
+   "answer": "d",
+   "explain": "Exemptions and caps let the very richest pay a fraction of the headline rate. That is a flaw of design, not a flaw of the idea."
+  },
+  {
+   "id": "q015",
+   "page": "europe-repealed-it",
+   "kind": "fact",
+   "fact": "Norway, wealth tax receipts from 2021",
+   "check": "72%",
+   "text": "By how much did Norway's wealth tax receipts rise between 2021 and 2024?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 7%"
+    },
+    {
+     "id": "b",
+     "text": "They fell by about 20%"
+    },
+    {
+     "id": "c",
+     "text": "They stayed flat"
+    },
+    {
+     "id": "d",
+     "text": "About 72%"
+    }
+   ],
+   "answer": "d",
+   "explain": "From NOK 18.5 billion to NOK 31.8 billion, in the same years the rich were said to be leaving."
+  },
+  {
+   "id": "q016",
+   "page": "europe-repealed-it",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What does the register say is the main reason several European wealth taxes were ended?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The courts everywhere struck them down"
+    },
+    {
+     "id": "b",
+     "text": "They raised too much money"
+    },
+    {
+     "id": "c",
+     "text": "Flaws in their design, such as exemptions, old valuations and income caps, that let the richest off"
+    },
+    {
+     "id": "d",
+     "text": "The idea itself was shown to be unworkable"
+    }
+   ],
+   "answer": "c",
+   "explain": "Governments scrapped the taxes instead of fixing them. The design is the lesson, not the repeal."
+  },
+  {
+   "id": "q017",
+   "page": "family-firms",
+   "kind": "fact",
+   "fact": "People a $1 billion minimum tax reaches",
+   "check": "3,000",
+   "text": "About how many people on Earth would a $1 billion minimum tax reach?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 3 million"
+    },
+    {
+     "id": "b",
+     "text": "About 30 million"
+    },
+    {
+     "id": "c",
+     "text": "About 3,000"
+    },
+    {
+     "id": "d",
+     "text": "About 300,000"
+    }
+   ],
+   "answer": "c",
+   "explain": "A threshold of a billion dollars is set far above any bakery, farm or family firm."
+  },
+  {
+   "id": "q018",
+   "page": "family-firms",
+   "kind": "fact",
+   "fact": "Share of people assessed who paid wealth tax in Norway",
+   "check": "15.0%",
+   "text": "In 2024, what share of the people assessed in Norway actually paid wealth tax, at a threshold of NOK 1.9 million?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 15% (719,007 of 4,805,655)"
+    },
+    {
+     "id": "b",
+     "text": "About 1%"
+    },
+    {
+     "id": "c",
+     "text": "About 50%"
+    },
+    {
+     "id": "d",
+     "text": "About 90%"
+    }
+   ],
+   "answer": "a",
+   "explain": "Even with a low threshold, most Norwegians owe nothing. At a billion dollars, the number who pay is tiny."
+  },
+  {
+   "id": "q019",
+   "page": "family-firms",
+   "kind": "fact",
+   "fact": "Norway, top tax rate on business wealth",
+   "check": "no rise in dividends",
+   "text": "In Norway the top tax rate on business wealth nearly doubled from 2021 to 2023. What happened to firms owned by wealth tax payers?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No rise in dividends, no fall in investment and no rise in bankruptcies"
+    },
+    {
+     "id": "b",
+     "text": "Investment collapsed and many went bankrupt"
+    },
+    {
+     "id": "c",
+     "text": "Dividends doubled"
+    },
+    {
+     "id": "d",
+     "text": "Most moved abroad"
+    }
+   ],
+   "answer": "a",
+   "explain": "The feared damage to family firms did not show up in the data."
+  },
+  {
+   "id": "q020",
+   "page": "family-firms",
+   "kind": "fact",
+   "fact": "US farm estates owing federal estate tax",
+   "check": "141",
+   "text": "How many US farm estates owed federal estate tax in 2024?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 1 in 3"
+    },
+    {
+     "id": "b",
+     "text": "About 1 in 10"
+    },
+    {
+     "id": "c",
+     "text": "About 1 in 100"
+    },
+    {
+     "id": "d",
+     "text": "141 of 41,104, about 0.3%"
+    }
+   ],
+   "answer": "d",
+   "explain": "The picture of a farm lost to taxes is rare even under the estate tax, a tax that starts far lower than a billion dollars."
+  },
+  {
+   "id": "q021",
+   "page": "family-firms",
+   "kind": "fact",
+   "fact": "US estate tax on a business",
+   "check": "14 years",
+   "text": "How long can an estate pay US federal estate tax on a business in instalments?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Not at all, it is due in 30 days"
+    },
+    {
+     "id": "b",
+     "text": "Up to 2 years"
+    },
+    {
+     "id": "c",
+     "text": "Up to 50 years"
+    },
+    {
+     "id": "d",
+     "text": "Up to 14 years"
+    }
+   ],
+   "answer": "d",
+   "explain": "Deferral for illiquid owners already exists in law, so a tax need not force a sale."
+  },
+  {
+   "id": "q022",
+   "page": "hurts-growth",
+   "kind": "fact",
+   "fact": "Return on billionaires' wealth, before tax",
+   "check": "5.5%",
+   "text": "Before tax, billionaires' wealth earns about 7.5% a year. About what return is left after a 2% minimum tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 0.5%"
+    },
+    {
+     "id": "b",
+     "text": "About 5.5%"
+    },
+    {
+     "id": "c",
+     "text": "About 2%"
+    },
+    {
+     "id": "d",
+     "text": "About 7.2%"
+    }
+   ],
+   "answer": "b",
+   "explain": "A 2% minimum tax still leaves a billionaire a healthy return, and investment does not stop because 5.5% is lower than 7.5%."
+  },
+  {
+   "id": "q023",
+   "page": "hurts-growth",
+   "kind": "fact",
+   "fact": "Six countries that repealed",
+   "check": "did not rise",
+   "text": "In six countries that repealed their wealth tax, what happened to growth per person in the following ten years, relative to the OECD?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It did not rise in any of them"
+    },
+    {
+     "id": "b",
+     "text": "It rose sharply in all of them"
+    },
+    {
+     "id": "c",
+     "text": "It fell sharply in all of them"
+    },
+    {
+     "id": "d",
+     "text": "It doubled on average"
+    }
+   ],
+   "answer": "a",
+   "explain": "Repeal was supposed to unleash growth. The register finds no sign of it."
+  },
+  {
+   "id": "q024",
+   "page": "hurts-growth",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "Is a wealth tax charged on the company or on its owner's holding?",
+   "options": [
+    {
+     "id": "a",
+     "text": "On the company's payroll"
+    },
+    {
+     "id": "b",
+     "text": "On the company's exports"
+    },
+    {
+     "id": "c",
+     "text": "On the owner's holding, not on the company"
+    },
+    {
+     "id": "d",
+     "text": "On the company's profit"
+    }
+   ],
+   "answer": "c",
+   "explain": "That is why it behaves differently from a corporate tax: the firm's investment decisions are not what is being taxed."
+  },
+  {
+   "id": "q025",
+   "page": "hurts-growth",
+   "kind": "fact",
+   "fact": "Public investment of 1% of GDP",
+   "check": "1.5%",
+   "text": "According to the page, public investment of 1% of GDP raises output by about how much after four years?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 0.1%"
+    },
+    {
+     "id": "b",
+     "text": "About 10%"
+    },
+    {
+     "id": "c",
+     "text": "Nothing measurable"
+    },
+    {
+     "id": "d",
+     "text": "About 1.5%"
+    }
+   ],
+   "answer": "d",
+   "explain": "Revenue is not only a transfer: well-chosen public investment pays back in output."
+  },
+  {
+   "id": "q026",
+   "page": "it-will-spread",
+   "kind": "fact",
+   "fact": "The line of a $1 billion minimum tax",
+   "check": "5,184",
+   "text": "A $1 billion minimum tax sits about how many times above the net worth of the typical American family?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 500 times"
+    },
+    {
+     "id": "b",
+     "text": "About 5 million times"
+    },
+    {
+     "id": "c",
+     "text": "About 5,000 times (5,184)"
+    },
+    {
+     "id": "d",
+     "text": "About 50 times"
+    }
+   ],
+   "answer": "c",
+   "explain": "The threshold is a number in the law, and indexing it keeps the tax away from ordinary households."
+  },
+  {
+   "id": "q027",
+   "page": "it-will-spread",
+   "kind": "fact",
+   "fact": "Norway, threshold for one person",
+   "check": "1.9 million",
+   "text": "How did Norway's wealth tax threshold for one person change between 2000 and 2026?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It stayed the same"
+    },
+    {
+     "id": "b",
+     "text": "It was abolished and then restored at NOK 10,000"
+    },
+    {
+     "id": "c",
+     "text": "It rose from NOK 120,000 to NOK 1.9 million"
+    },
+    {
+     "id": "d",
+     "text": "It fell from NOK 1.9 million to NOK 120,000"
+    }
+   ],
+   "answer": "c",
+   "explain": "Parliaments have raised thresholds far more often than they have lowered them. Spain's raised exemption cut taxpayers from 981,498 to 188,680."
+  },
+  {
+   "id": "q028",
+   "page": "it-will-spread",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What decides who pays a wealth tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A person's income"
+    },
+    {
+     "id": "b",
+     "text": "A person's age"
+    },
+    {
+     "id": "c",
+     "text": "A number in the law, which parliament sets and can index"
+    },
+    {
+     "id": "d",
+     "text": "The tax authority's discretion each year"
+    }
+   ],
+   "answer": "c",
+   "explain": "A high threshold means a small, wealthy group pays. Nothing in the design makes it creep down."
+  },
+  {
+   "id": "q029",
+   "page": "no-cash",
+   "kind": "fact",
+   "fact": "Listed shares in the wealth of the 400 richest",
+   "check": "42%",
+   "text": "What share of the 400 richest Americans' wealth is held in listed shares, so that a 2% tax equals one share in twenty?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 90%"
+    },
+    {
+     "id": "b",
+     "text": "About 100%"
+    },
+    {
+     "id": "c",
+     "text": "About 42%"
+    },
+    {
+     "id": "d",
+     "text": "About 5%"
+    }
+   ],
+   "answer": "c",
+   "explain": "Listed shares can be sold, lent against or paid as dividends. A 2% tax means selling a twentieth of the shares at most."
+  },
+  {
+   "id": "q030",
+   "page": "no-cash",
+   "kind": "fact",
+   "fact": "Norway, deferral of wealth tax on business assets",
+   "check": "three years",
+   "text": "How does Norway let owners defer wealth tax on business assets?",
+   "options": [
+    {
+     "id": "a",
+     "text": "For up to three years, at the policy rate plus 5 points"
+    },
+    {
+     "id": "b",
+     "text": "It does not allow deferral"
+    },
+    {
+     "id": "c",
+     "text": "Forever, free of interest"
+    },
+    {
+     "id": "d",
+     "text": "Only for farms"
+    }
+   ],
+   "answer": "a",
+   "explain": "Deferral rules already exist, so a wealth tax need not force anyone to sell a business."
+  },
+  {
+   "id": "q031",
+   "page": "no-cash",
+   "kind": "fact",
+   "fact": "Zucman G20 design for billionaires",
+   "check": "Five",
+   "text": "Zucman's G20 design for billionaires lets them pay in how many equal annual instalments?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Five"
+    },
+    {
+     "id": "b",
+     "text": "One"
+    },
+    {
+     "id": "c",
+     "text": "Two"
+    },
+    {
+     "id": "d",
+     "text": "Twenty"
+    }
+   ],
+   "answer": "a",
+   "explain": "A payment plan is built into the design, which answers the \"asset-rich, cash-poor\" objection."
+  },
+  {
+   "id": "q032",
+   "page": "no-cash",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What is the best answer to \"They are asset-rich and cash-poor, so a wealth tax would force them to sell\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A 2% minimum tax takes about a quarter of what their wealth earns; they can borrow, and instalments and deferral already exist"
+    },
+    {
+     "id": "b",
+     "text": "Billionaires should simply sell their assets"
+    },
+    {
+     "id": "c",
+     "text": "They are not really cash-poor, and the objection is invented"
+    },
+    {
+     "id": "d",
+     "text": "A wealth tax would be paid in company shares only"
+    }
+   ],
+   "answer": "a",
+   "explain": "The tax is smaller than the return, billionaires can borrow, and the law already has deferral. The objection does not survive the arithmetic."
+  },
+  {
+   "id": "q033",
+   "page": "nobel-laureates",
+   "kind": "fact",
+   "fact": "Economics laureates in the register",
+   "check": "8",
+   "text": "How many winners of the Nobel prize in economics does the register list as backing a tax on the largest fortunes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Twenty"
+    },
+    {
+     "id": "b",
+     "text": "Eight"
+    },
+    {
+     "id": "c",
+     "text": "One"
+    },
+    {
+     "id": "d",
+     "text": "Three"
+    }
+   ],
+   "answer": "b",
+   "explain": "Their prizes cover markets, trade, poverty and why countries get rich, so the idea is not fringe."
+  },
+  {
+   "id": "q034",
+   "page": "nobel-laureates",
+   "kind": "fact",
+   "fact": "Revenue of a 2% minimum tax on about 3,000",
+   "check": "250",
+   "text": "Roughly how much a year would a 2% minimum tax on about 3,000 billionaires raise?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About $2.5 trillion"
+    },
+    {
+     "id": "b",
+     "text": "About $250 billion"
+    },
+    {
+     "id": "c",
+     "text": "About $2.5 billion"
+    },
+    {
+     "id": "d",
+     "text": "About $25 billion"
+    }
+   ],
+   "answer": "b",
+   "explain": "The register's pages give the range as $200 to $250 billion a year."
+  },
+  {
+   "id": "q035",
+   "page": "nobel-laureates",
+   "kind": "fact",
+   "fact": "Signers of the July 2025 letter to France",
+   "check": "7",
+   "text": "To whom did seven economics laureates write in July 2025, asking for a minimum tax of 2% a year on billionaire wealth?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Canada"
+    },
+    {
+     "id": "b",
+     "text": "The European Central Bank"
+    },
+    {
+     "id": "c",
+     "text": "The Swiss National Bank"
+    },
+    {
+     "id": "d",
+     "text": "France"
+    }
+   ],
+   "answer": "d",
+   "explain": "The same group wrote to California voters in September 2026. The letters are public."
+  },
+  {
+   "id": "q036",
+   "page": "not-enough",
+   "kind": "fact",
+   "fact": "A 2% minimum tax on about 3,000 billionaires",
+   "check": "$200 billion to $250 billion",
+   "text": "About how much a year would a 2% minimum tax on about 3,000 billionaires raise?",
+   "options": [
+    {
+     "id": "a",
+     "text": "$2 to $5 billion"
+    },
+    {
+     "id": "b",
+     "text": "$20 to $30 billion"
+    },
+    {
+     "id": "c",
+     "text": "$2 trillion"
+    },
+    {
+     "id": "d",
+     "text": "$200 to $250 billion"
+    }
+   ],
+   "answer": "d",
+   "explain": "That is about 0.2% of world GDP, raised from a group of about 3,000 people."
+  },
+  {
+   "id": "q037",
+   "page": "not-enough",
+   "kind": "fact",
+   "fact": "Norway's wealth tax, 2024",
+   "check": "31.8",
+   "text": "How much did Norway's wealth tax raise in 2024?",
+   "options": [
+    {
+     "id": "a",
+     "text": "NOK 318 billion"
+    },
+    {
+     "id": "b",
+     "text": "Nothing, it was suspended"
+    },
+    {
+     "id": "c",
+     "text": "NOK 31.8 billion from 719,007 payers, 0.59% of GDP"
+    },
+    {
+     "id": "d",
+     "text": "NOK 0.3 billion"
+    }
+   ],
+   "answer": "c",
+   "explain": "A country of five million raised about 0.6% of GDP, with a threshold far below a billion dollars."
+  },
+  {
+   "id": "q038",
+   "page": "not-enough",
+   "kind": "fact",
+   "fact": "Net wealth taxes in the OECD, 2016",
+   "check": "1.0%",
+   "text": "In the OECD in 2016, net wealth taxes raised between what range of GDP?",
+   "options": [
+    {
+     "id": "a",
+     "text": "From 0.2% in Spain to 1.0% in Switzerland"
+    },
+    {
+     "id": "b",
+     "text": "From 5% to 10%"
+    },
+    {
+     "id": "c",
+     "text": "From 0.01% to 0.02%"
+    },
+    {
+     "id": "d",
+     "text": "More than 3% everywhere"
+    }
+   ],
+   "answer": "a",
+   "explain": "Even old, leaky designs raised meaningful sums, and the best-run ones raised about 1% of GDP."
+  },
+  {
+   "id": "q039",
+   "page": "not-enough",
+   "kind": "fact",
+   "fact": "California's one-time 5% tax",
+   "check": "100 billion",
+   "text": "What did a one-time 5% tax on 250 California billionaires raise, according to the page?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About $1 trillion"
+    },
+    {
+     "id": "b",
+     "text": "About $100 billion, as much as a 5% income tax on every Californian taxpayer"
+    },
+    {
+     "id": "c",
+     "text": "About $1 billion"
+    },
+    {
+     "id": "d",
+     "text": "About $10 billion"
+    }
+   ],
+   "answer": "b",
+   "explain": "A very small group can fund what would otherwise need a levy on millions of households."
+  },
+  {
+   "id": "q040",
+   "page": "they-will-leave",
+   "kind": "fact",
+   "fact": "People who left Norway because of the 2021 to 2024",
+   "check": "100",
+   "text": "About how many people left Norway because of the 2021 to 2024 wealth tax reforms?",
+   "options": [
+    {
+     "id": "a",
+     "text": "More than 100,000"
+    },
+    {
+     "id": "b",
+     "text": "At most 100"
+    },
+    {
+     "id": "c",
+     "text": "About 5,000"
+    },
+    {
+     "id": "d",
+     "text": "About 50,000"
+    }
+   ],
+   "answer": "b",
+   "explain": "Almost all in 2022 and 2023, and they took only about 2% off the revenue."
+  },
+  {
+   "id": "q041",
+   "page": "they-will-leave",
+   "kind": "fact",
+   "fact": "Revenue lost to that emigration",
+   "check": "2%",
+   "text": "How much revenue did Norway lose to that emigration?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About half of revenue"
+    },
+    {
+     "id": "b",
+     "text": "All of it"
+    },
+    {
+     "id": "c",
+     "text": "About 2% of revenue"
+    },
+    {
+     "id": "d",
+     "text": "About 20% of revenue"
+    }
+   ],
+   "answer": "c",
+   "explain": "Receipts rose 71.5% instead of 75%. The tax kept growing."
+  },
+  {
+   "id": "q042",
+   "page": "they-will-leave",
+   "kind": "fact",
+   "fact": "Share of the world's billionaires who live",
+   "check": "90%",
+   "text": "What share of the world's billionaires live in their country of citizenship?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fewer than 10%"
+    },
+    {
+     "id": "b",
+     "text": "More than 90%"
+    },
+    {
+     "id": "c",
+     "text": "About 50%"
+    },
+    {
+     "id": "d",
+     "text": "About 25%"
+    }
+   ],
+   "answer": "b",
+   "explain": "Most people stay where their family, language, firm and assets are. Leaving is rare, and exit taxes follow those who go."
+  },
+  {
+   "id": "q043",
+   "page": "they-will-leave",
+   "kind": "fact",
+   "fact": "France, wealth tax payers who left each year",
+   "check": "0.2%",
+   "text": "In France, what share of wealth tax payers left each year under the old tax and under its replacement?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 0.2% in both cases"
+    },
+    {
+     "id": "b",
+     "text": "About 20% under the old tax, 2% under the new one"
+    },
+    {
+     "id": "c",
+     "text": "About 5% under the old tax, 0.2% under the new one"
+    },
+    {
+     "id": "d",
+     "text": "About 1% under the old tax, 10% under the new one"
+    }
+   ],
+   "answer": "a",
+   "explain": "The wealth tax was not what drove people out of France, and removing it did not bring them back."
+  },
+  {
+   "id": "q044",
+   "page": "they-will-leave",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What is an exit tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A ban on leaving the country"
+    },
+    {
+     "id": "b",
+     "text": "A tax on the gains of someone who leaves the country, so moving does not erase what they owe"
+    },
+    {
+     "id": "c",
+     "text": "A tax paid by tourists when leaving the country"
+    },
+    {
+     "id": "d",
+     "text": "A fee for renouncing citizenship"
+    }
+   ],
+   "answer": "b",
+   "explain": "Exit taxes follow leavers for years, which is why a threat to leave is much weaker than it sounds."
+  },
+  {
+   "id": "q045",
+   "page": "unconstitutional",
+   "kind": "fact",
+   "fact": "What Article I says about direct taxes",
+   "check": "population",
+   "text": "What does Article I of the US Constitution say about direct taxes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They are forbidden"
+    },
+    {
+     "id": "b",
+     "text": "They need a two-thirds vote in the Senate"
+    },
+    {
+     "id": "c",
+     "text": "They may only be levied by the states"
+    },
+    {
+     "id": "d",
+     "text": "They must be divided among the states by population"
+    }
+   ],
+   "answer": "d",
+   "explain": "A rule about sharing, not a ban. Congress can draft around it, and has passed apportioned property taxes before."
+  },
+  {
+   "id": "q046",
+   "page": "unconstitutional",
+   "kind": "fact",
+   "fact": "Moore v. United States",
+   "check": "not deciding",
+   "text": "In Moore v. United States (20 June 2024), what did the Supreme Court say about taxes on wealth or net worth?",
+   "options": [
+    {
+     "id": "a",
+     "text": "That they are constitutional"
+    },
+    {
+     "id": "b",
+     "text": "That only Congress may not tax them"
+    },
+    {
+     "id": "c",
+     "text": "That it was not deciding them"
+    },
+    {
+     "id": "d",
+     "text": "That they are unconstitutional"
+    }
+   ],
+   "answer": "c",
+   "explain": "The decision left the question open, despite what headlines said."
+  },
+  {
+   "id": "q047",
+   "page": "unconstitutional",
+   "kind": "fact",
+   "fact": "Spain, Constitutional Court",
+   "check": "7 judges to 4",
+   "text": "What did Spain's Constitutional Court decide on 7 November 2023 about the tax on great fortunes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It referred the tax to the EU court"
+    },
+    {
+     "id": "b",
+     "text": "It suspended the tax for a year"
+    },
+    {
+     "id": "c",
+     "text": "It dismissed the challenge, 7 judges to 4"
+    },
+    {
+     "id": "d",
+     "text": "It struck the tax down"
+    }
+   ],
+   "answer": "c",
+   "explain": "A court abroad looked at a wealth tax directly and let it stand."
+  },
+  {
+   "id": "q048",
+   "page": "unconstitutional",
+   "kind": "fact",
+   "fact": "France, Conseil constitutionnel",
+   "check": "respect property rights",
+   "text": "In 2012, the French Conseil constitutionnel looked at the top rate of 1.5% on wealth. What did it hold?",
+   "options": [
+    {
+     "id": "a",
+     "text": "That it needed a referendum"
+    },
+    {
+     "id": "b",
+     "text": "That it applied only to non-citizens"
+    },
+    {
+     "id": "c",
+     "text": "That it respected property rights"
+    },
+    {
+     "id": "d",
+     "text": "That it was confiscatory and unlawful"
+    }
+   ],
+   "answer": "c",
+   "explain": "Courts have found flaws in design, but none abroad has held that taxing wealth is forbidden."
+  },
+  {
+   "id": "q049",
+   "page": "we-already-tax-property",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What is the main weakness of a property tax as a way to reach large fortunes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It cannot be collected"
+    },
+    {
+     "id": "b",
+     "text": "Billionaires own no property"
+    },
+    {
+     "id": "c",
+     "text": "It charges homes, the middle class's main asset, and misses the shares and businesses where big fortunes sit"
+    },
+    {
+     "id": "d",
+     "text": "It is always set too high"
+    }
+   ],
+   "answer": "c",
+   "explain": "Wealth in homes is 60% of the middle of Norway's distribution but 28% for the richest tenth."
+  },
+  {
+   "id": "q050",
+   "page": "we-already-tax-property",
+   "kind": "fact",
+   "fact": "France, tax revenue after replacing",
+   "check": "1.29",
+   "text": "After France replaced its wealth tax with a tax on real estate only, how much did it raise in 2018 compared with the 2017 wealth tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About €8 billion, against €4.2 billion"
+    },
+    {
+     "id": "b",
+     "text": "About €4.2 billion, the same"
+    },
+    {
+     "id": "c",
+     "text": "Nothing"
+    },
+    {
+     "id": "d",
+     "text": "About €1.29 billion, against €4.2 billion"
+    }
+   ],
+   "answer": "d",
+   "explain": "A property-only replacement raised about 29% of what the wealth tax did."
+  },
+  {
+   "id": "q051",
+   "page": "we-already-tax-property",
+   "kind": "fact",
+   "fact": "Switzerland, 2024, revenue from the wealth tax",
+   "check": "1.14%",
+   "text": "In Switzerland in 2024, how did revenue from the wealth tax compare with the property tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0.18% of GDP against 1.14%"
+    },
+    {
+     "id": "b",
+     "text": "Equal, 0.5% each"
+    },
+    {
+     "id": "c",
+     "text": "The wealth tax raised nothing"
+    },
+    {
+     "id": "d",
+     "text": "1.14% of GDP against 0.18%"
+    }
+   ],
+   "answer": "d",
+   "explain": "Where both exist, the wealth tax raises far more because it reaches all assets, not only land and buildings."
+  },
+  {
+   "id": "q052",
+   "page": "you-cannot-value-it",
+   "kind": "fact",
+   "fact": "Billionaire wealth held as listed shares",
+   "check": "half",
+   "text": "About what share of billionaire wealth is held in listed shares with a daily price?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About half"
+    },
+    {
+     "id": "b",
+     "text": "Almost none"
+    },
+    {
+     "id": "c",
+     "text": "About a tenth"
+    },
+    {
+     "id": "d",
+     "text": "Almost all"
+    }
+   ],
+   "answer": "a",
+   "explain": "For these assets the valuation question disappears. The rest is valued by rules countries already use."
+  },
+  {
+   "id": "q053",
+   "page": "you-cannot-value-it",
+   "kind": "fact",
+   "fact": "People with a wealth figure in Norway's tax register",
+   "check": "4,805,655",
+   "text": "In 2024, how many people had a wealth figure in Norway's tax register?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 500,000"
+    },
+    {
+     "id": "b",
+     "text": "4,805,655"
+    },
+    {
+     "id": "c",
+     "text": "About 5,000"
+    },
+    {
+     "id": "d",
+     "text": "About 50,000"
+    }
+   ],
+   "answer": "b",
+   "explain": "Norway values the assets of nearly five million people every year. A tax on about 3,000 billionaires is a much smaller job."
+  },
+  {
+   "id": "q054",
+   "page": "you-cannot-value-it",
+   "kind": "fact",
+   "fact": "Norway's value of private business shares",
+   "check": "a tenth",
+   "text": "In Norway's wealth tax base, private business shares are counted at about what share of market value?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About a tenth"
+    },
+    {
+     "id": "b",
+     "text": "About one hundred per cent"
+    },
+    {
+     "id": "c",
+     "text": "About half"
+    },
+    {
+     "id": "d",
+     "text": "About twice"
+    }
+   ],
+   "answer": "a",
+   "explain": "Even so, Norway values the assets of nearly everyone in the country, every year."
+  },
+  {
+   "id": "q055",
+   "page": "you-cannot-value-it",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What is the best answer to \"You can't value private companies, art and land, so a wealth tax can't work\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Half of billionaire wealth has a daily price, and the rest is valued by rules that countries already apply to millions of people"
+    },
+    {
+     "id": "b",
+     "text": "Valuation is not needed, because a wealth tax uses income instead"
+    },
+    {
+     "id": "c",
+     "text": "It is true, so the tax should only apply to shares"
+    },
+    {
+     "id": "d",
+     "text": "Art and land are exempt, so the problem does not arise"
+    }
+   ],
+   "answer": "a",
+   "explain": "The valuation problem is real but solved, and the tax on the largest fortunes starts with the half that is easiest to value."
+  },
+  {
+   "id": "q056",
+   "page": "why-tax-wealth",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "Which of these best describes a billionaire minimum tax?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A ban on owning more than a billion dollars"
+    },
+    {
+     "id": "b",
+     "text": "A floor: a share of net wealth above a very high line, with income and other taxes already paid counted toward it"
+    },
+    {
+     "id": "c",
+     "text": "A tax on every household's savings"
+    },
+    {
+     "id": "d",
+     "text": "A tax on all large companies' profit"
+    }
+   ],
+   "answer": "b",
+   "explain": "It starts at a very high threshold and credits what is paid already."
+  },
+  {
+   "id": "q057",
+   "page": "why-tax-wealth",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What is the difference between a tax on wealth and a tax on income?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wealth is what you own at a point in time; income is what you receive over a period of time"
+    },
+    {
+     "id": "b",
+     "text": "Wealth is what you earn in a year; income is what you own"
+    },
+    {
+     "id": "c",
+     "text": "They are the same thing under different names"
+    },
+    {
+     "id": "d",
+     "text": "Wealth tax applies only to bank deposits"
+    }
+   ],
+   "answer": "a",
+   "explain": "That difference is the whole case: fortunes grow without becoming income."
+  },
+  {
+   "id": "q058",
+   "page": "they-will-leave",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "What is the strongest reply to \"A rich person who pays no wealth tax is worth keeping\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A rich person who pays nothing was never worth keeping"
+    },
+    {
+     "id": "b",
+     "text": "We should offer them tax breaks to make them stay"
+    },
+    {
+     "id": "c",
+     "text": "Nobody should be allowed to leave"
+    },
+    {
+     "id": "d",
+     "text": "It is true, so tax rates should be cut"
+    }
+   ],
+   "answer": "a",
+   "explain": "The case for the tax does not depend on keeping any one person."
+  },
+  {
+   "id": "q059",
+   "page": "europe-repealed-it",
+   "kind": "concept",
+   "fact": null,
+   "check": null,
+   "text": "Which statement about the history of wealth taxes in Europe is closest to the register's reading?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Europe repealed its wealth taxes because voters wanted a lower tax"
+    },
+    {
+     "id": "b",
+     "text": "Many were badly designed with leaks and were repealed instead of being repaired; those that were maintained or redesigned still raise revenue"
+    },
+    {
+     "id": "c",
+     "text": "Wealth taxes were tried everywhere and abandoned because they failed"
+    },
+    {
+     "id": "d",
+     "text": "Wealth taxes were never tried in Europe"
+    }
+   ],
+   "answer": "b",
+   "explain": "The history is about design, not about the idea."
+  }
+ ]
+}

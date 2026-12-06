@@ -1,10 +1,11 @@
 // The site's Worker: static assets for everything, plus two forms that store what people send in D1 (database
 // wts-suggestions) for the maintainers to review: POST /api/suggest (a supporter suggestion, infra/d1/suggestions.sql),
 // POST /api/feedback (feedback or a bug report, infra/d1/feedback.sql) and POST /api/report (a mistake in an entry,
-// infra/d1/reports.sql).
+// infra/d1/reports.sql), plus the knowledge test and its certificates (worker/quiz.js, infra/d1/certificates.sql).
 // No accounts and no contact details: a suggestion is a public figure, a country and links to where they said it.
 
 import {newPath} from './redirects.js';
+import {quizApi} from './quiz.js';
 
 const LIMITS = {name: 200, country: 80, place: 200, links: 2000, said: 3000, page: 300};
 const PER_DAY = 20;  // suggestions one sender can make in a day
@@ -103,6 +104,7 @@ async function report(req, env) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname.startsWith('/api/quiz/')) return quizApi(req, env, url.pathname);
     if (url.pathname === '/api/suggest') {
       try { return await suggest(req, env); } catch (e) { return json({error: 'Something went wrong on our side. Please try again later, or use Discord.'}, 500); }
     }
