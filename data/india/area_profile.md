@@ -20,7 +20,7 @@ Run R001, 2026-10-20. Seed pass. Facts marked [verify] come from a search summar
 
 ## 3. Legislatures and where their records are
 - Lok Sabha and Rajya Sabha: swept in R002 for every sitting day since 2010 (see `skill/references/countries/in.md` for the APIs). Result: no motion or bill with named sponsors since 2015, but 24 speeches by 22 MPs from the CPI(M), CPI, Congress, TMC, BJD, NCP(SP) and DMK (grades A to C), mostly in Budget and Finance Bill debates. Written questions were not read. Hindi-language speeches are not searchable.
-- No wealth-tax private member's bill was found in a first search; the Parliament private-members' lists were not read.
+- Records run R007 (2026-12-06, guide `skill/references/records/india.md`): the Sansad bills register (both houses, nine title terms) shows no private member's bill on a wealth, inheritance or billionaire tax since 2010; the Lok Sabha written-questions API found four questions titled "Wealth Tax" (2009, 2014, 2019, 2022), which are questions to the Government and not support. Not read: Rajya Sabha questions, the text of those four answers, debates after 20 Oct 2026, state assemblies.
 
 ## 4. Parties
 - CPI(M): 2024 manifesto names a general wealth tax and an inheritance tax (cpim.org). CPI: same, via PTI coverage. CPI(ML) Liberation, RSP, Forward Bloc, DMK, TMC, AAP, SP, RJD and the Congress state branches not read.
