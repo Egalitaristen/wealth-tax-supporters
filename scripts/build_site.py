@@ -1121,7 +1121,7 @@ def referenced_countries():
     return out
 
 
-PAGE_ROUTES = {"/", "/countries", "/parliaments", "/directory", "/resources", "/method", "/about", "/contribute", "/calculator", "/feedback", "/report", "/quiz", "/certificate", "/arguments", "/changelog"}
+PAGE_ROUTES = {"/", "/countries", "/parliaments", "/directory", "/resources", "/method", "/about", "/contribute", "/calculator", "/feedback", "/report", "/quiz", "/certificate", "/volunteer", "/arguments", "/changelog"}
 
 
 def check_argument_links(args, full, stories, preview):
@@ -1670,6 +1670,10 @@ def share_pages(out, base, countries, full, unique=None, bodies=(), resources=()
           "certificate", "Wealth tax knowledge certificate", lambda o: cards.page_card(o, "Certificate", "Check a certificate", "Enter a certificate code to see who earned it and when.",
                                     [("1", "Enter the code"), ("2", "See the name and date")]))
 
+    write("/volunteer", "Volunteer · Wealth Tax Supporters",
+          "Help build the register: proofreading, research, outreach, events and more. Pass the knowledge test, then apply.",
+          "volunteer", "Volunteer", lambda o: cards.page_card(o, "Volunteer", "Help make the case", "Proofreading, research, outreach, events and more. Pass the knowledge test, then apply.",
+                                    [("1", "Take the knowledge test"), ("2", "Apply with your certificate"), ("3", "Pick what you help with")]))
     write("/calculator", "Wealth tax bracket calculator · Wealth Tax Supporters",
           "Try real wealth taxes, in force, ended and proposed, from Spain and Norway to the US and Germany, or set your own brackets. Only the part above each line is taxed.",
           "calculator", "Wealth tax bracket calculator", lambda o: cards.calculator_card(o, [

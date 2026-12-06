@@ -11,12 +11,16 @@ Usage:
   python scripts/suggestions.py fmark ID STATUS [NOTE]  STATUS: done | wontfix | new
   python scripts/suggestions.py reports             list new mistake reports (--all for every one)
   python scripts/suggestions.py rmark ID STATUS [NOTE]  STATUS: done | wontfix | new
+  python scripts/suggestions.py volunteers          list new volunteer applications (--all for every one)
+  python scripts/suggestions.py vmark ID STATUS [NOTE]  STATUS: accepted | declined | waitlist | new
+  python scripts/suggestions.py vold                list applications that are not accepted and are over 12 months old (due for deletion)
+  python scripts/suggestions.py vdelete ID          delete one application (an expired one, or on the person's request)
 
 A suggestion is a lead, not evidence: check it against its source with the rules in skill/SKILL.md before adding
 anyone, then mark it. Needs Node.js and a one-time `npx wrangler login`. ID may be the first 8 characters.
 """
 import argparse, csv, json, shutil, subprocess, sys, textwrap
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,7 +63,7 @@ def show(rows):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", nargs="?", default="list", choices=["list", "mark", "export", "feedback", "fmark", "reports", "rmark"])
+    ap.add_argument("cmd", nargs="?", default="list", choices=["list", "mark", "export", "feedback", "fmark", "reports", "rmark", "volunteers", "vmark", "vold", "vdelete"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--all", action="store_true")
     a = ap.parse_args()
@@ -117,6 +121,44 @@ def main():
         d1("UPDATE reports SET status = ?, review_note = ?, reviewed_at = ? WHERE id = ?", a.args[1],
            " ".join(a.args[2:]), datetime.now(timezone.utc).isoformat(timespec="seconds"), found[0]["id"])
         print(f"{found[0]['id'][:8]} marked {a.args[1]}")
+    elif a.cmd == "volunteers":
+        where = "" if a.all else "WHERE status = 'new'"
+        rows = d1(f"SELECT id, created_at, cert_code, name, email, discord, github, country, languages, roles, hours, motivation, experience, affiliations, credit, status, review_note FROM volunteer_applications {where} ORDER BY created_at")
+        for r in rows:
+            print(f"\n[{r['id'][:8]}] {r['created_at'][:16].replace('T', ' ')}  {r['status'].upper()}  certificate {r['cert_code']}")
+            print(f"  {r['name']}  ·  {r['email']}" + (f"  ·  Discord {r['discord']}" if r.get("discord") else "") + (f"  ·  GitHub {r['github']}" if r.get("github") else ""))
+            print(f"  {r.get('country') or 'place not given'}  ·  languages: {r.get('languages') or 'not given'}  ·  hours a week: {r.get('hours') or 'not given'}  ·  name on site: {r['credit']}")
+            print(f"  wants to help with: {r['roles']}")
+            print(textwrap.indent(textwrap.fill(r["motivation"], 100), "  > "))
+            for label, key in (("experience", "experience"), ("connections", "affiliations")):
+                if r.get(key):
+                    print(textwrap.indent(textwrap.fill(f"{label}: {r[key]}", 100), "    "))
+            if r.get("review_note"):
+                print(f"  note: {r['review_note']}")
+        print(f"\n{len(rows)} application(s)")
+    elif a.cmd == "vmark":
+        if len(a.args) < 2 or a.args[1] not in ("accepted", "declined", "waitlist", "new"):
+            sys.exit("Usage: suggestions.py vmark ID accepted|declined|waitlist|new [NOTE]")
+        found = d1("SELECT id FROM volunteer_applications WHERE id LIKE ?", a.args[0] + "%")
+        if len(found) != 1:
+            sys.exit(f"{len(found)} applications match '{a.args[0]}'")
+        d1("UPDATE volunteer_applications SET status = ?, review_note = ?, reviewed_at = ? WHERE id = ?", a.args[1],
+           " ".join(a.args[2:]), datetime.now(timezone.utc).isoformat(timespec="seconds"), found[0]["id"])
+        print(f"{found[0]['id'][:8]} marked {a.args[1]}")
+    elif a.cmd == "vold":
+        cutoff = (datetime.now(timezone.utc) - timedelta(days=365)).isoformat(timespec="seconds")
+        rows = d1("SELECT id, created_at, name, status FROM volunteer_applications WHERE status != 'accepted' AND created_at < ? ORDER BY created_at", cutoff)
+        for r in rows:
+            print(f"[{r['id'][:8]}] {r['created_at'][:10]}  {r['status'].upper()}  {r['name']}")
+        print(f"{len(rows)} application(s) due for deletion" + ("  (python scripts/suggestions.py vdelete ID)" if rows else ""))
+    elif a.cmd == "vdelete":
+        if len(a.args) != 1:
+            sys.exit("Usage: suggestions.py vdelete ID")
+        found = d1("SELECT id, name FROM volunteer_applications WHERE id LIKE ?", a.args[0] + "%")
+        if len(found) != 1:
+            sys.exit(f"{len(found)} applications match '{a.args[0]}'")
+        d1("DELETE FROM volunteer_applications WHERE id = ?", found[0]["id"])
+        print(f"{found[0]['id'][:8]} deleted ({found[0]['name']})")
     elif a.cmd == "export":
         if not a.args:
             sys.exit("Usage: suggestions.py export FILE.csv")
