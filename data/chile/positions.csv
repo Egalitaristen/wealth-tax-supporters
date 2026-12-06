@@ -1,40 +1,104 @@
 position_id,actor_id,body_id,role,party,geo_unit_id,start,end,current,member_ref,checked,source_url
-O00001,A0003,B0001,Deputy,Christian Democratic Party,G0011,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00002,A0004,B0001,Deputy,Communist Party,G0014,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00003,A0005,B0001,Deputy,Democratic Revolution,G0014,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00004,A0006,B0001,Deputy,Communist Party,G0005,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00005,A0007,B0001,Deputy,Socialist Party,G0016,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00006,A0008,B0001,Deputy,Radical Party,G0008,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00007,A0009,B0001,Deputy,Social Green Regionalist Federation,G0007,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00008,A0010,B0001,Deputy,Party for Democracy,G0007,2018-03-11,,y,1077,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00009,A0011,B0001,Deputy,Communist Party,G0014,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00010,A0012,B0001,Deputy,Social Green Regionalist Federation,G0003,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00011,A0021,B0001,Deputy,Social Convergence,G0013,2018-03-11,,,,,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
 O00012,A0022,B0002,Mayor,Communist Party,G0301,,2024,n,,2026-10-30,https://www.adnradio.cl/2026/07/09/modifican-parte-de-las-cautelares-de-daniel-jadue-conservan-la-prohibicion-de-acercarse-al-municipio-y-arresto-domiciliario-nocturno/
-O00013,A0023,B0001,Deputy,Communist Party,G0006,2026-03-11,,y,1122,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00014,A0024,B0001,Deputy,Communist Party,G0014,2026-03-11,,y,1173,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00015,A0025,B0001,Deputy,Communist Party,G0014,2026-03-11,,y,1213,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00016,A0026,B0001,Deputy,Communist Party,G0014,2026-03-11,,y,1159,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00017,A0027,B0001,Deputy,Communist Party,G0005,2026-03-11,,y,1117,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00018,A0028,B0001,Deputy,Independent,G0014,2026-03-11,,y,1074,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00019,A0029,B0001,Deputy,Communist Party,G0006,2026-03-11,,y,1211,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00020,A0030,B0001,Deputy,Communist Party,G0014,2026-03-11,,y,1012,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00021,A0031,B0001,Deputy,Independent,G0005,2026-03-11,,y,1250,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00022,A0032,B0001,Deputy,Humanist Action,G0014,2026-03-11,,y,1128,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00023,A0033,B0001,Deputy,Communist Party,G0014,2026-03-11,,y,1188,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00024,A0034,B0001,Deputy,Independent,G0014,2026-03-11,,y,1210,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00025,A0035,B0001,Deputy,,G0009,,,n,,2026-10-30,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00026,A0036,B0001,Deputy,Social Green Regionalist Federation,G0004,2026-03-11,,y,872,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00027,A0037,B0001,Deputy,Party for Democracy,G0010,2026-03-11,,y,1061,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00028,A0038,B0001,Deputy,,G0003,,,n,,2026-10-30,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00030,A0040,B0001,Deputy,Broad Front,G0014,2026-03-11,,y,1087,2026-10-30,https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual
-O00031,A0041,B0001,Deputy,,G0006,,,n,,2026-10-30,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00032,A0042,B0001,Deputy,,G0007,,,n,,2026-10-30,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00033,A0043,B0001,Deputy,,G0006,,,n,,2026-10-30,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00034,A0044,B0001,Deputy,,G0014,,,n,,2026-10-30,https://www.t13.cl/noticia/politica/elecciones-parlamentarias-estos-son-los-diputados-electos
-O00035,A0045,B0001,Deputy,Broad Front,G0014,2026-03-11,,y,1086,2026-10-30,https://www.camara.cl/diputados/detalle/audiencia.aspx?prmId=1086
-O00036,A0004,B0003,Senator,Partido Comunista,G0014,2026-03-11,,y,karol-cariola,2026-11-15,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
-O00037,A0006,B0003,Senator,Partido Comunista,G0005,2022-03-11,,y,daniel-nunez,2026-11-15,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
-O00038,A0009,B0003,Senator,Independiente,G0007,2022-03-11,,y,alejandra-sepulveda,2026-11-15,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
-O00039,A0012,B0003,Senator,Federación Regionalista Verde Social,G0003,2022-03-11,,y,esteban-velasquez,2026-11-15,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
-O00040,A0039,B0003,Senator,Independiente,G0005,2022-03-11,,y,matias-walker,2026-11-15,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
+O00013,A0003,B0001,Deputy,Partido Demócrata Cristiano,G0011,2018-03-11,2022-03-10,n,810,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=810
+O00014,A0004,B0001,Deputy,Partido Comunista,G0014,2022-03-11,2026-03-10,n,973,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=973
+O00015,A0005,B0001,Deputy,Revolución Democrática,G0014,2018-03-11,2022-03-10,n,987,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=987
+O00016,A0006,B0001,Deputy,Partido Comunista,G0005,2018-03-11,2022-03-10,n,993,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=993
+O00017,A0007,B0001,Deputy,Partido Socialista,G0016,2018-03-11,2022-03-10,n,1000,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1000
+O00018,A0008,B0001,Deputy,Partido Radical de Chile,G0008,2022-03-11,2026-03-10,n,1076,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1076
+O00019,A0009,B0001,Deputy,Federación Regionalista Verde Social,G0007,2018-03-11,2022-03-10,n,897,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=897
+O00020,A0010,B0001,Deputy,Partido por la Democracia,G0007,2026-03-11,,y,1077,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1077
+O00021,A0011,B0001,Deputy,Partido Comunista,G0014,2018-03-11,2022-03-10,n,1006,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1006
+O00022,A0012,B0001,Deputy,Federación Regionalista Verde Social,G0003,2018-03-11,2022-03-10,n,1083,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1083
+O00023,A0021,B0001,Deputy,Partido Convergencia Social,G0013,2018-03-11,2022-03-10,n,972,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=972
+O00024,A0023,B0001,Deputy,Partido Comunista,G0006,2026-03-11,,y,1122,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1122
+O00025,A0024,B0001,Deputy,Partido Comunista,G0014,2026-03-11,,y,1173,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1173
+O00026,A0025,B0001,Deputy,Partido Comunista,G0014,2026-03-11,,y,1213,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1213
+O00027,A0026,B0001,Deputy,Partido Comunista,G0014,2026-03-11,,y,1159,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1159
+O00028,A0027,B0001,Deputy,Partido Comunista,G0005,2026-03-11,,y,1117,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1117
+O00029,A0028,B0001,Deputy,Independiente,G0014,2026-03-11,,y,1074,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1074
+O00030,A0029,B0001,Deputy,Partido Comunista,G0006,2026-03-11,,y,1211,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1211
+O00031,A0030,B0001,Deputy,Partido Comunista,G0014,2026-03-11,,y,1012,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1012
+O00032,A0031,B0001,Deputy,Partido Comunista,G0005,2026-03-11,,y,1250,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1250
+O00033,A0032,B0001,Deputy,Acción Humanista,G0014,2026-03-11,,y,1128,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1128
+O00034,A0033,B0001,Deputy,Partido Comunista,G0014,2026-03-11,,y,1188,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1188
+O00035,A0034,B0001,Deputy,Independiente,G0014,2026-03-11,,y,1210,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1210
+O00036,A0035,B0001,Deputy,Partido Socialista,G0009,2018-03-11,2022-03-10,n,869,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=869
+O00037,A0036,B0001,Deputy,Federación Regionalista Verde Social,G0004,2026-03-11,,y,872,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=872
+O00038,A0037,B0001,Deputy,Partido por la Democracia,G0010,2026-03-11,,y,1061,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1061
+O00039,A0038,B0001,Deputy,Frente Amplio,G0003,2022-03-11,2026-03-10,n,1063,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1063
+O00040,A0040,B0001,Deputy,Frente Amplio,G0014,2026-03-11,,y,1087,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1087
+O00041,A0041,B0001,Deputy,Independientes,G0006,2018-03-11,2022-03-10,n,827,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=827
+O00042,A0042,B0001,Deputy,Partido Radical de Chile,G0007,2022-03-11,2026-03-10,n,1049,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1049
+O00043,A0043,B0001,Deputy,Partido Socialista,G0006,2018-03-11,2022-03-10,n,920,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=920
+O00044,A0044,B0001,Deputy,Partido Demócrata Cristiano,G0014,2018-03-11,2022-03-10,n,898,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=898
+O00045,A0045,B0001,Deputy,Frente Amplio,G0014,2026-03-11,,y,1086,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1086
+O00046,A0047,B0001,Deputy,Independientes,G0008,2018-03-11,2022-03-10,n,1008,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1008
+O00047,A0048,B0001,Deputy,Independiente,G0012,2026-03-11,,y,803,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=803
+O00048,A0049,B0001,Deputy,Partido Socialista,G0011,2018-03-11,2022-03-10,n,968,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=968
+O00049,A0050,B0001,Deputy,Unión Demócrata Independiente,G0008,2018-03-11,2022-03-10,n,923,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=923
+O00050,A0051,B0001,Deputy,Independientes,G0013,2018-03-11,2022-03-10,n,1011,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1011
+O00051,A0052,B0001,Deputy,Independientes,G0014,2018-03-11,2022-03-10,n,925,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=925
+O00052,A0053,B0001,Deputy,Partido Liberal,G0011,2026-03-11,,y,1013,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1013
+O00053,A0054,B0001,Deputy,Independientes,G0013,2018-03-11,2022-03-10,n,1014,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1014
+O00054,A0055,B0001,Deputy,Frente Amplio,G0006,2026-03-11,,y,1015,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1015
+O00055,A0056,B0001,Deputy,Partido Republicano,G0014,2026-03-11,,y,1017,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1017
+O00056,A0057,B0001,Deputy,Independientes,G0014,2018-03-11,2022-03-10,n,1018,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1018
+O00057,A0058,B0001,Deputy,Partido Socialista,G0007,2018-03-11,2022-03-10,n,931,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=931
+O00058,A0059,B0001,Deputy,Partido Por la Democracia,G0010,2018-03-11,2022-03-10,n,1020,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1020
+O00059,A0060,B0001,Deputy,Partido Socialista,G0004,2022-03-11,2026-03-10,n,975,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=975
+O00060,A0061,B0001,Deputy,Partido Demócrata Cristiano,G0015,2018-03-11,2022-03-10,n,982,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=982
+O00061,A0062,B0001,Deputy,Partido Por la Democracia,G0014,2018-03-11,2022-03-10,n,936,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=936
+O00062,A0063,B0001,Deputy,Partido Ecologista Verde,G0001,2022-03-11,2026-03-10,n,1034,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1034
+O00063,A0064,B0001,Deputy,Partido Por la Democracia,G0006,2018-03-11,2022-03-10,n,848,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=848
+O00064,A0065,B0001,Deputy,Partido Radical,G0003,2026-03-11,,y,986,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=986
+O00065,A0066,B0001,Deputy,Partido Comunista,G0014,2022-03-11,2026-03-10,n,1035,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1035
+O00066,A0067,B0001,Deputy,Partido Acción Humanista,G0014,2022-03-11,2026-03-10,n,1036,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1036
+O00067,A0068,B0001,Deputy,Frente Amplio,G0006,2022-03-11,2026-03-10,n,1037,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1037
+O00068,A0069,B0001,Deputy,Partido Socialista,G0015,2026-03-11,,y,1038,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1038
+O00069,A0070,B0001,Deputy,Independientes,G0017,2018-03-11,2022-03-10,n,855,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=855
+O00070,A0071,B0001,Deputy,Partido de la Gente,G0014,2026-03-11,,y,1039,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1039
+O00071,A0072,B0001,Deputy,Partido Por la Democracia,G0014,2018-03-11,2022-03-10,n,856,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=856
+O00072,A0073,B0001,Deputy,Partido Comunista,G0014,2018-03-11,2022-03-10,n,1043,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1043
+O00073,A0074,B0001,Deputy,Partido Socialista,G0014,2026-03-11,,y,1044,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1044
+O00074,A0075,B0001,Deputy,Independientes,G0008,2018-03-11,2022-03-10,n,862,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=862
+O00075,A0076,B0001,Deputy,Partido Por la Democracia,G0006,2022-03-11,2026-03-10,n,1048,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1048
+O00076,A0077,B0001,Deputy,Partido Cristiano,G0001,2026-03-11,,y,1054,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1054
+O00077,A0078,B0001,Deputy,Independientes,G0008,2022-03-11,2026-03-10,n,74,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=74
+O00078,A0079,B0001,Deputy,Partido Socialista,G0011,2026-03-11,,y,1056,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1056
+O00079,A0080,B0001,Deputy,Partido Demócratas Chile,G0014,2022-03-11,2026-03-10,n,1057,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1057
+O00080,A0081,B0001,Deputy,Frente Amplio,G0014,2022-03-11,2026-03-10,n,1058,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1058
+O00081,A0082,B0001,Deputy,Partido Radical de Chile,G0001,2018-03-11,2022-03-10,n,885,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=885
+O00082,A0083,B0001,Deputy,Demócratas,G0001,2026-03-11,,y,1062,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1062
+O00083,A0084,B0001,Deputy,Frente Amplio,G0006,2022-03-11,2026-03-10,n,1068,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1068
+O00084,A0085,B0001,Deputy,Frente Amplio,G0015,2022-03-11,2026-03-10,n,1070,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1070
+O00085,A0086,B0001,Deputy,Partido Por la Democracia,G0017,2018-03-11,2022-03-10,n,1093,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1093
+O00086,A0087,B0001,Deputy,Partido Socialista,G0001,2018-03-11,2022-03-10,n,1071,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1071
+O00087,A0088,B0001,Deputy,Partido Demócrata Cristiano,G0017,2018-03-11,2022-03-10,n,893,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=893
+O00088,A0089,B0001,Deputy,Independientes,G0010,2018-03-11,2022-03-10,n,950,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=950
+O00089,A0090,B0001,Deputy,Partido Socialista,G0014,2022-03-11,2026-03-10,n,1002,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1002
+O00090,A0091,B0001,Deputy,Partido Comunista,G0014,2018-03-11,2022-03-10,n,956,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=956
+O00091,A0092,B0001,Deputy,Partido Socialista,G0001,2018-03-11,2022-03-10,n,1078,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1078
+O00092,A0093,B0001,Deputy,Partido Demócrata Cristiano,G0006,2018-03-11,2022-03-10,n,957,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=957
+O00093,A0094,B0001,Deputy,Partido Demócrata Cristiano,G0010,2018-03-11,2022-03-10,n,913,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=913
+O00094,A0095,B0001,Deputy,Partido Demócrata Cristiano,G0006,2018-03-11,2022-03-10,n,1084,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1084
+O00095,A0096,B0001,Deputy,Independientes,G0014,2018-03-11,2022-03-10,n,1085,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1085
+O00096,A0097,B0001,Deputy,Unión Demócrata Independiente,G0015,2022-03-11,2026-03-10,n,917,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=917
+O00097,A0098,B0001,Deputy,Revolución Democrática,G0014,2018-03-11,2022-03-10,n,1023,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1023
+O00098,A0099,B0001,Deputy,Partido Socialista,G0014,2018-03-11,2022-03-10,n,981,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=981
+O00099,A0100,B0001,Deputy,Frente Amplio,G0014,2022-03-11,2026-03-10,n,1051,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1051
+O00100,A0101,B0001,Deputy,Partido Comunista,G0002,2018-03-11,2022-03-10,n,1091,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1091
+O00101,A0102,B0001,Deputy,Partido Socialista,G0005,2018-03-11,2022-03-10,n,1001,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1001
+O00102,A0103,B0001,Deputy,Revolución Democrática,G0014,2018-03-11,2022-03-10,n,1092,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1092
+O00103,A0104,B0001,Deputy,Partido Socialista,G0004,2026-03-11,,y,1073,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1073
+O00104,A0105,B0001,Deputy,Frente Amplio,G0001,2026-03-11,,y,1186,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1186
+O00105,A0106,B0001,Deputy,Frente Amplio,G0001,2026-03-11,,y,1153,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1153
+O00106,A0107,B0001,Deputy,Frente Amplio,G0001,2026-03-11,,y,1171,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1171
+O00107,A0108,B0001,Deputy,Frente Amplio,G0001,2026-03-11,,y,1177,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1177
+O00108,A0109,B0001,Deputy,Frente Amplio,G0001,2026-03-11,,y,1180,2026-12-06,https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1180
+O00109,A0004,B0003,Senator,Partido Comunista,G0014,2026-03-11,,y,karol-cariola,2026-12-06,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
+O00110,A0006,B0003,Senator,Partido Comunista,G0005,2022-03-11,,y,daniel-nunez,2026-12-06,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
+O00111,A0009,B0003,Senator,Independiente,G0007,2022-03-11,,y,alejandra-sepulveda,2026-12-06,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
+O00112,A0012,B0003,Senator,Federación Regionalista Verde Social,G0003,2022-03-11,,y,esteban-velasquez,2026-12-06,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
+O00113,A0039,B0003,Senator,Independiente,G0005,2022-03-11,,y,matias-walker,2026-12-06,https://es.wikipedia.org/wiki/Anexo:Senadores_actuales_de_la_Rep%C3%BAblica_de_Chile
+O00114,A0110,B0003,Senator,Socialist Party,G0001,2023-04,,y,,2026-12-06,https://es.wikipedia.org/wiki/Paulina_Vodanovic
