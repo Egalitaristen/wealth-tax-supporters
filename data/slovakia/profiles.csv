@@ -31,3 +31,8 @@ P00039,A0002,website,https://monikabenova.sk/,"web search: Found via web search;
 P00040,A0014,official_page,https://www.europarl.europa.eu/meps/en/257005/LUBOS_BLAHA/home,"web search: Official European Parliament MEP profile found via search; automated fetch returned HTTP 403, identity confirmed from search results (MEP, Smer-SD).",2026-11-17
 P00041,A0015,official_page,https://www.europarl.europa.eu/meps/en/257007/ERIK_KALINAK/home,"web search: Official European Parliament MEP profile found via search; automated fetch returned HTTP 403, identity confirmed from search results (MEP, Smer-SD).",2026-11-17
 P00042,A0016,official_page,https://www.europarl.europa.eu/meps/en/198373/JUDITA_LASSAKOVA/home,"web search: Official European Parliament MEP profile found via search; automated fetch returned HTTP 403, identity confirmed from search results (MEP, Smer-SD).",2026-11-17
+P00043,A0020,wikipedia,https://en.wikipedia.org/wiki/Branislav_Ondru%C5%A1,Wikidata Q12763441,2026-12-06
+P00044,A0002,official_page,https://www.europarl.europa.eu/meps/en/23868,"https://www.wikidata.org/wiki/Q441032 (MEP directory ID, P1186)",2026-12-06
+P00045,A0003,official_page,https://www.europarl.europa.eu/meps/en/96653,"https://www.wikidata.org/wiki/Q1735624 (MEP directory ID, P1186)",2026-12-06
+P00046,A0004,official_page,https://www.europarl.europa.eu/meps/en/34578,"https://www.wikidata.org/wiki/Q62667399 (MEP directory ID, P1186)",2026-12-06
+P00047,A0020,official_page,https://www.europarl.europa.eu/meps/en/257018,"https://www.wikidata.org/wiki/Q12763441 (MEP directory ID, P1186)",2026-12-06
