@@ -2,7 +2,7 @@ actor_id,name,kind,actor_type,other_types,role,affiliation,party,affiliation_act
 A0001,Zveza svobodnih sindikatov Slovenije (ZSSS),organisation,union,,,,,,SI,national,Slovenia,G0001,,Q2868050,https://www.zsss.si/,active,na,national,Confederation of free trade unions; position taken in its reply to the Ministry of Finance consultation.,R001,2026-11-04,
 A0002,Lidija Jerkič,person,union_official,,"President, ZSSS",ZSSS,,,SI,national,Slovenia,G0001,,Q12794856,,active,y,national,Signed the ZSSS letter as president.,R001,2026-11-04,
 A0003,Socialni demokrati (SD),organisation,party,,,,,,SI,national,Slovenia,G0001,,,https://socialnidemokrati.si/,active,na,national,,R001,2026-11-04,
-A0004,Matjaž Nemec,person,politician,,Member of the European Parliament; SD lead candidate in the 2024 European election,,Social Democrats,,SI,supranational,Slovenia,G0001,,Q27929326,,active,y,national,Role as stated in the 27 May 2024 article.,R001,2026-11-04,
+A0004,Matjaž Nemec,person,politician,,Member of the European Parliament; SD lead candidate in the 2024 European election,,Social Democrats,,SI,supranational,Slovenia,G0001,https://www.europarl.europa.eu/meps/en/233862,Q27929326,,active,y,national,Role as stated in the 27 May 2024 article.,R001,2026-12-09,2026-12-09
 A0005,Vesna – Zelena stranka,organisation,party,,,,,,SI,national,Slovenia,G0001,,,https://www.vesna.si/,active,na,national,,R001,2026-11-04,
 A0006,Greenpeace Slovenija,organisation,ngo_campaign,,,,,,SI,national,Slovenia,G0001,,,https://www.greenpeace.org/slovenia/,active,na,national,,R001,2026-11-04,
 A0007,Piratska stranka Slovenije,organisation,party,,,,,,SI,national,Slovenia,G0001,,Q5314301,https://piratskastranka.si/,active,na,national,,R001,2026-11-04,
