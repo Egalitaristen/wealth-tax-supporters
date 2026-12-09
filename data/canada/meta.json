@@ -7,6 +7,18 @@
   "notes": "R001 seed plus R002 and R003 broad English/French sweeps. Federal and regional politics, unions, NGOs, economists, public wealthy signers, faith and media organisations. Partial coverage:80 selected organisations from a1443-signatory Quebec manifesto; no exhaustive province or municipal sweep. Statistics Canada official2025 register:5054 census subdivisions and13 provinces/territories; local map2025/province outlines2021, Open Government Licence–Canada. See research logs and QA for source/date limitations and next priorities. Review 2026-10-24 (R004): 49 rows removed, 81 dates corrected; 287 supporters remain.",
   "polls": [
     {
+      "support": 77,
+      "support_text": "58% supported and 19% somewhat supported an annual 1% wealth tax on assets over $25 million, rising to 5% over $1 billion.",
+      "scope": "Canada, adults",
+      "question": "An annual \"wealth tax\" of 1 percent paid only by those with assets of more than $25 million, with the top rate rising to 5 percent for those with over $1 billion",
+      "pollster": "Nanos Research",
+      "commissioned_by": "Senator Kim Pate",
+      "fieldwork": "2026-10-31 to 2026-11-02",
+      "sample": "1,058 adults, telephone and online random sample, margin of error +/- 3.0 points",
+      "published": "2026-12-07",
+      "url": "https://nanos.co/taxing-wealth-funding-services-canadians-back-a-wealth-tax-and-favour-putting-the-proceeds-toward-social-programs-senator-kim-pate-nanos-research/"
+    },
+    {
       "support": 73,
       "scope": "Canada, adults",
       "question": "A wealth tax of 1% on assets over $10 million (strongly support 48%, support 26%)",
