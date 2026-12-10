@@ -77,7 +77,7 @@ The two laws:
 
 ## 7. Known gaps and next steps
 
-1. **The 94 vote rows of H0001 (12 May 2016).** That vote was on the whole law (VAT rise from 12% to 14%, contributions on pay, profits, wealth and offshore property). Under the block-vote rule it gives no rows; the rows predate the rule. Left in place for the maintainer to decide, as for Chile (records/chile.md, gap 3), where the decision went the other way because the wealth tax was the provision's main content; here it was one of four contributions next to a VAT rise, and not the main one.
+1. **The 94 vote rows of H0001 (12 May 2016) stay** (maintainer decision, 2026-12-10). The vote was on the whole law (VAT rise and four contributions, one of them on wealth), but the maintainer kept the rows, as for Chile. Do not re-flag them. New whole-law votes still give no rows.
 2. Actas of sessions 739 (16 Nov 2021) and 743 (24 Nov 2021): check the archive again. They would give the verbatim words behind E00122-E00124 (now B, reported speech) and settle whether the suggestion to start the personal contribution at USD 500,000 and raise companies to 1% was Nathalie Viteri's (plenary summary, p. 36) or Yeseña Guamaní's (hearing table, p. 56).
 3. Constitutional Court cases on the 2021 law (parties and arguments on the wealth contributions).
 4. Committee session actas: Comisión del Régimen Económico sessions 095-098 (April-May 2016) and Comisión de Desarrollo Económico 051-054 (November 2021).
