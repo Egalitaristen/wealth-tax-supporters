@@ -61,3 +61,11 @@ Leads not yet listed:
 - A poll for Pactul pentru Fiscalitate (58.7% for higher taxes on those with more houses, land and cars): undated and not about net wealth.
 
 Second pass (1 November 2026, polls): the INSCOP poll of 10 to 15 September 2015 is reported by Economica.net as 1,085 people, margin of error 3%, commissioned by Adevărul, 85% a good opinion of the initiative, 7.5% bad, 3.7% neutral, 3.8% no answer; INSCOP's own release was still not found, so it is not listed.
+
+## Official record of both bills (R021, 10 December 2026)
+
+The whole official record of [L361/2010](https://www.senat.ro/Legis/Lista.aspx?cod=14973) and [L299/2025](https://www.senat.ro/Legis/Lista.aspx?cod=26923) was read (35 documents in `documents.csv`; guide in `skill/references/records/romania.md`). The OCR of the L361/2010 text confirms the design in E00010: 0.5% a year above EUR 500,000, debts deducted, financial placements exempt.
+
+L361/2010: in the Senate on 11 October 2010 the rejection report failed and the bill itself was put to a [named vote](https://www.senat.ro/VoturiPlenDetaliu.aspx?AppID=BC0F6A1E-EF4E-4230-8C11-5C355F11EDE5&Cod=14973&Data=2010-10-11): 13 PSD senators voted for it (56 against, 20 abstentions); all 13 are added. In the Chamber on 5 March 2013, 28 deputies voted NU on the committee's proposal to reject it ([named vote](https://www.cdep.ro/ords/pls/steno/evot2015.Nominal?idv=9898), 254 for rejection); they are added as votes to keep a bill whose only content is the wealth tax (24 PP-DD, 2 PDL, 1 UNPR in the PSD group, 1 PNL). Party labels are those at the vote date; Titus Corlățean (PSD) and Cătălin-Daniel Fenechiu (now PNL) sit in the current Senate. No speech for the bill was made in either chamber; the initiator did not speak.
+
+L299/2025: the signature table has the six initiators already recorded. The bill bundles the wealth-tax title with company, oil and pension taxes, so the Senate vote of 6 October 2025 (87 for rejection, 35 against) is a block vote and adds no one. It awaits the Chamber plenary after rejection reports of 10 March 2026.
