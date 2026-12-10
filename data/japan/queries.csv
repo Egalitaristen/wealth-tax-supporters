@@ -9,3 +9,8 @@ Q0007,R019,2026-11-06,ja,富裕税 導入 著者 武田知弘 2012,web,4,0,Publi
 Q0008,R020,2026-11-06,ja,春日部 平成29年12月 議第17号 意見書; 酒井翔子 科研費 18K12980; 渡辺けんいち 富裕税,web,5,0,Located official 2018 Kasukabe bulletin group vote and KAKEN project/final report link; individual votes and reliable visual report date remain unverified.
 Q0009,R021,2026-11-06,ja,酒井翔子 菊谷正人 富裕税 研究,web,5,0,Located 2020 co-authored paper with explicit proposal and verified researchers’ institutional profiles.
 Q0010,R022,2026-11-06,ja,渡辺けんいち 富裕税 policy; 春日部市議会 平成29年12月15日 意見書第17号 今尾安徳,web,4,0,Opened policy page and linked WordPress record with dated content; opened council motion and original meeting transcript in browser.
+Q0011,R023,2026-12-10,ja,"富裕税 (NDL speech API, 1949-01-01 to 1954-12-31)",kokkai.ndl.go.jp API,653,0,303 sittings; the bill and repeal sittings read
+Q0012,R023,2026-12-10,ja,"富裕税 (NDL speech API, 2010-01-01 to 2026-12-31)",kokkai.ndl.go.jp API,31,0,"All read; JCP, Kaieda, Funayama, Mataichi already in the register"
+Q0013,R023,2026-12-10,ja,純資産税 / 純資産課税 / 富裕者税 (2010-2026),kokkai.ndl.go.jp API,0,0,No hits
+Q0014,R023,2026-12-10,ja,富裕層 資産課税 / 超富裕層 課税 (2010-2026),kokkai.ndl.go.jp API,73,0,"25 speeches mention an asset tax; Yamada, Hattori, Onishi added, others are inheritance or income tax"
+Q0015,R023,2026-12-10,ja,富裕税法 (日本法令索引 keyword search),hourei.ndl.go.jp (browser),9,0,"Law 174/1950, repeal Law 164/1953, bills 7th Diet 53, 15th Diet 42 (lapsed), 16th Diet 33"
