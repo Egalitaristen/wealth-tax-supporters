@@ -2,7 +2,7 @@ position_id,actor_id,body_id,role,party,geo_unit_id,start,end,current,member_ref
 P0001,A0001,B0001,Congresswoman,Broad Front,G0016,,2021,n,,2026-10-28,https://comunicaciones.congreso.gob.pe/despacho-informa/congresistas-del-fa-presentan-proyecto-de-ley-de-impuesto-a-las-grandes-fortunas/
 P0002,A0002,B0001,Congresswoman,Broad Front,G0007,,2021,n,,2026-10-28,https://comunicaciones.congreso.gob.pe/despacho-informa/congresistas-del-fa-presentan-proyecto-de-ley-de-impuesto-a-las-grandes-fortunas/
 P0003,A0003,B0001,Congressman,We Are Peru,G0003,,2021,n,,2026-10-28,https://andina.pe/agencia/noticia-congreso-somos-peru-plantea-crear-impuesto-sobre-riqueza-820568.aspx
-P0004,A0004,B0001,Congresswoman,Free Peru,G0003,,2026,n,,2026-10-28,https://iuslatin.pe/presentan-proyecto-de-ley-para-cobrar-impuesto-adicional-a-los-ciudadanos-mas-ricos/
+P0004,A0004,B0001,Congresswoman,Free Peru,G0003,2021,2026,n,,2026-12-10,https://www3.congreso.gob.pe/congresistas2021/KellyPortalatino/
 P0005,A0013,B0001,Congress member,We Are Peru,G0003,2020,2021,n,,2026-10-28,https://comunicaciones.congreso.gob.pe/noticias/congresistas-electos-recibieron-credenciales/
 P0006,A0014,B0001,Congress member,We Are Peru,G0016,2020,2021,n,,2026-10-28,https://comunicaciones.congreso.gob.pe/noticias/congresistas-electos-recibieron-credenciales/
 P0007,A0015,B0001,Congress member,We Are Peru,G0021,2020,2021,n,,2026-10-28,https://comunicaciones.congreso.gob.pe/noticias/congresistas-electos-recibieron-credenciales/
@@ -12,3 +12,8 @@ P0010,A0018,B0001,Congress member,We Are Peru,G0014,2020,2021,n,,2026-10-28,http
 P0012,A0019,B0001,Congresswoman,Peruvian Nationalist Party,,2011,2016,n,,2026-10-28,https://www.extra.com.pe/actualidad/veronika-mendoza-es-virtual-gobernadora-regional-de-cusco/
 P0013,A0025,B0004,Councillor,Fuerza Social,G0016,2011,2014,n,,2026-10-28,https://www.mef.gob.pe/contenidos/servicios_web/conectamef_quechua/pdf/normas_legales_2012/NL20140103.pdf
 O00001,A0002,B0002,Senator,Ahora Nación,G0007,2026,,y,vasquez-chuquilin-mirtha-esther,2026-11-15,https://senado.congreso.gob.pe/senador/vasquez-chuquilin-mirtha-esther/
+O00002,A0030,B0001,Congress member,Free Peru,,2021,2026,n,,2026-12-10,https://www3.congreso.gob.pe/congresistas2021/MariaAguero/
+O00003,A0031,B0001,Congress member,Free Peru,,2021,2026,n,,2026-12-10,https://www3.congreso.gob.pe/congresistas2021/GuidoBellido/
+O00004,A0032,B0001,Congress member,Free Peru,,2021,2026,n,,2026-12-10,https://www3.congreso.gob.pe/congresistas2021/BernardoQuito/
+O00005,A0033,B0001,Congress member,Free Peru,,2021,2026,n,,2026-12-10,https://www3.congreso.gob.pe/congresistas2021/WaldemarCerron/
+O00006,A0034,B0001,Congress member,Free Peru,,2021,2026,n,,2026-12-10,https://www3.congreso.gob.pe/congresistas2021/MariaTaipe/
