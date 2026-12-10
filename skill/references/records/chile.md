@@ -66,5 +66,5 @@ Not read in this pass: Servicio de Impuestos Internos statistics, the Ministry o
 
 1. Read the two Constitution Committee reports (with the maintainer's go-ahead to download them in Chrome, or from a copy elsewhere): hearing witnesses who backed the tax (the 21 April report lists economists, tax lawyers, the CUT, Cenda and others) and the named committee votes.
 2. The Senate stage of 13555-07: whether the Senate ever took it up. Needs senado.cl to clear in a browser.
-3. Decide whether the 79 vote rows from 37527 (H0001) stand: the provision voted held the wealth tax together with a corporate surtax and the end of two exemptions, which `source-playbook.md` treats as a block unless the wealth tax is the only thing in it. The speeches in R011 do not depend on this.
+3. The 79 vote rows from 37527 (H0001) stay (maintainer decision, 2026-12-10). The provision held the wealth tax together with a corporate surtax and the end of two exemptions, but the wealth tax was its main content, so this vote is not treated as a block vote. Do not re-flag it. The general vote 24223 on the whole bill stays excluded.
 4. Read the record of the other Chilean texts the same way: the 2022 committee amendment (H0004, Boletín 14847-05), the 2026 indicación (H0002) and resolution 1088 (H0003).
