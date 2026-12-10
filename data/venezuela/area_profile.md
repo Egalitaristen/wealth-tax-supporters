@@ -97,4 +97,4 @@ Earlier searches stopped after two or three empty queries on the G20 and UN, chu
 ## Run R017 (2026-12-10): official record (issue #397)
 - Gacetas 41.667 (law), 41.696 (reprint notice and corrected law) and 41.697 (Seniat Providencia SNAT/2019/00213) read in full and tracked in `documents.csv` (M0001, M0002, M0004). Records guide: `skill/references/records/venezuela.md`.
 - No official record of the ANC session of 2 July 2019 was found (M0003): the ANC site is gone and the Wayback Machine was offline. EFE reports the law was approved "en bloque"; no count or named vote exists, so the vote gives no rows.
-- Added Tania Díaz's signature on the reprint notice (E00052), matching Cabello (E00006) and Requena (E00015). No amendment or repeal of the IGP found since August 2019.
+- No new supporters: Cabello, Díaz and Requena, who sign both Gacetas, already have rows for signing the law. No amendment or repeal of the IGP found since August 2019.
