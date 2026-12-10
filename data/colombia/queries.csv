@@ -27,3 +27,7 @@ Q0025,R013,2026-11-08,es,Julio Alberto Elías Vidal senador 2022-2026 partido,we
 Q0026,R013,2026-11-08,es,Senadores de Colombia 2022-2026 lista partidos,Wikipedia (en/es),2,0,English list gives the 2022 elected list for each senator
 Q0027,R014,2026-11-12,es,reforma tributaria proyecto de ley 004 de 2026 Cámara comisiones económicas primer debate,web search,2,0,Cámara bill page read: 30 representatives and 9 senators listed as authors; ponencia negativa Gaceta 1721/2026
 Q0028,R014,2026-11-12,es,ponencia negativa reforma tributaria Petro Ávila Plazas Comisión Tercera Cámara,web search,1,0,"Results concern the December 2025 bill, not 004/2026"
+Q0029,R018,2026-12-10,es,Germán Ávila Plazas ministro de Hacienda partido político militante,web search,1,0,"La Silla Vacía profile: M-19, Polo secretary general 2005; no current party"
+Q0030,R018,2026-12-10,es,CUT Colombia comunicado impuesto al patrimonio ley de rescate económico 2026,web search,0,0,No CUT text in results; led to searching cut.org.co
+Q0031,R018,2026-12-10,es,impuesto al patrimonio / rescate económico / paro nacional,cut.org.co WordPress search,3,0,86th Junta Nacional declaration (9-10 Sep 2026) criticises the elimination of the wealth tax (E00241)
+Q0032,R018,2026-12-10,es,patrimonio; solidario; renta básica; Equidad Fiscal; tributaria; 477; rescate,"Congreso Visible API (apicliente/proyectoley search, cuatrienios 8-10)",6,0,"Project ids 12558, 10745, 12041, 10579, 15379, 16139; 'patrimonio' mostly finds cultural-heritage bills"

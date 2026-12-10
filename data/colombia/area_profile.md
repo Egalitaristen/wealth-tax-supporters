@@ -95,3 +95,18 @@ E00121-E00126 (signed a basic-income bill whose motives, not its text, pledge a 
 - **Poll:** searches in Spanish for Invamer, Cifras y Conceptos and Oxfam Colombia found no wealth-tax poll.
 - **Germán Ávila's party:** search results mention an M-19 past and a former Polo post; the Cambio profile returned 403 and no page read states a current party, so it stays blank. No CUT statement of its own on the tax was found.
 - **documents.csv:** started with the documents identifiable from earlier runs and this one. It is not the full list of the 24 gazette PDFs of R013, whose URLs were not recorded.
+
+## Full read of the official record (R018, 10 December 2026)
+
+The records guide is `skill/references/records/colombia.md`, and every document read is logged in `documents.csv` (M0001-M0046). All 24 files listed for Ley 2277 on Congreso Visible were read by full-text search for the tax, speakers and votes. There are no new vote rows: every other vote touching the wealth-tax articles was a block, and no Representative spoke for the tax in the Cámara plenary. Minister Ocampo praised the tax by name in the Cámara conciliation session (Gaceta 1739 of 2022).
+
+Rows from favourable reports:
+- PL 070/2020: Carreño signed alone; the other five rapporteurs asked for the bill to be archived. It was archived on 28 April 2021.
+- PL 066/2021: Carreño and Miranda signed, to match Racero's existing row.
+- S310/2020: Marulanda, Hoyos and Bolívar signed, at B. The bill was archived on 20 June 2020 at the end of the legislature.
+
+The 2026 repeal: two alternative reports on bill 477/2026 keep the wealth tax against the majority report's repeal from 2027.
+- Johana Osorio, Andrea Camila Vargas de la Hoz and Santiago Osorio Marín would widen it.
+- Catherine Juvinao would keep it through 2030.
+
+The committee acta of the 3-4 December vote is not yet published. PL 004/2026 is still pending first debate, with a report asking for it to be archived (Gaceta 1721 of 2026). The CUT's own declaration of September 2026 criticises the elimination (B). Germán Ávila's party stays blank: no current party was found.
