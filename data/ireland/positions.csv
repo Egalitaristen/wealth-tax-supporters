@@ -1,26 +1,95 @@
 position_id,actor_id,body_id,role,party,geo_unit_id,start,end,current,member_ref,checked,source_url
-O00001,A0004,B0001,Teachta Dála (TD),Labour Party,G0017,2024-11-29,,y,Gerald-Nash.D.2011-03-09,2026-10-26,https://www.oireachtas.ie/en/members/member/Gerald-Nash.D.2011-03-09/
-O00002,A0005,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00003,A0006,B0001,Teachta Dála (TD),Social Democrats,G0032,2024-11-29,,y,Cian-O'Callaghan.D.2020-02-08,2026-10-26,https://www.oireachtas.ie/en/members/member/Cian-O'Callaghan.D.2020-02-08/
-O00004,A0008,B0001,Teachta Dála (TD),Sinn Féin,G0007,2024-11-29,,y,Pearse-Doherty.S.2007-07-23,2026-10-26,https://www.oireachtas.ie/en/members/member/Pearse-Doherty.S.2007-07-23/
-O00005,A0014,B0001,Teachta Dála (TD),People Before Profit-Solidarity,G0029,2024-11-29,,y,Richard-Boyd-Barrett.D.2011-03-09,2026-10-26,https://www.oireachtas.ie/en/members/member/Richard-Boyd-Barrett.D.2011-03-09/
-O00006,A0015,B0001,Teachta Dála (TD),People Before Profit-Solidarity,G0031,2024-11-29,,y,Paul-Murphy.D.2014-10-10,2026-10-26,https://www.oireachtas.ie/en/members/member/Paul-Murphy.D.2014-10-10/
-O00007,A0026,B0001,Teachta Dála (TD),Sinn Féin,G0006,2024-11-29,,y,Thomas-Gould.D.2020-02-08,2026-10-26,https://www.oireachtas.ie/en/members/member/Thomas-Gould.D.2020-02-08/
-O00008,A0028,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00009,A0032,B0001,Teachta Dála (TD),Sinn Féin,G0009,2024-11-29,,y,Mairéad-Farrell.D.2020-02-08,2026-10-26,https://www.oireachtas.ie/en/members/member/Mairéad-Farrell.D.2020-02-08/
-O00010,A0033,B0001,Teachta Dála (TD),Independent,G0001,2024-11-29,,y,Seamus-Healy.D.2000-06-22,2026-10-26,https://www.oireachtas.ie/en/members/member/Seamus-Healy.D.2000-06-22/
-O00011,A0035,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00012,A0036,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00013,A0038,B0001,Teachta Dála (TD),Sinn Féin,G0032,2024-11-29,,y,Mary-Lou-McDonald.D.2011-03-09,2026-10-26,https://www.oireachtas.ie/en/members/member/Mary-Lou-McDonald.D.2011-03-09/
-O00014,A0039,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00015,A0042,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00016,A0043,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00017,A0046,B0001,Teachta Dála (TD),,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
-O00018,A0025,B0002,Senator,,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
-O00019,A0029,B0002,Senator,Independent,G0001,2025-01-29,,y,Alice-Mary-Higgins.S.2016-04-25,2026-10-26,https://www.oireachtas.ie/en/members/member/Alice-Mary-Higgins.S.2016-04-25/
-O00020,A0030,B0002,Senator,,G0001,,,n,,2026-10-26,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
-O00021,A0044,B0002,Senator,Independent,G0001,2025-01-29,,y,Frances-Black.S.2016-04-25,2026-10-26,https://www.oireachtas.ie/en/members/member/Frances-Black.S.2016-04-25/
-O00022,A0045,B0002,Senator,Independent,G0001,2025-01-29,,y,Lynn-Ruane.S.2016-04-25,2026-10-26,https://www.oireachtas.ie/en/members/member/Lynn-Ruane.S.2016-04-25/
+O00026,A0004,B0001,Teachta Dála (TD),Labour Party,G0017,2024-11-29,,y,Gerald-Nash.D.2011-03-09,2026-12-10,https://www.oireachtas.ie/en/members/member/Gerald-Nash.D.2011-03-09/
+O00027,A0005,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00028,A0006,B0001,Teachta Dála (TD),Social Democrats,G0032,2024-11-29,,y,Cian-O'Callaghan.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Cian-O'Callaghan.D.2020-02-08/
+O00029,A0008,B0001,Teachta Dála (TD),Sinn Féin,G0007,2024-11-29,,y,Pearse-Doherty.S.2007-07-23,2026-12-10,https://www.oireachtas.ie/en/members/member/Pearse-Doherty.S.2007-07-23/
+O00030,A0014,B0001,Teachta Dála (TD),People Before Profit-Solidarity,G0029,2024-11-29,,y,Richard-Boyd-Barrett.D.2011-03-09,2026-12-10,https://www.oireachtas.ie/en/members/member/Richard-Boyd-Barrett.D.2011-03-09/
+O00031,A0015,B0001,Teachta Dála (TD),People Before Profit-Solidarity,G0031,2024-11-29,,y,Paul-Murphy.D.2014-10-10,2026-12-10,https://www.oireachtas.ie/en/members/member/Paul-Murphy.D.2014-10-10/
+O00032,A0026,B0001,Teachta Dála (TD),Sinn Féin,G0006,2024-11-29,,y,Thomas-Gould.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Thomas-Gould.D.2020-02-08/
+O00033,A0028,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00034,A0032,B0001,Teachta Dála (TD),Sinn Féin,G0009,2024-11-29,,y,Mairéad-Farrell.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Mairéad-Farrell.D.2020-02-08/
+O00035,A0033,B0001,Teachta Dála (TD),Independent,G0001,2024-11-29,,y,Seamus-Healy.D.2000-06-22,2026-12-10,https://www.oireachtas.ie/en/members/member/Seamus-Healy.D.2000-06-22/
+O00036,A0035,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00037,A0036,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00038,A0038,B0001,Teachta Dála (TD),Sinn Féin,G0032,2024-11-29,,y,Mary-Lou-McDonald.D.2011-03-09,2026-12-10,https://www.oireachtas.ie/en/members/member/Mary-Lou-McDonald.D.2011-03-09/
+O00039,A0039,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00040,A0042,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00041,A0043,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00042,A0046,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00043,A0052,B0001,Teachta Dála (TD),Labour Party,G0001,2024-11-29,,y,Ivana-Bacik.S.2007-07-23,2026-12-10,https://www.oireachtas.ie/en/members/member/Ivana-Bacik.S.2007-07-23/
+O00044,A0053,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,John-Brady.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/John-Brady.D.2016-10-03/
+O00045,A0054,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00046,A0055,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Pat-Buckley.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Pat-Buckley.D.2016-10-03/
+O00047,A0056,B0001,Teachta Dála (TD),Social Democrats,G0001,2024-11-29,,y,Holly-Cairns.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Holly-Cairns.D.2020-02-08/
+O00048,A0057,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Matt-Carthy.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Matt-Carthy.D.2020-02-08/
+O00049,A0058,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Sorca-Clarke.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Sorca-Clarke.D.2020-02-08/
+O00050,A0059,B0001,Teachta Dála (TD),Independent,G0001,2024-11-29,2025-10-25,n,Catherine-Connolly.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Catherine-Connolly.D.2016-10-03/
+O00051,A0060,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Rose-Conway-Walsh.S.2016-04-25,2026-12-10,https://www.oireachtas.ie/en/members/member/Rose-Conway-Walsh.S.2016-04-25/
+O00052,A0061,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Réada-Cronin.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Réada-Cronin.D.2020-02-08/
+O00053,A0062,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Seán-Crowe.D.2002-06-06,2026-12-10,https://www.oireachtas.ie/en/members/member/Seán-Crowe.D.2002-06-06/
+O00054,A0063,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,David-Cullinane.S.2011-05-25,2026-12-10,https://www.oireachtas.ie/en/members/member/David-Cullinane.S.2011-05-25/
+O00055,A0064,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Pa-Daly.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Pa-Daly.D.2020-02-08/
+O00056,A0065,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Máire-Devine.S.2016-04-25,2026-12-10,https://www.oireachtas.ie/en/members/member/Máire-Devine.S.2016-04-25/
+O00057,A0066,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Paul-Donnelly.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Paul-Donnelly.D.2020-02-08/
+O00058,A0067,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Dessie-Ellis.D.2011-03-09,2026-12-10,https://www.oireachtas.ie/en/members/member/Dessie-Ellis.D.2011-03-09/
+O00059,A0068,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00060,A0069,B0001,Teachta Dála (TD),Social Democrats,G0001,2024-11-29,,y,Gary-Gannon.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Gary-Gannon.D.2020-02-08/
+O00061,A0070,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Johnny-Guirke.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Johnny-Guirke.D.2020-02-08/
+O00062,A0072,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00063,A0073,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Martin-Kenny.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Martin-Kenny.D.2016-10-03/
+O00064,A0074,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Claire-Kerrane.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Claire-Kerrane.D.2020-02-08/
+O00065,A0075,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Pádraig-MacLochlainn.D.2011-03-09,2026-12-10,https://www.oireachtas.ie/en/members/member/Pádraig-MacLochlainn.D.2011-03-09/
+O00066,A0076,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00067,A0077,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00068,A0078,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Johnny-Mythen.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Johnny-Mythen.D.2020-02-08/
+O00069,A0079,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Darren-O'Rourke.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Darren-O'Rourke.D.2020-02-08/
+O00070,A0080,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Maurice-Quinlivan.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Maurice-Quinlivan.D.2016-10-03/
+O00071,A0081,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00072,A0082,B0001,Teachta Dála (TD),Labour Party,G0001,2024-11-29,,y,Duncan-Smith.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Duncan-Smith.D.2020-02-08/
+O00073,A0083,B0001,Teachta Dála (TD),Independent,G0001,2024-11-29,,y,Brian-Stanley.D.2011-03-09,2026-12-10,https://www.oireachtas.ie/en/members/member/Brian-Stanley.D.2011-03-09/
+O00074,A0085,B0001,Teachta Dála (TD),Aontú,G0001,2024-11-29,,y,Peadar-Tóibín.D.2011-03-09,2026-12-10,https://www.oireachtas.ie/en/members/member/Peadar-Tóibín.D.2011-03-09/
+O00075,A0086,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Mark-Ward.D.2019-11-29,2026-12-10,https://www.oireachtas.ie/en/members/member/Mark-Ward.D.2019-11-29/
+O00076,A0087,B0001,Teachta Dála (TD),Social Democrats,G0001,2024-11-29,,y,Jennifer-Whitmore.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Jennifer-Whitmore.D.2020-02-08/
+O00077,A0088,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Eoin-Ó-Broin.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Eoin-Ó-Broin.D.2016-10-03/
+O00078,A0090,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Ruairí-Ó-Murchú.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Ruairí-Ó-Murchú.D.2020-02-08/
+O00079,A0091,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00080,A0092,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Aengus-Ó-Snodaigh.D.2002-06-06,2026-12-10,https://www.oireachtas.ie/en/members/member/Aengus-Ó-Snodaigh.D.2002-06-06/
+O00081,A0094,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00082,A0095,B0001,Teachta Dála (TD),Labour Party,G0001,2024-11-29,,y,Alan-Kelly.S.2007-07-23,2026-12-10,https://www.oireachtas.ie/en/members/member/Alan-Kelly.S.2007-07-23/
+O00083,A0096,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Denise-Mitchell.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Denise-Mitchell.D.2016-10-03/
+O00084,A0097,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Donnchadh-Ó-Laoghaire.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Donnchadh-Ó-Laoghaire.D.2016-10-03/
+O00085,A0098,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00086,A0099,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00087,A0100,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00088,A0101,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00089,A0102,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00090,A0103,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00091,A0104,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00092,A0105,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00093,A0106,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00094,A0107,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00095,A0108,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00096,A0110,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00097,A0111,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00098,A0112,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00099,A0113,B0001,Teachta Dála (TD),People Before Profit-Solidarity,G0001,2024-11-29,,y,Ruth-Coppinger.D.2014-05-23,2026-12-10,https://www.oireachtas.ie/en/members/member/Ruth-Coppinger.D.2014-05-23/
+O00100,A0115,B0001,Teachta Dála (TD),,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=34&chamber=dail
+O00101,A0116,B0001,Teachta Dála (TD),Sinn Féin,G0001,2024-11-29,,y,Louise-O'Reilly.D.2016-10-03,2026-12-10,https://www.oireachtas.ie/en/members/member/Louise-O'Reilly.D.2016-10-03/
+O00102,A0117,B0001,Teachta Dála (TD),Social Democrats,G0001,2024-11-29,,y,Rory-Hearne.D.2024-11-29,2026-12-10,https://www.oireachtas.ie/en/members/member/Rory-Hearne.D.2024-11-29/
+O00103,A0119,B0001,Teachta Dála (TD),Labour Party,G0001,2024-11-29,,y,Marie-Sherlock.S.2020-03-30,2026-12-10,https://www.oireachtas.ie/en/members/member/Marie-Sherlock.S.2020-03-30/
+O00104,A0025,B0002,Senator,,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
+O00105,A0029,B0002,Senator,Independent,G0001,2025-01-29,,y,Alice-Mary-Higgins.S.2016-04-25,2026-12-10,https://www.oireachtas.ie/en/members/member/Alice-Mary-Higgins.S.2016-04-25/
+O00106,A0030,B0002,Senator,,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
+O00107,A0044,B0002,Senator,Independent,G0001,2025-01-29,,y,Frances-Black.S.2016-04-25,2026-12-10,https://www.oireachtas.ie/en/members/member/Frances-Black.S.2016-04-25/
+O00108,A0045,B0002,Senator,Independent,G0001,2025-01-29,,y,Lynn-Ruane.S.2016-04-25,2026-12-10,https://www.oireachtas.ie/en/members/member/Lynn-Ruane.S.2016-04-25/
+O00109,A0051,B0002,Senator,Sinn Féin,G0001,2025-01-29,,y,Chris-Andrews.D.2007-06-14,2026-12-10,https://www.oireachtas.ie/en/members/member/Chris-Andrews.D.2007-06-14/
+O00110,A0071,B0002,Senator,,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
+O00111,A0084,B0002,Senator,Sinn Féin,G0001,2025-01-29,,y,Pauline-Tully.D.2020-02-08,2026-12-10,https://www.oireachtas.ie/en/members/member/Pauline-Tully.D.2020-02-08/
+O00112,A0089,B0002,Senator,,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
+O00113,A0109,B0002,Senator,,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
+O00114,A0114,B0002,Senator,,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
+O00115,A0118,B0002,Senator,Social Democrats,G0001,2025-01-29,,y,Patricia-Stephenson.S.2025-01-29,2026-12-10,https://www.oireachtas.ie/en/members/member/Patricia-Stephenson.S.2025-01-29/
+O00116,A0119,B0002,Senator,,G0001,,,n,,2026-12-10,https://api.oireachtas.ie/v1/members?house_no=27&chamber=seanad
 O00023,A0048,B0001,Teachta Dála,Green Party,G0001,,,n,,2026-11-20,https://www.wikidata.org/wiki/Q380310
 O00024,A0049,B0001,Teachta Dála,Independents 4 Change,G0001,,,n,,2026-11-20,https://www.wikidata.org/wiki/Q2975532
 O00025,A0050,B0002,Senator,Green Party,G0001,,,n,,2026-11-20,https://www.wikidata.org/wiki/Q16866329
