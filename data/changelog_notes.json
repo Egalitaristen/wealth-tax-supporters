@@ -1,4 +1,37 @@
 {
+  "2026-12-10": {
+    "summary": "Supporters read from parliamentary records in twelve countries, among them the 79 co-proposers of Thailand's wealth tax bill.",
+    "items": [
+      {"kind": "added", "text": "79 supporters in Thailand: the members of parliament who co-proposed the Draft Wealth Tax Act of 2023, which the Prime Minister refused to let go forward in February 2025."},
+      {"kind": "added", "text": "41 supporters in Romania who backed the 2010 bill in Senate and Chamber votes for an annual tax of 0.5% on wealth above 500,000 euros, and 28 in Iceland from the votes of 2011 and 2013 on its wealth tax."},
+      {"kind": "added", "text": "Supporters and statements from official records in Chile, Bolivia, Ecuador, Singapore, Japan, Luxembourg and Croatia."},
+      {"kind": "added", "text": "Jiaying Zhao in Canada, from her op-ed with Dylan Dusseault for a 1% tax on fortunes above 25 million dollars, and Joseph Okuja in Uganda."},
+      {"kind": "improved", "text": "Ten supporters first found on Bluesky now have checked roles, places and profile links, in Uruguay, Spain, New Zealand, Austria, the United States and Mexico."}
+    ]
+  },
+  "2026-12-09": {
+    "summary": "Every member of the European Parliament in the register now has a checked role and place, and Canada gained a new poll.",
+    "items": [
+      {"kind": "improved", "text": "The last 79 members of the European Parliament in the register now have checked roles, places and links to their Parliament pages."},
+      {"kind": "added", "text": "A Nanos poll for Canada: 77% support an annual 1% tax on wealth above 25 million dollars, rising to 5% above 1 billion."},
+      {"kind": "corrected", "text": "Canada: Nathaniel Erskine-Smith, who sponsored the wealth tax motion M-68 as an MP, is now a Toronto city councillor."}
+    ]
+  },
+  "2026-12-07": {
+    "summary": "Members of the European Parliament now link to their Parliament pages.",
+    "items": [
+      {"kind": "improved", "text": "84 members of the European Parliament now link to their Parliament pages, and 30 from Romania, Slovakia, Hungary and Bulgaria have checked roles and places."}
+    ]
+  },
+  "2026-12-06": {
+    "summary": "Volunteers can now take a knowledge test, and New Zealand gained four MPs from Hansard.",
+    "items": [
+      {"kind": "added", "text": "A knowledge test with a certificate, the first step for volunteers, and a draft volunteer application form."},
+      {"kind": "added", "text": "4 supporters and 8 speeches in New Zealand from Hansard, 2010 to 2026."},
+      {"kind": "improved", "text": "Chile's seat chart shows the term that began in March 2026: twelve former deputies who sit again, and the Paris Manifesto signatories who hold seats."},
+      {"kind": "improved", "text": "Paris Manifesto signatories now have Wikidata and profile links."}
+    ]
+  },
   "2026-12-05": {
     "summary": "128 first signatories of the Paris Manifesto joined the register, with new bills, records work and a correction on Tunisia.",
     "items": [
@@ -7,6 +40,9 @@
       {"kind": "added", "text": "More supporters in Lebanon, Sri Lanka, Namibia, Serbia, Zambia, El Salvador and Zimbabwe."},
       {"kind": "improved", "text": "Colombia's story and bill pages cover the committee vote to repeal the wealth tax from 2027; France's and Sweden's stories are updated."},
       {"kind": "corrected", "text": "Tunisia: the 30 to 69 vote of 1 December 2025 was on deputies' amendment with rates of 1% and 3%, not on the government's article, which a committee had already dropped."},
+      {"kind": "added", "text": "Seven bill pages on taxes on unrealised gains on the Resources page."},
+      {"kind": "improved", "text": "California's Proposition 40: the result and the story on the United States page."},
+      {"kind": "improved", "text": "Morocco: which supporters still sit after the election of 23 September 2026."},
       {"kind": "corrected", "text": "Fixes to dates, rates and sources in Guyana, Pakistan, Mexico, Argentina, Uruguay, Venezuela and Bolivia."}
     ]
   },
