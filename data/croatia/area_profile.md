@@ -6,7 +6,7 @@
 
 ## 2. History and live proposals
 - There is no net wealth tax. A real-estate tax was introduced from 2025 (property tax, not a wealth tax; excluded).
-- 15 September 2023: Radnička fronta submitted a Sabor conclusion asking for a net wealth tax law (EUR 700,000 threshold, 1% to 4%). It repeated the proposal in its March 2024 programme.
+- 15 September 2023: Radnička fronta submitted a Sabor conclusion asking for a net wealth tax law (EUR 700,000 threshold, 1% to 4%). It repeated the proposal in its March 2024 programme. The Sabor record (e-Doc X-1414/2023, read in R008) shows Katarina Peović as sole proposer, a negative Government opinion of 16 November 2023, and no debate or vote: it lapsed when the 10th Sabor dissolved on 14 March 2024. See `skill/references/records/croatia.md`.
 - 31 January 2026: SDP's economic model promises higher taxes on rents and wealth (no design).
 - Možemo backs a progressive property tax and a windfall tax; no wealth-tax text found.
 
