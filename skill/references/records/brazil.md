@@ -18,6 +18,8 @@ Two houses, two separate systems. Both open-data services answered a plain scrip
 - `/processo/documento?codigoMateria={code}`: every document with author, date (`dataDocumento`) and `urlDocumento`. Reports (`RELATORIO`) and amendments (`EMENDA`) are listed here.
 - Downloads are PDF **or RTF** whatever the link looks like: check the first bytes. `checkquotes` found the quote in an RTF report.
 - `materia/...` endpoints answer but say they are deprecated.
+- Text files: `pdftotext -enc UTF-8 -layout`; without `-enc UTF-8` the Windows build writes Latin-1 and the accents come out broken. RTF files need their `\'xx` escapes decoded (cp1252).
+- Besides texts and reports, a Senate bill's document list holds requests (referral, joint processing, urgency, revival), agenda letters from the author or party leaders, filing e-mails, and letters from outside bodies. Most are procedure. Letters from outside bodies can point to a motion elsewhere: the Senate's reply to Campinas (PLP 101/2021) led to a city-council motion (section 4).
 
 **Search terms:** "imposto sobre grandes fortunas", "IGF", "grandes fortunas", "contribuição social sobre grandes fortunas", "CSGF", "patrimônio líquido", "super-ricos", "art. 153, inciso VII".
 
@@ -38,22 +40,27 @@ Two houses, two separate systems. Both open-data services answered a plain scrip
 
 ## 4. Other official records
 
+**Municipal councils on SAPL.** Many câmaras municipais run SAPL (Interlegis), with an open REST API: `https://sapl.{city}.sp.leg.br/api/materia/materialegislativa/?numero=169&ano=2021` (motions are tipo "Moção"), `/api/materia/autoria/?materia={id}`, `/api/sessao/registrovotacao/?materia={id}` (totals; `/api/sessao/votoparlamentar/?votacao={id}` for names, empty for Campinas), `/api/sessao/sessaoplenaria/{id}/` (links the minutes PDF). Read the minutes for the outcome: in Campinas the SAPL vote record says "Aprovado" 24 to 1, while the minutes show the vote archived the motion on the legality committee's contrary opinion. A failed motion goes on its proposer only.
+
 Not yet worked: Consultoria Legislativa studies (Senate and Câmara), Receita Federal data on declared wealth, STF case ADO 55.
 
 ## 5. Access notes
 
-Everything above worked by script. No browser was needed.
+On 5 December 2026 everything above worked by script. On 11 December 2026 `camara.leg.br` and `dadosabertos.camara.leg.br` were unreachable: DNS resolved (200.219.133.190-192) but connections timed out or were refused from script, from Chrome on the same machine, and from a remote fetcher, so the outage was on the Câmara side. Fallback: the Wayback Machine has some bill files; look them up by exact URL with `https://web.archive.org/cdx/search/cdx?url=www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor={n}` (a wildcard query returned nothing) and download with the `id_` suffix (`/web/{timestamp}id_/{url}`). It had codteor 547712, 963421, 1727625 and 2246234, no API responses and no committee opinions. The Senate and Campinas SAPL answered normally.
 
 ## 6. Coverage log
 
 | Date | Run | Documents read | Result | Not read / open |
 |---|---|---|---|---|
+| 2026-12-11 | R009 | All 31 Senate documents of the 8 Senate bills (texts, reports, requests, letters, e-mails); Câmara texts of PLP 277/2008, 130/2012, 9/2019, 69/2023 (Wayback copies); Campinas Moção 169/2021 and the minutes of 22 Sept 2021 | 1 evidence row, 1 new person (councillor Paolla Miguel); every bill author already recorded; all Senate bills are single-author | Câmara unreachable: 6 bill texts, rest of M0021/M0022, Câmara /tramitacoes and /relacionadas not re-read |
 | 2026-12-05 | R007 | PLP 277/2008: opinions of João Dado (CFT) and Regis de Oliveira (CCJC). PLP 48/2011: Jandira Feghali's opinion (CSSF), Dr. Paulo César's separate vote in part. PLS 534/2011: Benedito de Lira's report. PLP 183/2019: Veneziano's report. PLP 50/2020: Rose de Freitas's amendment. Signature annexes of PLP 188/2020, 193/2020, 130/2021 | 4 evidence rows, 3 new people; no signer missing from the register | See section 7. Per document: `data/brazil/documents.csv` |
 
 ## 7. Known gaps and next steps
 
-1. Bill texts and justifications: the ten Câmara files were only compared for signatures; the eight Senate texts were not opened.
+1. Câmara bill texts still only compared for signatures: PLP 26/2011, 188/2020, 193/2020, 130/2021, 203/2024, 5/2026 (Câmara down on 2026-12-11, no Wayback copy). The Senate texts and the other four Câmara texts are read.
 2. The other attached Câmara bills in `data/brazil/harvest.csv`: look in `/tramitacoes` of each for rapporteurs' opinions.
 3. Public hearing on PLP 48/2011 requested by REQ 225/2012: whether it was held, and any notes.
 4. Plenary and committee speeches in both houses.
-5. Not read: Major Olimpio's report on PLP 183/2019 (author deceased) and the requests filed on PLS 315/2015.
+5. Rest of Jandira Feghali's opinion (M0021) and Dr. Paulo César's separate vote (M0022): not on the Wayback Machine.
+6. Senate requests whose co-signers are only in the Senate metadata (urgency for PLS 315/2015, RQS 98/2023): procedure, so not needed for rows; listed in `documents.csv` gaps.
+7. Other city councils on SAPL: search motions for "grandes fortunas" (`/api/materia/materialegislativa/?ementa=...` where supported) beyond Campinas.
