@@ -1,6 +1,6 @@
 # Belgium: where the official record is and how to read it
 
-Written 2026-12-05 (run R017, issue #373), extended 2026-12-11 (run R020). Only what is marked as tested was tested. The 56th legislature's plenary was searched in full by keyword (R017 from the Internet Archive, R020 the rest in a browser); the 55th legislature's revenue-budget votes and wealth-tax bills were read; 55th-legislature speeches and the 54th legislature are mostly unread.
+Written 2026-12-05 (run R017, issue #373), extended 2026-12-11 (runs R020, R021). Only what is marked as tested was tested. The 56th legislature's plenary was searched in full by keyword (R017 from the Internet Archive, R020 the rest in a browser); the 55th legislature's revenue-budget votes and wealth-tax bills were read; 55th-legislature speeches and the 54th legislature are mostly unread.
 
 ## 1. Bills, motions and proposals
 
@@ -21,13 +21,13 @@ Written 2026-12-05 (run R017, issue #373), extended 2026-12-11 (run R020). Only 
 - One result is often applied to the next amendment ("Mag de uitslag van de vorige stemming ook gelden?").
 - **HTML text versions**: `https://www.dekamer.be/doc/PCRI/html/<legislature>/ip<NNN>x.html` opens in a browser and holds the same text as the PDF, including the vote annex (`DETAIL VAN DE NAAMSTEMMINGEN`, then `Naamstemming: 013`). Searching that page in the browser is the fastest way to read a sitting. Vote headings read `Stemming over amendement nr. 8 van Marco Van Hees op artikel 2. (2931/7)`.
 - **Rejection votes**: when a committee proposes to reject a bill (article 88 of the Rules), the plenary votes on the rejection; the "Nee" list is the bill's support (55K1169, 21 September 2023).
-- **Misvotes**: a lone member of a group that opposes the tax sometimes appears under Yes (Freilich N-VA and Sneppe VB on 17 Dec 2020; Reuter MR under No on rejecting 55K1169). The reports print no correction; R020 left them out and flagged them in `documents.csv`.
+- **Misvotes**: a lone member of a group that opposes the tax sometimes appears under Yes (Freilich N-VA and Sneppe VB on 17 Dec 2020; Reuter MR under No on rejecting 55K1169). The reports print no correction; R020 left them out and R021 searched the next sitting of each (CRIV 55 PLEN 082 of 7 Jan 2021 and PLEN 260 of 28 Sept 2023) for rectification notes and found none, so they stay out (flagged in `documents.csv`).
 - Plenary sitting lists with dates: `/kvvcr/showpage.cfm?section=/cricra&language=nl&cfm=dcricra.cfm?type=plen&cricra=cri&count=all&legislat=<L>`.
 - Committee bill discussions are published only in the written committee report (DOC .../002 and later), once the committee concludes; the committee CRIV (`ic`) covers questions and interpellations. 56K0901 was rejected in committee on 6 October 2026 but had no report by 11 December 2026.
 
 ## 3. Members, parties, seats
 
-- `skill/scripts/seats.py` has a Belgian Chamber adapter that needs the member list read in a browser (`--local`). Not run in R017 or R020. R020 added position rows from the vote lists (the record of the sitting) for its new people.
+- `skill/scripts/seats.py` has a Belgian Chamber adapter that needs the member list read in a browser (`--local`). Run in R021 (2026-12-11): open `https://www.lachambre.be/kvvcr/showpage.cfm?section=/depute&language=fr&cfm=/site/wwwcfm/depute/cvlist54.cfm`, read each `tr` that holds a `cvview54` link in page JavaScript (name, party, `key=` number; the tool shows no hrefs with query strings, so pass the key out as a bare number), save `[["Surname Given", "Party", "key"], ...]` as JSON (150 rows; party names as `seats.py` lists them, `Les Engagés` in full) and pass it as `--local "<that URL>=<file>"`. Surnames of people not in the register can be filled with `(another member, PS #1)` rows. It flagged Laaouej and Ben Achour (no longer members) and Lutgen (sits, status `former_role`) for a decision.
 
 ## 4. Other official records
 
@@ -43,19 +43,21 @@ Not searched in R017: Court of Audit, Federal Planning Bureau, regional parliame
   - No copy of DOC 56 1279/008 was found.
 - **Browser (2026-12-11, R020)**: dossier pages, the sitting lists, the full-text search, the HTML plenary reports and the PDFs all open in Chrome. Chrome sometimes machine-translates the Chamber pages into English; take quotes only from untranslated text and check the language before copying. PDFs not in the Archive (56K1279/008, 56K1838/001, the leg-55 amendments, 55K1416/001, 54K0770/002) were read page by page in Chrome's PDF viewer. The PTB's own count ("11 keer" in the 55th legislature) matches six plenary and five committee votes on its budget amendment.
 - The Internet Archive was slow on 2026-12-11 (about two plenary PDFs a minute, with failures), too slow for a full 55th-legislature sweep.
+- **R021 (2026-12-11), what did and did not work in Chrome**: PDFs open in Chrome's viewer but `get_page_text` returns nothing for them and the viewer's find bar did not open from the automation, so they were read page by page in screenshots (zoomed on the Dutch/French columns); a long PDF cannot be searched, which is why the legislature-54 search hits stayed unread. A script `fetch` of a PDF from inside a Chamber page worked once and then failed ("Failed to fetch"); stop after the first failure. The full-text search page raised a JavaScript alert box on submit that no tool can dismiss (navigating away closes it). The HTML plenary reports are the exception: `document.body.innerText` on `/doc/PCRI/html/<L>/ip<NNN>x.html` gave the whole sitting, so a keyword scan with speaker labels (`19.02 Name (Party):`) takes one call per sitting. `wtdb.py checkquotes --run R021` fetched the five committee-report quotes without trouble.
 
 ## 6. Coverage log
 
 | Date | Run | Documents read | Result | Not read / open |
 |---|---|---|---|---|
+| 2026-12-11 | R021 | DOC 55 1169/002 (committee report: discussion, vote, hearings of 14 July 2020 and parts of 24 Jan 2023); the five committee-stage budget amendment documents (55K1577/003, 2291/004, 2642/004, 2931/003, 3272/003); DOC 55 1863/001 pp 1-26 (Piketty hearing); the resolution 54K3480/001 (pp 11-14); keyword scans of PLEN 081, 154, 190, 226, 259; PLEN 082 and 260 checked for rectification notes | 5 rows (Laaouej and Bertels speeches at the 2020 hearing, Piketty testimony, Hedebouw and Van Hees on the pensions resolution); 2 new people (Bertels, Piketty); 2 exclusions (Cornet, Leysen); misvotes stay out | 8 of the 11 search hits unread, 54K1180/003 skimmed; 1169/002 pp 17-21, 29-35, 40-45; 1863/001 pp 27-35; ~300 leg-55 sittings (speeches); PLEN 252 and 282; leg-54 budgets |
 | 2026-12-11 | R020 | All seven PS/PTB/Ecolo-Groen bills of legislatures 54-56 plus 54K1389, 55K1169, 55K1416, 56K1838; DOC 56 0853/008 and 1279/008 in full; the six leg-55 plenary budget amendments and their vote annexes; 55 PLEN 259 (rejection of 55K1169); 54 PLEN 079; the 64 leg-56 sittings missing from the Archive (keyword search in the browser) and a re-check of the seven R017 sittings | 101 vote rows, 20 sponsorship rows, 8 amendment-author rows, 7 speech rows (136); 7 new people | 17 tracked documents unread (committee-stage amendments, 55K1169/002, 11 search hits in legislatures 54-55); leg-55 speeches; leg-54 budgets |
 | 2026-12-05 | R017 | Signatures of the six bills; DOC 56 0853/008 (amendments 10 to 15); 135 plenary files of legislature 56 searched by keyword, wealth-tax passages read; vote lists of 19 June 2025 | 29 vote rows, 7 speech rows, 9 new people | 21 listed plenary files; sittings after the last archived one; all committee reports; legislatures 54 and 55; DOC 56 1279/008 |
 
 ## 7. Next steps
 
-1. Open the 11 unread full-text search hits in `documents.csv` (legislature 54 budget documents and the 2021 "Fair taxation" hearing report, 55K1863/001) for PTB-GO! budget amendments and supportive witnesses.
+1. Open the 8 still unread full-text search hits in `documents.csv` (legislature 54 budget, pension and committee documents; 55K1174/002) in a reader with text search, for PTB-GO! amendments and remarks; finish 55K1863/001 pp 27-35 and 55K1169/002 pp 17-21, 29-35, 40-45.
 2. Sweep the 55th-legislature plenary for speeches (HTML reports in a browser); the budget votes are done.
-3. Read the committee report 55K1169/002 and, when published, the committee report rejecting 56K0901.
+3. When published, read the committee report rejecting 56K0901.
 4. Give 54K1389, 55K1169, 55K1416 and 56K1838 resource pages.
-5. Decide the three apparent misvotes (Freilich, Sneppe, Reuter).
-6. Chamber seat refresh for the people added in R017 and R020.
+5. Keep the three apparent misvotes (Freilich, Sneppe, Reuter) out unless a corrected vote line turns up; none was found in the next sittings.
+6. Decide the three seat-refresh flags (Laaouej and Ben Achour no longer sit; Lutgen sits but is `former_role`).
