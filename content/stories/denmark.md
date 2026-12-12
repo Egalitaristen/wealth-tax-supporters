@@ -135,6 +135,9 @@ sources:
   - id: 22
     title: Folketinget, first reading of B 70 (28 April 2022), minutes
     url: https://www.folketingstidende.dk/samling/20211/salen/M100/20211_M100_referat.pdf
+  - id: 23
+    title: Fagbevægelsens Hovedorganisation, FH formueskat skal finansiere skattelettelser til lavindkomstfamilier (15 January 2026)
+    url: https://fho.dk/blog/2026/01/15/fh-formueskat-skal-finansiere-skattelettelser-til-lavindkomstfamilier/
 charts:
   - id: relief
     type: bars
@@ -197,7 +200,7 @@ Would the rich leave? A study of the Danish and Swedish repeals, reported in Mar
 
 ## Who supports it {#who-supports}
 
-In January 2026 FH, the country's largest trade union confederation, proposed 0.3% above 20 million kr. to help pay for tax cuts for low earners.[15] Two polls that year found 50% of Danes in favour: [Epinion for FH](/resources/denmark-poll-epinion-2026) in January, with 27% against,[15] and [It's A Fact for Oxfam Danmark](/resources/denmark-poll-it-s-a-fact-2026) in May, with 31% against.[16]
+In January 2026 FH, the country's largest trade union confederation, proposed 0.3% above 20 million kr. to help pay for tax cuts for low earners.[23] Two polls that year found 50% of Danes in favour: [Epinion for FH](/resources/denmark-poll-epinion-2026) in January, with 27% against,[15] and [It's A Fact for Oxfam Danmark](/resources/denmark-poll-it-s-a-fact-2026) in May, with 31% against.[16]
 
 Danish members of the European Parliament have voted for taxing great fortunes. Five backed a minimum tax on wealth above €100 million in April 2025, and four backed a 2% version that October.[19][20] When it came up again in October 2026, Per Clausen of Enhedslisten voted for it.[21] All three proposals were defeated.
 
