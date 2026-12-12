@@ -45,7 +45,7 @@ Written in run R026 (2026-11-08) and deepened in run R027 (2026-11-09, official 
   6. **Motion 2016/17:2632** (*H4022632*, 2016-10-05): *Arvs- och förmögenhetsskatt* by Annika Lillemets and Valter Mutt (MP) (E00045–E00046). Urges reintroducing a progressive wealth tax.
   7. **Motion 2017/18:2962** (*H5022962*, 2017-10-05): *Solidarisk ekonomi* by Valter Mutt, Carl Schlyter, and Annika Lillemets (MP) (E00047–E00049).
   8. **Motion 2018/19:3093** (*H6023093*, 2019-04-29): Left Party spring budget motion by Jonas Sjöstedt m.fl. (E00208–E00215).
-  9. **Motion 2019/20:2915** (*H7022915*, 2019-10-03): *En plan för jämlikhet och grön omställning* by Jonas Sjöstedt and Left Party group MPs (E00015–E00023). Specifies an annual wealth tax of 1% above SEK 5M and 2% above SEK 10M.
+  9. **Motion 2019/20:2915** (*H7022915*, 2019-10-03): *En plan för jämlikhet och grön omställning* by Jonas Sjöstedt and Left Party group MPs (E00015–E00023). Specifies an annual wealth tax on household net wealth: 1% from SEK 6M to 10M, 2% from 10M to 15M, 3% above 15M.
   10. **Motion 2019/20:3601** (*H7023601*, 2020-04-29): Left Party spring budget motion by Jonas Sjöstedt m.fl. (E00050).
   11. **Motion 2020/21:1885** (*H8021885*, 2020-10-02): *Jämlik skattepolitik* by Joakim Järrebring and Social Democratic MPs (E00052). Argues for wealth taxation in broad tax reform.
   12. **Motion 2020/21:3170** (*H8023170*, 2020-10-06): *Vägen ut ur krisen – en plan för jämlikhet och grön omställning* by Jonas Sjöstedt m.fl. (V) (E00216–E00223).
