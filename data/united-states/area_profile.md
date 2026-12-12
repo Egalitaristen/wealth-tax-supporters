@@ -122,6 +122,12 @@ Guide: `skill/references/records/us.md`. Documents and their read status: `data/
 
 **Not read:** Congress.gov full-text Congressional Record search (blocked to scripts) so floor speeches of 2019-2021 are missing; vote-a-rama amendment texts; House committee hearings; state committee hearings and floor debate (video); Massachusetts, Connecticut, Illinois and Colorado bill lists; JCT and CBO (403). Open leads D0001 to D0007.
 
+## Records, second pass (R077, 2026-12-12)
+- **Hawaii:** texts, measure pages, Senate Judiciary votes and testimony read for SB 2389 (2022), SB 925 / HB 1190 (2023) and SB 313 / HB 1235 (2025-26). New: four 2023 House introducers, three senators who voted aye in committee, and Americans for Democratic Action Hawaii.
+- **Rhode Island:** S 0779 and H 6290 (2025), S 2361 and H 7595 (2026) read (Internet Archive copies; the legislature's site did not answer). 15 introducers added. H 8200 is a tax on investment income and is not counted.
+- **Illinois:** still unread (ilga.gov did not answer).
+- **Federal:** no new supporter speech in 27 Congressional Record granules from new GovInfo searches; no wealth-tax roll call in 2010. Juan Vargas stays excluded (conditional support aimed at the President; see exclusions X0006).
+
 ## California ballot result (checked 2026-12-05)
 - Prop 40 rejected: 48.0% yes, 52.0% no (Secretary of State count reported 3 December; [returns](https://api.sos.ca.gov/returns/ballot-measures)). Certification is due 11 December and was not out when checked ([election page](https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026)).
 - Prop 42 passed 51.1% to 48.9%: no new state taxes on financial assets or other personal property enacted or taking effect from 1 January 2026 ([voter guide](https://vig.cdn.sos.ca.gov/2026/general/pdf/prop42-title-summ-analysis.pdf)). A new California state wealth tax now needs a constitutional change by ballot measure. Prop 41 failed (55.3% no).
