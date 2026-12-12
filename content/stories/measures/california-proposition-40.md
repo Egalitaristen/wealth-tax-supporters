@@ -134,7 +134,7 @@ California voters backed taxing the top the same day: 61% voted to keep higher i
 
 ## Who stood behind it {#supporters}
 
-The campaign listed 261 endorsements.[11] The California Democratic Party and the California Federation of Labor Unions, which speaks for 2.3 million union members, both backed the tax.[6][11] So did Senator [Bernie Sanders](/united-states/A0002), Representative [Ro Khanna](/united-states/A0115), teachers, nurses, tenant and community groups, and city councillors across the state.[11] The health care workers' union [SEIU-UHW](/united-states/A0023) led it.[6]
+The campaign listed 261 endorsements.[11] The California Democratic Party and the California Federation of Labor Unions, which speaks for 2.3 million union members, both backed the tax.[6][11] So did Senator [Bernie Sanders](/united-states/A0002), Representative [Ro Khanna](/united-states/A0115), the California Nurses Association, the Los Angeles teachers' union, community groups such as [ACCE](/united-states/A0029), and city councillors across the state.[11] The health care workers' union [SEIU-UHW](/united-states/A0023) led it.[6]
 
 Governor Gavin Newsom was against. He and allies argued that a one-time tax would not fix the state's finances and would drive wealthy people away.[6] US$100 billion would have covered about five years of federal cuts at the highest yearly estimate, time enough to pass something permanent.[4][5] The loss from departures that the state's analyst foresaw was a small fraction of the gain.[3]
 
@@ -150,7 +150,7 @@ The measure was presented as protection for retirement savings. Its official nam
 
 Voters put this article into the constitution, and voters can change it. The Legislature cannot pass a wealth tax by itself, but a ballot measure can amend the article and levy the tax in one text.[9] That measure should lift both bans for the largest fortunes: the one on taxing ownership and the one on fixing residence at an earlier date.[8] Any wealth tax in California was going to need a public vote anyway.[9]
 
-SEIU-UHW said on election day that it would be back in 2028 if the Legislature does not find real funding for health care.[6] [Christina Livingston](/united-states/A0949), who leads the community group [ACCE](/united-states/A0029), said it was too early to set the timing but expects to go to the ballot again.[9]
+SEIU-UHW said on election day that it would be back in 2028 if the Legislature does not find real funding for health care.[6] [Christina Livingston](/united-states/A0949), who leads ACCE, said it was too early to set the timing but expects to go to the ballot again.[9]
 
 Congress can act too. Proposition 42 binds state law only, and a federal tax reaches a billionaire in every state at once, so moving from California to Texas saves nothing.[8] Senators Sanders and Elizabeth Warren have both filed federal wealth tax bills.[9] The [US story](/united-states/story) sets out those bills and the constitutional question, and [our case for taxing wealth](/arguments/why-tax-wealth#unrealised) explains why gains that are never sold escape income tax.
 
