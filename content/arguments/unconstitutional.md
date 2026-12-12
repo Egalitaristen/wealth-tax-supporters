@@ -4,7 +4,7 @@ kind: argument
 objection: "A wealth tax is unconstitutional."
 answer: The US Constitution sets a sharing rule for direct taxes that Congress can draft around. No court abroad has held taxing wealth forbidden; flaws found were of design.
 standfirst: Article I says a direct tax must be divided among the states by population, and every other tax only has to be the same everywhere. Congress has used both roads. The Supreme Court has never ruled on a tax on net wealth, and in 2024 it said so. Courts in Germany, France, Spain, Switzerland and Colombia faced wealth taxes, and none of them ruled the idea out.
-updated: 2026-12-05
+updated: 2026-12-12
 layout: article
 status: draft
 card_figure: "5"
@@ -26,7 +26,7 @@ facts:
     value: Top wealth tax rate of 1.5% held to respect property rights
     source: 13
   - label: California Proposition 40, 3 November 2026
-    value: Rejected by voters, 52.0% to 48.0% in the count of 3 December
+    value: Rejected by voters, 52.0% to 48.0%, certified 11 December
     source: 8
 sources:
   - id: 1
@@ -51,10 +51,10 @@ sources:
     title: California Official Voter Information Guide, November 2026, Proposition 42, title, summary and Legislative Analyst's analysis
     url: https://vig.cdn.sos.ca.gov/2026/general/pdf/prop42-title-summ-analysis.pdf
   - id: 8
-    title: California Secretary of State, statewide ballot measure returns, 3 November 2026 (reporting time 3 December 2026)
-    url: https://api.sos.ca.gov/returns/ballot-measures
+    title: California Secretary of State, Statement of Vote summary pages, General Election of 3 November 2026 (certified 11 December 2026)
+    url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
   - id: 9
-    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the Secretary of State count of 3 December 2026
+    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result certified on 11 December 2026
     url: https://wealthtaxsupporters.com/resources/united-states-california-billionaire-tax-act
   - id: 10
     title: Bundesverfassungsgericht, Beschluss vom 22. Juni 1995, 2 BvL 37/91 (BVerfGE 93, 121)
@@ -118,7 +118,7 @@ Law professors Dawn Johnsen and Walter Dellinger wrote in 2018 that the belief t
 
 ## California's vote {#california}
 
-California put a wealth tax on billionaires to a vote. Proposition 40 was a one-time 5% tax on the net worth of residents with more than $1 billion on 1 January 2026, with real estate and many pensions left out.[6] On 3 November 2026 voters rejected it by 52.0% to 48.0%.[8][9] Proposition 42, which bans new state taxes on personal property including shares and business interests, passed by 51.1% to 48.9%.[7][8] These are the counts of 3 December, and certification is due on 11 December.[8][9]
+California put a wealth tax on billionaires to a vote. Proposition 40 was a one-time 5% tax on the net worth of residents with more than $1 billion on 1 January 2026, with real estate and many pensions left out.[6] On 3 November 2026 voters rejected it by 52.0% to 48.0%.[8][9] Proposition 42, which bans new state taxes on personal property including shares and business interests, passed by 51.1% to 48.9%.[7][8] The Secretary of State certified both results on 11 December.[8][9]
 
 That was a vote on policy, and no court ruled on Proposition 40. Two points about it matter here. The apportionment rule is a limit on Congress, written into Article I's list of what Congress may do, and the Court's 2024 opinion speaks only of Congress.[1][2] And Proposition 42 shows where a ban on wealth taxes has to come from when someone wants one: it is written into a constitution as an amendment.[7] Anyone who wants the United States to have no wealth tax has to write that rule too.
 

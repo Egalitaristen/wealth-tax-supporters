@@ -5,6 +5,11 @@ One file per country, named after its `data/` folder: `content/stories/ch.md`. A
 The build (`scripts/build_site.py`) turns each file into `data/story-<folder>.json`, a share card (`/og/<folder>-story.png`) and
 static HTML for `/<folder>` and `/<folder>/story`.
 
+## Measure pages
+
+A story about one ballot measure or law, not a whole country, goes in `content/stories/measures/<slug>.md` and builds to `/measures/<slug>`
+with its own share card. Same front matter and body, plus `country: <data folder>` for the breadcrumb; `{{supporters}}` does not work there.
+
 ## Front matter
 
 ```

@@ -4,7 +4,7 @@ kind: argument
 objection: "They are asset-rich and cash-poor. A wealth tax would force them to sell."
 answer: A 2% minimum tax takes a quarter of what billionaires' wealth earns. Their firms keep most of the profit, they can borrow, and deferral already exists in law.
 standfirst: Billionaires' wealth has earned 7.5% a year after inflation, and a 2% minimum tax leaves them 5.5%. The companies they own pay out 19% of their profit or less, so the money is inside them. Where an owner really has the wealth and not the cash, Norway lets the tax on business assets wait up to three years, and the designs for the biggest fortunes spread it over five. Pensioners and farmers are handled by thresholds, home discounts and deferral, as they already are under property tax.
-updated: 2026-11-13
+updated: 2026-12-12
 layout: article
 status: draft
 card_figure: 27%
@@ -60,7 +60,7 @@ sources:
     title: Texas Tax Code section 33.06, Deferral or Abatement of Collection of Taxes on Homestead of Elderly or Disabled Person or Disabled Veteran
     url: https://codes.findlaw.com/tx/tax-code/tax-sect-33-06/
   - id: 11
-    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result reported by the Associated Press on 9 November 2026
+    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result certified on 11 December 2026
     url: https://wealthtaxsupporters.com/resources/united-states-california-billionaire-tax-act
 charts:
   - id: return-split

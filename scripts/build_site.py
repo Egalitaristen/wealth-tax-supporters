@@ -846,9 +846,9 @@ def story_markdown(body, refs, chart_ids=None):
     return "".join(sections[0]["html"]), [dict(id=s["id"], title=s["title"], html="".join(s["html"])) for s in sections[1:]]
 
 
-def load_story(slug):
-    """The story for a country folder as the JSON the site loads, or None. Facts and timeline rows are plain text the site escapes."""
-    f = STORIES / f"{slug}.md"
+def load_story(slug, path=None):
+    """The story for a country folder (or the measure page at `path`) as the JSON the site loads, or None. Facts and timeline rows are plain text the site escapes."""
+    f = path or STORIES / f"{slug}.md"
     if not f.exists():
         return None
     fm, body = parse_front_matter(f.read_text(encoding="utf-8"), f.name)
@@ -922,6 +922,44 @@ DRAFT_NOTE = "Draft. The wording, numbers and structure of this page are still b
 
 def draft_badge(status):
     return f'<p class="draft-note"><span class="draft-pill">Draft</span> <span>{h(DRAFT_NOTE[len("Draft. "):])}</span></p>' if status != "final" else ""
+
+
+# ---------- measures: content/stories/measures/<slug>.md -> /measures/<slug> ----------
+# A story about one ballot measure or law instead of a whole country: the story front matter plus `country` (its data/ folder).
+
+
+def load_measures():
+    out = []
+    for f in sorted((STORIES / "measures").glob("*.md")):
+        fm, body = parse_front_matter(f.read_text(encoding="utf-8"), f.name)
+        if not (DATA / fm.get("country", "-") / "meta.json").exists():
+            raise SystemExit(f"{f.name}: front matter needs country (a data/ folder)")
+        if "{{supporters}}" in body:
+            raise SystemExit(f"{f.name}: {{{{supporters}}}} works on country stories only")
+        m = load_story(f.stem, f)
+        cname = json.load(open(DATA / fm["country"] / "meta.json", encoding="utf-8"))["name"]
+        out.append(dict(m, slug=f.stem, country=fm["country"], cname=cname))
+    return out
+
+
+def measure_body(m):
+    """The <main> content of a measure page: the story article layout with a breadcrumb back to the country."""
+    def sec(ident, title, inner):
+        return f'<section class="story-sec" id="{h(ident)}"><h2><a class="anchor" href="#{h(ident)}" aria-label="Link to this section">#</a>{h(title)}</h2>{inner}</section>'
+    links = [(s["id"], s["title"]) for s in m["sections"]] + ([("timeline", "Timeline")] if m["timeline"] else []) + [("sources", "Sources")]
+    toc = "".join(f'<li><a href="#{h(i)}">{h(t)}</a></li>' for i, t in links)
+    facts = ('<dl class="facts">' + "".join(f'<div><dt>{h(f["label"])}</dt><dd>{h(f["value"])}{_ref(f.get("source"))}</dd></div>' for f in m["facts"]) + "</dl>") if m["facts"] else ""
+    secs = "".join(sec(s["id"], s["title"], s["html"]) for s in m["sections"])
+    if m["timeline"]:
+        secs += sec("timeline", "Timeline", '<ol class="timeline">' + "".join(f'<li><b>{h(t["year"])}</b><span>{h(t["text"])}{_ref(t.get("source"))}</span></li>' for t in m["timeline"]) + "</ol>")
+    secs += sec("sources", "Sources", '<ol class="sources">' + "".join(f'<li id="src-{h(r["id"])}"><span class="sn">[{h(r["id"])}]</span> <a href="{h(r["url"])}" target="_blank" rel="noopener noreferrer nofollow">{h(r["title"])} ↗</a></li>' for r in m["sources"]) + "</ol>")
+    return (f'<div class="wrap fade" data-arg-page="measure-{h(m["slug"])}"><article class="story story-article arg-page"><header class="story-head">'
+            f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/{h(m["country"])}">{h(m["cname"])}</a></nav>'
+            f'{draft_badge(m["status"])}<h1>{h(m["title"])}</h1><p class="standfirst">{h(m["standfirst"])}</p>'
+            f'<p class="byline">{("By <b>" + h(m["author"]) + "</b> · ") if m["author"] else ""}Updated {h(_long_date(m["updated"]))} · {max(1, round(m["words"] / 220))} min read</p></header>'
+            f'<div class="story-grid"><nav class="story-nav" aria-label="On this page"><details class="jump" open><summary>Jump to</summary><ol class="toc">{toc}</ol></details></nav>'
+            f'<aside class="story-side"><details class="keyfacts" open><summary>Key facts</summary>{facts}</details></aside>'
+            f'<div class="story-main"><div class="story-intro">{m["intro"]}</div>{secs}</div></div></article></div>')
 
 
 # ---------- arguments: content/arguments/<slug>.md -> /arguments and /arguments/<slug> ----------
@@ -1144,6 +1182,10 @@ def check_argument_links(args, full, stories, preview):
                     problems.append(f"{where} (no such argument page)")
                 elif frag and frag not in page_ids[parts[1]]:
                     problems.append(f"{where} (no section #{frag} on that page)")
+                continue
+            if parts[0] == "measures" and len(parts) == 2:
+                if not (STORIES / "measures" / f"{parts[1]}.md").exists():
+                    problems.append(f"{where} (no such measure page)")
                 continue
             if parts[0] == "resources" and len(parts) == 2:
                 if parts[1] not in RESOURCE_RAW:
@@ -1566,7 +1608,7 @@ def poll_pages(write, resources, cards):
           body=sp.polls_body(polls, POLL_RAW), url_path="/resources?kind=poll")
 
 
-def share_pages(out, base, countries, full, unique=None, bodies=(), resources=(), stories=None, arguments=(), dirstats=None):
+def share_pages(out, base, countries, full, unique=None, bodies=(), resources=(), stories=None, arguments=(), dirstats=None, measures=()):
     stories = stories or {}
     PRELOAD_SLUGS.update(c["slug"] for c in countries)
     """Writes per-page HTML (and share images when Pillow is installed). Returns the number of pages."""
@@ -1593,6 +1635,11 @@ def share_pages(out, base, countries, full, unique=None, bodies=(), resources=()
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page_html(base, title, desc, path, img, alt, body, url_path), encoding="utf-8")
         pages += 1
+
+    for m in measures:
+        write(f"/measures/{m['slug']}", f"{m['title']} · Wealth Tax Supporters", m["standfirst"], "measures/" + m["slug"], m["title"],
+              lambda o, m=m: cards.story_card(o, dict(name=m["cname"], slug=m["country"]), [], m["title"], m["standfirst"], figure=(m["card_figure"], m["card_label"]) if m["card_figure"] else None),
+              body=measure_body(m))
 
     # One person on several countries' registers counts once in the world totals (same Wikidata id); each country keeps its own count.
     tot = dict(supporters=unique if unique is not None else sum(c["supporters"] for c in countries), evidence=sum(c["evidence"] for c in countries), countries=len(countries))
@@ -1907,6 +1954,7 @@ def main():
             h = hashlib.md5(f.read_bytes()).hexdigest()[:8]
             html = html.replace(f'"/{f.name}"', f'"/{f.name}?v={h}"')
     arguments = load_arguments()  # validates every page first: a bad page fails the build before the slow part
+    measures = load_measures()
     countries, index, places, full, stories = [], [], [], {}, {}
     supras = []
     for folder in sorted(DATA.iterdir()):
@@ -1983,7 +2031,7 @@ def main():
     polls_best, poll_stats = chartlib.poll_stats(countries)
     status_rows = list(csv.DictReader(open(DATA / "wealth_tax_status.csv", encoding="utf-8"))) if (DATA / "wealth_tax_status.csv").exists() else []
     CHART_CTX.update(polls_best=polls_best, stats=poll_stats, paths=paths, status_map=chartlib.status_by_numeric(status_rows, numeric_for) if status_rows else {})
-    n = share_pages(out, html, countries, full, unique, bodies, world_resources, stories, arguments, dirstats=dirstats)
+    n = share_pages(out, html, countries, full, unique, bodies, world_resources, stories, arguments, dirstats=dirstats, measures=measures)
     if arguments:
         checked, bad, skipped = check_argument_links(arguments, full, stories, bool(only))
         print(f"Argument links: {checked} internal links checked, {len(bad)} problem{'' if len(bad) == 1 else 's'}" + (f", {len(skipped)} not checked (country not in this preview build)" if skipped else ""))

@@ -1,7 +1,7 @@
 ---
 title: The United States has never taxed wealth federally, and the Constitution leaves the door open
-standfirst: The Constitution says "direct" taxes must be divided among the states by population, and the Supreme Court has never ruled on a tax on net worth. Since 2021 Senator Elizabeth Warren's Ultra-Millionaire Tax Act has proposed 2% above US$50 million and 3% above US$1 billion. California voted on a one-time 5% billionaire tax on 3 November 2026. More than 6.3 million people said yes, and the measure lost with 48% in the count of 3 December.
-updated: 2026-12-05
+standfirst: The Constitution says "direct" taxes must be divided among the states by population, and the Supreme Court has never ruled on a tax on net worth. Since 2021 Senator Elizabeth Warren's Ultra-Millionaire Tax Act has proposed 2% above US$50 million and 3% above US$1 billion. California voted on a one-time 5% billionaire tax on 3 November 2026. More than 6.3 million people said yes, and the measure lost with 48% of the vote.
+updated: 2026-12-12
 layout: article
 status: draft
 facts:
@@ -24,7 +24,7 @@ facts:
     value: US$2.1 trillion over 2022 to 2031, conventional score
     source: 15
   - label: California Proposition 40
-    value: Rejected, 48.0% yes to 52.0% no; count of 3 December 2026, certification due 11 December
+    value: Rejected, 48.0% yes to 52.0% no; certified 11 December 2026
     source: 29
   - label: California Proposition 42
     value: Passed, 51.1% to 48.9%; bans new state taxes on financial assets and other personal property
@@ -137,11 +137,11 @@ sources:
     title: Minnesota HF 4616 (2026), bill status and authors
     url: https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4616&ssn=0&y=2026
   - id: 29
-    title: California Secretary of State, statewide ballot measure returns, 3 November 2026 (reporting time 3 December 2026)
-    url: https://api.sos.ca.gov/returns/ballot-measures
+    title: California Secretary of State, Statement of Vote summary pages, General Election of 3 November 2026
+    url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
   - id: 30
-    title: California Secretary of State, General Election, 3 November 2026 (county results due 3 December, certification 11 December)
-    url: https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+    title: California Secretary of State, Certificate of the Secretary of State, General Election of 3 November 2026 (signed 11 December 2026)
+    url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
   - id: 31
     title: CalMatters, on the defeat of Proposition 40 (9 November 2026)
     url: https://calmatters.org/politics/elections/2026/11/prop-40-billionaire-tax-defeated/
@@ -190,7 +190,7 @@ Its text taxed net worth in full at US$1.1 billion and phased the rate down by 0
 
 ## The vote and the money against it {#california-vote}
 
-Proposition 40 lost. The count of 3 December has 6,303,852 votes for it (48.0%) and 6,836,153 against (52.0%).[29] These totals are not yet certified. The Secretary of State is due to certify the results on 11 December 2026.[30]
+Proposition 40 lost, with 6,303,853 votes for it (48.0%) and 6,836,153 against (52.0%).[29] The Secretary of State certified the result on 11 December 2026.[30] [The full story of the measure](/measures/california-proposition-40) has its own page.
 
 Opponents put US$378.4 million into stopping the tax, against the US$33.5 million raised by the yes campaign, more than eleven dollars for every one. Google co-founder Sergey Brin alone gave US$102 million to the committee he set up to fight it, and moved out of state.[31] Some of the opposition money also paid for two rival measures on the same ballot, Propositions 41 and 42.[31][33]
 
@@ -200,7 +200,7 @@ On the same day, 60.9% of voters passed Proposition 3, which extends higher tax 
 
 ## What Proposition 42 changes {#california-ban}
 
-Proposition 42 passed with 6,661,449 votes (51.1%) to 6,362,091 (48.9%), also awaiting certification.[29][30] It prohibits new state taxes on personal property, which includes shares, other financial assets, business interests and intellectual property. It covers new taxes enacted or taking effect from 1 January 2026, and it limits retroactive taxes.[21] A house is real estate and keeps paying property tax. The shares that make up a billionaire's fortune get the protection of the state constitution against any new tax on owning them once the result is certified.[21][30]
+Proposition 42 passed with 6,661,449 votes (51.1%) to 6,362,092 (48.9%).[29][30] It prohibits new state taxes on personal property, which includes shares, other financial assets, business interests and intellectual property. It covers new taxes enacted or taking effect from 1 January 2026, and it limits retroactive taxes.[21] A house is real estate and keeps paying property tax. The shares that make up a billionaire's fortune get the protection of the state constitution against any new tax on owning them.[21][30]
 
 Proposition 41, which would have barred new state taxes whose revenue sits outside the spending limit, failed with 55.3% against.[28][29]
 
