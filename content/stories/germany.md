@@ -159,6 +159,12 @@ sources:
   - id: 26
     title: Deutscher Bundestag, Plenarprotokoll 21/63 (6 March 2026), first reading of the Left's motion
     url: https://dserver.bundestag.de/btp/21/21063.pdf
+  - id: 27
+    title: Bundesverfassungsgericht, Pressemitteilung 21/2018, Vorschriften zur Einheitsbewertung für die Bemessung der Grundsteuer verfassungswidrig (10 April 2018, 1 BvL 11/14 and others)
+    url: https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2018/bvg18-021.html
+  - id: 28
+    title: Bundestag Drucksache 17/453, Antrag der Fraktion Die Linke, Vermögensteuer als Millionärsteuer wieder erheben (19 January 2010)
+    url: https://dserver.bundestag.de/btd/17/004/1700453.pdf
 charts:
   - id: wealth
     type: bars
@@ -203,7 +209,7 @@ The cure was to revalue the land, and in June 1996 the Greens filed a bill that 
 
 The repeal failed. In November the budget committee struck it from the bill, leaving a tax that stayed in the law and could not be collected.[7] The states' chamber, the Bundesrat, asked for a reformed wealth tax instead, and for full compensation if the tax went.[6] The states were compensated with higher taxes on property purchases and inheritances.[8] A family buying a home now pays part of what owners of large fortunes stopped paying. No government wrote the valuation law. In 2003 the Finance Committee recommended rejecting a CDU/CSU bill to delete the old one.[5]
 
-The valuation problem that sank the tax has since been solved. Inheritance tax already values companies close to market prices.[10] Land was still valued at 1964 levels for property tax until the Constitutional Court forced a new valuation in 2019, and the new values apply from 2025.[8] The [page on valuation](/arguments/you-cannot-value-it) shows how other countries price what has no daily quote.
+The valuation problem that sank the tax has since been solved. Inheritance tax already values companies close to market prices.[10] Property tax went on using the 1964 values until the Constitutional Court ruled that unconstitutional in 2018.[27] The new values apply from 2025.[8] The [page on valuation](/arguments/you-cannot-value-it) shows how other countries price what has no daily quote.
 
 ## Where the bills stand {#bills}
 
@@ -238,7 +244,7 @@ The public is ahead of parliament. In April 2026, 64% told infratest dimap they 
 
 {{chart: polls}}
 
-[Die Linke](/germany/A0001) has tabled wealth tax motions since 2010, and [Heidi Reichinnek](/germany/A0022) led the 2026 one.[9] The [Greens](/germany/A0002) filed theirs under [Katharina Dröge](/germany/A0323), and the [SPD](/germany/A0118) told the committee it wants very large fortunes to pay more.[10][11] The unions [ver.di](/germany/A0139) and the [DGB](/germany/A0124) call for 1% above €1 million, up to 2% above €1 billion.[23] The DGB also wants a one-off levy of 10% on fortunes from €10 million, payable over up to 20 years.[24] Wealthy members of [TaxMeNow](/germany/A0136) petitioned in 2021 for the tax to return.[25] [IG Metall](/germany/A0141), [Attac](/germany/A0120), the [Netzwerk Steuergerechtigkeit](/germany/A0132), the DIW's president [Marcel Fratzscher](/germany/A0155) and the economist [Gabriel Zucman](/germany/A0166) are on the record too.
+[Die Linke](/germany/A0001) has tabled wealth tax motions since 2010, and [Heidi Reichinnek](/germany/A0022) led the 2026 one.[9][28] The [Greens](/germany/A0002) filed theirs under [Katharina Dröge](/germany/A0323), and the [SPD](/germany/A0118) told the committee it wants very large fortunes to pay more.[10][11] The unions [ver.di](/germany/A0139) and the [DGB](/germany/A0124) call for 1% above €1 million, up to 2% above €1 billion.[23] The DGB also wants a one-off levy of 10% on fortunes from €10 million, payable over up to 20 years.[24] Wealthy members of [TaxMeNow](/germany/A0136) petitioned in 2021 for the tax to return.[25] [IG Metall](/germany/A0141), [Attac](/germany/A0120), the [Netzwerk Steuergerechtigkeit](/germany/A0132), the DIW's president [Marcel Fratzscher](/germany/A0155) and the economist [Gabriel Zucman](/germany/A0166) are on the record too.
 
 {{supporters}}
 
