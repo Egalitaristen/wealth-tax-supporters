@@ -20,3 +20,4 @@ R018,2026-11-19,gemini,Leads backlog (data/leads.csv): batch B,"L0051, L0052",4,
 R019,2026-11-30,Claude Code,"Data points left open by the story rewrite (issue 672): Analogías poll, Sala V ruling, abolition text, repatriation","Press reports, execution report, research papers, court report",5,14,,0,0,0,n,Read the Sala V judgment itself; the 2027 budget message; any AFIP repatriation figures
 R020,2026-12-05,Claude,Harvest of the Paris Manifesto signatories,https://parismanifesto.world/en/signatories/,1,3,8,7,8,0,complete for this list,
 R021,2026-12-10,Claude,"Issue #672 leftovers: pollster release, abolition text, repatriation effect","Analogías, hcdn.gob.ar, press",2,1,0,0,0,0,not assessed,Nothing new found; the three open points are now leads so the issue can close.
+R022,2026-12-12,Claude,Authors and publishers named in documents read for resource overviews (issue #891),data/resources.json entries without an overview,0,4,10,10,10,0,complete for these documents,
