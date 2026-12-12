@@ -148,6 +148,7 @@ async function render(fresh) {
     else if (parts[0] === 'resources' && parts.length === 2 && parts[1] === 'polls') { history.replaceState(null, '', '/resources?kind=poll'); await resourcesPage(W); }
     else if (parts[0] === 'resources' && parts.length === 2) await resourcePage(W, parts[1]);
     else if (parts[0] === 'arguments' && parts.length <= 2) await argumentsPage(parts[1] || 'hub');
+    else if (parts[0] === 'measures' && parts.length === 2) await measurePage(parts[1]);
     else if (parts[0] === 'parliaments' && parts.length === 1) await parliamentsPage(W);
     else if (parts[0] === 'method' && parts.length === 1) methodPage(W);
     else if (parts[0] === 'about' && parts.length === 1) aboutPage(W);
@@ -535,6 +536,19 @@ async function argumentsPage(key) {
     window.scrollTo({top: 0});
   }
   if (a) storyBehaviour(main);
+}
+// A story about one ballot measure or law (content/stories/measures/*.md): built as HTML, shown the same way as an argument page.
+async function measurePage(slug) {
+  if (main.querySelector('[data-arg-page]')?.dataset.argPage !== 'measure-' + slug) {
+    main.innerHTML = '<div class="loading">Loading</div>';
+    const res = await fetch(location.pathname, {headers: {accept: 'text/html'}});
+    const page = new DOMParser().parseFromString(await res.text(), 'text/html').querySelector('#main [data-arg-page]');
+    if (!page || page.dataset.argPage !== 'measure-' + slug) return notFound();
+    main.replaceChildren(page);
+    window.scrollTo({top: 0});
+  }
+  setTitle($('h1', main).textContent);
+  storyBehaviour(main);
 }
 async function resourcesPage(W) {
   setTitle('Resources');

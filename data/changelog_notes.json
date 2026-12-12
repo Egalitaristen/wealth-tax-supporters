@@ -1,4 +1,11 @@
 {
+  "2026-12-12": {
+    "summary": "California certified the Proposition 40 result, and the measure has its own story page.",
+    "items": [
+      {"kind": "added", "text": "A story page about California's Proposition 40, the one-time 5% tax on billionaires."},
+      {"kind": "improved", "text": "Proposition 40 and 42 results now show the totals certified on 11 December 2026."}
+    ]
+  },
   "2026-12-10": {
     "summary": "Supporters read from parliamentary records in twelve countries, among them the 79 co-proposers of Thailand's wealth tax bill.",
     "items": [

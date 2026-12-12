@@ -128,6 +128,6 @@ Guide: `skill/references/records/us.md`. Documents and their read status: `data/
 - **Illinois:** still unread (ilga.gov did not answer).
 - **Federal:** no new supporter speech in 27 Congressional Record granules from new GovInfo searches; no wealth-tax roll call in 2010. Juan Vargas stays excluded (conditional support aimed at the President; see exclusions X0006).
 
-## California ballot result (checked 2026-12-05)
-- Prop 40 rejected: 48.0% yes, 52.0% no (Secretary of State count reported 3 December; [returns](https://api.sos.ca.gov/returns/ballot-measures)). Certification is due 11 December and was not out when checked ([election page](https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026)).
-- Prop 42 passed 51.1% to 48.9%: no new state taxes on financial assets or other personal property enacted or taking effect from 1 January 2026 ([voter guide](https://vig.cdn.sos.ca.gov/2026/general/pdf/prop42-title-summ-analysis.pdf)). A new California state wealth tax now needs a constitutional change by ballot measure. Prop 41 failed (55.3% no).
+## California ballot result (certified 2026-12-11, checked 2026-12-12)
+- Prop 40 rejected: 6,303,853 yes (48.0%), 6,836,153 no (52.0%) ([certified summary pages](https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf)).
+- Prop 42 passed 51.1% to 48.9%: no new state taxes on financial assets or other personal property enacted or taking effect from 1 January 2026 ([voter guide](https://vig.cdn.sos.ca.gov/2026/general/pdf/prop42-title-summ-analysis.pdf)). A new California state wealth tax now needs a constitutional change by ballot measure. Prop 42 got 6,661,449 yes and 6,362,092 no; Prop 41 failed (55.3% no). Full text of 40 and 42 read ([42](https://vig.cdn.sos.ca.gov/2026/general/pdf/prop42-text-proposed-laws.pdf)).

@@ -4,7 +4,7 @@ kind: argument
 objection: "Why tax wealth at all? We already tax income, spending and property."
 answer: Income tax only sees what is paid out to you. The largest fortunes grow as unsold shares and their owners live on loans. None of it is income, so none of it is taxed.
 standfirst: Since 1987 the wealth of the world's billionaires has grown 7.1% a year after inflation, while average income grew 1.3%. The 25 richest Americans saw their wealth rise $401 billion in five years and paid 3.4% of that growth in federal income tax. This page shows where the wealth is, how it grows without ever becoming income, how the owners live on loans, what a yearly tax on the holding would raise, how the objections hold up, and who already backs it.
-updated: 2026-11-13
+updated: 2026-12-12
 layout: article
 status: draft
 card_figure: 0.3%
@@ -84,7 +84,7 @@ sources:
     title: Wealth Tax Supporters, wealth tax status by country (data/wealth_tax_status.csv, 25 countries, 28 November 2026)
     url: https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/data/wealth_tax_status.csv
   - id: 18
-    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result reported by the Associated Press on 9 November 2026
+    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result certified on 11 December 2026
     url: https://wealthtaxsupporters.com/resources/united-states-california-billionaire-tax-act
   - id: 19
     title: Wealth Tax Supporters, directory of named supporters and the bills and laws in the register (built 13 November 2026)
@@ -240,7 +240,7 @@ The same report estimates what it would leave them. A billionaire's return of 7.
 
 A 2% minimum tax on billionaires would raise $200 billion to $250 billion a year worldwide, from about 3,000 taxpayers. Extending it to people worth more than $100 million would add $100 billion to $140 billion.[13] The seven Nobel prize winners who asked France for such a tax in 2025 put the figures at about $250 billion worldwide and $50 billion in Europe.[14]
 
-The same logic works at the level of a state. California has about 250 billionaires, worth $2.3 trillion together. From 2019 to 2025 they paid California income tax equal to 1.6% of the $1.4 trillion their wealth grew. A one-time tax of 5% on their wealth would raise about $100 billion, as much as a 5% income tax on every Californian taxpayer.[15] Californian voters rejected it on 3 November 2026, 52.8% to 47.2%, as reported by the Associated Press on 9 November with the count not yet certified.[18] Nearly half of those who voted backed it.
+The same logic works at the level of a state. California has about 250 billionaires, worth $2.3 trillion together. From 2019 to 2025 they paid California income tax equal to 1.6% of the $1.4 trillion their wealth grew. A one-time tax of 5% on their wealth would raise about $100 billion, as much as a 5% income tax on every Californian taxpayer.[15] Californian voters rejected it on 3 November 2026, 52.0% to 48.0% in the certified result.[18] Nearly half of those who voted backed it.
 
 A wealth tax also has a second job beside revenue, which is to slow how fast the largest fortunes outgrow the economy. The page on that: [not enough](/arguments/not-enough).
 

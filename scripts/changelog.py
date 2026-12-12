@@ -67,6 +67,8 @@ def main():
             status, path = row.split("\t")
             parts = path.split("/")
             if parts[0] == "content":
+                if len(parts) > 3:  # content/stories/measures/: not a country story
+                    continue
                 name = parts[-1][:-3]
                 if parts[1] == "stories":
                     name = cc_map.folder(name)
