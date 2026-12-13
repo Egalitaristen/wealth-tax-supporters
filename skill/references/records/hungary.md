@@ -2,7 +2,20 @@
 
 Written in run R003 (2026-11-12). Country guide for maps, seats and shortcuts: `skill/references/countries/hu.md`. This file answers one question: **where is everything the Országgyűlés and the Government have put on record about the wealth tax (*vagyonadó*), and how do I get all of it?** Nothing here is a source for a claim in the register; the register's own sources are.
 
-**Short answer.** Everything official sits on `parlament.hu`, and `parlament.hu` answers every script and every browser pane with an image CAPTCHA. It is not bypassed. Two routes work: a person opens the page or the PDF in an ordinary browser and saves it (then the file is read locally with `pdftotext`), and the Wayback Machine's `id_` copies of bills that were archived as real PDFs. Nothing else tried reaches the bill text.
+**Short answer.** `parlament.hu` answers every script and browser pane with an image CAPTCHA, which is not bypassed. Three open sources cover most of the record: **karzat** (`ogykarzat.hu`), an independent republication of the National Assembly's Web API data (named votes since 1998, bill pages, speech texts, CSV downloads, CC BY 4.0); **Magyar Közlöny** (`magyarkozlony.hu`) for the enacted text and, in the *Indokolások Tára*, the final explanatory memorandum; and a PDF a person saves from parlament.hu by hand for anything else.
+
+### Routes found in run R018 (13 December 2026)
+
+| What | Where |
+|---|---|
+| Bill page with all votes | `https://ogykarzat.hu/ckl<assembly>/iromany/<number>.html` (e.g. `ckl43/iromany/930.html`) |
+| All items of an Assembly | `ckl<n>/iromany/index.html`; 39th to 42nd list items that reached a vote |
+| Named vote | `ckl43/szavazas/<yyyy-mm-ddThh-mm-ss>.html`, `.csv`, `.json` |
+| Member page (constituency or list) | `ckl43/kepviselo/<p_azon>.html`; `p_azon` is Wikidata P4966 |
+| Speech text | `ckl43/felszolalas/<sitting>-<order>.html`; index of all speeches with bill numbers: `ckl43/adatok/felszolalasok.csv` |
+| Enacted law | `magyarkozlony.hu/?page=<n>`, open the issue's `letoltes` link; T/930 is issue 2026/183, memorandum in *Indokolások Tára* 2026/100 |
+
+Ask for at most one page every two seconds (`robots.txt`).
 
 ## 1. Bills, motions and proposals
 
@@ -55,12 +68,13 @@ PDFs have a text layer (not scans). Command-line `pdftotext` mis-prints Hungaria
 
 | Date | Run | Documents read (title, number, date) | Result | Not read / open |
 |---|---|---|---|---|
+| 2026-12-13 | R018 | Act LXXV of 2026 (Magyar Közlöny 183, 30 Nov) and its memorandum; T/930 final vote of 24 Nov (named); debate of 3 and 23 Nov | 126 new actors, 134 vote rows, 2 speech rows | Committee reports, the amendment summary T/930/5 |
 | 2026-11-12 | R003 | T/930 *A vagyonadóról*, government bill, submitted 2026-10-27 21:27 (cover, 39 §, Annex 1-2, general and detailed justification), saved by hand | Page rebuilt; 1 actor (Ruff), 3 evidence rows E00026-E00028; `documents.csv` M0001 | Bill page (committee, TAB amendments), diary and vote list of the 3 Nov 2026 debate, the consultation draft |
 | 2026-11-12 | R003 | T/9818 *A vagyonadóról* (2009, Wayback `id_` PDF, cover and first page only) | Not added: 2009, before the register's 2010 start, and a tax on dwellings, boats and aircraft | rest of the text |
 | 2026-11-04 | R002 | T/5575 and T/12722 (Wayback `id_` copies) | Bills and Párbeszéd sponsors in the register | |
 
 ## 7. Known gaps and next steps
 
-1. Run the iromány search by hand for the terms in section 1, 2010 to date, and save every hit (bills, resolutions `H/`, amendments); only then can "no other wealth-tax bill since 2010" be said. Press and search engines found none besides T/5575, T/12722 and T/930.
-2. T/930: bill page and follow-up documents (committee decisions, the Legislative Committee's amendments summary, the final text), the diary of 3 Nov 2026 with the speakers, and the final-vote list (adds MPs who voted for it, grade A).
+1. Run the iromány search on parlament.hu by hand for the terms in section 1, 2010 to date. karzat's lists show no other wealth-tax bill that reached a vote; motions stopped in committee do not appear there.
+2. T/930: committee reports and the amendment summary T/930/5.
 3. The consultation draft of 6 Oct 2026 (where on `kormany.hu`).

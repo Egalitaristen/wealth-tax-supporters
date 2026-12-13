@@ -120,3 +120,14 @@ Szeged.hu reproduces László Botka’s signed 6 April 2020 solidarity programme
 Former central-bank governor András Simor’s 2019 interview says a wealth tax could be useful in some circumstances but explicitly says he was neither for nor against it; a 2026 report describes him as rejecting the proposal. The positive headline alone is not evidence of support. Tax consultant Zsolt Nyári discussed a potentially justified tax and a broad base, but the source is conditional and does not establish that he advocates adopting it; he remains a lead.
 
 A 12 November report said debate on committee reports and votes on the T/930 bill were scheduled for the week beginning 23 November. As of this run the bill is not recorded as enacted. The automated quote checker could not fetch the new source; the quoted passage was checked manually in the opened reproduction of Botka’s signed statement.
+
+## 16. Run R018 (13 December 2026)
+
+Parliament passed the government's bill T/930 on 24 November 2026 by 134 votes to 49, with 7 abstentions; it was published as Act LXXV of 2026 in Magyar Közlöny 183 on 30 November and enters into force on 31 December. Read: the Act, its final explanatory memorandum (Indokolások Tára 2026/100), the named list of the final vote, and the debate speeches of 3 and 23 November. The vote and speeches were read on karzat (ogykarzat.hu), an independent republication of the National Assembly's Web API data (CC BY 4.0); parlament.hu still serves a CAPTCHA and was not opened.
+
+All 134 votes for the bill came from Tisza members. Fidesz and KDNP voted against (49), the six Mi Hazánk members abstained, and so did one Tisza member, who had voted for the amendment summary minutes earlier; that member is not recorded as a supporter or as retracting. Péter Magyar did not vote; Péter Magyar's earlier statements stand. Each yes voter has a vote row and a seat, with the county from the member's constituency and the national list placed at country level.
+
+The rate band changed in the passed text: the 1.5% rate starts at HUF 99 billion of taxable base (HUF 100 billion of net wealth), where the bill as filed said HUF 100 billion of base.
+
+No other bill since 2010 with a wealth tax in its title was found in karzat's bill lists for the 39th to 43rd Assemblies; those lists cover items that reached a vote (and everything in the 43rd), so motions stopped in committee, such as T/5575 and T/12722, do not show there.
+
