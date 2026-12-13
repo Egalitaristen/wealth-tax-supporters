@@ -5,3 +5,6 @@ Q0003,R026,2026-11-08,sv,voteringlista rm=2013/14 bet=SkU17; rm=2016/17 bet=SkU2
 Q0004,R026,2026-11-08,sv,motion kommunfullmäktige Vänsterpartiet förmögenhetsskatt Göteborg OR Malmö OR Uppsala,web,0,0,No municipal motion found; a negative web result is not proof of absence
 Q0005,R026,2026-11-08,sv,regionfullmäktige motion miljardärsskatt Region Skåne OR Västra Götaland OR Region Stockholm,web,0,0,Only national debate hits
 Q0006,R026,2026-11-08,sv,"MeetingPlus search förmögenhetsskatt*, miljardärsskatt* in Stockholm, Huddinge, Danderyd, Gotland",meetingspublic.stockholm.se etc.,4,0,"Stockholm 21 hits (SOU attachments, one KF protocol 2025-11-18); Huddinge 0; Danderyd 0; Gotland 2 attachments"
+Q0007,R037,2026-12-13,sv,förmögenhetsskatt* miljardärsskatt* miljardärskatt* förmögenhetsbeskattning*,MeetingPlus council portals (11),80,0,No new supporter.
+Q0008,R037,2026-12-13,sv,"förmögenhets-, miljardärs- och miljonärsskatt; beskattning av stora förmögenheter","union congress documents (LO and member unions), read in memory",270,0,See H0005.
+Q0009,R037,2026-12-13,sv,same terms over all 2010-2026 programmes and manifestos,snd.se Vivill,111,0,See H0004.

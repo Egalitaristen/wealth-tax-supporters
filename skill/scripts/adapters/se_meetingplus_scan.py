@@ -68,13 +68,14 @@ def search(base, term, psize=100):
 def read_doc(url):
     data = get(url + ("&" if "?" in url else "?") + "downloadMode=open", binary=True)
     if not data:
+        print("      (could not read the document)")
         return ""
     if data[:4] == b"%PDF":
         with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
             f.write(data)
             p = f.name
         try:
-            return subprocess.run(["pdftotext", p, "-"], capture_output=True, text=True).stdout
+            return subprocess.run(["pdftotext", "-enc", "UTF-8", p, "-"], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout or ""
         finally:
             os.unlink(p)
     return html.unescape(re.sub(r"<[^>]+>", " ", data.decode("utf-8", "replace")))
