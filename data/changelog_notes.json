@@ -1,9 +1,37 @@
 {
+  "2026-12-13": {
+    "summary": "Belgium and Hungary have stories, Hungary's register holds the members who passed its wealth tax, and twelve older stories are up to date.",
+    "items": [
+      {"kind": "added", "text": "Draft stories for Belgium and Hungary."},
+      {"kind": "added", "text": "Hungary: the members of the National Assembly who voted for the wealth tax on 24 November, and speeches from the debate."},
+      {"kind": "added", "text": "Sweden: statements from committee reports and chamber speeches, and from outside the Riksdag: the LO trade union confederation's own programmes and congress, two union bodies and three small left parties."},
+      {"kind": "added", "text": "Four members of the European Parliament from plenary speeches, and six supporters in Australia."},
+      {"kind": "improved", "text": "Twelve country stories now follow events to 13 December, among them Venezuela's vote to repeal its tax in first reading, Bolivia's investment bill and the budget votes in France and Italy."},
+      {"kind": "improved", "text": "The European Parliament seat chart lights 262 seats, and bills on Resources show their current status."},
+      {"kind": "corrected", "text": "Australia: 14 candidates quoted only from their party's platform have been removed. Two others stay, on their own words."},
+      {"kind": "corrected", "text": "Belgium: Les Engagés is now recorded as a supporter of a partial tax on wealth. We had wrongly listed the party as opposed."},
+      {"kind": "corrected", "text": "The Luxembourg story said the LSAP was not counted as a supporter. Its deputies voted for the 2024 billionaire tax motion."},
+      {"kind": "corrected", "text": "The Hungary story's account of the exit tax now covers stakes in foreign companies, not all company stakes."}
+    ]
+  },
   "2026-12-12": {
-    "summary": "California certified the Proposition 40 result, and the measure has its own story page.",
+    "summary": "California certified the Proposition 40 result, and Resources gained 34 bill pages and overviews of about 100 reports and papers.",
     "items": [
       {"kind": "added", "text": "A story page about California's Proposition 40, the one-time 5% tax on billionaires."},
-      {"kind": "improved", "text": "Proposition 40 and 42 results now show the totals certified on 11 December 2026."}
+      {"kind": "improved", "text": "Proposition 40 and 42 results now show the totals certified on 11 December 2026."},
+      {"kind": "added", "text": "34 new bill pages for documents read in parliamentary records, with links to more on existing pages."},
+      {"kind": "added", "text": "Overviews of about 100 reports and papers on Resources, saying what each one concludes about a wealth tax. A few could not be opened and still have only a summary."},
+      {"kind": "added", "text": "23 supporters from state bills in Hawaii and Rhode Island, and more supporters from the records of Brazil, Argentina and Chile."},
+      {"kind": "improved", "text": "The Germany and Denmark stories were revised against the fuller record."},
+      {"kind": "corrected", "text": "Germany: Alexander Thiele has been removed. The quote was a magazine's summary of a legal opinion that argues neither for nor against the tax."}
+    ]
+  },
+  "2026-12-11": {
+    "summary": "Nearly a thousand statements were added from the official records of France, Spain, Belgium, Germany and Switzerland.",
+    "items": [
+      {"kind": "added", "text": "France: named votes on wealth tax amendments to the budgets and the record of the floor tax bill."},
+      {"kind": "added", "text": "Spain, Belgium, Germany and Switzerland: votes, bills, co-signers and speeches from their parliaments, with 58 more supporters across the four."},
+      {"kind": "added", "text": "Brazil: the Senate record of the bills for a tax on large fortunes."}
     ]
   },
   "2026-12-10": {
@@ -13,7 +41,8 @@
       {"kind": "added", "text": "41 supporters in Romania who backed the 2010 bill in Senate and Chamber votes for an annual tax of 0.5% on wealth above 500,000 euros, and 28 in Iceland from the votes of 2011 and 2013 on its wealth tax."},
       {"kind": "added", "text": "Supporters and statements from official records in Chile, Bolivia, Ecuador, Singapore, Japan, Luxembourg and Croatia."},
       {"kind": "added", "text": "Jiaying Zhao in Canada, from her op-ed with Dylan Dusseault for a 1% tax on fortunes above 25 million dollars, and Joseph Okuja in Uganda."},
-      {"kind": "improved", "text": "Ten supporters first found on Bluesky now have checked roles, places and profile links, in Uruguay, Spain, New Zealand, Austria, the United States and Mexico."}
+      {"kind": "improved", "text": "Ten supporters first found on Bluesky now have checked roles, places and profile links, in Uruguay, Spain, New Zealand, Austria, the United States and Mexico."},
+      {"kind": "added", "text": "Supporters and statements from the records of Ireland, Canada, Colombia and Peru."}
     ]
   },
   "2026-12-09": {
