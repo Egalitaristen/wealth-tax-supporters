@@ -4,7 +4,7 @@ kind: argument
 objection: "They are asset-rich and cash-poor. A wealth tax would force them to sell."
 answer: A 2% minimum tax takes a quarter of what billionaires' wealth earns. Their firms keep most of the profit, they can borrow, and deferral already exists in law.
 standfirst: Billionaires' wealth has earned 7.5% a year after inflation, and a 2% minimum tax leaves them 5.5%. The companies they own pay out 19% of their profit or less, so the money is inside them. Where an owner really has the wealth and not the cash, Norway lets the tax on business assets wait up to three years, and the designs for the biggest fortunes spread it over five. Pensioners and farmers are handled by thresholds, home discounts and deferral, as they already are under property tax.
-updated: 2026-12-12
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 27%
@@ -112,7 +112,7 @@ Some owners are different, and the law has answers ready for them.
 
 - **Let the tax wait.** Norway lets a private person defer the wealth tax on business assets for up to three years, if the amount is NOK 30,000 or more. The deferral carries interest at the central bank's rate plus 5 points, which was 9.25% at a policy rate of 4.25%. So it is no free loan, and the first year it can be used is 2026.[7]
 - **Spread it.** The design for billionaires in the report to the G20 lets them pay the minimum tax in five equal annual instalments. Because their returns are high, the instalments from good years cover the bad ones.[1]
-- **Hold the tax against the company.** California's Proposition 40 would have taxed billionaires 5% once, payable in five instalments with a 7.5% yearly charge on the unpaid balance. For a founder whose tax would exceed all the publicly traded shares they own, it offered a deferral account: nothing is paid until money leaves the company, and then 5% of each withdrawal. The account binds the founder's estate and follows them if they leave the state.[9] Voters rejected the measure on 3 November 2026, 52.8% to 47.2%, so it is a drafted design and not a law.[11] It shows that the hardest case, a founder with a private company and no spare cash, has a written answer.
+- **Hold the tax against the company.** California's Proposition 40 would have taxed billionaires 5% once, payable in five instalments with a 7.5% yearly charge on the unpaid balance. For a founder whose tax would exceed all the publicly traded shares they own, it offered a deferral account: nothing is paid until money leaves the company, and then 5% of each withdrawal. The account binds the founder's estate and follows them if they leave the state.[9] Voters rejected the measure on 3 November 2026, 52.0% to 48.0%, so it is a drafted design and not a law.[11] It shows that the hardest case, a founder with a private company and no spare cash, has a written answer.
 - **Cap the tax against income.** France once limited all taxes to 75% of income and Spain to 60%, with a floor of 20% of the wealth tax that must always be paid. Seven of Switzerland's 26 cantons have a limit of some kind.[6]
 
 The G20 report is plain that liquidity problems can be real for owners of assets with a low return. That is why its minimum tax is aimed at billionaires, whose wealth earns 7.5%, and why the tools above exist for any broader tax.[1]

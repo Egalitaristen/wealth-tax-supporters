@@ -3,8 +3,8 @@ title: Governments keep raising the line on wealth taxes, and a $1 billion minim
 kind: argument
 objection: "It will start with billionaires and then spread to everyone."
 answer: Who pays is set by a number in the law, and parliaments raised it. A $1 billion minimum tax sits 5,184 times above the typical family, and indexing keeps it there.
-standfirst: A wealth tax is charged above a line written into a statute. A $1 billion minimum tax reaches about 3,000 households, 5,184 times the net worth of the typical American family. Sweden, Denmark, Spain, France and Norway raised their lines, and Spain's payers fell from 981,498 to 188,680. Spain's payers fell from 981,498 to 188,680. Income tax did spread, from 357,598 returns in 1913 to 4,425,114 in 1918, and the page shows why a wealth tax is built to be different.
-updated: 2026-11-13
+standfirst: A wealth tax is charged above a line written into a statute. A $1 billion minimum tax reaches about 3,000 households, 5,184 times the net worth of the typical American family. Sweden, Denmark, Spain, France and Norway raised their lines, and Spain's payers fell from 981,498 to 188,680. Income tax did spread, from 357,598 returns in 1913 to 4,425,114 in 1918, and the page shows why a wealth tax is built to be different.
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 5,184×
@@ -92,6 +92,9 @@ sources:
   - id: 20
     title: Wealth Tax Supporters, wealth tax status by country (data/wealth_tax_status.csv, 28 November 2026)
     url: https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/data/wealth_tax_status.csv
+  - id: 22
+    title: Actualícese, the bill to repeal Colombia's wealth tax in first debate, what the economic committees approved (4 December 2026)
+    url: https://actualicese.com/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/
 charts:
   - id: lines-vs-median
     type: bars
@@ -144,7 +147,7 @@ In 2001, 37.7% of Norwegian adults paid the tax. By 2016, as the line rose, 11.6
 
 The only way a threshold sinks without a vote is inflation on a fixed number. A tax with a fixed line pulls in more households as prices and asset values rise. That is a defect in the drafting, and the cure is old. Uruguay's law has said since 1996 that the government sets the tax-free minimum every year by the change in the cost of living. For 2024 it rose 5.32%, to UYU 6,381,000.[7][8] Colombia writes its scale in a unit, the UVT, that the tax authority resets every year by the change in consumer prices.[21] The OECD's advice to every country is that the threshold should be revised annually or every few years to account for inflation.[4]
 
-Colombia shows which way the pressure goes once the line is defended. The line stands at 72,000 UVT. In October 2026 the government filed a bill that would raise the line to 95,500 UVT for 2027 to 2030 only, so that some people who pay today would stop.[10] In 2025 34,229 people paid it, and those above 239,000 UVT paid 72% of the revenue.[11] The bill has not passed. It is the government proposing to shrink the group.
+Colombia shows which way the pressure goes. The line stands at 72,000 UVT. In October 2026 the government filed a bill that would raise the line to 95,500 UVT for 2027 to 2030 only, so that some people who pay today would stop.[10] On 3 and 4 December the economic committees of Congress approved on first debate a version that repeals the whole tax from 2027, and both chambers still have to vote.[22] In 2025 34,229 people paid the tax, and those above 239,000 UVT paid 72% of the revenue.[11]
 
 ## A minimum tax sits far from the middle {#minimum}
 
