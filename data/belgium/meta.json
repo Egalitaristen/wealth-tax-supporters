@@ -9,11 +9,11 @@
     {
       "support": 76,
       "scope": "Belgium, 2,605 residents aged 18+ (1,001 Flemish, 1,002 Walloon, 602 Brussels)",
-      "question": "Whether there should be a wealth tax (as reported by Le Soir, RTL Info, HLN and VTM; the exact wording was not published in the coverage)",
+      "question": "An extra tax on the largest fortunes (as reported by The Brussels Times; the exact wording of the question was not published in the coverage)",
       "pollster": "Ipsos (Grand Barometer)",
       "commissioned_by": "Le Soir, RTL Info, Het Laatste Nieuws and VTM Nieuws",
       "fieldwork": "2026-06-01 - 2026-06-09",
-      "sample": "2,605 Belgians aged 18+, online",
+      "sample": "2,605 Belgians aged 18+, online (1,001 Flemish, 1,002 Walloon, 602 Brussels). Among party voters: PS 88%, Ecolo 87%, PTB-PVDA and Vooruit 86%, Les Engagés 84%, N-VA 70%, CD&V 68%, MR and Anders 64%",
       "published": "2026-06-16",
       "url": "https://www.brusselstimes.com/belgium/2192499/tax-the-rich-belgians-want-wealth-tax-to-reduce-budget-deficit/"
     },

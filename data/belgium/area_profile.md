@@ -11,6 +11,7 @@ First written 2026-10-23 (runs R001 to R005). Lines marked *[verify]* come from 
 
 ## 2. Wealth tax history and live proposals (2010 onwards)
 - Belgium does not currently have a general annual net wealth tax, though it is one of the most hotly contested issues in Belgian politics.
+- **Government crisis (as of 13 December 2026).** The five-party De Wever government failed to agree a 2027 budget. De Wever offered his resignation on 2 November; the King refused it on 6 November after all five parties said they would make concessions. The King accepted it on 12 December 2026 and the government is now caretaker; the Chamber was not dissolved. A contribution from the largest fortunes was one of the two conditions Vooruit set (the other was protecting wage indexation), and Les Engagés and CD&V also asked for more from the "strongest shoulders", which MR and N-VA resisted. The last proposal on the table held about EUR 1.2 billion of contributions from wealthier people, mainly a progressive securities-account tax (CD&V and Les Engagés figures; not adopted).
 - Securities Account Tax (*Taxe sur les comptes-titres* / *Effectentaks*):
   - In 2018, the Michel I government enacted a 0.15% tax on securities accounts exceeding €500,000, struck down by the Constitutional Court in October 2019 for unequal treatment.
   - In 2021, the De Croo (Vivaldi) government introduced an annual solidarity tax of 0.15% on securities accounts holding €1 million or more (Law of 17 February 2021). Classified under `partial_wealth`.
@@ -51,8 +52,10 @@ First written 2026-10-23 (runs R001 to R005). Lines marked *[verify]* come from 
     - **ABVV / FGTB:** Major socialist union confederation proposing 0.5% (€1m–€10m) up to 2% (>€10m), led by Thierry Bodson and Miranda Ulens, with sectoral leadership from MWB (Hillal Sor), ACOD Spoor (Tony Fonteyne), and regional federations.
   - **Civil Society & Coalitions:** Financieel Actienetwerk (FAN), Réseau pour la Justice Fiscale (RJF), Financité, Tout Autre Chose, Coalition Climat (Nicolas Van Nuffel), Oxfam Belgique, Hart boven Hard.
   - **High-Net-Worth & Academics:** Bruno Fierens (Millionaires for Humanity), Prof. Paul De Grauwe (LSE / KU Leuven), Dr. Ellen Roelandts (KU Leuven sociologist).
+- **Les Engagés (moved, rechecked 13 December 2026).** The 2022 manifesto and the 2024 programme propose a temporary yearly solidarity contribution of 1% on the richest 1% ([programme](https://www.lesengages.be/wp-content/uploads/2024/02/lesengages_programme2024_complet_2_v2.pdf)). On 22 June 2026 president Yvan Verougstraete proposed a yearly contribution on financial assets (no real estate) of 0.15% from EUR 500,000, 0.30% from EUR 1 million, 0.45% from EUR 2 million and 0.60% above EUR 3 million, with the securities-account tax deducted ([party page](https://www.lesengages.be/actualite/une-contribution-progressive-sur-les-grands-patrimoines-financiers-pour-un-effort-collectif-juste/)). Recorded as `partial_wealth`. The earlier exclusion X0013 was removed. Maxime Prévot is recorded as insufficient evidence (X0023).
+- **Vooruit.** A yearly per-person tax on financial assets (registered shares, bonds and crypto included, no real estate) of 0.30% from EUR 1 million, 0.45% from EUR 2 million and 0.60% above EUR 3 million ([Vooruit, 30 November 2026](https://nieuws.vooruit.org/vooruit-miljonairstaks-eerlijke-bijdrage-grote-vermogens-rechtvaardig-solidair)).
 - Opponents (Exclusions):
-  - MR (Georges-Louis Bouchez, Benoît Piedboeuf), N-VA (Bart De Wever, Peter De Roover, Ben Weyts), Open Vld (Egbert Lachaert), Les Engagés, DéFI, and CD&V (opposes standalone net wealth tax, favouring only capital gains / dual income tax).
+  - MR (Georges-Louis Bouchez, Benoît Piedboeuf), N-VA (Bart De Wever, Peter De Roover, Ben Weyts), Open Vld, now Anders (Egbert Lachaert), DéFI (not rechecked in 2026), and CD&V (opposes a new levy on net wealth; in 2026 it preferred tightening the securities-account tax).
 - Polls: Dedicated / Ipsos surveys for *Le Vif* and CNCD-11.11.11 regularly find 70% to 80% of Belgians support a wealth tax on net fortunes exceeding €1 million (excluding the primary residence).
 
 ## 3. Legislatures and where their records are
@@ -69,7 +72,8 @@ First written 2026-10-23 (runs R001 to R005). Lines marked *[verify]* come from 
   - `PTB-PVDA` (annual net wealth tax: 2% on €5m-€10m, 3% >€10m)
   - `Parti Socialiste` (annual net wealth tax on >€5m & >€1.25m; European Citizens' Initiative 'Tax the Rich')
   - `Ecolo` & `Groen` (progressive net wealth tax: 0.5% to 2% above €1m)
-  - `Vooruit` (annual wealth tax: 0.3% to 0.6% over €1m and wealth cadastre)
+  - `Vooruit` (annual tax on financial assets: 0.3% to 0.6% over €1m, and a wealth cadastre)
+  - `Les Engagés` (annual contribution on financial assets: 0.15% to 0.6% over €500,000)
 
 ## 5. Government below national level
 - Belgium is divided into 3 Regions (Flemish Region, Walloon Region, Brussels-Capital Region) and 10 Provinces (5 Flemish, 5 Walloon; Brussels has no provincial tier).
@@ -146,6 +150,10 @@ Leads not yet listed:
 ## Taxes in force that are outside the definition
 - **Taxe sur les comptes-titres (securities-account tax):** a yearly levy on securities accounts above a threshold. It covers financial accounts, not net wealth, so it does not give the country a wealth-tax border on the world map (law of 17 February 2021, read in the Justel consolidated text).
 
+
+## Recheck after the government fell (R022, 13 December 2026)
+
+Les Engagés moved from excluded to supporter (party and president), Vooruit and Rousseau gained 2026 statements, and two 55th-legislature speeches were added (Bonaventure, Depraetere) from a keyword sweep of 316 plenary reports of the 55th legislature. The Ghent University costing of the three Chamber bills (Apostel, 22 September 2026) was added to the Resources page. The Chamber committee recorded DOC 56 0901 as rejected on 6 October 2026; no committee report had been read by this date.
 
 ## Review corrections
 

@@ -1,6 +1,6 @@
 # Belgium: a federal state, a long-running "millionaires' tax" campaign
 
-A ninth worked example. Belgium has had no net-wealth tax since the 1990s. The case for one comes from the left: the PTB-PVDA has put a "miljonairstaks" bill to the Chamber since 2019 (1% above EUR 1m, later 2% above EUR 5m), the PS and Groen have filed their own bills, Ecolo and Vooruit carry versions in their programmes, and the unions ABVV-FGTB and ACV-CSC back one. Check every URL still works before relying on it.
+A ninth worked example. Belgium has had no net-wealth tax since the 1990s. The case for one comes from the left: the PTB-PVDA has put a "miljonairstaks" bill to the Chamber since 2019 (1% above EUR 1m, later 2% above EUR 5m), the PS and Groen have filed their own bills, Ecolo, Vooruit and Les Engagés carry versions (Les Engagés was wrongly excluded until December 2026; read a party's own programme and current proposals before excluding it), and the unions ABVV-FGTB and ACV-CSC back one. Check every URL still works before relying on it.
 
 ## Levels and the geography register
 
