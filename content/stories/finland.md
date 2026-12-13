@@ -43,7 +43,7 @@ timeline:
     text: Left Alliance MPs move to prepare a millionaire tax.
     source: 6
   - year: 2026
-    text: The Left Alliance puts a wealth tax in its package of tax measures and publishes a poll with 70% for it.
+    text: The Left Alliance puts a wealth tax in its package of tax measures and publishes a poll with 70% for bringing it back to fund social and health services.
     source: 10
 sources:
   - id: 1
@@ -125,7 +125,7 @@ The [Left Alliance](/finland/A0055) leads. The [Green League](/finland/A0064) ad
 
 As of 9 November 2026 no bill, motion or budget motion filed in Parliament in 2026 proposes a wealth tax. The most recent is the 2022 motion.[6] The case is open for a new filing.
 
-The Left Alliance is carrying it toward the 2027 election. Its package of tax measures in August 2026 includes a wealth tax on large fortunes.[9] The party's model taxes net wealth above EUR 1 million, leaves out the home you live in, and would raise about EUR 800 million a year according to the Parliament's information service. In a Verian poll of 1,276 people that the party commissioned, published on 8 December 2026, 70% said the millionaire tax should definitely or probably come back.[10]
+The Left Alliance is carrying it toward the 2027 election. Its package of tax measures in August 2026 includes a wealth tax on large fortunes.[9] The party's model taxes net wealth above EUR 1 million, leaves out the home you live in, and would raise about EUR 800 million a year according to the Parliament's information service. In a Verian poll of 1,276 people that the party commissioned, published on 8 December 2026, 70% said the millionaire tax should definitely or probably come back to secure funding for social and health services.[10]
 
 ## What a Finnish wealth tax would look like {#design}
 
