@@ -3090,7 +3090,7 @@ def main():
         for sib in sorted(p for p in Path(a.dir).resolve().parent.iterdir() if (p / "actors.csv").exists() and p.name != Path(a.dir).name):
             iso = (json.load(open(sib / "meta.json", encoding="utf-8")).get("iso2") or countries.iso(sib.name)).upper()
             for x in wtdb.load(str(sib), "actors"):
-                if x["kind"] == "person" and x["actor_type"] == "politician":
+                if x["kind"] == "person" and (x["actor_type"] == "politician" or "politician" in (x.get("other_types") or "").split(";")):
                     actors_in.append(dict(x, actor_id=f"{sib.name}-{x['actor_id']}", _iso=iso))
     if ADAPTERS[cc] is united_nations:  # the governments are actors of data/united-nations itself (most states have no register)
         latest = {}
