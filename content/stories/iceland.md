@@ -1,7 +1,7 @@
 ---
 title: Iceland scrapped its wealth tax, revived it after the crash, and let it lapse again
 standfirst: Iceland repealed its wealth tax, revived it after the 2008 crash and let it expire, all within ten years. The revived tax raised ISK 10.3 billion in its last year from a few thousand households, and then an end date written into the law finished it. A temporary wealth tax is the weakest design.
-updated: 2026-11-09
+updated: 2026-12-13
 layout: article
 status: draft
 facts:
@@ -124,6 +124,9 @@ sources:
   - id: 20
     title: Alþingi open data, list of items of the 158th session (opened 8 September 2026), read on 9 November 2026, and of the 144th to 157th sessions
     url: https://www.althingi.is/altext/xml/thingmalalisti/?lthing=158
+  - id: 21
+    title: Alþingi, vote 45960 of 15 December 2011 on the extension of the wealth tax (open data record with each member's vote)
+    url: https://www.althingi.is/altext/xml/atkvaedagreidslur/atkvaedagreidsla/?numer=45960
 ---
 Iceland has abolished its wealth tax, brought it back and let it die a second time. The first tax went in 2004. The crash of 2008 brought a new one in 2009, aimed at the top of the wealth ladder. In its last year it raised ISK 10.3 billion.[8] Then the end date written into the law arrived, and the government that took office in 2013 chose not to renew it.[7][10]
 
@@ -159,7 +162,7 @@ Avoidance was the weak point. A government working group put the loss from offsh
 
 ## Why it lapsed {#lapse}
 
-The law gave the tax an end date. Parliament extended it by a year in 2011, with changes that raised it.[5][14] Then in 2013 a new government took office. In October 2013 Bjarni Benediktsson, the finance minister, told Parliament the tax had been presented as temporary and had already been extended once.[10] In a written answer earlier that year he had given Parliament the price: letting it lapse would cost the state ISK 9.7 billion in direct revenue in 2015.[7]
+The law gave the tax an end date. Parliament extended it by a year in 2011, with changes that raised it.[5][14] The extension passed on 15 December 2011 by 28 votes to 14, with 14 abstentions.[21] Then in 2013 a new government took office. In October 2013 Bjarni Benediktsson, the finance minister, told Parliament the tax had been presented as temporary and had already been extended once.[10] In a written answer earlier that year he had given Parliament the price: letting it lapse would cost the state ISK 9.7 billion in direct revenue in 2015.[7]
 
 On 19 December 2013 Steingrímur J. Sigfússon, by then in opposition, moved to extend it. His version answered the objection about pensioners who own a paid-off home and have little income. It added an allowance for the home you live in, ISK 30 million for a single person and ISK 40 million for a couple. Even so, he said, the tax would bring in ISK 8 billion to 9 billion in 2015, at a time when the government's policy was taking more than ISK 20 billion out of the state's revenue base.[12] The finance minister replied that the government's priority was a cut in the middle income tax bracket, and he said no.[11] The vote was 37 against, 7 for and 15 abstaining. Steingrímur and [Katrín Jakobsdóttir](/iceland/A0015), later prime minister, were among the seven who voted yes.[13]
 

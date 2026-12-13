@@ -1,7 +1,7 @@
 ---
 title: France replaced its wealth tax with a real-estate tax in 2018 and now gives up more than €4 billion a year
 standfirst: Two thirds of the households that paid the ISF in 2017 owed nothing the next year. The state's evaluators put the yearly loss at more than €4 billion by 2022. A 2% minimum tax on fortunes above €100 million passed the Assemblée once and has been voted down since.
-updated: 2026-12-05
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: €4 billion
@@ -68,6 +68,9 @@ timeline:
   - year: 2026
     text: On 4 November the Assemblée rejects the first part of the 2027 budget bill, and with it the whole text in first reading.
     source: 15
+  - year: 2026
+    text: On the night of 23 November the Sénat rejects the floor tax and a return of the ISF in the 2027 budget.
+    source: 24
 sources:
   - id: 1
     title: France Stratégie, Comité d'évaluation des réformes de la fiscalité du capital, Rapport final (October 2023), chapter 1 and annexes 8 and 9
@@ -115,7 +118,7 @@ sources:
     title: Assemblée nationale, scrutin public n° 9759 of 4 November 2026 (first part of the finance bill for 2027) and the Assemblée's note on the examination of that part
     url: https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/examen-de-la-premiere-partie-du-projet-de-loi-de-finances-pour-2027
   - id: 16
-    title: Sénat, dossier législatif of the projet de loi de finances pour 2027 (page updated 10 November 2026)
+    title: Sénat, dossier législatif of the projet de loi de finances pour 2027 (page updated 13 December 2026)
     url: https://www.senat.fr/dossier-legislatif/pjlf2027.html
   - id: 17
     title: Conseil constitutionnel, décision n° 2026-901 DC of 19 February 2026, Loi de finances pour 2026 (paragraph 57 and operative part)
@@ -138,6 +141,18 @@ sources:
   - id: 23
     title: Elabe for BFMTV, Les Français, le budget et la fiscalité (5 November 2025)
     url: https://elabe.fr/wp-content/uploads/2025/11/05112025_elabe-bfmtv_les-francais-le-budget-et-la-fiscalite.pdf
+  - id: 24
+    title: Public Sénat, Budget 2027, le Sénat écarte à nouveau la taxe Zucman et le rétablissement de l'ISF (24 November 2026)
+    url: https://www.publicsenat.fr/actualites/economie/budget-2027-le-senat-ecarte-a-nouveau-la-taxe-zucman-et-le-retablissement-de-lisf
+  - id: 25
+    title: Assemblée nationale, scrutin public n° 325 of 17 October 2022 (amendment 2657, restoring the ISF, finance bill for 2023)
+    url: https://www.assemblee-nationale.fr/dyn/16/scrutins/325
+  - id: 26
+    title: Assemblée nationale, scrutin public n° 84 of 25 October 2024 (amendment 745 and identical, finance bill for 2025)
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/84
+  - id: 27
+    title: Sénat, scrutin n° 70 of 25 November 2023 (amendment I-891 rectifié, restoring the ISF, finance bill for 2024)
+    url: https://www.senat.fr/scrutin-public/2023/scr2023-70.html
 charts:
   - id: collected
     type: bars
@@ -176,7 +191,7 @@ France replaced its wealth tax with a tax on real estate in 2018, and the state'
 
 {{chart: collected}}
 
-Why does it matter that the new tax only reaches real estate? The largest fortunes are shares in companies, not buildings. A share that doubles, a company that keeps its profit: none of it counts as income until the owner sells, and the owner can borrow against it meanwhile. The [pillar page](/arguments/why-tax-wealth#unrealised) follows the money step by step. A tax on real estate alone leaves exactly that wealth out. No tax in France sets a minimum on the largest fortunes. As of 14 November 2026 no tax on net wealth and no floor tax on fortunes is in force.
+Why does it matter that the new tax only reaches real estate? The largest fortunes are shares in companies, not buildings. A share that doubles, a company that keeps its profit: none of it counts as income until the owner sells, and the owner can borrow against it meanwhile. The [pillar page](/arguments/why-tax-wealth#unrealised) follows the money step by step. A tax on real estate alone leaves exactly that wealth out. No tax in France sets a minimum on the largest fortunes. As of 13 December 2026 no tax on net wealth and no floor tax on fortunes is in force.
 
 ## What the ISF was {#isf}
 
@@ -229,12 +244,15 @@ What happened to it:
 - June 2025: the Sénat rejected it, 129 to 188.[8]
 - Autumn 2025: the Assemblée rejected the same tax as an amendment to the 2026 budget on 31 October, 172 to 228, and the Sénat rejected it on 28 November.[9][10]
 - October 2026: the Assemblée rejected three versions of it as amendments to the 2027 budget. Each got 35 votes in favour, against 70, 68 and 70.[11][12][13][20]
+- November 2026: the Sénat turned it down again in the 2027 budget.[24]
+
+The left has also tried to bring the ISF itself back. The Assemblée voted a restoration down on 17 October 2022, 96 to 156 with 63 abstentions, and a version with a climate component on 25 October 2024, 87 to 100.[25][26] The Sénat voted a restoration down on 25 November 2023, 99 to 226.[27]
 
 No court has ruled on the tax, because no text has been enacted. The [page on constitutional challenges](/arguments/unconstitutional) puts France beside the other countries whose courts have ruled on wealth taxes. Seven Nobel laureates in economics are named in the October 2026 amendment as backing the tax, and the [page on the laureates](/arguments/nobel-laureates) carries their case.[14]
 
-## Where it stands on 14 November 2026 {#now}
+## Where it stands on 13 December 2026 {#now}
 
-The 2027 budget bill was filed on 1 October 2026.[16] The Socialist, Insoumis and Écologiste groups each filed a floor-tax amendment, and each was voted down on 16 October.[11][12][13] On 4 November the Assemblée rejected the first part of the bill, 0 for and 458 against with 2 abstentions, and under article 119 of its rules that rejects the whole text at first reading.[15] The Sénat's page, updated on 10 November, shows no Senate stage yet.[16] The tax is not in the bill.
+The 2027 budget bill was filed on 1 October 2026.[16] The Socialist, Insoumis and Écologiste groups each filed a floor-tax amendment, and each was voted down on 16 October.[11][12][13] On 4 November the Assemblée rejected the first part of the bill, 0 for and 458 against with 2 abstentions, and under article 119 of its rules that rejects the whole text at first reading.[15] In the Sénat, the Socialist, Ecologist and Communist groups filed the floor tax together, and the left also asked for the ISF back. The right and centre majority voted both down on the night of 23 to 24 November.[24] The Sénat passed the bill on 9 December, a joint committee of the two chambers failed to agree the same day, and the bill went back to the Assemblée for a new reading.[16] The text the Sénat passed has neither tax.
 
 The public is ahead of the chamber. The highest poll, by Ifop for the Parti socialiste on 10 and 11 September 2025, found 86% in favour, 58% completely.[21] Elabe for BFMTV found 74% in favour that month, with the question stating that professional assets are included.[22] On 4 and 5 November 2025 it asked whether the deputies were right to reject the tax. 59% said they were wrong and 40% that they were right.[23] More [polls](/resources?country=fr&kind=poll) are on the Resources page.
 

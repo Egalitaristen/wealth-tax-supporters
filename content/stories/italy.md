@@ -1,7 +1,7 @@
 ---
 title: Italy's richest 5% own half the wealth, and its yearly wealth tax ended in 1948
 standfirst: Italy taxed net wealth every year from 1940 through 1947. Today a new arrival can pay a flat EUR 300,000 on foreign income, while more than 70,000 people have signed online for a tax on fortunes above EUR 2 million.
-updated: 2026-11-29
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 50%
@@ -47,6 +47,9 @@ timeline:
   - year: 2026
     text: The 1% Equo popular bill reaches the Senate as bill 2102, and nine deputies file a wealth tax amendment to the 2027 budget.
     source: 23
+  - year: 2026
+    text: On 9 December the Budget Committee of the Chamber votes the Alleanza Verdi e Sinistra wealth tax amendment down.
+    source: 29
 charts:
   - id: shares
     type: bars
@@ -157,12 +160,21 @@ sources:
   - id: 28
     title: Il Giornale, the 2027 budget amendments and Schlein's tax on the super rich (23 November 2026)
     url: https://www.ilgiornale.it/news/politica-economica/manovra-2027-al-via-il-vaglio-dei-quasi-7mila-emendamenti-la-lega-rilancia-sul-condono-schlein-propone-la-tassa-sui-super-ricchi/
+  - id: 29
+    title: Sky TG24, Manovra 2027, the Budget Committee's votes on amendments (9 December 2026)
+    url: https://tg24.sky.it/economia/2026/12/09/manovra-2027-emendamenti-legge-di-bilancio-news-oggi
+  - id: 30
+    title: Camera dei deputati, amendment 1.13 to A.C. 2433, an ordinary wealth tax on great fortunes (16 June 2014)
+    url: https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.17.eme.ac.2433&tipoSeduta=0&sedeEsame=null&urnTestoRiferimento=urn:leg:17:2433:null:null:ass:null:null&dataSeduta=null&idPropostaEmendativa=1.13.
+  - id: 31
+    title: Camera dei deputati, amendment 1.2128 to A.C. 3444, an ordinary wealth tax on great fortunes (18 December 2015)
+    url: https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.17.eme.ac.3444&tipoSeduta=0&sedeEsame=null&urnTestoRiferimento=urn:leg:17:3444:null:A:ass:null:null&dataSeduta=null&idPropostaEmendativa=1.2128.
 ---
 The richest 5% of Italian households own half of the country's net wealth.[7] At the end of 2010 they owned 40%. Over the same years the share of the poorer half of households fell from 9% to 7%.[9] The richest tenth now hold 61%.[8]
 
 {{chart: shares}}
 
-A yearly tax on net wealth reaches that pile directly. Most of the growth in a large fortune comes from assets that rise in value, and a gain is not taxed as income while the owner holds on to it. The [pillar page](/arguments/why-tax-wealth#unrealised) follows the money step by step. Italy had such a tax in the 1940s, and the campaign to bring one back reached Parliament this month.[19]
+A yearly tax on net wealth reaches that pile directly. Most of the growth in a large fortune comes from assets that rise in value, and a gain is not taxed as income while the owner holds on to it. The [pillar page](/arguments/why-tax-wealth#unrealised) follows the money step by step. Italy had such a tax in the 1940s, and the campaign to bring one back reached Parliament in November 2026.[19]
 
 ## The rich pay a lower rate {#rates}
 
@@ -194,13 +206,15 @@ A flat sum means the rate falls as the fortune grows. On EUR 3 million of foreig
 
 ## What happened in 2020 {#vote}
 
+The idea was in Parliament well before 2020. Deputies of Sinistra Ecologia Libertà moved amendments for a yearly wealth tax on great fortunes in June 2014 and again in December 2015.[30][31]
+
 In December 2020 [Nicola Fratoianni](/italy/A0151) and [Matteo Orfini](/italy/A0155) filed a budget amendment to replace the municipal property tax and the stamp duty on bank and securities accounts with a progressive tax on large wealth. It started at 0.2% on net wealth of EUR 500,000 and reached 2% above EUR 50 million, with 3% on fortunes above EUR 1 billion in 2021.[14] The government and the rapporteurs opposed it, and the authors withdrew it on 16 December.[13] On 27 December the Chamber voted on a non-binding motion on the same subject. It fell with 19 in favour, 462 against and 6 abstaining.[15]
 
 ## The proposals on the table {#proposals}
 
 Deputies have kept filing wealth taxes since then. In 2024 [Movimento 5 Stelle](/italy/A0007) deputies filed amendments for a temporary tax on net wealth above EUR 4.5 million, at 1% rising to 3.5% above EUR 100 million.[24]
 
-On 23 November 2026 [Nicola Fratoianni](/italy/A0151), [Angelo Bonelli](/italy/A0152) and seven colleagues from Alleanza Verdi e Sinistra filed an amendment to the 2027 budget for a yearly tax. It would start above EUR 5.4 million of net wealth, with 1.7% on the first EUR 2.1 million above that line, 2.1% on the next EUR 2.5 million and 3.5% on everything beyond.[25] The main home would be exempt up to EUR 500,000, existing taxes on the same assets would be deducted, and people who move abroad would owe 26% on large unrealised gains.[25] The amendment was not among those the committee chair ruled inadmissible that day.[26]
+On 23 November 2026 [Nicola Fratoianni](/italy/A0151), [Angelo Bonelli](/italy/A0152) and seven colleagues from Alleanza Verdi e Sinistra filed an amendment to the 2027 budget for a yearly tax. It would start above EUR 5.4 million of net wealth, with 1.7% on the first EUR 2.1 million above that line, 2.1% on the next EUR 2.5 million and 3.5% on everything beyond.[25] The main home would be exempt up to EUR 500,000, existing taxes on the same assets would be deducted, and people who move abroad would owe 26% on large unrealised gains.[25] The committee chair did not rule it inadmissible,[26] and the Chamber's Budget Committee voted it down on 9 December 2026.[29]
 
 On 18 November Prime Minister Giorgia Meloni attacked the left over its plans for a new wealth tax.[27] Five days later the Democratic Party leader [Elly Schlein](/italy/A0159) renewed her call for a minimum tax of 2% on fortunes above EUR 100 million.[28]
 
