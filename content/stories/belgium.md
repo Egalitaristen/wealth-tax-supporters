@@ -130,7 +130,7 @@ On 12 December 2026 the King accepted the resignation of Belgium's government. F
 
 Most voters had settled the question in June. An Ipsos poll found that 76% of Belgians want an extra tax on the largest fortunes, and so do 70% of voters of the Prime Minister's own party, the Flemish nationalists of the N-VA.[1]
 
-A wealth tax is a small yearly charge on what a person owns above a high line, normally after debts. A Ghent University economist put the three bills before the Chamber at €2.2 billion to €11.7 billion a year.[3] That is money the budget talks were trying to find in hospitals, pensions and sick pay.[11]
+A wealth tax is a small yearly charge on what a person owns above a high line, normally after debts. A Ghent University economist put the three bills before the Chamber at €2.2 billion to €11.7 billion a year.[3] That is money the budget talks were trying to find in health care, pensions and support for the long-term sick.[11]
 
 {{chart: voters}}
 
@@ -176,15 +176,15 @@ On 2 November he offered his resignation. The King refused it on 6 November afte
 
 ## The votes so far {#votes}
 
-The Chamber has not passed a wealth tax. On 19 June 2025 it rejected a PTB-PVDA amendment to the budget for a 2% and 3% tax, by 29 votes to 104 with 8 abstentions.[8] On 19 March 2026 the PS voted with the PTB-PVDA for the same tax, and it fell 24 to 101 with 10 abstentions.[7] The finance committee rejected the PS bill on 6 October.[6] The governing parties voted it down both times, Vooruit and Les Engagés among them, although Vooruit and Les Engagés say large fortunes should pay. A government that needs their votes again will have to answer them.
+The Chamber has not passed a wealth tax. On 19 June 2025 it rejected a PTB-PVDA amendment to the budget for a 2% and 3% tax, by 29 votes to 104 with 8 abstentions.[8] On 19 March 2026 the same tax came back and fell 24 to 101 with 10 abstentions.[7] The PS voted with the PTB-PVDA for it both times.[8][7] The finance committee rejected the PS bill on 6 October.[6] The governing parties voted it down both times, Vooruit and Les Engagés among them, although both say large fortunes should pay. A government that needs their votes again will have to answer them.
 
 ## The answers to the objections {#answers}
 
-**The rich will leave.** The Ghent study looked at how taxpayers respond and found that a well-designed tax at 1% shrinks what can be taxed by 7% to 17%, and the lower ends of its ranges already allow for that.[3] Belgium can follow people who go: tax authorities in 120 countries now swap account data, and an exit tax keeps someone liable after moving.[3] Les Engagés proposes one too.[9] A fortune that moves abroad to pay nothing is a reason to write the exit tax, not to drop the tax. See [what happened where the rich were said to flee](/arguments/they-will-leave).
+**The rich will leave.** The Ghent study looked at how taxpayers respond and found that a well-designed tax at 1% shrinks what can be taxed by 7% to 17%, and the lower ends of its ranges already allow for that.[3] Belgium can follow people who go: tax authorities in 120 countries now swap account data, and an exit tax keeps someone liable after moving.[3] Les Engagés says it is considering mechanisms such as an exit tax.[9] A fortune that moves abroad to pay nothing is a reason to write the exit tax, not to drop the tax. See [what happened where the rich were said to flee](/arguments/they-will-leave).
 
 **Belgium already taxes wealth heavily.** Count inheritance, property, registration and investment taxes together and they come to about 2% of private net wealth a year. The three bills would add between 0.07 and 0.36 points.[3] That figure counts everything from company tax to the tax on a house. The wealth tax starts at millions. More in [we already tax property](/arguments/we-already-tax-property).
 
-**It will drain family firms.** The head of the software firm Odoo said a 0.6% rate would cost him about €30 million a year on a stake of more than half in a company valued near €10 billion, and that leaving would be his only option.[14] Verougstraete answered that even a 3% return on €5 billion is €150 million, five times the bill, and that his party is open to a cap or to deferring payment for owners of shares that are hard to sell.[13] Deferral solves the cash problem, and the €5 billion holding still pays. See [family firms](/arguments/family-firms) and [no cash to pay](/arguments/no-cash).
+**It will drain family firms.** The head of the software firm Odoo said a 0.6% rate would cost him about €30 million a year on a stake of more than half in a company valued near €10 billion,[14] and that he would have to give up part of the company's capital or leave Belgium.[13] Verougstraete answered that even a 3% return on €5 billion is €150 million, five times the bill, and that his party is open to a cap or to deferring payment for owners of shares that are hard to sell.[13] Deferral solves the cash problem, and the €5 billion holding still pays. See [family firms](/arguments/family-firms) and [no cash to pay](/arguments/no-cash).
 
 **Nobody knows who owns what.** Belgium has a central register of every bank account, its balance and the value of securities accounts.[4] Extending third-party reporting to the rest closes the gap the study names.[3] A tax is also the reason to build the register. [Valuation](/arguments/you-cannot-value-it) is solved elsewhere.
 
@@ -198,7 +198,7 @@ The PTB-PVDA has campaigned for a millionaires' tax for years, and the PS, Groen
 
 ## What a Belgian wealth tax should do {#design}
 
-Charge the person on the whole fortune: registered shares, property and everything else, after debts, from a high starting line. Keep the securities tax as a credit against the new one, as two of the bills do.[3] Add an exit tax. A tax built that way reaches the fortunes the securities tax misses and leaves the saver alone.
+Charge the person on the whole fortune: registered shares, property and everything else, after debts, from a high starting line. Credit the securities tax already paid against the new one, as the Ecolo-Groen bill does; the PS bill takes it off the taxable base.[3] Add an exit tax. A tax built that way reaches the fortunes the securities tax misses and leaves the saver alone.
 
 The next government will inherit the unwritten budget. Three in four Belgians have told Ipsos that the largest fortunes belong in it.[1]
 
