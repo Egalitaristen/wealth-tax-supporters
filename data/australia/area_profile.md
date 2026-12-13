@@ -45,6 +45,18 @@ Parliament’s member contact CSV page returned HTTP 403, so neither chamber has
 
 **Run R013 (2026-10-27).** Added [Ebony Bennett](https://australiainstitute.org.au/post/its-time-for-australias-super-rich-to-pay-their-fair-share/) and [Abi Stephenson](https://thepoint.com.au/opinions/260212-lets-talk-about-tax-baby-how-economic-reform-can-change-the-world) from attributed opinion articles discussing wealth taxation. Stephenson’s quotation passed automated checking; Bennett’s was checked on the opened page after the checker skipped it. A Senate speech by Penny Allman-Payne appears to endorse the Greens’ specific 2025 billionaire proposal, but the transcript could not be opened in this run, so she remains a lead. Sam Randle’s 2022 proposal taxes gross rather than net wealth across all Australians and needs scope review. Continue candidate questionnaires and official vote records.
 
+## Run R028 (13 December 2026, issue #152)
+
+Added six supporters: the NSW Socialists and SA Socialists (both publish a 10% wealth tax on billionaires; the pages are undated, so each row carries the date of the first Internet Archive capture), Oxfam Australia's [Josie Lee](https://devpolicy.org/finance-loss-and-damage-with-a-wealth-tax-20230915/) and David Minh Tran (co-authors of its 2025 report), [Tracey Asquith](https://traceyasquith.substack.com/p/tax-wealth-not-work) and Cameron Rowe, a 2022 Victorian Socialists candidate. Added the AMWU's own blueprint as a second source for the union, the Oxfam report to Resources and its 2025 YouGov figure to the polls. Candidates of the two socialist parties were not added on the party platform alone.
+
+Leads from issue #152: the February 2025 division senators, Penny Allman-Payne and the AMWU blueprint were already closed; the NSW and SA Socialists policies and the Oxfam authors are now closed; Sam Randle is excluded. Terence Steele remains open (the newspaper PDF was not found).
+
+Seven of the nine new quotations passed `checkquotes`; the two from the Oxfam report were checked by hand in the Internet Archive copy, because the live site refuses scripts.
+
+Searched, in English: unions (ACTU, AMWU, NTEU, maritime, construction, public sector), faith bodies and welfare charities, state Greens, local council motions, Pearls and Irritations, Independent Australia, Green Left, Red Flag, The Conversation and crossbench MPs. No union beyond the AMWU, no faith body and no Australian council motion naming a wealth tax turned up. This was web search, not a reading of state Hansards or council minutes. Not read: cpa.org.au (refuses scripts), so the Communist Party of Australia's position is unknown.
+
+**For review.** Sixteen earlier candidate rows (A0066 to A0081) quote the party's platform rather than the candidate's own words, which section 4 of the skill says is not enough on its own.
+
 ## Review corrections
 
 All 45 quotes were checked against their sources: 36 by script and nine (Hansard pages, Oxfam, the Australia Institute pages via their Wayback copies because of a bot check, and the NewDaily article) by hand in a browser. Hansard speakers were confirmed for Pocock, Hodgins-May, Shoebridge and Watson-Brown. Gary Stevenson was removed (a UK-based commentator, already in the Great Britain register) and Ebony Bennett's article was regraded B because it describes the research rather than stating a position outright.
