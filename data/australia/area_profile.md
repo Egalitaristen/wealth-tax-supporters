@@ -55,7 +55,13 @@ Seven of the nine new quotations passed `checkquotes`; the two from the Oxfam re
 
 Searched, in English: unions (ACTU, AMWU, NTEU, maritime, construction, public sector), faith bodies and welfare charities, state Greens, local council motions, Pearls and Irritations, Independent Australia, Green Left, Red Flag, The Conversation and crossbench MPs. No union beyond the AMWU, no faith body and no Australian council motion naming a wealth tax turned up. This was web search, not a reading of state Hansards or council minutes. Not read: cpa.org.au (refuses scripts), so the Communist Party of Australia's position is unknown.
 
-**For review.** Sixteen earlier candidate rows (A0066 to A0081) quote the party's platform rather than the candidate's own words, which section 4 of the skill says is not enough on its own.
+**For review.** Sixteen earlier candidate rows (A0066 to A0081) quote the party's platform rather than the candidate's own words, which section 4 of the skill says is not enough on its own. Settled in run R029, below.
+
+## Run R029 (13 December 2026, issue #152)
+
+Searched for a statement of their own for each of the 16 candidates. Two were found and replace the platform rows: [Kamala Emanuel](https://www.greenleft.org.au/2019/1210/analysis/medevac-bill-shows-why-we-need-socialist-election-campaign) (2019, co-signed article) and [Steve O'Brien](https://www.greenleft.org.au/2018/1178/analysis/why-i-join-may-day-march) (2018, signed article), both grade C. The other 14 were removed with an exclusion row each. 'Tax the rich' or 'tax the billionaires' with no reference to wealth was not counted.
+
+Read: the candidate pages of both parties, the candidates' own articles in Green Left, Socialist Alliance and Red Flag, the Victorian candidate profiles, a Bluesky account where one was found, and web and X searches. Not read: Instagram, Facebook, TikTok and YouTube posts, leaflets and audio, so a later statement there would be enough to add a person back.
 
 ## Review corrections
 
