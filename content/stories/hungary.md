@@ -153,7 +153,7 @@ The tax reaches few people. The finance ministry expects about 15,000 taxpayers.
 
 ## The exit tax {#exit}
 
-The same day's gazette carried an exit tax.[1] A person who has lived in Hungary for five of the past ten years and moves their tax residence abroad pays 15% on the gains they have built up but not yet cashed in on shares, company stakes and crypto.[1][5] It applies when those assets are worth more than HUF 500 million (€1.4 million), or when the person holds at least 20% of a company and that stake is worth HUF 250 million (€680,000).[1][10] Cash and bank deposits are left alone.[1]
+The same day's gazette carried an exit tax.[1] A person who has lived in Hungary for five of the past ten years and moves their tax residence abroad pays 15% on the gains they have built up but not yet cashed in on shares and other securities, stakes in foreign companies and crypto.[1][5] It applies when those assets are worth more than HUF 500 million (€1.4 million), or when the person holds at least 20% of a company and that stake is worth HUF 250 million (€680,000).[1][10] Cash and bank deposits are left alone.[1]
 
 Someone moving to another EU or European Economic Area country can pay in seven equal yearly instalments without interest. Sell the assets, and the tax still owed on them falls due. Come back within seven years without having sold, and the tax falls away.[1]
 
