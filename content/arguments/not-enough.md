@@ -4,7 +4,7 @@ kind: argument
 objection: "A wealth tax doesn't raise enough to matter."
 answer: A minimum tax on about 3,000 billionaires raises $200 billion to $250 billion a year, and slows fortunes that now grow more than five times as fast as average income.
 standfirst: Billionaires pay about 0.3% of their wealth in tax. Bringing that up to a 2% floor raises $200 billion to $250 billion a year from about 3,000 people, about as much as the global minimum tax on multinationals. That is more than the $190 billion a year it would take to meet national school targets in the 79 poorest countries and end world hunger. It also cuts the speed at which the largest fortunes compound.
-updated: 2026-11-13
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: $200bn
@@ -56,6 +56,9 @@ sources:
   - id: 9
     title: Ring, Seim and Zucman, Personal Holding Companies, Tax Progressivity, and Inequality, NBER Working Paper 35534 (July 2026, not peer reviewed), section 5.1
     url: https://gabriel-zucman.eu/files/RSZ2026.pdf
+  - id: 10
+    title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result certified on 11 December 2026
+    url: https://wealthtaxsupporters.com/resources/united-states-california-billionaire-tax-act
 charts:
   - id: yield-gdp
     type: bars
@@ -112,7 +115,7 @@ Two numbers show the scale. The yearly financing gap for school education in the
 
 These are estimates from different bodies, and the tax would be spent where governments choose. They show what the order of magnitude buys. The sum is large enough to pay two of the world's biggest unfunded bills with money to spare, from fewer than 3,000 people.
 
-The same works at a smaller scale. California has about 250 billionaires worth $2.3 trillion together. A one-time tax of 5% on their wealth would raise about $100 billion, as much as a 5% income tax on every California taxpayer. From 2019 to 2025 those billionaires paid California income tax equal to 1.6% of the $1.4 trillion their wealth grew. The letter pointed to the Medicaid cuts of 2025 as what the money would help cover.[7] In Europe alone, Nobel prize winners in economics put the yield of a 2% minimum tax at about $50 billion.[8]
+The same works at a smaller scale. California has about 250 billionaires worth $2.3 trillion together. A one-time tax of 5% on their wealth would have raised about $100 billion, as much as a 5% income tax on every California taxpayer. From 2019 to 2025 those billionaires paid California income tax equal to 1.6% of the $1.4 trillion their wealth grew. The letter pointed to the Medicaid cuts of 2025 as what the money would help cover.[7] Voters turned the tax down on 3 November 2026, 52.0% to 48.0%, and the money stayed with the billionaires.[10] In Europe alone, Nobel prize winners in economics put the yield of a 2% minimum tax at about $50 billion.[8]
 
 ## The number is a floor and responds to design {#design}
 

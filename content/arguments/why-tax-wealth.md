@@ -4,7 +4,7 @@ kind: argument
 objection: "Why tax wealth at all? We already tax income, spending and property."
 answer: Income tax only sees what is paid out to you. The largest fortunes grow as unsold shares and their owners live on loans. None of it is income, so none of it is taxed.
 standfirst: Since 1987 the wealth of the world's billionaires has grown 7.1% a year after inflation, while average income grew 1.3%. The 25 richest Americans saw their wealth rise $401 billion in five years and paid 3.4% of that growth in federal income tax. This page shows where the wealth is, how it grows without ever becoming income, how the owners live on loans, what a yearly tax on the holding would raise, how the objections hold up, and who already backs it.
-updated: 2026-12-12
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 0.3%
@@ -26,7 +26,7 @@ facts:
     value: $200 billion to $250 billion a year
     source: 13
   - label: Polls in the register
-    value: 71 polls in 43 countries
+    value: 92 polls in 52 countries
     source: 16
   - label: Countries with a wealth tax in force
     value: 11 now, 14 more had one
@@ -78,7 +78,7 @@ sources:
     title: Nobel Laureates' Support Letter for California Billionaire Tax, 19 September 2026 (posted by TaxProf Blog, 22 September 2026)
     url: https://taxprofblog.aals.org/2026/09/22/nobel-laureates-support-letter-for-california-billionaire-tax/
   - id: 16
-    title: Wealth Tax Supporters, Resources page, polls (71 polls in 43 countries on 13 November 2026), each with pollster, date and wording
+    title: Wealth Tax Supporters, Resources page, polls (92 polls in 52 countries on 13 December 2026), each with pollster, date and wording
     url: https://wealthtaxsupporters.com/resources
   - id: 17
     title: Wealth Tax Supporters, wealth tax status by country (data/wealth_tax_status.csv, 25 countries, 28 November 2026)
@@ -87,7 +87,7 @@ sources:
     title: Wealth Tax Supporters, California Billionaire Tax Act (Proposition 40), with the result certified on 11 December 2026
     url: https://wealthtaxsupporters.com/resources/united-states-california-billionaire-tax-act
   - id: 19
-    title: Wealth Tax Supporters, directory of named supporters and the bills and laws in the register (built 13 November 2026)
+    title: Wealth Tax Supporters, directory of named supporters and the bills and laws in the register (read 13 December 2026)
     url: https://wealthtaxsupporters.com/directory
   - id: 20
     title: ProPublica, The Secret IRS Files, Trove of Never-Before-Seen Records Reveal How the Wealthiest Avoid Income Tax (Eisinger, Ernsthausen and Kiel, 8 June 2021)
@@ -136,7 +136,7 @@ charts:
   - id: poll-ranking
     type: poll-ranking
     title: The highest poll on a wealth tax in each country
-    desc: A ranked list of the {poll_countries} countries with a poll in the register, each with the flag and the highest result. The top results are 90% in Indonesia, 86% in France, 85% in Brazil and Hungary and 83% in Chile. In {above_half} of them the highest result is above half.
+    desc: A ranked list of the {poll_countries} countries with a poll in the register, each with the flag and the highest result. The top results are 90% in Indonesia, 86% in France, 85% in Brazil and Hungary, 84% in Italy and 83% in Chile. In {above_half} of them the highest result is above half.
     caption: The best of the {polls} polls in the register, one per country. The questions differ from poll to poll, and each poll has its own page on the Resources page with the question as asked and who paid for it.[16]
     limit: 12
   - id: status-map
@@ -282,7 +282,7 @@ The evidence on investment and the rulings of courts each have a page: [hurts gr
 
 ## What people think {#polls}
 
-The register holds 71 polls from 43 countries on a tax on wealth.[16] In 41 of the 43, the highest result is above half of those asked.
+The register holds 92 polls from 52 countries on a tax on wealth.[16] In 48 of the 52, the highest result is above half of those asked.
 
 {{chart: poll-ranking}}
 
@@ -300,7 +300,7 @@ The register counts 11 countries with an annual tax on net wealth in force and 1
 
 Eight winners of the economics Nobel have signed public letters asking for a tax on the largest fortunes: seven to France in July 2025 and six to California in September 2026.[14][15] The page: [Nobel laureates](/arguments/nobel-laureates).
 
-[Gabriel Zucman](/france/A0229) and [Emmanuel Saez](/united-states/A0675) wrote studies behind several of the figures on this page. The [directory](/directory) lists the politicians, economists, unions and campaigners on the record in each country, and the register holds 150 bills and laws.[19]
+[Gabriel Zucman](/france/A0229) and [Emmanuel Saez](/united-states/A0675) wrote studies behind several of the figures on this page. The [directory](/directory) lists the politicians, economists, unions and campaigners on the record in each country, and the register holds 263 bills, motions and laws.[19]
 
 ## What you can do {#act}
 

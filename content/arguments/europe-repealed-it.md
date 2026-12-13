@@ -4,7 +4,7 @@ kind: argument
 objection: "Europe tried a wealth tax and gave up on it."
 answer: The old taxes had exemptions, old valuations and income caps that let the richest off. Governments scrapped them instead of fixing them. France lost €3.1 billion in a year.
 standfirst: Twelve OECD countries had a wealth tax in 1990 and four in 2017. The repealed taxes had named faults: exemptions for business owners, property valued decades out of date, a cap tied to income, and a threshold low enough to catch the middle class. France's own evaluators put the cost of replacing its tax at €3.1 billion in the first year. Norway, which kept its tax, collected 72% more in three years.
-updated: 2026-11-13
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: €3.1bn
@@ -110,6 +110,12 @@ sources:
   - id: 25
     title: World Bank, World Development Indicators, GDP per capita (constant 2015 US$, NY.GDP.PCAP.KD) and the OECD members aggregate, series downloaded on 13 November 2026. Method (our calculation): for each country, average yearly growth of GDP per person over the ten years up to the repeal year and over the ten years after it, with the repeal year from the register; the gap is the country's growth minus the OECD members' growth over the same ten years
     url: https://data.worldbank.org/indicator/NY.GDP.PCAP.KD
+  - id: 26
+    title: Actualícese, the bill to repeal Colombia's wealth tax in first debate, what the economic committees approved (4 December 2026)
+    url: https://actualicese.com/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/
+  - id: 27
+    title: Agencia Venezolana de Noticias, the National Assembly passes the income tax reform in first reading (9 December 2026)
+    url: https://avn.info.ve/parlamento-venezolano-aprueba-reforma-parcial-de-ley-del-islr-en-primera-discusion/
 charts:
   - id: oecd-count
     type: bars
@@ -225,19 +231,19 @@ In none of the six did growth speed up relative to the OECD after repeal. Sweden
 
 ## Who kept it, and what it raises {#stayed}
 
-Norway, Switzerland, Spain, Colombia, Uruguay, Argentina and Bolivia all levy a wealth tax today.[23] In 2016 the four OECD countries that levied one raised between 0.18% and 1.03% of GDP.[1] The OECD explains the differences with design: the exemptions, thresholds, tax schedule and treatment of debts, and how much owners avoid.[1]
+Norway, Switzerland, Spain, Colombia, Uruguay, Argentina and Bolivia all levy a wealth tax today.[23] Colombia's Congress is now voting on a bill that would repeal its tax from 2027.[26] In 2016 the four OECD countries that levied one raised between 0.18% and 1.03% of GDP.[1] The OECD explains the differences with design: the exemptions, thresholds, tax schedule and treatment of debts, and how much owners avoid.[1]
 
 {{chart: revenue-gdp}}
 
 Those small shares are what the holes produce. France's richest 0.001% paid 0.1%, and the G20 report puts the tax the world's billionaires pay at about 0.3% of their wealth, including in Norway, where the top statutory rate was 0.85%.[10][17] Where a tax is kept and its rates are raised, it collects. Norway's receipts rose from NOK 18.5 billion in 2021 to NOK 31.8 billion in 2024, up 72%.[16]
 
-Some countries went back. Spain gave every taxpayer a 100% credit in 2008 and reinstated its tax in 2011, which the OECD says was meant to be temporary and has been kept. Iceland reinstated its tax from 2010.[1] Spain added a second tax in 2022: the solidarity tax, charged on net wealth above €3 million at 1.7% to 3.5% on top of the regional wealth tax. The law says its purpose is to give a fair share from the largest fortunes and to keep the burden from differing sharply between regions that tax wealth and regions that have dropped the tax.[20] Colombia created a wealth tax in its 2022 law, charged from 72,000 tax units at 0.5% to 1.5%, with the 1.5% rate written for 2023 to 2026.[18] Bolivia's law of December 2020 charges 1.4% to 2.4% on net fortunes above 30 million bolivianos from 2020.[19]
+Some countries went back. Spain gave every taxpayer a 100% credit in 2008 and reinstated its tax in 2011, which the OECD says was meant to be temporary and has been kept. Iceland reinstated its tax from 2010.[1] Spain added a second tax in 2022: the solidarity tax, charged on net wealth above €3 million at 1.7% to 3.5% on top of the regional wealth tax. The law says its purpose is to give a fair share from the largest fortunes and to keep the burden from differing sharply between regions that tax wealth and regions that have dropped the tax.[20] Colombia created a wealth tax in its 2022 law, charged from 72,000 tax units at 0.5% to 1.5%, with the 1.5% rate written for 2023 to 2026.[18] On 3 and 4 December 2026 the economic committees of Congress approved the repeal on first debate, and both chambers still have to vote.[26] Congress should keep the tax. Bolivia's law of December 2020 charges 1.4% to 2.4% on net fortunes above 30 million bolivianos from 2020.[19]
 
 {{chart: status-map}}
 
 ## What is new {#new}
 
-Tunisia's parliament passed an annual wealth tax in its finance law for 2026, law no. 17 of 12 December 2025, published in the Official Gazette: 0.5% on net wealth of 3 million dinars and 1% above 5 million.[21] Venezuela's law of 2019 charges 0.25% to 1.5% on the net wealth of the largest taxpayers, those above 150 million tax units.[22] The register counts 11 countries with a wealth tax in force and 14 that used to have one, as of 28 November 2026.[23]
+Tunisia's parliament passed an annual wealth tax in its finance law for 2026, law no. 17 of 12 December 2025, published in the Official Gazette: 0.5% on net wealth of 3 million dinars and 1% above 5 million.[21] Venezuela's law of 2019 charges 0.25% to 1.5% on the net wealth of the largest taxpayers, those above 150 million tax units.[22] It is in force. On 9 December 2026 the National Assembly passed in first reading a reform that would repeal it, and a second reading is still to come.[27] The Assembly should keep the tax and use the room the law gives it to raise the rate. The register counts 11 countries with a wealth tax in force and 14 that used to have one, as of 28 November 2026.[23]
 
 The design that answers every hole at once is the minimum tax. The 2024 report for the G20 proposes that billionaires pay at least 2% of their wealth in tax each year. It would raise $200 billion to $250 billion a year worldwide from about 3,000 taxpayers.[17] It has no exemptions for owners of companies, no cap tied to income, and it starts at a threshold no middle-class household will ever reach.
 
