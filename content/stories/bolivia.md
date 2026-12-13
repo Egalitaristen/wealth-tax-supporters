@@ -1,7 +1,7 @@
 ---
 title: Bolivia's wealth tax raised 2.3 times its forecast in its first year, and the repeal announced in 2025 has not passed
-standfirst: Since December 2020 Bolivia charges 1.4% to 2.4% a year on net fortunes above Bs 30 million. The first year brought in Bs 241 million against a forecast of Bs 105 million. A new president promised to scrap the tax in November 2025, and on 14 November 2026 it is still the law.
-updated: 2026-11-29
+standfirst: Since December 2020 Bolivia charges 1.4% to 2.4% a year on net fortunes above Bs 30 million. The first year brought in Bs 241 million against a forecast of Bs 105 million. A new president promised to scrap the tax in November 2025, and in December 2026 the Chamber of Deputies passed an investment bill with the repeal taken out.
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 2.3×
@@ -32,8 +32,8 @@ facts:
     value: 263
     source: 4
   - label: Repeal announced
-    value: 25 November 2025; the Chamber's planning committee did not reach consensus on repeal on 11 February 2026
-    source: 10
+    value: 25 November 2025; taken out of the investment bill before the Chamber passed it on 10 December 2026
+    source: 26
 timeline:
   - year: 2020
     text: On 25 November President Luis Arce sends the bill, number 033/2020-2021, to the Assembly.
@@ -62,6 +62,9 @@ timeline:
   - year: 2026
     text: On 14 November the authority's list of laws still carries Ley 1357, with no law that repeals it.
     source: 6
+  - year: 2026
+    text: On 10 December the Chamber of Deputies passes an investment bill with the repeal of the IGF taken out, and sends it to the Senate.
+    source: 26
 sources:
   - id: 1
     title: Ley 1357, Impuesto a las Grandes Fortunas - IGF, 28 December 2020, Gaceta Oficial 1347NEC, text on Lexivox
@@ -138,6 +141,15 @@ sources:
   - id: 25
     title: Visión 360, 263 contribuyentes pagaron Bs 162 millones por el impuesto a las grandes fortunas hasta octubre (25 November 2025)
     url: https://www.vision360.bo/noticias/2025/11/25/35936-263-contribuyentes-pagaron-bs-162-millones-por-el-impuesto-a-las-grandes-fortunas-hasta-octubre
+  - id: 26
+    title: Visión 360, the government presses to pass the investment bill (10 December 2026)
+    url: https://www.vision360.bo/noticias/2026/12/10/81168-oficialismo-pisa-el-acelerador-para-aprobar-la-ley-de-inversiones-paz-espera-que-sea-sancionada-la-proxima-semana-en-el-senado
+  - id: 27
+    title: Red Uno, the Chamber of Deputies passes the investment bill and sends it to the Senate (10 December 2026)
+    url: https://www.reduno.com.bo/noticias/ultimo-diputados-aprueban-en-grande-y-en-detalle-la-ley-de-inversiones-y-la-remiten-al-senado-20261210191212
+  - id: 28
+    title: Red Uno, Gálvez on the tax on large fortunes (11 December 2026)
+    url: https://www.reduno.com.bo/nacional/en-el-proyecto-original-siempre-estuvo-la-eliminacion-galvez-sobre-el-impuesto-a-las-grandes-fortunas-20261211083726
 charts:
   - id: collected
     type: bars
@@ -168,7 +180,7 @@ In Bolivia, salaried workers hand over 13% of their income in tax and independen
 
 The tax reaches few people. Deputy [Omar Yujra](/bolivia/A0012) said in 2020 that it would reach 150 citizens, and on 31 October 2025 the tax authority had 263 registered payers.[17][4] Those few own the part of the economy that income taxes never touch. A building that gains value or a company that keeps its profit is taxed on nothing until the owner sells, and the owner can borrow against it meanwhile. The [pillar page](/arguments/why-tax-wealth#unrealised) follows that chain step by step. Dollar figures here use the official rate of Bs 6.96, which held in 2020 and 2025.[14][15]
 
-President Rodrigo Paz announced a repeal on 25 November 2025.[8] The Chamber of Deputies' planning committee did not reach consensus on it in February 2026, and on 14 November 2026 no law repeals the IGF.[10][6]
+President Rodrigo Paz announced a repeal on 25 November 2025.[8] The Chamber of Deputies' planning committee did not reach consensus on it in February 2026, and on 14 November 2026 no law repealed the IGF.[10][6] In December the government's investment bill tried again, and the Chamber passed it with the repeal taken out.[26][27]
 
 {{chart: collected}}
 
@@ -222,6 +234,8 @@ On 11 February 2026 the Chamber reported that its planning committee, chaired by
 
 As of 14 November 2026 the authority's list still carries Ley 1357. The newest tax laws on it are Ley 1717, Ley 1718 and Ley 1733, and none repeals or amends the IGF.[6] This site argues for keeping the tax, and for the two fixes below.
 
+The government tried again with a bill to promote investment, which carried a repeal of the IGF. The Chamber's planning committee removed it, and Economy Minister Christian Morales said the tax continues.[26] The Chamber passed the bill on 10 December 2026 and sent it to the Senate.[27] Presidential spokesman José Luis Gálvez said the next day that the repeal had been in the original bill and that the Assembly has to debate it.[28] The Senate should leave the tax where it is.
+
 ## What the opponents say {#objections}
 
 Capital flight, discouraged investment and a cost that exceeds the yield are the three claims the government made. The first is Paz's US$2,500 million, for which the reports of his speeches give no study or data series.[8][24] The page on [they will leave](/arguments/they-will-leave) answers it with Norway's record, and [hurts growth](/arguments/hurts-growth) answers the claim about investment. The second and third are answered by the tax authority's own table, which counts Bs 958 million collected and no cost figure from the ministers.[4][11]
@@ -252,11 +266,11 @@ Collection fell from Bs 241 million in 2021 to Bs 169 million in 2024 under the 
 
 ### Repeal needs a vote {#vote}
 
-The government announced repeal in November 2025. A bill has to pass the Assembly, and on 14 November 2026 none has.[9][10][6] The one repeal that did pass, of the financial transactions tax, shows the Assembly will vote on such a bill when it has the support.[6]
+The government announced repeal in November 2025. A bill has to pass the Assembly, and none has.[9][10][6] In December 2026 the Chamber passed the investment bill without the repeal.[26][27] The one repeal that did pass, of the financial transactions tax, shows the Assembly will vote on such a bill when it has the support.[6]
 
 ### The neighbours {#neighbours}
 
-[Colombia](/colombia) made its wealth tax permanent in 2022, and the government of 2026 has filed a bill that keeps it for 2027 to 2030 above a higher line. [Argentina](/argentina) taxes personal assets too.
+[Colombia](/colombia) made its wealth tax permanent in 2022, and in December 2026 a bill to repeal it from 2027 passed its first debate. [Argentina](/argentina) taxes personal assets too.
 
 ## Where to look next {#next}
 

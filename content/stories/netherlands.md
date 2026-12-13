@@ -1,7 +1,7 @@
 ---
 title: The Netherlands swapped its wealth tax for a tax on a return nobody earned
 standfirst: Until 2000 the Dutch taxed net wealth above €200,000. In 2001 they replaced it with box 3, a flat 30% tax on an assumed 4% return, and the Supreme Court has since found that it breaches the property rights of people who earned less. The burden moved down. The top 0.01% pays out only 14% of its company profit.
-updated: 2026-11-09
+updated: 2026-12-13
 layout: article
 status: draft
 facts:
@@ -29,9 +29,9 @@ facts:
   - label: Cost of cutting company-owner tax rates, 2027 to 2030
     value: €575 million a year
     source: 4
-  - label: Status on 9 November 2026
-    value: Eerste Kamer has not voted; novelle of 3 November moves the start to 2029
-    source: 6
+  - label: Status on 13 December 2026
+    value: Eerste Kamer debates and votes on 14 and 15 December; the novelle moves the start to 2029
+    source: 19
 timeline:
   - year: 2000
     text: The wealth tax charges 0.7% above €200,000 for a single person and €250,000 for a couple.
@@ -60,6 +60,9 @@ timeline:
   - year: 2026
     text: On 3 November the government files a novelle that moves the start to 1 January 2029.
     source: 4
+  - year: 2026
+    text: On 12 November the Tweede Kamer passes the amending bill.
+    source: 19
 sources:
   - id: 1
     title: Hoge Raad, ruling of 24 December 2021, ECLI:NL:HR:2021:1963 (box 3, 2017 and 2018)
@@ -77,7 +80,7 @@ sources:
     title: Tweede Kamer open data, vote on the Wet werkelijk rendement box 3 (case 2025Z09723, 12 February 2026)
     url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Zaak(678d061e-e0fe-4e44-b4e8-6d23d7a54fc7)?$expand=Besluit($expand=Stemming)
   - id: 6
-    title: Eerste Kamer, Wet werkelijk rendement box 3 (36.748), bill page read on 9 November 2026
+    title: Eerste Kamer, Wet werkelijk rendement box 3 (36.748), bill page read on 13 December 2026
     url: https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box
   - id: 7
     title: Eerste Kamer, news report on the debate of 30 June 2026 (vote on the box 3 bill held back)
@@ -115,8 +118,11 @@ sources:
   - id: 18
     title: Tweede Kamer, motion Dijk, Kamerstuk 36600 nr. 17, and its vote of 19 September 2024 (document 2024D34091)
     url: https://zoek.officielebekendmakingen.nl/kst-36600-17.html
+  - id: 19
+    title: Eerste Kamer, Novelle uitbreiding vermogenswinstbelasting box 3 (37.053), bill page read on 13 December 2026
+    url: https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding
 ---
-The Netherlands taxed net wealth until the end of 2000. Then it threw that tax out and charged savers something stranger: a tax on a return they were assumed to earn, whether or not they earned it.[2][3] In December 2021 the Supreme Court ruled that this breaks the right to property when the real return is lower.[1] The system is still not fixed. As of 9 November 2026 the Tweede Kamer (the lower house) has passed a reform, the Eerste Kamer (the Senate) has not voted, and the government wants to push the start back to 2029.[5][6][4] The largest fortunes sit in companies, and box 3 does not reach them.[3][9]
+The Netherlands taxed net wealth until the end of 2000. Then it threw that tax out and charged savers something stranger: a tax on a return they were assumed to earn, whether or not they earned it.[2][3] In December 2021 the Supreme Court ruled that this breaks the right to property when the real return is lower.[1] The system is still not fixed. As of 13 December 2026 the Tweede Kamer (the lower house) has passed the reform and a second bill that pushes its start to 2029, and the Eerste Kamer (the Senate) is due to vote on both on 14 or 15 December.[5][6][19] The largest fortunes sit in companies, and box 3 does not reach them.[3][9]
 
 ## How Dutch income tax is sorted into boxes {#boxes}
 
@@ -148,13 +154,13 @@ On 24 December 2021 the Supreme Court (the Hoge Raad) ruled on a couple whose as
 
 Parliament passed a repair law for 2017 to 2022 and a bridging law after that. In June 2024 the court ruled that the bridging system still breached the same rights, and it set a rule that anyone can prove a lower real return.[3] That rule costs the state about €2.4 billion a year, and about half of the refund money goes to people earning more than twice the modal (typical) income.[3] A tax on an assumed return is wrong in both directions, and each repair is a new loophole for people with the means to claim it.
 
-## The reform and where it stands on 9 November 2026 {#reform}
+## The reform and where it stands on 13 December 2026 {#reform}
 
 The 2026 rules charge 36% on an assumed return of 1.28% on bank balances, 6.00% on investments and 2.70% on debts, with €59,357 free per person.[8] A person with €150,000 in savings and no partner pays €417.[8] A share portfolio is taxed at 6.00% times 36%, which is 2.16% of wealth a year above the allowance.
 
 The government's bill to tax the actual return, the Wet werkelijk rendement box 3, passed the Tweede Kamer on 12 February 2026 by 93 votes to 57. Left and centre parties voted for it, the PVV and most of the right against.[5][6]
 
-In the Eerste Kamer a majority agreed on 30 June 2026 to hold the vote back, on a request from Senator [Ferd Crone](/netherlands/A0162).[7] On 3 November the government filed an amending bill. It would tax gains on all financial instruments only when they are sold, start on 1 January 2029, and keep the present assumed-return system, with the right to prove a lower return, for 2028.[4]
+In the Eerste Kamer a majority agreed on 30 June 2026 to hold the vote back, on a request from Senator [Ferd Crone](/netherlands/A0162).[7] On 3 November the government filed an amending bill. It would tax gains on all financial instruments only when they are sold, start on 1 January 2029, and keep the present assumed-return system, with the right to prove a lower return, for 2028.[4] The Tweede Kamer passed it on 12 November. The Eerste Kamer takes both bills on 14 and 15 December, with the votes.[19]
 
 The government pays for it by cutting the box 2 rates company owners pay, from 24.5% to 23.5% and from 31% to 29% for 2027 to 2030. That costs €575 million a year.[4] Small savers are spared. The people who gain are those who own a company. A tax on realised gains collects nothing from a fortune that is never sold.
 

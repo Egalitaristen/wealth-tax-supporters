@@ -1,7 +1,7 @@
 ---
 title: Colombia's wealth tax raised COP 1.24 trillion in 2025, and a repeal has passed first debate
 standfirst: For 2025, Colombians filed 34,229 wealth-tax returns, and fortunes above 239,000 tax units, about COP 11.9 billion or US$3.2 million in 2025, owed 72% of the tax. On 3 and 4 December 2026 the economic committees of Congress approved on first debate a bill that repeals the tax from 2027. Both chambers still have to vote.
-updated: 2026-12-05
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 72%
@@ -165,6 +165,15 @@ sources:
   - id: 28
     title: El Espectador, live coverage of the first debate in the joint economic committees (3 and 4 December 2026)
     url: https://www.elespectador.com/economia/primer-debate-de-la-reforma-tributaria-en-vivo-asi-va-la-discusion-en-comisiones-economicas/
+  - id: 29
+    title: Gaceta del Congreso 1885 de 2026, alternative report for first debate on bill 477 (Osorio, Vargas de la Hoz, Osorio Marín)
+    url: https://apicongresovisible.uniandes.edu.co/uploads/proyecto-ley/16139/1885/26.pdf
+  - id: 30
+    title: Gaceta del Congreso 1974 de 2026, alternative report for first debate on bill 477 (Juvinao)
+    url: https://apicongresovisible.uniandes.edu.co/uploads/proyecto-ley/16139/1974/26.pdf
+  - id: 31
+    title: El Nuevo Siglo, Ley de ajuste fiscal, el laberinto de la ponencia para segundo debate (11 December 2026)
+    url: https://www.elnuevosiglo.com.co/politica/ley-de-ajuste-fiscal-el-laberinto-de-la-ponencia-para-segundo-debate
 charts:
   - id: collected
     type: bars
@@ -258,7 +267,7 @@ The new government's bill is number 477 of 2026 in the Chamber, the Ley de Resca
 
 {{chart: owed}}
 
-On 3 November the president sent a message of urgency, which sets a 30-day limit on each chamber and gives the bill priority. It does not make the bill law.[14] On 2 December the report for first debate went further and proposed repeal from 1 January 2027.[26] The joint economic committees approved the majority report on 3 December by 55 votes to 14, and in the early hours of 4 December passed its last article, which lists the wealth tax among the rules repealed.[27][28] The plenaries of the Senate and the Chamber vote next, with ordinary sessions ending on 16 December.[27] Until a law is published, the 2022 law stands.
+On 3 November the president sent a message of urgency, which sets a 30-day limit on each chamber and gives the bill priority. It does not make the bill law.[14] On 2 December the report for first debate went further and proposed repeal from 1 January 2027.[26] The joint economic committees approved the majority report on 3 December by 55 votes to 14, and in the early hours of 4 December passed its last article, which lists the wealth tax among the rules repealed.[27][28] Two minority reports argued the other way. Senator [Johana Osorio](/colombia/A0085) and Representatives [Andrea Vargas](/colombia/A0176) and [Santiago Osorio](/colombia/A0169) filed one that keeps the tax and widens it, with a line of 40,000 units.[29] Representative [Catherine Juvinao](/colombia/A0175) of Alianza Verde filed one that keeps it for 2027 to 2030 without the higher line.[30] The plenaries of the Senate and the Chamber were set to take up the bill on 14 December, with ordinary sessions ending on 16 December.[31][27] Until a law is published, the 2022 law stands.
 
 In a column in August, Ocampo asked the president not to repeal the tax, which he called the most progressive of all taxes, and said it could help pay for rebuilding after the earthquake of 10 August.[20] Senator [Kevin Gómez Paz](/colombia/A0006) says repeal gives relief to those who need it least.[19]
 

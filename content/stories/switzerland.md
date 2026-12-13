@@ -1,7 +1,7 @@
 ---
 title: Switzerland has taxed wealth every year for generations, and in 2024 it raised CHF 9.5 billion
 standfirst: All 26 cantons tax net wealth every year. The Federal Supreme Court has ruled that a bill above one year's income is no confiscation when the fortune grows unsold.
-updated: 2026-11-14
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 10.2%
@@ -84,6 +84,9 @@ timeline:
   - year: 2026
     text: On 21 September the Council of States turns down paying for the army fund with a wealth tax. The bill goes to the National Council.
     source: 11
+  - year: 2026
+    text: By 8 December both chambers agree on an army fund paid for by a temporary VAT rise.
+    source: 11
 sources:
   - id: 1
     title: Federal Tax Administration (ESTV), The distribution of taxable wealth in Switzerland in 2022 (29 October 2025)
@@ -116,7 +119,7 @@ sources:
     title: Federal Assembly, motion 23.3361 (Prezioso Batou), business record and roll call of the National Council, spring session 2024
     url: https://ws.parlament.ch/odata.svc/Business(ID=20233361,Language='DE')
   - id: 11
-    title: Federal Department of Defence (VBS), the Council of States on the armed forces fund and the VAT increase (21 September 2026)
+    title: Federal Department of Defence (VBS), the armed forces fund and the VAT increase in Parliament (page read 13 December 2026)
     url: https://www.vbs.admin.ch/de/parlament-fonds-mwst
   - id: 12
     title: Plattform J, report on the Council of States security committee's decision on financing the army fund (14 September 2026)
@@ -139,6 +142,12 @@ sources:
   - id: 18
     title: NRK, Skatteflyktningane, så mange har flytta til Sveits og dette betalte dei i formuesskatt (16 May 2026)
     url: https://www.nrk.no/norge/skatteflyktningane_-sa-mange-har-flytta-til-sveits-og-dette-betalte-dei-i-formuesskatt-1.17853968
+  - id: 19
+    title: Nau.ch / Keystone-SDA, the National Council on financing the armaments fund (1 December 2026)
+    url: https://www.nau.ch/politik/bundeshaus/nationalrat-berat-finanzierungskonzepte-fur-neuen-rustungsfonds-67209101
+  - id: 20
+    title: Grand Conseil of Vaud, initiative 26_INI_13 by Kilian Duggan, a contribution from very large fortunes (October 2026)
+    url: https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/22a8324a-4186-4262-894b-4d368222a4ac/meeting/1033714
 ---
 Income tax sees only what is paid out to you. A company that keeps its profit and grows makes its owner richer without paying them a franc, and the gain is not income until the shares are sold. Switzerland has an old answer: every canton also taxes what you own, once a year. In 2024 that wealth tax raised CHF 9,458 million for the cantons and municipalities, 10.2% of all the tax they collected.[2]
 
@@ -200,9 +209,9 @@ None of these was a vote on the yearly wealth tax that every canton already levi
 
 ## Who backs it now {#supporters}
 
-The federal proposals are young, and none is a bill. In February 2026 the Green Liberals put forward a federal wealth tax of 0.33% above CHF 5 million, which they say would raise about CHF 2.7 billion a year to pay for the 13th AHV pension and the army. National Councillor [Patrick Hässig](/switzerland/A0113) presented it.[13] [Alfred Gantner](/switzerland/A0084), co-founder of the investment firm Partners Group, said in December 2025 that a tax could start at 1% above CHF 200 million, run to 1.2% at half a billion and 1.5% at CHF 1 billion.[14] [Alliance Sud](/switzerland/A0181), the development charities' alliance, calculates that a rate of 2.7% on the richest 0.1% of taxpayers would bring in more than CHF 10 billion a year, and says a federal tax needs bank data exchanged inside Switzerland to be enforced.[15] On 23 October 2026 the economist [Gabriel Zucman](/france/A0229) said he would like a rate of 2% on Swiss fortunes, for example as a federal wealth tax.[16]
+The federal proposals are young, and none is a bill. In February 2026 the Green Liberals put forward a federal wealth tax of 0.33% above CHF 5 million, which they say would raise about CHF 2.7 billion a year to pay for the 13th AHV pension and the army. National Councillor [Patrick Hässig](/switzerland/A0113) presented it.[13] [Alfred Gantner](/switzerland/A0084), co-founder of the investment firm Partners Group, said in December 2025 that a tax could start at 1% above CHF 200 million, run to 1.2% at half a billion and 1.5% at CHF 1 billion.[14] [Alliance Sud](/switzerland/A0181), the development charities' alliance, calculates that a rate of 2.7% on the richest 0.1% of taxpayers would bring in more than CHF 10 billion a year, and says a federal tax needs bank data exchanged inside Switzerland to be enforced.[15] In Vaud, Grand Council member [Kilian Duggan](/switzerland/A0157) of the Greens filed a cantonal initiative in October 2026 for an extra wealth tax on the part of a fortune above CHF 10 million.[20] On 23 October 2026 the economist [Gabriel Zucman](/france/A0229) said he would like a rate of 2% on Swiss fortunes, for example as a federal wealth tax.[16]
 
-In the spring of 2026 a Tamedia survey found 68% in favour of a federal tax to finance the AHV and the army, and 25% against.[16] The question and the sponsors are on the [poll page](/resources/switzerland-poll-leewas-2026). On 14 September 2026 it was reported that the Council of States security committee had rejected a financing concept with a wealth tax on especially large fortunes, by 8 votes to 2 with one abstention, and on 21 September 2026 the full Council turned down paying for the army fund with a wealth tax. The bill now goes to the National Council.[12][11] You can try the Green Liberal scale in the [calculator](/calculator?w=20m&b=5000000:0.33&c=CHF).
+In the spring of 2026 a Tamedia survey found 68% in favour of a federal tax to finance the AHV and the army, and 25% against.[16] The question and the sponsors are on the [poll page](/resources/switzerland-poll-leewas-2026). On 14 September 2026 it was reported that the Council of States security committee had rejected a financing concept with a wealth tax on especially large fortunes, by 8 votes to 2 with one abstention, and on 21 September 2026 the full Council turned down paying for the army fund with a wealth tax.[12][11] By 8 December both chambers had agreed on a CHF 24 billion army fund paid for by a temporary VAT rise of 0.2 points, and still disagreed on whether the fund waits for the voters to approve that rise.[11] Voters had rejected a VAT rise for the 13th AHV pension on 29 November.[19] The Green Liberal plan would pay for both from fortunes above CHF 5 million.[13] You can try the Green Liberal scale in the [calculator](/calculator?w=20m&b=5000000:0.33&c=CHF).
 
 {{supporters}}
 

@@ -1,7 +1,7 @@
 ---
 title: Spain taxes wealth twice, and the second tax sets a floor under the first
 standfirst: In 2019 Spaniards worth over €30 million paid 0.21% of their wealth, the lowest rate above €3 million. In 2024 the wealth tax and a 2022 state floor raised €2.2 billion.
-updated: 2026-11-14
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 0.21%
@@ -62,6 +62,9 @@ timeline:
   - year: 2026
     text: Sumar files a bill for a 3% levy above €50 million on 16 September. The Cortes are dissolved on 5 October and Spain votes on 29 November.
     source: 15
+  - year: 2026
+    text: On 29 November the People's Party and Vox together win 184 of the 350 seats in the Congreso, on the provisional count.
+    source: 25
 sources:
   - id: 1
     title: Ley 19/1991, del Impuesto sobre el Patrimonio, consolidated text on the BOE (articles 2, 4, 28, 30, 31)
@@ -135,6 +138,9 @@ sources:
   - id: 24
     title: Oxfam Intermón, press release on its report Un impuesto al patrimonio para el siglo XXI (21 May 2026)
     url: https://www.oxfamintermon.org/es/nota-de-prensa/impuesto-patrimonio
+  - id: 25
+    title: LSE European Politics, What happened in Spain's 2026 general election? (1 December 2026), provisional count
+    url: https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/
 charts:
   - id: effective-rates
     type: bars
@@ -233,7 +239,7 @@ In June 2022 the Congreso refused to consider the Unidas Podemos bill for a tax 
 
 The PP's tone has moved. At an Oxfam Intermón conference in Madrid on 25 May 2026 the Finance Committee spokespeople of the PP, PSOE and Sumar were reported by elDiario.es to agree that the very largest fortunes should be taxed. [Pedro Puy](/spain/A0112) of the PP said his party would support taxing the large fortunes created by technology and giant companies, and that other mechanisms could work better than the wealth tax.[18]
 
-On 30 June 2025, at a conference in Seville, [Pedro Sánchez](/spain/A0062) asked for international taxation that guarantees fair taxation of large fortunes.[19] On 6 February 2026 Minister [Pablo Bustinduy](/spain/A0064) met the economist [Gabriel Zucman](/spain/A0084) in Paris to study a 2% annual tax on wealth above €100 million.[20] On 16 September 2026 [Sumar](/spain/A0061) filed a bill for a 3% yearly levy on net wealth above €50 million, with the money going to a child protection fund. The bill calls the levy a state payment of a non-tax kind, and it would apply with no general exemption for business assets. The Congress board admitted it on 22 September and sent it to the government. It was not debated.[15] The Cortes were dissolved on 5 October, and the bill lapsed with them. Spain votes on 29 November 2026.[16]
+On 30 June 2025, at a conference in Seville, [Pedro Sánchez](/spain/A0062) asked for international taxation that guarantees fair taxation of large fortunes.[19] On 6 February 2026 Minister [Pablo Bustinduy](/spain/A0064) met the economist [Gabriel Zucman](/spain/A0084) in Paris to study a 2% annual tax on wealth above €100 million.[20] On 16 September 2026 [Sumar](/spain/A0061) filed a bill for a 3% yearly levy on net wealth above €50 million, with the money going to a child protection fund. The bill calls the levy a state payment of a non-tax kind, and it would apply with no general exemption for business assets. The Congress board admitted it on 22 September and sent it to the government. It was not debated.[15] The Cortes were dissolved on 5 October, and the bill lapsed with them. The election held on 29 November 2026 gave the People's Party 132 seats and Vox 52 on the provisional count, 184 of 350 between them, and the next day Sánchez resigned as leader of the Socialists.[16][25] The People's Party's 2023 programme promised to abolish the solidarity tax.[17] This site argues for keeping both taxes. Together they raised €2.18 billion in 2024 from 185,031 payers.[8]
 
 ## Who supports it {#who-supports}
 

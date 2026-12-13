@@ -1,7 +1,7 @@
 ---
 title: Luxembourg freed its rich from the wealth tax and kept it for companies
 standfirst: Luxembourg stopped taxing the net wealth of individuals from 2006, in a package built to attract big fortunes. The tax on companies stayed and now raises over EUR 1 billion a year, mostly from banks and funds that never left. Households have paid nothing on their wealth since.
-updated: 2026-11-09
+updated: 2026-12-13
 layout: article
 status: draft
 facts:
@@ -103,6 +103,9 @@ sources:
   - id: 17
     title: EY Luxembourg, Luxembourg tables amendments to minimum net wealth tax regime
     url: https://www.ey.com/en_lu/insights/tax/luxembourg-tables-amendments-to-minimum-net-wealth-tax-regime
+  - id: 18
+    title: Chambre des Députés, Compte rendu of the public sitting of 13 November 2024, debate and roll call on Motion 4406
+    url: https://www.chd.lu/sites/default/files/2024-12/CRO_19_2023-2028_Internet.pdf
 ---
 Luxembourg is the country that dropped the wealth tax for people and kept it for companies. The result is a test run. In 2024 the tax on companies raised EUR 1.10 billion.[3] In 2005 the government expected to give up about EUR 22 million a year by freeing households.[1] The companies pay, the banks among them stay, and the households have paid nothing on their wealth since 2006.[2]
 
@@ -158,7 +161,7 @@ As of 9 November 2026 the last motion on a wealth tax in the Chamber's records i
 
 ## Who supports it {#who-supports}
 
-Parties in the Chamber, the employees' chamber and a former Green MEP have taken a position. [déi Lénk](/luxembourg/A0001) and [déi gréng](/luxembourg/A0002) back a wealth tax on individuals, [Sam Tanson](/luxembourg/A0004) moved the billionaire-tax motion, and the [Chamber of Employees](/luxembourg/A0006) made the case in its 2026 opinion.[9][10] The LSAP has promised only a study, so it is not counted in the register yet.
+Parties in the Chamber, the employees' chamber and a former Green MEP have taken a position. [déi Lénk](/luxembourg/A0001) and [déi gréng](/luxembourg/A0002) back a wealth tax on individuals, [Sam Tanson](/luxembourg/A0004) moved the billionaire-tax motion, and the [Chamber of Employees](/luxembourg/A0006) made the case in its 2026 opinion.[9][10] LSAP deputies voted for that motion too, and [Franz Fayot](/luxembourg/A0016) told the Chamber that his party holds a minimum tax on billionaires, global or European, to be absolutely necessary.[18]
 
 {{supporters}}
 

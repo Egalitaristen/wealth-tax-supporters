@@ -1,7 +1,7 @@
 ---
 title: Sweden scrapped its wealth tax in 2007 instead of closing its loopholes
 standfirst: Sweden gave up SEK 6.89 billion of revenue when a new government deleted the wealth tax in 2007. The fortunes the tax missed, shares in private companies, were exempt from it. The Left Party and the Greens now propose a tax without those holes, and 53% of Swedes backed a billionaire tax in a May 2026 poll.
-updated: 2026-12-05
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: SEK 6.89 bn
@@ -129,6 +129,12 @@ sources:
   - id: 19
     title: Motion 2026/27:2726 by Marcus Friberg (MP), Ett rättvist skattesystem för grön omställning och minskade klyftor
     url: https://data.riksdagen.se/dokument/HE022726.html
+  - id: 20
+    title: LO, Skatter för det 21a århundradet, LO's tax policy (May 2021)
+    url: https://www.lo.se/media/mtshuw5d/skatter_for_det_21a_arhundradet_los_skattepolicy.pdf
+  - id: 21
+    title: LO, protocol of the 30th ordinary congress 2024, part 2
+    url: https://www.lo.se/media/gj5mrkpv/kongressprotokoll2024_del2.pdf
 charts:
   - id: costings
     type: bars
@@ -211,7 +217,7 @@ The tax is back before the new Riksdag. [Nooshi Dadgostar](/sweden/A0016) and ot
 
 ## Who supports it {#who-supports}
 
-The Left Party and the Green Party sponsor the proposals. The [Left Party](/sweden/A0001) and its leader [Nooshi Dadgostar](/sweden/A0016) carry the motions. The [Green Party](/sweden/A0002) and its spokesperson [Daniel Helldén](/sweden/A0033) moved theirs in April 2026. [Oxfam Sverige](/sweden/A0003) and the think tank [Arena Idé](/sweden/A0055) argue for a tax, and the [Equality Commission](/sweden/A0144) recommended a study.[7]
+The Left Party and the Green Party sponsor the proposals. The [Left Party](/sweden/A0001) and its leader [Nooshi Dadgostar](/sweden/A0016) carry the motions. The [Green Party](/sweden/A0002) and its spokesperson [Daniel Helldén](/sweden/A0033) moved theirs in April 2026. [Oxfam Sverige](/sweden/A0003) and the think tank [Arena Idé](/sweden/A0055) argue for a tax, and the [Equality Commission](/sweden/A0144) recommended a study.[7] [LO](/sweden/A0059), the union confederation, holds wealth taxation as a long-term goal, and its 2024 congress asked for a reasonable tax on large fortunes.[20][21]
 
 In May 2026, 53% of Swedes said a billionaire tax is a good proposal, and 77% of the voters of the four opposition parties said so, in a Verian poll for Oxfam Sverige.[11] The poll has its own page: [Verian for Oxfam Sverige](/resources/sweden-poll-verian-2026).
 

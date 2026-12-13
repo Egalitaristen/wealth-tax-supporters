@@ -1,7 +1,7 @@
 ---
 title: Venezuela has charged a wealth tax since 2019, at 0.25%, a sixth of what its law allows
-standfirst: Venezuela's tax on large fortunes applies from 150 million tax units of net wealth and has stayed at 0.25% a year since the first return, while the law lets the government go to 1.5%. No revenue figure has ever been published. On 14 November 2026 the law is in force and a tax reform is promised without a text.
-updated: 2026-11-29
+standfirst: Venezuela's tax on large fortunes applies from 150 million tax units of net wealth and has stayed at 0.25% a year since the first return, while the law lets the government go to 1.5%. No revenue figure has ever been published. On 9 December 2026 the National Assembly passed a repeal in first reading. The tax is still the law.
+updated: 2026-12-13
 layout: article
 status: draft
 card_figure: 0.25%
@@ -59,6 +59,9 @@ timeline:
   - year: 2026
     text: On 8 October acting president Delcy Rodríguez announces a tax reform without a text. On 21 October she announces that the list of special taxpayers has been cut from more than 132,000 to 44,000.
     source: 9
+  - year: 2026
+    text: On 9 December the National Assembly passes in first reading an income tax reform that would repeal the tax.
+    source: 21
 sources:
   - id: 1
     title: Asamblea Nacional Constituyente, Ley Constitucional que crea el Impuesto a los Grandes Patrimonios, reprinted with the aviso oficial of 15 August 2019, Gaceta Oficial 41.696 of 16 August 2019 (copy on venamcham.org)
@@ -120,6 +123,12 @@ sources:
   - id: 20
     title: Seniat, Providencia SNAT/2023/000031, tax unit from Bs 0.40 to Bs 9, Gaceta Oficial 42.623 of 8 May 2023 (copy on traviesoevans.com)
     url: https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2023/05-mayo/2023-05-08-42623.pdf
+  - id: 21
+    title: Agencia Venezolana de Noticias, the National Assembly passes the income tax reform in first reading (9 December 2026)
+    url: https://avn.info.ve/parlamento-venezolano-aprueba-reforma-parcial-de-ley-del-islr-en-primera-discusion/
+  - id: 22
+    title: Confirmado, the National Assembly passes in first reading the reform that repeals the tax on large fortunes (10 December 2026)
+    url: https://confirmado.com.ve/asamblea-nacional-aprueba-en-primera-discusion-reforma-de-la-ley-del-islr-que-deroga-el-impuesto-a-los-grandes-patrimonios-y-abre-debate-sobre-la-carga-fiscal/
 charts:
   - id: units
     type: bars
@@ -150,7 +159,7 @@ A person who owns US$40 million in Venezuela and has been classed as a special t
 
 The reason to tax these owners is the same everywhere. A fortune that grows is never counted as income, and its owner can borrow against it and spend without selling, so a wage earner is taxed more heavily than the holder of a fortune; the [pillar page](/arguments/why-tax-wealth#unrealised) follows that chain step by step. Andrés Eloy Méndez, who chaired the economy commission of the Constituent Assembly that made the law, put the idea in one line in 2019: whoever has the most pays the most, and whoever has the least pays nothing.[2] He also said the money should let Venezuela cut regressive taxes such as the 16% value added tax.[2]
 
-The tax has two weak points: its rate sits at the floor, and the authority publishes no revenue. Both can be fixed without a new law, because the Executive sets the rate and the Seniat sets the forms. As of 14 November 2026 a tax reform has been promised for this year, with no text and no mention of this tax.[16]
+The tax has two weak points: its rate sits at the floor, and the authority publishes no revenue. Both can be fixed without a new law, because the Executive sets the rate and the Seniat sets the forms. The government announced a tax reform in October without a text.[16] On 9 December 2026 the National Assembly passed in first reading a reform of the income tax law that would repeal the wealth tax.[21][22] The bill still needs a second reading, so the tax is the law today.[21] This site argues for keeping it.
 
 {{chart: rate}}
 
@@ -188,6 +197,12 @@ The tax follows the Seniat's list of special taxpayers. On 21 October 2026 actin
 
 Only a name on the list can owe the tax.[4] A shorter list aimed at the largest firms and fortunes fits a high threshold. It also means the list is now the tool: every large owner who belongs on it must be on it. The announcement did not mention the wealth tax.[9]
 
+## The repeal bill of December 2026 {#repeal-bill}
+
+The reform of the income tax law that the National Assembly passed in first reading on 9 December would repeal the tax on large fortunes.[21] In its place owners would file a yearly declaration of their wealth with nothing to pay.[22] The bill goes to the economy committee for a report before the second reading, and to public consultation.[21][22]
+
+A declaration with nothing to pay tells the state what the largest owners hold and then asks them for none of it. The law already allows 1.5%, six times the rate charged.[1] Méndez promised in 2019 that whoever has the most would pay the most.[2] The Assembly can act on that at the second reading by keeping the tax and raising the rate.
+
 ## Who backs it {#who-supports}
 
 The tax was made by the movement in power. Besides [Méndez](/venezuela/A0002), the register lists [Orlando Camacho](/venezuela/A0008), the constituent who presented the law and said large fortunes exist in Venezuela and should contribute to the nation.[3] The first and second vice-presidents of the Assembly, [Tania Díaz](/venezuela/A0005) and [Gladys Requena](/venezuela/A0013), and its president, [Diosdado Cabello](/venezuela/A0006), signed the law of 2 July 2019.[18] [Maduro](/venezuela/A0011) announced it in 2017.[11]
@@ -210,7 +225,7 @@ Acceso a la Justicia argued in July 2019 that because the Seniat names the speci
 
 ### "It came from the wrong assembly" {#assembly}
 
-Critics note that the Constituent Assembly, not the National Assembly, passed the law.[8] A vote in the National Assembly settles that: the tax is judged by its threshold, its rate and its exemptions, which here are a line in the millions of dollars, a 0.25% rate and a protected home.[1][7][19]
+Critics note that the Constituent Assembly, not the National Assembly, passed the law.[8] The National Assembly now has the tax before it and can settle that by keeping it. The tax is judged by its threshold, its rate and its exemptions, which here are a line in the millions of dollars, a 0.25% rate and a protected home.[1][7][19]
 
 ### "It will scare off investment" {#investment}
 

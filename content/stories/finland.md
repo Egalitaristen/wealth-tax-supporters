@@ -1,7 +1,7 @@
 ---
 title: Finland dropped its wealth tax in 2005 because the rich had found the holes
 standfirst: Finland taxed net wealth for decades and collected it for the last time for 2005. The reason given was a base full of holes, and the answer was to delete the tax. The Left Alliance, the Greens and the big unions now want it back, built without the holes.
-updated: 2026-11-09
+updated: 2026-12-13
 layout: article
 status: draft
 facts:
@@ -42,6 +42,9 @@ timeline:
   - year: 2022
     text: Left Alliance MPs move to prepare a millionaire tax.
     source: 6
+  - year: 2026
+    text: The Left Alliance puts a wealth tax in its package of tax measures and publishes a poll with 70% for bringing it back to fund social and health services.
+    source: 10
 sources:
   - id: 1
     title: Government proposal HE 144/2005 vp, repeal of the Wealth Tax Act and the valuation law (Parliament of Finland)
@@ -67,6 +70,12 @@ sources:
   - id: 8
     title: Finnish Tax Administration, dividends from a listed company
     url: https://www.vero.fi/en/individuals/property/investments/dividends/dividends-from-a-listed-company/
+  - id: 9
+    title: Helsinki Times, Left Alliance proposes a EUR 9 billion tax package (26 August 2026)
+    url: https://www.helsinkitimes.com/finland/finland-news/politics/29197-left-alliance-proposes-9-billion-tax-package-as-parties-split-on-cuts.html
+  - id: 10
+    title: Vasemmistoliitto, release on its Verian poll on a millionaire tax (8 December 2026)
+    url: https://vasemmisto.fi/artikkelit/suomalaiset-kannattavat-laajasti-miljonaariveroa-sote-palvelujen-rahoittamiseksi/
 ---
 Finland did not drop its wealth tax because it failed. The government that deleted it wrote down why: the base had holes, and rich owners planned around them.[1][2] A tax that is easy to dodge needs closing, not burying. In 2003 just under 40,000 people paid it, and half of the money came from only 2,700 of them.[1] In 2005 Finland buried it, and the richest tenth now owns more than half of the country's net wealth.[7]
 
@@ -115,6 +124,8 @@ The [Left Alliance](/finland/A0055) leads. The [Green League](/finland/A0064) ad
 ## Where parliament stands {#today}
 
 As of 9 November 2026 no bill, motion or budget motion filed in Parliament in 2026 proposes a wealth tax. The most recent is the 2022 motion.[6] The case is open for a new filing.
+
+The Left Alliance is carrying it toward the 2027 election. Its package of tax measures in August 2026 includes a wealth tax on large fortunes.[9] The party's model taxes net wealth above EUR 1 million, leaves out the home you live in, and would raise about EUR 800 million a year according to the Parliament's information service. In a Verian poll of 1,276 people that the party commissioned, published on 8 December 2026, 70% said the millionaire tax should definitely or probably come back to secure funding for social and health services.[10]
 
 ## What a Finnish wealth tax would look like {#design}
 
