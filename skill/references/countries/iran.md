@@ -20,6 +20,8 @@ Domestic `.ir` government domains (including the Majlis Research Center `rc.majl
 - *Quarterly Journal of Applied Economics Studies, Iran* (`aes.basu.ac.ir`) — Bu-Ali Sina University, open academic publication of empirical tax studies.
 - *Fararu* (`fararu.com`) & *Tejarat News* (`tejaratnews.com`) — Open economic commentary and analysis.
 
+Seats tab: not built (issue #606). On 2026-12-13 `parliran.ir` did not load, `majlis.ir` served an expired certificate (not overridden), and `icana.ir` answered but its front page showed no member list by faction.
+
 ## Wealth tax debate context
 
 1. **Direct Taxes Reform (2012–2013):** The Majlis Economic Commission under Arsalan Fathi-Pour drafted an aggregate net wealth tax on movable and immovable assets exceeding 2 billion tomans at a rate of 0.2%, zero-rated for productive enterprise.
