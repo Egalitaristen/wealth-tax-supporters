@@ -1,73 +1,82 @@
 # Argentina: where the official record is and how to read it
 
-Written on 12 November 2026 (records-guide pass for Argentina). Every route below was tested that day from a Windows machine in Europe with `curl`, `urllib`, `pdftotext`, the Claude in Chrome extension and the app's cloud-side fetcher. Nothing here is a source for a claim in the register; the register's own sources are. Country notes (seats, maps) are in `references/countries/ar.md`.
+Written on 12 November 2026 and rewritten on 14 December 2026, when the Chamber of Deputies' site could be read for the first time. Routes were tested from a Windows machine in Europe. Nothing here is a source for a claim in the register; the register's own sources are. Country notes (seats, maps) are in `references/countries/ar.md`.
 
-**What counts.** An annual or one-off tax on the stock of wealth: Ley 27.605 (Aporte Solidario y Extraordinario, 2020), Bienes Personales (Ley 23.966, Título VI), the IMAP bill (2026), Pablo Carro's ten-year contribution (2022, lead D0001). Income, property or windfall taxes do not count.
+**What counts.** An annual or one-off tax on the stock of wealth: Ley 27.605 (Aporte Solidario y Extraordinario, 2020), Bienes Personales (Ley 23.966, Título VI), the IMAP bill (2026), and earlier or later bills for a tax on large fortunes. Income, property or windfall taxes do not count.
 
 ## 0. The short version
 
-- **The Cámara de Diputados cannot be reached from this machine by any route.** `www.hcdn.gob.ar`, `www.diputados.gob.ar`, `www4.hcdn.gob.ar`, `www3.hcdn.gob.ar`, `rest.hcdn.gob.ar`, `datos.hcdn.gob.ar`, `votaciones.hcdn.gob.ar` and `www.congreso.gob.ar` all resolve in DNS (to 45.230.20.15 / 2801:15:b000:2:45:230:20:15) and then time out at the TCP connection: curl `000` after 15 s, IPv4 and IPv6 alike. The same sites did not load in Chrome (the tab stayed on the browser's own page) and failed in the cloud-side fetcher (`ECONNRESET`). That looks like a network-level block of non-Argentine addresses, not a user-agent or JavaScript wall, so `fetch_page.py` (a headless Chromium on the same network) is expected to fail the same way; it was not run (`trafilatura` is not installed here and nothing suggests it would help). Do not try proxies or "reader" services to get round it (a third-party proxy probe was refused by the session's safety layer and was not run).
-- **What works instead:** (a) the Internet Archive for the Chamber's old documents (section 1); (b) the Senate's own site, which carries the Chamber's file number, authors and committee path for every bill that reached the Senate (section 1); (c) Infoleg and AFIP's legal library for laws; (d) news sites for leads only.
-- **What does not work:** anything from August 2026 onwards on the Chamber's new `rest.hcdn.gob.ar` site (the IMAP bill). The Internet Archive has no copy. This needs a browser on an Argentine address (a person with a connection in Argentina, or a VPN the maintainer controls), or a later archive snapshot. Until then the IMAP page stays at what the register's one verified quote supports.
+- **The Chamber's site opens in an ordinary browser (Claude in Chrome) but not to scripts.** On 14 December 2026 `curl` got 403 from `www.hcdn.gob.ar`, `rest.hcdn.gob.ar`, `datos.hcdn.gob.ar` and `votaciones.hcdn.gob.ar` (a Cloudflare block page, or "Acceso no disponible desde tu ubicación"). The same day `www.hcdn.gob.ar` loaded normally in Chrome, with no challenge. On 12 November nothing on those hosts loaded at all. Do not try to get round a block: if Chrome shows one, stop.
+- **The Chamber's bill search is complete and fast** (section 1). It lists bills since December 1983 with their signers, blocs, committees, movements and, for some, the text.
+- **The Chamber's documents are served through `www.hcdn.gob.ar/_ext/<host>/<path>`** (bill PDFs, committee reports, most session transcripts). `www3` and `www4` themselves did not load.
+- **The Senate's site works with `curl`** and has the Senate's committee reports, transcripts and roll calls (sections 1 and 2).
+- **Not read:** the speeches of the Chamber's 17 November 2020 debate. That transcript is listed but answered 404.
 
 ## 1. Bills, motions and proposals
 
-| Source | Address | What it holds | Result on 12 Nov 2026 |
-|---|---|---|---|
-| Chamber bill pages | `https://www.hcdn.gob.ar/proyectos/proyecto.html?exp=4534-D-2020` (also `/diputados/<user>/proyecto.html?exp=`) | status, signers, committee giro | **Blocked** (timeout). Earlier runs read copies from `web.archive.org` (evidence rows cite `web.archive.org/web/20251101200722/...`). |
-| Chamber Trámite Parlamentario PDFs | `https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2020/PDF2020/TP2020/4534-D-2020.pdf` (pattern `Periodo{Y}/PDF{Y}/TP{Y}/{NNNN}-{D\|PE\|S}-{Y}.pdf`) | the bill text with fundamentos and the full list of co-signers (`Firma ... Cofirmantes: ...`) | **Blocked directly. Readable through Wayback for many bills**: `https://archive.org/wayback/available?url=<url without scheme>` gives the snapshot timestamp; then `curl -L "http://web.archive.org/web/<timestamp>id_/https://<url>" -o x.pdf` and `pdftotext -layout x.pdf` (text PDFs, Latin-1 accents, no OCR needed). Hit: 4534-D-2020 (snapshot 2025-11-03), 4174-D-2025, 3961-D-2022. Miss: 0747-D-2022 (Carro, 2022). A miss is common; the API answers `{}` and no snapshot exists. |
-| Chamber new site | `https://rest.hcdn.gob.ar/web/tramites-parlamentarios/render/adjunto/<id>.pdf`, `/web/proyectos/<n>/adjuntos/<n>` | 2026 documents including the IMAP bill | **Blocked and not archived.** The search engine indexes some of these PDFs (a query for "Impuesto Mínimo a los Altos Patrimonios" returns `.../render/adjunto/6a7cbdaf6c590.pdf`), but opening one fails. A search snippet is not a document read; nothing from it was used. |
-| Chamber deputy pages | `https://www.hcdn.gob.ar/diputados/epaulon/listado-proyectos.html` | a deputy's list of bills | Blocked; Wayback has a snapshot from 8 May 2026, which predates the IMAP (August 2026), so it cannot list it. |
-| Chamber open data | `https://datos.hcdn.gob.ar` | CSV/API of bills, votes | **Blocked.** Not archived in a useful form. |
-| Senate bill search | `https://www.senado.gob.ar/parlamentario/parlamentaria/` | every Senate-origin bill since 1983 and every Chamber bill that reached the Senate | **Works with `curl`** (not with Python `urllib`, which the site answers with a CAPTCHA page; do not try to get past it). See "Senate search recipe" below. |
-| Senate bill record | `https://www.senado.gob.ar/parlamentario/comisiones/verExp/49.20/CD/PL` | file number in the Chamber (`Exp. HCD: 4534-D-2020`), authors (`HELLER; KIRCHNER Y OTROS`), orden del día, committee giro, dates of sanction, law number, decree, Boletín Oficial number | **Works.** |
-| Infoleg | `https://www.infoleg.gob.ar` (`servicios.infoleg.gob.ar` answers 302) | law texts | Reachable; not used in depth. |
-| AFIP legal library | `https://biblioteca.afip.gob.ar/dcp/TOR_C_023966_1997_03_26` | text of Ley 23.966 | Reachable (used for the register's Bienes Personales entry). |
-| Boletín Oficial | `https://www.boletinoficial.gob.ar` | laws and decrees as published | **Blocked** (timeout). |
-| `argentina.gob.ar/normativa` | | laws | Reachable (HTTP 200). |
+**Chamber bill search.** Page: `https://www.hcdn.gob.ar/proyectos/buscador/?q=<words>`. One bill: `.../buscador/?proyecto=pap-<n>`. The page calls a public JSON interface, which can be read from the open page:
 
-**Senate search recipe (curl only).** The search form is a Symfony form with a CSRF token. Two calls with a cookie jar:
+- `/proyectos/buscador/api/v1/proyectos?pagina=1&q=<words>` returns `items`, `total` and `por_pagina` (20). Each item has `clave` (`pap-<n>`), `expediente`, `titulo`, `sumario`, `autor`, `autor_bloque`, `cantidad_firmantes`, `estado`, `fecha_presentacion`.
+- `/proyectos/buscador/api/v1/proyectos/<clave>` adds `firmantes` (name, bloc, district), `dictamenes` (committee report numbers), `movimientos`, `giros` and `texto_pdf`.
 
-1. `curl -s -c cj.txt -b cj.txt -A 'Mozilla/5.0' https://www.senado.gob.ar/parlamentario/parlamentaria/ -o s0.html`, take the value of `busqueda_proyectos[_token]` from `s0.html`.
-2. `curl -s -c cj.txt -b cj.txt -A 'Mozilla/5.0' https://www.senado.gob.ar/parlamentario/parlamentaria/avanzada --data-urlencode "busqueda_proyectos[palabra]=<term>" --data-urlencode "busqueda_proyectos[_token]=<token>" -d "busqueda_proyectos[opcion]=Y" -d "busqueda_proyectos[expedienteTipo]=PL" -d "busqueda_proyectos[autor]=" -d "busqueda_proyectos[comision]=" -d "busqueda_proyectos[tipoDocumento]=" -d "busqueda_proyectos[expedienteLugar]=" -d "busqueda_proyectos[expedienteNumeroPos]="`
+A run of 16 terms returned 837 bills; filter on the title for `FORTUNA|PATRIMONIO|RIQUEZA|APORTE (SOLIDARIO|EXTRAORDINARIO)` and on the period (128 starts in 2010).
 
-Results are table rows `<a href="/parlamentario/comisiones/verExp/<n>.<yy>/<origin>/<type>">` with number, type, origin (`S` Senate, `CD` Chamber) and the **extract** (the one-line summary in capitals). The search looks only at the extract (and, for some types, the original text), is an exact word match with no stemming, shows 10 rows per page with a total count (`Cantidad total de registros`), and I found no page parameter: narrow the term instead. Expediente types: `PL` bill, `PC` communication, `PD` declaration, `PR` resolution, `CV` miscellaneous communications, `OV`/`OVD` official papers.
+**Bill texts.**
 
-**Search terms** (Spanish). `grandes fortunas`, `fortuna`, `riqueza`, `patrimonio`, `patrimonio neto`, `altos patrimonios`, `impuesto a la riqueza`, `aporte solidario`, `aporte extraordinario`, `bienes personales`, `impuesto al patrimonio`, `superricos`, `millonarios`, `Zucman`. Warnings: `patrimonio` finds mostly cultural heritage bills; `riqueza` finds the forestry law (20.531); `aporte solidario` finds union contributions.
+| Case | Address |
+|---|---|
+| `texto_pdf` is set | `/_ext/rest.hcdn.gob.ar/web/tramites-parlamentarios/render/adjunto/<texto_pdf>` |
+| `texto_pdf` is empty | Open the Trámite Parlamentario issue named in the record: `/secparl/dsecretaria/s_t_parlamentario/tp-periodo-<period>-numero-<nnn>.html` (the yearly index is `tramites-parlamentarios-anio-<year>.html`). Each bill there links to its PDF on `rest.hcdn.gob.ar`; read the same path under `/_ext/rest.hcdn.gob.ar/` |
 
-**Sponsors.** The signed list is printed at the end of the bill's Trámite Parlamentario PDF (`Firma <author>`, `Cofirmantes: ...`), not on the Senate record, which gives the first author and "Y OTROS". Names are printed without the deputy's bloc.
+The signed list is at the end of the PDF. It can be shorter than the record's `firmantes` (0747-D-2022 prints three names, the record has four).
 
-**Government proposals.** Not searched. The Executive's budget messages and AFIP statistics were not read.
+**Senate.** `https://www.senado.gob.ar/parlamentario/parlamentaria/` holds every Senate-origin bill since 1983 and every Chamber bill that reached the Senate; one record: `.../comisiones/verExp/49.20/CD/PL`. Use `curl`: Python `urllib` is served a CAPTCHA, which is never to be solved or evaded. The search form is a Symfony form with a CSRF token:
+
+1. `curl -s -c cj.txt -b cj.txt -A 'Mozilla/5.0' https://www.senado.gob.ar/parlamentario/parlamentaria/ -o s0.html`, take `busqueda_proyectos[_token]` from it.
+2. POST to `.../parlamentaria/avanzada` with that token, `busqueda_proyectos[palabra]=<term>`, `[opcion]=Y`, `[expedienteTipo]=PL` and the other fields empty. It matches whole words in the bill's one-line extract and shows ten rows.
+
+**Search terms** (Spanish): `grandes fortunas`, `fortunas`, `grandes patrimonios`, `altos patrimonios`, `impuesto a la riqueza`, `aporte solidario`, `aporte extraordinario`, `bienes personales`, `patrimonio neto`, `millonarios`, `superricos`, `Zucman`. `patrimonio` mostly finds heritage bills; `aporte solidario` finds union dues.
+
+**Laws.** `infoleg.gob.ar` and AFIP's library `biblioteca.afip.gob.ar/dcp/TOR_C_023966_1997_03_26`. The Boletín Oficial's front page loaded with `curl` on 14 December.
 
 ## 2. Debates and votes
 
-Not read in this pass. Where they are: Chamber transcripts (`Versiones taquigráficas`) and roll calls (`votaciones.hcdn.gob.ar`) are on blocked hosts; the Senate's are at `senado.gob.ar/parlamentario/sesiones/` and `/votaciones/` (reachable with curl, not opened). For Ley 27.605 the Chamber vote was on 17 November 2020 and the Senate's on 4 December 2020 (Senate record, section 1); the register's 179 supporters of that bill come from earlier roll-call harvests.
+| Record | Where | Notes |
+|---|---|---|
+| Chamber committee report (Orden del Día) | `/_ext/www3.hcdn.gob.ar/dependencias/dcomisiones/periodo-138/138-123.pdf` | Majority signers are named formal supporters; record them |
+| Chamber session transcripts (Diario de Sesiones) | `/secparl/dtaqui/diario-de-sesiones.html`, then `/_ext/www3.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-138/diario_<yyyymmddNN>.pdf` | Works for some sittings (30 November and 9 December 2020); 404 for 17 November 2020 |
+| Chamber roll calls | `votaciones.hcdn.gob.ar`; also printed in the transcript | The host refused scripts; not tried in Chrome. The register's Chamber votes were read from the transcript on 2 November 2026 |
+| Senate committee report | `senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2020/622`, which links `.../parlamentaria/33699/downloadOrdenDia` | PDF, `curl` |
+| Senate transcripts | `senado.gob.ar/parlamentario/sesiones/busquedaTac` lists every sitting; `.../sesiones/04-12-2020/26/downloadTac` | PDF, `curl`; inserted written speeches are at the end |
+| Senate roll calls | `senado.gob.ar/votaciones/detalleActa/1257` | HTML, `curl` |
+
+A speaker is introduced by "Tiene la palabra", and each turn starts `Sr. <name>.-` or `Sra. <name>.-`.
 
 ## 3. Members, parties, seats
 
-`python skill/scripts/seats.py data/argentina` reads `diputados.gob.ar/diputados/` and `senado.gob.ar/senadores/listados/listaSenadoRes` (see `countries/ar.md`). The first host is the blocked one: the seat run needs the Senate list only on this machine, and the Chamber list from an Argentine address or an archived copy.
+`python skill/scripts/seats.py data/argentina` reads `diputados.gob.ar/diputados/` and `senado.gob.ar/senadores/listados/listaSenadoRes` (see `countries/ar.md`). `www.hcdn.gob.ar/diputados/` has the Chamber list in a browser. It prints birth dates; do not record them.
 
 ## 4. Other official records
 
-AFIP (Bienes Personales and Aporte Solidario statistics) and the Ministerio de Economía: not read. Court challenges to Ley 27.605 (Corte Suprema, December 2021): not read.
+AFIP/ARCA (Bienes Personales and Aporte Solidario statistics), the Ministerio de Economía and the court cases on Ley 27.605: not read.
 
 ## 5. Access notes
 
-- Test order on a new machine: (1) `curl -m 15 -I https://www.hcdn.gob.ar`; if it times out, go straight to Wayback and the Senate; do not spend more time on the Chamber's hosts. (2) Wayback availability call for the exact PDF URL. (3) Senate search for the bill's extract. (4) News for leads.
-- Python `urllib` is served a CAPTCHA by senado.gob.ar; `curl` is not. A CAPTCHA is never to be solved or evaded: if one appears, stop and use another route.
-- The cloud-side `WebFetch` tool and Chrome were no better than curl for the Chamber (`ECONNRESET`; error page).
-- Secondary sources (flag as secondary, use for leads, never for register quotes): iprofesional.com, cronista.com, ambito.com, economis.com.ar, parlamentario.com and chequeado.com are reachable; they carry no expediente numbers for the 2022 Carro bill.
-- Language: Spanish. PDFs are text.
+- Test order: (1) Senate with `curl`; (2) Chamber in Chrome; (3) if Chrome is blocked or times out, record the gap. The Internet Archive is for pages that are truly gone, not for pages that refuse us.
+- Reading a PDF without saving it: for the Senate, `curl` into `pypdf` in memory (the installed `pdftotext` does not read from a pipe); for the Chamber, `fetch` the `_ext` address inside the open page and unpack the text there with `DecompressionStream`.
+- `WebFetch` was no better than `curl` for the Chamber in November.
+- Secondary sources (leads only): iprofesional.com, cronista.com, ambito.com, economis.com.ar, parlamentario.com, chequeado.com.
 
 ## 6. Coverage log
 
-| Date | Run | Documents read (title, number, date) | Result | Not read / open |
+| Date | Run | Documents read | Result | Not read / open |
 |---|---|---|---|---|
-| 2026-11-12 | records-ar | Senate record of 49/20 CD (Aporte Solidario, Exp. HCD 4534-D-2020); Chamber text of 4534-D-2020 via Wayback snapshot 2025-11-03 (all articles, fundamentos and signer list); Senate bill search, 20 terms, type `PL` (and the one `OV/CV` hit set for `fortunas`) | The Senate holds only one wealth-tax bill: the Chamber's 49/20 CD (Ley 27.605). The 2020 Senate `OV/CV` papers (312/20, 76/20) are municipal councils' letters on it. No Senate-origin wealth-tax bill found by extract search (for terms with more than 10 hits, `bienes personales` 80, `patrimonio` 226, `capital` 744, `emergencia` 919, `gravamen` 93, `extraordinario` 54, `solidario` 59, only the first ten rows were read, so this is not proof of absence). Wealth tax in the Chamber: 4534-D-2020 confirmed; signers: Heller (author) and 14 cosigners | The IMAP bill (August 2026) and every other Chamber bill: Chamber hosts unreachable. 0747-D-2022 (Carro) not archived. Senate transcripts and votes. Boletín Oficial text. Chamber bills from 2010 to 2019 (no way to list them) |
+| 2026-11-12 | R017 | Senate record of 49/20 CD; text of 4534-D-2020 (Internet Archive copy); Senate bill search | Senate holds one wealth-tax bill | All Chamber records |
+| 2026-12-14 | R023 | In full: 3963-D-2026 (IMAP), 0747-D-2022, 5967-D-2017, 0542-D-2019, Chamber O.D. 123, Senate O.D. 622, the supporters' speeches and inserted speeches of 4 December 2020. In part: 1338-D-2020 (articles), 1491-D-2017 (tax articles). Searched: Chamber bill search, 16 terms | 56 evidence rows, 4 new people | Chamber speeches of 17 November 2020; most opposition speeches in the Senate; Frente de Izquierda emergency bills that name a tax on fortunes as funding; 0738-S-2020's text; bills that only raise Bienes Personales (the search matches titles and summaries, so they were not all identified); bills before 2010 |
 
 ## 7. Known gaps and next steps
 
-1. **IMAP bill:** open `https://rest.hcdn.gob.ar/web/proyectos/293708/adjuntos/107190` and the Chamber's bill page from an Argentine address (or via someone there), read the expediente number, signers, giro and the articles, then rebuild the page. Until then the IMAP page says what the one register quote supports.
-2. **Chamber search for 2010-2026:** the Chamber's search (`hcdn.gob.ar/proyectos/`) and open data (`datos.hcdn.gob.ar`) are the only complete index; from here nothing replaces them. Candidate bills from the register's leads: Pablo Carro's 2022 "Aporte Solidario Temporario" (lead D0001; the search engine indexes expediente 0747-D-2022 but the PDF could not be opened).
-3. Chamber and Senate floor transcripts and roll calls for Ley 27.605 (Senate side reachable).
-4. Retry Wayback for 0747-D-2022 and for 2026 documents in a few weeks (the Archive may add them).
+1. **Chamber debate of 17 November 2020:** try the transcript again; record the speeches and inserted speeches of supporters.
+2. **Left bills:** read the texts of 6790-D-2024, 7091-D-2025, 6589-D-2025 and 0997-D-2025 and add signers where the bill itself creates a tax on large fortunes.
+3. **Bienes Personales:** go through the bills that change Ley 23.966 and record those that raise rates or widen the tax (`defend_existing`).
+4. **Resources page:** 1338-D-2020, 1491-D-2017 and 0747-D-2022 have no entry. Check first whether they have lapsed (the Chamber record still says `en trámite`).
