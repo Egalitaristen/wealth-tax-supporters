@@ -1,7 +1,7 @@
 ---
 title: Pakistan taxed wealth for 40 years, then a general scrapped it and a one-year levy fell
 standfirst: The Wealth Tax Act of 1963 was repealed in 2003, a 0.5% levy on declared assets lasted one budget in 2013, and today farmers pay almost no tax while salaried workers carry the load. Parties, economists and campaigners now ask for 1% above Rs 100 million.
-updated: 2026-11-11
+updated: 2026-12-14
 layout: article
 status: draft
 facts:
@@ -37,8 +37,8 @@ timeline:
     text: Finance Minister Ishaq Dar announces that the wealth tax "has been revived" with the Income Support Levy.
     source: 2
   - year: 2014
-    text: The Finance Act 2014 repeals the levy.
-    source: 3
+    text: The Finance Act 2014 repeals the levy. The government says it was considered harsh and seen as double taxation.
+    source: 15
   - year: 2018
     text: Incoming Finance Minister Asad Umar says a wealth tax will offset tax cuts.
     source: 8
@@ -97,6 +97,12 @@ sources:
   - id: 14
     title: ICTD Policy Brief 17, Public Support for Wealth and Progressive Taxes in Pakistan (June 2025)
     url: https://ictd.ac/publication/public-support-for-wealth-and-progressive-taxes-in-pakistan/
+  - id: 15
+    title: Budget Speech 2014-15, Finance Minister Ishaq Dar, 3 June 2014 (copy marked Draft-I)
+    url: https://www.prgmea.org/documents/7.pdf
+  - id: 16
+    title: Ikramul Haq, A tax for the poor that rich never paid, Huzaima & Ikram
+    url: https://huzaimaikram.com/a-tax-for-the-poor-that-rich-never-paid-2/
 ---
 Pakistan already knows how to tax wealth. It did so for 40 years, until a military ruler scrapped the tax in 2003.[1] A civilian government brought a levy back in 2013 and dropped it the next year.[2][3] Today salaried workers pay in income tax many times what farmers do, and parties across the spectrum ask for a revival.[4][6][7] All sums below are in Pakistani rupees (Rs).
 
@@ -118,7 +124,9 @@ The essay's author, a tax bar official in Larkana, argued that the repeal was ma
 
 Finance Minister Ishaq Dar announced the new budget on 13 June 2013. Dawn's report said: "Wealth tax has been revived."[2] The law was the Income Support Levy Act 2013, passed through the Finance Act. It charged 0.5% a year on net movable assets above Rs 1 million, and the proceeds went to an income support fund for distressed households.[3] The Finance Act 2014 repealed it.[3]
 
-The Sindh High Court looked at the levy in July 2020, in a case with over 500 petitions, and found a flaw that explains why it was easy to drop. The levy fell only on existing taxpayers who file wealth statements with their income tax returns. People with more movable wealth who did not file were left out. The court held that this was discriminatory.[3] Filers paid and hidden fortunes did not. Taxing only declared assets, and only movable ones, with a threshold of Rs 1 million, made a tax that caught the people already in the net and spared the people the tax was for. We found no published figure for its yield.
+The government gave its reason in the budget speech of 3 June 2014: the public had not accepted the levy, which was considered harsh and seen as double taxation.[15] The charge was 0.5% a year, Rs 5,000 on each Rs 1 million above the line, and it fell on what a person still held, not on the year's earnings.[3] Dar had told parliament in 2013 that he would be among the first to pay, an extra Rs 2.5 million by his own estimate.[16] Tax lawyer [Ikramul Haq](/pakistan/A0011) then went through the tax authority's directory of what lawmakers paid for 2013 and found hardly 10 payers of the levy among 1,172 senators and national and provincial assembly members.[16]
+
+The Sindh High Court looked at the levy in July 2020, in a case with over 500 petitions, and found a flaw in its design. The levy fell only on existing taxpayers who file wealth statements with their income tax returns. People with more movable wealth who did not file were left out. The court held that this was discriminatory.[3] Filers paid and hidden fortunes did not. Taxing only declared assets, and only movable ones, with a threshold of Rs 1 million, made a tax that caught the people already in the net and spared the people the tax was for. We found no published figure for its yield.
 
 ## What the repeals cost {#cost}
 
@@ -144,7 +152,7 @@ A survey of 7,500 adults in 2024 found that over 40% back a new general wealth t
 
 ### Valuation
 
-Critics say wealth cannot be valued. The 2013 levy avoided the problem by counting only declared movable assets, and failed for a different reason: it left out everyone who did not file.[3] Land has registry records, listed shares have market prices, and the Jamaat-e-Islami design starts from documented assets.[4] That paper itself warns that valuation disputes and litigation can slow the first year's collection. The answer is a wide base and a threshold high enough that only large holdings are valued: Rs 100 million is a hundred times the old Rs 1 million line.[3][4]
+Critics say wealth cannot be valued. The 2013 levy avoided the problem by counting only declared movable assets, and had a different gap: it left out everyone who did not file.[3] Land has registry records, listed shares have market prices, and the Jamaat-e-Islami design starts from documented assets.[4] That paper itself warns that valuation disputes and litigation can slow the first year's collection. The answer is a wide base and a threshold high enough that only large holdings are valued: Rs 100 million is a hundred times the old Rs 1 million line.[3][4]
 
 ### Flight
 

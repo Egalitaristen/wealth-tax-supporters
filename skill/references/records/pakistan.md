@@ -56,7 +56,8 @@ Seed pass record notes (R001, November 2026).
 | Date | Run | Documents read (title, number, date) | Result (rows added, votes found) | Not read / open |
 |---|---|---|---|---|
 | 2026-11-10 | R001 | Income Support Levy Act, 2013 (Act No. XXII of 2013), 2013-06-30 | Enacted 0.5% wealth levy on net movable assets over Rs 1 million; repealed 2014 | Plenary Hansard debate for Finance Act 2013 |
-| 2026-11-10 | R001 | Public Support for Wealth and Progressive Taxes in Pakistan (ICTD Policy Brief 17), 2025-06-01 | Survey of 7,500 Pakistani adults finding 42% support for general wealth tax | Full technical econometric working paper |
+| 2026-11-10 | R001 | Public Support for Wealth and Progressive Taxes in Pakistan (ICTD Policy Brief 17), 2025-06-01 | Survey of 7,500 Pakistani adults; over 40% support a new general wealth tax (figure from the authors' article) | The brief's PDF (IDS repository: bot check) |
+| 2026-12-14 | R005 | Budget Speech 2014-15, 3 June 2014 (PRGMEA copy, marked Draft-I); ICTD page and authors' article; Ikramul Haq on the levy | Government's stated reason for the repeal found; no source gives the old "over 70%" figure | finance.gov.pk (403), na.gov.pk (no answer), June 2014 Assembly debates |
 
 ## 7. Known gaps and next steps
 
