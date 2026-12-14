@@ -56,6 +56,7 @@ No House bill from the 8th to 17th Congresses and no 19th Congress bill matched.
 |---|---|---|---|---|
 | 2026-11-12 | R009 | HB 4304, 8123, 8860, 9274 (20th) and HB 10253 (18th), filed texts, full text; House history pages of the same five; House members list | Five bills identified; referral and status found; 25 HB 4304 co-authors printed on the history page | Resource pages for HB 4304, 8123, 9274, 10253 rewritten and HB 8860 added; 24 co-author supporters (A0051-A0074, E00053-E00076) added from the history page; `checkquotes` skipped them (the page needs a browser) so the quotes were taken from the page text in Chrome |
 | 2026-12-05 | R011 | Senate title sweep (bills and resolutions, 20th to 13th); SBN 2364 and 2020 (parts, OCR); House Journals 20th; Senate Journals 20th; HB 4304, 8123, 8860, 9274 history pages; Yap member pages | One Senate wealth-tax bill and one study clause; "Yap ( G.)" is John Geesnell Yap; no new House bill in a title search for wealth, solidarity, affluent | About 25 image-only Senate Journals; committee hearings; Congressional Records |
+| 2026-12-14 | R013 | Rappler report of 9 November 2021; TV5 page tried again | E00080 added for Bello; E00031 still behind a Cloudflare check | Journal listings answer 403 to scripts. 19th Congress House Journal PDFs do open directly once the file name is known (`journals_19/J<number>-<session>RS-<yyyymmdd>.pdf`); a web search limited to docs.congress.hrep.online lists some |
 
 ## 7. Known gaps and next steps
 

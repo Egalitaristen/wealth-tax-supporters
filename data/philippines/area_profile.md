@@ -74,3 +74,9 @@ Claude did this run. Senate Bill 2364 (Legarda, 30 July 2026) imposes a one-time
 Of 30 quotations the checker skipped, 29 were found by hand in a browser (24 on the HB 4304 history page, five on news and party pages). One was not checked: E00031 (Walden Bello, TV5), whose page showed only a bot check and had no Wayback copy. The other 46 older quotations were found by the checker. The two new quotations were read by hand (E00077 on the scanned page image, E00078 on the history page).
 
 Not read: about 25 image-only Senate Journals, 19th and earlier Journals apart from one 18th Congress sitting, Congressional Records and committee hearings. No poll was searched for in this run.
+
+## R013: E00031 and Journals (14 December 2026)
+
+Claude did this run. The TV5 page behind E00031 again answered with a Cloudflare check, so its quote is still unchecked. Bello's backing of the campaign wealth tax now also rests on [Rappler's report of 9 November 2021](https://www.rappler.com/philippines/elections/leody-de-guzman-walden-bello-wants-combine-assets-income-taxing-millionaires/) (E00080).
+
+Still not read: the image-only Senate Journals, 19th and earlier Journals apart from one 18th Congress sitting, Congressional Records and committee hearings. The Senate and House journal listings answered 403 to a script, and no browser was used to get past that.
