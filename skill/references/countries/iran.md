@@ -20,7 +20,7 @@ Domestic `.ir` government domains (including the Majlis Research Center `rc.majl
 - *Quarterly Journal of Applied Economics Studies, Iran* (`aes.basu.ac.ir`) — Bu-Ali Sina University, open academic publication of empirical tax studies.
 - *Fararu* (`fararu.com`) & *Tejarat News* (`tejaratnews.com`) — Open economic commentary and analysis.
 
-Seats tab: not built (issue #606). On 2026-12-13 `parliran.ir` did not load, `majlis.ir` served an expired certificate (not overridden), and `icana.ir` answered but its front page showed no member list by faction.
+Seats tab: not built (issue #606). On 2026-12-13 `parliran.ir` did not load, `majlis.ir` served an expired certificate (not overridden), and `icana.ir` answered but its front page showed no member list by faction. Looked again on 2026-12-14 with the same result; the faction counts found in secondary sources disagree, so none is used.
 
 ## Wealth tax debate context
 

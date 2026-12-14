@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, mt, mx, my, ng, nl, no, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -793,8 +793,9 @@ def nigeria():
     changed party and no newer tally was found, so this is flagged as approximate in the note."""
     counts = {"APC": 243, "PDP": 74, "LP": 21, "NNPP": 15, "APGA": 5, "SDP": 2, "ADC": 1, "YPP": 1}
     return [fixed_chamber("House of Representatives", 360, "https://allafrica.com/stories/202510300371.html", "2025-10-30",
-                          "360 seats. The last complete party tally found is from 30 October 2025. About 120 members have changed party since July 2024 and at least 60 since that tally, "
-                          "so the blocks are out of date; no newer tally has been published. No member is named here.",
+                          "360 seats. The last complete party tally found is from 30 October 2025. Many members have changed party since, so the blocks are out of date. "
+                          "Looked again on 14 December 2026: no newer full tally was found, and the House member list on nass.gov.ng (246 members named) shows nobody in "
+                          "parties that have gained members by defection, such as ADC and NDC, so it cannot stand in for one. No member is named here.",
                           counts, ["SDP", "LP", "APGA", "NNPP", "PDP", "ADC", "YPP", "APC"],
                           {"APC": "1d7a3a", "PDP": "d62828", "LP": "2a9d8f", "NNPP": "f4a261", "APGA": "3a86ff", "SDP": "6a4c93", "ADC": "8a8680", "YPP": "e9c46a"},
                           "Member of the House of Representatives", r"(?i)house of representatives of nigeria|nigerian house of representatives")]
@@ -1629,6 +1630,23 @@ def malaysia_senate():
                  note="70 seats: 26 elected by the state assemblies (two each) and 44 appointed by the Yang di-Pertuan Agong. Who sits and their party are from the Dewan Negara's own list of members (parlimen.gov.my), 56 of whom were named on 28 October 2026; the other seats show as Vacant. Unlit seats mean nothing found, never opposition.",
                  role="Senator", role_re=r"(?i)dewan negara|\bsenator\b", role_start=r"(?i)senator", members=members, former=[], party_order=order,
                  colours={"PKR": "1a95b8", "UMNO": "e11931", "PAS": "10733c", "DAP": "d2232a", "PBB": "f2c230", "AMANAH": "f28c1f", "PROFESIONAL": "8a8680", "No party": "8a8680"})]
+
+
+def mali():
+    """The transitional National Council (147 appointed members, no parties): the member directory on cnt-mali.ml/membres-du-cnt, which carries its
+    records as JSON in the page. Members it marks as died in office are left out; the seats it does not name are shown as such."""
+    url = "https://cnt-mali.ml/membres-du-cnt/"
+    page = get(url, as_json=False).decode("utf-8")
+    recs = next((json.loads(x) for x in re.findall(r"(?s)<script[^>]*>\s*(\[\{.*?\}\])\s*</script>", page) if '"cat"' in x), [])
+    members = [dict(name=r["n"], party="Appointed member (no parties)", ref="", start="", url=url) for r in recs if "décédé" not in r.get("f", "").lower()]
+    if not 100 <= len(members) <= 147:
+        sys.exit(f"Mali CNT: read {len(members)} members, expected about 121; read the page again (see the Mali guide)")
+    return [dict(name="Conseil National de la Transition", seats=147, source_url=url, vacant_label="Not named on the council's list",
+                 note="147 seats, filled by decree of the President of the Transition on the proposal of the groups represented; no parties or blocs, so it is one block. "
+                      f"The council's own member list named {len(members)} sitting members when read (entries marked as died in office are left out); "
+                      "the other seats show as not named, which is not the same as vacant.",
+                 role="Member of the National Transition Council", role_re=r"(?i)transitional national council|national transition council|conseil national de (la )?transition|\bCNT\b",
+                 members=members, colours={"Appointed member (no parties)": "8a8680"}, party_order=["Appointed member (no parties)"])]
 
 
 def nigeria_senate():
@@ -2853,7 +2871,7 @@ def north_macedonia():
                  colours={"VMRO-DPMNE": "9b1c1c", "SDSM": "e4002b", "DUI": "2e8b57", "Levica": "8b1a2b", "Independent": "bdbdbd", "Movement ZNAM": "c9a227", "BESA Movement": "1f6fb4"})]
 
 
-_ADAPTERS_LOWER = {"at": austria, "austria": austria, "cz": czechia, "czechia": czechia, "nz": new_zealand, "se": sweden, "de": germany, "nl": netherlands, "no": norway, "fr": france, "br": brazil, "ca": canada, "es": spain, "pl": poland, "be": belgium, "in": india, "jp": japan, "my": malaysia, "sg": singapore, "id": indonesia, "ng": nigeria, "cn": china, "scottish_parliament": scottish_parliament, "european_parliament": european_parliament, "eu": european_parliament, "un": united_nations, "au": pan_african_parliament, "za": south_africa, "ie": ireland, "it": italy, "mx": mexico, "ar": argentina, "co": colombia, "fi": finland, "kr": south_korea}
+_ADAPTERS_LOWER = {"at": austria, "austria": austria, "cz": czechia, "czechia": czechia, "nz": new_zealand, "se": sweden, "de": germany, "nl": netherlands, "no": norway, "fr": france, "br": brazil, "ca": canada, "es": spain, "pl": poland, "be": belgium, "in": india, "jp": japan, "my": malaysia, "sg": singapore, "id": indonesia, "ml": mali, "ng": nigeria, "cn": china, "scottish_parliament": scottish_parliament, "european_parliament": european_parliament, "eu": european_parliament, "un": united_nations, "au": pan_african_parliament, "za": south_africa, "ie": ireland, "it": italy, "mx": mexico, "ar": argentina, "co": colombia, "fi": finland, "kr": south_korea}
 # countries that chart two chambers chain their adapters; the others return one
 ADAPTERS = dict(_ADAPTERS_LOWER, nl=lambda: netherlands() + netherlands_senate(), za=lambda: south_africa() + south_africa_ncop(),
                   ca=lambda: canada() + canada_senate(), australia=australia, eg=egypt,

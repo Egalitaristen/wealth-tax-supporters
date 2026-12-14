@@ -1,1 +1,3 @@
 seat_id,body_id,party,seats,colour,order
+S0001,B0001,Appointed member (no parties),121,8a8680,1
+S0002,B0001,Not named on the council's list,26,,2

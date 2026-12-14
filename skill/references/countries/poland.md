@@ -23,3 +23,7 @@ An eleventh worked example. Poland has no net-wealth tax, only a real-estate tax
 ## Senat
 
 `python skill/scripts/seats.py data/poland` also draws the Senat (100 seats) from the Polish Wikipedia article on the senators of the 11th term (`Senatorowie XI kadencji Senatu Rzeczypospolitej Polskiej`), because senat.gov.pl is behind a Cloudflare check, which is not bypassed. The adapter takes the 100 elected in 2023, drops the mandates the article lists as ended and adds the by-election winners (99 sitting on 28 October 2026, one seat vacant after a death). Groups are the election committees, shortened. It is a secondary source kept current by editors: when the Senate's own list can be read, switch to it.
+
+## Kraków city council
+
+Hand-entered, no adapter. Counts come from the BIP pages `https://www.bip.krakow.pl/?bip_id=1&mmi=26467` (clubs and councillors outside a club) and `...&mmi=26464` (all 43 councillors), which answer scripts. On 14 December 2026: KO 18, PiS 12, Kraków dla Mieszkańców 5, Nowa Lewica 4, outside any club 4.
