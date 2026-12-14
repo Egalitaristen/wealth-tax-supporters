@@ -13,3 +13,5 @@ Seed pass R001 (2026-11-13). 5 supporters, 5 evidence rows, none above grade B. 
 **Sources that work:** Danas, N1, Vreme, Biznis.rs, 021.rs, RFE, nedavimobeograd.rs and zelenolevifront.rs answer plain clients. The ZLF programme PDF loses č, š and ž in `pdftotext`; quote from the HTML page. Naslovi.net carries Beta wire texts (its canonical URL has the date). `parlament.gov.rs` lists bills as PDFs per convocation.
 
 **Quirks:** *porez na imovinu* is the municipal property tax; *porez na bogate* is an income tax. The Student List is a list of independents, not a party. Tamara Milenković Kerković left Dveri in 2024.
+
+**R004 (2026-12-14):** WordPress site search (`/wp-json/wp/v2/search?search=porez+na+bogatstvo`) works on cpe.org.rs, nezavisnost.org, sindikat.rs, sloga.org.rs, masina.rs (www), novaekonomija.rs, autonomija.info, novimagazin.rs, marks21.info, ssp.rs, zelenolevifront.rs and nedavimobeograd.rs; most hits are news about other countries. Danas columns (`danas.rs/kolumna/...`) open to plain clients and are the best source for Serbian opinion writers. otvoreniparlament.rs and pescanik.net show a bot check.

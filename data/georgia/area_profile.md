@@ -54,3 +54,7 @@ Searched in Georgian and English and closed five open leads: no new supporter. R
 ## Run R008 (2026-12-05): grow pass
 
 No new supporter. The Georgian Labour Party's current programme (labour.ge/ka/program; overview and five of its step pages) names no tax on wealth. prezidenti.ge did not answer and has no archive copy of the 2018 questionnaire. Not read: Social Justice Center publications (bot check), parliament.ge bills. No poll found.
+
+## Run R009 (2026-12-14): grow pass
+
+No new supporter. A second report of Natelashvili's French-model wealth tax was added (Netgazeti, 12 October 2018, summarising the presidential candidates' answers). Searched in Georgian, English and Russian, with site searches on netgazeti.ge, forbes.ge, civil.ge and jam-news.net. Not read: Social Justice Center publications (bot check), parliament.ge bills and debates (refused to scripts). No poll found.
