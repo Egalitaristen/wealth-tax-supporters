@@ -43,3 +43,8 @@ Q0041,R006,2026-10-29,tr,"""Mete Gündoğan"" ""servet vergisi""",web,6,1,Search
 Q0042,R006,2026-10-29,tr,"""Sağlık ve Sosyal Hizmet Emekçileri Sendikası"" ""servet vergisi""",web,12,1,Search for health and social service union tax justice campaigns
 Q0043,R006,2026-10-29,tr,"""Birleşik Kamu-İş"" ""servet vergisi""",web,8,0,Search for public service union confederation publications
 Q0044,R006,2026-10-29,tr,"site:evrensel.net/haber/ ""vergide adalet"" ""servet vergisi""",web,15,1,Labour daily coverage of workplace union tax justice declarations in Izmir
+Q0045,R009,2026-12-14,tr,servet,TBMM bill search (title and summary),3,0,"current term: 2/4123, 2/2708, 2/2613"
+Q0046,R009,2026-12-14,tr,varlık vergisi,TBMM bill search (title and summary),0,0,current term
+Q0047,R009,2026-12-14,tr,zengin,TBMM bill search (title and summary),0,0,current term
+Q0048,R009,2026-12-14,tr,zengin,TBMM bill search (title and summary),10,0,"past terms: all 10 read, none a wealth tax"
+Q0049,R009,2026-12-14,tr,vergi,TBMM bill search (title and summary),405,0,current term: of 6 filed from 12 November 2026, 5 read by OCR (only 2/4123 is a wealth tax); 2/4107 (double-tax treaty) not opened
