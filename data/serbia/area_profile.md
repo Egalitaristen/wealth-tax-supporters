@@ -57,3 +57,7 @@ Added the Party of Freedom and Justice and its vice-president Dušan Nikezić, b
 
 ## Review corrections (5 December 2026)
 - Removed the Party of Freedom and Justice (A0006, E00006) and Dušan Nikezić (A0007, E00007): a think tank account of "progressive taxation of wealth and inheritance" is too thin to show a net wealth tax. The paragraph above that adds them no longer applies.
+
+## Run R004 (2026-12-14): grow pass
+
+One supporter added: Danas columnist Gojko Vlaović, who in December 2021 wrote that Senator Warren is right to demand that the richest be taxed on their total assets. Searched in Serbian (Latin and Cyrillic) and English: Assembly debates, parties, union and congress texts, economists, civil society, columns and polls, with site searches on twelve Serbian party, union and media sites. Not read: Assembly stenograms in bulk (otvoreniparlament.rs shows a bot check; parliament.gov.rs has files per sitting with no full-text search), Peščanik (bot check) and union congress documents published only as files. No poll found.

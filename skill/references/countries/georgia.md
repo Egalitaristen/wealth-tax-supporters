@@ -20,3 +20,5 @@ python skill/scripts/merge_boundaries.py units.json --regions regs.json --out da
 **Sources that work:** civil.ge, oc-media.org, jam-news.net, interpressnews.ge, jacobin.com and constitutionnet.org answer plain clients. The GTUC site (gtuc.ge) was under maintenance on the manifesto page.
 
 **Quirks:** *ქონების გადასახადი* is the property tax, not a wealth tax. Article 94 is the constitutional tax-rise limit; arguments for lifting it are about progressive income tax. `ge` is Georgia the country; the US state belongs under `us-ga`.
+
+**R009 (2026-12-14):** netgazeti.ge and forbes.ge answer the WordPress site search (`/wp-json/wp/v2/search`); netgazeti.ge holds comparisons of candidates' and parties' positions that name the tax. parliament.ge refused scripted requests for a news page.
