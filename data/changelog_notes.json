@@ -1,8 +1,21 @@
 {
+  "2026-12-14": {
+    "summary": "Guatemala gains nine supporters and Argentina's register now holds the official record of its 2020 wealth levy.",
+    "items": [
+      {"kind": "added", "text": "Guatemala: nine supporters, among them the think tank ICEFI, the authors of its 2020 report calling for a tax on great riches and a 2015 columnist."},
+      {"kind": "added", "text": "Argentina: committee report signatures, Senate speeches and sponsors of bills from 2017 to 2022, with four new supporters."},
+      {"kind": "improved", "text": "Argentina's overviews of the 2020 wealth levy and of the bill to tax fortunes to repay the IMF are rewritten from the official texts."},
+      {"kind": "corrected", "text": "Japan, Sri Lanka, El Salvador and Ireland were missing from the list of countries that used to have a wealth tax. The map and argument pages now count 18."},
+      {"kind": "corrected", "text": "The overview of France's floor tax bill no longer describes a second-reading vote. The votes it quoted were both first reading."},
+      {"kind": "corrected", "text": "Argentina: the old overview of the wealth levy described the bill as filed, not the law as passed, and one stored quote held a sentence that is not in the bill it cites."}
+    ]
+  },
   "2026-12-13": {
     "summary": "Belgium and Hungary have stories, Hungary's register holds the members who passed its wealth tax, and twelve older stories are up to date.",
     "items": [
       {"kind": "added", "text": "Draft stories for Belgium and Hungary."},
+      {"kind": "added", "text": "Two supporters in Bolivia and two more statements in Italy."},
+      {"kind": "improved", "text": "Five argument pages were fact-checked against events to 13 December, and Venezuela's and Bolivia's bills show their current status."},
       {"kind": "added", "text": "Hungary: the members of the National Assembly who voted for the wealth tax on 24 November, and speeches from the debate."},
       {"kind": "added", "text": "Sweden: statements from committee reports and chamber speeches, and from outside the Riksdag: the LO trade union confederation's own programmes and congress, two union bodies and three small left parties."},
       {"kind": "added", "text": "Four members of the European Parliament from plenary speeches, and six supporters in Australia."},
