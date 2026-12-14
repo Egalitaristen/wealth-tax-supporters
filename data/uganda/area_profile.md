@@ -54,3 +54,7 @@ Added the World Bank (grade C): its Uganda Economic Update of September 2025 ask
 ## Run R003 (2026-12-05): grow pass
 
 No new supporter. A campaign message signed with presidential candidate Willy Mayambala's name asks for a wealth tax, but it is a reader comment whose authorship is not verified (open lead). The NRM 2026-2031 manifesto has no "wealth tax" wording. Not read: Uganda Radio Network, Daily Monitor, the FDC manifesto reports on allAfrica and the civil society tax paper for FY 2024/25. The run stopped early after a permission refusal. No Luganda or Swahili search was made and no poll was found; the seat table and map were not worked on.
+
+## Run R006 (2026-12-14): grow pass
+
+No new supporter. Read by text search: the Tax Justice Alliance Uganda's published papers for 2019-2025 (tjau.org) and the FDC 2021 manifesto; neither names a tax on net wealth. The alliance's "sort of wealth tax" wording is about capital gains. The FDC 2026-2031 manifesto and a DP manifesto were not found as files. Hansard was not read by sitting. No poll on a wealth tax found.

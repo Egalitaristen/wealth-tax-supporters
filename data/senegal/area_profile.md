@@ -34,3 +34,7 @@ Searched in French, English and (once) Wolof for PASTEF figures, unions (CNTS, U
 ## Run R003 (2026-12-05): grow pass
 
 No new supporter found. Searched in French on the web and on the sites of Le Soleil, Xalima and Financial Afrik. The 2024 "Diomaye President" programme (Le Projet, IPAR copy) was searched as text for wealth and fortune terms: no wealth tax. SenePlus, Dakaractu, PressAfrik and EnquêtePlus could not be site searched. Not read: union grievance books, Assembly budget debates.
+
+## Run R005 (2026-12-14): grow pass
+
+No new supporter. Searched the 2027 budget fight, union grievance lists, economists, press, Wolof terms and the UN tax convention. ITUC-Africa's November 2025 statement on Senegal asks for taxation of high-net-worth individuals and names no wealth tax (excluded). Union grievance books, Assembly debate records and Wolof audio and video are not read. No poll found.

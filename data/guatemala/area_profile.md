@@ -38,3 +38,7 @@ Searched Spanish sources on unions, ICEFI, columnists and the 2015 CICIG debate.
 ## Run R003 (2026-12-05): grow pass
 
 No new supporter. Searched columnists, unions and campesino organisations, ICEFI and the 2015 debate; two columns rejected (see exclusions). agg.org.gt refused a scripted request. No poll found. Unread: ICEFI 2012-2016 papers, 2015-2016 session journals, union sites.
+
+## Run R004 (2026-12-14): grow pass
+
+Added Icefi, its August 2020 report recommending a tax on great riches (the report's credited authors, without the research assistant) and a 2015 Plaza Pública column by Ricardo Berganza. Icefi's 2019 plans analysis, 2019 challenges paper, medium-term tax framework and reform paper were searched by text and hold no such wording. congreso.gob.gt refuses scripts and a browser. No poll found.
