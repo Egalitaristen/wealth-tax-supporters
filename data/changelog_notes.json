@@ -1,13 +1,25 @@
 {
+  "2026-12-15": {
+    "summary": "Mexico's Senate record is read through 10 December and adds one supporter, and three countries gain Wikidata identifiers.",
+    "items": [
+      {"kind": "added", "text": "Mexico: Maximiliano Reyes Zúñiga, who proposed a one-year 3% tax on Latin American billionaires in 2020 as a Foreign Ministry undersecretary."},
+      {"kind": "improved", "text": "73 Wikidata identifiers and 339 profile links for people and organisations in Ireland, Italy and South Africa."}
+    ]
+  },
   "2026-12-14": {
-    "summary": "Guatemala gains nine supporters and Argentina's register now holds the official record of its 2020 wealth levy.",
+    "summary": "Guatemala gains nine supporters, Argentina's register now holds the official record of its 2020 wealth levy and Turkey has a new bill.",
     "items": [
       {"kind": "added", "text": "Guatemala: nine supporters, among them the think tank ICEFI, the authors of its 2020 report calling for a tax on great riches and a 2015 columnist."},
       {"kind": "added", "text": "Argentina: committee report signatures, Senate speeches and sponsors of bills from 2017 to 2022, with four new supporters."},
       {"kind": "improved", "text": "Argentina's overviews of the 2020 wealth levy and of the bill to tax fortunes to repay the IMF are rewritten from the official texts."},
       {"kind": "corrected", "text": "Japan, Sri Lanka, El Salvador and Ireland were missing from the list of countries that used to have a wealth tax. The map and argument pages now count 18."},
       {"kind": "corrected", "text": "The overview of France's floor tax bill no longer describes a second-reading vote. The votes it quoted were both first reading."},
-      {"kind": "corrected", "text": "Argentina: the old overview of the wealth levy described the bill as filed, not the law as passed, and one stored quote held a sentence that is not in the bill it cites."}
+      {"kind": "corrected", "text": "Argentina: the old overview of the wealth levy described the bill as filed, not the law as passed, and one stored quote held a sentence that is not in the bill it cites."},
+      {"kind": "added", "text": "Turkey: a bill of 4 December for an annual tax on net wealth above TL 5 billion, and its sponsor, Sırrı Sakık."},
+      {"kind": "added", "text": "A seat chart for Mali's transitional council."},
+      {"kind": "added", "text": "The Philippines: a second source for Walden Bello's support, from Rappler."},
+      {"kind": "improved", "text": "Kraków's council seat counts follow the city's own current list."},
+      {"kind": "corrected", "text": "Pakistan: the 2024–25 poll found over 40% support, not 42%. A 70% figure the authors do not give is removed, and the reason for the 2014 repeal now comes from that year's budget speech."}
     ]
   },
   "2026-12-13": {
