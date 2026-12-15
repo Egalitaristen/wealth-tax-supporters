@@ -2024,7 +2024,7 @@ def switzerland():
             members.append(dict(name=f"{x['FirstName']} {x['LastName']}", party=PARTY.get(x["PartyAbbreviation"], x["PartyName"]), ref=str(x["PersonNumber"]),
                                 place=CANTON[x["CantonAbbreviation"]], url=f"https://www.parlament.ch/de/biografie?CouncillorId={x['PersonNumber']}",
                                 start=_dt.datetime.fromtimestamp(int(j[6:19]) / 1000, _dt.timezone.utc).strftime("%Y-%m-%d") if j else ""))
-        if len(members) != seats:
+        if not seats - 3 <= len(members) <= seats:  # a seat can be empty until a successor is sworn in; it shows as Vacant
             sys.exit(f"{name}: read {len(members)} members, expected {seats}; check the adapter")
         count = {}
         for m in members:
