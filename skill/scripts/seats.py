@@ -2114,8 +2114,8 @@ def portugal():
         bid = re.search(r"BID=(\d+)", r.get("href", ""))
         members.append(dict(name=r["hplNome"], party=r["lblGP"], place=r["lblCE"], start="", ref=bid.group(1) if bid else "",
                             url="https://www.parlamento.pt" + r["href"] if r.get("href") else ""))
-    order = ["L", "BE", "PCP", "PS", "PAN", "PSD", "CDS-PP", "IL", "JPP", "CH"]
-    colours = {"L": "008b4a", "BE": "cf252b", "PCP": "bd1725", "PS": "ef5a89", "PAN": "2c9e86", "PSD": "f28c28", "CDS-PP": "1768b3", "IL": "13b9ce", "JPP": "805bb0", "CH": "173e83"}
+    order = ["L", "BE", "PCP", "PS", "PAN", "PSD", "CDS-PP", "IL", "JPP", "CH", "Não inscrito"]
+    colours = {"L": "008b4a", "BE": "cf252b", "PCP": "bd1725", "PS": "ef5a89", "PAN": "2c9e86", "PSD": "f28c28", "CDS-PP": "1768b3", "IL": "13b9ce", "JPP": "805bb0", "CH": "173e83", "Não inscrito": "8a8680"}
     unknown = {m["party"] for m in members} - set(order)
     if unknown:
         sys.exit(f"Portugal: unknown parliamentary group(s) {unknown}; add them to the adapter")
