@@ -19,7 +19,7 @@ Written in run R006 (2026-12-06) from the New Zealand Parliament's bills site, t
 
 ## 3. Members, parties, seats
 
-- MP list and former MPs: `https://www3.parliament.nz/en/mps-and-electorates/members-of-parliament` and `.../former-members-of-parliament/` (blocked to scripts; the seats adapter reads them through a text reader, see the country guide). In this run the party of a speaker is taken from the Hansard label (`(Green)`, `(Co-Leader--Te Pāti Māori)`) and not from the Parliament's list.
+- MP list and former MPs: `https://www3.parliament.nz/en/mps-and-electorates/members-of-parliament` and `.../former-members-of-parliament/` (blocked to scripts; the seats adapter reads copies saved from a browser, see the country guide). In this run the party of a speaker is taken from the Hansard label (`(Green)`, `(Co-Leader--Te Pāti Māori)`) and not from the Parliament's list.
 - Electorate versus list status is not in the speaker label for list MPs; the register places list MPs at the country root.
 
 ## 4. Other official records
