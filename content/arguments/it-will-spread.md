@@ -4,7 +4,7 @@ kind: argument
 objection: "It will start with billionaires and then spread to everyone."
 answer: Who pays is set by a number in the law, and parliaments raised it. A $1 billion minimum tax sits 5,184 times above the typical family, and indexing keeps it there.
 standfirst: A wealth tax is charged above a line written into a statute. A $1 billion minimum tax reaches about 3,000 households, 5,184 times the net worth of the typical American family. Sweden, Denmark, Spain, France and Norway raised their lines, and Spain's payers fell from 981,498 to 188,680. Income tax did spread, from 357,598 returns in 1913 to 4,425,114 in 1918, and the page shows why a wealth tax is built to be different.
-updated: 2026-12-13
+updated: 2026-12-15
 layout: article
 status: draft
 card_figure: 5,184×
@@ -95,6 +95,12 @@ sources:
   - id: 22
     title: Actualícese, the bill to repeal Colombia's wealth tax in first debate, what the economic committees approved (4 December 2026)
     url: https://actualicese.com/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/
+  - id: 23
+    title: Storting, Skatter og avgifter 2027, the case page with the decision of 14 December 2026
+    url: https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200450
+  - id: 24
+    title: Storting finance committee, Innst. 3 S (2026-2027), section 2-1 of the tax decision for income year 2027
+    url: https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-003s/?all=true
 charts:
   - id: lines-vs-median
     type: bars
@@ -137,7 +143,7 @@ The pressure on wealth taxes has run the other way. Twelve OECD countries levied
 
 **France.** The exemption went from EUR 800,000 to EUR 1.3 million in 2012. In 2016 the tax reached 351,152 households, slightly under 1% of all tax households.[4] The OECD records why governments do this: increases in thresholds were often motivated by the wish not to burden the middle or upper-middle class as asset values, housing most of all, rose.[4]
 
-**Norway.** The line for one person was NOK 120,000 in 2000 and NOK 1.7 million in 2022. For 2026 parliament set it at NOK 1.9 million, 15.8 times the 2000 figure.[2][3]
+**Norway.** The line for one person was NOK 120,000 in 2000 and NOK 1.7 million in 2022. For 2026 parliament set it at NOK 1.9 million, 15.8 times the 2000 figure.[2][3] On 14 December 2026 it voted the line up again, to NOK 1.99 million for 2027.[23][24]
 
 {{chart: norway-share}}
 

@@ -1,7 +1,7 @@
 ---
 title: Colombia's wealth tax raised COP 1.24 trillion in 2025, and a repeal has passed first debate
 standfirst: For 2025, Colombians filed 34,229 wealth-tax returns, and fortunes above 239,000 tax units, about COP 11.9 billion or US$3.2 million in 2025, owed 72% of the tax. On 3 and 4 December 2026 the economic committees of Congress approved on first debate a bill that repeals the tax from 2027. Both chambers still have to vote.
-updated: 2026-12-13
+updated: 2026-12-15
 layout: article
 status: draft
 card_figure: 72%
@@ -80,6 +80,9 @@ timeline:
   - year: 2026
     text: On 3 and 4 December the joint economic committees approve the bill on first debate, with the repeal in it.
     source: 28
+  - year: 2026
+    text: On 14 December the majority report for the two plenaries is signed, with debate due from 15 December.
+    source: 32
 sources:
   - id: 1
     title: Ley 2277 de 2022, articles 35 to 39 (impuesto al patrimonio, Estatuto Tributario arts. 292-3 to 297-3), DIAN normograma
@@ -174,6 +177,9 @@ sources:
   - id: 31
     title: El Nuevo Siglo, Ley de ajuste fiscal, el laberinto de la ponencia para segundo debate (11 December 2026)
     url: https://www.elnuevosiglo.com.co/politica/ley-de-ajuste-fiscal-el-laberinto-de-la-ponencia-para-segundo-debate
+  - id: 32
+    title: El Espectador, Reforma tributaria, estas son las claves de la ponencia para los debates en plenarias (14 December 2026)
+    url: https://www.elespectador.com/economia/reforma-tributaria-estas-son-las-claves-de-la-ponencia-para-los-debates-en-plenarias/
 charts:
   - id: collected
     type: bars
@@ -267,7 +273,7 @@ The new government's bill is number 477 of 2026 in the Chamber, the Ley de Resca
 
 {{chart: owed}}
 
-On 3 November the president sent a message of urgency, which sets a 30-day limit on each chamber and gives the bill priority. It does not make the bill law.[14] On 2 December the report for first debate went further and proposed repeal from 1 January 2027.[26] The joint economic committees approved the majority report on 3 December by 55 votes to 14, and in the early hours of 4 December passed its last article, which lists the wealth tax among the rules repealed.[27][28] Two minority reports argued the other way. Senator [Johana Osorio](/colombia/A0085) and Representatives [Andrea Vargas](/colombia/A0176) and [Santiago Osorio](/colombia/A0169) filed one that keeps the tax and widens it, with a line of 40,000 units.[29] Representative [Catherine Juvinao](/colombia/A0175) of Alianza Verde filed one that keeps it for 2027 to 2030 without the higher line.[30] The plenaries of the Senate and the Chamber were set to take up the bill on 14 December, with ordinary sessions ending on 16 December.[31][27] Until a law is published, the 2022 law stands.
+On 3 November the president sent a message of urgency, which sets a 30-day limit on each chamber and gives the bill priority. It does not make the bill law.[14] On 2 December the report for first debate went further and proposed repeal from 1 January 2027.[26] The joint economic committees approved the majority report on 3 December by 55 votes to 14, and in the early hours of 4 December passed its last article, which lists the wealth tax among the rules repealed.[27][28] Two minority reports argued the other way. Senator [Johana Osorio](/colombia/A0085) and Representatives [Andrea Vargas](/colombia/A0176) and [Santiago Osorio](/colombia/A0169) filed one that keeps the tax and widens it, with a line of 40,000 units.[29] Representative [Catherine Juvinao](/colombia/A0175) of Alianza Verde filed one that keeps it for 2027 to 2030 without the higher line.[30] On 14 December the majority report for the two plenaries was signed. Representative Jhon Edgar Pérez of Cambio Radical said it takes to the Senate and the Chamber the text the committees passed, repeal included, and the debate was due to start on 15 December.[32][27] Ordinary sessions end on 16 December.[31] Neither chamber had voted early on 15 December. Until a law is published, the 2022 law stands.
 
 In a column in August, Ocampo asked the president not to repeal the tax, which he called the most progressive of all taxes, and said it could help pay for rebuilding after the earthquake of 10 August.[20] Senator [Kevin Gómez Paz](/colombia/A0006) says repeal gives relief to those who need it least.[19]
 

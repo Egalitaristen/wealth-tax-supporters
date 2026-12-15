@@ -106,3 +106,7 @@ Leads not yet listed, because the document was not read or was not clearly about
 - Storting private members' proposals on the wealth tax (for example Dokument 8:72 S (2012–2013) from KrF on working capital, Dokument 8:196 S (2020–2021) from FrP to remove it on business assets): the proposal text and outcome were not read. Dokument 8:97 S and 8:94 S (2025–2026) are about the valuation of homes, not the wealth tax itself.
 - Statistics Norway's research project page *Hvordan virker formuesskatten?* (2022) describes a project and states no conclusion; Tankesmien Agenda's 2026 article, Langsikt's 2025 publication and Manifest Analyse's 2024 note are already evidence rows but were not read as reports.
 - A DN poll on keeping the wealth tax (the snippet gave neither date nor pollster) and an Aftenposten end-of-campaign poll mentioned by Altinget.
+
+## Tax decision for 2027 (checked 15 December 2026)
+
+The Storting voted the 2027 tax package on 14 December 2026 (Ap, SV, Sp, R, MDG). Innst. 3 S (2026-2027) section 2-1: state rates 0.65% and 0.75%, threshold NOK 1,990,000 (spouses 3,980,000), municipal rate at most 0.35%. The plenary report of 14 December was not read for statements, and the decision has no resource entry of its own yet: the calculator and Vedtak 212 stay on income year 2026.
