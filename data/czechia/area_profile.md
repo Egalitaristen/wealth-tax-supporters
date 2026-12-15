@@ -97,3 +97,7 @@ Leads not yet listed:
 - A diploma thesis at a Prague university on a progressive net wealth tax and inequality in Czechia (2000 to 2023) found only as a search snippet: not a peer-reviewed work, not read.
 - The Hospodářské noviny opinion piece of 16 December 2025 on a wealth tax without debt deduction (an opinion piece, not a paper).
 - No Czech poll apart from the Green Party's was found; the CVVM and Kantar results that turned up concern income tax and sector taxes, not wealth.
+
+## Records run R013 (2026-12-15)
+
+All 39,987 speech pages of the Chamber of Deputies for the 2010, 2013, 2017, 2021 and 2025 terms were searched in Czech, with every hit read in its speech; the bills list since 2010 and the vote titles were scanned. Two supporters in the record: Vojtěch Filip (KSČM chair, 6 December 2011, a resolution for an EU-wide wealth tax on assets over EUR 1 million, grade A) and Irena Ferčíková Konečná (Pirates, 14 January 2026, 'zdanit superbohatství', grade B). No bill on a net wealth tax and no named vote on one exist; *majetkové daně* means the property tax, *milionářská daň* the 2011-2020 income surcharge, and the 2010 and 2012 asset-declaration bills are not wealth taxes. See `skill/references/records/czechia.md`; the coverage table there says what was and was not read.
