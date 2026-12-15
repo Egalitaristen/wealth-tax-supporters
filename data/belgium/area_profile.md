@@ -162,3 +162,7 @@ E00116 (Denktank Minerva, evaluates models without endorsing) regraded A to B.
 ## Chamber record pass (R017, 5 December 2026)
 
 The Chamber's site refuses scripts, so the plenary reports were read from Internet Archive copies. Added: the 29 members who voted for amendment 10 to the 2025 revenue budget (a 2% and 3% net wealth tax; rejected 29 to 104 with 8 abstentions on 19 June 2025) and 7 plenary speeches; 9 of the voters were new. Quotes of these 36 rows were checked by script against the downloaded reports, not with `checkquotes`. Not read: committee reports, the 54th and 55th legislatures, DOC 56 1279/008 (the 2026 amendment), DOC 56 1838/001. Seats were not refreshed. Coverage is in `skill/references/records/belgium.md`.
+
+## Unread Chamber documents and the 54th legislature (R023, 15 December 2026)
+
+Read: the Chamber documents left open by R021 and the plenary reports of the 54th legislature (001 to 284, by keyword). Added 8 rows: a December 2014 committee recommendation for a solidarity levy on the largest fortunes, speeches by Calvo, Massin and Onkelinx, and two PVDA-PTB amendments of April 2020. All 8 quotes were checked by script against the text extracted from the Chamber's own files in a browser, not with `checkquotes`, because the Chamber refuses scripts. The three new people are former Chamber members and none is on the current member list. No committee report on the 6 October 2026 rejection of DOC 56 0901 is listed yet.
