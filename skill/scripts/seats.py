@@ -193,7 +193,7 @@ def run(d, adapter, dry=False, fix=False, actors_in=None):
                 if not old.get("start"):  # the body may have been renamed or re-created: keep the start the register had for this person's current seat
                     old = dict(old, start=next((prev["start"] for prev in db["positions"] if prev["actor_id"] == x["actor_id"] and prev["current"] == "y" and prev["start"]), ""))
                 positions.append(dict(position_id="", actor_id=x["actor_id"], body_id=bid, role=c["role"],
-                                      party=(old.get("party") if c.get("keep_party") and old.get("party") else m["party"]),  # a list with no party column keeps the register's
+                                      party=m["party"],  # the seats.csv block the seat is drawn in; actors.party holds the party
                                       geo_unit_id=x["geo_unit_id"], start=m.get("start") or old.get("start", ""), end="", current="y",
                                       member_ref=str(m.get("ref") or old.get("member_ref", "")), checked=today, source_url=m.get("url") or c["source_url"]))
                 sitting_total += 1
@@ -2967,9 +2967,9 @@ def philippines():
     if len(members) < 280:
         sys.exit(f"Philippine House: read {len(members)} members, expected about 317; save the list again (see the Philippines guide)")
     return [dict(name="House of Representatives", level="national", seats=318, source_url=url,
-                 note="318 seats: 253 district and 65 party-list (20th Congress, from 30 June 2025). Who sits is from the House's own list (congress.gov.ph); the site names the party-list group of a party-list member and no party for a district member, so seats are grouped as district and party-list. Members the site shows as inactive are left out and their seats show as Vacant. Unlit seats mean nothing found, never opposition.",
+                 note="318 seats, district and party-list (20th Congress, from 30 June 2025). Who sits is from the House's own list (congress.gov.ph); the site names the party-list group of a party-list member and no party for a district member, so seats are grouped as district and party-list. Members the site shows as inactive are left out and their seats show as Vacant. Unlit seats mean nothing found, never opposition.",
                  role="Representative", role_re=r"(?i)representative", role_start=r"(?i)(party-list )?representative",
-                 members=members, former=[], party_order=["Party-list", "District"], keep_party=True,  # the register records each supporter's own party
+                 members=members, former=[], party_order=["Party-list", "District"],
                  colours={"District": "1a5fb4", "Party-list": "e07a1f"})]
 
 
