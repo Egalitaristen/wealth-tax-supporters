@@ -110,3 +110,8 @@ The 2026 repeal: two alternative reports on bill 477/2026 keep the wealth tax ag
 - Catherine Juvinao would keep it through 2030.
 
 The committee acta of the 3-4 December vote is not yet published. PL 004/2026 is still pending first debate, with a report asking for it to be archived (Gaceta 1721 of 2026). The CUT's own declaration of September 2026 criticises the elimination (B). Germán Ávila's party stays blank: no current party was found.
+
+## Plenary stage (checked 15 December 2026)
+
+- The majority report for the two plenaries on bill 477/2026 was signed on 14 December; the debate was due from 15 December (El Espectador, La República). Representative Jhon Edgar Pérez said it carries the text the committees passed, which repeals the wealth tax from 2027. The report itself was not read (the PDF is over 10 MB). No alternative report for the plenaries was found, and no plenary had voted early on 15 December.
+- Next: check the Senate and Chamber votes, any conciliation and the sanction.

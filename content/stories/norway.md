@@ -1,7 +1,7 @@
 ---
 title: Norway raised its wealth tax, the rich were said to be fleeing, and it raised 72% more
 standfirst: Norway has taxed wealth since 1892. After the 2022 rise its receipts went from NOK 18.5 billion in 2021 to NOK 31.8 billion in 2024, and everyone who left cost about 2%.
-updated: 2026-11-14
+updated: 2026-12-15
 layout: article
 status: draft
 card_figure: 72%
@@ -65,6 +65,9 @@ timeline:
   - year: 2026
     text: On 24 June the Tax Commission proposes a single lower rate and no valuation discounts.
     source: 16
+  - year: 2026
+    text: On 14 December the Storting votes the 2027 tax package. The wealth-tax threshold rises to NOK 1.99 million and the rates stay.
+    source: 18
 sources:
   - id: 1
     title: Storting, tax decision for income year 2026 (Vedtak 212)
@@ -117,6 +120,12 @@ sources:
   - id: 17
     title: Skatteetaten, Utsett betaling av formuesskatt beregnet på virksomhetsformue (deferral of the wealth tax on business assets)
     url: https://www.skatteetaten.no/person/skatt/skattekort/utsett-virksomhetsformue/
+  - id: 18
+    title: Storting, Skatter og avgifter 2027, the case page with the decision of 14 December 2026
+    url: https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200450
+  - id: 19
+    title: Storting finance committee, Innst. 3 S (2026-2027), section 2-1 of the tax decision for income year 2027
+    url: https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-003s/?all=true
 charts:
   - id: receipts
     type: bars
@@ -209,7 +218,7 @@ The tax did not make households save less. Each extra krone of wealth tax made a
 
 ## The political fight {#politics}
 
-On 8 September 2025 Labour won 53 seats, the Progress Party 47 and Høyre 24. The Socialist Left, the Centre Party and Rødt took 9 each, the Greens 8, the Christian Democrats 7 and Venstre 3. Labour governs alone. The five parties that back the tax, Labour, the Socialist Left, Centre, Rødt and the Greens, hold 88 of 169 seats.[14] The Storting's decision for 2026 kept the rates.[1]
+On 8 September 2025 Labour won 53 seats, the Progress Party 47 and Høyre 24. The Socialist Left, the Centre Party and Rødt took 9 each, the Greens 8, the Christian Democrats 7 and Venstre 3. Labour governs alone. The five parties that back the tax, Labour, the Socialist Left, Centre, Rødt and the Greens, hold 88 of 169 seats.[14] The Storting's decision for 2026 kept the rates.[1] On 14 December 2026 Labour, the Socialist Left, Centre, Rødt and the Greens voted through the tax package for 2027.[18] The rates stay at 1.0% and 1.1%, and the threshold goes up to NOK 1.99 million, or NOK 3.98 million for a couple.[19]
 
 On 15 February 2026 Høyre's national congress voted 158 to 131 to abolish the tax entirely, on a proposal from its Buskerud branch, with the party's new leader Ine Eriksen Søreide voting for it. LO's chief economist Roger Bjørnstad said it would make Norway a tax haven.[15]
 
