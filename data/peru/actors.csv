@@ -1,6 +1,6 @@
 actor_id,name,kind,actor_type,other_types,role,affiliation,party,affiliation_actor_id,country,level,location,geo_unit_id,location_source,wikidata_qid,website,status,alive_checked,prominence,notes,added_run,updated,refined
 A0001,Rocío Silva Santisteban,person,politician,,Former congress member,,Broad Front,,Peru,national,Peru > Lima,G0016,,Q6110397,,former_role,y,national,,R001,2026-10-28,
-A0002,Mirtha Vásquez,person,politician,,Senator and former congresswoman,,Ahora Nación,,Peru,national,Peru > Cajamarca,G0007,,Q84282244,,active,y,national,,R001,2026-10-28,
+A0002,Mirtha Vásquez,person,politician,,Senator and former congresswoman,,Ahora Nación,,Peru,national,Peru > Cajamarca,G0007,,Q84282244,,active,y,national,,R001,2026-10-28,2026-12-15
 A0003,Betto Barrionuevo,person,politician,,Former congress member,,We Are Peru,,Peru,national,Peru > Áncash,G0003,,,,former_role,y,national,,R001,2026-10-28,
 A0004,Kelly Portalatino,person,politician,,Former congress member,,Free Peru,,Peru,national,Peru > Áncash,G0003,,Q108414716,,former_role,y,national,,R001,2026-10-28,
 A0005,Pedro Francke,person,economist,,Economist,,,,Peru,national,Peru,G0001,,Q107138636,,active,y,national,,R001,2026-10-28,

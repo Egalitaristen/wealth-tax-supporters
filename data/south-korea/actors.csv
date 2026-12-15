@@ -1,5 +1,5 @@
 actor_id,name,kind,actor_type,other_types,role,affiliation,party,affiliation_actor_id,country,level,location,geo_unit_id,location_source,wikidata_qid,website,status,alive_checked,prominence,notes,added_run,updated,refined
-A0001,Chung Dong-young (정동영),person,politician,,National Assembly member; former unification minister,,Democratic Party,,KR,national,South Korea,G0001,,,,active,y,national,The proposal dates from 2010–2011 and does not establish his current position.,R001,2026-10-27,
+A0001,Chung Dong-young (정동영),person,politician,,National Assembly member; former unification minister,,Democratic Party,,KR,national,South Korea,G0001,,,,active,y,national,The proposal dates from 2010–2011 and does not establish his current position.,R001,2026-10-27,2026-12-15
 A0002,Korean Confederation of Trade Unions (전국민주노동조합총연맹),organisation,union,,Trade union confederation,,,,KR,national,South Korea,G0001,,,https://nodong.org/,active,na,national,,R001,2026-10-27,
 A0003,Jung Se-eun (정세은),person,economist,,Professor of economics,Chungnam National University,,,KR,national,South Korea,G0001,,,,active,y,national,,R001,2026-10-27,
 A0004,Progressive Party (진보당),organisation,party,,Political party,,,,KR,national,South Korea,G0001,,,,active,na,national,,R002,2026-10-27,
