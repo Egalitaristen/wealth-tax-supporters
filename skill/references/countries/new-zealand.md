@@ -1,11 +1,18 @@
 # New Zealand: seats and geography
 
 ## Seats
-Run `python skill/scripts/seats.py data/new-zealand`. The NZ adapter reads the official current-member register at https://www3.parliament.nz/en/mps-and-electorates/members-of-parliament and counts its party rows. The stated House size supplies the total; a difference is Vacant. It checks the displayed roster count and unique member slugs before writing. Labour Party is normalised to Labour, NZ First Party to New Zealand First and non-party-affiliated members to Independent. Other labels match the actors.
+parliament.nz answers scripts with a bot check, so the adapter (`new_zealand()` in `skill/scripts/seats.py`) fetches nothing. It reads pages saved from your own browser. If the browser shows a CAPTCHA, solve it yourself or leave the data as it is; do not use a reader proxy or a mirror.
 
-Direct command-line access receives a challenge. Jina's reader transports the official pages as Markdown; the CSV citations remain Parliament URLs. The nine matched supporters' profile pages supply first-election dates (not current electorate tenure). The adapter enriches only matched supporters, not all 122 members. Normal six-hour cache applies. If the reader is unavailable, save the same official page through an accessible reader and pass `--local https://r.jina.ai/OFFICIAL_URL=FILE`.
+1. Open the current list, https://www3.parliament.nz/en/mps-and-electorates/members-of-parliament , and save it with Ctrl+S ("Webpage, HTML only").
+2. Open the former list, https://www3.parliament.nz/en/mps-and-electorates/former-members-of-parliament/ , and save every page of it (200 rows a page: `?page=2` and so on).
+3. Optional: save the page of a newly lit member, which has the date they were first elected. Without it the adapter keeps the start date the register holds, and a new member's start stays empty.
+4. Run it, one `--local URL=FILE` for each saved page (`--dry-run` first):
 
-Former members: https://www3.parliament.nz/en/mps-and-electorates/former-members-of-parliament/ . The adapter reads named terms and their actual start/end dates. The first page currently contains 200 of 242 former members and all three former parliamentary supporters; extend pagination before adding someone outside this page. Current matches light nine seats as of 25 October 2026 (eight Green, one Te Pāti Māori). No party roster is evidence of wealth-tax support.
+```powershell
+python skill/scripts/seats.py data/new-zealand --local "https://www3.parliament.nz/en/mps-and-electorates/members-of-parliament=members.html" --local "https://www3.parliament.nz/en/mps-and-electorates/former-members-of-parliament/=former1.html" --local "https://www3.parliament.nz/en/mps-and-electorates/former-members-of-parliament/?page=2=former2.html" --dry-run
+```
+
+The adapter counts party rows from the current list. The stated House size supplies the total; a difference of one or two is Vacant. It stops if a page is missing or incomplete, or if the roster has repeated members. Labour Party is normalised to Labour, NZ First Party to New Zealand First and non-party-affiliated members to Independent. Other labels match the actors. A new party needs a colour and a place in the adapter's order. The CSV citations are Parliament's own addresses. No party roster is evidence of wealth-tax support.
 
 Historical Wellington offices are maintained separately in positions.csv and are preserved by parliamentary refreshes: Wade-Brown's mayoralty and two councillor periods are from DPMC's 2017 honours citation; Paul's term is from Wellington City Council's 2023/24 annual report, volume 1 p142. There is no council seat chart. Findlay and Billot are candidates/party officers without a verified elected office: do not invent positions for them.
 

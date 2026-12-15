@@ -17,7 +17,7 @@ difference looks the same as a departure, so read that list before committing.
 
 Run it again after every election, by-election or resignation, and whenever politicians are added. Standard library only.
 """
-import argparse, datetime as dt, json, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import argparse, datetime as dt, html, json, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -25,6 +25,7 @@ import wtdb  # noqa: E402
 import countries  # noqa: E402
 
 UA = {"User-Agent": "Mozilla/5.0"}  # some parliaments (ourcommons.ca) refuse an unusual agent
+LOCAL = {}  # --local URL=FILE pairs, for an adapter that reads only saved pages (new_zealand)
 
 
 def fetch_raw(url, headers=None):
@@ -812,65 +813,107 @@ def china():
 
 
 
-def new_zealand():
-    """NZ Parliament's official current/former registers; Jina is a transport fallback for its challenge page."""
-    base = "https://www3.parliament.nz/en/mps-and-electorates/"
+NZ = "https://www3.parliament.nz/en/mps-and-electorates/"
 
-    def read(url):
-        # The official site challenges command-line clients. The reader returns the official
-        # page as Markdown; attribution and position URLs remain Parliament's own URLs.
-        return get("https://r.jina.ai/" + url, as_json=False).decode("utf-8-sig")
+
+def _nz_key(url):
+    """(path, page) of a parliament.nz address, so that www or www3, a trailing slash and %-escapes make no difference."""
+    u = urllib.parse.urlsplit(url)
+    return urllib.parse.unquote(u.path).rstrip("/"), urllib.parse.parse_qs(u.query).get("page", ["1"])[0]
+
+
+def _nz_rows(page):
+    """The member rows of a saved register page: (name, profile URL, the text of each cell, the former member's terms)."""
+    def text(h):
+        return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", h)).split())
+
+    out = []
+    for row in re.findall(r'<tr\b[^>]*\blist__row\b[^>]*>(.*?)</tr>', page, re.S):
+        link = next((m for m in re.finditer(r"<a\b([^>]*)>(.*?)</a>", row, re.S) if "list__cell-heading" in m[1]), None)
+        href = link and re.search(r'href="([^"]+)"', link[1])
+        if not href or ", " not in text(link[2]):
+            continue
+        surname, first = text(link[2]).split(", ", 1)
+        path = urllib.parse.urlsplit(urllib.parse.urljoin(NZ, html.unescape(href[1]))).path
+        terms = re.search(r'<p\b[^>]*list__cell-abstract[^>]*>(.*?)</p>', row, re.S)
+        out.append((first + " " + surname, "https://www3.parliament.nz" + urllib.parse.quote(urllib.parse.unquote(path)),
+                    [text(c) for c in re.findall(r"<td\b[^>]*>(.*?)</td>", row, re.S)], text(terms[1]) if terms else ""))
+    return out
+
+
+def new_zealand():
+    """NZ Parliament's registers of current and former members. parliament.nz answers scripts with a bot check, so this adapter
+    fetches nothing: open the pages in a browser, save each one (Ctrl+S, HTML) and pass it with --local URL=FILE. Needed: the current
+    list and every page of the former list (?page=2 ...). A member's own page is optional and gives the date first elected;
+    without it the start date the register already holds is kept (see skill/references/countries/new-zealand.md)."""
+    url, former_url = NZ + "members-of-parliament", NZ + "former-members-of-parliament/"
+    saved = {_nz_key(u): f for u, f in LOCAL.items() if "parliament.nz/" in u}
+
+    def read(address, needed=True):
+        f = saved.get(_nz_key(address))
+        if f:
+            return Path(f).read_text(encoding="utf-8-sig")
+        if needed:
+            sys.exit(f"New Zealand: save {address} in a browser and pass it with --local {address}=FILE (the site refuses scripts)")
+        return ""
 
     def date(text):
-        return dt.datetime.strptime(text.strip(), "%d %B %Y").date().isoformat()
+        return dt.datetime.strptime(text, "%d %B %Y").date().isoformat()
+
+    def shown(page, address):
+        m = re.search(r"Displaying\s+(\d+)\s*-\s*(\d+)\s+of\s+(\d+)", page)
+        rows = _nz_rows(page)
+        if not m or len(rows) != int(m[2]) - int(m[1]) + 1:
+            sys.exit(f"New Zealand: the file for {address} is not a complete register page (a bot check page, or the layout changed)")
+        return rows, int(m[3])
+
+    def ref(address):
+        return address.rstrip("/").rsplit("/", 1)[1]
 
     parties = {"Labour Party": "Labour", "Independent - not party affiliated": "Independent",
                "NZ First Party": "New Zealand First"}
-    url = base + "members-of-parliament"
-    text = read(url)
-    total_match = re.search(r"represented by (\d+) MPs", text)
-    expected = re.search(r"Displaying 1 - (\d+) of \1", text)
-    members = []
-    for line in text.splitlines():
-        if not line.startswith("| ") or "![Image" not in line:
-            continue
-        cols = line.split("|")
-        m = re.search(r"\[([^\]]+)\]\((https://www3\.parliament\.nz/en/mps-and-electorates/members-of-parliament/[^ )]+)", cols[2])
-        if not m:
-            continue
-        surname, first = m[1].split(", ", 1)
-        members.append(dict(name=first + " " + surname, party=parties.get(cols[3].strip(), cols[3].strip()),
-                            place=cols[4].strip(), ref=m[2].rstrip("/").rsplit("/", 1)[1], url=m[2]))
-    if not total_match or not expected or len(members) != int(expected[1]) or len({m["ref"] for m in members}) != len(members):
-        raise ValueError("NZ current register incomplete or format changed")
-    if not 0 <= int(total_match[1]) - len(members) <= 2:
-        raise ValueError("NZ roster and stated House size disagree: review before publishing")
+    page = read(url)
+    rows, listed = shown(page, url)
+    total_match = re.search(r"represented by\s+(\d+)\s+MPs", page)
+    members = [dict(name=name, party=parties.get(cells[2], cells[2]), place=cells[3], ref=ref(link), url=link)
+               for name, link, cells, _ in rows]
+    if len(members) != listed or len({m["ref"] for m in members}) != listed:
+        sys.exit("New Zealand: the current register is incomplete")
+    if not total_match or not 0 <= int(total_match[1]) - len(members) <= 2:
+        sys.exit("New Zealand: the roster and the stated House size disagree: review before publishing")
 
-    former_text = read(base + "former-members-of-parliament/")
-    former = []
-    pattern = r"\[([^\]]+)\]\((https://www3\.parliament\.nz/en/mps-and-electorates/former-members-of-parliament/[^ )]+)[^\n]*\n\s*\n([^\n]+)"
-    for m in re.finditer(pattern, former_text):
-        terms = re.findall(r"([A-Za-z ]+), (\d{1,2} [A-Za-z]+ \d{4}) - (\d{1,2} [A-Za-z]+ \d{4})", m[3])
-        if not terms or ", " not in m[1]:
-            continue
-        surname, first = m[1].split(", ", 1)
-        former.append(dict(name=first + " " + surname, party=parties.get(terms[-1][0].strip(), terms[-1][0].strip()),
-                           start=date(terms[0][1]), end=date(terms[-1][2]), url=m[2], ref=m[2].rstrip("/").rsplit("/", 1)[1]))
+    former, number, total = [], 1, 1
+    seen = set()
+    while len(seen) < total:
+        address = former_url + (f"?page={number}" if number > 1 else "")
+        rows, total = shown(read(address), address)
+        if not {r[1] for r in rows} - seen:
+            sys.exit(f"New Zealand: the file for {address} repeats an earlier page")
+        for name, link, _, abstract in rows:
+            seen.add(link)
+            terms = re.findall(r"([^,\d]+), (\d{1,2} [A-Za-z]+ \d{4}) - (\d{1,2} [A-Za-z]+ \d{4})", abstract)
+            if terms:
+                party = terms[-1][0].strip(" ;|")
+                former.append(dict(name=name, party=parties.get(party, party), start=date(terms[0][1]), end=date(terms[-1][2]),
+                                   url=link, ref=ref(link)))
+        number += 1
 
     def enrich(member):
-        detail = read(member["url"])
+        detail = read(member["url"], needed=False)
+        if not detail:  # run() keeps the start date the register holds
+            return member
         first = re.search(r"Date first elected:\s*(\d{1,2} [A-Za-z]+ \d{4})", detail)
         if not first:
-            raise ValueError("NZ member profile has no first-election date: " + member["name"])
+            sys.exit("New Zealand: no first-election date on the saved page of " + member["name"])
         return {**member, "start": date(first[1])}
 
     return [dict(name="New Zealand House of Representatives", seats=int(total_match[1]), source_url=url,
-                 note=f"{total_match[1]}-seat Parliament. Party blocks counted from the official current-member register; any difference from the stated House size is shown as Vacant. Position start is first election to Parliament, not the start of the current electorate. Former register currently paginates at 200; the current former-supporter matches are on its first page. Unlit seats mean no supporter found, never opposition.",
+                 note=f"{total_match[1]}-seat Parliament. Who sits and their party are from the Parliament's own register of members (parliament.nz), saved from a browser. Any difference from the stated House size is shown as Vacant. Position start is first election to Parliament. Unlit seats mean no supporter found, never opposition.",
                  role="Member of Parliament", role_re=r"(?i)\bMP\b|member of parliament", role_start=r"(?i)(MP|member of parliament)",
                  members=members, former=former, enrich=enrich,
-                 party_order=["Green Party", "Te Pāti Māori", "Labour", "Independent", "New Zealand First", "National Party", "ACT Party"],
+                 party_order=["Green Party", "Te Pāti Māori", "Labour", "Independent", "New Zealand First", "Opportunity Party", "National Party", "ACT Party"],
                  colours={"Green Party": "098137", "Te Pāti Māori": "b21f2d", "Labour": "d82c20", "Independent": "888888",
-                          "New Zealand First": "111111", "National Party": "00529f", "ACT Party": "fde401"})]
+                          "New Zealand First": "111111", "Opportunity Party": "2aa5a0", "National Party": "00529f", "ACT Party": "fde401"})]
 
 
 def ireland():
@@ -3098,6 +3141,7 @@ def main():
     import hashlib, tempfile
     for pair in a.local:
         url, _, f = pair.rpartition("=")  # the URL may itself contain "="
+        LOCAL[url] = f
         (Path(tempfile.gettempdir()) / ("wts-seats-" + hashlib.md5((url + "{}").encode()).hexdigest())).write_bytes(Path(f).read_bytes())
     cc = a.adapter or countries.code(Path(a.dir).resolve().name)
     if cc not in ADAPTERS:
