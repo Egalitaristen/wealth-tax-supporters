@@ -1,0 +1,8 @@
+{
+  "name": "Mauritius",
+  "iso2": "MU",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Depth: seed pass R001 (2026-12-16). Scope: national, in English, French and Kreol. Mauritius has no tax on net wealth, and no bill or motion for one was found; the solidarity levy, the 2025 Fair Share Contribution and the 35% band are income taxes. All Hansard sitting PDFs for 2010 to 2026 were searched by keyword. Support comes from a few MPs, the party Lalit, a union platform, consumer and taxpayer advocates, a former Financial Secretary and columnists; no Labour, MMM or MSM position was found (manifestos not read). Geography: the 12 admin-1 areas of OCHA COD-AB Mauritius (Statistics Mauritius boundaries, CC BY-IGO), outer islands drawn as insets; town councils not loaded and not searched. Seats tab: National Assembly, 66 members counted from the official list on 16 Dec 2026. No poll on a wealth tax found."
+}

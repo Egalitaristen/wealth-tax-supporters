@@ -1,0 +1,15 @@
+geo_unit_id,name,level,unit_type,parent_id,website,sweep_status,swept_run,swept_date,queries_run,hits,notes,code
+G0001,Mauritius,national,country,,,in_progress,,,,,"Seed pass: parliamentary debates, parties, unions, columnists, civil society.",MU
+G0002,National Assembly,national,legislature,G0001,,in_progress,,,,,Unicameral; 62 elected members and best losers.,
+G0003,Port Louis,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.001
+G0004,Pamplemousses,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.002
+G0005,Rivière du Rempart,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.003
+G0006,Flacq,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.004
+G0007,Grand Port,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.005
+G0008,Savanne,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.006
+G0009,Plaines Wilhems,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.007
+G0010,Moka,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.008
+G0011,Black River,county,district,G0001,,skipped,,,,,Local councils not searched.,MUS.009
+G0012,Rodrigues,county,autonomous island,G0001,,skipped,,,,,Local councils not searched.,MUS.010
+G0013,Agaléga,county,outer islands,G0001,,skipped,,,,,Local councils not searched.,MUS.011
+G0014,Saint Brandon,county,outer islands,G0001,,skipped,,,,,Local councils not searched.,MUS.012
