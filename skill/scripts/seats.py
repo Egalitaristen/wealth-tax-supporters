@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -728,6 +728,37 @@ def malaysia():
                  party_order=["MUDA", "PH", "WARISAN", "BEBAS", "BN", "GPS", "GRS", "KDM", "PBM", "PN"],
                  colours={"PH": "e0281f", "BN": "1b3a8c", "PN": "1d6f3e", "GPS": "c9a227", "GRS": "7a5a9c", "WARISAN": "2ea3d8", "MUDA": "111111", "BEBAS": "8a8680"})]
 
+
+
+def israel():
+    """The Knesset (120 seats): the members' page of the 26th Knesset, main.knesset.gov.il/mk/apps/mklobby. It is drawn by script and
+    the Knesset's OData service refuses bursts of requests, so this adapter reads a saved copy of the page's visible text (name line, then
+    faction line) passed with --local URL=FILE (see skill/references/countries/israel.md)."""
+    url = "https://main.knesset.gov.il/mk/apps/mklobby/main/current-knesset-mks/all-current-mks"
+    if url not in LOCAL:
+        sys.exit(f"Israel: open {url} in a browser, save the page text to a file and pass it with --local {url}=FILE")
+    factions = [("הליכוד", "Likud"), ("ישר!", "Yashar"), ("ביחד", "Together (Bennett)"), ("התאחדות הספרדים", "Shas"),
+                ("הציונות הדתית", "Religious Zionism"), ("הרשימה הערבית המאוחדת", "Ra'am"), ("עוצמה יהודית", "Otzma Yehudit"),
+                ("הרשימה המשותפת", "Joint List"), ("יהדות התורה", "United Torah Judaism"), ("ישראל ביתנו", "Yisrael Beiteinu"),
+                ("הדמוקרטים", "The Democrats"), ("זהות", "Zehut")]
+    lines = [x.strip() for x in open(LOCAL[url], encoding="utf-8").read().splitlines()]
+    lines = [x for x in lines if x and not x.startswith("חברי כנסת")]
+    members = []
+    for name, faction in zip(lines, lines[1:]):
+        party = next((en for he, en in factions if faction.startswith(he)), None)
+        if party and not any(name.startswith(he) for he, _ in factions):
+            members.append(dict(name=name, party=party, ref="", place="", start=""))
+    if len(members) != 120:
+        sys.exit(f"Israel: {len(members)} members read, not 120: check the saved page")
+    return [dict(name="Knesset", seats=120, source_url=url,
+                 note="120 seats, elected nationwide on 27 October 2026 (the 26th Knesset); factions as the Knesset lists them.",
+                 role="Member of the Knesset", role_re=r"(?i)member of the knesset|\bMK\b", role_start=r"(?i)(member of the knesset|MK)",
+                 members=members, former=[],
+                 party_order=["Joint List", "Ra'am", "The Democrats", "Yashar", "Together (Bennett)", "Yisrael Beiteinu",
+                              "United Torah Judaism", "Shas", "Likud", "Zehut", "Religious Zionism", "Otzma Yehudit"],
+                 colours={"Joint List": "b3261e", "Ra'am": "2f8f5b", "The Democrats": "d93a5c", "Yashar": "2aa7a1",
+                          "Together (Bennett)": "e08a1e", "Yisrael Beiteinu": "3b5ba5", "United Torah Judaism": "4a4a4a", "Shas": "6b4f2a",
+                          "Likud": "1565c0", "Zehut": "7a5ab3", "Religious Zionism": "8d6e00", "Otzma Yehudit": "c9a227"})]
 
 
 def singapore():
@@ -3121,6 +3152,7 @@ ADAPTERS["uy"] = uruguay
 ADAPTERS["ec"] = ecuador
 ADAPTERS["py"] = paraguay
 ADAPTERS["pe"] = peru
+ADAPTERS["il"] = israel
 ADAPTERS["bo"] = bolivia
 ADAPTERS["cr"] = costa_rica
 

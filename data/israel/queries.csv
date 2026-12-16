@@ -1,0 +1,12 @@
+query_id,run_id,date,language,query,channel,results_opened,leads_added,note
+Q0001,R001,2026-12-16,he,מס עושר הצעת חוק כנסת,web,,,
+Q0002,R001,2026-12-16,he,מס עושר כלכלנים בעד,web,,,
+Q0003,R001,2026-12-16,he,"מס עושר מצע הדמוקרטים / חד""ש / מק""י / מרצ",web,,,
+Q0004,R001,2026-12-16,he,מרכז אדוה מס עושר,web,,,
+Q0005,R001,2026-12-16,he,מס עושר ראיון איש עסקים / טור דעה,web,,,
+Q0006,R001,2026-12-16,ar,ضريبة الثروة الكنيست الجبهة,web,,,
+Q0007,R001,2026-12-16,he,סקר מס עושר,web,,,
+Q0008,R001,2026-12-16,en,Israel wealth tax proposal party platform 2026,web,,,
+Q0009,R001,2026-12-16,en,Israeli signatories G20 tax extreme wealth letter,web,,,
+Q0010,R001,2026-12-16,he,"site search of adva.org, zoha.org.il and maki.org.il for מס עושר",site/api,,,
+Q0011,R001,2026-12-16,he,"Knesset open data: bill, question and agenda titles with מס עושר, מס הון, מס על ההון, עושר",site/api,,,

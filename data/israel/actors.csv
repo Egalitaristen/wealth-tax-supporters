@@ -1,0 +1,13 @@
+actor_id,name,kind,actor_type,other_types,role,affiliation,party,affiliation_actor_id,country,level,location,geo_unit_id,location_source,wikidata_qid,website,status,alive_checked,prominence,notes,added_run,updated,refined
+A0001,Adva Center (מרכז אדוה),organisation,think_tank,,Research centre on equality and social justice in Israel,,,,Israel,national,Israel,G0001,,,https://adva.org,active,na,national,,R001,2026-12-16,
+A0002,Meretz (מרצ),organisation,party,,Left-wing party; merged with Labor into The Democrats in 2024,,,,Israel,national,Israel,G0001,,,,dissolved,na,national,,R001,2026-12-16,
+A0003,"Communist Party of Israel (Maki, מק""י)",organisation,party,,"Jewish-Arab communist party, the core of Hadash",,,,Israel,national,Israel,G0001,,,https://maki.org.il,active,na,national,,R001,2026-12-16,
+A0004,Shlomo Swirski,person,academic,campaigner,Sociologist and founding academic director of the Adva Center,Adva Center,,,Israel,national,Israel,G0001,,Q7058122,,active,y,national,,R001,2026-12-16,
+A0005,Yaron Hoffman-Dishon,person,academic,,Sociologist and researcher at the Adva Center,Adva Center,,,Israel,national,Israel,G0001,,,,active,y,national,,R001,2026-12-16,
+A0006,Barbara Swirski,person,campaigner,,"Adva Center staff member, co-author of its tax report",Adva Center,,,Israel,national,Israel,G0001,,,,active,y,local,,R001,2026-12-16,
+A0007,Dani Filc,person,academic,,"Professor of political science, Ben-Gurion University of the Negev, co-author of the Adva Center's war-financing paper",,,,Israel,national,Israel,G0001,,Q16130915,,active,y,national,,R001,2026-12-16,
+A0008,Yosef M. Edrey,person,legal_tax_professional,academic,"Professor of tax law, University of Haifa (former law dean)",University of Haifa,,,Israel,national,Israel,G0001,,,,active,y,national,,R001,2026-12-16,
+A0009,Arie Krampf,person,academic,,"Political economist, Academic College of Tel Aviv-Yaffo",,,,Israel,national,Israel,G0001,,Q122215845,,active,y,national,,R001,2026-12-16,
+A0010,Aamer Abu-Qarn,person,economist,,"Economist, Ben-Gurion University of the Negev",Ben-Gurion University of the Negev,,,Israel,national,Israel,G0001,,,,active,y,national,,R001,2026-12-16,
+A0011,Arie Arnon,person,economist,,"Professor emeritus of economics, Ben-Gurion University of the Negev",Ben-Gurion University of the Negev,,,Israel,national,Israel,G0001,,Q112467439,,active,y,national,,R001,2026-12-16,
+A0012,Alon Kaplan,person,legal_tax_professional,,Lawyer specialising in trusts and estates,,,,Israel,national,Israel,G0001,,,,active,y,national,,R001,2026-12-16,

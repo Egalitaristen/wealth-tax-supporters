@@ -1,0 +1,247 @@
+geo_unit_id,name,level,unit_type,parent_id,website,sweep_status,swept_run,swept_date,queries_run,hits,notes,code
+G0001,Israel,national,country,,,pending,,,,,,
+G0002,Jerusalem District,region,district,G0001,,pending,,,,,,IL-JM
+G0003,Northern District,region,district,G0001,,pending,,,,,,IL-Z
+G0004,Haifa District,region,district,G0001,,pending,,,,,,IL-HA
+G0005,Central District,region,district,G0001,,pending,,,,,,IL-M
+G0006,Tel Aviv District,region,district,G0001,,pending,,,,,,IL-TA
+G0007,Southern District,region,district,G0001,,pending,,,,,,IL-D
+G0008,Jerusalem Subdistrict,county,subdistrict,G0002,,pending,,,,,,SD11
+G0009,Safed Subdistrict,county,subdistrict,G0003,,pending,,,,,,SD21
+G0010,Kinneret Subdistrict,county,subdistrict,G0003,,pending,,,,,,SD22
+G0011,Jezreel Subdistrict,county,subdistrict,G0003,,pending,,,,,,SD23
+G0012,Acre Subdistrict,county,subdistrict,G0003,,pending,,,,,,SD24
+G0013,Haifa Subdistrict,county,subdistrict,G0004,,pending,,,,,,SD31
+G0014,Hadera Subdistrict,county,subdistrict,G0004,,pending,,,,,,SD32
+G0015,Sharon Subdistrict,county,subdistrict,G0005,,pending,,,,,,SD41
+G0016,Petah Tikva Subdistrict,county,subdistrict,G0005,,pending,,,,,,SD42
+G0017,Ramla Subdistrict,county,subdistrict,G0005,,pending,,,,,,SD43
+G0018,Rehovot Subdistrict,county,subdistrict,G0005,,pending,,,,,,SD44
+G0019,Tel Aviv Subdistrict,county,subdistrict,G0006,,pending,,,,,,SD51
+G0020,Ashkelon Subdistrict,county,subdistrict,G0007,,pending,,,,,,SD61
+G0021,Beersheba Subdistrict,county,subdistrict,G0007,,pending,,,,,,SD62
+G0022,Abu Ghosh,council,local_council,G0008,,pending,,,,,אבו גוש,LA472
+G0023,Bet Shemesh,council,city,G0008,,pending,,,,,בית שמש,LA2610
+G0024,Jerusalem,council,city,G0008,,pending,,,,,ירושלים,LA3000
+G0025,Mateh Yehuda Regional Council,council,regional_council,G0008,,pending,,,,,מטה יהודה,LA5526
+G0026,Mevasseret Ziyyon,council,local_council,G0008,,pending,,,,,מבשרת ציון,LA1015
+G0027,Qiryat Ye'arim,council,local_council,G0008,,pending,,,,,קריית יערים,LA1137
+G0028,Hazor Hagelilit,council,local_council,G0009,,pending,,,,,חצור הגלילית,LA2034
+G0029,Jish(Gush Halav),council,local_council,G0009,,pending,,,,,ג'ש (גוש חלב),LA487
+G0030,Merom HaGalil Regional Council,council,regional_council,G0009,,pending,,,,,מרום הגליל,LA5502
+G0031,Metula,council,local_council,G0009,,pending,,,,,מטולה,LA43
+G0032,Mevo'ot HaHermon Regional Council,council,regional_council,G0009,,pending,,,,,מבואות החרמון,LA5555
+G0033,Qiryat Shemona,council,city,G0009,,pending,,,,,קריית שמונה,LA2800
+G0034,Rosh Pinna,council,local_council,G0009,,pending,,,,,ראש פינה,LA26
+G0035,Tuba-Zangariyye,council,local_council,G0009,,pending,,,,,טובא-זנגרייה,LA962
+G0036,Upper Galilee Regional Council,council,regional_council,G0009,,pending,,,,,הגליל העליון,LA5501
+G0037,Yesud Hama'ala,council,local_council,G0009,,pending,,,,,יסוד המעלה,LA29
+G0038,Zefat,council,city,G0009,,pending,,,,,צפת,LA8000
+G0039,Al-Batuf Regional Council,council,regional_council,G0010,,pending,,,,,אל-בטוף,LA5565
+G0040,Eilabun,council,local_council,G0010,,pending,,,,,עיילבון,LA530
+G0041,Emek HaYarden Regional Council,council,regional_council,G0010,,pending,,,,,עמק הירדן,LA5506
+G0042,Kafar Kama,council,local_council,G0010,,pending,,,,,כפר כמא,LA508
+G0043,Kefar Tavor,council,local_council,G0010,,pending,,,,,כפר תבור,LA47
+G0044,Lower Galilee Regional Council,council,regional_council,G0010,,pending,,,,,הגליל התחתון,LA5503
+G0045,Migdal,council,local_council,G0010,,pending,,,,,מגדל,LA65
+G0046,Mughar,council,city,G0010,,pending,,,,,מגאר,LA481
+G0047,Tiberias,council,city,G0010,,pending,,,,,טבריה,LA6700
+G0048,Yavne'el,council,local_council,G0010,,pending,,,,,יבנאל,LA46
+G0049,Afula,council,city,G0011,,pending,,,,,עפולה,LA7700
+G0050,Basmat Tab'un,council,local_council,G0011,,pending,,,,,בסמת טבעון,LA944
+G0051,Bet She'an,council,city,G0011,,pending,,,,,בית שאן,LA9200
+G0052,Bu'eine-Nujeidat,council,local_council,G0011,,pending,,,,,בועיינה-נוג'ידאת,LA482
+G0053,Bustan al-Marj Regional Council,council,regional_council,G0011,,pending,,,,,בוסתן אל-מרג',LA5566
+G0054,Dabburye,council,local_council,G0011,,pending,,,,,דבורייה,LA489
+G0055,Ein Mahel,council,local_council,G0011,,pending,,,,,עין מאהל,LA532
+G0056,Gilboa Regional Council,council,regional_council,G0011,,pending,,,,,הגלבוע,LA5508
+G0057,Iksal,council,local_council,G0011,,pending,,,,,אכסאל,LA478
+G0058,Ilut,council,local_council,G0011,,pending,,,,,עילוט,LA511
+G0059,Jezreel Valley Regional Council,council,regional_council,G0011,,pending,,,,,עמק יזרעאל,LA5509
+G0060,Ka'abiyye-Tabbash-Ha,council,local_council,G0011,,pending,,,,,כעביה-טבאש-חג'אג'רה,LA978
+G0061,Kafar Kanna,council,local_council,G0011,,pending,,,,,כפר כנא,LA509
+G0062,Megiddo Regional Council,council,regional_council,G0011,,pending,,,,,מגידו,LA5513
+G0063,Meshhed,council,local_council,G0011,,pending,,,,,משהד,LA520
+G0064,Migdal Haemeq,council,city,G0011,,pending,,,,,מגדל העמק,LA874
+G0065,Nazareth,council,city,G0011,,pending,,,,,נצרת,LA7300
+G0066,Nof Hagalil,council,city,G0011,,pending,,,,,נוף הגליל,LA1061
+G0067,Ramat Yishay,council,local_council,G0011,,pending,,,,,רמת ישי,LA122
+G0068,Reine,council,local_council,G0011,,pending,,,,,ריינה,LA542
+G0069,Shibli,council,local_council,G0011,,pending,,,,,שבלי - אום אל-גנם,LA913
+G0070,Tur'an,council,local_council,G0011,,pending,,,,,טורעאן,LA498
+G0071,Valley of Springs Regional Council,council,regional_council,G0011,,pending,,,,,עמק המעיינות,LA5507
+G0072,Yafi,council,local_council,G0011,,pending,,,,,יפיע,LA499
+G0073,Yoqne'am Illit,council,city,G0011,,pending,,,,,יקנעם עילית,LA240
+G0074,Zarzir,council,local_council,G0011,,pending,,,,,זרזיר,LA975
+G0075,Abu Sinan,council,local_council,G0012,,pending,,,,,אבו סנאן,LA473
+G0076,Arrabe,council,city,G0012,,pending,,,,,עראבה,LA531
+G0077,Beit Jann,council,local_council,G0012,,pending,,,,,בית ג'ן,LA480
+G0078,Bi Ne,council,local_council,G0012,,pending,,,,,בענה,LA483
+G0079,Bir El-Maksur,council,local_council,G0012,,pending,,,,,ביר אל-מכסור,LA998
+G0080,Deir Al-Asad,council,local_council,G0012,,pending,,,,,דייר אל-אסד,LA490
+G0081,Deir Hanna,council,local_council,G0012,,pending,,,,,דייר חנא,LA492
+G0082,Fassuta,council,local_council,G0012,,pending,,,,,פסוטה,LA535
+G0083,Hurfeish,council,local_council,G0012,,pending,,,,,חורפיש,LA496
+G0084,I'billin,council,local_council,G0012,,pending,,,,,אעבלין,LA529
+G0085,Judeide-Maker,council,local_council,G0012,,pending,,,,,ג'דיידה-מכר,LA1292
+G0086,Julis,council,local_council,G0012,,pending,,,,,ג'ולס,LA485
+G0087,Kabul,council,local_council,G0012,,pending,,,,,כאבול,LA504
+G0088,Kafar Manda,council,local_council,G0012,,pending,,,,,כפר מנדא,LA510
+G0089,Kafar Yasif,council,local_council,G0012,,pending,,,,,כפר יאסיף,LA507
+G0090,Kaokab Abu Al-Hija,council,local_council,G0012,,pending,,,,,כאוכב אבו אל-היג'א,LA505
+G0091,Karmi'el,council,city,G0012,,pending,,,,,כרמיאל,LA1139
+G0092,Kefar Weradim,council,local_council,G0012,,pending,,,,,כפר ורדים,LA1263
+G0093,Kisra-Sumei,council,local_council,G0012,,pending,,,,,כסרא-סמיע,LA1296
+G0094,Ma'ale Yosef Regional Council,council,regional_council,G0012,,pending,,,,,מעלה יוסף,LA5552
+G0095,Ma'alot-Tarshiha,council,city,G0012,,pending,,,,,מעלות-תרשיחא,LA1063
+G0096,Majd Al-Kurum,council,local_council,G0012,,pending,,,,,מג'ד אל-כרום,LA516
+G0097,Mateh Asher Regional Council,council,regional_council,G0012,,pending,,,,,מטה אשר,LA5504
+G0098,Mazra'a,council,local_council,G0012,,pending,,,,,מזרעה,LA517
+G0099,Mi'elya,council,local_council,G0012,,pending,,,,,מעיליא,LA518
+G0100,Misgav Regional Council,council,regional_council,G0012,,pending,,,,,משגב,LA5556
+G0101,Nahariyya,council,city,G0012,,pending,,,,,נהרייה,LA9100
+G0102,Nahef,council,local_council,G0012,,pending,,,,,נחף,LA522
+G0103,Peqi'in (Buqei'a),council,local_council,G0012,,pending,,,,,פקיעין (בוקייעה),LA536
+G0104,Rame,council,local_council,G0012,,pending,,,,,ראמה,LA543
+G0105,Sajur,council,local_council,G0012,,pending,,,,,סאג'ור,LA525
+G0106,Sakhnin,council,city,G0012,,pending,,,,,סח'נין,LA7500
+G0107,Sha'ab,council,local_council,G0012,,pending,,,,,שעב,LA538
+G0108,Shefar'am,council,city,G0012,,pending,,,,,שפרעם,LA8800
+G0109,Shelomi,council,local_council,G0012,,pending,,,,,שלומי,LA812
+G0110,Tamra,council,city,G0012,,pending,,,,,טמרה,LA8900
+G0111,Yanuh-Jat,council,local_council,G0012,,pending,,,,,יאנוח-ג'ת,LA1295
+G0112,Yirka,council,local_council,G0012,,pending,,,,,ירכא,LA502
+G0113,Daliyat Al-Karmel,council,local_council,G0013,,pending,,,,,דאלית אל-כרמל,LA494
+G0114,Haifa,council,city,G0013,,pending,,,,,חיפה,LA4000
+G0115,Isifya,council,local_council,G0013,,pending,,,,,עספיא,LA534
+G0116,Nesher,council,city,G0013,,pending,,,,,נשר,LA2500
+G0117,Qiryat Atta,council,city,G0013,,pending,,,,,קריית אתא,LA6800
+G0118,Qiryat Bialik,council,city,G0013,,pending,,,,,קריית ביאליק,LA9500
+G0119,Qiryat Motzkin,council,city,G0013,,pending,,,,,קריית מוצקין,LA8200
+G0120,Qiryat Tiv'on,council,local_council,G0013,,pending,,,,,קריית טבעון,LA2300
+G0121,Qiryat Yam,council,city,G0013,,pending,,,,,קריית ים,LA9600
+G0122,Rekhasim,council,local_council,G0013,,pending,,,,,רכסים,LA922
+G0123,Tirat Karmel,council,city,G0013,,pending,,,,,טירת כרמל,LA2100
+G0124,Zevulun Regional Council,council,regional_council,G0013,,pending,,,,,זבולון,LA5512
+G0125,Alona Regional Council,council,regional_council,G0014,,pending,,,,,אלונה,LA5545
+G0126,Ar'ara,council,local_council,G0014,,pending,,,,,ערערה,LA637
+G0127,Baqa Al-Gharbiyye,council,city,G0014,,pending,,,,,באקה אל-גרביה,LA6000
+G0128,Basma,council,local_council,G0014,,pending,,,,,"בסמ""ה",LA1326
+G0129,Binyamina,council,local_council,G0014,,pending,,,,,בנימינה-גבעת עדה,LA9800
+G0130,Fureidis,council,local_council,G0014,,pending,,,,,פוריידיס,LA537
+G0131,Hadera,council,city,G0014,,pending,,,,,חדרה,LA6500
+G0132,Harish,council,city,G0014,,pending,,,,,חריש,LA1247
+G0133,Hof HaCarmel Regional Council,council,regional_council,G0014,,pending,,,,,חוף הכרמל,LA5515
+G0134,Jaat,council,local_council,G0014,,pending,,,,,ג'ת,LA628
+G0135,Jisr Az-Zarqa,council,local_council,G0014,,pending,,,,,ג'סר א-זרקא,LA541
+G0136,Kafar Qara,council,city,G0014,,pending,,,,,כפר קרע,LA654
+G0137,Ma'ale Iron,council,local_council,G0014,,pending,,,,,מעלה עירון,LA1327
+G0138,Menashe Regional Council,council,regional_council,G0014,,pending,,,,,מנשה,LA5514
+G0139,Or Aqiva,council,city,G0014,,pending,,,,,אור עקיבא,LA1020
+G0140,Pardes Hanna-Karkur,council,local_council,G0014,,pending,,,,,פרדס חנה-כרכור,LA7800
+G0141,Umm Al-Fahm,council,city,G0014,,pending,,,,,אום אל-פחם,LA2710
+G0142,Zikhron Ya'aqov,council,local_council,G0014,,pending,,,,,זכרון יעקב,LA9300
+G0143,Elyakhin,council,local_council,G0015,,pending,,,,,אליכין,LA41
+G0144,Even Yehuda,council,local_council,G0015,,pending,,,,,אבן יהודה,LA182
+G0145,Hefer Valley Regional Council,council,regional_council,G0015,,pending,,,,,עמק חפר,LA5516
+G0146,Hof HaSharon Regional Council,council,regional_council,G0015,,pending,,,,,חוף השרון,LA5519
+G0147,Kefar Yona,council,city,G0015,,pending,,,,,כפר יונה,LA168
+G0148,Lev HaSharon Regional Council,council,regional_council,G0015,,pending,,,,,לב השרון,LA5518
+G0149,Netanya,council,city,G0015,,pending,,,,,נתניה,LA7400
+G0150,Pardesiyya,council,local_council,G0015,,pending,,,,,פרדסייה,LA171
+G0151,Qadima-Zoran,council,local_council,G0015,,pending,,,,,קדימה-צורן,LA195
+G0152,Qalansawe,council,city,G0015,,pending,,,,,קלנסווה,LA638
+G0153,Tayibe,council,city,G0015,,pending,,,,,טייבה,LA2730
+G0154,Tel Mond,council,local_council,G0015,,pending,,,,,תל מונד,LA154
+G0155,Tire,council,city,G0015,,pending,,,,,טירה,LA2720
+G0156,Zemer,council,local_council,G0015,,pending,,,,,זמר,LA1290
+G0157,Drom HaSharon Regional Council,council,regional_council,G0016,,pending,,,,,דרום השרון,LA5520
+G0158,El'ad,council,city,G0016,,pending,,,,,אלעד,LA1309
+G0159,Ganne Tiqwa,council,city,G0016,,pending,,,,,גני תקווה,LA229
+G0160,Giv'at Shemu'el,council,city,G0016,,pending,,,,,גבעת שמואל,LA681
+G0161,Hod Hasharon,council,city,G0016,,pending,,,,,הוד השרון,LA9700
+G0162,Jaljulye,council,local_council,G0016,,pending,,,,,ג'לג'וליה,LA627
+G0163,Kafar Bara,council,local_council,G0016,,pending,,,,,כפר ברא,LA633
+G0164,Kafar Qasem,council,city,G0016,,pending,,,,,כפר קאסם,LA634
+G0165,Kefar Sava,council,city,G0016,,pending,,,,,כפר סבא,LA6900
+G0166,Kochav Yair Tsur Yi,council,local_council,G0016,,pending,,,,,כוכב יאיר,LA1224
+G0167,Petah Tiqwa,council,city,G0016,,pending,,,,,פתח תקווה,LA7900
+G0168,Ra'anana,council,city,G0016,,pending,,,,,רעננה,LA8700
+G0169,Rosh Haayin,council,city,G0016,,pending,,,,,ראש העין,LA2640
+G0170,Savyon,council,local_council,G0016,,pending,,,,,סביון,LA587
+G0171,Yehud-Monoson,council,city,G0016,,pending,,,,,יהוד-מונוסון,LA9400
+G0172,Be'er Ya'aqov,council,city,G0017,,pending,,,,,באר יעקב,LA2530
+G0173,Bet Dagan,council,local_council,G0017,,pending,,,,,בית דגן,LA466
+G0174,Gezer Regional Council,council,regional_council,G0017,,pending,,,,,גזר,LA5530
+G0175,Hevel Modi'in Regional Council,council,regional_council,G0017,,pending,,,,,חבל מודיעין,LA5525
+G0176,Lod,council,city,G0017,,pending,,,,,לוד,LA7000
+G0177,Modi'in-Makkabbim-Re,council,city,G0017,,pending,,,,,מודיעין-מכבים-רעות,LA1200
+G0178,Ramla,council,city,G0017,,pending,,,,,רמלה,LA8500
+G0179,Sdot Dan Regional Council,council,regional_council,G0017,,pending,,,,,שדות דן,LA5540
+G0180,Shoham,council,local_council,G0017,,pending,,,,,שוהם,LA1304
+G0181,Bene Ayish,council,local_council,G0018,,pending,,,,,"בני עי""ש",LA1066
+G0182,Brenner Regional Council,council,regional_council,G0018,,pending,,,,,ברנר,LA5528
+G0183,Gan Rave Regional Council,council,regional_council,G0018,,pending,,,,,גן רווה,LA5527
+G0184,Gan Yavne,council,local_council,G0018,,pending,,,,,גן יבנה,LA166
+G0185,Gedera,council,local_council,G0018,,pending,,,,,גדרה,LA2550
+G0186,Gederot Regional Council,council,regional_council,G0018,,pending,,,,,גדרות,LA5532
+G0187,Hevel Yavne Regional Council,council,regional_council,G0018,,pending,,,,,חבל יבנה,LA5529
+G0188,Mazkeret Batya,council,local_council,G0018,,pending,,,,,מזכרת בתיה,LA28
+G0189,Nahal Sorek Regional Council,council,regional_council,G0018,,pending,,,,,נחל שורק,LA5531
+G0190,Nes Ziyyona,council,city,G0018,,pending,,,,,נס ציונה,LA7200
+G0191,Qiryat Eqron,council,local_council,G0018,,pending,,,,,קריית עקרון,LA469
+G0192,Rehovot,council,city,G0018,,pending,,,,,רחובות,LA8400
+G0193,Rishon Leziyyon,council,city,G0018,,pending,,,,,ראשון לציון,LA8300
+G0194,Yavne,council,city,G0018,,pending,,,,,יבנה,LA2660
+G0195,Azor,council,local_council,G0019,,pending,,,,,אזור,LA565
+G0196,Bat Yam,council,city,G0019,,pending,,,,,בת ים,LA6200
+G0197,Bene Beraq,council,city,G0019,,pending,,,,,בני ברק,LA6100
+G0198,Giv'atayim,council,city,G0019,,pending,,,,,גבעתיים,LA6300
+G0199,Herzeliyya,council,city,G0019,,pending,,,,,הרצלייה,LA6400
+G0200,Holon,council,city,G0019,,pending,,,,,חולון,LA6600
+G0201,Kefar Shemaryahu,council,local_council,G0019,,pending,,,,,כפר שמריהו,LA267
+G0202,Or Yehuda,council,city,G0019,,pending,,,,,אור יהודה,LA2400
+G0203,Qiryat Ono,council,city,G0019,,pending,,,,,קריית אונו,LA2620
+G0204,Ramat Gan,council,city,G0019,,pending,,,,,רמת גן,LA8600
+G0205,Ramat Hasharon,council,city,G0019,,pending,,,,,רמת השרון,LA2650
+G0206,Tel Aviv - Yafo,council,city,G0019,,pending,,,,,תל אביב -יפו,LA5000
+G0207,Ashdod,council,city,G0020,,pending,,,,,אשדוד,LA70
+G0208,Ashqelon,council,city,G0020,,pending,,,,,אשקלון,LA7100
+G0209,Be'er Tuvia Regional Council,council,regional_council,G0020,,pending,,,,,באר טוביה,LA5533
+G0210,Hof Ashkelon Regional Council,council,regional_council,G0020,,pending,,,,,חוף אשקלון,LA5536
+G0211,Lakhish Regional Council,council,regional_council,G0020,,pending,,,,,לכיש,LA5550
+G0212,Qiryat Gat,council,city,G0020,,pending,,,,,קריית גת,LA2630
+G0213,Qiryat Mal'akhi,council,city,G0020,,pending,,,,,קריית מלאכי,LA1034
+G0214,Sederot,council,city,G0020,,pending,,,,,שדרות,LA1031
+G0215,Sha'ar HaNegev Regional Council,council,regional_council,G0020,,pending,,,,,שער הנגב,LA5537
+G0216,Shafir Regional Council,council,regional_council,G0020,,pending,,,,,שפיר,LA5534
+G0217,Yoav Regional Council,council,regional_council,G0020,,pending,,,,,יואב,LA5535
+G0218,Al-Kasom Regional Council,council,regional_council,G0021,,pending,,,,,אל קסום,LA5569
+G0219,Ar'ara-Banegev,council,local_council,G0021,,pending,,,,,ערערה-בנגב,LA1192
+G0220,Arad,council,city,G0021,,pending,,,,,ערד,LA2560
+G0221,Be'er Sheva,council,city,G0021,,pending,,,,,באר שבע,LA9000
+G0222,Bnei Shimon Regional Council,council,regional_council,G0021,,pending,,,,,בני שמעון,LA5541
+G0223,Central Arava Regional Council,council,regional_council,G0021,,pending,,,,,הערבה התיכונה,LA5554
+G0224,Dimona,council,city,G0021,,pending,,,,,דימונה,LA2200
+G0225,Elat,council,city,G0021,,pending,,,,,אילת,LA2600
+G0226,Eshkol Regional Council,council,regional_council,G0021,,pending,,,,,אשכול,LA5538
+G0227,Hevel Eilot Regional Council,council,regional_council,G0021,,pending,,,,,חבל אילות,LA5553
+G0228,Hura,council,local_council,G0021,,pending,,,,,חורה,LA1303
+G0229,Kuseife,council,local_council,G0021,,pending,,,,,כסיפה,LA1059
+G0230,Laqye,council,local_council,G0021,,pending,,,,,לקיה,LA1060
+G0231,Lehavim,council,local_council,G0021,,pending,,,,,להבים,LA1271
+G0232,Merhavim Regional Council,council,regional_council,G0021,,pending,,,,,מרחבים,LA5542
+G0233,Metar,council,local_council,G0021,,pending,,,,,מיתר,LA1268
+G0234,Mizpe Ramon,council,local_council,G0021,,pending,,,,,מצפה רמון,LA99
+G0235,Netivot,council,city,G0021,,pending,,,,,נתיבות,LA246
+G0236,Neve Midbar Regional Council,council,regional_council,G0021,,pending,,,,,נווה מדבר,LA5568
+G0237,Ofaqim,council,city,G0021,,pending,,,,,אופקים,LA31
+G0238,Omer,council,local_council,G0021,,pending,,,,,עומר,LA666
+G0239,Rahat,council,city,G0021,,pending,,,,,רהט,LA1161
+G0240,Ramat Negev Regional Council,council,regional_council,G0021,,pending,,,,,רמת נגב,LA5548
+G0241,Sdot Negev Regional Council,council,regional_council,G0021,,pending,,,,,שדות נגב,LA5539
+G0242,Segev-Shalom,council,local_council,G0021,,pending,,,,,שגב-שלום,LA1286
+G0243,Tamar Regional Council,council,regional_council,G0021,,pending,,,,,תמר,LA5551
+G0244,Tel Sheva,council,local_council,G0021,,pending,,,,,תל שבע,LA1054
+G0245,Yeroham,council,local_council,G0021,,pending,,,,,ירוחם,LA831
+G0246,Neot Hovav,council,local_council,G0021,,pending,,,,,נאות חובב,LA1770

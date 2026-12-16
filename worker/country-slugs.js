@@ -40,6 +40,7 @@ export default {
   'hu': 'hungary',
   'id': 'indonesia',
   'ie': 'ireland',
+  'il': 'israel',
   'in': 'india',
   'ir': 'iran',
   'is': 'iceland',

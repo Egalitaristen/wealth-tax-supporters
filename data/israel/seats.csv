@@ -1,0 +1,13 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,Joint List,11,b3261e,1
+S0002,B0001,Ra'am,8,2f8f5b,2
+S0003,B0001,The Democrats,8,d93a5c,3
+S0004,B0001,Yashar,21,2aa7a1,4
+S0005,B0001,Together (Bennett),12,e08a1e,5
+S0006,B0001,Yisrael Beiteinu,7,3b5ba5,6
+S0007,B0001,United Torah Judaism,7,4a4a4a,7
+S0008,B0001,Shas,6,6b4f2a,8
+S0009,B0001,Likud,27,1565c0,9
+S0010,B0001,Zehut,1,7a5ab3,10
+S0011,B0001,Religious Zionism,5,8d6e00,11
+S0012,B0001,Otzma Yehudit,7,c9a227,12
