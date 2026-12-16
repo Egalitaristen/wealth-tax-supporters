@@ -1,0 +1,8 @@
+{
+  "name": "Israel",
+  "iso2": "IL",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Seed pass (national level; Hebrew, Arabic and English). Register: the 6 districts, the 14 sub-districts and 225 local authorities of the Interior Ministry's list (data.gov.il), with sub-district codes from the Central Bureau of Statistics locality list (Tel Aviv's three codes and Nazareth's merged as the map draws them). Authorities in the West Bank and the Golan, occupied territories, are left out; East Jerusalem falls inside the Jerusalem district as the source draws it. No local sweep. Map: geoBoundaries gbOpen ISR ADM2 (CC0), 14 sub-districts, Golan left out. Knesset: 120 members of the 26th Knesset read from the Knesset's members page on 16 December 2026; no supporter in the register sits there, so no seat is lit. Israel has never had a net wealth tax (the property tax on land, set to zero in 2000, was not one). The Knesset plenary record was not searched: its data service refused further requests. No poll on a wealth tax was found."
+}

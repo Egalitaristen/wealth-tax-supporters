@@ -1,0 +1,7 @@
+link_id,from_actor_id,to_actor_id,link_type,evidence_id,source_url,note
+L0001,A0004,A0001,works_for,,https://adva.org/he/wealthtax-interview/,Adva Center author
+L0002,A0005,A0001,works_for,,https://adva.org/he/wealthtax-interview/,Adva Center author
+L0003,A0006,A0001,works_for,,https://adva.org/he/wealthtax-interview/,Adva Center author
+L0004,A0007,A0001,member_of,,https://adva.org/wp-content/uploads/2023/12/financing-war2023-taxation-budget.pdf,Named in the paper's list of the centre's members
+L0005,A0009,A0010,co_author,,https://www.ariekrampf.com/wp-content/uploads/2023/09/%D7%A6%D7%95%D7%95%D7%AA-%D7%9B%D7%9C%D7%9B%D7%9C%D7%94-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%A4%D7%99%D7%A1%D7%A7%D7%9C%D7%99%D7%AA-%D7%91%D7%AA%D7%A0%D7%90%D7%99%D7%9D-%D7%A9%D7%9C-%D7%97%D7%95%D7%A8-%D7%95%D7%93%D7%90%D7%95%D7%AA_.pdf,April 2020 position paper
+L0006,A0009,A0011,co_author,,https://www.ariekrampf.com/wp-content/uploads/2023/09/%D7%A6%D7%95%D7%95%D7%AA-%D7%9B%D7%9C%D7%9B%D7%9C%D7%94-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%A4%D7%99%D7%A1%D7%A7%D7%9C%D7%99%D7%AA-%D7%91%D7%AA%D7%A0%D7%90%D7%99%D7%9D-%D7%A9%D7%9C-%D7%97%D7%95%D7%A8-%D7%95%D7%93%D7%90%D7%95%D7%AA_.pdf,April 2020 position paper

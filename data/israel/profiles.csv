@@ -1,0 +1,4 @@
+profile_id,actor_id,platform,url,source,checked
+P00001,A0001,website,https://adva.org,actors.csv website column,2026-12-16
+P00002,A0003,website,https://maki.org.il,actors.csv website column,2026-12-16
+P00003,A0009,website,https://www.ariekrampf.com/,Wikidata Q122215845,2026-12-16
