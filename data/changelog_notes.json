@@ -1,4 +1,17 @@
 {
+  "2026-12-16": {
+    "summary": "Official parliamentary records were read for Portugal, Greece, Czechia, Slovenia and Poland, adding 17 supporters, and Sweden, the United States and the pending bills were re-checked.",
+    "items": [
+      {"kind": "added", "text": "Portugal: eight supporters and 35 statements from the Assembly's plenary records and the budget amendments of Bloco de Esquerda, Livre and PCP. Three seats now show on the chart. Pedro Filipe Soares is no longer excluded, because his 2011 speech states the tax outright."},
+      {"kind": "added", "text": "Greece: four supporters, Nikolaos Syrmalenios, Kalliopi Vetta, Zoe Konstantopoulou and Sokratis Famellos, with five statements from Hellenic Parliament plenary minutes."},
+      {"kind": "added", "text": "Czechia: Vojtěch Filip, who moved a 2011 Chamber resolution for an EU-wide wealth tax, and Irena Ferčíková Konečná, who called in January 2026 for taxing superwealth."},
+      {"kind": "added", "text": "Slovenia: Luka Mesec, Matej Tašner Vatovec and Soniboj Knežak, found by searching all 1,110 Assembly transcripts, plus a new statement by Miha Kordiš."},
+      {"kind": "added", "text": "United States: Heather Boushey, Alexis Goldstein and Brad Sherman, three more statements for people already listed, and nine new tracked documents."},
+      {"kind": "added", "text": "Sweden: the Sjuhärad Social Democratic district's motion for a wealth tax, and six new leads from union congress files."},
+      {"kind": "improved", "text": "Poland, Czechia and Slovenia now have records guides and tracked documents. Poland's Sejm record of 2011 to 2026 shows no wealth-tax supporter. Slovakia's National Council record could not be read because it blocks automated access."},
+      {"kind": "corrected", "text": "Sweden: the motion on a wealth tax (2926) was rejected on 9 December 2026. Other pending bills, polls and links were re-read and dated 15 December."}
+    ]
+  },
   "2026-12-15": {
     "summary": "Belgium gains three supporters and eight statements, seat charts are checked against the parliaments' own lists, and the Colombian and Norwegian pages follow this week's votes.",
     "items": [
