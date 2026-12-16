@@ -1,0 +1,9 @@
+profile_id,actor_id,platform,url,source,checked
+P00001,A0002,website,https://www.oxfam.org/,Wikidata Q267941,2026-12-16
+P00002,A0002,x,https://x.com/Oxfam,Wikidata Q267941,2026-12-16
+P00003,A0002,instagram,https://www.instagram.com/oxfaminternational/,Wikidata Q267941,2026-12-16
+P00004,A0002,facebook,https://www.facebook.com/Oxfam,Wikidata Q267941,2026-12-16
+P00005,A0002,youtube,https://www.youtube.com/channel/UCP19oUtmzamYAOTuOpTfThg,Wikidata Q267941,2026-12-16
+P00006,A0002,wikipedia,https://en.wikipedia.org/wiki/Oxfam,Wikidata Q267941,2026-12-16
+P00007,A0011,wikipedia,https://en.wikipedia.org/wiki/Sujita_Shakya,Wikidata Q107026741,2026-12-16
+P00008,A0012,wikipedia,https://en.wikipedia.org/wiki/Minendra_Rijal,Wikidata Q17388671,2026-12-16

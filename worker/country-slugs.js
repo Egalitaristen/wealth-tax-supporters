@@ -99,4 +99,5 @@ export default {
   'za': 'south-africa',
   'zm': 'zambia',
   'zw': 'zimbabwe',
+  'np': 'nepal',
 };

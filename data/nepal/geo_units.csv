@@ -1,0 +1,839 @@
+geo_unit_id,name,level,unit_type,parent_id,website,sweep_status,swept_run,swept_date,queries_run,hits,notes,code
+G0001,Nepal,national,country,,,pending,,,,,,NPL
+G0002,Koshi,region,province,G0001,,pending,,,,,,NPL.001
+G0003,Madhesh,region,province,G0001,,pending,,,,,,NPL.002
+G0004,Bagmati,region,province,G0001,,pending,,,,,,NPL.003
+G0005,Gandaki,region,province,G0001,,pending,,,,,,NPL.004
+G0006,Lumbini,region,province,G0001,,pending,,,,,,NPL.005
+G0007,Karnali,region,province,G0001,,pending,,,,,,NPL.006
+G0008,Sudur Paschim,region,province,G0001,,pending,,,,,,NPL.007
+G0009,Taplejung,county,district,G0002,,pending,,,,,,NPL.001.001
+G0010,Panchthar,county,district,G0002,,pending,,,,,,NPL.001.002
+G0011,Ilam,county,district,G0002,,pending,,,,,,NPL.001.003
+G0012,Jhapa,county,district,G0002,,pending,,,,,,NPL.001.004
+G0013,Morang,county,district,G0002,,pending,,,,,,NPL.001.005
+G0014,Sunsari,county,district,G0002,,pending,,,,,,NPL.001.006
+G0015,Dhankuta,county,district,G0002,,pending,,,,,,NPL.001.007
+G0016,Terhathum,county,district,G0002,,pending,,,,,,NPL.001.008
+G0017,Sankhuwasabha,county,district,G0002,,pending,,,,,,NPL.001.009
+G0018,Bhojpur,county,district,G0002,,pending,,,,,,NPL.001.010
+G0019,Solukhumbu,county,district,G0002,,pending,,,,,,NPL.001.011
+G0020,Khotang,county,district,G0002,,pending,,,,,,NPL.001.012
+G0021,Okhaldhunga,county,district,G0002,,pending,,,,,,NPL.001.013
+G0022,Udayapur,county,district,G0002,,pending,,,,,,NPL.001.014
+G0023,Saptari,county,district,G0003,,pending,,,,,,NPL.002.001
+G0024,Siraha,county,district,G0003,,pending,,,,,,NPL.002.002
+G0025,Dhanusa,county,district,G0003,,pending,,,,,,NPL.002.003
+G0026,Mahottari,county,district,G0003,,pending,,,,,,NPL.002.004
+G0027,Sarlahi,county,district,G0003,,pending,,,,,,NPL.002.005
+G0028,Rautahat,county,district,G0003,,pending,,,,,,NPL.002.006
+G0029,Bara,county,district,G0003,,pending,,,,,,NPL.002.007
+G0030,Parsa,county,district,G0003,,pending,,,,,,NPL.002.008
+G0031,Sindhuli,county,district,G0004,,pending,,,,,,NPL.003.001
+G0032,Ramechhap,county,district,G0004,,pending,,,,,,NPL.003.002
+G0033,Dolakha,county,district,G0004,,pending,,,,,,NPL.003.003
+G0034,Sindhupalchok,county,district,G0004,,pending,,,,,,NPL.003.004
+G0035,Kavrepalanchok,county,district,G0004,,pending,,,,,,NPL.003.005
+G0036,Lalitpur,county,district,G0004,,pending,,,,,,NPL.003.006
+G0037,Bhaktapur,county,district,G0004,,pending,,,,,,NPL.003.007
+G0038,Kathmandu,county,district,G0004,,pending,,,,,,NPL.003.008
+G0039,Nuwakot,county,district,G0004,,pending,,,,,,NPL.003.009
+G0040,Rasuwa,county,district,G0004,,pending,,,,,,NPL.003.010
+G0041,Dhading,county,district,G0004,,pending,,,,,,NPL.003.011
+G0042,Makwanpur,county,district,G0004,,pending,,,,,,NPL.003.012
+G0043,Chitawan,county,district,G0004,,pending,,,,,,NPL.003.013
+G0044,Gorkha,county,district,G0005,,pending,,,,,,NPL.004.001
+G0045,Lamjung,county,district,G0005,,pending,,,,,,NPL.004.002
+G0046,Manang,county,district,G0005,,pending,,,,,,NPL.004.003
+G0047,Kaski,county,district,G0005,,pending,,,,,,NPL.004.004
+G0048,Tanahu,county,district,G0005,,pending,,,,,,NPL.004.005
+G0049,Syangja,county,district,G0005,,pending,,,,,,NPL.004.006
+G0050,Parbat,county,district,G0005,,pending,,,,,,NPL.004.007
+G0051,Baglung,county,district,G0005,,pending,,,,,,NPL.004.008
+G0052,Myagdi,county,district,G0005,,pending,,,,,,NPL.004.009
+G0053,Mustang,county,district,G0005,,pending,,,,,,NPL.004.010
+G0054,Nawalparasi East,county,district,G0005,,pending,,,,,,NPL.004.011
+G0055,Palpa,county,district,G0006,,pending,,,,,,NPL.005.001
+G0056,Nawalparasi West,county,district,G0006,,pending,,,,,,NPL.005.002
+G0057,Rupandehi,county,district,G0006,,pending,,,,,,NPL.005.003
+G0058,Kapilbastu,county,district,G0006,,pending,,,,,,NPL.005.004
+G0059,Arghakhanchi,county,district,G0006,,pending,,,,,,NPL.005.005
+G0060,Gulmi,county,district,G0006,,pending,,,,,,NPL.005.006
+G0061,Rukum East,county,district,G0006,,pending,,,,,,NPL.005.007
+G0062,Rolpa,county,district,G0006,,pending,,,,,,NPL.005.008
+G0063,Pyuthan,county,district,G0006,,pending,,,,,,NPL.005.009
+G0064,Dang,county,district,G0006,,pending,,,,,,NPL.005.010
+G0065,Banke,county,district,G0006,,pending,,,,,,NPL.005.011
+G0066,Bardiya,county,district,G0006,,pending,,,,,,NPL.005.012
+G0067,Rukum West,county,district,G0007,,pending,,,,,,NPL.006.001
+G0068,Salyan,county,district,G0007,,pending,,,,,,NPL.006.002
+G0069,Surkhet,county,district,G0007,,pending,,,,,,NPL.006.003
+G0070,Jajarkot,county,district,G0007,,pending,,,,,,NPL.006.004
+G0071,Dailekh,county,district,G0007,,pending,,,,,,NPL.006.005
+G0072,Dolpa,county,district,G0007,,pending,,,,,,NPL.006.006
+G0073,Jumla,county,district,G0007,,pending,,,,,,NPL.006.007
+G0074,Kalikot,county,district,G0007,,pending,,,,,,NPL.006.008
+G0075,Mugu,county,district,G0007,,pending,,,,,,NPL.006.009
+G0076,Humla,county,district,G0007,,pending,,,,,,NPL.006.010
+G0077,Bajhang,county,district,G0008,,pending,,,,,,NPL.007.001
+G0078,Bajura,county,district,G0008,,pending,,,,,,NPL.007.002
+G0079,Achham,county,district,G0008,,pending,,,,,,NPL.007.003
+G0080,Doti,county,district,G0008,,pending,,,,,,NPL.007.004
+G0081,Kailali,county,district,G0008,,pending,,,,,,NPL.007.005
+G0082,Kanchanpur,county,district,G0008,,pending,,,,,,NPL.007.006
+G0083,Dadeldhura,county,district,G0008,,pending,,,,,,NPL.007.007
+G0084,Baitadi,county,district,G0008,,pending,,,,,,NPL.007.008
+G0085,Darchula,county,district,G0008,,pending,,,,,,NPL.007.009
+G0086,Phungling,council,local level,G0009,,pending,,,,,,NPL.001.001.001
+G0087,Phaktanlung,council,local level,G0009,,pending,,,,,,NPL.001.001.002
+G0088,Mikwakhola,council,local level,G0009,,pending,,,,,,NPL.001.001.003
+G0089,Sirijanga,council,local level,G0009,,pending,,,,,,NPL.001.001.004
+G0090,Meringden,council,local level,G0009,,pending,,,,,,NPL.001.001.005
+G0091,Maiwakhola,council,local level,G0009,,pending,,,,,,NPL.001.001.006
+G0092,Aatharai Tribeni,council,local level,G0009,,pending,,,,,,NPL.001.001.007
+G0093,Pathivara Yangwarak,council,local level,G0009,,pending,,,,,,NPL.001.001.008
+G0094,Sidingba,council,local level,G0009,,pending,,,,,,NPL.001.001.009
+G0095,Phidim,council,local level,G0010,,pending,,,,,,NPL.001.002.001
+G0096,Hilihan,council,local level,G0010,,pending,,,,,,NPL.001.002.002
+G0097,Yangbarak,council,local level,G0010,,pending,,,,,,NPL.001.002.003
+G0098,Falelung,council,local level,G0010,,pending,,,,,,NPL.001.002.004
+G0099,Kummayak,council,local level,G0010,,pending,,,,,,NPL.001.002.005
+G0100,Falgunanda,council,local level,G0010,,pending,,,,,,NPL.001.002.006
+G0101,Tumbewa,council,local level,G0010,,pending,,,,,,NPL.001.002.007
+G0102,Miklajung,council,local level,G0010,,pending,,,,,,NPL.001.002.008
+G0103,Deumai,council,local level,G0011,,pending,,,,,,NPL.001.003.001
+G0104,Illam,council,local level,G0011,,pending,,,,,,NPL.001.003.002
+G0105,Suryodaya,council,local level,G0011,,pending,,,,,,NPL.001.003.003
+G0106,Mai,council,local level,G0011,,pending,,,,,,NPL.001.003.004
+G0107,Fakfokathum,council,local level,G0011,,pending,,,,,,NPL.001.003.005
+G0108,Sandakpur,council,local level,G0011,,pending,,,,,,NPL.001.003.006
+G0109,Mai Jogmai,council,local level,G0011,,pending,,,,,,NPL.001.003.007
+G0110,Chulachuli,council,local level,G0011,,pending,,,,,,NPL.001.003.008
+G0111,Mangsebung,council,local level,G0011,,pending,,,,,,NPL.001.003.009
+G0112,Rong,council,local level,G0011,,pending,,,,,,NPL.001.003.010
+G0113,Damak,council,local level,G0012,,pending,,,,,,NPL.001.004.001
+G0114,Shivasatakshi,council,local level,G0012,,pending,,,,,,NPL.001.004.002
+G0115,Kankai,council,local level,G0012,,pending,,,,,,NPL.001.004.003
+G0116,Arjundhara,council,local level,G0012,,pending,,,,,,NPL.001.004.004
+G0117,Mechinagar,council,local level,G0012,,pending,,,,,,NPL.001.004.005
+G0118,Gauradaha,council,local level,G0012,,pending,,,,,,NPL.001.004.006
+G0119,Birtamod,council,local level,G0012,,pending,,,,,,NPL.001.004.007
+G0120,Bhadrapur,council,local level,G0012,,pending,,,,,,NPL.001.004.008
+G0121,Kamal,council,local level,G0012,,pending,,,,,,NPL.001.004.009
+G0122,Buddhashanti,council,local level,G0012,,pending,,,,,,NPL.001.004.010
+G0123,Gauriganj,council,local level,G0012,,pending,,,,,,NPL.001.004.011
+G0124,Jhapa,council,local level,G0012,,pending,,,,,,NPL.001.004.012
+G0125,Barhadashi,council,local level,G0012,,pending,,,,,,NPL.001.004.013
+G0126,Haldibari,council,local level,G0012,,pending,,,,,,NPL.001.004.014
+G0127,Kachanakawal,council,local level,G0012,,pending,,,,,,NPL.001.004.015
+G0128,Biratnagar,council,local level,G0013,,pending,,,,,,NPL.001.005.001
+G0129,Letang,council,local level,G0013,,pending,,,,,,NPL.001.005.002
+G0130,Sundarharaicha,council,local level,G0013,,pending,,,,,,NPL.001.005.003
+G0131,Belbari,council,local level,G0013,,pending,,,,,,NPL.001.005.004
+G0132,Pathari Shanishchare,council,local level,G0013,,pending,,,,,,NPL.001.005.005
+G0133,Urlabari,council,local level,G0013,,pending,,,,,,NPL.001.005.006
+G0134,Rangeli,council,local level,G0013,,pending,,,,,,NPL.001.005.007
+G0135,Sunwarshi,council,local level,G0013,,pending,,,,,,NPL.001.005.008
+G0136,Ratuwamai,council,local level,G0013,,pending,,,,,,NPL.001.005.009
+G0137,Kerabari,council,local level,G0013,,pending,,,,,,NPL.001.005.010
+G0138,Miklajung,council,local level,G0013,,pending,,,,,,NPL.001.005.011
+G0139,Kanepokhari,council,local level,G0013,,pending,,,,,,NPL.001.005.012
+G0140,Budhiganga,council,local level,G0013,,pending,,,,,,NPL.001.005.013
+G0141,Gramthan,council,local level,G0013,,pending,,,,,,NPL.001.005.014
+G0142,Katahari,council,local level,G0013,,pending,,,,,,NPL.001.005.015
+G0143,Jahada,council,local level,G0013,,pending,,,,,,NPL.001.005.016
+G0144,Dhanapalthan,council,local level,G0013,,pending,,,,,,NPL.001.005.017
+G0145,Dharan,council,local level,G0014,,pending,,,,,,NPL.001.006.001
+G0146,Itahari,council,local level,G0014,,pending,,,,,,NPL.001.006.002
+G0147,Barahachhetra,council,local level,G0014,,pending,,,,,,NPL.001.006.003
+G0148,Ramdhuni,council,local level,G0014,,pending,,,,,,NPL.001.006.004
+G0149,Inaruwa,council,local level,G0014,,pending,,,,,,NPL.001.006.005
+G0150,Duhabi,council,local level,G0014,,pending,,,,,,NPL.001.006.006
+G0151,Koshi,council,local level,G0014,,pending,,,,,,NPL.001.006.007
+G0152,Bhokraha Narsingh,council,local level,G0014,,pending,,,,,,NPL.001.006.008
+G0153,Gadhi,council,local level,G0014,,pending,,,,,,NPL.001.006.009
+G0154,Harinagar,council,local level,G0014,,pending,,,,,,NPL.001.006.010
+G0155,Dewangunj,council,local level,G0014,,pending,,,,,,NPL.001.006.011
+G0156,Barju,council,local level,G0014,,pending,,,,,,NPL.001.006.012
+G0157,Mahalaxmi,council,local level,G0015,,pending,,,,,,NPL.001.007.001
+G0158,Pakhribas,council,local level,G0015,,pending,,,,,,NPL.001.007.002
+G0159,Dhankuta,council,local level,G0015,,pending,,,,,,NPL.001.007.003
+G0160,Shahidbhumi,council,local level,G0015,,pending,,,,,,NPL.001.007.004
+G0161,Chhathar Jorpati,council,local level,G0015,,pending,,,,,,NPL.001.007.005
+G0162,Sangurigadhi,council,local level,G0015,,pending,,,,,,NPL.001.007.006
+G0163,Chaubise,council,local level,G0015,,pending,,,,,,NPL.001.007.007
+G0164,Laligurans,council,local level,G0016,,pending,,,,,,NPL.001.008.001
+G0165,Myanglung,council,local level,G0016,,pending,,,,,,NPL.001.008.002
+G0166,Menchhayayem,council,local level,G0016,,pending,,,,,,NPL.001.008.003
+G0167,Phedap,council,local level,G0016,,pending,,,,,,NPL.001.008.004
+G0168,Aatharai,council,local level,G0016,,pending,,,,,,NPL.001.008.005
+G0169,Chhathar,council,local level,G0016,,pending,,,,,,NPL.001.008.006
+G0170,Khandabari,council,local level,G0017,,pending,,,,,,NPL.001.009.001
+G0171,Panchakhapan,council,local level,G0017,,pending,,,,,,NPL.001.009.002
+G0172,Chainapur,council,local level,G0017,,pending,,,,,,NPL.001.009.003
+G0173,Dharmadevi,council,local level,G0017,,pending,,,,,,NPL.001.009.004
+G0174,Madi,council,local level,G0017,,pending,,,,,,NPL.001.009.005
+G0175,Makalu,council,local level,G0017,,pending,,,,,,NPL.001.009.006
+G0176,Bhotkhola,council,local level,G0017,,pending,,,,,,NPL.001.009.007
+G0177,Silichong,council,local level,G0017,,pending,,,,,,NPL.001.009.008
+G0178,Chichila,council,local level,G0017,,pending,,,,,,NPL.001.009.009
+G0179,Sabhapokhari,council,local level,G0017,,pending,,,,,,NPL.001.009.010
+G0180,Shadananda,council,local level,G0018,,pending,,,,,,NPL.001.010.001
+G0181,Bhojpur,council,local level,G0018,,pending,,,,,,NPL.001.010.002
+G0182,Salpa Silichho,council,local level,G0018,,pending,,,,,,NPL.001.010.003
+G0183,Temkemaiyum,council,local level,G0018,,pending,,,,,,NPL.001.010.004
+G0184,Arun,council,local level,G0018,,pending,,,,,,NPL.001.010.005
+G0185,Ramprasad Rai,council,local level,G0018,,pending,,,,,,NPL.001.010.006
+G0186,Pauwa Dunma,council,local level,G0018,,pending,,,,,,NPL.001.010.007
+G0187,Aamchowk,council,local level,G0018,,pending,,,,,,NPL.001.010.008
+G0188,Hatuwagadhi,council,local level,G0018,,pending,,,,,,NPL.001.010.009
+G0189,Solu Dhudhakunda,council,local level,G0019,,pending,,,,,,NPL.001.011.001
+G0190,Khumbu Pasanglhamu,council,local level,G0019,,pending,,,,,,NPL.001.011.002
+G0191,Mahakulung,council,local level,G0019,,pending,,,,,,NPL.001.011.003
+G0192,Likhu Pike,council,local level,G0019,,pending,,,,,,NPL.001.011.004
+G0193,Mapya Dudhkoshi,council,local level,G0019,,pending,,,,,,NPL.001.011.005
+G0194,Necha Salyan,council,local level,G0019,,pending,,,,,,NPL.001.011.006
+G0195,Thulung Dudhkoshi,council,local level,G0019,,pending,,,,,,NPL.001.011.007
+G0196,Sotang,council,local level,G0019,,pending,,,,,,NPL.001.011.008
+G0197,Halesi Tuwachung,council,local level,G0020,,pending,,,,,,NPL.001.012.001
+G0198,Diktel Rupakot Majhuwagadhi,council,local level,G0020,,pending,,,,,,NPL.001.012.002
+G0199,Aiselukharka,council,local level,G0020,,pending,,,,,,NPL.001.012.003
+G0200,Kepilasgadhi,council,local level,G0020,,pending,,,,,,NPL.001.012.004
+G0201,Rawa Besi,council,local level,G0020,,pending,,,,,,NPL.001.012.005
+G0202,Diprung Chuichumma,council,local level,G0020,,pending,,,,,,NPL.001.012.006
+G0203,Sakela,council,local level,G0020,,pending,,,,,,NPL.001.012.007
+G0204,Khotehang,council,local level,G0020,,pending,,,,,,NPL.001.012.008
+G0205,Baraha Pokhari,council,local level,G0020,,pending,,,,,,NPL.001.012.009
+G0206,Jante Dhunga,council,local level,G0020,,pending,,,,,,NPL.001.012.010
+G0207,Siddhicharan,council,local level,G0021,,pending,,,,,,NPL.001.013.001
+G0208,Khiji Demba,council,local level,G0021,,pending,,,,,,NPL.001.013.002
+G0209,Likhu,council,local level,G0021,,pending,,,,,,NPL.001.013.003
+G0210,Molung,council,local level,G0021,,pending,,,,,,NPL.001.013.004
+G0211,Champadevi,council,local level,G0021,,pending,,,,,,NPL.001.013.005
+G0212,Sunkoshi,council,local level,G0021,,pending,,,,,,NPL.001.013.006
+G0213,Chishankhu Gadhi,council,local level,G0021,,pending,,,,,,NPL.001.013.007
+G0214,Manebhanjyang,council,local level,G0021,,pending,,,,,,NPL.001.013.008
+G0215,Katari,council,local level,G0022,,pending,,,,,,NPL.001.014.001
+G0216,Triyuga,council,local level,G0022,,pending,,,,,,NPL.001.014.002
+G0217,Chaudandigadhi,council,local level,G0022,,pending,,,,,,NPL.001.014.003
+G0218,Belaka,council,local level,G0022,,pending,,,,,,NPL.001.014.004
+G0219,Tapli,council,local level,G0022,,pending,,,,,,NPL.001.014.005
+G0220,Limchunbung,council,local level,G0022,,pending,,,,,,NPL.001.014.006
+G0221,Udayapurgadhi,council,local level,G0022,,pending,,,,,,NPL.001.014.007
+G0222,Rautamai,council,local level,G0022,,pending,,,,,,NPL.001.014.008
+G0223,Surunga,council,local level,G0023,,pending,,,,,,NPL.002.001.001
+G0224,Khadak,council,local level,G0023,,pending,,,,,,NPL.002.001.002
+G0225,Shambhunath,council,local level,G0023,,pending,,,,,,NPL.002.001.003
+G0226,Saptakoshi,council,local level,G0023,,pending,,,,,,NPL.002.001.004
+G0227,Kanchanrup,council,local level,G0023,,pending,,,,,,NPL.002.001.005
+G0228,Bode Barsain,council,local level,G0023,,pending,,,,,,NPL.002.001.006
+G0229,Dakneshwori,council,local level,G0023,,pending,,,,,,NPL.002.001.007
+G0230,Rajbiraj,council,local level,G0023,,pending,,,,,,NPL.002.001.008
+G0231,Hanumannagar Kankalini,council,local level,G0023,,pending,,,,,,NPL.002.001.009
+G0232,Rupani,council,local level,G0023,,pending,,,,,,NPL.002.001.010
+G0233,Agnisair Krishna Sabaran,council,local level,G0023,,pending,,,,,,NPL.002.001.011
+G0234,Tirahut,council,local level,G0023,,pending,,,,,,NPL.002.001.012
+G0235,Balan-Bihul,council,local level,G0023,,pending,,,,,,NPL.002.001.013
+G0236,Mahadewa,council,local level,G0023,,pending,,,,,,NPL.002.001.014
+G0237,Rajgadh,council,local level,G0023,,pending,,,,,,NPL.002.001.015
+G0238,Bishnupur,council,local level,G0023,,pending,,,,,,NPL.002.001.016
+G0239,Chhinnamasta,council,local level,G0023,,pending,,,,,,NPL.002.001.017
+G0240,Tilathi Koiladi,council,local level,G0023,,pending,,,,,,NPL.002.001.018
+G0241,Karjanha,council,local level,G0024,,pending,,,,,,NPL.002.002.001
+G0242,Mirchaiya,council,local level,G0024,,pending,,,,,,NPL.002.002.002
+G0243,Golbazar,council,local level,G0024,,pending,,,,,,NPL.002.002.003
+G0244,Dhangadhimai,council,local level,G0024,,pending,,,,,,NPL.002.002.004
+G0245,Lahan,council,local level,G0024,,pending,,,,,,NPL.002.002.005
+G0246,Kalyanpur,council,local level,G0024,,pending,,,,,,NPL.002.002.006
+G0247,Sukhipur,council,local level,G0024,,pending,,,,,,NPL.002.002.007
+G0248,Siraha,council,local level,G0024,,pending,,,,,,NPL.002.002.008
+G0249,Naraha,council,local level,G0024,,pending,,,,,,NPL.002.002.009
+G0250,Bishnupur,council,local level,G0024,,pending,,,,,,NPL.002.002.010
+G0251,Arnama,council,local level,G0024,,pending,,,,,,NPL.002.002.011
+G0252,Aurahi,council,local level,G0024,,pending,,,,,,NPL.002.002.012
+G0253,Bariyarpatti,council,local level,G0024,,pending,,,,,,NPL.002.002.013
+G0254,Laxmipur Patari,council,local level,G0024,,pending,,,,,,NPL.002.002.014
+G0255,Nawarajpur,council,local level,G0024,,pending,,,,,,NPL.002.002.015
+G0256,Sakhuwa Nankarkatti,council,local level,G0024,,pending,,,,,,NPL.002.002.016
+G0257,Bhagawanpur,council,local level,G0024,,pending,,,,,,NPL.002.002.017
+G0258,Janakpurdham,council,local level,G0025,,pending,,,,,,NPL.002.003.001
+G0259,Mithila,council,local level,G0025,,pending,,,,,,NPL.002.003.002
+G0260,Ganeshman Charnath,council,local level,G0025,,pending,,,,,,NPL.002.003.003
+G0261,Chhireshwornath,council,local level,G0025,,pending,,,,,,NPL.002.003.004
+G0262,Dhanushadham,council,local level,G0025,,pending,,,,,,NPL.002.003.005
+G0263,Mithila Bihari,council,local level,G0025,,pending,,,,,,NPL.002.003.006
+G0264,Sabaila,council,local level,G0025,,pending,,,,,,NPL.002.003.007
+G0265,Hansapur,council,local level,G0025,,pending,,,,,,NPL.002.003.008
+G0266,Shahidnagar,council,local level,G0025,,pending,,,,,,NPL.002.003.009
+G0267,Nagarain,council,local level,G0025,,pending,,,,,,NPL.002.003.010
+G0268,Bideha,council,local level,G0025,,pending,,,,,,NPL.002.003.011
+G0269,Kamala,council,local level,G0025,,pending,,,,,,NPL.002.003.012
+G0270,Bateshwor,council,local level,G0025,,pending,,,,,,NPL.002.003.013
+G0271,Laxminiya,council,local level,G0025,,pending,,,,,,NPL.002.003.014
+G0272,Aurahi,council,local level,G0025,,pending,,,,,,NPL.002.003.015
+G0273,Dhanauji,council,local level,G0025,,pending,,,,,,NPL.002.003.016
+G0274,Mukhiyapatti Musaharmiya,council,local level,G0025,,pending,,,,,,NPL.002.003.017
+G0275,Janak Nandini,council,local level,G0025,,pending,,,,,,NPL.002.003.018
+G0276,Bardibas,council,local level,G0026,,pending,,,,,,NPL.002.004.001
+G0277,Gaushala,council,local level,G0026,,pending,,,,,,NPL.002.004.002
+G0278,Aurahi,council,local level,G0026,,pending,,,,,,NPL.002.004.003
+G0279,Bhangaha,council,local level,G0026,,pending,,,,,,NPL.002.004.004
+G0280,Ram Gopalpur,council,local level,G0026,,pending,,,,,,NPL.002.004.005
+G0281,Manara Shisawa,council,local level,G0026,,pending,,,,,,NPL.002.004.006
+G0282,Balawa,council,local level,G0026,,pending,,,,,,NPL.002.004.007
+G0283,Loharpatti,council,local level,G0026,,pending,,,,,,NPL.002.004.008
+G0284,Jaleshwor,council,local level,G0026,,pending,,,,,,NPL.002.004.009
+G0285,Matihani,council,local level,G0026,,pending,,,,,,NPL.002.004.010
+G0286,Sonama,council,local level,G0026,,pending,,,,,,NPL.002.004.011
+G0287,Samsi,council,local level,G0026,,pending,,,,,,NPL.002.004.012
+G0288,Ekadara,council,local level,G0026,,pending,,,,,,NPL.002.004.013
+G0289,Mahottari,council,local level,G0026,,pending,,,,,,NPL.002.004.014
+G0290,Pipara,council,local level,G0026,,pending,,,,,,NPL.002.004.015
+G0291,Bagmati,council,local level,G0027,,pending,,,,,,NPL.002.005.001
+G0292,Hariwan,council,local level,G0027,,pending,,,,,,NPL.002.005.002
+G0293,Lalbandi,council,local level,G0027,,pending,,,,,,NPL.002.005.003
+G0294,Barahathawa,council,local level,G0027,,pending,,,,,,NPL.002.005.004
+G0295,Haripur,council,local level,G0027,,pending,,,,,,NPL.002.005.005
+G0296,Ishworpur,council,local level,G0027,,pending,,,,,,NPL.002.005.006
+G0297,Kabilashi,council,local level,G0027,,pending,,,,,,NPL.002.005.007
+G0298,Godaita,council,local level,G0027,,pending,,,,,,NPL.002.005.008
+G0299,Malangawa,council,local level,G0027,,pending,,,,,,NPL.002.005.009
+G0300,Haripurwa,council,local level,G0027,,pending,,,,,,NPL.002.005.010
+G0301,Balara,council,local level,G0027,,pending,,,,,,NPL.002.005.011
+G0302,Basbariya,council,local level,G0027,,pending,,,,,,NPL.002.005.012
+G0303,Chandranagar,council,local level,G0027,,pending,,,,,,NPL.002.005.013
+G0304,Dhanakaul,council,local level,G0027,,pending,,,,,,NPL.002.005.014
+G0305,Chakraghatta,council,local level,G0027,,pending,,,,,,NPL.002.005.015
+G0306,Ramnagar,council,local level,G0027,,pending,,,,,,NPL.002.005.016
+G0307,Kaudena,council,local level,G0027,,pending,,,,,,NPL.002.005.017
+G0308,Brahmapuri,council,local level,G0027,,pending,,,,,,NPL.002.005.018
+G0309,Bishnu,council,local level,G0027,,pending,,,,,,NPL.002.005.019
+G0310,Parsa,council,local level,G0027,,pending,,,,,,NPL.002.005.020
+G0311,Gujara,council,local level,G0028,,pending,,,,,,NPL.002.006.001
+G0312,Chandrapur,council,local level,G0028,,pending,,,,,,NPL.002.006.002
+G0313,Phatuwa Bijayapur,council,local level,G0028,,pending,,,,,,NPL.002.006.003
+G0314,Katahariya,council,local level,G0028,,pending,,,,,,NPL.002.006.004
+G0315,Brindaban,council,local level,G0028,,pending,,,,,,NPL.002.006.005
+G0316,Maulapur,council,local level,G0028,,pending,,,,,,NPL.002.006.006
+G0317,Dewahi Gonahi,council,local level,G0028,,pending,,,,,,NPL.002.006.007
+G0318,Garuda,council,local level,G0028,,pending,,,,,,NPL.002.006.008
+G0319,Gadhimai,council,local level,G0028,,pending,,,,,,NPL.002.006.009
+G0320,Boudhimai,council,local level,G0028,,pending,,,,,,NPL.002.006.010
+G0321,Madhav Narayan,council,local level,G0028,,pending,,,,,,NPL.002.006.011
+G0322,Paroha,council,local level,G0028,,pending,,,,,,NPL.002.006.012
+G0323,Ishanath,council,local level,G0028,,pending,,,,,,NPL.002.006.013
+G0324,Rajpur,council,local level,G0028,,pending,,,,,,NPL.002.006.014
+G0325,Gaur,council,local level,G0028,,pending,,,,,,NPL.002.006.015
+G0326,Rajdevi,council,local level,G0028,,pending,,,,,,NPL.002.006.016
+G0327,Yamunamai,council,local level,G0028,,pending,,,,,,NPL.002.006.017
+G0328,Durga Bhagawati,council,local level,G0028,,pending,,,,,,NPL.002.006.018
+G0329,Jitpur Simara,council,local level,G0029,,pending,,,,,,NPL.002.007.001
+G0330,Kalaiya,council,local level,G0029,,pending,,,,,,NPL.002.007.002
+G0331,Nijagadh,council,local level,G0029,,pending,,,,,,NPL.002.007.003
+G0332,Kolhabi,council,local level,G0029,,pending,,,,,,NPL.002.007.004
+G0333,Mahagadhimai,council,local level,G0029,,pending,,,,,,NPL.002.007.005
+G0334,Pacharauta,council,local level,G0029,,pending,,,,,,NPL.002.007.006
+G0335,Simroungadh,council,local level,G0029,,pending,,,,,,NPL.002.007.007
+G0336,Parawanipur,council,local level,G0029,,pending,,,,,,NPL.002.007.008
+G0337,Prasauni,council,local level,G0029,,pending,,,,,,NPL.002.007.009
+G0338,Karaiyamai,council,local level,G0029,,pending,,,,,,NPL.002.007.010
+G0339,Bishrampur,council,local level,G0029,,pending,,,,,,NPL.002.007.011
+G0340,Pheta,council,local level,G0029,,pending,,,,,,NPL.002.007.012
+G0341,Baragadhi,council,local level,G0029,,pending,,,,,,NPL.002.007.013
+G0342,Devtal,council,local level,G0029,,pending,,,,,,NPL.002.007.014
+G0343,Subarna,council,local level,G0029,,pending,,,,,,NPL.002.007.015
+G0344,Aadarsha Kotwal,council,local level,G0029,,pending,,,,,,NPL.002.007.016
+G0345,Birgunj,council,local level,G0030,,pending,,,,,,NPL.002.008.001
+G0346,Pokhariya,council,local level,G0030,,pending,,,,,,NPL.002.008.002
+G0347,Bahudarmai,council,local level,G0030,,pending,,,,,,NPL.002.008.003
+G0348,Parsagadhi,council,local level,G0030,,pending,,,,,,NPL.002.008.004
+G0349,Thori,council,local level,G0030,,pending,,,,,,NPL.002.008.005
+G0350,Jirabhawani,council,local level,G0030,,pending,,,,,,NPL.002.008.006
+G0351,Paterwa Sugauli,council,local level,G0030,,pending,,,,,,NPL.002.008.007
+G0352,Sakhuwa Prasauni,council,local level,G0030,,pending,,,,,,NPL.002.008.008
+G0353,Jagarnathpur,council,local level,G0030,,pending,,,,,,NPL.002.008.009
+G0354,Dhobini,council,local level,G0030,,pending,,,,,,NPL.002.008.010
+G0355,Chhipaharmai,council,local level,G0030,,pending,,,,,,NPL.002.008.011
+G0356,Kalikamai,council,local level,G0030,,pending,,,,,,NPL.002.008.012
+G0357,Pakaha Mainpur,council,local level,G0030,,pending,,,,,,NPL.002.008.013
+G0358,Bindabasini,council,local level,G0030,,pending,,,,,,NPL.002.008.014
+G0359,Kamalamai,council,local level,G0031,,pending,,,,,,NPL.003.001.001
+G0360,Dudhouli,council,local level,G0031,,pending,,,,,,NPL.003.001.002
+G0361,Hariharpurgaghi,council,local level,G0031,,pending,,,,,,NPL.003.001.003
+G0362,Marin,council,local level,G0031,,pending,,,,,,NPL.003.001.004
+G0363,Ghyanglekha,council,local level,G0031,,pending,,,,,,NPL.003.001.005
+G0364,Sunkoshi,council,local level,G0031,,pending,,,,,,NPL.003.001.006
+G0365,Golanjor,council,local level,G0031,,pending,,,,,,NPL.003.001.007
+G0366,Tinpatan,council,local level,G0031,,pending,,,,,,NPL.003.001.008
+G0367,Phikkal,council,local level,G0031,,pending,,,,,,NPL.003.001.009
+G0368,Manthali,council,local level,G0032,,pending,,,,,,NPL.003.002.001
+G0369,Ramechhap,council,local level,G0032,,pending,,,,,,NPL.003.002.002
+G0370,Sunapati,council,local level,G0032,,pending,,,,,,NPL.003.002.003
+G0371,Doramba,council,local level,G0032,,pending,,,,,,NPL.003.002.004
+G0372,Gokulganga,council,local level,G0032,,pending,,,,,,NPL.003.002.005
+G0373,Umakunda,council,local level,G0032,,pending,,,,,,NPL.003.002.006
+G0374,Khandadevi,council,local level,G0032,,pending,,,,,,NPL.003.002.007
+G0375,Likhu Tamakoshi,council,local level,G0032,,pending,,,,,,NPL.003.002.008
+G0376,Bhimeshwor,council,local level,G0033,,pending,,,,,,NPL.003.003.001
+G0377,Jiri,council,local level,G0033,,pending,,,,,,NPL.003.003.002
+G0378,Bigu,council,local level,G0033,,pending,,,,,,NPL.003.003.003
+G0379,Gaurishankar,council,local level,G0033,,pending,,,,,,NPL.003.003.004
+G0380,Kalinchowk,council,local level,G0033,,pending,,,,,,NPL.003.003.005
+G0381,Baiteshwor,council,local level,G0033,,pending,,,,,,NPL.003.003.006
+G0382,Shailung,council,local level,G0033,,pending,,,,,,NPL.003.003.007
+G0383,Melung,council,local level,G0033,,pending,,,,,,NPL.003.003.008
+G0384,Tamakoshi,council,local level,G0033,,pending,,,,,,NPL.003.003.009
+G0385,Melamchi,council,local level,G0034,,pending,,,,,,NPL.003.004.001
+G0386,Choutara Sangachowkgadhi,council,local level,G0034,,pending,,,,,,NPL.003.004.002
+G0387,Bahrabise,council,local level,G0034,,pending,,,,,,NPL.003.004.003
+G0388,Helambu,council,local level,G0034,,pending,,,,,,NPL.003.004.004
+G0389,Panchpokhari Thangpal,council,local level,G0034,,pending,,,,,,NPL.003.004.005
+G0390,Jugal,council,local level,G0034,,pending,,,,,,NPL.003.004.006
+G0391,Bhotekoshi,council,local level,G0034,,pending,,,,,,NPL.003.004.007
+G0392,Indrawoti,council,local level,G0034,,pending,,,,,,NPL.003.004.008
+G0393,Balephi,council,local level,G0034,,pending,,,,,,NPL.003.004.009
+G0394,Sunkoshi,council,local level,G0034,,pending,,,,,,NPL.003.004.010
+G0395,Tripurasundari,council,local level,G0034,,pending,,,,,,NPL.003.004.011
+G0396,Lisankhu Pakhar,council,local level,G0034,,pending,,,,,,NPL.003.004.012
+G0397,Mandan Deupur,council,local level,G0035,,pending,,,,,,NPL.003.005.001
+G0398,Banepa,council,local level,G0035,,pending,,,,,,NPL.003.005.002
+G0399,Dhulikhel,council,local level,G0035,,pending,,,,,,NPL.003.005.003
+G0400,Panchkhal,council,local level,G0035,,pending,,,,,,NPL.003.005.004
+G0401,Panauti,council,local level,G0035,,pending,,,,,,NPL.003.005.005
+G0402,Namobuddha,council,local level,G0035,,pending,,,,,,NPL.003.005.006
+G0403,Bhumlu,council,local level,G0035,,pending,,,,,,NPL.003.005.007
+G0404,Chauri Deurali,council,local level,G0035,,pending,,,,,,NPL.003.005.008
+G0405,Bethanchowk,council,local level,G0035,,pending,,,,,,NPL.003.005.009
+G0406,Roshi,council,local level,G0035,,pending,,,,,,NPL.003.005.010
+G0407,Temal,council,local level,G0035,,pending,,,,,,NPL.003.005.011
+G0408,Khanikhola,council,local level,G0035,,pending,,,,,,NPL.003.005.012
+G0409,Mahabharat,council,local level,G0035,,pending,,,,,,NPL.003.005.013
+G0410,Lalitpur,council,local level,G0036,,pending,,,,,,NPL.003.006.001
+G0411,Godawari,council,local level,G0036,,pending,,,,,,NPL.003.006.002
+G0412,Mahalaxmi,council,local level,G0036,,pending,,,,,,NPL.003.006.003
+G0413,Bagmati,council,local level,G0036,,pending,,,,,,NPL.003.006.004
+G0414,Konjyosom,council,local level,G0036,,pending,,,,,,NPL.003.006.005
+G0415,Mahankal,council,local level,G0036,,pending,,,,,,NPL.003.006.006
+G0416,Madhyapur Thimi,council,local level,G0037,,pending,,,,,,NPL.003.007.001
+G0417,Changunarayan,council,local level,G0037,,pending,,,,,,NPL.003.007.002
+G0418,Bhaktapur,council,local level,G0037,,pending,,,,,,NPL.003.007.003
+G0419,Suryabinayak,council,local level,G0037,,pending,,,,,,NPL.003.007.004
+G0420,Kathmandu,council,local level,G0038,,pending,,,,,,NPL.003.008.001
+G0421,Tarakeshwor,council,local level,G0038,,pending,,,,,,NPL.003.008.002
+G0422,Tokha,council,local level,G0038,,pending,,,,,,NPL.003.008.003
+G0423,Budhanilkhantha,council,local level,G0038,,pending,,,,,,NPL.003.008.004
+G0424,Gokarneshwor,council,local level,G0038,,pending,,,,,,NPL.003.008.005
+G0425,Nagarjun,council,local level,G0038,,pending,,,,,,NPL.003.008.006
+G0426,Kageshwori Manahara,council,local level,G0038,,pending,,,,,,NPL.003.008.007
+G0427,Shankharapur,council,local level,G0038,,pending,,,,,,NPL.003.008.008
+G0428,Chandragiri,council,local level,G0038,,pending,,,,,,NPL.003.008.009
+G0429,Kirtipur,council,local level,G0038,,pending,,,,,,NPL.003.008.010
+G0430,Dakshinkali,council,local level,G0038,,pending,,,,,,NPL.003.008.011
+G0431,Bidur,council,local level,G0039,,pending,,,,,,NPL.003.009.001
+G0432,Belkotgadhi,council,local level,G0039,,pending,,,,,,NPL.003.009.002
+G0433,Myagang,council,local level,G0039,,pending,,,,,,NPL.003.009.003
+G0434,Kispang,council,local level,G0039,,pending,,,,,,NPL.003.009.004
+G0435,Tarakeshwor,council,local level,G0039,,pending,,,,,,NPL.003.009.005
+G0436,Suryagadhi,council,local level,G0039,,pending,,,,,,NPL.003.009.006
+G0437,Tadi,council,local level,G0039,,pending,,,,,,NPL.003.009.007
+G0438,Likhu,council,local level,G0039,,pending,,,,,,NPL.003.009.008
+G0439,Panchakanya,council,local level,G0039,,pending,,,,,,NPL.003.009.009
+G0440,Dupcheshwor,council,local level,G0039,,pending,,,,,,NPL.003.009.010
+G0441,Kakani,council,local level,G0039,,pending,,,,,,NPL.003.009.011
+G0442,Shivapuri,council,local level,G0039,,pending,,,,,,NPL.003.009.012
+G0443,Aamachhodingmo,council,local level,G0040,,pending,,,,,,NPL.003.010.001
+G0444,Gosaikunda,council,local level,G0040,,pending,,,,,,NPL.003.010.002
+G0445,Uttargaya,council,local level,G0040,,pending,,,,,,NPL.003.010.003
+G0446,Kalika,council,local level,G0040,,pending,,,,,,NPL.003.010.004
+G0447,Naukunda,council,local level,G0040,,pending,,,,,,NPL.003.010.005
+G0448,Nilkhantha,council,local level,G0041,,pending,,,,,,NPL.003.011.001
+G0449,Dhunibenshi,council,local level,G0041,,pending,,,,,,NPL.003.011.002
+G0450,Rubi Valley,council,local level,G0041,,pending,,,,,,NPL.003.011.003
+G0451,Ganga Jamuna,council,local level,G0041,,pending,,,,,,NPL.003.011.004
+G0452,Khaniyabas,council,local level,G0041,,pending,,,,,,NPL.003.011.005
+G0453,Tripurasundari,council,local level,G0041,,pending,,,,,,NPL.003.011.006
+G0454,Netrawati Dabjong,council,local level,G0041,,pending,,,,,,NPL.003.011.007
+G0455,Jwalamukhi,council,local level,G0041,,pending,,,,,,NPL.003.011.008
+G0456,Siddhalek,council,local level,G0041,,pending,,,,,,NPL.003.011.009
+G0457,Benighat Rorang,council,local level,G0041,,pending,,,,,,NPL.003.011.010
+G0458,Gajuri,council,local level,G0041,,pending,,,,,,NPL.003.011.011
+G0459,Galchhi,council,local level,G0041,,pending,,,,,,NPL.003.011.012
+G0460,Thakre,council,local level,G0041,,pending,,,,,,NPL.003.011.013
+G0461,Hetauda,council,local level,G0042,,pending,,,,,,NPL.003.012.001
+G0462,Thaha,council,local level,G0042,,pending,,,,,,NPL.003.012.002
+G0463,Manahari,council,local level,G0042,,pending,,,,,,NPL.003.012.003
+G0464,Raksirang,council,local level,G0042,,pending,,,,,,NPL.003.012.004
+G0465,Kailash,council,local level,G0042,,pending,,,,,,NPL.003.012.005
+G0466,Bhimphedi,council,local level,G0042,,pending,,,,,,NPL.003.012.006
+G0467,Indrasarowar,council,local level,G0042,,pending,,,,,,NPL.003.012.007
+G0468,Makawanpurgadhi,council,local level,G0042,,pending,,,,,,NPL.003.012.008
+G0469,Bakaiya,council,local level,G0042,,pending,,,,,,NPL.003.012.009
+G0470,Bagmati,council,local level,G0042,,pending,,,,,,NPL.003.012.010
+G0471,Bharatpur,council,local level,G0043,,pending,,,,,,NPL.003.013.001
+G0472,Kalika,council,local level,G0043,,pending,,,,,,NPL.003.013.002
+G0473,Ratnanagar,council,local level,G0043,,pending,,,,,,NPL.003.013.003
+G0474,Khairahani,council,local level,G0043,,pending,,,,,,NPL.003.013.004
+G0475,Rapti,council,local level,G0043,,pending,,,,,,NPL.003.013.005
+G0476,Madi,council,local level,G0043,,pending,,,,,,NPL.003.013.006
+G0477,Ichchha Kamana,council,local level,G0043,,pending,,,,,,NPL.003.013.007
+G0478,Palungtar,council,local level,G0044,,pending,,,,,,NPL.004.001.001
+G0479,Gorkha,council,local level,G0044,,pending,,,,,,NPL.004.001.002
+G0480,Chumanubri,council,local level,G0044,,pending,,,,,,NPL.004.001.003
+G0481,Ajirkot,council,local level,G0044,,pending,,,,,,NPL.004.001.004
+G0482,Barpak Sulikot,council,local level,G0044,,pending,,,,,,NPL.004.001.005
+G0483,Dharche,council,local level,G0044,,pending,,,,,,NPL.004.001.006
+G0484,Siranchowk,council,local level,G0044,,pending,,,,,,NPL.004.001.007
+G0485,Aarughat,council,local level,G0044,,pending,,,,,,NPL.004.001.008
+G0486,Bhimsenthapa,council,local level,G0044,,pending,,,,,,NPL.004.001.009
+G0487,Shahid Lakhan,council,local level,G0044,,pending,,,,,,NPL.004.001.010
+G0488,Gandaki,council,local level,G0044,,pending,,,,,,NPL.004.001.011
+G0489,Madhya Nepal,council,local level,G0045,,pending,,,,,,NPL.004.002.001
+G0490,Bensishahar,council,local level,G0045,,pending,,,,,,NPL.004.002.002
+G0491,Sundarbazar,council,local level,G0045,,pending,,,,,,NPL.004.002.003
+G0492,Rainas,council,local level,G0045,,pending,,,,,,NPL.004.002.004
+G0493,Kwhola Sothar,council,local level,G0045,,pending,,,,,,NPL.004.002.005
+G0494,Marshyangdi,council,local level,G0045,,pending,,,,,,NPL.004.002.006
+G0495,Dordi,council,local level,G0045,,pending,,,,,,NPL.004.002.007
+G0496,Dudhapokhari,council,local level,G0045,,pending,,,,,,NPL.004.002.008
+G0497,Ngisyang,council,local level,G0046,,pending,,,,,,NPL.004.003.001
+G0498,Narpa Bhumi,council,local level,G0046,,pending,,,,,,NPL.004.003.002
+G0499,Chame,council,local level,G0046,,pending,,,,,,NPL.004.003.003
+G0500,Nason,council,local level,G0046,,pending,,,,,,NPL.004.003.004
+G0501,Pokhara,council,local level,G0047,,pending,,,,,,NPL.004.004.001
+G0502,Annapurna,council,local level,G0047,,pending,,,,,,NPL.004.004.002
+G0503,Machhapuchchhre,council,local level,G0047,,pending,,,,,,NPL.004.004.003
+G0504,Madi,council,local level,G0047,,pending,,,,,,NPL.004.004.004
+G0505,Rupa,council,local level,G0047,,pending,,,,,,NPL.004.004.005
+G0506,Shuklagandaki,council,local level,G0048,,pending,,,,,,NPL.004.005.001
+G0507,Byas,council,local level,G0048,,pending,,,,,,NPL.004.005.002
+G0508,Bhanu,council,local level,G0048,,pending,,,,,,NPL.004.005.003
+G0509,Bhimad,council,local level,G0048,,pending,,,,,,NPL.004.005.004
+G0510,Myagde,council,local level,G0048,,pending,,,,,,NPL.004.005.005
+G0511,Ghiring,council,local level,G0048,,pending,,,,,,NPL.004.005.006
+G0512,Rhishing,council,local level,G0048,,pending,,,,,,NPL.004.005.007
+G0513,Bandipur,council,local level,G0048,,pending,,,,,,NPL.004.005.008
+G0514,Aanbu Khaireni,council,local level,G0048,,pending,,,,,,NPL.004.005.009
+G0515,Devghat,council,local level,G0048,,pending,,,,,,NPL.004.005.010
+G0516,Putalibazar,council,local level,G0049,,pending,,,,,,NPL.004.006.001
+G0517,Bhirkot,council,local level,G0049,,pending,,,,,,NPL.004.006.002
+G0518,Galyang,council,local level,G0049,,pending,,,,,,NPL.004.006.003
+G0519,Walling,council,local level,G0049,,pending,,,,,,NPL.004.006.004
+G0520,Chapakot,council,local level,G0049,,pending,,,,,,NPL.004.006.005
+G0521,Aandhikhola,council,local level,G0049,,pending,,,,,,NPL.004.006.006
+G0522,Phedikhola,council,local level,G0049,,pending,,,,,,NPL.004.006.007
+G0523,Arjun Choupari,council,local level,G0049,,pending,,,,,,NPL.004.006.008
+G0524,Biruwa,council,local level,G0049,,pending,,,,,,NPL.004.006.009
+G0525,Harinas,council,local level,G0049,,pending,,,,,,NPL.004.006.010
+G0526,Kaligandaki,council,local level,G0049,,pending,,,,,,NPL.004.006.011
+G0527,Kushma,council,local level,G0050,,pending,,,,,,NPL.004.007.001
+G0528,Phalebas,council,local level,G0050,,pending,,,,,,NPL.004.007.002
+G0529,Jaljala,council,local level,G0050,,pending,,,,,,NPL.004.007.003
+G0530,Modi,council,local level,G0050,,pending,,,,,,NPL.004.007.004
+G0531,Bihadi,council,local level,G0050,,pending,,,,,,NPL.004.007.005
+G0532,Mahashila,council,local level,G0050,,pending,,,,,,NPL.004.007.006
+G0533,Paiyu,council,local level,G0050,,pending,,,,,,NPL.004.007.007
+G0534,Dhorpatan,council,local level,G0051,,pending,,,,,,NPL.004.008.001
+G0535,Galkot,council,local level,G0051,,pending,,,,,,NPL.004.008.002
+G0536,Baglung,council,local level,G0051,,pending,,,,,,NPL.004.008.003
+G0537,Jaimuni,council,local level,G0051,,pending,,,,,,NPL.004.008.004
+G0538,Nisikhola,council,local level,G0051,,pending,,,,,,NPL.004.008.005
+G0539,Tamankhola,council,local level,G0051,,pending,,,,,,NPL.004.008.006
+G0540,Badigad,council,local level,G0051,,pending,,,,,,NPL.004.008.007
+G0541,Tarakhola,council,local level,G0051,,pending,,,,,,NPL.004.008.008
+G0542,Kathekhola,council,local level,G0051,,pending,,,,,,NPL.004.008.009
+G0543,Bareng,council,local level,G0051,,pending,,,,,,NPL.004.008.010
+G0544,Beni,council,local level,G0052,,pending,,,,,,NPL.004.009.001
+G0545,Dhawalagiri,council,local level,G0052,,pending,,,,,,NPL.004.009.002
+G0546,Raghuganga,council,local level,G0052,,pending,,,,,,NPL.004.009.003
+G0547,Annapurna,council,local level,G0052,,pending,,,,,,NPL.004.009.004
+G0548,Malika,council,local level,G0052,,pending,,,,,,NPL.004.009.005
+G0549,Mangala,council,local level,G0052,,pending,,,,,,NPL.004.009.006
+G0550,Lomanthang,council,local level,G0053,,pending,,,,,,NPL.004.010.001
+G0551,Lo Ghekar Damodarkunda,council,local level,G0053,,pending,,,,,,NPL.004.010.002
+G0552,Varagung Muktichhetra,council,local level,G0053,,pending,,,,,,NPL.004.010.003
+G0553,Gharpajhong,council,local level,G0053,,pending,,,,,,NPL.004.010.004
+G0554,Thasang,council,local level,G0053,,pending,,,,,,NPL.004.010.005
+G0555,Madhya Bindu,council,local level,G0054,,pending,,,,,,NPL.004.011.001
+G0556,Kawasoti,council,local level,G0054,,pending,,,,,,NPL.004.011.002
+G0557,Devchuli,council,local level,G0054,,pending,,,,,,NPL.004.011.003
+G0558,Gaidakot,council,local level,G0054,,pending,,,,,,NPL.004.011.004
+G0559,Baudikali,council,local level,G0054,,pending,,,,,,NPL.004.011.005
+G0560,Bulingtar,council,local level,G0054,,pending,,,,,,NPL.004.011.006
+G0561,Hupsekot,council,local level,G0054,,pending,,,,,,NPL.004.011.007
+G0562,Binayi Tribeni,council,local level,G0054,,pending,,,,,,NPL.004.011.008
+G0563,Tansen,council,local level,G0055,,pending,,,,,,NPL.005.001.001
+G0564,Rampur,council,local level,G0055,,pending,,,,,,NPL.005.001.002
+G0565,Rainadevi Chhahara,council,local level,G0055,,pending,,,,,,NPL.005.001.003
+G0566,Tinau,council,local level,G0055,,pending,,,,,,NPL.005.001.004
+G0567,Ribdikot,council,local level,G0055,,pending,,,,,,NPL.005.001.005
+G0568,Mathagadhi,council,local level,G0055,,pending,,,,,,NPL.005.001.006
+G0569,Baganaskali,council,local level,G0055,,pending,,,,,,NPL.005.001.007
+G0570,Purbakhola,council,local level,G0055,,pending,,,,,,NPL.005.001.008
+G0571,Rambha,council,local level,G0055,,pending,,,,,,NPL.005.001.009
+G0572,Nisdi,council,local level,G0055,,pending,,,,,,NPL.005.001.010
+G0573,Sunawal,council,local level,G0056,,pending,,,,,,NPL.005.002.001
+G0574,Bardaghat,council,local level,G0056,,pending,,,,,,NPL.005.002.002
+G0575,Ramgram,council,local level,G0056,,pending,,,,,,NPL.005.002.003
+G0576,Palhinandan,council,local level,G0056,,pending,,,,,,NPL.005.002.004
+G0577,Sarawal,council,local level,G0056,,pending,,,,,,NPL.005.002.005
+G0578,Pratapapur,council,local level,G0056,,pending,,,,,,NPL.005.002.006
+G0579,Susta,council,local level,G0056,,pending,,,,,,NPL.005.002.007
+G0580,Butwal,council,local level,G0057,,pending,,,,,,NPL.005.003.001
+G0581,Sainamaina,council,local level,G0057,,pending,,,,,,NPL.005.003.002
+G0582,Devdaha,council,local level,G0057,,pending,,,,,,NPL.005.003.003
+G0583,Tilottama,council,local level,G0057,,pending,,,,,,NPL.005.003.004
+G0584,Lumbini Sanskritik,council,local level,G0057,,pending,,,,,,NPL.005.003.005
+G0585,Siddharthanagar,council,local level,G0057,,pending,,,,,,NPL.005.003.006
+G0586,Kanchan,council,local level,G0057,,pending,,,,,,NPL.005.003.007
+G0587,Suddhodhan,council,local level,G0057,,pending,,,,,,NPL.005.003.008
+G0588,Gaidahawa,council,local level,G0057,,pending,,,,,,NPL.005.003.009
+G0589,Siyari,council,local level,G0057,,pending,,,,,,NPL.005.003.010
+G0590,Mayadevi,council,local level,G0057,,pending,,,,,,NPL.005.003.011
+G0591,Om Satiya,council,local level,G0057,,pending,,,,,,NPL.005.003.012
+G0592,Rohini,council,local level,G0057,,pending,,,,,,NPL.005.003.013
+G0593,Kotahimai,council,local level,G0057,,pending,,,,,,NPL.005.003.014
+G0594,Sammarimai,council,local level,G0057,,pending,,,,,,NPL.005.003.015
+G0595,Marchawari,council,local level,G0057,,pending,,,,,,NPL.005.003.016
+G0596,Shivaraj,council,local level,G0058,,pending,,,,,,NPL.005.004.001
+G0597,Buddhabhumi,council,local level,G0058,,pending,,,,,,NPL.005.004.002
+G0598,Banganga,council,local level,G0058,,pending,,,,,,NPL.005.004.003
+G0599,Krishnanagar,council,local level,G0058,,pending,,,,,,NPL.005.004.004
+G0600,Maharajganj,council,local level,G0058,,pending,,,,,,NPL.005.004.005
+G0601,Kapilbastu,council,local level,G0058,,pending,,,,,,NPL.005.004.006
+G0602,Bijayanagar,council,local level,G0058,,pending,,,,,,NPL.005.004.007
+G0603,Yasodhara,council,local level,G0058,,pending,,,,,,NPL.005.004.008
+G0604,Mayadevi,council,local level,G0058,,pending,,,,,,NPL.005.004.009
+G0605,Shuddhodhan,council,local level,G0058,,pending,,,,,,NPL.005.004.010
+G0606,Bhumikasthan,council,local level,G0059,,pending,,,,,,NPL.005.005.001
+G0607,Sandhikharka,council,local level,G0059,,pending,,,,,,NPL.005.005.002
+G0608,Shitaganga,council,local level,G0059,,pending,,,,,,NPL.005.005.003
+G0609,Malarani,council,local level,G0059,,pending,,,,,,NPL.005.005.004
+G0610,Chhatradev,council,local level,G0059,,pending,,,,,,NPL.005.005.005
+G0611,Panini,council,local level,G0059,,pending,,,,,,NPL.005.005.006
+G0612,Musikot,council,local level,G0060,,pending,,,,,,NPL.005.006.001
+G0613,Resunga,council,local level,G0060,,pending,,,,,,NPL.005.006.002
+G0614,Madane,council,local level,G0060,,pending,,,,,,NPL.005.006.003
+G0615,Malika,council,local level,G0060,,pending,,,,,,NPL.005.006.004
+G0616,Dhurkot,council,local level,G0060,,pending,,,,,,NPL.005.006.005
+G0617,Isma,council,local level,G0060,,pending,,,,,,NPL.005.006.006
+G0618,Gulmi Durbar,council,local level,G0060,,pending,,,,,,NPL.005.006.007
+G0619,Chandrakot,council,local level,G0060,,pending,,,,,,NPL.005.006.008
+G0620,Chhatrakot,council,local level,G0060,,pending,,,,,,NPL.005.006.009
+G0621,Ruruchhetra,council,local level,G0060,,pending,,,,,,NPL.005.006.010
+G0622,Satyawoti,council,local level,G0060,,pending,,,,,,NPL.005.006.011
+G0623,Kali Gandaki,council,local level,G0060,,pending,,,,,,NPL.005.006.012
+G0624,Sisne,council,local level,G0061,,pending,,,,,,NPL.005.007.001
+G0625,Putha Uttanganga,council,local level,G0061,,pending,,,,,,NPL.005.007.002
+G0626,Bhoome,council,local level,G0061,,pending,,,,,,NPL.005.007.003
+G0627,Rolpa,council,local level,G0062,,pending,,,,,,NPL.005.008.001
+G0628,Gangadev,council,local level,G0062,,pending,,,,,,NPL.005.008.002
+G0629,Pariwartan,council,local level,G0062,,pending,,,,,,NPL.005.008.003
+G0630,Thawang,council,local level,G0062,,pending,,,,,,NPL.005.008.004
+G0631,Madi,council,local level,G0062,,pending,,,,,,NPL.005.008.005
+G0632,Sunchhahari,council,local level,G0062,,pending,,,,,,NPL.005.008.006
+G0633,Tribeni,council,local level,G0062,,pending,,,,,,NPL.005.008.007
+G0634,Sunil Smriti,council,local level,G0062,,pending,,,,,,NPL.005.008.008
+G0635,Lungri,council,local level,G0062,,pending,,,,,,NPL.005.008.009
+G0636,Runtigadhi,council,local level,G0062,,pending,,,,,,NPL.005.008.010
+G0637,Sworgadwari,council,local level,G0063,,pending,,,,,,NPL.005.009.001
+G0638,Pyuthan,council,local level,G0063,,pending,,,,,,NPL.005.009.002
+G0639,Naubahini,council,local level,G0063,,pending,,,,,,NPL.005.009.003
+G0640,Gaumukhi,council,local level,G0063,,pending,,,,,,NPL.005.009.004
+G0641,Jhimaruk,council,local level,G0063,,pending,,,,,,NPL.005.009.005
+G0642,Mandavi,council,local level,G0063,,pending,,,,,,NPL.005.009.006
+G0643,Mallarani,council,local level,G0063,,pending,,,,,,NPL.005.009.007
+G0644,Sarumarani,council,local level,G0063,,pending,,,,,,NPL.005.009.008
+G0645,Aairawati,council,local level,G0063,,pending,,,,,,NPL.005.009.009
+G0646,Tulsipur,council,local level,G0064,,pending,,,,,,NPL.005.010.001
+G0647,Ghorahi,council,local level,G0064,,pending,,,,,,NPL.005.010.002
+G0648,Lamahi,council,local level,G0064,,pending,,,,,,NPL.005.010.003
+G0649,Babai,council,local level,G0064,,pending,,,,,,NPL.005.010.004
+G0650,Dangisharan,council,local level,G0064,,pending,,,,,,NPL.005.010.005
+G0651,Shantinagar,council,local level,G0064,,pending,,,,,,NPL.005.010.006
+G0652,Rajpur,council,local level,G0064,,pending,,,,,,NPL.005.010.007
+G0653,Bangalachuli,council,local level,G0064,,pending,,,,,,NPL.005.010.008
+G0654,Gadhawa,council,local level,G0064,,pending,,,,,,NPL.005.010.009
+G0655,Rapti,council,local level,G0064,,pending,,,,,,NPL.005.010.010
+G0656,Nepalganj,council,local level,G0065,,pending,,,,,,NPL.005.011.001
+G0657,Kohalpur,council,local level,G0065,,pending,,,,,,NPL.005.011.002
+G0658,Khajura,council,local level,G0065,,pending,,,,,,NPL.005.011.003
+G0659,Baijanath,council,local level,G0065,,pending,,,,,,NPL.005.011.004
+G0660,Janaki,council,local level,G0065,,pending,,,,,,NPL.005.011.005
+G0661,Duduwa,council,local level,G0065,,pending,,,,,,NPL.005.011.006
+G0662,Rapti Sonari,council,local level,G0065,,pending,,,,,,NPL.005.011.007
+G0663,Narainapur,council,local level,G0065,,pending,,,,,,NPL.005.011.008
+G0664,Rajapur,council,local level,G0066,,pending,,,,,,NPL.005.012.001
+G0665,Madhuwan,council,local level,G0066,,pending,,,,,,NPL.005.012.002
+G0666,Thakurbaba,council,local level,G0066,,pending,,,,,,NPL.005.012.003
+G0667,Gulariya,council,local level,G0066,,pending,,,,,,NPL.005.012.004
+G0668,Barbardiya,council,local level,G0066,,pending,,,,,,NPL.005.012.005
+G0669,Bansgadhi,council,local level,G0066,,pending,,,,,,NPL.005.012.006
+G0670,Geruwa,council,local level,G0066,,pending,,,,,,NPL.005.012.007
+G0671,Badhaiyatal,council,local level,G0066,,pending,,,,,,NPL.005.012.008
+G0672,Aathabisakot,council,local level,G0067,,pending,,,,,,NPL.006.001.001
+G0673,Chaurjahari,council,local level,G0067,,pending,,,,,,NPL.006.001.002
+G0674,Musikot,council,local level,G0067,,pending,,,,,,NPL.006.001.003
+G0675,Sanibheri,council,local level,G0067,,pending,,,,,,NPL.006.001.004
+G0676,Banphikot,council,local level,G0067,,pending,,,,,,NPL.006.001.005
+G0677,Tribeni,council,local level,G0067,,pending,,,,,,NPL.006.001.006
+G0678,Banagad Kupinde,council,local level,G0068,,pending,,,,,,NPL.006.002.001
+G0679,Bagachour,council,local level,G0068,,pending,,,,,,NPL.006.002.002
+G0680,Sharada,council,local level,G0068,,pending,,,,,,NPL.006.002.003
+G0681,Kumakh,council,local level,G0068,,pending,,,,,,NPL.006.002.004
+G0682,Darma,council,local level,G0068,,pending,,,,,,NPL.006.002.005
+G0683,Siddha Kumakh,council,local level,G0068,,pending,,,,,,NPL.006.002.006
+G0684,Kalimati,council,local level,G0068,,pending,,,,,,NPL.006.002.007
+G0685,Chhatreshwori,council,local level,G0068,,pending,,,,,,NPL.006.002.008
+G0686,Tribeni,council,local level,G0068,,pending,,,,,,NPL.006.002.009
+G0687,Kapurkot,council,local level,G0068,,pending,,,,,,NPL.006.002.010
+G0688,Panchapuri,council,local level,G0069,,pending,,,,,,NPL.006.003.001
+G0689,Bheriganga,council,local level,G0069,,pending,,,,,,NPL.006.003.002
+G0690,Birendranagar,council,local level,G0069,,pending,,,,,,NPL.006.003.003
+G0691,Lekabeshi,council,local level,G0069,,pending,,,,,,NPL.006.003.004
+G0692,Gurbhakot,council,local level,G0069,,pending,,,,,,NPL.006.003.005
+G0693,Chaukune,council,local level,G0069,,pending,,,,,,NPL.006.003.006
+G0694,Barahatal,council,local level,G0069,,pending,,,,,,NPL.006.003.007
+G0695,Chingad,council,local level,G0069,,pending,,,,,,NPL.006.003.008
+G0696,Simta,council,local level,G0069,,pending,,,,,,NPL.006.003.009
+G0697,Chhedagad,council,local level,G0070,,pending,,,,,,NPL.006.004.001
+G0698,Bheri Malika,council,local level,G0070,,pending,,,,,,NPL.006.004.002
+G0699,Nalgad,council,local level,G0070,,pending,,,,,,NPL.006.004.003
+G0700,Junichande,council,local level,G0070,,pending,,,,,,NPL.006.004.004
+G0701,Kuse,council,local level,G0070,,pending,,,,,,NPL.006.004.005
+G0702,Barekot,council,local level,G0070,,pending,,,,,,NPL.006.004.006
+G0703,Shivalaya,council,local level,G0070,,pending,,,,,,NPL.006.004.007
+G0704,Aathbis,council,local level,G0071,,pending,,,,,,NPL.006.005.001
+G0705,Chamunda Bindrasaini,council,local level,G0071,,pending,,,,,,NPL.006.005.002
+G0706,Dullu,council,local level,G0071,,pending,,,,,,NPL.006.005.003
+G0707,Narayan,council,local level,G0071,,pending,,,,,,NPL.006.005.004
+G0708,Thantikandh,council,local level,G0071,,pending,,,,,,NPL.006.005.005
+G0709,Bhairabi,council,local level,G0071,,pending,,,,,,NPL.006.005.006
+G0710,Mahabu,council,local level,G0071,,pending,,,,,,NPL.006.005.007
+G0711,Naumule,council,local level,G0071,,pending,,,,,,NPL.006.005.008
+G0712,Gurans,council,local level,G0071,,pending,,,,,,NPL.006.005.009
+G0713,Dungeshwor,council,local level,G0071,,pending,,,,,,NPL.006.005.010
+G0714,Bhagawatimai,council,local level,G0071,,pending,,,,,,NPL.006.005.011
+G0715,Tripurasundari,council,local level,G0072,,pending,,,,,,NPL.006.006.001
+G0716,Thulibheri,council,local level,G0072,,pending,,,,,,NPL.006.006.002
+G0717,Shey Phoksundo,council,local level,G0072,,pending,,,,,,NPL.006.006.003
+G0718,Jagadulla,council,local level,G0072,,pending,,,,,,NPL.006.006.004
+G0719,Dolpo Buddha,council,local level,G0072,,pending,,,,,,NPL.006.006.005
+G0720,Mudkechula,council,local level,G0072,,pending,,,,,,NPL.006.006.006
+G0721,Kaike,council,local level,G0072,,pending,,,,,,NPL.006.006.007
+G0722,Chharka Tangsong,council,local level,G0072,,pending,,,,,,NPL.006.006.008
+G0723,Chandannath,council,local level,G0073,,pending,,,,,,NPL.006.007.001
+G0724,Kanaka Sundari,council,local level,G0073,,pending,,,,,,NPL.006.007.002
+G0725,Sinja,council,local level,G0073,,pending,,,,,,NPL.006.007.003
+G0726,Patarasi,council,local level,G0073,,pending,,,,,,NPL.006.007.004
+G0727,Hima,council,local level,G0073,,pending,,,,,,NPL.006.007.005
+G0728,Tila,council,local level,G0073,,pending,,,,,,NPL.006.007.006
+G0729,Tatopani,council,local level,G0073,,pending,,,,,,NPL.006.007.007
+G0730,Guthichaur,council,local level,G0073,,pending,,,,,,NPL.006.007.008
+G0731,Raskot,council,local level,G0074,,pending,,,,,,NPL.006.008.001
+G0732,Khandachakra,council,local level,G0074,,pending,,,,,,NPL.006.008.002
+G0733,Tilagupha,council,local level,G0074,,pending,,,,,,NPL.006.008.003
+G0734,Naraharinath,council,local level,G0074,,pending,,,,,,NPL.006.008.004
+G0735,Sanni Tribeni,council,local level,G0074,,pending,,,,,,NPL.006.008.005
+G0736,Pachal Jharana,council,local level,G0074,,pending,,,,,,NPL.006.008.006
+G0737,Palata,council,local level,G0074,,pending,,,,,,NPL.006.008.007
+G0738,Shuva Kalika,council,local level,G0074,,pending,,,,,,NPL.006.008.008
+G0739,Mahawai,council,local level,G0074,,pending,,,,,,NPL.006.008.009
+G0740,Chhayanath Rara,council,local level,G0075,,pending,,,,,,NPL.006.009.001
+G0741,Khatyad,council,local level,G0075,,pending,,,,,,NPL.006.009.002
+G0742,Soru,council,local level,G0075,,pending,,,,,,NPL.006.009.003
+G0743,Mugumakarmarog,council,local level,G0075,,pending,,,,,,NPL.006.009.004
+G0744,Namkha,council,local level,G0076,,pending,,,,,,NPL.006.010.001
+G0745,Simkot,council,local level,G0076,,pending,,,,,,NPL.006.010.002
+G0746,Kharpunath,council,local level,G0076,,pending,,,,,,NPL.006.010.003
+G0747,Sarkegad,council,local level,G0076,,pending,,,,,,NPL.006.010.004
+G0748,Chankheli,council,local level,G0076,,pending,,,,,,NPL.006.010.005
+G0749,Tanjakot,council,local level,G0076,,pending,,,,,,NPL.006.010.006
+G0750,Adanchuli,council,local level,G0076,,pending,,,,,,NPL.006.010.007
+G0751,Bungal,council,local level,G0077,,pending,,,,,,NPL.007.001.001
+G0752,Jayaprithbi,council,local level,G0077,,pending,,,,,,NPL.007.001.002
+G0753,Saipal,council,local level,G0077,,pending,,,,,,NPL.007.001.003
+G0754,Surma,council,local level,G0077,,pending,,,,,,NPL.007.001.004
+G0755,Talkot,council,local level,G0077,,pending,,,,,,NPL.007.001.005
+G0756,Bitthadchir,council,local level,G0077,,pending,,,,,,NPL.007.001.006
+G0757,Kedarsyun,council,local level,G0077,,pending,,,,,,NPL.007.001.007
+G0758,Durgathali,council,local level,G0077,,pending,,,,,,NPL.007.001.008
+G0759,Chhabis Pathibhara,council,local level,G0077,,pending,,,,,,NPL.007.001.009
+G0760,Masta,council,local level,G0077,,pending,,,,,,NPL.007.001.010
+G0761,Thalara,council,local level,G0077,,pending,,,,,,NPL.007.001.011
+G0762,Khaptad Chhanna,council,local level,G0077,,pending,,,,,,NPL.007.001.012
+G0763,Budhinanda,council,local level,G0078,,pending,,,,,,NPL.007.002.001
+G0764,Badimalika,council,local level,G0078,,pending,,,,,,NPL.007.002.002
+G0765,Budhiganga,council,local level,G0078,,pending,,,,,,NPL.007.002.003
+G0766,Tribeni,council,local level,G0078,,pending,,,,,,NPL.007.002.004
+G0767,Himali,council,local level,G0078,,pending,,,,,,NPL.007.002.005
+G0768,Gaumul,council,local level,G0078,,pending,,,,,,NPL.007.002.006
+G0769,Khaptad Chhededaha,council,local level,G0078,,pending,,,,,,NPL.007.002.007
+G0770,Jagannath,council,local level,G0078,,pending,,,,,,NPL.007.002.008
+G0771,Swamikartik Khapar,council,local level,G0078,,pending,,,,,,NPL.007.002.009
+G0772,Sanphebagar,council,local level,G0079,,pending,,,,,,NPL.007.003.001
+G0773,Mangalsen,council,local level,G0079,,pending,,,,,,NPL.007.003.002
+G0774,Kamal bazar,council,local level,G0079,,pending,,,,,,NPL.007.003.003
+G0775,Panchdebal Binayak,council,local level,G0079,,pending,,,,,,NPL.007.003.004
+G0776,Chaurpati,council,local level,G0079,,pending,,,,,,NPL.007.003.005
+G0777,Mellekh,council,local level,G0079,,pending,,,,,,NPL.007.003.006
+G0778,Bannigadhi Jayagadh,council,local level,G0079,,pending,,,,,,NPL.007.003.007
+G0779,Ramaroshan,council,local level,G0079,,pending,,,,,,NPL.007.003.008
+G0780,Dhakari,council,local level,G0079,,pending,,,,,,NPL.007.003.009
+G0781,Turmakhand,council,local level,G0079,,pending,,,,,,NPL.007.003.010
+G0782,Shikhar,council,local level,G0080,,pending,,,,,,NPL.007.004.001
+G0783,Dipayal Silgadhi,council,local level,G0080,,pending,,,,,,NPL.007.004.002
+G0784,Aadarsha,council,local level,G0080,,pending,,,,,,NPL.007.004.003
+G0785,Sayal,council,local level,G0080,,pending,,,,,,NPL.007.004.004
+G0786,Purbichouki,council,local level,G0080,,pending,,,,,,NPL.007.004.005
+G0787,Jorayal,council,local level,G0080,,pending,,,,,,NPL.007.004.006
+G0788,K.I. Singh,council,local level,G0080,,pending,,,,,,NPL.007.004.007
+G0789,Badi Kedar,council,local level,G0080,,pending,,,,,,NPL.007.004.008
+G0790,Bogatan Phudsil,council,local level,G0080,,pending,,,,,,NPL.007.004.009
+G0791,Dhangadhi,council,local level,G0081,,pending,,,,,,NPL.007.005.001
+G0792,Godawari,council,local level,G0081,,pending,,,,,,NPL.007.005.002
+G0793,Gauriganga,council,local level,G0081,,pending,,,,,,NPL.007.005.003
+G0794,Ghodaghodi,council,local level,G0081,,pending,,,,,,NPL.007.005.004
+G0795,Bhajani,council,local level,G0081,,pending,,,,,,NPL.007.005.005
+G0796,Tikapur,council,local level,G0081,,pending,,,,,,NPL.007.005.006
+G0797,Lamki Chuha,council,local level,G0081,,pending,,,,,,NPL.007.005.007
+G0798,Chure,council,local level,G0081,,pending,,,,,,NPL.007.005.008
+G0799,Kailari,council,local level,G0081,,pending,,,,,,NPL.007.005.009
+G0800,Mohanyal,council,local level,G0081,,pending,,,,,,NPL.007.005.010
+G0801,Joshipur,council,local level,G0081,,pending,,,,,,NPL.007.005.011
+G0802,Bardagoriya,council,local level,G0081,,pending,,,,,,NPL.007.005.012
+G0803,Janaki,council,local level,G0081,,pending,,,,,,NPL.007.005.013
+G0804,Dodhara Chandani,council,local level,G0082,,pending,,,,,,NPL.007.006.001
+G0805,Bhimdatta,council,local level,G0082,,pending,,,,,,NPL.007.006.002
+G0806,Bedkot,council,local level,G0082,,pending,,,,,,NPL.007.006.003
+G0807,Shuklaphanta,council,local level,G0082,,pending,,,,,,NPL.007.006.004
+G0808,Krishnapur,council,local level,G0082,,pending,,,,,,NPL.007.006.005
+G0809,Belouri,council,local level,G0082,,pending,,,,,,NPL.007.006.006
+G0810,Punarbas,council,local level,G0082,,pending,,,,,,NPL.007.006.007
+G0811,Beldandi,council,local level,G0082,,pending,,,,,,NPL.007.006.008
+G0812,Laljhadi,council,local level,G0082,,pending,,,,,,NPL.007.006.009
+G0813,Parashuram,council,local level,G0083,,pending,,,,,,NPL.007.007.001
+G0814,Amargadhi,council,local level,G0083,,pending,,,,,,NPL.007.007.002
+G0815,Bhageshwor,council,local level,G0083,,pending,,,,,,NPL.007.007.003
+G0816,Ajayameru,council,local level,G0083,,pending,,,,,,NPL.007.007.004
+G0817,Nawadurga,council,local level,G0083,,pending,,,,,,NPL.007.007.005
+G0818,Aalital,council,local level,G0083,,pending,,,,,,NPL.007.007.006
+G0819,Ganyapdhura,council,local level,G0083,,pending,,,,,,NPL.007.007.007
+G0820,Dasharathchand,council,local level,G0084,,pending,,,,,,NPL.007.008.001
+G0821,Puchaundi,council,local level,G0084,,pending,,,,,,NPL.007.008.002
+G0822,Melauli,council,local level,G0084,,pending,,,,,,NPL.007.008.003
+G0823,Patan,council,local level,G0084,,pending,,,,,,NPL.007.008.004
+G0824,Dilasaini,council,local level,G0084,,pending,,,,,,NPL.007.008.005
+G0825,Dogada Kedar,council,local level,G0084,,pending,,,,,,NPL.007.008.006
+G0826,Surnaya,council,local level,G0084,,pending,,,,,,NPL.007.008.007
+G0827,Pancheshwor,council,local level,G0084,,pending,,,,,,NPL.007.008.008
+G0828,Shivanath,council,local level,G0084,,pending,,,,,,NPL.007.008.009
+G0829,Sigas,council,local level,G0084,,pending,,,,,,NPL.007.008.010
+G0830,Mahakali,council,local level,G0085,,pending,,,,,,NPL.007.009.001
+G0831,Shailyashikhar,council,local level,G0085,,pending,,,,,,NPL.007.009.002
+G0832,Byas,council,local level,G0085,,pending,,,,,,NPL.007.009.003
+G0833,Duhun,council,local level,G0085,,pending,,,,,,NPL.007.009.004
+G0834,Apihimal,council,local level,G0085,,pending,,,,,,NPL.007.009.005
+G0835,Malikarjun,council,local level,G0085,,pending,,,,,,NPL.007.009.006
+G0836,Naugad,council,local level,G0085,,pending,,,,,,NPL.007.009.007
+G0837,Lekam,council,local level,G0085,,pending,,,,,,NPL.007.009.008
+G0838,Marma,council,local level,G0085,,pending,,,,,,NPL.007.009.009
