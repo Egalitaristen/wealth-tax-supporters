@@ -34,7 +34,7 @@ A0034,Inês de Sousa Real,person,politician,,"Deputy, Assembleia da República",
 A0035,Miguel Cadilhe,person,economist,,Economist and former finance minister,,,,PT,national,Portugal,G0001,,Q732154,,active,y,national,,R005,,
 A0036,Susana Peralta,person,economist,,"Economist and professor, Nova School of Business and Economics",,,,PT,national,Portugal,G0001,,Q58338287,,active,y,national,,R005,,
 A0037,João Rodrigues,person,economist,,"Economist and professor, University of Coimbra",,,,PT,national,Portugal,G0001,,,,active,y,national,,R005,,
-A0038,Francisco Louçã,person,politician,economist,Former deputy and 2025 parliamentary candidate,,Bloco de Esquerda,,PT,national,Portugal > Braga,G0004,,Q1442096,,active,y,national,,R006,2026-10-30,
+A0038,Francisco Louçã,person,politician,economist,Former deputy and 2025 parliamentary candidate,,Bloco de Esquerda,,PT,national,Portugal > Braga,G0004,,Q1442096,,former_role,y,national,,R006,2026-10-30,
 A0039,Raquel Varela,person,academic,,"Historian and professor, Universidade NOVA de Lisboa",,,,PT,national,Portugal,G0001,,Q90565188,,active,y,national,,R008,,
 A0040,Pedro Gaspar Amaral,person,politician,,2025 Assembly of the Republic candidate for the Azores and opinion writer,,Bloco de Esquerda,,PT,national,Portugal > Ilha de Santa Maria,G0022,https://www.cne.pt/sites/default/files/dl/eleicoes/2025_ar/lista_candidatos/2025_ar_listas_candidatos_acores.pdf,,https://sites.google.com/view/pedrogasparamaral/,active,y,regional,"Parliamentary candidate for the Azores; the named island reflects his regional candidacy for Santa Maria, not a separate national constituency.",R008,,
 A0041,Greens/European Free Alliance,organisation,international_body,,European Parliament political group,,,,PT,national,Portugal,G0001,,Q751935,https://www.greens-efa.eu/,active,na,international,European Parliament group; distinct from the Portuguese Green Party. Included for its Portugal-specific wealth-tax policy study.,R009,,
@@ -59,3 +59,11 @@ A0060,Carla Tavares,person,politician,,Member of the European Parliament,,S&D,,P
 A0061,Isilda Gomes,person,politician,,Member of the European Parliament,,S&D,,Portugal,supranational,Portugal,G0001,https://www.wikidata.org/wiki/Q10303913,Q10303913,,active,y,national,EP group: S&D.,R015,2026-12-07,2026-12-15
 A0062,Sérgio Gonçalves,person,politician,,Member of the European Parliament,,S&D,,Portugal,supranational,Portugal,G0001,https://www.wikidata.org/wiki/Q127009304,Q127009304,,active,y,national,EP group: S&D.,R015,2026-12-07,2026-12-15
 A0063,João Pimenta Lopes,person,politician,,"Member of the European Parliament, 2016-2019 and 2021-2024 (PCP, The Left)",,Portuguese Communist Party,,Portugal,supranational,Portugal,G0001,,Q22443735,,former_role,y,national,,R017,2026-12-13,2026-12-13
+A0064,Pedro Filipe Soares,person,politician,,Former Left Bloc parliamentary leader and deputy,,Left Bloc,,PT,national,Portugal,G0001,,Q10347467,,former_role,y,national,,R018,2026-12-15,
+A0065,Heloísa Apolónia,person,politician,,Former deputy and parliamentary leader of the Ecologist Party The Greens,,Ecologist Party The Greens,,PT,national,Portugal,G0001,,Q971595,,former_role,y,national,,R018,2026-12-15,
+A0066,Joana Mortágua,person,politician,,Former Left Bloc deputy,,Left Bloc,,PT,national,Portugal,G0001,,Q23905015,,former_role,y,national,,R018,2026-12-15,
+A0067,Mariana Aiveca,person,politician,,Former Left Bloc deputy,,Left Bloc,,PT,national,Portugal,G0001,,Q10326209,,former_role,y,national,,R018,2026-12-15,
+A0068,Fabian Figueiredo,person,politician,,"Deputy, Assembleia da República",,Left Bloc,,PT,national,Portugal > Lisboa,G0012,,Q107013135,,active,y,national,,R018,2026-12-15,
+A0069,José Moura Soeiro,person,politician,,Former Left Bloc deputy,,Left Bloc,,PT,national,Portugal,G0001,,Q10310170,,former_role,y,national,,R018,2026-12-15,
+A0070,Filipa Pinto,person,politician,,"Deputy, Assembleia da República",,LIVRE,,PT,national,Portugal > Porto,G0014,,,,active,y,national,,R018,2026-12-15,
+A0071,Patrícia Gonçalves,person,politician,,"Deputy, Assembleia da República",,LIVRE,,PT,national,Portugal > Lisboa,G0012,,,,active,y,national,,R018,2026-12-15,

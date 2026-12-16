@@ -20,3 +20,7 @@ davek na bogastvo, davek na premoženje, premoženjski davek, obdavčitev najbog
 
 ## 5. Plan for the next runs
 See `notes_next` in runs.csv and the open leads.
+
+## Records run R009 (2026-12-15)
+
+All 1,110 plenary transcripts of the National Assembly from December 2011 to December 2026 were downloaded from the Assembly's own links (open-data lists) and searched for wealth-tax words; the open-data lists of bills, votes and questions were scanned. 'Davek na premoženje' mostly means the real-estate tax. Four deputies call for taxing wealth beyond real estate or 'wealth of great value': Miha Kordiš (2022), Luka Mesec (2017), Matej Tašner Vatovec (2017) and Soniboj Knežak (2024), all grade B. The Government's own starting points of 23 December 2024 studied taxing all wealth and proposed a tax on second homes only; the plan was dropped on 22 September 2025. No bill on a net wealth tax exists. Committee records were not read. See `skill/references/records/slovenia.md`.
