@@ -58,6 +58,7 @@ export default {
   'mk': 'north-macedonia',
   'ml': 'mali',
   'mt': 'malta',
+  'mu': 'mauritius',
   'mw': 'malawi',
   'mx': 'mexico',
   'my': 'malaysia',
@@ -99,4 +100,5 @@ export default {
   'za': 'south-africa',
   'zm': 'zambia',
   'zw': 'zimbabwe',
+  'np': 'nepal',
 };

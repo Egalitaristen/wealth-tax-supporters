@@ -1,0 +1,5 @@
+position_id,actor_id,body_id,role,party,geo_unit_id,start,end,current,member_ref,checked,source_url
+O00001,A0001,B0001,Member of the National Assembly,Independent,G0009,2024-11-11,,y,,2026-12-16,https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/hon-members/
+O00002,A0002,B0001,Member of the National Assembly,Alliance du Changement,G0003,2024-11-11,,y,,2026-12-16,https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/hon-members/
+O00003,A0003,B0001,Member of the National Assembly,Front Solidarité Mauricien,G0003,2010,2014,n,,2026-12-16,https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/104/2011/8266/debate-no-28-of-2011-revised-thursday-17-november.pdf
+O00004,A0014,B0001,Member of the National Assembly,Independent,G0003,2014-12,2019,n,,2026-12-16,https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/99/2016/8177/debate-no-19-of-2016-revised-wednesday-03-august-2016.pdf

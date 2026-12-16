@@ -1,0 +1,8 @@
+{
+  "name": "Nepal",
+  "iso2": "NP",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Seed pass, national level, English and Nepali. Register: the 7 provinces, 77 districts and 753 local levels with OCHA P-codes; the map leaves out the 22 protected areas in the source file. Map: Survey Department of Nepal via OCHA/HDX COD-AB, CC BY-IGO. Seats: the House of Representatives' own member list. Nepal had a net wealth tax in the early 1990s; no sitting member of the House was found supporting one."
+}
