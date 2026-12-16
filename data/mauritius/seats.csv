@@ -1,0 +1,7 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,Alliance du Changement,56,C8102E,1
+S0002,B0001,Independent,4,8A8A8A,2
+S0003,B0001,Alliance Liberation,2,2B8C6B,3
+S0004,B0001,Rodrigues People's Organisation,2,1F6FB2,4
+S0005,B0001,Alliance Lepep,1,0047AB,5
+S0006,B0001,Militant Socialist Movement,1,F28C28,6

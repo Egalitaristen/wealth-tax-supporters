@@ -57,6 +57,7 @@ export default {
   'mk': 'north-macedonia',
   'ml': 'mali',
   'mt': 'malta',
+  'mu': 'mauritius',
   'mw': 'malawi',
   'mx': 'mexico',
   'my': 'malaysia',
