@@ -2,6 +2,7 @@
   "2026-12-16": {
     "summary": "Belgium, Portugal, Greece, Czechia and Slovenia gain 20 supporters from official records, seat charts are checked against the parliaments' own lists, and the pending bills are re-read.",
     "items": [
+      {"kind": "improved", "text": "Netherlands: the Eerste Kamer passed the new box 3 law on 15 December. It taxes actual returns from 2029, not net wealth. The story says so."},
       {"kind": "added", "text": "Belgium: three supporters, Kris Vanvelthoven, Tessa Calvo and Sophie Massin, and eight statements from Chamber committee reports, amendments and plenary speeches."},
       {"kind": "improved", "text": "Seat charts: 1,469 of the 1,888 lit seats were checked against the chambers' own member lists, with corrections to parties, districts and roles. Four supporters no longer sit and their seats are dark: Jimmy Gomez, Zoë Garbett, Celia Wade-Brown and Omphile Maotwe."},
       {"kind": "improved", "text": "New Zealand's chart now shows all 130 seats, with the Opportunity Party's seven."},
