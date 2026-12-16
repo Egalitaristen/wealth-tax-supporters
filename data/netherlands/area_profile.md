@@ -127,3 +127,7 @@ On the project's instruction, the show-of-hands votes on motions and amendments 
 - **Not applied (decision needed):** Van den Hul/Asscher 6 Mar 2019 ("progressievere vermogensbelasting"); the Alkaya and Van der Lee global billionaire-tax motions of 25 Oct 2023 and the Dijk/Maatoug follow-up of 4 Apr 2024 (international lobbying requests adopted with 13 fractions). Their `documents.csv` rows say so.
 - **Eerste Kamer:** 80 Handelingen with a strong term (2010 to June 2026) hold no wealth-tax motion put to a vote; nothing applied.
 - **Review note:** PVV (2019) and 50PLUS rows come from a single motion each; they say nothing about the party's later positions.
+
+## Box 3 votes in the Eerste Kamer (16 December 2026)
+
+On 15 December 2026 the Senate adopted the Wet werkelijk rendement box 3 (36 748) and the novelle extending the capital-gains tax (37 053), both by standing vote; Crone's postponement motion failed by roll call, 23 to 52. The system is set to start on 1 January 2029. It is an income tax on returns, so the map status stays `had`. Publication in the Staatsblad had not been found. Sources: documents M0260 to M0264.
