@@ -10,6 +10,7 @@ Updated 2026-11-04 (run R001). Lines marked [verify] come from a search summary 
 ## 2. Wealth tax history and live proposals (2010 onwards)
 - No net wealth tax exists; there is a municipal property tax and a flat 10% income tax [verify].
 - 2012: a Capital article reports the BSP leadership discussing a "wealth" tax alongside ending the flat tax [verify, page blocks scripts; open lead in leads.csv].
+- 15 November 2012: Georgi Anastasov (Coalition for Bulgaria) calls for a wealth tax in the plenary as the Social Democrats' proposal. It is the one such speech found in a scan of transcripts since 2010 (records guide `skill/references/records/bulgaria.md`).
 - 2015 and 2018: BSP bills and alternative budgets for a progressive income tax (out of definition).
 - 2017 to 2019: KNSB asks for a "данък богатство" on second homes, villas, luxury cars and yachts ([Mediapool 2017-09-10](https://www.mediapool.bg/knsb-pak-poiska-danak-bogatstvo-za-skapi-vili-koli-i-yahti-news269043.html), [Барикада 2017-06-05](https://baricada.org/2017/06/05/knsb-zaplati-danuk-bogatstvo/), [Утро Русе 2019-07-10](https://utroruse.com/article/761022/)).
 - 2023: Bulgarian S&D MEPs vote for EU wealth tax amendments (roll calls of 10 May and 12 December 2023).
@@ -18,7 +19,7 @@ Updated 2026-11-04 (run R001). Lines marked [verify] come from a search summary 
 - Opponent: BIA economist Dimitar Brankov warns it could hit the middle class ([bia-bg.com](https://www.bia-bg.com/service/view/25733/)).
 
 ## 3. Legislature
-- Narodno sabranie (240 seats). Open data: `https://www.parliament.bg/api/v1/coll-list/bg/2` (groups) and `/api/v1/coll-list-ns/bg` (members with group and constituency). Bills and transcripts sit in a JavaScript app and were not searched by keyword.
+- Narodno sabranie (240 seats). Open data: `https://www.parliament.bg/api/v1/coll-list/bg/2` (groups) and `/api/v1/coll-list-ns/bg` (members with group and constituency). Bill titles and plenary transcripts since 2010 were scanned on 2026-12-16 (19 sittings could not be fetched); no bill names a wealth tax.
 - European Parliament roll calls: `PV-9-<date>-RCV_EN.pdf` (blocks scripts; Wayback copies read) and howtheyvote.eu.
 
 ## 4. Parties
