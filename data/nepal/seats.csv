@@ -1,0 +1,8 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,Nepali Communist Party,17,9e1b1b,1
+S0002,B0001,CPN (UML),25,d62828,2
+S0003,B0001,Shram Sanskriti Party,7,e07a1f,3
+S0004,B0001,Nepali Congress,38,1b9c4a,4
+S0005,B0001,Independent,1,8a8680,5
+S0006,B0001,Rastriya Swatantra Party,182,2f80c2,6
+S0007,B0001,Rastriya Prajatantra Party,5,e9c46a,7

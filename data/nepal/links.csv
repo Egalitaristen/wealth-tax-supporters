@@ -1,0 +1,5 @@
+link_id,from_actor_id,to_actor_id,link_type,evidence_id,source_url,note
+L0001,A0001,A0002,coalition_partner,,https://oxfamilibrary.openrepository.com/bitstream/handle/10546/620607/bp-fighting-inequality-nepal-110119-en.pdf,Co-published the 2019 inequality paper
+L0002,A0003,A0004,coalition_partner,,http://wsf2024nepal.org/organization/48/activity,Organised the wealth tax consultation
+L0003,A0005,A0003,coalition_partner,,http://wsf2024nepal.org/organization/48/activity,Co-organised the wealth tax consultation
+L0004,A0011,A0003,coalition_partner,,https://saape.org/news-room/wealth-tax-for-an-equitable-society/,Spoke at its consultation

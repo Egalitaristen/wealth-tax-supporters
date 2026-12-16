@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -3115,6 +3115,39 @@ def suriname():
 
 
 ADAPTERS.update(sr=suriname)
+
+def nepal():
+    """The House of Representatives (275 seats): hr.parliament.gov.np/api/v1/members, the parliament's own list of every member of every term.
+    The sitting House is the one registered in 2082 BS whose term runs to 2031-03-08; earlier terms give the former members and their end dates.
+    The records also carry personal data (birth dates, addresses, phone numbers): none of it is read here."""
+    url = "https://hr.parliament.gov.np/np/members"
+    rows = get("https://hr.parliament.gov.np/api/v1/members")["data"]
+    members, former = [], []
+    for x in rows:
+        if x.get("member_type") not in ("member", "speaker", "vicespeaker"):
+            continue
+        name = next((t["name"] for t in x.get("parliament_member_translations") or [] if t.get("locale") == "en"), "")
+        party = ((x.get("political_party") or {}).get("party_name_en") or "").strip()
+        party = {"Nepal Communist Party (UML)": "CPN (UML)", "Rastriya Prajantantra Party": "Rastriya Prajatantra Party"}.get(party, party)
+        place = ((x.get("district") or {}).get("name_en") or "").strip()
+        m = dict(name=_plain(name), party=party, ref=str(x["id"]), place=place, start="", url=url)
+        end = x.get("tenure_end_date") or ""
+        if x.get("registered_date") == 2082 and end > dt.date.today().isoformat():
+            members.append(m)
+        elif "2000" < end <= dt.date.today().isoformat():
+            former.append(dict(m, end=end))
+    if not 250 <= len(members) <= 275:
+        sys.exit(f"House of Representatives of Nepal: read {len(members)} sitting members, expected up to 275")
+    return [dict(name="House of Representatives", level="national", seats=275, source_url=url,
+                 note="275 seats, elected on 5 March 2026: 165 by constituency and 110 by party list. Who sits and their party are from the House's own list of members (hr.parliament.gov.np); seats it does not fill show as Vacant. Unlit seats mean nothing found, never opposition.",
+                 role="Member of the House of Representatives", role_re=r"(?i)house of representatives", role_start=r"(?i)member of the house",
+                 members=members, former=former,
+                 party_order=["Nepali Communist Party", "CPN (UML)", "Shram Sanskriti Party", "Nepali Congress", "Independent", "Rastriya Swatantra Party", "Rastriya Prajatantra Party"],
+                 colours={"Rastriya Swatantra Party": "2f80c2", "Nepali Congress": "1b9c4a", "CPN (UML)": "d62828", "Nepali Communist Party": "9e1b1b",
+                          "Shram Sanskriti Party": "e07a1f", "Rastriya Prajatantra Party": "e9c46a", "Independent": "8a8680"})]
+
+
+ADAPTERS.update(np=nepal)
 
 ADAPTERS["cl"] = chile
 ADAPTERS["uy"] = uruguay

@@ -1,0 +1,11 @@
+exclusion_id,name,reason,detail,source_url,run_id
+X0001,NGO Federation of Nepal (Country Inequality Report 2026),out_of_definition,"Asks for higher taxation of the super-rich and local property taxation; the report text has no wealth tax, though a Ratopati summary reads as one",https://ngofederation.org/api/v1/assets/786/versions/1/download,R001
+X0002,Keshab Acharya,out_of_definition,Inheritance tax on ancestral property only,https://nepalitimes.com/here-now/nepal-s-tax-system-widens-rich-poor-gap,R001
+X0003,Dilli Raj Khanal,out_of_definition,Progressive taxation and taxes on wealth transfers and inheritance; no tax on net wealth,https://english.himalayatimes.com.np/2026/05/98499/,R001
+X0004,Kul Prasad Pandey,out_of_definition,Says wealth is under-taxed and proposes taxes on inheritance and transfers,https://english.pardafas.com/experts-urge-sweeping-reforms-for-fair-and-just-tax-system-in-nepal/,R001
+X0005,Achyut Wagle,insufficient_evidence,Spoke at the unions' meeting on revenue and in a column mentions wealth taxation as others' idea; no call of his own,https://kathmandupost.com/columns/2024/09/23/perils-of-shrinking-revenue,R001
+X0006,Aashish Sunar,private_individual,Undergraduate student and sub-editor; column argues for taxing the rich more,https://english.kathmandupati.com/2020/08/why-governments-should-tax-the-rich-more/,R001
+X0007,Shram Sanskriti Party,out_of_definition,2026 manifesto coverage: tax the rich more and seize undeclared assets; no wealth tax found,https://www.ratopati.com/story/544348/manifesto-of-the-labor-culture-party-announcement-to-make-compulsory-labor-and-shramdan-a-national-campaign,R001
+X0008,High Level Tax System Review Commission (2015),out_of_definition,"Coverage shows a reconstruction tax and wealth declarations, not a wealth tax; the report itself was not read",https://www.merolagani.com/NewsDetail.aspx?newsID=17997,R001
+X0009,High-Level Economic Reform Recommendation Commission (2025),out_of_definition,Report text has no net wealth tax; it mentions integrated property tax,https://mof.gov.np/content/1497/report-of-high-level-economic-correction-provisions/,R001
+X0010,S & S Jurists,insufficient_evidence,Law firm explainer comparing income and wealth tax; makes no recommendation,https://ssjurists.com.np/wealth-tax-vs-income-tax-in-nepal/,R001

@@ -1,0 +1,3 @@
+position_id,actor_id,body_id,role,party,geo_unit_id,start,end,current,member_ref,checked,source_url
+O00001,A0011,B0001,Member of the House of Representatives,CPN (UML),G0001,2018-03-04,2022-09-17,n,2752,2026-12-16,https://hr.parliament.gov.np/np/members
+O00002,A0012,B0001,Member of the House of Representatives,Nepali Congress,G0013,2018-03-04,2022-09-17,n,2665,2026-12-16,https://hr.parliament.gov.np/np/members
