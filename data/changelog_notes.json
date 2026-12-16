@@ -1,7 +1,13 @@
 {
   "2026-12-16": {
-    "summary": "Official parliamentary records were read for Portugal, Greece, Czechia, Slovenia and Poland, adding 17 supporters, and Sweden, the United States and the pending bills were re-checked.",
+    "summary": "Belgium, Portugal, Greece, Czechia and Slovenia gain 20 supporters from official records, seat charts are checked against the parliaments' own lists, and the pending bills are re-read.",
     "items": [
+      {"kind": "added", "text": "Belgium: three supporters, Kris Vanvelthoven, Tessa Calvo and Sophie Massin, and eight statements from Chamber committee reports, amendments and plenary speeches."},
+      {"kind": "improved", "text": "Seat charts: 1,469 of the 1,888 lit seats were checked against the chambers' own member lists, with corrections to parties, districts and roles. Four supporters no longer sit and their seats are dark: Jimmy Gomez, Zoë Garbett, Celia Wade-Brown and Omphile Maotwe."},
+      {"kind": "improved", "text": "New Zealand's chart now shows all 130 seats, with the Opportunity Party's seven."},
+      {"kind": "corrected", "text": "The Philippines chart lit only 8 of its 35 sitting supporters. All 35 now show, and the House's note counts 254 district and 64 party-list seats, not 253 and 65."},
+      {"kind": "improved", "text": "Colombia: the wealth tax is reported as due in the plenaries from 15 December, in the story and in the resources."},
+      {"kind": "improved", "text": "Norway: the 2027 threshold is NOK 1.99 million (3.98 million for couples), with rates unchanged at 1.0% and 1.1%. The story, the argument page and the resources say so."},
       {"kind": "added", "text": "Portugal: eight supporters and 35 statements from the Assembly's plenary records and the budget amendments of Bloco de Esquerda, Livre and PCP. Three seats now show on the chart. Pedro Filipe Soares is no longer excluded, because his 2011 speech states the tax outright."},
       {"kind": "added", "text": "Greece: four supporters, Nikolaos Syrmalenios, Kalliopi Vetta, Zoe Konstantopoulou and Sokratis Famellos, with five statements from Hellenic Parliament plenary minutes."},
       {"kind": "added", "text": "Czechia: Vojtěch Filip, who moved a 2011 Chamber resolution for an EU-wide wealth tax, and Irena Ferčíková Konečná, who called in January 2026 for taxing superwealth."},
@@ -13,14 +19,8 @@
     ]
   },
   "2026-12-15": {
-    "summary": "Belgium gains three supporters and eight statements, seat charts are checked against the parliaments' own lists, and the Colombian and Norwegian pages follow this week's votes.",
+    "summary": "Mexico's Senate record is read through 10 December and adds one supporter, and three countries gain Wikidata identifiers.",
     "items": [
-      {"kind": "added", "text": "Belgium: three supporters, Kris Vanvelthoven, Tessa Calvo and Sophie Massin, and eight statements from Chamber committee reports, amendments and plenary speeches."},
-      {"kind": "improved", "text": "Seat charts: 1,469 of the 1,888 lit seats were checked against the chambers' own member lists, with corrections to parties, districts and roles. Four supporters no longer sit and their seats are dark: Jimmy Gomez, Zoë Garbett, Celia Wade-Brown and Omphile Maotwe."},
-      {"kind": "improved", "text": "New Zealand's chart now shows all 130 seats, with the Opportunity Party's seven."},
-      {"kind": "corrected", "text": "The Philippines chart lit only 8 of its 35 sitting supporters. All 35 now show, and the House's note counts 254 district and 64 party-list seats, not 253 and 65."},
-      {"kind": "improved", "text": "Colombia: the wealth tax is reported as due in the plenaries from 15 December, in the story and in the resources."},
-      {"kind": "improved", "text": "Norway: the 2027 threshold is NOK 1.99 million (3.98 million for couples), with rates unchanged at 1.0% and 1.1%. The story, the argument page and the resources say so."},
       {"kind": "added", "text": "Mexico: Maximiliano Reyes Zúñiga, who proposed a one-year 3% tax on Latin American billionaires in 2020 as a Foreign Ministry undersecretary."},
       {"kind": "improved", "text": "73 Wikidata identifiers and 339 profile links for people and organisations in Ireland, Italy and South Africa."}
     ]
