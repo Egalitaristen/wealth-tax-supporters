@@ -36,3 +36,7 @@ A broad web search naming Bratislava, Košice, Prešov, Žilina and Banská Byst
 
 - Regraded the Confederation of Trade Unions' poverty report (E00006, E00007) from B to C: it lists a net wealth tax among options that 'could include', which describes an option and does not recommend it.
 - Removed the Foundation for European Progressive Studies (FEPS): a Brussels-based European foundation, out of scope for the Slovak register (exclusion X0003). Proforum and FES Slovakia stay as the Slovak organisers of the Tax the Rich signature drive.
+
+## Records run R012 (2026-12-15)
+
+The National Council's record (nrsr.sk) could not be read: scripts get a Bot Detection page and the in-app browser got HTTP 403; nothing was bypassed. No parliamentary vote, bill or speech was read, so this profile says nothing about Slovak votes, sponsors or speeches. `documents.csv` tracks four unread documents and `leads.csv` D0010 asks for a person to read the site in an ordinary browser. See `skill/references/records/slovakia.md`.
