@@ -5,3 +5,7 @@ Q0003,R038,2026-11-08,en,"collection:(CHRG OR CRPT OR CPRT) AND (""wealth tax"" 
 Q0004,R038,2026-11-08,en,collection:(BILLS) title: wealth tax / ultra-millionaire / billionaire / net worth / extreme wealth / wealth,GovInfo search API,82,0,"82 bill versions; 11 checked in full (H.R. 2912, 8316, 2143, S. 4490, H.R. 8020, H.Res. 1028, S. 4662, S. 4196, S. 1950, H.R. 7502)"
 Q0005,R038,2026-11-08,en,Voteview roll-call descriptions 112th-119th: wealth|billionaire|net worth|millionaire|ultra,voteview.com CSV,16,1,No vote specific to a wealth tax
 Q0006,R038,2026-11-08,en,state wealth tax bills introduced 2025 2026,web search,3,1,Found Hawaii HB 1235 and California AB 259/ACA 3 already in the register; NCSL page returned 403
+Q0007,R079,2026-12-15,en,"collection:(CHRG) AND (""wealth tax"" OR ""ultra-millionaire"" OR ""net worth tax"" OR ""tax on wealth"") 2019-2026",GovInfo search API,46,3,"46 hearings; 16 House, joint and Senate ones not read before opened by speaker"
+Q0008,R079,2026-12-15,en,"collection:(CREC) wealth tax, vote-a-rama days Feb 2025, Apr 2025, Aug 2021, Mar 2021",GovInfo search API,4,0,No amendment text
+Q0009,R079,2026-12-15,en,"""wealth asset tax"" in every SB/HB text, Hawaii 2024, 2025, 2026",data.capitol.hawaii.gov scan,12547,0,"Only HB 1190, SB 313, HB 1235"
+Q0010,R079,2026-12-15,en,"New York, Massachusetts, Illinois, Washington, Connecticut, Colorado wealth tax bill 2025-2026",web search,5,0,No new net-wealth bill; Illinois SB 3376 is mark-to-market
