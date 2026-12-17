@@ -4,7 +4,7 @@ Seed pass R001 (2026-11-04). The debate is about replacing the flat income tax w
 
 | Level | Units | Notes |
 |---|---|---|
-| national | Narodno sabranie, 240 seats, 52nd assembly | Open data: `parliament.bg/api/v1/coll-list/bg/2` (groups), `/api/v1/coll-list-ns/bg` (members with group and constituency). Bills and transcripts are a JS app. No adapter in `seats.py`; bodies, seats and positions were written by hand from these endpoints. |
+| national | Narodno sabranie, 240 seats, 52nd assembly | Open data: `parliament.bg/api/v1/coll-list/bg/2` (groups), `/api/v1/coll-list-ns/bg` (members with group and constituency). Bills and transcripts have open endpoints; see `references/records/bulgaria.md`. No adapter in `seats.py`; bodies, seats and positions were written by hand from these endpoints. |
 | region | 28 oblasti | Eurostat GISCO NUTS 2024 level 3 codes (BG311 ...). |
 | council | 265 obshtini | Eurostat GISCO LAU 2024; codes are NSI municipality codes (`PER32`). |
 

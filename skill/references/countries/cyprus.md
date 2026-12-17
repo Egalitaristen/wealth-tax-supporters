@@ -10,7 +10,7 @@ Greek: φόρος πλούτου, φορολόγηση του πλούτου, φ
 
 ## Sources
 - Works: akel.org.cy, peo.org.cy, dialogos.com.cy (AKEL's outlet; reports speeches in indirect speech), cyprus-mail.com, fastforward.com.cy.
-- Blocks scripts: parliament.cy (403), nomoplatform.cy (403).
+- Blocks scripts: parliament.cy (403), nomoplatform.cy (403). parliament.cy opens in a real browser; see `references/records/cyprus.md`.
 
 ## Seats
 No adapter and no readable member list, so no Seats tab. Damianou's position has `current` blank. A `cyprus` adapter in `seats.py` would need the parliament.cy list read in a browser and passed with `--local`.
@@ -20,4 +20,4 @@ No adapter and no readable member list, so no Seats tab. Damianou's position has
 - Left out: AKEL's December 2025 property and company bills; Stefanou, Christofides and Loukaides on their own words.
 
 ## A later run should
-Read the AKEL bill texts and vote at parliament.cy; AKEL 2026 manifesto; Greens and EDEK programmes; Economics Research Centre report; SEK; polls.
+AKEL 2026 manifesto; Greens and EDEK programmes; Economics Research Centre report; SEK; polls.

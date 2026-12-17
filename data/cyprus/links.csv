@@ -1,2 +1,5 @@
 link_id,from_actor_id,to_actor_id,link_type,evidence_id,source_url,note
 L0001,A0003,A0001,member_of,,https://akel.org.cy/,Role as stated in the evidence source.
+L0002,A0009,A0001,member_of,,https://akel.org.cy/,General Secretary.
+L0003,A0010,A0001,member_of,,https://akel.org.cy/,AKEL MP.
+L0004,A0011,A0001,member_of,,https://akel.org.cy/,Head of the party's economy sector.
