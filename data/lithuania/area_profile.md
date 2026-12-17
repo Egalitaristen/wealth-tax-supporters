@@ -58,3 +58,10 @@ Pre-PR quote review: six added evidence rows E00005–E00010 checked manually ag
 ## Review corrections (2026-11-07)
 
 - Removed the Lithuanian Trade Union Confederation (LPSK) as a supporter (evidence E00005, grade C): the source is an international trade-union news digest summarising outside commentary, not an LPSK statement; recorded as exclusion X0004 (insufficient_evidence). Blinkevičiūtė and Mažylis carry stance=retracted rows for their votes against the 3% proposal of 2 April 2025 (project rule: a later vote against retracts), so they leave the site.
+
+## Seimas records run (2026-12-16, R016)
+
+- The official record was searched through the Seimas open data (all vote and proposal titles, registered acts, website texts) and the document portal (exact phrases, including transcripts). No bill, proposal or vote on a tax on net wealth was found.
+- "Millionaires' tax" and "universal property tax" in the transcripts read mean the real estate tax or G. Paluckas's inheritance bill XIVP-236.
+- One supporter was added at grade C: the Lithuanian Association of Local Authorities suggested in a 2019 consultation response a progressive tax on all of a household's assets: https://e-seimas.lrs.lt/rs/legalact/TAK/db6e82d1ec1211e99ab7ff5a9ea34fcc/ .
+- How to repeat the searches, and what was not read: `skill/references/records/lithuania.md`.
