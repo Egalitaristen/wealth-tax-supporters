@@ -1,1 +1,3 @@
 position_id,actor_id,body_id,role,party,geo_unit_id,start,end,current,member_ref,checked,source_url
+O00003,A0013,B0001,Member of the Knesset,The Democrats,G0001,2021-06-22,2026-12-13,n,30106,2026-12-19,https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PersonToPosition
+O00004,A0014,B0001,Member of the Knesset,Joint List,G0001,2021-04-06,,y,30719,2026-12-19,https://main.knesset.gov.il/mk/apps/mklobby/main/current-knesset-mks/all-current-mks

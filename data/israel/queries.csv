@@ -10,3 +10,5 @@ Q0008,R001,2026-12-16,en,Israel wealth tax proposal party platform 2026,web,,,
 Q0009,R001,2026-12-16,en,Israeli signatories G20 tax extreme wealth letter,web,,,
 Q0010,R001,2026-12-16,he,"site search of adva.org, zoha.org.il and maki.org.il for מס עושר",site/api,,,
 Q0011,R001,2026-12-16,he,"Knesset open data: bill, question and agenda titles with מס עושר, מס הון, מס על ההון, עושר",site/api,,,
+Q0012,R002,2026-12-19,he,מס עושר | מס על העושר | מיסוי עושר | wealth tax in Knesset plenary (דברי הכנסת) 23rd-25th Knesset and Finance Committee protocols 21st-25th,"Knesset open data (OData) and fs.knesset.gov.il, 2 s pause","about 2,100 documents",3,"Strict phrase scan of every document; the phrase מס על הון was also checked in committees and is capital-income tax, not wealth"
+Q0013,R002,2026-12-19,he,"KNS_Bill, KNS_Query, KNS_Agenda titles with עושר, מס הון, מס על ההון, מיליארדרים, האלפיון, עשירים",Knesset open data,,0,No title in the 18th to 26th Knesset names a wealth tax
