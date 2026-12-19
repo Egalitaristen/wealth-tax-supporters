@@ -86,3 +86,8 @@ Q0084,R009,2026-12-14,ka,"სიმდიდრის გადასახა�
 Q0085,R009,2026-12-14,ka,სიმდიდრის გადასახადი / სიმდიდრის დაბეგვრა / მდიდრების დაბეგვრა,"site search: netgazeti.ge, forbes.ge, civil.ge, jam-news.net",,,
 Q0086,R009,2026-12-14,ru,Грузия Нателашвили налог на богатство / роскошь,web,,,
 Q0087,R009,2026-12-14,en,Georgia wealth tax left movement; poll on wealth tax,web,,,
+Q0088,R010,2026-12-19,ka,საქართველო მდიდრებზე გადასახადი ქონებაზე პროგრესული დაბეგვრა ეკონომისტი სიმდიდრის გადასახადი,web,3,0,FES 2018 income-tax study and a progressive property-tax bill; no wealth tax
+Q0089,R010,2026-12-19,en,Georgia Tbilisi economist OR party wealth tax OR tax on the rich Georgian Dream opposition 2025 2026,web,3,0,Property tax threshold and offshore asset debates only
+Q0090,R010,2026-12-19,en,Georgia progressive wealth tax OR tax on billionaires Papava OR Gelashvili OR Social Justice Center OR Social Democrats,web,2,0,
+Q0091,R010,2026-12-19,ka,ლეიბორისტული პარტია OR სოციალ-დემოკრატები მდიდრებს გადასახადი მილიარდერებს დაბეგვრა,web,0,0,Results all about UK Labour
+Q0092,R010,2026-12-19,ka,"netgazeti.ge and forbes.ge site search: სიმდიდრის გადასახადი, მდიდრების დაბეგვრა, მილიარდერების გადასახადი",site search,0,0,The WordPress search ignores Georgian phrases and returns unrelated posts
