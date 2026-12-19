@@ -73,6 +73,7 @@ AFIP/ARCA (Bienes Personales and Aporte Solidario statistics), the Ministerio de
 |---|---|---|---|---|
 | 2026-11-12 | R017 | Senate record of 49/20 CD; text of 4534-D-2020 (Internet Archive copy); Senate bill search | Senate holds one wealth-tax bill | All Chamber records |
 | 2026-12-14 | R023 | In full: 3963-D-2026 (IMAP), 0747-D-2022, 5967-D-2017, 0542-D-2019, Chamber O.D. 123, Senate O.D. 622, the supporters' speeches and inserted speeches of 4 December 2020. In part: 1338-D-2020 (articles), 1491-D-2017 (tax articles). Searched: Chamber bill search, 16 terms | 56 evidence rows, 4 new people | Chamber speeches of 17 November 2020; most opposition speeches in the Senate; Frente de Izquierda emergency bills that name a tax on fortunes as funding; 0738-S-2020's text; bills that only raise Bienes Personales (the search matches titles and summaries, so they were not all identified); bills before 2010 |
+| 2026-12-19 | R024 | Ley 27.605 as published in the Boletín Oficial (opened in Chrome; `curl` gets 403 "Acceso automatizado no permitido"); Ley 23.966 Título VI in the AFIP legal library (`curl` works) | No new rows: the published text matches Orden del Día 622, and the law is signed only by the presiding officers (Ledesma Abdala, Massa) | Chamber speeches of 17 November 2020 (the transcript still answers 404 at `www4` and under `/_ext/www3`); opposition speeches in the Senate |
 
 ## 7. Known gaps and next steps
 
