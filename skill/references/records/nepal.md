@@ -11,7 +11,9 @@ Seed pass notes (R001, 16 December 2026). Nothing here is a source for a claim i
 
 ## 2. Debates and votes
 
-- House of Representatives: `https://hr.parliament.gov.np`; National Assembly: `https://na.parliament.gov.np`. Both answer scripts. Verbatim records and roll calls were not searched.
+- House of Representatives: `https://hr.parliament.gov.np`; National Assembly: `https://na.parliament.gov.np`. Both answer scripts (Python, not curl).
+- **National Assembly verbatims:** `https://na.parliament.gov.np/en/verbatims?page=N` (23 pages, 446 PDFs, one per meeting from the 7th to the 21st session). Titles and PDFs are in the table rows. The PDFs use a legacy Nepali font: PyMuPDF extracts readable Devanagari with systematic errors (`ि` and `त` replaced by `ध`, `ल्` and other letters: सम्पत्ति appears as सम्पचत्त, सम्पल्त्त, सम्पजत्त), so search several spellings or OCR with Tesseract (`nep`). `pdftotext` returns blanks.
+- **House of Representatives:** `/np/verbatims` and `/en/verbatims` show an empty table; `/en/bills?type=reg|state&ref=BILL` lists bills (3 pages; page 4 answers HTTP 500, which is where to stop); `/en/search` returns no list.
 
 ## 3. Members, parties, seats
 
@@ -32,8 +34,9 @@ Seed pass notes (R001, 16 December 2026). Nothing here is a source for a claim i
 
 | Date | Run | Documents read (title, number, date) | Result (rows added, votes found) | Not read / open |
 |---|---|---|---|---|
+| 2026-12-19 | R002 | National Assembly verbatim PDFs (446, sessions 7 to 21, 2021-2026); House of Representatives verbatims page, bills lists | 0 rows; 1 speech checked and rejected (Urmila Aryal, May 2026: cites wealth shares, no tax proposed) | House of Representatives debates (no published record found); OCR of the National Assembly files |
 | 2026-12-16 | R001 | Wealth Tax Act 2047 (opening sections, private transcription); High-Level Economic Reform Commission report 2025 (keyword search); Budget speech 2026/27, English (keyword search); House member list (API) | No official proposal or vote found; 0 rows from the official record | Gazette and Finance Acts; verbatim records; 2015 and 2024 tax review reports |
 
 ## 7. Known gaps and next steps
 
-- Verbatim records first, then the two tax review reports, then the Finance Acts of the 1990s to date the end of the tax.
+- OCR the National Assembly verbatims; find where House debates are published; then the two tax review reports and the Finance Acts of the 1990s to date the end of the tax.
