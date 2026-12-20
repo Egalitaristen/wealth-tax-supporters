@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = am, ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = am, ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, et, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -790,6 +790,24 @@ def armenia():
                  members=members, former=[],
                  party_order=["Strong Armenia", "Armenia Alliance", "Civil Contract"],
                  colours={"Strong Armenia": "e08a1e", "Armenia Alliance": "8e2f3a", "Civil Contract": "1e6fb8"})]
+
+
+def ethiopia():
+    """The House of Peoples' Representatives (547 seats): the final results of the 7th general election (1 June 2026) as the National Election Board
+    announced them on 21 June 2026 (EBC report): Prosperity Party 438, EZEMA 13, NaMA 6. The Board's announcement names no other party by seat in the
+    report read; the rest of the 486 declared seats (29: ADFM, Medrek, FEP, CUD, one-seat parties and 8 independents) is Wikipedia's tally and is
+    shown as one block. 61 seats were not declared or filled (by-elections pending). No member list was read, so no seat is lit."""
+    counts = {"Prosperity Party": 438, "EZEMA": 13, "NaMA": 6, "Other parties and independents": 29}
+    d = fixed_chamber("House of Peoples' Representatives", 547, "https://www.ebc.et/english/Home/NewsDetails?NewsId=5745", "2026-12-20",
+                      "547 seats. Final results of the 7th general election (1 June 2026) as the National Election Board announced them on 21 June 2026: Prosperity Party 438, "
+                      "EZEMA 13, NaMA 6. The 29 other declared seats (ADFM, Medrek, FEP, CUD, one-seat parties and 8 independents) are Wikipedia's tally of the same results "
+                      "(486 of 547 declared); 61 seats were not declared or filled. No member is named here, so no seat is lit; unlit seats mean nothing found, never opposition.",
+                      counts, ["Not declared or filled", "Other parties and independents", "NaMA", "EZEMA", "Prosperity Party"],
+                      {"Prosperity Party": "b5651d", "EZEMA": "e08a1e", "NaMA": "2a9d8f", "Other parties and independents": "8a8680"},
+                      "Member of the House of Peoples' Representatives",
+                      r"(?i)house of peoples'? representatives|\bHoPR\b|member of (the )?(federal )?parliament of ethiopia")
+    d["vacant_label"] = "Not declared or filled"
+    return [d]
 
 
 def singapore():
@@ -3254,6 +3272,7 @@ ADAPTERS["py"] = paraguay
 ADAPTERS["pe"] = peru
 ADAPTERS["il"] = israel
 ADAPTERS["am"] = armenia
+ADAPTERS["et"] = ethiopia
 ADAPTERS["bo"] = bolivia
 ADAPTERS["cr"] = costa_rica
 

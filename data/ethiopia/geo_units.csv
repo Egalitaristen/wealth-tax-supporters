@@ -1,0 +1,1272 @@
+geo_unit_id,name,level,unit_type,parent_id,website,sweep_status,swept_run,swept_date,queries_run,hits,notes,code
+G0001,Ethiopia,national,country,,https://www.ethiopia.gov.et,in_progress,R001,2026-12-20,,,"National seed pass only (R001, R002); no regional, zone or woreda sweep.",ET
+G0002,Tigray,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.001
+G0003,Afar,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.002
+G0004,Amhara,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.003
+G0005,Oromia,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.004
+G0006,Somali,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.005
+G0007,Benishangul-Gumuz,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.006
+G0008,Central Ethiopia,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.007
+G0009,South Ethiopia,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.008
+G0010,South West Ethiopia,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.009
+G0011,Gambela,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.010
+G0012,Harari,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.011
+G0013,Addis Ababa,region,chartered city,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.012
+G0014,Dire Dawa,region,chartered city,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.013
+G0015,Sidama,region,regional state,G0001,,pending,,,,,OCHA COD-AB admin level 1,ETH.014
+G0016,Contested,region,contested area,G0001,,pending,,,,,OCHA COD-AB admin level 1; OCHA's own label for three areas whose control is disputed (18 woredas); no position is taken here,ETH.015
+G0017,North Western,county,zone,G0002,,pending,,,,,OCHA COD-AB admin level 2,ETH.001.001
+G0018,Central,county,zone,G0002,,pending,,,,,OCHA COD-AB admin level 2,ETH.001.002
+G0019,Eastern,county,zone,G0002,,pending,,,,,OCHA COD-AB admin level 2,ETH.001.003
+G0020,Southern,county,zone,G0002,,pending,,,,,OCHA COD-AB admin level 2,ETH.001.004
+G0021,South Eastern,county,zone,G0002,,pending,,,,,OCHA COD-AB admin level 2,ETH.001.005
+G0022,Mekelle,county,zone,G0002,,pending,,,,,OCHA COD-AB admin level 2,ETH.001.006
+G0023,Awsi /Zone 1,county,zone,G0003,,pending,,,,,OCHA COD-AB admin level 2,ETH.002.001
+G0024,Kilbati /Zone 2,county,zone,G0003,,pending,,,,,OCHA COD-AB admin level 2,ETH.002.002
+G0025,Gabi /Zone 3,county,zone,G0003,,pending,,,,,OCHA COD-AB admin level 2,ETH.002.003
+G0026,Fanti /Zone 4,county,zone,G0003,,pending,,,,,OCHA COD-AB admin level 2,ETH.002.004
+G0027,Hari /Zone 5,county,zone,G0003,,pending,,,,,OCHA COD-AB admin level 2,ETH.002.005
+G0028,Mahi /Zone 6,county,zone,G0003,,pending,,,,,OCHA COD-AB admin level 2,ETH.002.006
+G0029,North Gondar,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.001
+G0030,South Gondar,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.002
+G0031,North Wello,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.003
+G0032,South Wello,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.004
+G0033,North Shewa (AM),county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.005
+G0034,East Gojam,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.006
+G0035,West Gojam,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.007
+G0036,Wag Hamra,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.008
+G0037,Awi,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.009
+G0038,Oromo Nationality Administration,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.010
+G0039,Central Gondar,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.011
+G0040,West Gondar,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.012
+G0041,North Gojam,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.013
+G0042,Bahir Dar town Admin,county,zone,G0004,,pending,,,,,OCHA COD-AB admin level 2,ETH.003.014
+G0043,West Wellega,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.001
+G0044,East Wellega,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.002
+G0045,Ilu Aba Bora,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.003
+G0046,Jimma,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.004
+G0047,West Shewa,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.005
+G0048,North Shewa (OR),county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.006
+G0049,East Shewa,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.007
+G0050,Arsi,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.008
+G0051,West Hararge,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.009
+G0052,East Hararge,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.010
+G0053,Bale,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.011
+G0054,Borena,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.012
+G0055,South West Shewa,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.013
+G0056,Guji,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.014
+G0057,West Guji,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.015
+G0058,Buno Bedele,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.016
+G0059,West Arsi,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.017
+G0060,Kelem Wellega,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.018
+G0061,Horo Gudru Wellega,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.019
+G0062,Shager City,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.020
+G0063,East Bale,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.021
+G0064,East Borena,county,zone,G0005,,pending,,,,,OCHA COD-AB admin level 2,ETH.004.022
+G0065,Siti,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.001
+G0066,Fafan,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.002
+G0067,Jarar,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.003
+G0068,Erer,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.004
+G0069,Korahe,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.005
+G0070,Shabelle,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.006
+G0071,Doolo,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.007
+G0072,Afder,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.008
+G0073,Liban,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.009
+G0074,Nogob,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.010
+G0075,Daawa,county,zone,G0006,,pending,,,,,OCHA COD-AB admin level 2,ETH.005.011
+G0076,Metekel,county,zone,G0007,,pending,,,,,OCHA COD-AB admin level 2,ETH.006.001
+G0077,Assosa,county,zone,G0007,,pending,,,,,OCHA COD-AB admin level 2,ETH.006.002
+G0078,Kamashi,county,zone,G0007,,pending,,,,,OCHA COD-AB admin level 2,ETH.006.003
+G0079,Mao-komo Special,county,zone,G0007,,pending,,,,,OCHA COD-AB admin level 2,ETH.006.004
+G0080,Kebena Special,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.001
+G0081,Guraghe,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.002
+G0082,Hadiya,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.003
+G0083,Kembata,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.004
+G0084,East Guraghe,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.005
+G0085,Halaba,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.006
+G0086,Siltie,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.007
+G0087,Yem,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.008
+G0088,Mareko Special,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.009
+G0089,Tembaro Special,county,zone,G0008,,pending,,,,,OCHA COD-AB admin level 2,ETH.007.010
+G0090,Wolayita,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.001
+G0091,Gamo,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.002
+G0092,Gofa,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.003
+G0093,Basketo,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.004
+G0094,Ari,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.005
+G0095,Alle Special,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.006
+G0096,Derashe,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.007
+G0097,Kore,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.008
+G0098,Konso,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.009
+G0099,Burji,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.010
+G0100,Gedeo,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.011
+G0101,South Omo,county,zone,G0009,,pending,,,,,OCHA COD-AB admin level 2,ETH.008.012
+G0102,Sheka,county,zone,G0010,,pending,,,,,OCHA COD-AB admin level 2,ETH.009.001
+G0103,Kefa,county,zone,G0010,,pending,,,,,OCHA COD-AB admin level 2,ETH.009.002
+G0104,Bench Sheko,county,zone,G0010,,pending,,,,,OCHA COD-AB admin level 2,ETH.009.003
+G0105,Dawuro,county,zone,G0010,,pending,,,,,OCHA COD-AB admin level 2,ETH.009.004
+G0106,West Omo,county,zone,G0010,,pending,,,,,OCHA COD-AB admin level 2,ETH.009.005
+G0107,Konta,county,zone,G0010,,pending,,,,,OCHA COD-AB admin level 2,ETH.009.006
+G0108,Nuwer,county,zone,G0011,,pending,,,,,OCHA COD-AB admin level 2,ETH.010.001
+G0109,Agnewak,county,zone,G0011,,pending,,,,,OCHA COD-AB admin level 2,ETH.010.002
+G0110,Majang,county,zone,G0011,,pending,,,,,OCHA COD-AB admin level 2,ETH.010.003
+G0111,Itang Special,county,zone,G0011,,pending,,,,,OCHA COD-AB admin level 2,ETH.010.004
+G0112,Harari,county,zone,G0012,,pending,,,,,OCHA COD-AB admin level 2,ETH.011.001
+G0113,Region 14,county,zone,G0013,,pending,,,,,OCHA COD-AB admin level 2,ETH.012.001
+G0114,Dire Dawa urban,county,zone,G0014,,pending,,,,,OCHA COD-AB admin level 2,ETH.013.001
+G0115,Dire Dawa rural,county,zone,G0014,,pending,,,,,OCHA COD-AB admin level 2,ETH.013.002
+G0116,Hawassa town Admin,county,zone,G0015,,pending,,,,,OCHA COD-AB admin level 2,ETH.014.001
+G0117,Northern,county,zone,G0015,,pending,,,,,OCHA COD-AB admin level 2,ETH.014.002
+G0118,Central,county,zone,G0015,,pending,,,,,OCHA COD-AB admin level 2,ETH.014.003
+G0119,Southern,county,zone,G0015,,pending,,,,,OCHA COD-AB admin level 2,ETH.014.004
+G0120,Eastern,county,zone,G0015,,pending,,,,,OCHA COD-AB admin level 2,ETH.014.005
+G0121,Area 1,county,zone,G0016,,pending,,,,,OCHA COD-AB admin level 2,ETH.015.001
+G0122,Area 2,county,zone,G0016,,pending,,,,,OCHA COD-AB admin level 2,ETH.015.002
+G0123,Area 3,county,zone,G0016,,pending,,,,,OCHA COD-AB admin level 2,ETH.015.003
+G0124,Tahtay Adiyabo,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.001
+G0125,Zana,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.002
+G0126,Tahtay Koraro,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.003
+G0127,Asgede,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.004
+G0128,Sheraro town,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.005
+G0129,Shire Endaslasie town,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.006
+G0130,Laelay Koraro,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.007
+G0131,Seyemti Adyabo,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.008
+G0132,Adi Daero,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.009
+G0133,Maekel Adiyabo,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.010
+G0134,Tsimbla,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.011
+G0135,Endabaguna town,council,woreda,G0017,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.001.012
+G0136,Chila,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.001
+G0137,Aheferom,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.002
+G0138,Endaba Tsahma,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.003
+G0139,Adwa,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.004
+G0140,Laelay Maychew,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.005
+G0141,Tahtay Maychew,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.006
+G0142,Adet,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.007
+G0143,Kola Tembien,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.008
+G0144,Naeder,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.009
+G0145,Abergele (TG),council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.010
+G0146,Abiy Adi town,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.011
+G0147,Adwa town,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.012
+G0148,Axum town,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.013
+G0149,Rama Adi Arbaete,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.014
+G0150,Ahsea,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.015
+G0151,Egela,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.016
+G0152,Hahayle,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.017
+G0153,Endafelasi,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.018
+G0154,Emba Sieneti,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.019
+G0155,Enticho town,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.020
+G0156,Keyhe tekli,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.021
+G0157,Tanqua Melashe,council,woreda,G0018,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.002.022
+G0158,Gulo Mekeda,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.001
+G0159,Erob,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.002
+G0160,Sebuha Saesie,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.003
+G0161,Ganta Afeshum,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.004
+G0162,Hawzen,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.005
+G0163,Kilte Awulaelo,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.006
+G0164,Atsbi,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.007
+G0165,Adigrat town,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.008
+G0166,Wukro town,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.009
+G0167,Bizet,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.010
+G0168,Edaga Hamus town,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.011
+G0169,Hawzen town,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.012
+G0170,Freweyni town,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.013
+G0171,Tsaeda Emba,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.014
+G0172,Atsbi town,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.015
+G0173,Agulae,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.016
+G0174,Geraleta,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.017
+G0175,Zala Anbesa town,council,woreda,G0019,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.003.018
+G0176,Selewa,council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.001
+G0177,Bora (TG),council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.002
+G0178,Neqsege,council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.003
+G0179,Emba Alaje,council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.004
+G0180,Endamehoni,council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.005
+G0181,Raya Azebo,council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.006
+G0182,Maichew town,council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.007
+G0183,Mekhoni town,council,woreda,G0020,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.004.008
+G0184,Saharti,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.001
+G0185,Enderta,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.002
+G0186,Hintalo,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.003
+G0187,Degua Temben,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.004
+G0188,Hagere Selam town,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.005
+G0189,Samre,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.006
+G0190,Adigudom,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.007
+G0191,Wajirat,council,woreda,G0021,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.005.008
+G0192,Kuiha Sub City,council,woreda,G0022,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.006.001
+G0193,Hadnet Sub City,council,woreda,G0022,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.006.002
+G0194,Ayder Sub City,council,woreda,G0022,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.006.003
+G0195,Hawelti Sub City,council,woreda,G0022,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.006.004
+G0196,Adihaki Sub City,council,woreda,G0022,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.006.005
+G0197,Qedamay Weyane Sub City,council,woreda,G0022,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.006.006
+G0198,Semen Sub City,council,woreda,G0022,,pending,,,,,OCHA COD-AB admin level 3,ETH.001.006.007
+G0199,Dubti,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.001
+G0200,Elidar,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.002
+G0201,Asayita,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.003
+G0202,Afambo,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.004
+G0203,Mile,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.005
+G0204,Chifra,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.006
+G0205,Dubti town,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.007
+G0206,Kori,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.008
+G0207,Adar,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.009
+G0208,Asayita town,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.010
+G0209,Mile town,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.011
+G0210,Chifra town,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.012
+G0211,Samera Logiya town,council,woreda,G0023,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.001.013
+G0212,Erebti,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.001
+G0213,Kunneba,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.002
+G0214,Abaala,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.003
+G0215,Megale,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.004
+G0216,Berahile,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.005
+G0217,Dalol,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.006
+G0218,Afdera,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.007
+G0219,Bidu,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.008
+G0220,Abaala town,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.009
+G0221,Wasama,council,woreda,G0024,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.002.010
+G0222,Amibara,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.001
+G0223,Awash Fantale,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.002
+G0224,Gewane,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.003
+G0225,Dulecha,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.004
+G0226,Gala'alu,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.005
+G0227,Arguba,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.006
+G0228,Hanruka,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.007
+G0229,Abida,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.008
+G0230,Borimodaytu,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.009
+G0231,Werer,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.010
+G0232,Awash town,council,woreda,G0025,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.003.011
+G0233,Awra (AF),council,woreda,G0026,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.004.001
+G0234,Euwa,council,woreda,G0026,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.004.002
+G0235,Teru,council,woreda,G0026,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.004.003
+G0236,Yalo,council,woreda,G0026,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.004.004
+G0237,Gulina,council,woreda,G0026,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.004.005
+G0238,Mabay,council,woreda,G0026,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.004.006
+G0239,Telalek,council,woreda,G0027,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.005.001
+G0240,Samurobi,council,woreda,G0027,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.005.002
+G0241,Dawe,council,woreda,G0027,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.005.003
+G0242,Dalefage,council,woreda,G0027,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.005.004
+G0243,Hadelela,council,woreda,G0027,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.005.005
+G0244,Gerani,council,woreda,G0028,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.006.001
+G0245,Kilalu,council,woreda,G0028,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.006.002
+G0246,Yangudi,council,woreda,G0028,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.006.003
+G0247,Sibaybi,council,woreda,G0028,,pending,,,,,OCHA COD-AB admin level 3,ETH.002.006.004
+G0248,Addi Arekay,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.001
+G0249,Beyeda,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.002
+G0250,Janamora,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.003
+G0251,Debark,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.004
+G0252,Dabat,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.005
+G0253,Dabat town,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.006
+G0254,Telemt,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.007
+G0255,Debark town,council,woreda,G0029,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.001.008
+G0256,Ebenat,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.001
+G0257,Libokemekem,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.002
+G0258,Fogera,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.003
+G0259,Farta,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.004
+G0260,Lay Gayint,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.005
+G0261,Tach Gayint,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.006
+G0262,Semada,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.007
+G0263,East Esite,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.008
+G0264,Dera (AM),council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.009
+G0265,Debre Tabor town,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.010
+G0266,Andabet /West Esite,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.011
+G0267,Guna Begemider,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.012
+G0268,Mena Meketewa,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.013
+G0269,Sede Muja,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.014
+G0270,Nefas Mewicha town,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.015
+G0271,Wegeda town,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.016
+G0272,Ebenat town,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.017
+G0273,Hamusit town,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.018
+G0274,Woreta town,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.019
+G0275,Mekan Eyesuse,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.020
+G0276,Adiss Zemen town,council,woreda,G0030,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.002.021
+G0277,Bugna,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.001
+G0278,Raya Kobo,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.002
+G0279,Gidan,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.003
+G0280,Meket,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.004
+G0281,Wadla,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.005
+G0282,Hara town,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.006
+G0283,Guba Lafto,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.007
+G0284,Habru,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.008
+G0285,Woldiya town,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.009
+G0286,Lasta,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.010
+G0287,Dawunt,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.011
+G0288,Gazo,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.012
+G0289,Angot,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.013
+G0290,Filakit town,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.014
+G0291,Gashena town,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.015
+G0292,Mersa town,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.016
+G0293,Lalibela town,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.017
+G0294,Kobo town,council,woreda,G0031,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.003.018
+G0295,Argoba,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.001
+G0296,Tenta,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.002
+G0297,Kutaber,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.003
+G0298,Ambasel,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.004
+G0299,Thehulederie,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.005
+G0300,Delanta,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.006
+G0301,Kalu,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.007
+G0302,Albuko,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.008
+G0303,Dessie Zuria,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.009
+G0304,Legambo,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.010
+G0305,Sayint,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.011
+G0306,Borena /Debresina,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.012
+G0307,Kelela,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.013
+G0308,Jama,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.014
+G0309,Were Ilu,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.015
+G0310,Wegde,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.016
+G0311,Kombolcha town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.017
+G0312,Dessie town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.018
+G0313,Mehal Sayint,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.019
+G0314,Legehida,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.020
+G0315,Mekdela,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.021
+G0316,Worebabu,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.022
+G0317,Wereilu town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.023
+G0318,Wegel tena town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.024
+G0319,Degolo town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.025
+G0320,Kelala town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.026
+G0321,Akeseta town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.027
+G0322,Gimeba town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.028
+G0323,Harbu town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.029
+G0324,Wegedi town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.030
+G0325,Mekane Selam town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.031
+G0326,Hike town,council,woreda,G0032,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.004.032
+G0327,Mida Woremo,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.001
+G0328,Merhabete,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.002
+G0329,Ensaro,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.003
+G0330,Moretna Jiru,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.004
+G0331,Menze Gera Midir,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.005
+G0332,Gishe Rabel,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.006
+G0333,Antsokiya,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.007
+G0334,Eferatana Gidem,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.008
+G0335,Menze Mama Midir,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.009
+G0336,Tarema Ber,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.010
+G0337,Mojan Wedera,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.011
+G0338,Kewet,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.012
+G0339,Angolelana Tera,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.013
+G0340,Assagirt,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.014
+G0341,Ankober,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.015
+G0342,Hagere Mariam,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.016
+G0343,Berehet,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.017
+G0344,Minjar Shenkora,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.018
+G0345,Basona Worena,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.019
+G0346,Debre Berhan town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.020
+G0347,Menze Keya Gabriel,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.021
+G0348,Menze Lalo Midir,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.022
+G0349,Siya Debirna Wayu,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.023
+G0350,Tulefa town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.024
+G0351,Arerti town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.025
+G0352,Molale town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.026
+G0353,Debre Sina town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.027
+G0354,Enewari town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.028
+G0355,Shoa Robit,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.029
+G0356,Mehal Meda town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.030
+G0357,Ataye town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.031
+G0358,Aleme Ketma town,council,woreda,G0033,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.005.032
+G0359,Bibugn,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.001
+G0360,Hulet Ej Enese,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.002
+G0361,Goncha Siso Enebse,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.003
+G0362,Enebse Sarmder,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.004
+G0363,Enarj Enawga,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.005
+G0364,Enemay,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.006
+G0365,Debay Telatgen,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.007
+G0366,Debre Elias,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.008
+G0367,Michakel,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.009
+G0368,Guzamn,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.010
+G0369,Baso Liben,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.011
+G0370,Awabel,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.012
+G0371,Dejen,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.013
+G0372,Shebel Bernta,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.014
+G0373,Debre Markos town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.015
+G0374,Senan,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.016
+G0375,Aneded,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.017
+G0376,Amanuel town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.018
+G0377,Sedae,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.019
+G0378,Gundwoin town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.020
+G0379,Debrework town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.021
+G0380,Lumame town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.022
+G0381,Merto Lemariyam town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.023
+G0382,Mota town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.024
+G0383,Dejen town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.025
+G0384,Bechena town,council,woreda,G0034,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.006.026
+G0385,Sekela,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.001
+G0386,Quarit,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.002
+G0387,Dega Damot,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.003
+G0388,Dembecha,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.004
+G0389,Jabi Tehnan,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.005
+G0390,Bure (AM),council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.006
+G0391,Wemberma,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.007
+G0392,Finote Selam town,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.008
+G0393,Shendi town,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.009
+G0394,Denbecha town,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.010
+G0395,Jiga town,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.011
+G0396,Bure town,council,woreda,G0035,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.007.012
+G0397,Zequala,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.001
+G0398,Sekota,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.002
+G0399,Dehana,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.003
+G0400,Gaz Gibla,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.004
+G0401,Abergele (AM),council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.005
+G0402,Sahila,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.006
+G0403,Sekota town,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.007
+G0404,Tsagbeji,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.008
+G0405,Amde Work town,council,woreda,G0036,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.008.009
+G0406,Dangila,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.001
+G0407,Banja,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.002
+G0408,Ankasha,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.003
+G0409,Guangua,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.004
+G0410,Fagta Lakoma,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.005
+G0411,Jawi,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.006
+G0412,Guagusa Shikudad,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.007
+G0413,Ayehu Guwagusa,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.008
+G0414,Agew Gimija Bet town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.009
+G0415,Adiss Kidame town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.010
+G0416,Tilili town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.011
+G0417,Fendika town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.012
+G0418,Injibara town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.013
+G0419,Zigem town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.014
+G0420,Dangila town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.015
+G0421,Chagni town,council,woreda,G0037,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.009.016
+G0422,Dewa Cheffa,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.001
+G0423,Bati,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.002
+G0424,Jilye Tumuga,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.003
+G0425,Artuma Fursi,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.004
+G0426,Dewa Harewa,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.005
+G0427,Kemisie town,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.006
+G0428,Chef Robit town,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.007
+G0429,Senbete town,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.008
+G0430,Bati town,council,woreda,G0038,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.010.009
+G0431,Amba Giorgis town,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.001
+G0432,Shawra town,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.002
+G0433,Kolla Debba town,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.003
+G0434,Chilga 1,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.004
+G0435,Tegede,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.005
+G0436,Lay Armacho,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.006
+G0437,Wegera,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.007
+G0438,Gonder Zuria,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.008
+G0439,East Dembia,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.009
+G0440,Chilga 2,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.010
+G0441,Alefa,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.011
+G0442,West Belesa,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.012
+G0443,East Belesa,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.013
+G0444,Gondar town,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.014
+G0445,Masero Denb /Central Armacho,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.015
+G0446,Tach Armacho,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.016
+G0447,Takusa,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.017
+G0448,Kinfaz Begela,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.018
+G0449,West Dembiya,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.019
+G0450,Aykel town,council,woreda,G0039,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.011.020
+G0451,Adagn Ager Chaqo,council,woreda,G0040,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.012.001
+G0452,Mirab Armacho,council,woreda,G0040,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.012.002
+G0453,Metema,council,woreda,G0040,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.012.003
+G0454,Quara,council,woreda,G0040,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.012.004
+G0455,Midre Genet,council,woreda,G0040,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.012.005
+G0456,Metema Yohanes town,council,woreda,G0040,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.012.006
+G0457,Gendawuha town,council,woreda,G0040,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.012.007
+G0458,Semen Achefer,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.001
+G0459,Merawi town,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.002
+G0460,Yilmana Densa,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.003
+G0461,Mecha,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.004
+G0462,Debub Achefer,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.005
+G0463,Debub Mecha,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.006
+G0464,Gonje,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.007
+G0465,Dure Bete,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.008
+G0466,Adete town,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.009
+G0467,Bahir Dar Zuria,council,woreda,G0041,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.013.010
+G0468,Bahir Dar town,council,woreda,G0042,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.014.001
+G0469,Zege town,council,woreda,G0042,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.014.002
+G0470,Deq,council,woreda,G0042,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.014.003
+G0471,Meshenti town,council,woreda,G0042,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.014.004
+G0472,Tis Abay town,council,woreda,G0042,,pending,,,,,OCHA COD-AB admin level 3,ETH.003.014.005
+G0473,Mana Sibu,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.001
+G0474,Nejo,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.002
+G0475,Gimbi,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.003
+G0476,Lalo Asabi,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.004
+G0477,Kiltu Kara,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.005
+G0478,Boji Dirmeji,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.006
+G0479,Ayira,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.007
+G0480,Jarso (West Wellega),council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.008
+G0481,Gudetu Kondole,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.009
+G0482,Boji Chekorsa,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.010
+G0483,Babo,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.011
+G0484,Yubdo,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.012
+G0485,Gaji,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.013
+G0486,Haru,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.014
+G0487,Nole Kaba,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.015
+G0488,Begi,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.016
+G0489,Homa,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.017
+G0490,Sayo Nole,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.018
+G0491,Guliso,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.019
+G0492,Gimbi town,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.020
+G0493,Leta Sibu,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.021
+G0494,Mendi town,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.022
+G0495,Nejo town,council,woreda,G0043,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.001.023
+G0496,Limu (OR),council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.001
+G0497,Ibantu,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.002
+G0498,Gida Ayana,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.003
+G0499,Haro Limu,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.004
+G0500,Boneya Boshe,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.005
+G0501,Wayu Tuka,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.006
+G0502,Bila Seyo,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.007
+G0503,Gobu Seyo,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.008
+G0504,Sibu Sire,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.009
+G0505,Diga,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.010
+G0506,Sasiga,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.011
+G0507,Leka Dulecha,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.012
+G0508,Guto Gida,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.013
+G0509,Jimma Arjo,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.014
+G0510,Nunu Kumba,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.015
+G0511,Wama Hagalo,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.016
+G0512,Kiremu,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.017
+G0513,Nekemte town,council,woreda,G0044,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.002.018
+G0514,Darimu,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.001
+G0515,Alge Sachi,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.002
+G0516,Yayu,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.003
+G0517,Metu Zuria,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.004
+G0518,Ale,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.005
+G0519,Bure (OR),council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.006
+G0520,Sale Nono,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.007
+G0521,Becho (Ilu Aba Bora),council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.008
+G0522,Bilo Nopha,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.009
+G0523,Hurumu,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.010
+G0524,Didu,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.011
+G0525,Halu /Huka,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.012
+G0526,Metu town,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.013
+G0527,Dorani,council,woreda,G0045,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.003.014
+G0528,Limu Seka,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.001
+G0529,Limu Kosa,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.002
+G0530,Sekoru,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.003
+G0531,Tiro Afeta,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.004
+G0532,Kersa (Jimma),council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.005
+G0533,Mena (Jimma),council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.006
+G0534,Goma,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.007
+G0535,Gera,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.008
+G0536,Seka Chekorsa,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.009
+G0537,Dedo,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.010
+G0538,Omo Nada,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.011
+G0539,Sigmo,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.012
+G0540,Setema,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.013
+G0541,Shebe Sambo,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.014
+G0542,Chora (Jimma),council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.015
+G0543,Gumay,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.016
+G0544,Agaro town,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.017
+G0545,Jimma town,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.018
+G0546,Mancho,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.019
+G0547,Omo Beyam,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.020
+G0548,Botor Tolay,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.021
+G0549,Nono Benja,council,woreda,G0046,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.004.022
+G0550,Illu Galan,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.001
+G0551,Ginde Beret,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.002
+G0552,Jeldu,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.003
+G0553,Ambo Zuria,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.004
+G0554,Mida Kegn,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.005
+G0555,Cheliya,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.006
+G0556,Bako Tibe,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.007
+G0557,Dano,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.008
+G0558,Nono,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.009
+G0559,Tikur Enchini,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.010
+G0560,Dendi,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.011
+G0561,Ejere /Addis Alem,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.012
+G0562,Holeta town,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.013
+G0563,Adda Berga,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.014
+G0564,Meta Robi,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.015
+G0565,Ambo town,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.016
+G0566,Abuna Ginde Beret,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.017
+G0567,Toke Kutaye,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.018
+G0568,Jibat,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.019
+G0569,Ifata,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.020
+G0570,Welmera,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.021
+G0571,Ejersa Lafo,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.022
+G0572,Cobi,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.023
+G0573,Meta Walkite,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.024
+G0574,Liban Jawi,council,woreda,G0047,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.005.025
+G0575,Wara Jarso,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.001
+G0576,Dera (OR),council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.002
+G0577,Hidabu Abote,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.003
+G0578,Kuyu,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.004
+G0579,Degem,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.005
+G0580,Gerar Jarso,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.006
+G0581,Debre Libanos,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.007
+G0582,Wuchale,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.008
+G0583,Abichugna Gne'a,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.009
+G0584,Kimbibit,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.010
+G0585,Sheno town,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.011
+G0586,Fiche town,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.012
+G0587,Yaya Gulele,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.013
+G0588,Jida,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.014
+G0589,Garba Guracha,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.015
+G0590,Aleltu,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.016
+G0591,Bereh,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.017
+G0592,Sululta (OR),council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.018
+G0593,Chancho town,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.019
+G0594,Mulo,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.020
+G0595,Sendafa town,council,woreda,G0048,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.006.021
+G0596,Fentale,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.001
+G0597,Boset,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.002
+G0598,Adama,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.003
+G0599,Lome (OR),council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.004
+G0600,Gimbichu,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.005
+G0601,Ada'a,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.006
+G0602,Dugda,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.007
+G0603,Adama Tulu Jido Kombolcha,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.008
+G0604,Bishoftu town,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.009
+G0605,Bora (OR),council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.010
+G0606,Liben Chukala,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.011
+G0607,Akaki,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.012
+G0608,Adama town,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.013
+G0609,Mojo town,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.014
+G0610,Batu town,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.015
+G0611,Metehara town,council,woreda,G0049,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.007.016
+G0612,Merti,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.001
+G0613,Aseko,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.002
+G0614,Golocha,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.003
+G0615,Jeju,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.004
+G0616,Dodota,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.005
+G0617,Ziway Dugda,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.006
+G0618,Hitosa,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.007
+G0619,Sude,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.008
+G0620,Chole,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.009
+G0621,Amigna,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.010
+G0622,Seru,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.011
+G0623,Robe,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.012
+G0624,Tena,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.013
+G0625,Shirka,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.014
+G0626,Degeluna Tijo,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.015
+G0627,Tiyo,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.016
+G0628,Munessa,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.017
+G0629,Limu Bilbilo,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.018
+G0630,Guna,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.019
+G0631,Sire,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.020
+G0632,Lude Hitosa,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.021
+G0633,Diksis,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.022
+G0634,Bele Gesgar,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.023
+G0635,Inkolo Wabe,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.024
+G0636,Asela town,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.025
+G0637,Shanan Kolu,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.026
+G0638,Bokoji town,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.027
+G0639,Dera town,council,woreda,G0050,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.008.028
+G0640,Mieso,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.001
+G0641,Doba,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.002
+G0642,Tulo (OR),council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.003
+G0643,Mesela /Shen Duggoo,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.004
+G0644,Chiro town,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.005
+G0645,Anchar,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.006
+G0646,Goba Koricha,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.007
+G0647,Habro,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.008
+G0648,Daro Lebu,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.009
+G0649,Boke,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.010
+G0650,Kuni /Oda Bultum,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.011
+G0651,Gemechis,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.012
+G0652,Chiro Zuria,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.013
+G0653,Bedesa town,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.014
+G0654,Hawi Gudina,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.015
+G0655,Gumbi Bordede,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.016
+G0656,Burqua Dhintu,council,woreda,G0051,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.009.017
+G0657,Babile town,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.001
+G0658,Kombolcha,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.002
+G0659,Jarso (East Hararge),council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.003
+G0660,Gursum (OR),council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.004
+G0661,Babile (OR),council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.005
+G0662,Fedis,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.006
+G0663,Haro Maya,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.007
+G0664,Kurfa Chele,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.008
+G0665,Kersa (East Hararge),council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.009
+G0666,Meta,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.010
+G0667,Goro Gutu,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.011
+G0668,Deder,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.012
+G0669,Melka Balo,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.013
+G0670,Bedeno,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.014
+G0671,Midhaga Tola,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.015
+G0672,Chinaksen,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.016
+G0673,Girawa,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.017
+G0674,Golo Oda,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.018
+G0675,Meyu Muleke,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.019
+G0676,Maya town,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.020
+G0677,Mekanisa Oromo,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.021
+G0678,Goro Muti,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.022
+G0679,Deder town,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.023
+G0680,Kumbi,council,woreda,G0052,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.010.024
+G0681,Agarfa,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.001
+G0682,Gasera,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.002
+G0683,Sinana,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.003
+G0684,Goba (OR),council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.004
+G0685,Harena Buluk,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.005
+G0686,Mena (Bale),council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.006
+G0687,Berbere,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.007
+G0688,Gura Damole,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.008
+G0689,Goro (Bale),council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.009
+G0690,Robe town,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.010
+G0691,Goba town,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.011
+G0692,Dinsho,council,woreda,G0053,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.011.012
+G0693,Yabelo,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.001
+G0694,Moyale (OR),council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.002
+G0695,Dire,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.003
+G0696,Teltale,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.004
+G0697,Miyo,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.005
+G0698,Dilo,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.006
+G0699,Gomole,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.007
+G0700,Guchi,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.008
+G0701,Dubluk,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.009
+G0702,Elwaya,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.010
+G0703,Yabelo town,council,woreda,G0054,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.012.011
+G0704,Ameya,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.001
+G0705,Wenchi,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.002
+G0706,Waliso,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.003
+G0707,Dawo,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.004
+G0708,Ilu,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.005
+G0709,Sebeta Hawas,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.006
+G0710,Kersana Malima,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.007
+G0711,Tole,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.008
+G0712,Becho (SW Shewa),council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.009
+G0713,Seden Sodo,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.010
+G0714,Woliso town,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.011
+G0715,Goro (SW Shewa),council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.012
+G0716,Sodo Daci,council,woreda,G0055,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.013.013
+G0717,Uraga,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.001
+G0718,Bore,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.002
+G0719,Adola,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.003
+G0720,Wadera,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.004
+G0721,Odo Shakiso,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.005
+G0722,Dama,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.006
+G0723,Arda Jila,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.007
+G0724,Girja /Harenfema,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.008
+G0725,Ana Sora,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.009
+G0726,Saba Boru,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.010
+G0727,Aga Wayu,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.011
+G0728,Haro Walabu,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.012
+G0729,Adola town,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.013
+G0730,Shakiso town,council,woreda,G0056,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.014.014
+G0731,Bule Hora,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.001
+G0732,Kercha,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.002
+G0733,Kercha town,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.003
+G0734,Hambela Wamena,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.004
+G0735,Abaya,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.005
+G0736,Dugda Dawa,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.006
+G0737,Gelana (West Guji),council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.007
+G0738,Melka Soda,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.008
+G0739,Bule Hora town,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.009
+G0740,Suro Berguda,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.010
+G0741,Birbirsa Kojowa,council,woreda,G0057,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.015.011
+G0742,Chora (Buno Bedele),council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.001
+G0743,Dega,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.002
+G0744,Dabo Hana,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.003
+G0745,Gechi,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.004
+G0746,Borecha,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.005
+G0747,Dedesa,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.006
+G0748,Meko,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.007
+G0749,Bedele town,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.008
+G0750,Bedele Zuria,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.009
+G0751,Chwaka,council,woreda,G0058,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.016.010
+G0752,Dodola town,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.001
+G0753,Siraro,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.002
+G0754,Shala,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.003
+G0755,Arsi Negele,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.004
+G0756,Kofele,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.005
+G0757,Kore,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.006
+G0758,Gedeb Asasa,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.007
+G0759,Dodola,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.008
+G0760,Kokosa,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.009
+G0761,Nenesebo,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.010
+G0762,Adaba,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.011
+G0763,Shashemene town,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.012
+G0764,Shashemene,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.013
+G0765,Kofele town,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.014
+G0766,Heban Arsi,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.015
+G0767,Wondo,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.016
+G0768,Arsi Negele town,council,woreda,G0059,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.017.017
+G0769,Hawa Galan,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.001
+G0770,Yama Logi Welel,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.002
+G0771,Dale Wabera,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.003
+G0772,Gawo Kebe,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.004
+G0773,Sayo,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.005
+G0774,Denbi Dollo town,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.006
+G0775,Anfilo,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.007
+G0776,Dale Sadi,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.008
+G0777,Gidami,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.009
+G0778,Jimma Horo,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.010
+G0779,Lalo Kile,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.011
+G0780,Sedi Chenka,council,woreda,G0060,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.018.012
+G0781,Horo,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.001
+G0782,Shambu town,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.002
+G0783,Guduru,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.003
+G0784,Ababo,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.004
+G0785,Abay Chomen,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.005
+G0786,Jimma Genete,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.006
+G0787,Jimma Rare,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.007
+G0788,Jarte Jardega,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.008
+G0789,Amuru,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.009
+G0790,Abe Dongoro,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.010
+G0791,Choman Guduru,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.011
+G0792,Horo Buluk,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.012
+G0793,Sulula Finca'a,council,woreda,G0061,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.019.013
+G0794,Burayu,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.001
+G0795,Eka Tafo,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.002
+G0796,Furi,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.003
+G0797,Galan,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.004
+G0798,Galan Gudo,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.005
+G0799,Gefersa Guje,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.006
+G0800,Koye,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.007
+G0801,Kura Jida,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.008
+G0802,Mana Abichu,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.009
+G0803,Melka Nonno,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.010
+G0804,Sebeta,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.011
+G0805,Sululta,council,woreda,G0062,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.020.012
+G0806,Gololcha Bale,council,woreda,G0063,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.021.001
+G0807,Lege Hida,council,woreda,G0063,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.021.002
+G0808,Ginir,council,woreda,G0063,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.021.003
+G0809,Rayitu,council,woreda,G0063,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.021.004
+G0810,Seweyna,council,woreda,G0063,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.021.005
+G0811,Dawe Ketchen,council,woreda,G0063,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.021.006
+G0812,Ginir town,council,woreda,G0063,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.021.007
+G0813,Negele town,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.001
+G0814,Liben,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.002
+G0815,Meda Welabu,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.003
+G0816,West Welabu,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.004
+G0817,Gora Dola,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.005
+G0818,Gumi Idalo,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.006
+G0819,Arero,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.007
+G0820,Wachile,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.008
+G0821,Dhas,council,woreda,G0064,,pending,,,,,OCHA COD-AB admin level 3,ETH.004.022.009
+G0822,Ayisha,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.001
+G0823,Dembel,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.002
+G0824,Shinile,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.003
+G0825,Erer (SM),council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.004
+G0826,Afdem,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.005
+G0827,Hadhagala,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.006
+G0828,Miesso,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.007
+G0829,Daymeed,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.008
+G0830,Dhunyar,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.009
+G0831,Gota-Biki,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.010
+G0832,Gablalu,council,woreda,G0065,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.001.011
+G0833,Gursum (SM),council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.001
+G0834,Babile (SM),council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.002
+G0835,Shabeeley,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.003
+G0836,Aw-Bare,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.004
+G0837,Kebribeyah,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.005
+G0838,Harshin,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.006
+G0839,Tuliguled,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.007
+G0840,Goljano,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.008
+G0841,Jigjiga town,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.009
+G0842,Wajale town,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.010
+G0843,Kebribayah town,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.011
+G0844,Koran /Mulla,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.012
+G0845,Haroreys,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.013
+G0846,Harawo,council,woreda,G0066,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.002.014
+G0847,Degehamedo,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.001
+G0848,Degehabur,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.002
+G0849,Aware,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.003
+G0850,Gashamo,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.004
+G0851,Gunagado,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.005
+G0852,Bilcil-Bur,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.006
+G0853,Degahabur town,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.007
+G0854,Yocale,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.008
+G0855,Daror,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.009
+G0856,Burqod,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.010
+G0857,Ararso,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.011
+G0858,Dig,council,woreda,G0067,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.003.012
+G0859,Fik,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.001
+G0860,Salahad,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.002
+G0861,Hamero,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.003
+G0862,Lagahida,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.004
+G0863,Meyumuluka,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.005
+G0864,Qubi,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.006
+G0865,Yahob,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.007
+G0866,Wangey,council,woreda,G0068,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.004.008
+G0867,Shaygosh,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.001
+G0868,Kebridehar,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.002
+G0869,Shilabo,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.003
+G0870,Debeweyin,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.004
+G0871,Marsin,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.005
+G0872,Kebridehar town,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.006
+G0873,Goglo,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.007
+G0874,Lasdhankayre,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.008
+G0875,Higloley,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.009
+G0876,El-Ogaden,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.010
+G0877,Bodaley,council,woreda,G0069,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.005.011
+G0878,East Imi,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.001
+G0879,Adadle,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.002
+G0880,Danan,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.003
+G0881,Gode,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.004
+G0882,Kelafo,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.005
+G0883,Mustahil,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.006
+G0884,Ferfer,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.007
+G0885,Berocano,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.008
+G0886,Godey town,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.009
+G0887,Elale,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.010
+G0888,Aba-Korow,council,woreda,G0070,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.006.011
+G0889,Danod,council,woreda,G0071,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.007.001
+G0890,Bokh,council,woreda,G0071,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.007.002
+G0891,Galadi,council,woreda,G0071,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.007.003
+G0892,Warder,council,woreda,G0071,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.007.004
+G0893,Daratole,council,woreda,G0071,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.007.005
+G0894,Lehel-Yucub,council,woreda,G0071,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.007.006
+G0895,Galhamur,council,woreda,G0071,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.007.007
+G0896,Charati,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.001
+G0897,Elkare /Serer,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.002
+G0898,West Imi,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.003
+G0899,Hargele,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.004
+G0900,Barey,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.005
+G0901,Dolobay,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.006
+G0902,Raso,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.007
+G0903,Kohle /Qoxle,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.008
+G0904,God-God,council,woreda,G0072,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.008.009
+G0905,Filtu,council,woreda,G0073,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.009.001
+G0906,Dolo Ado,council,woreda,G0073,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.009.002
+G0907,Goro Baqaqsa,council,woreda,G0073,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.009.003
+G0908,Guradamole,council,woreda,G0073,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.009.004
+G0909,Deka Suftu,council,woreda,G0073,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.009.005
+G0910,Bokolmayo,council,woreda,G0073,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.009.006
+G0911,Ayun,council,woreda,G0074,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.010.001
+G0912,Elwayne,council,woreda,G0074,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.010.002
+G0913,Garbo,council,woreda,G0074,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.010.003
+G0914,Sagag,council,woreda,G0074,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.010.004
+G0915,Dihun,council,woreda,G0074,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.010.005
+G0916,Horshagah,council,woreda,G0074,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.010.006
+G0917,Hararey,council,woreda,G0074,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.010.007
+G0918,Moyale (SM),council,woreda,G0075,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.011.001
+G0919,Hudet,council,woreda,G0075,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.011.002
+G0920,Mubarek,council,woreda,G0075,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.011.003
+G0921,Qada Duma,council,woreda,G0075,,pending,,,,,OCHA COD-AB admin level 3,ETH.005.011.004
+G0922,Gilgel Beles town,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.001
+G0923,Dangur,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.002
+G0924,Guba,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.003
+G0925,Wembera,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.004
+G0926,Mandura,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.005
+G0927,Dibate,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.006
+G0928,Pawe,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.007
+G0929,Bulen,council,woreda,G0076,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.001.008
+G0930,Menge,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.001
+G0931,Kurmuk,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.002
+G0932,Abrahmo,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.003
+G0933,Sherkole,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.004
+G0934,Bambasi,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.005
+G0935,Bilidigilu,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.006
+G0936,Homosha,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.007
+G0937,Undulu,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.008
+G0938,Assosa town Admin,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.009
+G0939,Bambasi town,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.010
+G0940,Ura,council,woreda,G0077,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.002.011
+G0941,Kamashi town,council,woreda,G0078,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.003.001
+G0942,Zayi,council,woreda,G0078,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.003.002
+G0943,Sedal,council,woreda,G0078,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.003.003
+G0944,Kamashi,council,woreda,G0078,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.003.004
+G0945,Dembe,council,woreda,G0078,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.003.005
+G0946,Mezniga,council,woreda,G0078,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.003.006
+G0947,Mao-komo Special,council,woreda,G0079,,pending,,,,,OCHA COD-AB admin level 3,ETH.006.004.001
+G0948,Kebena Special,council,woreda,G0080,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.001.001
+G0949,Abeshege,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.001
+G0950,Ezha,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.002
+G0951,Gedebano Gutazer Welene,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.003
+G0952,Endiguagn,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.004
+G0953,Gumer,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.005
+G0954,Cheha,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.006
+G0955,Enemor Ener,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.007
+G0956,Muhur Na Aklil,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.008
+G0957,Geta,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.009
+G0958,Welkite town,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.010
+G0959,Emdebir town,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.011
+G0960,Enor Ener,council,woreda,G0081,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.002.012
+G0961,Misha,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.001
+G0962,Gombora,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.002
+G0963,Lemmo,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.003
+G0964,Shashogo,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.004
+G0965,Misrak Badawacho,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.005
+G0966,Soro,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.006
+G0967,Duna,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.007
+G0968,Analemmo,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.008
+G0969,Mirab Badowach,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.009
+G0970,Gibe,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.010
+G0971,Hosaena town,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.011
+G0972,Shone town,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.012
+G0973,Gimbichu town,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.013
+G0974,Jajura town,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.014
+G0975,Ameka,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.015
+G0976,Siraro Badawacho,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.016
+G0977,Mirab Soro,council,woreda,G0082,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.003.017
+G0978,Angacha,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.001
+G0979,Kediada Gambela,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.002
+G0980,Kacha Bira,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.003
+G0981,Hadero Tunto,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.004
+G0982,Doyogena,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.005
+G0983,Damboya,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.006
+G0984,Durame town,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.007
+G0985,Adilo,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.008
+G0986,Shinshincho town,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.009
+G0987,Hadero town,council,woreda,G0083,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.004.010
+G0988,Butajira town,council,woreda,G0084,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.005.001
+G0989,Bui town,council,woreda,G0084,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.005.002
+G0990,Sodo,council,woreda,G0084,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.005.003
+G0991,Meskan,council,woreda,G0084,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.005.004
+G0992,Misrak Meskan,council,woreda,G0084,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.005.005
+G0993,Debub Sodo,council,woreda,G0084,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.005.006
+G0994,Kulito town,council,woreda,G0085,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.006.001
+G0995,Wera,council,woreda,G0085,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.006.002
+G0996,Atote Ulo,council,woreda,G0085,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.006.003
+G0997,Wera Djo,council,woreda,G0085,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.006.004
+G0998,Alicho Woriro,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.001
+G0999,Siltie,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.002
+G1000,Lanfero,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.003
+G1001,Mierab Azenet Berbere,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.004
+G1002,Dalocha,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.005
+G1003,Sankura,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.006
+G1004,Misrak Azenet Berbere,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.007
+G1005,Wulbareg,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.008
+G1006,Tora town,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.009
+G1007,Worabe town,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.010
+G1008,Kibet town,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.011
+G1009,Mito,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.012
+G1010,Misrak Siltie,council,woreda,G0086,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.007.013
+G1011,Saja town,council,woreda,G0087,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.008.001
+G1012,Fofa,council,woreda,G0087,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.008.002
+G1013,Deri Saja zuria,council,woreda,G0087,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.008.003
+G1014,Toba,council,woreda,G0087,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.008.004
+G1015,Mareko Special,council,woreda,G0088,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.009.001
+G1016,Tembaro Special,council,woreda,G0089,,pending,,,,,OCHA COD-AB admin level 3,ETH.007.010.001
+G1017,Boloso Sore,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.001
+G1018,Damot Gale,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.002
+G1019,Damot Woide,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.003
+G1020,Humbo,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.004
+G1021,Sodo Zuria,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.005
+G1022,Kindo Koyesha,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.006
+G1023,Ofa,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.007
+G1024,Boloso Bombe,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.008
+G1025,Damot Sore,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.009
+G1026,Kindo Daddaye,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.010
+G1027,Damot Pullasa,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.011
+G1028,Duguna Fango,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.012
+G1029,Sodo town,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.013
+G1030,Areka town,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.014
+G1031,Boditi town,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.015
+G1032,Tebela town,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.016
+G1033,Gesuba town,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.017
+G1034,Gununo Hamus town,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.018
+G1035,Hobicha Abaya,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.019
+G1036,Kawo Koyesha,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.020
+G1037,Abela Abaya,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.021
+G1038,Bayera Koyesha,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.022
+G1039,Bale Awassa town,council,woreda,G0090,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.001.023
+G1040,Arba Minch town,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.001
+G1041,Arba Minch Zuria,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.002
+G1042,Birbir town,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.003
+G1043,Bonke,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.004
+G1044,Boreda,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.005
+G1045,Chencha town,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.006
+G1046,Chencha Zuriya,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.007
+G1047,Daramalo,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.008
+G1048,Dita,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.009
+G1049,Gacho Baba,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.010
+G1050,Garda Marta,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.011
+G1051,Geressie,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.012
+G1052,Geressie town,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.013
+G1053,Kemba town,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.014
+G1054,Kemba Zuria,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.015
+G1055,Kogota /Ezo,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.016
+G1056,Kucha,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.017
+G1057,Kucha Alpha,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.018
+G1058,Mirab Abaya,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.019
+G1059,Selamber town,council,woreda,G0091,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.002.020
+G1060,Beto town,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.001
+G1061,Buleqi town,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.002
+G1062,Denba Gofa,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.003
+G1063,Gezei Gofa,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.004
+G1064,Laha town,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.005
+G1065,Melekoza,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.006
+G1066,Melo Gada,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.007
+G1067,O'yida,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.008
+G1068,Sawla town,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.009
+G1069,Uba Debre Tsehay,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.010
+G1070,Zala,council,woreda,G0092,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.003.011
+G1071,Basketo Special,council,woreda,G0093,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.004.001
+G1072,Laska town,council,woreda,G0093,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.004.002
+G1073,Baka Dawula,council,woreda,G0094,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.005.001
+G1074,Gelila town,council,woreda,G0094,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.005.002
+G1075,Jinka town,council,woreda,G0094,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.005.003
+G1076,North Ari,council,woreda,G0094,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.005.004
+G1077,South Ari,council,woreda,G0094,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.005.005
+G1078,Wub Ari,council,woreda,G0094,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.005.006
+G1079,Alle Special,council,woreda,G0095,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.006.001
+G1080,Derashe,council,woreda,G0096,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.007.001
+G1081,Gidole town,council,woreda,G0096,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.007.002
+G1082,Amaro,council,woreda,G0097,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.008.001
+G1083,Kele town,council,woreda,G0097,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.008.002
+G1084,Kena,council,woreda,G0098,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.009.001
+G1085,Karat Zuria,council,woreda,G0098,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.009.002
+G1086,Karat town,council,woreda,G0098,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.009.003
+G1087,Segen Zuria,council,woreda,G0098,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.009.004
+G1088,Kolme,council,woreda,G0098,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.009.005
+G1089,Burji,council,woreda,G0099,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.010.001
+G1090,Wenago,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.001
+G1091,Yirgachefe,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.002
+G1092,Kochere,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.003
+G1093,Bule,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.004
+G1094,Dila Zuria,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.005
+G1095,Gedeb,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.006
+G1096,Rape,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.007
+G1097,Churso,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.008
+G1098,Dila town,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.009
+G1099,Gedeb town,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.010
+G1100,Yirgachefe town,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.011
+G1101,Chelelektu town,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.012
+G1102,Wonago town,council,woreda,G0100,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.011.013
+G1103,Bena Tsemay,council,woreda,G0101,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.012.001
+G1104,Dasenech /Kuraz,council,woreda,G0101,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.012.002
+G1105,Hamer,council,woreda,G0101,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.012.003
+G1106,Malie,council,woreda,G0101,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.012.004
+G1107,Nyngatom,council,woreda,G0101,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.012.005
+G1108,Salamago,council,woreda,G0101,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.012.006
+G1109,Turmi town,council,woreda,G0101,,pending,,,,,OCHA COD-AB admin level 3,ETH.008.012.007
+G1110,Anderacha,council,woreda,G0102,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.001.001
+G1111,Masha,council,woreda,G0102,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.001.002
+G1112,Yeki,council,woreda,G0102,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.001.003
+G1113,Tepi,council,woreda,G0102,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.001.004
+G1114,Masha town,council,woreda,G0102,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.001.005
+G1115,Saylem,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.001
+G1116,Gesha,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.002
+G1117,Gewata,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.003
+G1118,Gimbo,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.004
+G1119,Adiyio,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.005
+G1120,Tullo,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.006
+G1121,Cheta,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.007
+G1122,Decha,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.008
+G1123,Chena,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.009
+G1124,Bita,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.010
+G1125,Bonga town,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.011
+G1126,Goba (SW),council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.012
+G1127,Shisho Ande,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.013
+G1128,Wacha town,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.014
+G1129,Deka town,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.015
+G1130,Awurada town,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.016
+G1131,Shishinda town,council,woreda,G0103,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.002.017
+G1132,Sheko,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.001
+G1133,Gurafereda,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.002
+G1134,Debub Bench,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.003
+G1135,Shay Bench,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.004
+G1136,Semen Bench,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.005
+G1137,Gidi Bench,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.006
+G1138,Mizan Aman town,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.007
+G1139,Size town,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.008
+G1140,Biftu town,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.009
+G1141,Sheko town,council,woreda,G0104,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.003.010
+G1142,Tocha,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.001
+G1143,Mareka,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.002
+G1144,Loma,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.003
+G1145,Gena,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.004
+G1146,Esara,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.005
+G1147,Kachi,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.006
+G1148,Tercha Zuriya,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.007
+G1149,Mari Mansa,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.008
+G1150,Disa,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.009
+G1151,Zabagazo,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.010
+G1152,Tercha town,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.011
+G1153,Gesa town,council,woreda,G0105,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.004.012
+G1154,Gachit,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.001
+G1155,Menit Goldiye,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.002
+G1156,Gori Gesha,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.003
+G1157,Menit Shasha,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.004
+G1158,Bero,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.005
+G1159,Surma,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.006
+G1160,Maji,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.007
+G1161,Bachuma town,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.008
+G1162,Jemu town,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.009
+G1163,Maji Tum town,council,woreda,G0106,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.005.010
+G1164,Konta Koysha,council,woreda,G0107,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.006.001
+G1165,Chida town,council,woreda,G0107,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.006.002
+G1166,Amaya town,council,woreda,G0107,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.006.003
+G1167,Elahanchano,council,woreda,G0107,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.006.004
+G1168,Ameya Zuria,council,woreda,G0107,,pending,,,,,OCHA COD-AB admin level 3,ETH.009.006.005
+G1169,Akobo,council,woreda,G0108,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.001.001
+G1170,Lare,council,woreda,G0108,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.001.002
+G1171,Jikawo,council,woreda,G0108,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.001.003
+G1172,Wantawo,council,woreda,G0108,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.001.004
+G1173,Makuey,council,woreda,G0108,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.001.005
+G1174,Gambela National Park,council,woreda,G0109,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.002.001
+G1175,Abobo,council,woreda,G0109,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.002.002
+G1176,Gambela Zuria,council,woreda,G0109,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.002.003
+G1177,Gog,council,woreda,G0109,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.002.004
+G1178,Jore,council,woreda,G0109,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.002.005
+G1179,Dima (GM),council,woreda,G0109,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.002.006
+G1180,Gambela town,council,woreda,G0109,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.002.007
+G1181,Godere,council,woreda,G0110,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.003.001
+G1182,Mengesh,council,woreda,G0110,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.003.002
+G1183,Itang,council,woreda,G0111,,pending,,,,,OCHA COD-AB admin level 3,ETH.010.004.001
+G1184,Sofi,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.001
+G1185,Shenkor,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.002
+G1186,Jinela,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.003
+G1187,Hakim,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.004
+G1188,Erer (HR),council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.005
+G1189,Dire Teyara,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.006
+G1190,Amir Nur,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.007
+G1191,Aboker,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.008
+G1192,Abadir,council,woreda,G0112,,pending,,,,,OCHA COD-AB admin level 3,ETH.011.001.009
+G1193,Akaki Kality Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.001
+G1194,Nifas Silk Lafto Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.002
+G1195,Kolfe Keraniyo Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.003
+G1196,Bole Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.004
+G1197,Lideta Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.005
+G1198,Kirkos Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.006
+G1199,Yeka Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.007
+G1200,Addis Ketema Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.008
+G1201,Arada Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.009
+G1202,Gulele Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.010
+G1203,Lemi Kura Sub City,council,woreda,G0113,,pending,,,,,OCHA COD-AB admin level 3,ETH.012.001.011
+G1204,Sabian,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.001
+G1205,Malka Jabti /M.Jebdu,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.002
+G1206,Legehare,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.003
+G1207,Addis Ketema (DD),council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.004
+G1208,Gende Kore,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.005
+G1209,Dechatu,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.006
+G1210,Hafat Issa,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.007
+G1211,Kazira,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.008
+G1212,Police Maret,council,woreda,G0114,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.001.009
+G1213,Aseliso,council,woreda,G0115,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.002.001
+G1214,Jeldessa,council,woreda,G0115,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.002.002
+G1215,Wahil,council,woreda,G0115,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.002.003
+G1216,Biyoawale,council,woreda,G0115,,pending,,,,,OCHA COD-AB admin level 3,ETH.013.002.004
+G1217,Hawassa town,council,woreda,G0116,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.001.001
+G1218,Wondo-Genet town,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.001
+G1219,Wondo-Genet,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.002
+G1220,Malga,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.003
+G1221,Gorche,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.004
+G1222,Hawela,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.005
+G1223,Leku town,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.006
+G1224,Shebe Dino,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.007
+G1225,Boricha,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.008
+G1226,Bilate Zuria,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.009
+G1227,Hawassa Zuria,council,woreda,G0117,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.002.010
+G1228,Arbegona,council,woreda,G0118,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.003.001
+G1229,Shafamo,council,woreda,G0118,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.003.002
+G1230,Wonosho,council,woreda,G0118,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.003.003
+G1231,Yirgalem town,council,woreda,G0118,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.003.004
+G1232,Dale,council,woreda,G0118,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.003.005
+G1233,Darara,council,woreda,G0118,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.003.006
+G1234,Loka Abaya,council,woreda,G0118,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.003.007
+G1235,Bursa,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.001
+G1236,Teticha,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.002
+G1237,Aleta Wendo,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.003
+G1238,Aleta Wondo town,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.004
+G1239,Aleta Chuko,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.005
+G1240,Chuko town,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.006
+G1241,Dara,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.007
+G1242,Dara Otilicho,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.008
+G1243,Hulla,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.009
+G1244,Chirone,council,woreda,G0119,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.004.010
+G1245,Bura,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.001
+G1246,Bona Zuria,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.002
+G1247,Bensa,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.003
+G1248,Daye town,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.004
+G1249,Daella,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.005
+G1250,Chire,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.006
+G1251,Aroresa,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.007
+G1252,Hokko,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.008
+G1253,Chabe Gambeltu,council,woreda,G0120,,pending,,,,,OCHA COD-AB admin level 3,ETH.014.005.009
+G1254,Setit Humera town,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.001
+G1255,Korarit,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.002
+G1256,Kafta Humera,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.003
+G1257,Welkait,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.004
+G1258,Tsegede,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.005
+G1259,May Kadra,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.006
+G1260,Dansha town,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.007
+G1261,Awra,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.008
+G1262,May Gaba,council,woreda,G0121,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.001.009
+G1263,Tselemti /West Telemt,council,woreda,G0122,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.002.001
+G1264,Laelay Tselemti,council,woreda,G0122,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.002.002
+G1265,May Tsebri town,council,woreda,G0122,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.002.003
+G1266,Raya Alamata,council,woreda,G0123,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.003.001
+G1267,Ofla,council,woreda,G0123,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.003.002
+G1268,Korem town,council,woreda,G0123,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.003.003
+G1269,Alamata town,council,woreda,G0123,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.003.004
+G1270,Zata,council,woreda,G0123,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.003.005
+G1271,Chercher,council,woreda,G0123,,pending,,,,,OCHA COD-AB admin level 3,ETH.015.003.006
