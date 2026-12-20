@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = am, ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = am, ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tt, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -790,6 +790,45 @@ def armenia():
                  members=members, former=[],
                  party_order=["Strong Armenia", "Armenia Alliance", "Civil Contract"],
                  colours={"Strong Armenia": "e08a1e", "Armenia Alliance": "8e2f3a", "Civil Contract": "1e6fb8"})]
+
+
+def trinidad_and_tobago():
+    """Parliament of Trinidad and Tobago (13th Republican Parliament): ttparliament.org/members/current-members/ lists every sitting
+    member of both Houses with the party (UNC, PNM, TPP, Independent; the Speaker has none). The House has 41 elected members and
+    the Speaker, who sits from outside the elected members; the Senate has 31 appointed senators. The page gives no constituency,
+    so no place is set."""
+    import html as _html
+    url = "https://www.ttparliament.org/members/current-members/"
+    page = get(url, as_json=False).decode("utf-8", "ignore")
+    houses = re.split(r'<h2 class="\s*house_(\d)">', page)
+    PARTY = {"UNC": "United National Congress", "PNM": "People's National Movement", "TPP": "Tobago People's Party", "Independent": "Independent", "-": "Speaker", "-S": "President of the Senate"}
+    got = {"1": [], "2": []}
+    for i in range(1, len(houses) - 1, 2):
+        if houses[i] not in got:
+            continue
+        for slug, name, aff in re.findall(r'<a href="https://www\.ttparliament\.org/members/member/([^/"]+)/?"><div class="member_row">.*?<div class="member_name">(.*?)</div><div class="member_affiliation[^"]*">(.*?)</div>', houses[i + 1], re.S):
+            name = _html.unescape(re.sub(r"\s+", " ", name)).strip()
+            name = re.sub(r"^(Senator\s+)?(the\s+)?(Honourable|Hon\.)?\s*", "", name, flags=re.I)
+            name = re.sub(r"^(Mr|Mrs|Ms|Dr|Prof)\.?\s+", "", name)
+            name = re.sub(r",?\s*(MP|SC)\b", "", name).strip(" ,")
+            aff = _html.unescape(aff).strip()
+            if aff == "-" and houses[i] == "2":
+                aff = "-S"
+            if aff not in PARTY:
+                sys.exit(f"Trinidad and Tobago: unknown affiliation {aff!r} for {name}; add it to the adapter")
+            got[houses[i]].append(dict(name=name, party=PARTY[aff], ref=slug, place="", start="", url=f"https://www.ttparliament.org/members/member/{slug}/"))
+    if len(got["1"]) != 42 or len(got["2"]) != 31:
+        sys.exit(f"Trinidad and Tobago: read {len(got['1'])} House and {len(got['2'])} Senate members, expected 42 and 31; the page has changed, check the adapter")
+    return [dict(name="House of Representatives", level="national", seats=42, source_url=url,
+                 note="41 elected members after the general election of 28 April 2025 plus the Speaker, who is not a party member; as the Parliament's own list shows them today.",
+                 role="Member of the House of Representatives", role_re=r"(?i)house of representatives|member of parliament|\bMP\b", role_start=r"(?i)(former )?(member of the house of representatives|member of parliament)",
+                 members=got["1"], former=[], party_order=["United National Congress", "People's National Movement", "Tobago People's Party", "Speaker"],
+                 colours={"United National Congress": "ffd100", "People's National Movement": "d71920", "Tobago People's Party": "1e8f4e", "Speaker": "8a8680"}),
+            dict(name="Senate", level="national", seats=31, source_url=url,
+                 note="31 senators appointed by the President: 16 on the Prime Minister's advice (the Parliament's list shows 15 as UNC and the President of the Senate without a party), 6 on the Leader of the Opposition's advice (PNM) and 9 independent, as the Parliament's own list shows them today.",
+                 role="Senator", role_re=r"(?i)senator", role_start=r"(?i)(former )?senator",
+                 members=got["2"], former=[], party_order=["United National Congress", "People's National Movement", "Independent", "President of the Senate"],
+                 colours={"United National Congress": "ffd100", "People's National Movement": "d71920", "Independent": "8a8680", "President of the Senate": "5f5b56"})]
 
 
 def singapore():
@@ -3254,6 +3293,7 @@ ADAPTERS["py"] = paraguay
 ADAPTERS["pe"] = peru
 ADAPTERS["il"] = israel
 ADAPTERS["am"] = armenia
+ADAPTERS["tt"] = trinidad_and_tobago
 ADAPTERS["bo"] = bolivia
 ADAPTERS["cr"] = costa_rica
 

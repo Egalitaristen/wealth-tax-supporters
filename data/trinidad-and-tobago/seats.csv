@@ -1,0 +1,9 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,United National Congress,26,ffd100,1
+S0002,B0001,People's National Movement,13,d71920,2
+S0003,B0001,Tobago People's Party,2,1e8f4e,3
+S0004,B0001,Speaker,1,8a8680,4
+S0005,B0002,United National Congress,15,ffd100,1
+S0006,B0002,People's National Movement,6,d71920,2
+S0007,B0002,Independent,9,8a8680,3
+S0008,B0002,President of the Senate,1,5f5b56,4
