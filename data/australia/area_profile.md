@@ -78,3 +78,11 @@ Leads not yet listed:
 - Abigail Boyd's notice of motion in the NSW Legislative Council (February 2026) only notes Oxfam's 2026 inequality report; left out as it is not a proposal for a tax.
 - Oxfam Australia's January 2026 inequality report and the Parliamentary Budget Office costing of the Greens plan: not read.
 - Press reports of a poll by Redbridge or Essential on a wealth tax: none found; Accountants Daily (July 2024) reports the Oxfam/YouGov poll above.
+
+## Run R030 (19 December 2026, issue #152)
+
+Added four people: three state Greens members who spoke for taxing billionaires (Aiv Puglielli and Anasina Gray-Barberio in the Victorian Legislative Council, Michael Berkman in the Queensland Parliament; all grade C, no design named) and Red Flag writer James Gallagher (B). A second Senate row for Nick McKim (16 September 2026) was added. No sitting federal member was new, so the seat chart is unchanged.
+
+Read: every Senate and House sitting day from 11 August to 26 November 2026 (keyword scan; the only hits were senators already in the register and opposition speeches), nine Victorian Legislative Council and Assembly days of 2025 and 2026, the NSW Legislative Council notice paper of 26 May 2026, chapter 2 of the Senate Economics References Committee report on the tax system (no wealth tax in it), and opinion pieces in Green Left, Red Flag, Independent Australia and The Point. Left out as outside the definition or too thin: John Quiggin (2021 blog, not an endorsement), Ellen Sandell, Sophie McNeill.
+
+Not read: the Australia Institute's own pages (Cloudflare check), the Western Australian and ACT Hansards (bot check or 403), the aph.gov.au submission lists (scripts refused), state Hansards in full. Six leads are in `leads.csv`.
