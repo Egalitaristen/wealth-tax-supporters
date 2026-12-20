@@ -1,0 +1,9 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,RHDP,197,f77f00,1
+S0002,B0001,PDCI-RDA,32,0faf32,2
+S0003,B0001,Independents,23,8a8f98,3
+S0004,B0001,FPI,1,c0392b,4
+S0005,B0001,UNPR,1,7a5ab3,5
+S0006,B0001,Le Buffle,1,8d6e00,6
+S0007,B0002,RHDP group,93,f77f00,1
+S0008,B0002,Outside the RHDP group,6,8a8f98,2
