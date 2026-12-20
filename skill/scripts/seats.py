@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -39,6 +39,12 @@ def fetch_raw(url, headers=None):
             raise
         cmd = [curl, "-s", "-f", "-L", "--max-time", "180", "-A", UA["User-Agent"]] + [x for k, v in (headers or {}).items() for x in ("-H", f"{k}: {v}")] + [url]
         return subprocess.run(cmd, capture_output=True, check=True).stdout
+    except urllib.error.URLError as e:  # data.ly.gov.tw (Taiwan) uses legacy TLS renegotiation that Python's OpenSSL refuses; curl reads it
+        import shutil, subprocess
+        curl = shutil.which("curl") or shutil.which("curl.exe")
+        if "SSL" not in str(e.reason) or not curl:
+            raise
+        return subprocess.run([curl, "-s", "-f", "-L", "--max-time", "180", "-A", UA["User-Agent"], url], capture_output=True, check=True).stdout
 
 
 def get(url, as_json=True, encoding=None, tries=5, headers=None):
@@ -3179,6 +3185,42 @@ def nepal():
 
 
 ADAPTERS.update(np=nepal)
+
+def taiwan():
+    """The Legislative Yuan (113 seats): the Yuan's own open data, data.ly.gov.tw/odw/openDatasetJson.action?id=16 (every legislator of the term,
+    with the date a member left). Names are matched on the Chinese name in brackets after the English one (賴士葆). Constituency seats are named
+    by their electoral district (臺北市第8選舉區); the 34 party-list and overseas seats say 全國不分區. The records also carry sex, degree and
+    career: none of it is read here."""
+    url = "https://data.ly.gov.tw/odw/openDatasetJson.action?id=16&selectTerm=11&page=1"
+    rows = get(url)["jsonList"]
+    PARTY = {"中國國民黨": "Kuomintang", "民主進步黨": "Democratic Progressive Party", "台灣民眾黨": "Taiwan People's Party", "時代力量": "New Power Party",
+             "無黨籍": "Independent", "台灣基進": "Taiwan Statebuilding Party", "台灣團結聯盟": "Taiwan Solidarity Union"}
+    today = dt.date.today().isoformat()
+    members, former = [], []
+    for x in rows:
+        fam, _, giv = (x.get("ename") or "").partition(",")
+        en = f"{giv.strip().title()} {fam.strip().title()}".strip()
+        name = f"{en} ({x['name']})" if en else x["name"]
+        start = (x.get("onboardDate") or "").replace("/", "-")
+        end = (x.get("leaveDate") or "").replace("/", "-")
+        m = dict(name=name, cjk=x["name"], party=PARTY.get(x["party"], x["party"]), ref=x["name"], place=(x.get("areaName") or "").replace("臺", "台"), start=start,
+                 url="https://www.ly.gov.tw/Pages/List.aspx?nodeid=109")
+        if not end or end > today:
+            members.append(m)
+        else:
+            former.append(dict(m, end=end))
+    if not 100 <= len(members) <= 113:
+        sys.exit(f"Legislative Yuan: read {len(members)} sitting members, expected up to 113")
+    return [dict(name="Legislative Yuan", level="national", seats=113, source_url=url,
+                 note="113 seats: 73 by constituency, 6 for Indigenous voters and 34 by party list. Who sits and their party are from the Yuan's own open data (data.ly.gov.tw); seats it does not fill show as Vacant. Unlit seats mean nothing found, never opposition.",
+                 role="Member of the Legislative Yuan", role_re=r"(?i)legislative yuan|legislator", role_start=r"(?i)member of the legislative yuan",
+                 members=members, former=former,
+                 party_order=["Democratic Progressive Party", "New Power Party", "Independent", "Taiwan People's Party", "Kuomintang"],
+                 colours={"Democratic Progressive Party": "1b9431", "Kuomintang": "1b4b9b", "Taiwan People's Party": "28c7c7", "New Power Party": "fbbe01",
+                          "Independent": "8a8680", "Taiwan Statebuilding Party": "a73f24", "Taiwan Solidarity Union": "c9a227"})]
+
+
+ADAPTERS.update(tw=taiwan)
 
 ADAPTERS["cl"] = chile
 ADAPTERS["uy"] = uruguay

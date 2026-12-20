@@ -101,5 +101,6 @@ export default {
   'zm': 'zambia',
   'zw': 'zimbabwe',
   'np': 'nepal',
+  'tw': 'taiwan',
   'jm': 'jamaica',
 };
