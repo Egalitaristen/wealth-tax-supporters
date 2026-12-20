@@ -51,3 +51,6 @@ No new supporters. Checked unions, pre-2023 deputies, CCR and the new tax-policy
 ## R007 (2026-11-10)
 
 Second-supporter search found none after 10 queries. Dead ends: the 2017 Niger Inter op-ed has no comments or replies; Tournons la Page's 2017 report, the INS/UNDP study and the CDTN 2026 statement contain no wealth-tax call; Oxfam/TJNA wealth-tax work covers Nigeria only (ROTAB is the only Niger TJNA member). Next: browser archive search of Nigerien outlets, ROTAB exemption study, Ary-Tanimoune (lead `D0004`).
+
+## R008 (2026-12-20)
+No new supporter after four more French queries (economists, party programmes, unions and NGOs, Oxfam). Web search returns only France and IMF pages for Niger; leads `D0001`-`D0004` remain for a browser pass.

@@ -91,3 +91,6 @@ No published poll on a wealth tax found, so `meta.json` has none.
 - Searched the text of Afrobarometer's own Mali questionnaires for Round 9 and Round 10 for fortune, patrimoine and riche, and looked through the lines mentioning tax. No wealth-tax question.
 - Searched the text of Friedrich-Ebert-Stiftung Mali-Mètre files (eight, October 2020 to July 2026, including a 2022 thematic volume) and its October 2025 analysis of inequality from Mali-Mètre data for fortune, patrimoine and "les riches": nothing. Editions before 2020 were not searched.
 - Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.
+
+## Run R004 (20 December 2026)
+Seven French queries (parties, 2018 candidate platforms, unions, economists, NGOs, outlets, open letters). No new supporter. Four 2018 candidate programmes on wathi.org (Diarra, Cissé, Diallo, C. M. Diarra) were read in full text and name no wealth tax. Not read: the other 2018 programmes (lead D0001) and the Oxfam July 2025 report beyond press coverage (lead D0002). Malian outlets are poorly indexed, so a browser search of their own archives is the next step. `queries.csv` now uses the standard columns.
