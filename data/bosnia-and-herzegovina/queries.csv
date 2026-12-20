@@ -1,1 +1,9 @@
 query_id,run_id,date,language,query,channel,results_opened,leads_added,note
+Q0001,R004,2026-12-20,bs,porez na bogatstvo BiH prijedlog zastupnik Dom naroda inicijativa 2026,web,3,,no sponsor named
+Q0002,R004,2026-12-20,bs,Naša stranka OR Narod i Pravda OR Pokret Dosta porez na bogatstvo najbogatiji program,web,2,,nothing party-specific
+Q0003,R004,2026-12-20,bs,Sindikat BiH porez na bogatstvo SSSBiH Savez sindikata zahtjev progresivno oporezivanje,web,3,,no union position found
+Q0004,R004,2026-12-20,bs,Predstavnički dom PFBiH inicijativa porez na luksuz porez na bogatstvo zastupnik uvođenje,web,4,,Srpskacafe overview names no sponsor
+Q0005,R004,2026-12-20,bs,Damir Nikšić inicijativa progresivno oporezivanje porez na bogatstvo Predstavnički dom Parlamenta FBiH 2026,web,3,,initiative is a progressive property tax
+Q0006,R004,2026-12-20,bs,Rosa Luxemburg Stiftung OR Friedrich Ebert Sarajevo OR Beograd porez na bogatstvo Zapadni Balkan studija BiH,web,3,,only the known FES 2017 study
+Q0007,R004,2026-12-20,bs,porez na bogatstvo kolumna OR komentar Sarajevo OR Banja Luka OR Mostar uvesti porez na bogatstvo BiH,web,4,,Dnevnik.ba column is critical; TJN estimate
+Q0008,R004,2026-12-20,bs,Naša stranka izborni program porez na imovinu bogatstvo progresivni porez najbogatiji Nikšić inicijativa,web,5,,"Istinomjer: progressive taxation, property tax only"
