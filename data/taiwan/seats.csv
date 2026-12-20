@@ -1,0 +1,5 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,Democratic Progressive Party,51,1b9431,1
+S0002,B0001,Independent,2,8a8680,2
+S0003,B0001,Taiwan People's Party,8,28c7c7,3
+S0004,B0001,Kuomintang,52,1b4b9b,4

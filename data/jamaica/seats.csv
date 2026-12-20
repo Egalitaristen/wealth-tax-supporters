@@ -1,0 +1,5 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,Jamaica Labour Party,35,009B3A,1
+S0002,B0001,People's National Party,28,F36F21,2
+S0003,B0002,Jamaica Labour Party,13,009B3A,1
+S0004,B0002,People's National Party,8,F36F21,2

@@ -1,0 +1,8 @@
+{
+  "name": "Taiwan",
+  "iso2": "TW",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Seed pass, national level, Traditional Chinese and English. The register is thin: one legislator (Lai Shyh-bao, Kuomintang) has called for a 5% 'rich person's tax', at grade B and C; no party, union, NGO or economist statement for a tax on net wealth was found. Taiwan has no net wealth tax and had none; the 'rich person's tax' of 2015 to 2017 (45% on income over NT$10 million) was an income tax and does not count. Register: the 22 counties and cities (regions) and 368 townships and districts (the local tier), with the Ministry of the Interior's official codes. Map: Ministry of the Interior township boundaries (data.gov.tw dataset 7441, Open Government Data License 1.0), as redistributed in TopoJSON by taiwan-atlas. Seats: the Legislative Yuan's own open data (113 seats)."
+}
