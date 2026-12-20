@@ -1,0 +1,4 @@
+seat_id,body_id,party,seats,colour,order
+S0001,B0001,Strong Armenia,29,e08a1e,1
+S0002,B0001,Armenia Alliance,12,8e2f3a,2
+S0003,B0001,Civil Contract,64,1e6fb8,3

@@ -1,6 +1,7 @@
 // Generated from data/countries.csv by `python skill/scripts/countries.py`; do not edit by hand.
 export default {
   'al': 'albania',
+  'am': 'armenia',
   'ar': 'argentina',
   'at': 'austria',
   'au': 'african-union',
