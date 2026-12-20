@@ -104,4 +104,5 @@ export default {
   'np': 'nepal',
   'tw': 'taiwan',
   'jm': 'jamaica',
+  'et': 'ethiopia',
 };

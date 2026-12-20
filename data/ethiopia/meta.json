@@ -1,0 +1,8 @@
+{
+  "name": "Ethiopia",
+  "iso2": "ET",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Seed pass (national level; English, Amharic and one Afaan Oromo query) and a second pass. No supporter of a net wealth tax found, so the register is empty: Ethiopia has no net wealth tax and its 2025-2026 reforms are a property tax, an inheritance and donation tax and vehicle taxes, all outside the definition (logged in exclusions). One lead is open on the Freedom and Equality Party's 'tax the wealthy more' answer in a 9 May 2026 debate, which is a machine-made summary and names no base. Register: 14 regions plus OCHA's 'Contested' areas, 107 zones and 1,148 woredas from OCHA COD-AB (valid from 2025-01-01). Map: OCHA / HDX COD-AB (CC BY-IGO), woredas with region outlines. House of Peoples' Representatives (547 seats): final results of the 7th general election read from EBC (Prosperity Party 438, EZEMA 13, NaMA 6) and Wikipedia for the 29 other declared seats; 61 seats not declared or filled; no member list read, so no seat is lit. House of Federation (112 members, chosen by the regional councils) not charted: no official party or member list was found. Not read: hopr.gov.et, party manifestos in Amharic, the debate videos, the Oxfam Africa PDF; Addis Standard refused a plain fetch."
+}

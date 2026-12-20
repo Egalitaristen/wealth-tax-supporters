@@ -1,0 +1,23 @@
+query_id,run_id,date,language,query,channel,results_opened,leads_added,note
+Q0001,R001,2026-12-20,en,Ethiopia wealth tax proposal parliament,web,1,,"PwC, IFS, Addis Fortune: no wealth tax; property tax and unexplained wealth bill"
+Q0002,R001,2026-12-20,am,የሀብት ታክስ ኢትዮጵያ,web,1,,English results only
+Q0003,R001,2026-12-20,en,"Ethiopia tax wealthy ""wealth tax"" economist OR party OR opposition calls for",web,1,,"Afrobarometer, PwC"
+Q0004,R001,2026-12-20,en,"Ethiopia ""tax the rich"" OR ""wealth tax"" Oxfam OR Tax Justice Network Africa OR Eurodad Ethiopia inequality",web,1,,Oxfam Africa report (D0002)
+Q0005,R001,2026-12-20,en,Ethiopian opposition party manifesto 2021 OR 2026 election wealth tax progressive tax rich EZEMA OR ESDP OR Enat,web,2,,manifestos not found (D0003)
+Q0006,R001,2026-12-20,en,Ethiopia economist urges tax on wealth rich wealth tax Addis Fortune OR Reporter OR Addis Standard,web,1,,IMF and IFS papers about the tax base
+Q0007,R001,2026-12-20,am,በሀብት ላይ የሚጣል ታክስ ባለጸጎች ታክስ ይጣልባቸው,web,1,,nothing on Ethiopia
+Q0008,R001,2026-12-20,en,Alemayehu Geda OR Eshetu Chole OR Ethiopian Economics Association tax on wealth OR wealth tax OR tax the rich Ethiopia,web,1,,Geda on broadening the base only (D0005)
+Q0009,R001,2026-12-20,en,Ethiopia lawmaker OR MP OR House of Peoples' Representatives wealthy should pay more tax billionaires tax wealth,"web, extended",2,,"Afrobarometer, borkena income tax vote, Capital op-ed"
+Q0010,R001,2026-12-20,am,ሀብት ታክስ ሃብታሞች ላይ ታክስ ኢኮኖሚስት ምክር ቤት የንብረት ታክስ ሃብት,"web, extended",2,,nothing relevant
+Q0011,R001,2026-12-20,en,Ethiopia millionaires OR billionaires wealth tax Africa letter Patriotic Millionaires OR Millionaires for Humanity Ethiopian signatory,web,1,,no Ethiopian signatory found
+Q0012,R001,2026-12-20,am,የሀብት ግብር ኢትዮጵያ ሀብታሞች ግብር ይክፈሉ,web,2,,"ግብር is the usual word for tax; PwC, Reporter, Afrobarometer"
+Q0013,R001,2026-12-20,en,EZEMA manifesto 2026 tax policy progressive taxation rich social democratic Ethiopia,web,2,,debate summaries; no wealth tax (D0003)
+Q0014,R001,2026-12-20,en,Fana Medrek Social Justice & Taxation February 2026 party debate Ethiopia tax,web,1,,Election Watch archive page
+Q0015,R001,2026-12-20,en,Ethiopia trade union CETU OR Confederation of Ethiopian Trade Unions tax the rich OR wealth tax OR tax on wealth,web,2,,income tax relief only (D0006)
+Q0016,R001,2026-12-20,en,Ethiopia G20 billionaire tax OR Zucman OR UN tax convention Ethiopia wealth tax African Group minister Ahmed Shide,web,1,,Reporter commentary on the UN tax convention (X0006)
+Q0017,R001,2026-12-20,en,Ethiopia 7th general election final results House of Peoples' Representatives seats Prosperity Party NEBE,"web, extended",3,,EBC and Wikipedia results
+Q0018,R001,2026-12-20,en,House of Federation Ethiopia number of members seats composition 2026,web,,,112 members per secondary sources; not charted
+Q0019,R002,2026-12-20,en,Freedom and Equality Party Ethiopia manifesto progressive tax wealthy Abulqadir Adem,web,1,,manifesto tax text not found (D0001)
+Q0020,R002,2026-12-20,om,gibira qabeenyaa Itiyoophiyaa qabeenya irratti gibira kaffaltoota qabeenya guddaa,web,,,Afaan Oromo query returned English property tax papers
+Q0021,R002,2026-12-20,en,Ethiopia inheritance donation tax 2026 proclamation parliament opposition lawmakers wealthy OR wealth criticism OR support,web,2,,Reporter editorial (X0002)
+Q0022,R002,2026-12-20,en,Ethiopia Tax Justice Network Africa OR Oxfam Ethiopia OR Christian Aid Ethiopia OR ActionAid Ethiopia tax justice rich should pay more campaign,web,1,,no named civil-society campaign
