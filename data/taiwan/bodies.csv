@@ -1,0 +1,2 @@
+body_id,name,level,kind,seats,as_of,source_url,seat_view,notes
+B0001,Legislative Yuan,national,chamber,113,2026-12-20,https://data.ly.gov.tw/odw/openDatasetJson.action?id=16&selectTerm=11&page=1,y,"113 seats: 73 by constituency, 6 for Indigenous voters and 34 by party list. Who sits and their party are from the Yuan's own open data (data.ly.gov.tw); seats it does not fill show as Vacant. Unlit seats mean nothing found, never opposition."
