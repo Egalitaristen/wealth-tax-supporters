@@ -1,0 +1,8 @@
+{
+  "name": "Côte d'Ivoire",
+  "iso2": "CI",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Depth: seed pass R001 and second pass R002 (2026-12-20). Scope: national, in French and English. Côte d'Ivoire has no tax on net wealth; the only wealth-named levy is the impôt sur le patrimoine foncier, a property tax. No bill, motion, party programme, union or economist position for a wealth tax was found, so the register is empty: the only near-hits are an Africa-wide Oxfam briefing relayed by the Ivorian press agency and a 2025 candidate's complaint about the property tax, both logged in exclusions. This is a finding about how thin the visible record is, not proof of no support: the National Assembly's bill and debate archive, party programmes, and Ivorian economists' work were not read (see leads). Geography: 33 regions (including the autonomous districts of Abidjan and Yamoussoukro) and 108 departments from OCHA COD-AB, CC BY-IGO; the 201 elected communes are not in an open boundary set and are not loaded. Map: OCHA COD-AB (CC BY-IGO). Seats tab: National Assembly 255 seats (CEI proclamation of 29 December 2025: RHDP 197, PDCI-RDA 32, independents 23, FPI, UNPR and Le Buffle 1 each) and Senate 99 seats (Senate site: RHDP group 93); no supporter sits in either chamber, so no seat is lit and no seat adapter was written. No poll on a wealth tax found."
+}

@@ -13,6 +13,7 @@ export default {
   'br': 'brazil',
   'ca': 'canada',
   'ch': 'switzerland',
+  'ci': 'cote-d-ivoire',
   'cl': 'chile',
   'cn': 'china',
   'co': 'colombia',
@@ -105,4 +106,5 @@ export default {
   'tw': 'taiwan',
   'jm': 'jamaica',
   'tt': 'trinidad-and-tobago',
+  'et': 'ethiopia',
 };
