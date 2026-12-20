@@ -46,3 +46,13 @@ Q0044,R005,2026-11-04,es,Juan Jované impuesto ricos grandes fortunas,web,3,0,No
 Q0045,R005,2026-11-04,es,laestrella.com.pa columnistas impuesto a las grandes fortunas riqueza multimillonarios,web,3,1,Only evasion and progressive-tax columns.
 Q0046,R005,2026-11-04,es,Panameño firma carta CLACSO CELAG Oxfam impuesto global multimillonarios,web,0,0,No Panamanian signer.
 Q0047,R005,2026-11-04,es,Oxfam socios organización panameña justicia fiscal Fospa Alianza Ciudadana,web,0,0,No Panamanian partner.
+Q0048,R006,2026-12-20,es,Panamá impuesto a la riqueza OR grandes fortunas propone diputado OR economista OR sindicato 2026,web,1,0,The one hit is an EFE story about Spain's solidarity tax; nothing Panamanian.
+Q0049,R006,2026-12-20,en,Panama wealth tax proposal Panamanian economist union calls tax on the rich,web,0,0,Only Ley 526 (15% on shell entities).
+Q0050,R006,2026-12-20,es,Panamá tasar OR gravar a los ricos OR impuesto a los millonarios OR a los superricos columna opinión,web,4,0,"Jované columns (2020, 2021) and Lamphrey 2023 read: Jované cites Piketty for another author's proposal, not his own call (X0011 note); Lamphrey is already recorded."
+Q0051,R006,2026-12-20,es,Olmedo Beluche OR Guillermo Castro OR Isaac Castillo Panamá impuesto grandes fortunas reforma tributaria,web,0,0,Substance-law coverage only.
+Q0052,R006,2026-12-20,es,"El Socialista Centroamericano: Panamá, lucha de clases fiscal (Beluche, 2019), Wayback copy",web.archive.org,1,0,"Lead D0004 closed: asks for a progressive reform, no wealth tax (excluded X0013)."
+Q0053,R006,2026-12-20,es,"PTLAC 2026 report (taxobservatory.world), text search for Panamá",pdf,1,0,Lead D0006 closed: Panama appears only in a bibliography line.
+Q0054,R006,2026-12-20,es,Panamá Vamos OR Otro Camino OR Frente Amplio diputado impuesto a la riqueza OR grandes fortunas OR patrimonio proyecto de ley Asamblea 2025,web,1,0,Opened Assembly anteproyecto 131 (airport tax): not a wealth tax; illicit-enrichment bill is not a tax.
+Q0055,R006,2026-12-20,es,Suntracs OR Conusi OR Saúl Méndez OR Genaro López Panamá que paguen los ricos OR impuesto a la riqueza OR impuesto a los ricos,web,0,0,Only news on the unions' legal cases.
+Q0056,R006,2026-12-20,en,Panama Oxfam OR Tax Justice Network OR ICRICT Panamanian wealth tax support deputy OR economist 2025,web,0,0,IMF and OECD pieces; no Panamanian supporter.
+Q0057,R006,2026-12-20,es,Panamá economista OR sindicalista OR diputado impuesto a la riqueza OR al patrimonio OR grandes fortunas 2024-2026 (extended search),web,0,0,"Colombian, Argentine and Uruguayan results only."
