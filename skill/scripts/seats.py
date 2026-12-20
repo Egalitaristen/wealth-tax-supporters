@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = am, ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -765,6 +765,31 @@ def israel():
                  colours={"Joint List": "b3261e", "Ra'am": "2f8f5b", "The Democrats": "d93a5c", "Yashar": "2aa7a1",
                           "Together (Bennett)": "e08a1e", "Yisrael Beiteinu": "3b5ba5", "United Torah Judaism": "4a4a4a", "Shas": "6b4f2a",
                           "Likud": "1565c0", "Zehut": "7a5ab3", "Religious Zionism": "8d6e00", "Otzma Yehudit": "c9a227"})]
+
+
+def armenia():
+    """The National Assembly of Armenia (105 seats, 9th convocation, elected 7 June 2026): the members' list at parliament.am
+    (parliament-members) is drawn by script, so this adapter reads a saved copy passed with --local URL=FILE. FILE has one member
+    a line: parliament id, TAB, name as the site prints it (surname first, Armenian script), TAB, faction code CC (Civil Contract),
+    SA (Strong Armenia) or AA (Armenia Alliance); see skill/references/countries/armenia.md for how to save it."""
+    url = "https://www.parliament.am/hy/parliament-members/parliament-members/"
+    if url not in LOCAL:
+        sys.exit(f"Armenia: open {url} in a browser, save the member list as described in skill/references/countries/armenia.md and pass it with --local {url}=FILE")
+    names = {"CC": "Civil Contract", "SA": "Strong Armenia", "AA": "Armenia Alliance"}
+    members = []
+    for line in open(LOCAL[url], encoding="utf-8").read().splitlines():
+        parts = line.split("\t")
+        if len(parts) == 3 and parts[2] in names:
+            members.append(dict(name=parts[1], party=names[parts[2]], ref=parts[0], place="", start="2026"))
+    if len(members) != 105:
+        sys.exit(f"Armenia: {len(members)} members read, not 105: check the saved list")
+    return [dict(name="National Assembly", seats=105, source_url=url,
+                 note="105 seats of the ninth convocation, elected on 7 June 2026; groups as the Assembly lists its factions.",
+                 role="Member of the National Assembly", role_re=r"(?i)member of (the )?(national assembly|parliament)|deputy|\bMP\b",
+                 role_start=r"(?i)(member of (the )?(national assembly|parliament)|deputy|MP)",
+                 members=members, former=[],
+                 party_order=["Strong Armenia", "Armenia Alliance", "Civil Contract"],
+                 colours={"Strong Armenia": "e08a1e", "Armenia Alliance": "8e2f3a", "Civil Contract": "1e6fb8"})]
 
 
 def singapore():
@@ -3228,6 +3253,7 @@ ADAPTERS["ec"] = ecuador
 ADAPTERS["py"] = paraguay
 ADAPTERS["pe"] = peru
 ADAPTERS["il"] = israel
+ADAPTERS["am"] = armenia
 ADAPTERS["bo"] = bolivia
 ADAPTERS["cr"] = costa_rica
 

@@ -1,0 +1,8 @@
+{
+  "name": "Armenia",
+  "iso2": "AM",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Seed pass (national level; Armenian, Russian and English). No supporter of a net wealth tax found, so the register is empty: the only 'wealth tax' wording is a December 2019 Finance Ministry remark about property tax reform and an April 2026 Armenia Alliance pledge of a 'luxury tax', both outside the definition and logged in exclusions. Register: Yerevan, 10 provinces (marzer) and 38 districts from OCHA COD-AB (the district level is not an official administrative level; the 502 communities are not loaded). Map: OCHA / HDX COD-AB (CC BY-IGO). National Assembly: 105 members of the ninth convocation read from parliament.am on 20 December 2026 (Civil Contract 64, Strong Armenia 29, Armenia Alliance 12; the same split as the Central Election Commission's); no seat is lit. National Assembly sittings and bills were not searched (parliament.am is drawn by script). Armenpress, news.am (some pages) and arka.am refuse scripts. No poll on a wealth tax was found."
+}

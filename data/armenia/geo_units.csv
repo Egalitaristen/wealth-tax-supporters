@@ -1,0 +1,51 @@
+geo_unit_id,name,level,unit_type,parent_id,website,sweep_status,swept_run,swept_date,queries_run,hits,notes,code
+G0001,Armenia,national,country,,https://www.gov.am,in_progress,R001,2026-12-20,,,National seed pass only; no provincial or local sweep.,AM
+G0002,Yerevan,region,capital city,G0001,,pending,,,,,OCHA COD-AB admin level 1 (city with provincial status; one unit on the map),ARM.001
+G0003,Aragatsotn,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.002
+G0004,Ararat,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.003
+G0005,Armavir,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.004
+G0006,Gegharkunik,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.005
+G0007,Lori,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.006
+G0008,Kotayk,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.007
+G0009,Shirak,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.008
+G0010,Syunik,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.009
+G0011,Vayots Dzor,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.010
+G0012,Tavush,region,province (marz),G0001,,pending,,,,,OCHA COD-AB admin level 1,ARM.011
+G0013,Ashtarak,council,district,G0003,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.002.001
+G0014,Aparan,council,district,G0003,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.002.002
+G0015,Aragats,council,district,G0003,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.002.003
+G0016,Talin,council,district,G0003,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.002.004
+G0017,Ararat,council,district,G0004,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.003.001
+G0018,Artashat,council,district,G0004,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.003.002
+G0019,Masis,council,district,G0004,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.003.003
+G0020,Armavir,council,district,G0005,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.004.001
+G0021,Baghramyan,council,district,G0005,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.004.002
+G0022,Vagharshapat,council,district,G0005,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.004.003
+G0023,Gavar,council,district,G0006,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.005.001
+G0024,Karmir,council,district,G0006,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.005.002
+G0025,Martuni,council,district,G0006,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.005.003
+G0026,Sevan,council,district,G0006,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.005.004
+G0027,Vardenis,council,district,G0006,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.005.005
+G0028,Gugark,council,district,G0007,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.006.001
+G0029,Tumanian,council,district,G0007,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.006.002
+G0030,Spitak,council,district,G0007,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.006.003
+G0031,Stepanavan,council,district,G0007,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.006.004
+G0032,Tashir,council,district,G0007,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.006.005
+G0033,Kotayk,council,district,G0008,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.007.001
+G0034,Hrazdan,council,district,G0008,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.007.002
+G0035,Nairi,council,district,G0008,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.007.003
+G0036,Akhuryan,council,district,G0009,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.008.001
+G0037,Amasia,council,district,G0009,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.008.002
+G0038,Ani,council,district,G0009,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.008.003
+G0039,Ashotck,council,district,G0009,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.008.004
+G0040,Artik,council,district,G0009,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.008.005
+G0041,Goris,council,district,G0010,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.009.001
+G0042,Kapan,council,district,G0010,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.009.002
+G0043,Meghri,council,district,G0010,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.009.003
+G0044,Sisian,council,district,G0010,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.009.004
+G0045,Yeghegnadzor,council,district,G0011,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.010.001
+G0046,Vayk,council,district,G0011,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.010.002
+G0047,Idjevan,council,district,G0012,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.011.001
+G0048,Noyemberyan,council,district,G0012,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.011.002
+G0049,Tavush,council,district,G0012,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.011.003
+G0050,Dilidjan,council,district,G0012,,pending,,,,,"OCHA COD-AB admin level 2 (not an official administrative level, used by government agencies)",ARM.011.004

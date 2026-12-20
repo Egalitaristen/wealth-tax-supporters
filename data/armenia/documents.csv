@@ -1,0 +1,5 @@
+document_id,kind,title,ref,date,body,url,tax_relevance,read_status,read_run,read_date,read_method,found,gaps
+M0001,other,"Armenia considers wealth tax (Armenpress report, Aravot copy)",,2019-12-08,Aravot / Armenpress,https://en.aravot.am/2019/12/08/246597,related,read,R001,2026-12-20,text,X0001,
+M0002,other,'Armenia' Alliance presents socio-economic platform ahead of elections,,2026-04-08,Armenia Alliance,https://www.arfd.am/eng/news/8440/,related,read,R001,2026-12-20,text,X0003,
+M0003,other,Party positions: domestic issues (EVN Report),,2026-05,EVN Report,https://evnreport.com/elections/party-positions-domestic-issues/,none,partial,R001,2026-12-20,text,,Only the sections on tax read
+M0004,other,Elections to the Parliament of Armenia 2026: what the parties offer on the economy (Sputnik Armenia),,2026-06-05,Sputnik Armenia,https://am.sputniknews.ru/20260605/vybory-v-parlament-armenii--2026-chto-predlagayut-partii-v-ekonomike-102947102.html,none,skimmed,R001,2026-12-20,text,,"Searched for wealth, luxury and progressive tax terms only"
