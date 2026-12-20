@@ -1,0 +1,9 @@
+{
+  "name": "Trinidad and Tobago",
+  "iso2": "TT",
+  "lead": "Egalitaristen",
+  "status": "in progress",
+  "boundaries": "boundaries.json",
+  "notes": "Depth: seed pass R001 (2026-12-20). Scope: national, in English. Trinidad and Tobago has no tax on net wealth. The 0.25% asset levy on commercial banks and insurance companies (2026 budget), the property tax and income surtaxes are not wealth taxes. The register is thin: one person, David Abdulah (Movement for Social Justice), through a Trinidad Guardian column (grade C). Newsday's 3 Aug 2022 report of his call ('MSJ wants a wealth tax') did not resolve from the machine used (DNS), so it is an open lead and the likeliest upgrade; Hansard, MSJ and union papers were not read. Geography: the 14 areas of the geoBoundaries gbOpen TTO ADM1 set (OpenStreetMap, ODbL 1.0, 2017) with ISO 3166-2 codes (13 municipal corporations and Tobago); Arima borough is in the register but has no shape; local bodies not searched. Official OCHA COD-AB boundaries were not used because they come from GADM (non-commercial). Seats tab: House of Representatives (41 elected members and the Speaker) and Senate (31) read from the Parliament's current-members list; no supporter sits in either chamber, so no seat is lit. No poll on a wealth tax found.",
+  "polls": []
+}

@@ -1,0 +1,18 @@
+geo_unit_id,name,level,unit_type,parent_id,website,sweep_status,swept_run,swept_date,queries_run,hits,notes,code
+G0001,Trinidad and Tobago,national,country,,https://www.ttparliament.org/,in_progress,,,,,"Seed pass: Parliament, parties, unions, economists, civil society, press.",TT
+G0002,Parliament of Trinidad and Tobago,national,legislature,G0001,https://www.ttparliament.org/,in_progress,,,,,Bicameral: House of Representatives (41 elected members and the Speaker) and Senate (31 appointed).,
+G0003,Arima,county,borough,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched. No shape in the open boundary set.,TT-ARI
+G0004,Chaguanas,county,borough,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-CHA
+G0005,Couva-Tabaquite-Talparo,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-CTT
+G0006,Diego Martin,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-DMN
+G0007,Penal-Debe,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-PED
+G0008,Point Fortin,county,borough,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-PTF
+G0009,Port of Spain,county,city,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-POS
+G0010,Princes Town,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-PRT
+G0011,Rio Claro-Mayaro,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-MRC
+G0012,San Fernando,county,city,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-SFO
+G0013,San Juan-Laventille,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-SJL
+G0014,Sangre Grande,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-SGE
+G0015,Siparia,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-SIP
+G0016,Tobago,county,island (Tobago House of Assembly),G0001,,skipped,,,,,"ISO 3166-2:TT code. Local government bodies not searched. Governed by the Tobago House of Assembly, not a municipal corporation.",TT-TOB
+G0017,Tunapuna-Piarco,county,regional corporation,G0001,,skipped,,,,,ISO 3166-2:TT code. Local government bodies not searched.,TT-TUP
