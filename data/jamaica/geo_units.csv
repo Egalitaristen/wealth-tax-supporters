@@ -1,0 +1,17 @@
+geo_unit_id,name,level,unit_type,parent_id,website,sweep_status,swept_run,swept_date,queries_run,hits,notes,code
+G0001,Jamaica,national,country,,,in_progress,,,,,"Seed pass: Parliament, parties, unions, economists, civil society, press, UN panel.",JM
+G0002,Parliament of Jamaica,national,legislature,G0001,,in_progress,,,,,Bicameral: House of Representatives (63 elected) and Senate (21 appointed).,
+G0003,Clarendon,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.001
+G0004,Hanover,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.002
+G0005,Kingston,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.003
+G0006,Manchester,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.004
+G0007,Portland,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.005
+G0008,Saint Andrew,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.006
+G0009,Saint Ann,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.007
+G0010,Saint Catherine,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.008
+G0011,Saint Elizabeth,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.009
+G0012,Saint James,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.010
+G0013,Saint Mary,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.011
+G0014,Saint Thomas,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.012
+G0015,Trelawny,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.013
+G0016,Westmoreland,county,parish,G0001,,skipped,,,,,Parish councils and municipal corporations not searched.,JAM.014
