@@ -36,3 +36,6 @@ Worked notes from the Mali research passes (`R001` seed pass, `R002` wider disco
 ## Seats (14 December 2026)
 
 `python skill/scripts/seats.py data/mali` draws the Conseil National de Transition (147 seats) from https://cnt-mali.ml/membres-du-cnt/, the council's own member directory, whose records sit as JSON in the page and answer scripts. The domain is `cnt-mali.ml`; `cnt.ml` does not resolve. On 14 December 2026 it listed 130 entries, 9 of them marked as died in office, so 121 sitting members; the other 26 seats show as "Not named on the council's list". There are no parties or blocs, so the chart is one block. The page says its portraits come from the official December 2025 directory, so check for newer appointment decrees if the count matters. Neither register politician sits in it.
+
+## R004 (2026-12-20)
+No new supporter after seven French queries; four 2018 candidate programmes on wathi.org read, none names a wealth tax. Open: the remaining programmes (`D0001`) and the Oxfam July 2025 report (`D0002`).

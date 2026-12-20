@@ -129,3 +129,6 @@ No published poll on a wealth tax found, so `meta.json` has none.
 - Web searches in French (impôt sur la fortune with sondage and enquête; LASDEL, ROTAB) and one in Hausa (harajin dukiya, shared with Nigeria): no poll.
 - Searched the text of Afrobarometer's own Niger questionnaires for Round 9 and Round 10 for fortune, patrimoine and riche, and looked through the lines mentioning tax. No wealth-tax question.
 - Oxfam, *Africa's Inequality Crisis and the Rise of the Super-Rich* (July 2025): its box on opinion says polling on a net wealth tax is sparse in most African countries and cites Earth4All 2024 figures for Kenya and South Africa only.
+
+## Run R008 (20 December 2026)
+Four French queries (economists and Piketty, party programmes, unions and NGOs, Oxfam reaction to the July 2025 Africa report). No new supporter; all results were French or IMF material. Leads D0001 to D0004 are still unread and need a browser on Nigerien outlets' own archives.

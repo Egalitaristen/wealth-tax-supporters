@@ -63,3 +63,6 @@
 
 ## Poll search (5 December 2026, R005)
 No poll on a wealth tax or on removing the property tax on individuals was found, so none was added. One web search in English found no such poll. The LAPOP AmericasBarometer 2025-26 core questionnaire has no wealth-tax question. No Guyana country questionnaire was found. Guyanese pollsters' archives were not searched one by one.
+
+## Run R006 (20 December 2026)
+Nine English queries (columnists, parties, unions, economists, opposition after the 2026 abolition of the individual property tax). One new supporter: Ralph Ramkarran (A0002), former Speaker and Senior Counsel, whose 2 May 2026 *Conversation Tree* column criticises the abolition and cites the wealth tax as a tried method against inequality. No party, union (GTUC asks to abolish PAYE and share oil money) or opposition statement on the abolition was found. Windfall-tax calls on the oil companies are out of definition. Not read: Stabroek News and Kaieteur News letters and columns on the abolition from their own archives, and the Budget 2026 debate in Hansard.
