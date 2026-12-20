@@ -16,7 +16,7 @@ Seed pass of 2026-12-20 (run R001). Each line has a source; search summaries wer
 - **2023:** Hou Yu-ih's platform: 45% income tax on net income of NT$10 million or more ([Business Today](https://www.businesstoday.com.tw/article/category/183022/post/202309080014/)). Income tax.
 - **15 June 2026:** KMT legislator Lai Shyh-bao asked the Finance Minister to study a 5% "rich person's tax" like the United States'; the minister promised a report within three months ([UDN](https://udn.com/news/story/7243/9568336)).
 - **30 July 2026:** at the Finance Committee's K-shaped economy hearing he proposed a 5% tax on high-asset holders, citing California ([UDN](https://udn.com/news/story/7238/9660597)).
-- **28 September 2026:** the Economic Daily reported the Ministry's review as cool toward the idea, framed as a higher top income-tax rate ([Economic Daily](https://money.udn.com/money/story/7307/9780468)). The review itself was not read.
+- **28 September 2026:** the Economic Daily reported the Ministry's review as cool toward the idea, framed as a higher top income-tax rate ([Economic Daily](https://money.udn.com/money/story/7307/9780468)). Press reports of the review (UDN, Yahoo, 28 Sept 2026) show it defines the "rich person's tax" as raising the top income-tax rate from 40% to 45% and declines it to keep talent; the report itself was not found.
 
 ## 3. Legislature
 - Legislative Yuan: 113 seats, 11th term (from 1 February 2024). Members and parties from the Yuan's [open data](https://data.ly.gov.tw/odw/openDatasetJson.action?id=16&selectTerm=11&page=1): Kuomintang 52, Democratic Progressive Party 51, Taiwan People's Party 8, independents 2.
@@ -52,6 +52,9 @@ Seed pass of 2026-12-20 (run R001). Each line has a source; search summaries wer
 
 ## 12. Searched, nothing found
 - A DPP, TPP, NPP, Green or Social Democratic legislator proposing a wealth tax; a bill; a union, NGO or economist for a tax on net wealth; a poll.
+
+## 13. Second pass (R002, 20 December 2026)
+- Searched again in Chinese and English (Ministry review, party platforms, unions, TAEA, economists, legislators other than Lai, Gou's 2012 and 2019 plans). Green Party Taiwan and New Power Party sites opened: no wealth-tax text. Social Democratic Party site did not answer; TPP site answered 403 (not bypassed). No new supporter. Gou's 2019 plan ranks the top 1,000 income-tax payers and adds fixed sums: income-based, excluded. The Gazette and iVOD were not searched directly.
 
 ## Yield, honestly
 1 actor, 2 evidence rows (one B, one C). No grade A. Both rows come from press reports of two sessions. 5 candidates are in `exclusions.csv`.
