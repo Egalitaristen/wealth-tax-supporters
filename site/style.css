@@ -1099,6 +1099,10 @@ body:not(.ready) .foot { visibility: hidden; }
 .rv-warn { font-size: 13.5px; }
 .rv-pick { display: block; margin-top: 10px; }
 .rv-pick select { margin-top: 4px; max-width: 100%; }
+.rv-list { list-style: none; margin: 0; padding: 0; }
+.rv-list li { padding: 9px 0; border-top: 1px solid var(--line, rgba(128,128,128,.25)); line-height: 1.4; }
+.rv-n { font-weight: 700; font-size: 1.05em; }
+.rv-sub { display: block; margin-top: 2px; }
 .rv-det { margin-top: 10px; font-size: 13.5px; }
 .rv-det summary { cursor: pointer; color: var(--ink-2); }
 .calc-method { max-width: 860px; margin: 0 auto; padding-bottom: 64px; }

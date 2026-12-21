@@ -2162,6 +2162,23 @@ function calcPage(params) {
   const rmoney = (ds, n) => sym(ds) + calcShort(n);
   const about = n => Math.round(+n.toPrecision(2)).toLocaleString('en');
   const share = (r, ds) => { const s = r / ds.gdp * 100; return (s >= 1 ? s.toFixed(1) : s.toFixed(2)) + '%'; };
+  // ----- what the yearly revenue could pay for: units = revenue (brought to the cost's year with the country's price index) / cost -----
+  const unitsText = n => n <= 0 ? '0' : n >= 1e9 ? (+(n / 1e9).toPrecision(2)).toLocaleString('en') + ' billion' : n >= 1e6 ? (+(n / 1e6).toPrecision(2)).toLocaleString('en') + ' million' : Math.round(+n.toPrecision(2)).toLocaleString('en');
+  const costMoney = (c, n) => (CALC_CUR[c.currency] || c.currency + ' ') + (n >= 100 ? Math.round(n).toLocaleString('en') : n.toFixed(2));
+  // The revenue figures are in the wealth year's money; a cost is in its own year's money. Bring the revenue to the cost's year with the GDP deflator.
+  const toCostYear = (c, prices, ds, r) => { const a = prices[c.year], b = prices[ds.year]; return a && b ? r * a.index / b.index : null; };
+  const costBlock = (ds, lo, mid, hi) => {
+    const co = WEALTH[ds.slug]; if (!co || !co.costs || !co.costs.length) return '';
+    const rows = co.costs.map(c => {
+      const f = r => { const v = toCostYear(c, co.prices, ds, r); return v == null ? null : Math.max(0, v) / c.cost; };
+      const m = f(mid), a = f(lo), z = f(hi); if (m == null) return '';
+      return `<li><span class="rv-n">about ${esc(unitsText(m))}</span> ${esc(c.label)}<span class="fine rv-sub">Range ${esc(unitsText(a))} to ${esc(unitsText(z))}. At ${esc(costMoney(c, c.cost))} for ${esc(c.unit)} (${esc(c.period)}${c.derived ? ', worked out from published parts' : ''}; <a href="#cost-${esc(c.id)}">source</a>).</span></li>`;
+    }).join('');
+    return `<div class="rv-pays" id="c-pays"><h3 class="calc-h" style="margin-top:18px">What it could pay for, each year</h3>
+      <p class="fine" style="margin:0 0 6px">The middle case, and the range from high avoidance to no response, divided by what each thing costs, from official national sources (each one is listed with its year in the method note). Pick one row: the same money cannot pay for all of them at once.</p>
+      <ul class="rv-list">${rows}</ul>
+      <p class="rv-est"><b>These are illustrations of scale, not a spending plan or a forecast.</b> A tax that raised this much would raise it again each year, so the nurses and teachers are a yearly bill, not a one-off. Costs are the national averages or published rates listed in <a href="#cost-method">how the comparison is made</a>; the revenue is brought to each cost's year with the official price index.</p></div>`;
+  };
   const revBox = rs => {
     const box = $('#c-rev');
     if (!WEALTH) { box.hidden = true; return; }
@@ -2199,10 +2216,11 @@ function calcPage(params) {
         `<tr${k === 'mid' ? ' class="you"' : ''}><th scope="row">${l}<span class="fine"> · ${e ? e + '% of wealth per 1% of tax' : 'nothing hidden or moved'}</span></th><td>${esc(rmoney(ds, r.R))}</td><td>${share(r.R, ds)}</td></tr>`).join('')}</tbody></table></div>
       <p class="rv-est"><b>This is an estimate, not a forecast.</b> It is arithmetic on a published wealth distribution (${esc(ds.label.split(' (')[0])}): wealth as it was in ${ds.year}, in ${ds.year} money, against GDP of ${ds.gdp_year}. Nothing is projected forward and the cost of collecting the tax is not deducted. <a href="#revenue-method">How it is made and how it compares with published estimates</a></p>
       ${warn.map(w => `<p class="calc-err rv-warn" style="margin-top:8px">${esc(w)}</p>`).join('')}${pick}
-      <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>`;
+      <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>${costBlock(ds, lo, mid, hi)}`;
     // One yearly figure per case, in the dataset's currency: what a later comparison with national costs (teachers, nurses, hospital beds) reads.
     window.WTS_REVENUE = {country: ds.slug, dataset: ds.id, currency: ds.currency, wealth_year: ds.year, unit: ds.unit, payers: r0.payers, rows: rs,
-      per_year: {none: hi, mid, high: lo}, share_of_gdp: {none: hi / ds.gdp, mid: mid / ds.gdp, high: lo / ds.gdp}, gdp: ds.gdp, gdp_year: ds.gdp_year, extrapolated_share: r0.extShare};
+      per_year: {none: hi, mid, high: lo}, share_of_gdp: {none: hi / ds.gdp, mid: mid / ds.gdp, high: lo / ds.gdp}, gdp: ds.gdp, gdp_year: ds.gdp_year, extrapolated_share: r0.extShare,
+      pays_for: (WEALTH[ds.slug].costs || []).map(c => { const a = WEALTH[ds.slug].prices[c.year], b = WEALTH[ds.slug].prices[ds.year]; const f = r => a && b ? Math.max(0, r * a.index / b.index) / c.cost : null; return {id: c.id, label: c.label, cost: c.cost, cost_year: c.year, units: {none: f(hi), mid: f(mid), high: f(lo)}}; })};
     box.dataset.revenue = JSON.stringify(window.WTS_REVENUE);
   };
 
@@ -2233,7 +2251,19 @@ function calcPage(params) {
     <p class="fine">Figures are in each study's own currency and year. Where a source quotes a ten-year total we compare a single year, because that is what the model produces.</p>
     <h3>6. What it leaves out</h3>
     <p>Growth in wealth since the data year, so older data understate what the tax would raise today. The cost of collecting the tax. Any effect on investment, growth or other taxes. Valuation disputes beyond what each study allowed for. These are choices of a simple model, with the assumptions on the page, so that anyone can check the arithmetic. If you find a number that is wrong or a better source, <a href="/feedback">tell us</a>.</p>`;
+    const withCosts = Object.entries(WEALTH || {}).filter(([, c]) => c.costs && c.costs.length);
+    if (withCosts.length) sec.insertAdjacentHTML('beforeend', `<div id="cost-method"><h2 style="margin-top:44px">What the money could pay for: how the comparison is made</h2>
+    <p class="lede">The yearly revenue is divided by what one nurse, one school meal or one pupil's schooling costs in the same country, using official figures. It shows the scale of the money. It is not a spending plan, and not a forecast: the tax would have to be passed, collected and spent, and every item below is a bill that comes back each year.</p>
+    <ul><li><b>Costs.</b> Each cost has its year, its currency, what it includes and leaves out, and its source below. Where we worked it out from published parts (for example pay plus the employer's pension and National Insurance), the formula is shown. Where no official source could be read, the item is left out, and a country with no sourced costs gets no comparison.</li>
+    <li><b>Same year's prices.</b> The revenue is in the money of the wealth data's year; each cost is in its own year. We multiply the revenue by the official GDP deflator of the cost's year divided by that of the wealth year, so both are in the same prices.</li>
+    <li><b>The sum.</b> Number of units = revenue (middle case, and the two ends of the range) brought to the cost's year ÷ the cost of one unit. The arithmetic runs in your browser on the numbers in the tables below.</li>
+    <li><b>What it leaves out.</b> Costs vary across the country and with the size of a programme, and a very large programme would not cost the average. The numbers are rounded to two figures.</li></ul>
+    ${withCosts.map(([slug, c]) => `<h3>${esc(c.name)}</h3>
+    <div class="calc-tw"><table class="calc-t rv-check"><thead><tr><th scope="col">Item</th><th scope="col">Cost of one</th><th scope="col">What it includes and leaves out</th><th scope="col">Source</th></tr></thead><tbody>${c.costs.map(k => `<tr id="cost-${esc(k.id)}"><th scope="row">${esc(k.label[0].toUpperCase() + k.label.slice(1))}<span class="fine"> · ${esc(k.unit)}</span></th><td>${esc(costMoney(k, k.cost))}<span class="fine"> · ${esc(k.period)}</span></td><td class="rv-why"><b>Includes:</b> ${esc(k.includes)} <b>Leaves out:</b> ${esc(k.excludes)}${k.derived ? ` <b>Worked out:</b> ${esc(k.formula)}.` : ''} ${esc(k.note)}</td><td class="rv-why"><a href="${esc(k.url)}" rel="noopener">${esc(k.ref)}</a>${k.others.map(o => `<br><a href="${esc(o[1])}" rel="noopener">${esc(o[0])}</a>`).join('')}</td></tr>`).join('')}</tbody></table></div>
+    <p class="fine">Price index (${esc(Object.values(c.prices)[0].base)}): ${Object.entries(c.prices).map(([y, p]) => `${y}: ${p.index}${p.derived ? ' (derived)' : ''}`).join(', ')}. <a href="${esc(Object.values(c.prices)[0].url)}" rel="noopener">${esc(Object.values(c.prices)[0].measure.split(',')[0])}</a>.</p>`).join('')}
+    </div>`);
     if (location.hash === '#revenue-method') sec.scrollIntoView();
+    if (/^#cost-/.test(location.hash)) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
   };
 
   // Bracket rows: built once per change in the number of rows; typing only recalculates.

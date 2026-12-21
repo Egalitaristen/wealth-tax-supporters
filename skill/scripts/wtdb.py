@@ -663,6 +663,79 @@ def _num(x):
         return None
 
 
+COST_COLS = ["cost_id", "label", "unit", "cost", "currency", "cost_year", "period", "includes", "excludes", "derived", "formula", "source_url",
+             "other_sources", "source_ref", "note"]
+COST_PRICE_COLS = ["year", "index", "base", "measure", "derived", "source_url", "source_ref", "note"]
+
+
+def check_costs(d, wealth_years, wealth_currencies):
+    """Errors and warnings for costs.csv and cost_prices.csv of one country (what the revenue estimate is compared with).
+    Every cost needs a year, a currency, a source and a note on what it includes; every cost year and every wealth year needs a price index."""
+    errs, warns = [], []
+    costs, e1 = _read_plain(d, "costs.csv", COST_COLS)
+    prices, e2 = _read_plain(d, "cost_prices.csv", COST_PRICE_COLS)
+    errs += e1 + e2
+    if errs or not (costs or prices):
+        return errs, warns
+    https = lambda u: u.startswith("https://")
+    if costs and not wealth_years:
+        errs.append("costs.csv: a country with costs needs wealth_datasets.csv (the comparison is made with the revenue estimate)")
+    if costs and not prices:
+        errs.append("costs.csv: cost_prices.csv is missing (needed to bring revenue and costs to the same year's prices)")
+    pyears = {}
+    for i, p in enumerate(prices, start=2):
+        w = f"cost_prices.csv line {i} ({p['year'] or 'no year'})"
+        if not re.fullmatch(r"(19|20)\d\d", p["year"]):
+            errs.append(f"{w}: year must be a year")
+        if p["year"] in pyears:
+            errs.append(f"{w}: duplicate year")
+        pyears[p["year"]] = p
+        if not ((_num(p["index"]) or 0) > 0):
+            errs.append(f"{w}: index must be a positive number")
+        errs += [f"{w}: missing {c}" for c in ("base", "measure", "source_url", "source_ref") if not p[c]]
+        if p["source_url"] and not https(p["source_url"]):
+            errs.append(f"{w}: source_url must be an https link")
+        if p["derived"] not in ("y", "n"):
+            errs.append(f"{w}: derived must be y or n")
+        elif p["derived"] == "y" and not p["note"]:
+            errs.append(f"{w}: a derived index needs the formula in note")
+    if len({p["base"] for p in prices}) > 1:
+        errs.append("cost_prices.csv: every row must use the same base")
+    seen = set()
+    for i, c in enumerate(costs, start=2):
+        w = f"costs.csv line {i} ({c['cost_id'] or 'no id'})"
+        if not c["cost_id"] or c["cost_id"] in seen:
+            errs.append(f"{w}: missing or duplicate cost_id")
+        seen.add(c["cost_id"])
+        errs += [f"{w}: missing {k}" for k in ("label", "unit", "cost", "currency", "cost_year", "period", "includes", "excludes", "source_url", "source_ref") if not c[k]]
+        if c["cost"] and not ((_num(c["cost"]) or 0) > 0):
+            errs.append(f"{w}: cost must be a positive number in whole currency units")
+        if c["currency"] and not re.fullmatch(r"[A-Z]{3}", c["currency"]):
+            errs.append(f"{w}: currency must be a three-letter code")
+        elif c["currency"] and wealth_currencies and c["currency"] not in wealth_currencies:
+            errs.append(f"{w}: currency {c['currency']} is not the currency of this country's wealth datasets")
+        if c["cost_year"] and not re.fullmatch(r"(19|20)\d\d", c["cost_year"]):
+            errs.append(f"{w}: cost_year must be a year")
+        elif c["cost_year"] and c["cost_year"] not in pyears:
+            errs.append(f"{w}: cost_year {c['cost_year']} has no row in cost_prices.csv")
+        for u in [c["source_url"]] + [x.split("|")[-1] for x in c["other_sources"].split(";") if x.strip()]:
+            if u and not https(u):
+                errs.append(f"{w}: every source must be an https link ({u})")
+        if c["other_sources"] and any("|" not in x for x in c["other_sources"].split(";") if x.strip()):
+            errs.append(f"{w}: other_sources must be label|https://url pairs separated by ;")
+        if c["derived"] not in ("y", "n"):
+            errs.append(f"{w}: derived must be y or n")
+        elif c["derived"] == "y" and not c["formula"]:
+            errs.append(f"{w}: a derived cost needs its formula")
+    if costs:
+        for y in sorted(wealth_years):
+            if y not in pyears:
+                errs.append(f"cost_prices.csv: no price index for wealth year {y}, so revenue cannot be brought to the cost year")
+        if len(costs) < 4:
+            warns.append("costs.csv: fewer than 4 costs; a comparison of this size says little")
+    return errs, warns
+
+
 def check_wealth(d):
     """Errors and warnings for the wealth distribution files of one country.
 
@@ -675,6 +748,9 @@ def check_wealth(d):
     anchors, e2 = _read_plain(d, "wealth.csv", WEALTH_ANCHOR_COLS)
     checks, e3 = _read_plain(d, "wealth_checks.csv", WEALTH_CHECK_COLS)
     errs += e1 + e2 + e3
+    ce, cw = check_costs(d, {r["wealth_year"] for r in datasets}, {r["currency"] for r in datasets})
+    errs += ce
+    warns += cw
     if errs or not (datasets or anchors or checks):
         return errs, warns
     https = lambda u: u.startswith("https://")
