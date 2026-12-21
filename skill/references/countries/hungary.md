@@ -27,7 +27,7 @@ The Országgyűlés (199 seats) is charted by `seats.py` (`hu`) from the Assembl
 
 1. Solve the CAPTCHA on parlament.hu in Chrome, open the list address above (the page is built by script; wait a few seconds).
 2. From `document.body.innerText` take the lines after the alphabet letters in pairs (party, name) for Fidesz, KDNP, Mi Hazánk and TISZA; there is no member id on the page, so the name is the reference.
-3. Save the rows `[party, name]` as JSON and run: `python skill/scripts/seats.py data/hungary --fix-status --local "https://www.parlament.hu/aktiv-kepviselok-listaja=<saved file>"`.
+3. Save the rows `[party, name]` as JSON and run: `python skill/scripts/seats.py data/hungary --fix-status --local "https://www.parlament.hu/aktiv-kepviselok-listaja=<saved file>"`. Not refreshed on 21 December 2026: the page still shows the image CAPTCHA, which is not attempted or bypassed; a person has to solve it in a normal browser.
 
 Names are surname first and may carry "Dr."; the matcher ignores the order. A namesake guard (`fuzzy_deny`) keeps the former Párbeszéd MP Tímea Szabó apart from Tisza's Tímea Barna-Szabó. EP: all four Hungarian members who voted FOR in 2023 have left the Parliament (checked against the open data portal's current list).
 

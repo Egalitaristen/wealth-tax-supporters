@@ -1196,7 +1196,13 @@ def argentina():
         return f"{b.strip()} {a.strip()}".strip()
     dip_url, sen_url = "https://www.diputados.gob.ar/diputados/", "https://www.senado.gob.ar/senadores/listados/listaSenadoRes"
     deputies, senators = [], []
-    for row in re.findall(r"<tr>(.*?)</tr>", get(dip_url, as_json=False).decode("utf-8"), flags=re.S):
+    dip_page = get(dip_url, as_json=False).decode("utf-8-sig")
+    if not dip_page.lstrip().startswith("<"):  # the list read once in a browser (the site is behind a Cloudflare check) and passed with --local: lines of name|province|bloc|start dd/mm/yyyy|member key
+        for line in dip_page.splitlines():
+            f = line.split("|")
+            if len(f) == 5:
+                deputies.append(dict(name=flip(f[0]), party=bloc(f[2]), place=f[1].title(), start=date(f[3]), ref=f[4], url=f"https://www.hcdn.gob.ar/diputados/{f[4]}/"))
+    for row in ([] if deputies else re.findall(r"<tr>(.*?)</tr>", dip_page, flags=re.S)):
         c, a = cells(row), re.search(r'href="(/diputados/[^"]+)"', row)
         if a and len(c) >= 7:
             deputies.append(dict(name=flip(c[1]), party=bloc(c[3]), place=c[2].title(), start=date(c[5]), ref=a[1].strip("/").split("/")[-1], url="https://www.diputados.gob.ar" + a[1]))
@@ -1324,7 +1330,7 @@ def chile():
     url = "https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosPeriodoActual"
     root = ET.fromstring(get(url, as_json=False))
     today = dt.date.today().isoformat()
-    deputies = []
+    deputies, left_now = [], {}
     for dp in root.findall("n:DiputadoPeriodo", ns):
         d = dp.find("n:Diputado", ns)
 
@@ -1337,10 +1343,15 @@ def chile():
         party = cur[0][2] if cur else "Independiente"
         party = "Independiente" if party.startswith("Independiente") else _cl_party(party)
         name = " ".join(x for x in (t("Nombre"), t("Nombre2"), t("ApellidoPaterno"), t("ApellidoMaterno")) if x)
-        # the feed's own FechaInicio is the end of the period (2030), so the start is not taken from it: the period began on 11 March 2026
-        deputies.append(dict(name=name, party=party, ref=t("Id"), place="", start="2026-03-11", url=f"https://www.camara.cl/diputados/detalle/biografia.aspx?prmId={t('Id')}"))
+        url_d = f"https://www.camara.cl/diputados/detalle/biografia.aspx?prmId={t('Id')}"
+        if militancias and max(m[1] for m in militancias) < today:  # the feed keeps a deputy who has left (17 Dec 2026: Ramírez, Schalper) with every membership ended: a former member, not a sitting one
+            left_now[t("Id")] = dict(name=name, party=party, ref=t("Id"), start="2026-03-11", end=max(m[1] for m in militancias), url=url_d)
+            continue
+        # the feed's own FechaInicio is the end of the period (2030), so the start is not taken from it: the period began on 11 March 2026 (a replacement sworn in later starts with their first membership of the term)
+        first = min((m[0] for m in militancias if m[1] >= "2026-03-11"), default="2026-03-11")
+        deputies.append(dict(name=name, party=party, ref=t("Id"), place="", start=max("2026-03-11", first), url=url_d))
     # deputies of the three previous periods who do not sit now (the feed gives no end date for a person, so the period's end is used)
-    sitting, former = {d["ref"] for d in deputies}, {}
+    sitting, former = {d["ref"] for d in deputies}, dict(left_now)
     for pid, (pstart, pend) in ((10, ("2022-03-11", "2026-03-10")), (9, ("2018-03-11", "2022-03-10")), (8, ("2014-03-11", "2018-03-10"))):
         try:
             prev = ET.fromstring(get(f"https://opendata.camara.cl/camaradiputados/WServices/WSDiputado.asmx/retornarDiputadosXPeriodo?prmPeriodoId={pid}", as_json=False))
@@ -1370,6 +1381,7 @@ def chile():
         if i >= 2 and r[0]:
             region = r[0]
         nm = re.sub(r"\(n\.? ?\d{4}\)", "", r[i]).strip()
+        nm = {"Gastón Saavedra": "Gastón Saavedra Chandía", "Paulina Vodanovic": "Paulina Vodanovic Rojas"}.get(nm, nm)  # the Wikipedia list gives one surname where the register (and the Senate) give two: the matcher would not find them
         party = r[i + 1].split(",")[0].strip()
         party = "Independiente" if party.startswith("Independiente") else _cl_party(party)
         dates = [c for c in r[i + 2:] if re.search(r"\d{4}", c)]
