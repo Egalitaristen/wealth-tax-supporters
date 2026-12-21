@@ -5,3 +5,5 @@
 - **The law:** the Impuesto a los Grandes Patrimonios is a "Ley Constitucional" of the ANC (Gaceta 41.667, 3 July 2019; reprint 41.696). The Travieso Evans copy of 41.667 and the Venamcham copy of the reprint are readable with `pypdf` (the signature images of the law are not text); `pdftotext` mangles the accents there.
 - **Sources that work:** El Español (EFE), Diario Las Américas, NTN24, law-firm bulletins. La Patilla and Aporrea answer a bot check and were not read around; the TSJ historic Gaceta server did not answer and the ANC site was not tried; mppef.gob.ve (Seniat press) works.
 - **Wikidata:** `match_wikidata.py` has no entry for `VE` (not added, to leave that shared file unchanged); fill QIDs by hand.
+
+Retried 21 December 2026: `asambleanacional.gob.ve` still does not load by script (connection timeout) and Chrome shows a certificate error page; the warning was not bypassed. No adapter.

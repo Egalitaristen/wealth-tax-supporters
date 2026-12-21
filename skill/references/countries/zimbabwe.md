@@ -12,3 +12,5 @@ Seed pass R001 (2026-11-13). Check that URLs still resolve before relying on the
 ## Seats (15 November 2026)
 
 No adapter yet. `parlzim.gov.zw` (the `parliament.go.zw` name does not resolve) failed TLS from curl and showed a certificate error page in Chrome; the certificate warning was not bypassed. Mathew Nyashanu (National Assembly, Buhera Central) is the only politician; the chamber stays as hand-entered in bodies.csv.
+
+Retried 21 December 2026: `parlzim.gov.zw` now opens in Chrome, but its e-portal answers scripts with a Cloudflare challenge (not bypassed) and in the browser `e-portal.parlzim.gov.zw/parliamentarians` shows no list; `/constituencies_profiles` lists the constituencies (19 pages) and each opens a PDF profile, with no member table. No adapter.
