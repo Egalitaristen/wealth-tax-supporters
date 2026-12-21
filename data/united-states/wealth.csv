@@ -1,0 +1,9 @@
+dataset_id,threshold,payers,base_above,response_pct,derived,source_url,source_ref,note
+us-2019,9000000,1730000,27500000000000,0,,https://www.brookings.edu/wp-content/uploads/2020/10/Saez-Zuchman-final-draft.pdf,"Table 2, SCF plus Forbes 400, top 1% cutoff",1% of 173 million tax units (table note)
+us-2019,10000000,,24800000000000,0,,https://www.brookings.edu/wp-content/uploads/2020/10/Saez-Zuchman-final-draft.pdf,"Table 2, SCF plus Forbes 400, $10 million cutoff",no count published
+us-2019,40600000,173000,11500000000000,0,,https://www.brookings.edu/wp-content/uploads/2020/10/Saez-Zuchman-final-draft.pdf,"Table 2, SCF plus Forbes 400, top 0.1% cutoff",0.1% of 173 million tax units
+us-2019,50000000,,9700000000000,0,,https://www.brookings.edu/wp-content/uploads/2020/10/Saez-Zuchman-final-draft.pdf,"Table 2, SCF plus Forbes 400, $50 million cutoff",no count published
+us-2019,172300000,17300,5500000000000,0,,https://www.brookings.edu/wp-content/uploads/2020/10/Saez-Zuchman-final-draft.pdf,"Table 2, SCF plus Forbes 400, top 0.01% cutoff",0.01% of 173 million tax units
+us-2019,1000000000,982,2165000000000,16,y,https://eml.berkeley.edu/~saez/saez-zucman-wealthtax-sanders-online.pdf,"Addendum table, panel B (Warren plan), $1 billion and over","Reported wealth $3,147bn less 982 x $1bn = $2,165bn, after their assumed 16% evasion (added back by the 16% in response_pct). Their count is of reported wealth."
+us-2022,50000000,100449,10971000000000,15,,https://eml.berkeley.edu/%7Esaez/saez-zucman-wealthtax-warren-feb21.pdf,"Revenue table, panel A, base rate row","Base above exemption, after their assumed 15% avoidance"
+us-2022,1000000000,1005,3284000000000,15,,https://eml.berkeley.edu/%7Esaez/saez-zucman-wealthtax-warren-feb21.pdf,"Revenue table, panel A, surtax on billionaires row","Base above $1bn, after their assumed 15% avoidance"

@@ -2058,6 +2058,43 @@ const calcMarginal = (rows, w) => rows.reduce((r, [t, p]) => w > t ? p : r, 0);
 const calcShort = n => { const f = (v, u) => +(v).toPrecision(3) + u; return n >= 1e9 ? f(n / 1e9, 'bn') : n >= 1e6 ? f(n / 1e6, 'M') : n >= 1e3 ? f(n / 1e3, 'k') : String(+n.toPrecision(3)); };
 const calcPct = (x, d = 2) => x.toFixed(d);
 
+// ---------- the revenue estimate ----------
+// Arithmetic on a sourced wealth distribution (data/<country>/wealth*.csv, built into /data/wealth.json), not a forecast. See the method
+// section of the calculator page and skill/references/data-format.md. `e` is the response: a payer cuts their taxable wealth by e times
+// their average tax rate (7 means 7% of wealth for each 1% of average rate).
+const REV_CASES = [['none', 'No response', 0], ['mid', 'Middle case', 7], ['high', 'High avoidance', 17]];
+// A power law between sourced points (a Pareto tail): pts are [threshold, value] with rising thresholds and falling values.
+// Below the first point there is no estimate (null); above the last it is extrapolated from the last two, and flagged.
+function revFit(pts, t) {
+  if (pts.length < 2 || !(t >= pts[0][0])) return null;
+  let i = 0; while (i < pts.length - 2 && t > pts[i + 1][0]) i++;
+  const [a, va] = pts[i], [b, vb] = pts[i + 1];
+  return {v: va * Math.pow(t / a, Math.log(vb / va) / Math.log(b / a)), out: t > pts[pts.length - 1][0]};
+}
+// Revenue per year of the brackets `rows` ([threshold, rate in %]) on dataset `ds`, with response `e`.
+// Revenue is the sum, over brackets, of the step in rate times the wealth above the bracket's threshold. The response cuts each payer's
+// tax by (1 - e x marginal rate): wealth falls by e x the average rate, and the tax on it by the marginal rate times that.
+function revenueAt(ds, rows, e) {
+  const rs = rows.filter(r => r[1] >= 0).slice(); while (rs.length && !(rs[0][1] > 0)) rs.shift();
+  if (!rs.length) return {none: true};
+  const B = ds.anchors.map(a => [a[0], a[2] / (1 - a[3])]), N = ds.anchors.filter(a => a[1]).map(a => [a[0], a[1]]);
+  const ts = rs.map(r => r[0]), rt = rs.map(r => r[1] / 100), d = rt.map((r, k) => r - (k ? rt[k - 1] : 0));
+  const fb = ts.map(t => revFit(B, t)), fn = ts.map(t => revFit(N, t));
+  if (fb.some(x => !x) || fn.some(x => !x)) return {below: ds.anchors[0][0]};
+  const b = fb.map(x => x.v), n = fn.map(x => x.v), last = ds.anchors[ds.anchors.length - 1][0];
+  const R0 = d.reduce((s, x, k) => s + x * b[k], 0);
+  // tax paid by those whose top bracket is k: their excess over t_k is ek, and there are nk of them
+  const T = ts.map((_, k) => {
+    const more = k + 1 < ts.length, nk = more ? Math.max(n[k] - n[k + 1], 0) : n[k];
+    const ek = more ? Math.max(b[k] - b[k + 1] - (ts[k + 1] - ts[k]) * n[k + 1], 0) : b[k];
+    let s = 0; for (let j = 0; j <= k; j++) s += d[j] * (ek + (ts[k] - ts[j]) * nk); return s;
+  });
+  const sum = T.reduce((x, y) => x + y, 0), sc = sum > 0 ? R0 / sum : 1;
+  const R = T.reduce((s, x, k) => s + x * sc * Math.max(0, 1 - e * rt[k]), 0);
+  const ext = d.reduce((s, x, k) => s + (ts[k] > last ? x * b[k] : 0), 0);
+  return {R, R0, payers: n[0], payersOut: fn[0].out, extShare: R0 > 0 ? ext / R0 : 0, from: ts[0], maxRate: Math.max(...rt)};
+}
+
 function calcPage(params) {
   setTitle('Wealth tax bracket calculator');
   // State, restored from the query string: w (wealth), b (t:rate,t:rate), c (currency).
@@ -2092,6 +2129,7 @@ function calcPage(params) {
         <p class="fine" id="cp-note" aria-live="polite"></p>
       </div>
       <div class="calc-out">
+        <div class="calc-box" id="c-rev" aria-live="polite" hidden></div>
         <div class="calc-box" id="c-res" aria-live="polite"></div>
         <div class="calc-box"><h2 class="calc-h" style="margin-top:0">Share of total wealth paid, by size of fortune</h2>
           <div id="c-chart"></div></div>
@@ -2099,7 +2137,8 @@ function calcPage(params) {
           <p class="fine" style="margin-top:10px"><a id="c-share" href="/calculator">Link to this result</a> · the link holds your wealth, brackets and currency.</p></div>
       </div>
     </div>
-  </div>`;
+  </div>
+  <section class="wrap calc-method" id="revenue-method" aria-labelledby="rm-h"></section>`;
 
   const cw = $('#cw'), cs = $('#cs'), cc = $('#cc'), co = $('#co'), cb = $('#cb'), err = $('#c-err');
   const money = n => {
@@ -2114,6 +2153,88 @@ function calcPage(params) {
     $('#co-wrap').hidden = cc.value !== 'OTHER';
   };
   const urlCur = () => cc.value === 'OTHER' ? (co.value.trim().replace(/[^\p{L}\p{N}$€£¥]/gu, '').slice(0, 5) || 'OTHER') : cc.value;
+
+  // ----- revenue for the whole country, from the sourced wealth distributions (/data/wealth.json) -----
+  let WEALTH = null, dsSel = '';
+  const UNITS = {adult: 'adults', household: 'households', tax_unit: 'families'};
+  const allDatasets = () => Object.entries(WEALTH || {}).flatMap(([slug, c]) => c.datasets.map(d => Object.assign({slug, country: c.name}, d)));
+  const sym = ds => CALC_CUR[ds.currency] || ds.currency + ' ';
+  const rmoney = (ds, n) => sym(ds) + calcShort(n);
+  const about = n => Math.round(+n.toPrecision(2)).toLocaleString('en');
+  const share = (r, ds) => { const s = r / ds.gdp * 100; return (s >= 1 ? s.toFixed(1) : s.toFixed(2)) + '%'; };
+  const revBox = rs => {
+    const box = $('#c-rev');
+    if (!WEALTH) { box.hidden = true; return; }
+    const cands = allDatasets().filter(d => d.currency === cc.value);
+    box.hidden = false;
+    if (!cands.length) {
+      const have = Object.values(WEALTH).map(c => `${esc(c.name)} (${esc(CALC_CUR[c.currency] || c.currency)})`).join(' and ');
+      box.innerHTML = `<h2 class="calc-h" style="margin-top:0">What this could raise for a country</h2><p class="fine" style="margin:0">No estimate for this currency. We give one only where the wealth distribution is documented and sourced, and so far that is ${have}. <a href="#revenue-method">How the estimate is made</a></p>`;
+      window.WTS_REVENUE = null; return;
+    }
+    const first = (rs.find(r => r[1] > 0) || rs[0])[0];
+    const covers = cands.filter(d => d.anchors[0][0] <= first).sort((a, b) => b.year - a.year);
+    let ds = cands.find(d => d.id === dsSel);
+    if (!ds || ds.anchors[0][0] > first && covers.length) ds = covers[0] || cands.slice().sort((a, b) => a.anchors[0][0] - b.anchors[0][0])[0];
+    const pick = cands.length > 1 ? `<label class="fine rv-pick">Wealth data <select class="field" id="rv-ds">${cands.map(d => `<option value="${esc(d.id)}"${d.id === ds.id ? ' selected' : ''}>${esc(d.country)}, ${d.year}: ${esc(d.label.split(' (')[0])}</option>`).join('')}</select></label>` : '';
+    const head = `<h2 class="calc-h" style="margin-top:0">What this could raise for the ${esc(ds.country)}</h2>`;
+    const res = REV_CASES.map(([k, l, e]) => [k, l, e, revenueAt(ds, rs, e)]);
+    const r0 = res[0][3];
+    if (r0.none) { box.innerHTML = head + `<p class="fine" style="margin:0">Set a rate above 0% to see an estimate.</p>`; window.WTS_REVENUE = null; return; }
+    if (r0.below) {
+      box.innerHTML = head + `<p style="margin:0 0 8px">No estimate for a first threshold of ${esc(rmoney(ds, first))}. Our sourced wealth data for ${ds.year} start at ${esc(rmoney(ds, r0.below))}, and we do not guess below the data.</p>${pick}<p class="fine" style="margin:8px 0 0"><a href="#revenue-method">How the estimate is made</a></p>`;
+      window.WTS_REVENUE = null; return;
+    }
+    const lo = res[2][3].R, mid = res[1][3].R, hi = r0.R, u = UNITS[ds.unit];
+    const warn = [];
+    if (r0.extShare > 0.005) warn.push(`${Math.round(r0.extShare * 100)}% of the no-response figure comes from brackets above ${rmoney(ds, ds.anchors[ds.anchors.length - 1][0])}, beyond our last sourced figure. That part is extended from the trend and is the least certain.`);
+    else if (r0.payersOut) warn.push(`The count of payers is extended beyond our last sourced figure.`);
+    if (lo <= 0) warn.push(`In the high-avoidance case the response is larger than the whole tax base, so the model gives zero. That is a limit of the model at this rate, not a finding that the tax would raise nothing.`);
+    if (r0.maxRate > 0.03) warn.push(`Rates above 3% are beyond what studies of real wealth taxes have measured (they cover about 1% to 2%), so treat the range as a rough guide.`);
+    box.innerHTML = `${head}
+      <div class="calc-stats rv-stats"><div><span class="kicker">Per year, full range</span><b>${esc(rmoney(ds, lo))} to ${esc(rmoney(ds, hi))}</b></div>
+        <div><span class="kicker">Middle case</span><b>${esc(rmoney(ds, mid))}</b></div>
+        <div><span class="kicker">Pay the tax</span><b>about ${esc(about(r0.payers))}</b>${u} above ${esc(rmoney(ds, r0.from))}</div></div>
+      <div class="calc-tw"><table class="calc-t rv-t"><thead><tr><th scope="col">Case</th><th scope="col">Per year</th><th scope="col">Share of GDP</th></tr></thead><tbody>${res.map(([k, l, e, r]) =>
+        `<tr${k === 'mid' ? ' class="you"' : ''}><th scope="row">${l}<span class="fine"> · ${e ? e + '% of wealth per 1% of tax' : 'nothing hidden or moved'}</span></th><td>${esc(rmoney(ds, r.R))}</td><td>${share(r.R, ds)}</td></tr>`).join('')}</tbody></table></div>
+      <p class="rv-est"><b>This is an estimate, not a forecast.</b> It is arithmetic on a published wealth distribution (${esc(ds.label.split(' (')[0])}): wealth as it was in ${ds.year}, in ${ds.year} money, against GDP of ${ds.gdp_year}. Nothing is projected forward and the cost of collecting the tax is not deducted. <a href="#revenue-method">How it is made and how it compares with published estimates</a></p>
+      ${warn.map(w => `<p class="calc-err rv-warn" style="margin-top:8px">${esc(w)}</p>`).join('')}${pick}
+      <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>`;
+    // One yearly figure per case, in the dataset's currency: what a later comparison with national costs (teachers, nurses, hospital beds) reads.
+    window.WTS_REVENUE = {country: ds.slug, dataset: ds.id, currency: ds.currency, wealth_year: ds.year, unit: ds.unit, payers: r0.payers, rows: rs,
+      per_year: {none: hi, mid, high: lo}, share_of_gdp: {none: hi / ds.gdp, mid: mid / ds.gdp, high: lo / ds.gdp}, gdp: ds.gdp, gdp_year: ds.gdp_year, extrapolated_share: r0.extShare};
+    box.dataset.revenue = JSON.stringify(window.WTS_REVENUE);
+  };
+
+  // The method, in plain words, with each published estimate next to ours (computed here, from the same model and data).
+  const renderMethod = () => {
+    const sec = $('#revenue-method'), all = allDatasets();
+    const dsl = all.map(d => `<li><b>${esc(d.country)}, ${d.year}.</b> <a href="${esc(d.url)}" rel="noopener">${esc(d.label)}</a>. Unit: ${UNITS[d.unit]}. ${d.anchors.length} sourced points, from ${esc(rmoney(d, d.anchors[0][0]))} up. <i>Method:</i> ${esc(d.method)}</li>`).join('');
+    const inc = all.map(d => `<li><b>${esc(d.country)}, ${d.year}.</b> Counted: ${esc(d.includes)} Left out: ${esc(d.excludes)}</li>`).join('');
+    const rowsHtml = all.flatMap(d => d.checks.map(c => {
+      const o = revenueAt(d, c.rows, c.e);
+      const ours = o.R, diff = ours / c.revenue - 1;
+      return `<tr><th scope="row"><a href="${esc(c.url)}" rel="noopener">${esc(c.label)}</a><span class="fine"> · ${esc(c.ref)} · ${esc(d.country)} data of ${d.year}</span></th><td>${esc(rmoney(d, c.revenue))}</td><td>${o.R == null ? 'n/a' : esc(rmoney(d, ours))}</td><td>${o.R == null ? '' : (diff >= 0 ? '+' : '−') + Math.abs(Math.round(diff * 100)) + '%'}</td><td class="rv-why">${esc(c.assumption)} ${esc(c.gap)}</td></tr>`;
+    })).join('');
+    sec.innerHTML = `<h2 id="rm-h">How the revenue estimate is made</h2>
+    <p class="lede">A wealth tax on the very rich raises real money, and this page shows how much by simple sums on published data. It is an estimate of what the tax would collect in a year on wealth as it was when the data were collected. It is not a forecast of the economy.</p>
+    <h3>1. Where the numbers come from</h3>
+    <p>For each country we use a count of how many people hold more than a given amount, and how much wealth they hold above it, from a published study. Every figure has its table or page in the register's data files (<code>data/&lt;country&gt;/wealth.csv</code>), where the exact source and any arithmetic we did is written beside it. A country without such sourced data gets no estimate.</p>
+    <ul>${dsl || '<li>Loading…</li>'}</ul>
+    <h3>2. From a few published points to any threshold</h3>
+    <p>A study gives wealth above a handful of lines, such as £1 million, £2 million and £5 million. Between two published points we join them with a straight line on a log scale, the shape that wealth at the top follows (a Pareto tail). Revenue is then each bracket's rate step times the wealth above its threshold, added up. Below the lowest published point we give no estimate. Above the highest we extend the last stretch and tell you how much of the figure depends on it.</p>
+    <h3>3. What the rich do in response: the range</h3>
+    <p>People can move, hide or give away wealth, or value it low. Studies of real wealth taxes measure how much taxable wealth falls for each percentage point of tax. We show three cases. <b>No response</b>: nothing changes, the ceiling. <b>Middle case</b>: wealth falls by 7% for each 1% of average tax rate, the low end of the UK Wealth Tax Commission's range and close to the 7.5% Saez and Zucman take from four studies. <b>High avoidance</b>: 17%, the commission's high end. Penn Wharton's model for the US uses 13%, between the two. A payer's tax then falls by that response times their top rate, so the response grows with the rate. At very high rates the estimate can fall as the rate rises, which is the point of showing a range. The Swiss evidence is larger than any of these, so the high case is not a floor under the worst outcome. Strong enforcement, no exemptions and reporting by banks and registries keep the response near the low end.</p>
+    <h3>4. What counts as wealth</h3>
+    <ul>${inc}</ul>
+    <h3>5. How it compares with published estimates</h3>
+    <p>We run each published scheme through the model with the response that study assumed, and show both numbers. Where ours differs, the last column says why. Differences come from the data (an older year, a different survey), from how the study treated avoidance, and from reading a scheme's rates; they are not hidden.</p>
+    <div class="calc-tw"><table class="calc-t rv-check"><thead><tr><th scope="col">Published estimate</th><th scope="col">Published, per year</th><th scope="col">Ours, same assumption</th><th scope="col">Difference</th><th scope="col">Assumption and gap</th></tr></thead><tbody>${rowsHtml || '<tr><td colspan="5">Loading…</td></tr>'}</tbody></table></div>
+    <p class="fine">Figures are in each study's own currency and year. Where a source quotes a ten-year total we compare a single year, because that is what the model produces.</p>
+    <h3>6. What it leaves out</h3>
+    <p>Growth in wealth since the data year, so older data understate what the tax would raise today. The cost of collecting the tax. Any effect on investment, growth or other taxes. Valuation disputes beyond what each study allowed for. These are choices of a simple model, with the assumptions on the page, so that anyone can check the arithmetic. If you find a number that is wrong or a better source, <a href="/feedback">tell us</a>.</p>`;
+    if (location.hash === '#revenue-method') sec.scrollIntoView();
+  };
 
   // Bracket rows: built once per change in the number of rows; typing only recalculates.
   const drawRows = () => {
@@ -2171,8 +2292,9 @@ function calcPage(params) {
     err.textContent = wBad || error;
     cw.setAttribute('aria-invalid', wBad ? 'true' : 'false');
     const res = $('#c-res'), ex = $('#c-ex'), ch = $('#c-chart');
-    if (wBad || error) { res.innerHTML = `<p class="fine">Fix the highlighted field to see the result.</p>`; ex.innerHTML = ch.innerHTML = ''; return; }
+    if (wBad || error) { res.innerHTML = `<p class="fine">Fix the highlighted field to see the result.</p>`; ex.innerHTML = ch.innerHTML = ''; $('#c-rev').hidden = true; return; }
     okRows = rs; wealth = wv;
+    revBox(rs);
     if (src !== 'slider') cs.value = toSlider(wealth);
     cs.setAttribute('aria-valuetext', money(wealth));
     const tax = calcTax(rs, mode, wealth), eff = wealth ? tax / wealth * 100 : 0, marg = calcMarginal(rs, wealth);
@@ -2189,7 +2311,7 @@ function calcPage(params) {
     ch.innerHTML = chart(rs, mode, wealth, eff);
     // The address holds the state, so the result can be shared.
     const q = new URLSearchParams({w: String(Math.round(wealth * 100) / 100), b: rs.map(r => r[0] + ':' + r[1]).join(','), c: urlCur()});
-    history.replaceState(null, '', '/calculator?' + q.toString().replace(/%3A/g, ':').replace(/%2C/g, ','));
+    history.replaceState(null, '', '/calculator?' + q.toString().replace(/%3A/g, ':').replace(/%2C/g, ',') + location.hash);
     $('#c-share').href = location.pathname + location.search;
     const hit = CALC_PRESETS.find(x => JSON.stringify(x.rows) === JSON.stringify(rs)); $('#cp').value = hit ? hit.id : '';
     if (!hit) $('#cp-note').textContent = '';
@@ -2201,6 +2323,9 @@ function calcPage(params) {
   setCur(cur);
   drawRows(); update();
 
+  renderMethod();
+  getJSON('/data/wealth.json').then(w => { WEALTH = w; renderMethod(); update(); }).catch(() => { $('#revenue-method').innerHTML = ''; });
+  $('#c-rev').addEventListener('change', e => { if (e.target.id === 'rv-ds') { dsSel = e.target.value; update(); } });
   cw.addEventListener('input', () => update());
   cw.addEventListener('change', () => { const v = parseAmount(cw.value); if (v >= 0) cw.value = v.toLocaleString('en', {maximumFractionDigits: 2}); });
   cs.addEventListener('input', () => { cw.value = fromSlider(+cs.value).toLocaleString('en'); update('slider'); });

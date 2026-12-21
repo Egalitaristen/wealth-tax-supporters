@@ -423,6 +423,39 @@ def check_petition(r, seen_urls):
             print(f"  warning: open {host} petition has neither signal nor signatures_as_of: {t!r}")
 
 
+def load_wealth():
+    """The wealth distributions behind the calculator's revenue estimate, from each country's wealth_datasets.csv, wealth.csv and wealth_checks.csv
+    (validated by wtdb.py check_wealth). The model itself runs in the browser (site/app.js, revenueEstimate), so a changed threshold or rate
+    updates at once; this only hands it the sourced numbers. A country with no files has no entry, and so no estimate."""
+    def read(folder, name):
+        p = folder / name
+        return list(csv.DictReader(open(p, encoding="utf-8", newline=""))) if p.exists() else []
+    out = {}
+    for folder in sorted(DATA.iterdir()):
+        datasets = read(folder, "wealth_datasets.csv") if folder.is_dir() else []
+        if not datasets:
+            continue
+        anchors, checks = read(folder, "wealth.csv"), read(folder, "wealth_checks.csv")
+        meta = json.load(open(folder / "meta.json", encoding="utf-8"))
+        ds_out = []
+        for d in datasets:
+            pts = sorted((a for a in anchors if a["dataset_id"] == d["dataset_id"]), key=lambda a: float(a["threshold"]))
+            ds_out.append(dict(
+                id=d["dataset_id"], label=d["label"], year=int(d["wealth_year"]), currency=d["currency"], unit=d["unit"],
+                gdp=float(d["gdp"]), gdp_year=int(d["gdp_year"]), gdp_url=d["gdp_source_url"], includes=d["taxable_includes"],
+                excludes=d["taxable_excludes"], method=d["method"], url=d["source_url"], note=d["note"],
+                anchors=[[float(a["threshold"]), int(float(a["payers"])) if a["payers"] else None, float(a["base_above"]),
+                          float(a["response_pct"] or 0) / 100, a["source_url"], a["source_ref"], a["derived"] == "y"] for a in pts],
+                checks=[dict(id=c["check_id"], label=c["label"],
+                             rows=[[float(x.split(":")[0]), float(x.split(":")[1])] for x in c["rows"].split(",")],
+                             e=float(c["compare_e"]), revenue=float(c["published_revenue"]) * 1e9,
+                             payers=int(float(c["published_payers"])) if c["published_payers"] else None,
+                             assumption=c["published_assumption"], url=c["source_url"], ref=c["source_ref"], gap=c["gap_note"])
+                        for c in checks if c["dataset_id"] == d["dataset_id"]]))
+        out[folder.name] = dict(name=meta["name"], currency=ds_out[0]["currency"], datasets=ds_out)
+    return out
+
+
 def load_resources(countries, people):
     """Polls (from each country's meta.json) and the papers, reports and bills in data/resources.json, as one list for the Resources page.
     `people` maps (country folder, actor id) to a name, so a resource can link its authors and sponsors to their profiles."""
@@ -2018,6 +2051,7 @@ def main():
     json.dump(arguments_index(arguments), open(out / "data" / "arguments.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     # The outlines are two thirds of the world file; only the map pages need them, so they load separately.
     json.dump(dict(paths=paths), open(out / "data" / "map.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    json.dump(load_wealth(), open(out / "data" / "wealth.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(dict(people=index, places=places), open(out / "data" / "index.json", "w", encoding="utf-8"),
               separators=(",", ":"), ensure_ascii=False)
     # A hash of the data files goes into the page (meta data-version) and onto each data request.
