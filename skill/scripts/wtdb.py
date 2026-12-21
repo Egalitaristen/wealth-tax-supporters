@@ -635,6 +635,121 @@ def check_boundaries(d, db):
     return errs, warns
 
 
+# ---------- wealth distribution for the revenue estimate (optional: wealth_datasets.csv, wealth.csv, wealth_checks.csv) ----------
+WEALTH_DATASET_COLS = ["dataset_id", "label", "wealth_year", "currency", "unit", "gdp", "gdp_year", "gdp_source_url", "taxable_includes",
+                       "taxable_excludes", "method", "source_url", "note"]
+WEALTH_ANCHOR_COLS = ["dataset_id", "threshold", "payers", "base_above", "response_pct", "derived", "source_url", "source_ref", "note"]
+WEALTH_CHECK_COLS = ["check_id", "dataset_id", "label", "rows", "compare_e", "published_revenue", "published_payers", "published_assumption",
+                     "source_url", "source_ref", "gap_note"]
+WEALTH_UNITS = ("adult", "household", "tax_unit")
+
+
+def _read_plain(d, name, cols):
+    """Rows of an optional CSV outside SCHEMA, with its header checked; (rows, errors)."""
+    p = os.path.join(d, name)
+    if not os.path.exists(p):
+        return [], []
+    with open(p, newline="", encoding="utf-8") as f:
+        rd = csv.DictReader(f)
+        if rd.fieldnames != cols:
+            return [], [f"{name}: header must be exactly {','.join(cols)}"]
+        return [{k: (v or "").strip() for k, v in r.items()} for r in rd], []
+
+
+def _num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def check_wealth(d):
+    """Errors and warnings for the wealth distribution files of one country.
+
+    wealth_datasets.csv: one row per distribution (year, currency, unit, GDP, what the taxable wealth includes and leaves out, the method).
+    wealth.csv: anchor points of a dataset, each sourced: the number of taxpayers above a threshold and the total wealth above it in excess of
+    the threshold (`base_above`). Anchors must be published figures, or derived from published ones with the formula in `note` (derived=y).
+    wealth_checks.csv: published revenue estimates the model is reconciled against (the site shows them next to ours)."""
+    errs, warns = [], []
+    datasets, e1 = _read_plain(d, "wealth_datasets.csv", WEALTH_DATASET_COLS)
+    anchors, e2 = _read_plain(d, "wealth.csv", WEALTH_ANCHOR_COLS)
+    checks, e3 = _read_plain(d, "wealth_checks.csv", WEALTH_CHECK_COLS)
+    errs += e1 + e2 + e3
+    if errs or not (datasets or anchors or checks):
+        return errs, warns
+    https = lambda u: u.startswith("https://")
+    ids = {}
+    for i, r in enumerate(datasets, start=2):
+        w = f"wealth_datasets.csv line {i} ({r['dataset_id'] or 'no id'})"
+        if not r["dataset_id"] or r["dataset_id"] in ids:
+            errs.append(f"{w}: missing or duplicate dataset_id")
+        ids[r["dataset_id"]] = r
+        errs += [f"{w}: missing {c}" for c in ("label", "wealth_year", "currency", "unit", "gdp", "gdp_year", "gdp_source_url",
+                                              "taxable_includes", "taxable_excludes", "method", "source_url") if not r[c]]
+        if r["unit"] and r["unit"] not in WEALTH_UNITS:
+            errs.append(f"{w}: unit='{r['unit']}' is not one of {', '.join(WEALTH_UNITS)}")
+        if r["currency"] and not re.fullmatch(r"[A-Z]{3}", r["currency"]):
+            errs.append(f"{w}: currency must be a three-letter code")
+        for c in ("wealth_year", "gdp_year"):
+            if r[c] and not re.fullmatch(r"(19|20)\d\d", r[c]):
+                errs.append(f"{w}: {c} must be a year")
+        if r["gdp"] and not (_num(r["gdp"]) and _num(r["gdp"]) > 0):
+            errs.append(f"{w}: gdp must be a positive number in whole currency units")
+        for c in ("gdp_source_url", "source_url"):
+            if r[c] and not https(r[c]):
+                errs.append(f"{w}: {c} must be an https link")
+    by = defaultdict(list)
+    for i, a in enumerate(anchors, start=2):
+        w = f"wealth.csv line {i} ({a['dataset_id']}, threshold {a['threshold']})"
+        if a["dataset_id"] not in ids:
+            errs.append(f"{w}: dataset_id is not in wealth_datasets.csv")
+            continue
+        t, b, n, resp = _num(a["threshold"]), _num(a["base_above"]), _num(a["payers"]) if a["payers"] else None, _num(a["response_pct"] or "0")
+        if not (t and t > 0) or not (b and b > 0):
+            errs.append(f"{w}: threshold and base_above must be positive numbers (whole currency units)")
+            continue
+        if a["payers"] and not (n and n > 0 and n == int(n)):
+            errs.append(f"{w}: payers must be a whole number or blank")
+        if resp is None or not 0 <= resp < 60:
+            errs.append(f"{w}: response_pct must be a number from 0 to 59")
+        if not https(a["source_url"]) or not a["source_ref"]:
+            errs.append(f"{w}: every anchor needs an https source_url and a source_ref (table, page or column)")
+        if a["derived"] not in ("", "y") or (a["derived"] == "y" and not a["note"]):
+            errs.append(f"{w}: derived is y or blank, and a derived figure needs the formula in note")
+        by[a["dataset_id"]].append((t, b, n, w))
+    for ds in ids:
+        pts = sorted(by.get(ds, []))
+        if len(pts) < 2:
+            errs.append(f"wealth.csv: dataset {ds} needs at least two anchors")
+        for (t1, b1, n1, w1), (t2, b2, n2, w2) in zip(pts, pts[1:]):
+            if t2 <= t1:
+                errs.append(f"{w2}: thresholds repeat")
+            elif b2 >= b1:
+                errs.append(f"{w2}: the wealth above a threshold must fall as the threshold rises")
+            if n1 and n2 and n2 >= n1:
+                errs.append(f"{w2}: payers must fall as the threshold rises")
+            if n2 and b1 - b2 < (t2 - t1) * n2 * 0.9:
+                warns.append(f"{w2}: wealth between this and the last anchor is less than {n2:,.0f} payers x the gap; check the two rows")
+    for i, c in enumerate(checks, start=2):
+        w = f"wealth_checks.csv line {i} ({c['check_id'] or 'no id'})"
+        if c["dataset_id"] not in ids:
+            errs.append(f"{w}: dataset_id is not in wealth_datasets.csv")
+        errs += [f"{w}: missing {k}" for k in ("check_id", "label", "rows", "compare_e", "published_revenue", "published_assumption", "source_url", "source_ref") if not c[k]]
+        if c["source_url"] and not https(c["source_url"]):
+            errs.append(f"{w}: source_url must be an https link")
+        if c["compare_e"] and _num(c["compare_e"]) is None:
+            errs.append(f"{w}: compare_e must be a number")
+        if c["published_revenue"] and not (_num(c["published_revenue"]) or 0) > 0:
+            errs.append(f"{w}: published_revenue must be a positive number in billions of the dataset's currency")
+        try:
+            rs = [(float(x.split(":")[0]), float(x.split(":")[1])) for x in c["rows"].split(",")]
+            if any(rs[k][0] >= rs[k + 1][0] for k in range(len(rs) - 1)) or any(not 0 <= r <= 100 for _, r in rs):
+                raise ValueError
+        except (ValueError, IndexError):
+            errs.append(f"{w}: rows must be threshold:rate pairs with rising thresholds, e.g. 50000000:2,1000000000:3")
+    return errs, warns
+
+
 def validate_supranational(d):
     """A body above the countries (data/european-union): only bodies, seats and positions. Its supporters are actors in the country registers, referred
     to as <country folder>-<actor id>; check each one exists there, and that a body's seat rows add up to its seats."""
@@ -700,6 +815,9 @@ def cmd_validate(a):
     be, bw = check_boundaries(a.dir, db)
     errs += be
     warns += bw
+    we, ww = check_wealth(a.dir)
+    errs += we
+    warns += ww
     for w in warns:
         print("WARN  " + w)
     for e in errs:
