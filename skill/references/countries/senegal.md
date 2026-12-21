@@ -20,4 +20,10 @@ No wealth tax exists or is proposed. Aminata Touré (Vatican/ICRICT, 13 February
 
 ## Seats (15 November 2026)
 
-No adapter yet. `assemblee-nationale.sn` fails TLS from curl; not retried in Chrome after the certificate errors on sibling sites. The 165-seat 15th legislature list is on the Assemblée's own site. Aminata Touré is not a deputy, so no seat would be lit.
+`python skill/scripts/seats.py data/senegal --local https://www.assemblee.sn/fr/deputes=FILE` draws the Assemblée nationale (165 seats) from the Assembly's own list "Les Députés de la XVe Législature" (`/fr/deputes`, a card per deputy with name, age, profession and party). The site is an Angular app and `curl` gets an empty shell, so the list is read once in a browser (Claude in Chrome, no cookie banner choice beyond "Nécessaires uniquement"):
+
+1. Open `https://www.assemblee.sn/fr/deputes` and let all the cards load.
+2. In the console, build rows of `[name, party]` from the cards: for every link whose text is "Lien fiche", walk up to the card, take the line before "NN ans" as the name and the line "Parti: X" as the party, and save `JSON.stringify(rows)` to a file (a page cannot post to a local receiver in current Chrome, so copy the text out).
+3. Run the command above with `FILE` the saved JSON.
+
+On 21 December 2026 the list named 164 deputies (Pastef 129, Takku Wallu 16, Diam Ak Njarin 7, Samm Sa Kaddu 3, Andu Nawle 2, and seven lists with one each); the 165th seat shows as "not named". The card names are SURNAME GIVEN or GIVEN SURNAME in capitals; "N°1/N°2" tags that tell namesakes apart are dropped. Names are in Latin script, so no `native_tokens` are needed. Pastef is 129 here against 130 on the election-night list used before, because the Assembly's own list is the one that counts. Aminata Touré is not a deputy, so no seat is lit.

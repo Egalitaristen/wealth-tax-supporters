@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh a country's legislature seats from the parliament's own open member list.
 
-Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = am, ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, et, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sr, tn, tr, tt, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
+Usage: python skill/scripts/seats.py data/<iso2> [--adapter NAME] [--dry-run] [--fix-status] [--local URL=FILE]      (iso2 = am, ar, at, au, ba, bd, be, bg, bo, br, ca, ch, cl, cn, co, cr, cz, de, dk, dz, ec, ee, eg, es, et, eu, fi, fr, gr, hr, hu, id, ie, il, in, is, it, jp, ke, kr, lb, lt, lu, ma, mk, ml, mt, mx, my, ng, nl, no, np, nz, pe, ph, pk, pl, pt, py, ro, ru, se, sg, si, sk, sn, sr, tn, tr, tt, tw, un, uy, za; un for the UN General Assembly; au for the Pan-African Parliament)
 
 For the UK and the US use seats_uk.py and seats_us.py (richer sources). This script holds one small adapter per
 country (the ADAPTERS table at the end): each reads the parliament's open data and returns its chambers, the sitting
@@ -3364,6 +3364,32 @@ ADAPTERS["cr"] = costa_rica
 # Group of ten (Greece, Hungary, Romania, Slovakia, Bulgaria, Slovenia, Croatia, Bosnia, North Macedonia, Russia). Greece, Hungary, Slovakia and North Macedonia
 # are read once in a browser and passed with --local (see their guides in skill/references/countries).
 ADAPTERS.update(gr=greece, hu=hungary, ro=romania, sk=slovakia, bg=bulgaria, si=slovenia, hr=croatia, ba=bosnia, mk=north_macedonia, ru=russia)
+
+
+def senegal():
+    """The Assemblée nationale (165 seats): assemblee.sn/fr/deputes, the Assembly's own list "Les Députés de la XVe Législature" (a card per deputy with the
+    party). The site is an Angular app and answers scripts with an empty shell, so the list is read once in a browser and passed with --local
+    (see skill/references/countries/senegal.md): rows of [name as the card shows it (SURNAME GIVEN or GIVEN SURNAME), party]. Seats it does not name show as Vacant."""
+    url = "https://www.assemblee.sn/fr/deputes"
+    members = []
+    for r in _saved(url):
+        name = " ".join(w.capitalize() if w.isupper() else w for w in re.sub(r"\s+N°\d+$", "", r[0]).split())
+        members.append(dict(name=name, party=r[1], ref="", place="", start="", url=url))
+    if not 150 <= len(members) <= 165:
+        sys.exit(f"Assemblée nationale du Sénégal: read {len(members)} deputies, expected about 164; save the list again (see the Senegal guide)")
+    return [dict(name="Assemblée nationale", level="national", seats=165, source_url=url, vacant_label="Not named on the Assembly's list",
+                 note="165 seats, elected on 17 November 2024 from national and departmental lists. Who sits and their party are from the Assembly's own list of deputies of the "
+                      "XVe legislature (assemblee.sn), which named 164 when read; the other seat shows as not named. Unlit seats mean nothing found, never opposition.",
+                 role="Deputy", role_re=r"(?i)national assembly|assembl[ée]e nationale|\bdeputy\b|d[ée]put[ée]", role_start=r"(?i)deputy|d[ée]put[ée]",
+                 members=members, former=[],
+                 party_order=["Pastef", "Takku Wallu", "Diam Ak Njarin", "Samm Sa Kaddu", "Andu Nawle", "Senegal Kese", "Sopi Senegal", "Les Nationalistes",
+                              "And Beesal Senegal", "Kiraay Ak Natangue", "Farlu", "AND-CI-KOOLUTE"],
+                 colours={"Pastef": "D6001F", "Takku Wallu": "1b6ec2", "Diam Ak Njarin": "f58220", "Samm Sa Kaddu": "8e6bbf", "Andu Nawle": "16a085", "Senegal Kese": "c0a030",
+                          "Sopi Senegal": "2e8b57", "Les Nationalistes": "7f8c8d", "And Beesal Senegal": "a0522d", "Kiraay Ak Natangue": "5d6d7e", "Farlu": "d35400",
+                          "AND-CI-KOOLUTE": "48c9b0"})]
+
+
+ADAPTERS.update(sn=senegal)
 
 
 def main():

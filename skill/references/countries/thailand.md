@@ -59,3 +59,5 @@ Thailand has one of the highest levels of wealth concentration in Southeast Asia
 ## Seats
 
 No adapter yet (15 November 2026). The House member list (hris.parliament.go.th/ss_th.php, linked from parliament.go.th/view/1/representatives/TH-TH) did not load from this machine or from Chrome (error page, no certificate-bypass attempted), and the House site house.go.th did not answer. The Senate's page (senate.go.th/view/1/senator_v2/TH-TH) gives only the three presiding officers; the full senator list is on other pages of that site and no register politician sits in the Senate. Retry the House list from another network.
+
+Retried 21 December 2026: `hris.parliament.go.th/ss_th.php` (the House member list) still times out by script and in Chrome; `parliament.go.th` and `senate.go.th` answer but carry no member list (the Senate page has only the presiding officers). No adapter.

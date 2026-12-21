@@ -27,3 +27,5 @@ Seats tab: not built (issue #606). On 2026-12-13 `parliran.ir` did not load, `ma
 1. **Direct Taxes Reform (2012–2013):** The Majlis Economic Commission under Arsalan Fathi-Pour drafted an aggregate net wealth tax on movable and immovable assets exceeding 2 billion tomans at a rate of 0.2%, zero-rated for productive enterprise.
 2. **Exclusion of Single-Asset Luxury Taxes:** Note that Band 'Ayn' Note 6 of recent annual budget laws levies annual property tax on luxury houses and luxury vehicles. Under Section 2 of `SKILL.md`, single-asset excise taxes (real estate alone or vehicles alone) are excluded unless part of a comprehensive net wealth tax.
 3. **Piketty Wealth Tax Framework:** Peer-reviewed academic studies (e.g. Saadatmehr & Bazgir 2023 in *Applied Economics Studies*) have empirically verified that net wealth taxation significantly reduces the Gini coefficient in Iran and advocated broad-based wealth taxation following Thomas Piketty's theory.
+
+Retried 21 December 2026: `majlis.ir` still serves an expired certificate and `en.parliran.ir` does not resolve; neither was bypassed. Seats tab still not built (issue #606).

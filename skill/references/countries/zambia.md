@@ -12,3 +12,5 @@ Seed pass R001 (2026-11-13). Check that URLs still resolve before relying on the
 ## Seats (15 November 2026)
 
 No adapter yet. `www.parliament.gov.zm` fails TLS from curl and showed a certificate error page in Chrome; the warning was not bypassed. Fred M'membe is not a sitting member, so no seat would be lit.
+
+Retried 21 December 2026: `www.parliament.gov.zm` still fails certificate verification from curl (`unable to get local issuer certificate`); not bypassed. No adapter.
