@@ -2909,12 +2909,14 @@ def _parlament_ba(kind):
 
 def bosnia():
     """Bosnia and Herzegovina: the House of Representatives (42) and the House of Peoples (15) of the Parliamentary Assembly (parlament.ba's own lists) and the House
-    of Representatives of the Federation (98; predstavnickidom-pfbih.gov.ba/zastupnici, members grouped by party). The Federation's House of Peoples
-    (80 delegates) publishes no current list (its site shows the 2014-2018 term), so it has no chart."""
+    of Representatives of the Federation (98; predstavnickidom-pfbih.gov.ba/zastupnici, members grouped by party) and the Federation's House of Peoples
+    (80 delegates; parlamentfbih.gov.ba/v2, see _fbih_house_of_peoples)."""
     import html as _html
     hor, hor_former = _parlament_ba("representative")
     hop, hop_former = _parlament_ba("delegate")
-    if len(hor) < 38 or len(hop) < 12:
+    if not hop:  # the Assembly's House of Peoples list is an empty table after the October 2026 elections: keep the chamber as it was and say so
+        print("WARNING: parlament.ba/delegate/List has no rows (empty table); the House of Peoples of the Assembly is left unchanged")
+    if len(hor) < 38 or (hop and len(hop) < 12):
         sys.exit(f"Parlamentarna skupština: read {len(hor)} representatives and {len(hop)} delegates, expected 42 and 15; the site has changed, check the adapter")
     FB = {"SDA - STRANKA DEMOKRATSKE AKCIJE": "SDA", "HDZ BIH,HSSSR,HSS,HSP BIH,HKDU,HSPAS,HDU,HSPHB,HRAST,HNL": "HDZ BiH coalition", "SDP - SOCIJALDEMOKRATSKA PARTIJA BOSNE I HERCEGOVINE": "SDP BiH",
           "ŽELJKO KOMŠIĆ - ZA GRAĐANSKU DRŽAVU - DF/GS": "DF - Komšić", "POVJERENJE! (NAROD I PRAVDA, SPU BIH)": "Povjerenje! (Narod i pravda, SPU BiH)", "NAŠA STRANKA": "Naša stranka",
@@ -2934,7 +2936,8 @@ def bosnia():
     cols = {"SDA": "1f8a4c", "SNSD": "1f4fa3", "SDP BiH": "e4002b", "HDZ BiH coalition": "2b3a8c", "DF - Komšić": "9b59b6", "SDS": "c0392b", "PDP": "6a7fb5", "Naša stranka": "f5a800",
             "NES": "7f8c8d", "Narod i pravda": "e67e22", "BH Initiative - Kasumović": "16a085", "HDZ BiH": "2b3a8c", "Independent": "8a8680", "No party shown": "bdbdbd"}
     tail = "Unlit seats mean nothing found, never opposition."
-    return [dict(name="Predstavnički dom Parlamentarne skupštine BiH (House of Representatives)", level="national", seats=42, source_url="https://www.parlament.ba/representative/list",
+    fbhop = _fbih_house_of_peoples(cols, tail)
+    chambers = [dict(name="Predstavnički dom Parlamentarne skupštine BiH (House of Representatives)", level="national", seats=42, source_url="https://www.parlament.ba/representative/list",
                  note="42 seats (28 from the Federation, 14 from Republika Srpska), the 2022-2026 term. Members and parties from the Parliamentary Assembly's own list of representatives (parlament.ba/representative/list); the party is the badge on the list, and 'No party shown' where it has none. General elections were held in October 2026; this is the outgoing house until the new one is constituted. " + tail,
                  role="Member of the House of Representatives of Bosnia and Herzegovina", role_re=r"(?i)house of representatives of (bosnia|the parliamentary)|predstavni.ki dom (parlamentarne|pskbih)|parliamentary assembly of bosnia",
                  role_start=r"(?i)member of the house of representatives of bosnia", members=hor, former=hor_former, party_order=["Naša stranka", "SDP BiH", "DF - Komšić", "SDA", "SNSD", "HDZ BiH coalition"], colours=cols),
@@ -2945,7 +2948,51 @@ def bosnia():
             dict(name="Predstavnički dom Parlamenta Federacije BiH (FBiH House of Representatives)", level="regional", seats=98, source_url=furl,
                  note="98 seats, the 2022-2026 term. Members and their party are from the House's own list of representatives (predstavnickidom-pfbih.gov.ba/zastupnici), which groups them by party; it gives no constituency or start date. Outgoing house until the result of the October 2026 elections is constituted. " + tail,
                  role="Member of the House of Representatives of the FBiH Parliament", role_re=r"(?i)house of representatives of the (fbih|federation)|fbih house of representatives|predstavni.ki dom (parlamenta|pfbih)",
-                 role_start=r"(?i)member,? (of the )?house of representatives of the fbih", members=fb, former=[], colours=cols)]
+                 role_start=r"(?i)member,? (of the )?house of representatives of the fbih", members=fb, former=[], colours=cols), fbhop]
+    return [c for c in chambers if c["seats"] != 15 or c["members"] or c["former"]]  # an empty Assembly House of Peoples list: leave that chamber as it is
+
+
+_FBIH_HOP_PARTY = {"NIP": "Narod i pravda", "SDBIH": "SDBiH", "NAŠA STRANKA": "Naša stranka", "SDP": "SDP BiH", "STRANKA ZA BIH": "SBiH", "HDZ BIH": "HDZ BiH", "HDZ 1990": "HDZ 1990",
+                   "NOVI POČETAK": "Novi početak", "SRPSKI NACIONALNI POKRET FBIH": "Srpski nacionalni pokret FBiH", "LIBERALNA STRANKA BIH": "Liberalna stranka BiH", "SNS FBIH": "SNS FBiH"}
+
+
+def _fbih_house_of_peoples(cols, tail):
+    """The Dom naroda of the Parliament of the Federation of BiH (80 delegates: 23 Bosniak, 23 Croat, 23 Serb, 11 Others): the delegates page of the House's own
+    site, parlamentfbih.gov.ba/v2/bs/stranica.php?idstranica=6, which lists each delegate of the 2022-2026 term with the party, numbered under the four groups.
+    The chamber's old address (paralamentfbih.gov.ba, linked from the Parliament's front page) does not resolve; the /v2 site answers."""
+    import html as _html
+    url = "https://parlamentfbih.gov.ba/v2/bs/stranica.php?idstranica=6"
+    raw = get(url, as_json=False).decode("utf-8", errors="replace")
+    raw = re.sub(r"<script.*?</script>|<style.*?</style>", " ", raw, flags=re.S)
+    text = " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", raw[raw.find("DELEGATI U DOMU NARODA"):])).split())
+    text = text.split(" Vijesti ")[0]
+    parties = sorted(_FBIH_HOP_PARTY, key=len, reverse=True) + ["PDA", "NES", "DF", "SDA", "SNSD", "BNS", "HNP"]
+    members = []
+    for grp in ("BOŠNJACI", "HRVATI", "SRBI", "OSTALI"):
+        i = text.find(grp + " STRANAČKA PRIPADNOST")
+        if i < 0:
+            sys.exit(f"Dom naroda PFBiH: the heading {grp} is not on the page; the layout has changed, check the adapter")
+        part = text[i + len(grp) + len(" STRANAČKA PRIPADNOST"):]
+        for g in ("BOŠNJACI", "HRVATI", "SRBI", "OSTALI"):
+            if g != grp and (" " + g + " STRANAČKA") in part:
+                part = part.split(" " + g + " STRANAČKA")[0]
+        for num, body in re.findall(r"(?:^|\s)(\d+)\s*\.\s*(.+?)(?=\s\d+\s*\.\s|$)", part):
+            body = " ".join(body.split())
+            p = next((q for q in parties if body.upper().endswith(" " + q.upper())), None)
+            if not p:
+                sys.exit(f"Dom naroda PFBiH: no known party at the end of {body!r}; add it to _FBIH_HOP_PARTY")
+            nm = " ".join(body[:len(body) - len(p)].split()).strip(" -")
+            nm = re.sub(r"^(\S+) (\S+)- ", r"\1-\2 ", nm)  # the page prints one double surname as "GAVRANKAPETANOVIĆ SMAILBEGOVIĆ- FATIMA"
+            nm = re.sub(r"\s*-\s*", "-", nm).title()
+            members.append(dict(name=nm, party=_FBIH_HOP_PARTY.get(p.upper(), p if p in ("PDA", "NES", "DF", "SDA", "SNSD") else p), ref=f"{grp[:2]}{num}", place=grp.title(), start="", url=url))
+    if len(members) != 80:
+        sys.exit(f"Dom naroda PFBiH: read {len(members)} delegates, expected 80; the page has changed, check the adapter")
+    return dict(name="Dom naroda Parlamenta Federacije BiH", level="regional", seats=80, source_url=url,
+                note="80 delegates (23 Bosniak, 23 Croat, 23 Serb, 11 Others), the 2022-2026 term. Delegates and their party are from the House's own page of delegates (parlamentfbih.gov.ba/v2, Delegati), which gives the party of each and the group (constituent people or Others); it gives no start date. Outgoing house until the delegates chosen after the October 2026 elections are constituted. " + tail,
+                role="Delegate to the House of Peoples of the FBiH Parliament", role_re=r"(?i)house of peoples of the (fbih|federation)|fbih house of peoples|dom naroda (parlamenta|pfbih)",
+                role_start=r"(?i)delegate,? (to |of )?(the )?(fbih )?house of peoples", members=members, former=[],
+                colours={**cols, "Narod i pravda": "e67e22", "SBiH": "2e7d32", "SDBiH": "d4a017", "HDZ 1990": "4f5fa8", "Novi početak": "9c6b3c", "Liberalna stranka BiH": "f2c744",
+                         "Srpski nacionalni pokret FBiH": "7a1f1f", "SNS FBiH": "a33b3b", "BNS": "5d8aa8", "HNP": "3f6fb0", "PDA": "2f9e73", "NES": "7f8c8d", "DF": "9b59b6"})
 
 
 def greece():
