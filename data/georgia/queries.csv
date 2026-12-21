@@ -91,3 +91,10 @@ Q0089,R010,2026-12-19,en,Georgia Tbilisi economist OR party wealth tax OR tax on
 Q0090,R010,2026-12-19,en,Georgia progressive wealth tax OR tax on billionaires Papava OR Gelashvili OR Social Justice Center OR Social Democrats,web,2,0,
 Q0091,R010,2026-12-19,ka,ლეიბორისტული პარტია OR სოციალ-დემოკრატები მდიდრებს გადასახადი მილიარდერებს დაბეგვრა,web,0,0,Results all about UK Labour
 Q0092,R010,2026-12-19,ka,"netgazeti.ge and forbes.ge site search: სიმდიდრის გადასახადი, მდიდრების დაბეგვრა, მილიარდერების გადასახადი",site search,0,0,The WordPress search ignores Georgian phrases and returns unrelated posts
+Q0093,R011,2026-12-21,ka,საქართველო სიმდიდრის გადასახადი დაწესება მოითხოვს პარტია ლიდერი,web,9,0,Only party profiles and a Forbes Georgia richest-people piece; no tax proposal
+Q0094,R011,2026-12-21,en,Georgia opposition party proposes wealth tax billionaires Ivanishvili tax on the rich,web,14,0,Offshore-assets exemption and anti-oligarchy law coverage; no wealth tax call (X0006)
+Q0095,R011,2026-12-21,ru,Грузия налог на богатство предлагает партия экономист миллионеры,web,9,0,"2004 'external signs of wealth' tax item, article 94 and offshore law; none qualifies"
+Q0096,R011,2026-12-21,en,Natelashvili Labour Party wealth tax millionaires luxury tax proposal parliament bill Georgia,web,16,0,Natelashvili oligarch-ban statement and property tax threshold bill; no new tax text
+Q0097,R011,2026-12-21,en,Georgia Tbilisi wealth tax Social Democrats OR Young Socialists OR Auditorium 115 OR Solidarity proposal inequality,web,9,0,Mostly US-state results; ISET 2020 paper already handled (X0008)
+Q0098,R011,2026-12-21,ka,საქართველოში უნდა დაწესდეს სიმდიდრის გადასახადი ეკონომისტი მოწოდება მილიარდერებზე,web,9,0,Forbes Georgia billionaire lists only; no economist calling for a tax
+Q0099,R011,2026-12-21,ka,"netgazeti.ge and forbes.ge WordPress search: სიმდიდრის გადასახადი, მილიონერების გადასახადი, ფუფუნების გადასახადი, მდიდრებზე გადასახადი, პროგრესული გადასახადი ქონება",site search,0,0,"Search ignores the phrases: unrelated posts on netgazeti.ge, empty on forbes.ge"
