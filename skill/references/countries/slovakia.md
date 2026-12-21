@@ -28,7 +28,7 @@ The Národná rada (150 seats) is charted by `seats.py` (`sk`) from the National
 
 1. Open the alphabetical list in Chrome: every deputy is a link with `PoslanecID=` ("Surname, Given").
 2. Fetch the seven club pages (`...sid=poslanci/kluby/klub&ID=55` and the others on `...kluby/zoznam`) and `...kluby/nezavisli`, and give each deputy the club whose page links them.
-3. Save rows `[name, id, club label]` as JSON and run: `python skill/scripts/seats.py data/slovakia --fix-status --local "https://www.nrsr.sk/web/Default.aspx?sid=poslanci/zoznam_abc=<saved file>"`.
+3. Save rows `[name, id, club label]` as JSON and run: `python skill/scripts/seats.py data/slovakia --fix-status --local "https://www.nrsr.sk/web/Default.aspx?sid=poslanci/zoznam_abc=<saved file>"`. Read again in Chrome on 21 December 2026: 149 deputies (Smer 41, PS 32, Hlas 24, KDH 12, Slovensko 12, SaS 11, non-attached 9, SNS 8), one seat Vacant. The club pages gave each club label as `Klub …`; the non-attached are `Poslanci, ktorí nie sú členmi poslaneckých klubov` in the saved rows.
 
 No politician in the Slovak register sits in the Council today (they are MEPs).
 

@@ -1,9 +1,9 @@
 seat_id,body_id,party,seats,colour,order
 S0001,B0002,Communist Party of Greece,21,d71920,1
-S0002,B0002,SYRIZA,13,e6332a,2
-S0003,B0002,PASOK,36,009b48,3
-S0004,B0002,Course of Freedom,5,792c91,4
-S0005,B0002,Independent,47,a8adb3,5
+S0002,B0002,SYRIZA,14,e6332a,2
+S0003,B0002,PASOK,38,009b48,3
+S0004,B0002,Course of Freedom,6,792c91,4
+S0005,B0002,Independent,43,a8adb3,5
 S0006,B0002,New Democracy,156,1b78c8,6
 S0007,B0002,Greek Solution,11,073a84,7
 S0008,B0002,NIKI,8,274c77,8
