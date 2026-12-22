@@ -2105,11 +2105,19 @@ function calcPage(params) {
   const mode = 'm';
   let cur = (params.get('c') || 'GBP').replace(/[^\p{L}\p{N}$€£¥]/gu, '').slice(0, 5) || 'EUR';
   main.innerHTML = `
-  <div class="wrap page-head calc-ph fade"><div class="kicker">Arguments · Calculator</div><h1>What would you build <em>with a wealth tax?</em></h1></div>
-  <section class="wrap build" id="build" aria-label="Choose what to pay for"></section>
   <div class="wrap calc-wrap">
-    <div class="calc" id="c-rates">
-      <div class="calc-box calc-in">
+    <h1 class="bd-h1">What would you build <em>with a wealth tax?</em></h1>
+    <div class="calc calc2" id="c-app">
+      <div class="calc-box calc-in" id="c-rates">
+        <div class="bd-pick" role="group" aria-label="Country">${[['GBP', 'United Kingdom'], ['USD', 'United States']].map(([c, l]) =>
+          `<button type="button" class="btn sm ghost" data-country="${c}">${l}</button>`).join('')}</div>
+        <div id="bd-head" aria-live="polite"></div>
+        <div class="calc-rows" id="cb"></div>
+        <div class="bd-row"><button type="button" class="btn sm ghost" id="c-add">Add a bracket</button>
+          <select class="field" id="cp" aria-label="Start from a real scheme"><option value="">Try a real scheme…</option>${[['in', 'In force'], ['end', 'Repealed or expired'], ['prop', 'Proposals']].map(([g, l]) => `<optgroup label="${l}">${CALC_PRESETS.filter(p => p.g === g).map(p => `<option value="${p.id}">${esc(p.label)}</option>`).join('')}</optgroup>`).join('')}</select></div>
+        <p class="fine" id="cp-note" aria-live="polite"></p>
+        <p class="calc-err" id="c-err" role="alert"></p>
+        <h2 class="calc-h">What a fortune pays</h2>
         <div class="calc-top">
           <label class="calc-w"><span>Net wealth</span><input class="field num" id="cw" inputmode="decimal" autocomplete="off" aria-describedby="cw-help"></label>
           <label class="calc-c"><span>Currency</span><select class="field" id="cc" aria-describedby="cc-help">
@@ -2117,29 +2125,18 @@ function calcPage(params) {
           <label class="calc-c" id="co-wrap" hidden><span>Symbol</span><input class="field" id="co" maxlength="5" autocomplete="off" placeholder="kr"></label>
         </div>
         <label class="calc-s"><span class="sr">Net wealth slider, from 1 million to 100 billion, on a log scale</span>
-          <input type="range" id="cs" min="0" max="1000" step="1"><span class="calc-sl"><span>1M</span><span>10M</span><span>100M</span><span>1bn</span><span>10bn</span><span>100bn</span></span></label>
+          <input type="range" id="cs" min="0" max="1000" step="1"></label>
         <span class="sr" id="cw-help">Type a number, or something like 15m or 2bn. The currency symbol is only for display; nothing is converted.</span><span class="sr" id="cc-help"></span>
-
-        <h2 class="calc-h">Brackets</h2>
-        <div class="calc-rows" id="cb"></div>
-        <div class="calc-actions"><button type="button" class="btn sm ghost" id="c-add">Add a bracket</button></div>
-        <p class="calc-err" id="c-err" role="alert"></p>
-
-        <h2 class="calc-h">Start from a real scheme</h2>
-        <select class="field" id="cp" aria-label="Start from a real scheme"><option value="">Choose a scheme…</option>${[['in', 'In force'], ['end', 'Repealed or expired'], ['prop', 'Proposals']].map(([g, l]) => `<optgroup label="${l}">${CALC_PRESETS.filter(p => p.g === g).map(p => `<option value="${p.id}">${esc(p.label)}</option>`).join('')}</optgroup>`).join('')}</select>
-        <p class="fine" id="cp-note" aria-live="polite"></p>
+        <div id="c-res" aria-live="polite"></div>
       </div>
-      <div class="calc-out">
-        <div class="calc-box" id="c-rev" aria-live="polite" hidden></div>
-        <div class="calc-box" id="c-res" aria-live="polite"></div>
-        <div class="calc-box"><h2 class="calc-h" style="margin-top:0">Share of total wealth paid, by size of fortune</h2>
-          <div id="c-chart"></div></div>
-        <div class="calc-box"><div class="calc-tw" id="c-ex"></div>
-          <p class="fine" style="margin-top:10px"><a id="c-share" href="/calculator">Link to this result</a> · the link holds your wealth, brackets and currency.</p></div>
-      </div>
+      <div class="calc-box" id="build" role="region" aria-label="Choose what to pay for"></div>
     </div>
-  </div>
-  <section class="wrap calc-method" id="revenue-method" aria-labelledby="rm-h"></section>`;
+    <details class="calc-more"><summary>Who pays what, by size of fortune</summary>
+      <div id="c-chart"></div><div class="calc-tw" id="c-ex"></div>
+      <p class="fine"><a id="c-share" href="/calculator">Link to this result</a> · the link holds your wealth, brackets, currency and choices.</p></details>
+    <details class="calc-more" id="c-est"><summary>The estimate in detail</summary><div id="c-rev" aria-live="polite" hidden></div></details>
+    <details class="calc-more" id="c-src"><summary>Method and sources</summary><section class="calc-method" id="revenue-method" aria-labelledby="rm-h"></section></details>
+  </div>`;
 
   const cw = $('#cw'), cs = $('#cs'), cc = $('#cc'), co = $('#co'), cb = $('#cb'), err = $('#c-err');
   const money = n => {
@@ -2189,9 +2186,10 @@ function calcPage(params) {
     const t = rs.map(([a, p]) => [a / 2, p]);
     return t[0][0] >= ds.anchors[0][0] ? t : null;
   };
-  const chooser = sel => `<div class="bd-pick" role="group" aria-label="Country">${[['GBP', 'United Kingdom'], ['USD', 'United States']].map(([c, l]) =>
-    `<button type="button" class="btn sm ghost" data-country="${c}" aria-pressed="${c === sel}">${l}</button>`).join('')}</div>`;
-  const noBuild = why => { built = null; $('#build').innerHTML = chooser(cc.value) + `<p class="bd-why">${why}</p>`; };
+  const open = new Set();
+  let mslug = '';
+  const pickCountry = c => $$('[data-country]').forEach(b => b.setAttribute('aria-pressed', b.dataset.country === c));
+  const noBuild = why => { built = null; pickCountry(cc.value); $('#bd-head').innerHTML = ''; $('#build').innerHTML = `<p class="bd-why">${why}</p>`; };
   const builder = (ds, lo, mid, hi, rs, payers) => {
     const co = WEALTH[ds.slug]; if (!co.packages || !co.packages.length) return noBuild('No priced list for this country yet.');
     const year = Math.max(...co.packages.map(p => p.year)), P = co.prices;
@@ -2201,7 +2199,7 @@ function calcPage(params) {
     const spent = chosen.reduce((s, [p, n]) => s + price(p) * n, 0), left = have - spent;
     const title = (p, n) => p.title.replace('{pct}', Math.round(p.share * 100 * n));
     const whole = Math.max(have, spent) || 1;
-    let verdict = `<p class="bd-v">Tap what you want. You have <b>${big(ds.currency, have)}</b> a year to spend.</p>`;
+    let verdict = `<p class="bd-v">Tap what you want. You have <b>${big(ds.currency, have)}</b> a year.</p>`;
     let fix = null;
     if (spent && left >= 0) verdict = `<p class="bd-v"><b>Paid for.</b> ${big(ds.currency, spent)} used, <b>${big(ds.currency, left)}</b> still to spend every year.</p>`;
     if (left < 0) {
@@ -2211,19 +2209,23 @@ function calcPage(params) {
         + (up ? `<button type="button" class="btn" data-fix>Raise the tax to pay for it</button>` : low ? `<button type="button" class="btn" data-fix>Tax from ${esc(rmoney(ds, low[0][0]))} instead</button>` : '');
     }
     built = {fix, ds};
-    $('#build').innerHTML = `${chooser(ds.currency)}
-      <p class="bd-tax">A wealth tax of ${esc(taxText(ds, rs))} raises about</p>
-      <p class="bd-sum"><b>${big(ds.currency, have)}</b> a year</p>
-      <p class="bd-who">Paid by about ${esc(about(payers))} ${UNITS[ds.unit]}. <a href="#c-rates">Change the tax</a></p>
+    pickCountry(ds.currency);
+    $('#bd-head').innerHTML = `<p class="bd-sum"><b>${big(ds.currency, have)}</b> a year</p>
+      <p class="fine bd-who">From about ${esc(about(payers))} ${UNITS[ds.unit]}. Estimate: ${big(ds.currency, lo * toNow(ds.year))} to ${big(ds.currency, hi * toNow(ds.year))}.</p>`;
+    const card = p => {
+      const n = Math.min(p.max, stack.get(p.id) || 0), m = Math.max(n, 1), units = p.base * p.share * m, shown = open.has(p.id);
+      const detail = p.detail ? p.detail : p.share >= 1 ? `All ${count(p.base)} pupils, every school day` : p.each && p.unit ? `${count(units)} ${p.unit}, on top of ${count(p.base)}` : p.each ? `For all ${count(p.base)} pupils` : `On top of ${big(ds.currency, p.base)} a year today`;
+      return `<li class="${n ? 'on' : ''}">
+        <button type="button" class="bd-tap" data-toggle="${esc(p.id)}" aria-pressed="${n > 0}" title="${esc(detail)}"><b>${big(ds.currency, price(p) * m)}</b><span>${esc(title(p, m))}</span></button>
+        <button type="button" class="bd-i" data-info="${esc(p.id)}" aria-expanded="${shown}" aria-label="About: ${esc(title(p, m))}" title="${esc(detail)}">i</button>
+        ${n && p.max > 1 ? `<span class="bd-ctl"><button type="button" data-less="${esc(p.id)}" aria-label="Less">−</button><span>×${n}</span><button type="button" data-more="${esc(p.id)}" aria-label="More"${n >= p.max ? ' disabled' : ''}>+</button></span>` : ''}
+        ${shown ? `<span class="bd-detail">${esc(detail)}. <a href="#cost-method">Source</a></span>` : ''}</li>`;
+    };
+    $('#build').innerHTML = `${verdict}
       <div class="bd-bar" role="img" aria-label="${big(ds.currency, spent)} of ${big(ds.currency, have)} used">${chosen.map(([p, n]) => `<span style="width:${price(p) * n / whole * 100}%" title="${esc(title(p, n))}"></span>`).join('')}${left < 0 ? `<i style="left:${have / whole * 100}%"></i>` : ''}</div>
-      ${verdict}
-      ${[...new Set(co.packages.map(p => p.kind))].map(kind => `<h2 class="bd-kind">${esc(kind)}</h2><ul class="bd-cards">${co.packages.filter(p => p.kind === kind).map(p => {
-        const n = Math.min(p.max, stack.get(p.id) || 0), m = Math.max(n, 1), units = p.base * p.share * m;
-        const detail = p.detail ? p.detail : p.share >= 1 ? `All ${count(p.base)} pupils, every school day` : p.each && p.unit ? `${count(units)} ${p.unit}, on top of ${count(p.base)}` : p.each ? `For all ${count(p.base)} pupils` : `On top of ${big(ds.currency, p.base)} a year today`;
-        return `<li class="${n ? 'on' : ''}"><b class="bd-cost">${big(ds.currency, price(p) * m)}</b><span class="bd-title">${esc(title(p, m))}</span><span class="fine">${esc(detail)}</span>
-          <span class="bd-ctl">${n ? `<button type="button" class="btn sm ghost" data-less="${esc(p.id)}" aria-label="Less: ${esc(title(p, 1))}">−</button><span aria-live="polite">${n > 1 ? '×' + n : 'Added'}</span>` : ''}<button type="button" class="btn sm${n ? ' ghost' : ''}" data-more="${esc(p.id)}" aria-label="Add: ${esc(title(p, 1))}"${n >= p.max ? ' disabled' : ''}>${n ? '+' : 'Add'}</button></span></li>`;
-      }).join('')}</ul>`).join('')}
-      <p class="fine bd-note">Each is a bill that comes back every year, and the tax brings the money in every year. An estimate, not a forecast: ${big(ds.currency, lo * toNow(ds.year))} to ${big(ds.currency, hi * toNow(ds.year))} depending on how much is hidden or moved. ${ds.slug === 'united-kingdom' ? 'School and NHS figures are for England. ' : ''}In ${year} prices, on wealth data from ${ds.year}. <a href="#cost-method">Sources and method</a></p>`;
+      ${[...new Set(co.packages.map(p => p.kind))].map(kind => `<h2 class="bd-kind">${esc(kind)}</h2><ul class="bd-cards">${co.packages.filter(p => p.kind === kind).map(card).join('')}</ul>`).join('')}
+      <p class="fine bd-note">Yearly costs in ${year} prices${ds.slug === 'united-kingdom' ? '; school and NHS figures are for England' : ''}. <a href="#cost-method">Sources</a></p>`;
+    if (mslug !== ds.slug) { mslug = ds.slug; renderMethod(); }
   };
   const revBox = rs => {
     const box = $('#c-rev');
@@ -2264,6 +2266,7 @@ function calcPage(params) {
       ${warn.map(w => `<p class="calc-err rv-warn" style="margin-top:8px">${esc(w)}</p>`).join('')}${pick}
       <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>`;
     builder(ds, lo, mid, hi, rs, r0.payers);
+    if (warn.length) $('#bd-head').insertAdjacentHTML('beforeend', '<p class="fine bd-who">A rough figure at these settings. See the estimate in detail below.</p>');
     // One yearly figure per case, in the dataset's currency: what a later comparison with national costs (teachers, nurses, hospital beds) reads.
     window.WTS_REVENUE = {country: ds.slug, dataset: ds.id, currency: ds.currency, wealth_year: ds.year, unit: ds.unit, payers: r0.payers, rows: rs,
       per_year: {none: hi, mid, high: lo}, share_of_gdp: {none: hi / ds.gdp, mid: mid / ds.gdp, high: lo / ds.gdp}, gdp: ds.gdp, gdp_year: ds.gdp_year, extrapolated_share: r0.extShare,
@@ -2272,8 +2275,12 @@ function calcPage(params) {
   };
 
   // The method, in plain words, with each published estimate next to ours (computed here, from the same model and data).
+  const reveal = hash => {
+    const t = document.getElementById(hash.slice(1)); if (!t) return;
+    $('#c-src').open = true; t.scrollIntoView();
+  };
   const renderMethod = () => {
-    const sec = $('#revenue-method'), all = allDatasets();
+    const sec = $('#revenue-method'), all = allDatasets().filter(d => d.slug === mslug);
     const dsl = all.map(d => `<li><b>${esc(d.country)}, ${d.year}.</b> <a href="${esc(d.url)}" rel="noopener">${esc(d.label)}</a>. Unit: ${UNITS[d.unit]}. ${d.anchors.length} sourced points, from ${esc(rmoney(d, d.anchors[0][0]))} up. <i>Method:</i> ${esc(d.method)}</li>`).join('');
     const inc = all.map(d => `<li><b>${esc(d.country)}, ${d.year}.</b> Counted: ${esc(d.includes)} Left out: ${esc(d.excludes)}</li>`).join('');
     const rowsHtml = all.flatMap(d => d.checks.map(c => {
@@ -2285,7 +2292,7 @@ function calcPage(params) {
     <p class="lede">A wealth tax on the very rich raises real money, and this page shows how much by simple sums on published data. It is an estimate of what the tax would collect in a year on wealth as it was when the data were collected. It is not a forecast of the economy.</p>
     <h3>1. Where the numbers come from</h3>
     <p>For each country we use a count of how many people hold more than a given amount, and how much wealth they hold above it, from a published study. Every figure has its table or page in the register's data files (<code>data/&lt;country&gt;/wealth.csv</code>), where the exact source and any arithmetic we did is written beside it. A country without such sourced data gets no estimate.</p>
-    <ul>${dsl || '<li>Loading…</li>'}</ul>
+    <ul>${dsl || '<li>Pick a country above to see its sources.</li>'}</ul>
     <h3>2. From a few published points to any threshold</h3>
     <p>A study gives wealth above a handful of lines, such as £1 million, £2 million and £5 million. Between two published points we join them with a straight line on a log scale, the shape that wealth at the top follows (a Pareto tail). Revenue is then each bracket's rate step times the wealth above its threshold, added up. Below the lowest published point we give no estimate. Above the highest we extend the last stretch and tell you how much of the figure depends on it.</p>
     <h3>3. What the rich do in response: the range</h3>
@@ -2298,7 +2305,7 @@ function calcPage(params) {
     <p class="fine">Figures are in each study's own currency and year. Where a source quotes a ten-year total we compare a single year, because that is what the model produces.</p>
     <h3>6. What it leaves out</h3>
     <p>Growth in wealth since the data year, so older data understate what the tax would raise today. The cost of collecting the tax. Any effect on investment, growth or other taxes. Valuation disputes beyond what each study allowed for. These are choices of a simple model, with the assumptions on the page, so that anyone can check the arithmetic. If you find a number that is wrong or a better source, <a href="/feedback">tell us</a>.</p>`;
-    const withCosts = Object.entries(WEALTH || {}).filter(([, c]) => c.costs && c.costs.length);
+    const withCosts = Object.entries(WEALTH || {}).filter(([k, c]) => k === mslug && c.costs && c.costs.length);
     if (withCosts.length) sec.insertAdjacentHTML('beforeend', `<div id="cost-method"><h2 style="margin-top:44px">What the money could pay for: how the comparison is made</h2>
     <p class="lede">The calculator prices things a reader can pick, such as more teachers or nurses, at what they cost in the same country, against today's totals. It shows the scale of the money. It is not a spending plan, and not a forecast: the tax would have to be passed, collected and spent, and every item below is a bill that comes back each year.</p>
     <ul><li><b>Costs.</b> Each cost has its year, its currency, what it includes and leaves out, and its source below. Where we worked it out from published parts (for example pay plus the employer's pension and National Insurance), the formula is shown. Where no official source could be read, the item is left out, and a country with no sourced costs gets no comparison.</li>
@@ -2310,8 +2317,7 @@ function calcPage(params) {
     ${c.packages && c.packages.length ? `<p class="fine">Today's totals behind the builder: ${c.packages.map(k => `${esc(k.title.replace('{pct}', Math.round(k.share * 100)))}: <a href="${esc(k.url)}" rel="noopener">${esc(k.ref)}</a> (${esc(k.when)}). ${esc(k.note)}`).join(' ')}</p>` : ''}
     <p class="fine">Price index (${esc(Object.values(c.prices)[0].base)}): ${Object.entries(c.prices).map(([y, p]) => `${y}: ${p.index}${p.derived ? ' (derived)' : ''}`).join(', ')}. <a href="${esc(Object.values(c.prices)[0].url)}" rel="noopener">${esc(Object.values(c.prices)[0].measure.split(',')[0])}</a>.</p>`).join('')}
     </div>`);
-    if (location.hash === '#revenue-method') sec.scrollIntoView();
-    if (/^#cost-/.test(location.hash)) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+    if (/^#(revenue-method|cost-)/.test(location.hash)) reveal(location.hash);
   };
 
   // Bracket rows: built once per change in the number of rows; typing only recalculates.
@@ -2379,9 +2385,7 @@ function calcPage(params) {
     const first = rs[0][0];
     const line = tax === 0 ? (wealth > first ? 'This bracket has a 0% rate here, so nothing is due.' : `A fortune of ${money(wealth)} is below the first threshold of ${money(first)} and pays nothing.`)
       : `A fortune of ${money(wealth)} pays ${money(tax)} a year, ${calcPct(eff)}% of everything it owns.`;
-    res.innerHTML = `<div class="calc-stats"><div><span class="kicker">Tax per year</span><b>${esc(money(tax))}</b></div>
-      <div><span class="kicker">Share of total wealth</span><b>${calcPct(eff)}%</b></div>
-      <div><span class="kicker">Marginal rate</span><b>${+marg.toFixed(2)}%</b></div></div><p style="margin:12px 0 0">${esc(line)}</p>`;
+    res.innerHTML = `<p class="bd-you">${esc(line)}${tax ? ` Marginal rate ${+marg.toFixed(2)}%.` : ''}</p>`;
     const base = [0.9, 1.01, 1.5, 5, 100].map(f => +(first * f).toPrecision(3));
     const exs = [['Your wealth', wealth]].concat(base.map(v => [calcShort(v), v]));
     ex.innerHTML = `<table class="calc-t"><thead><tr><th scope="col">Net wealth</th><th scope="col">Tax per year</th><th scope="col">Share of wealth</th></tr></thead><tbody>${exs.map(([l, v], i) => {
@@ -2402,17 +2406,26 @@ function calcPage(params) {
   setCur(cur);
   drawRows(); update();
 
-  $('#build').addEventListener('click', e => {
+  $('#c-app').addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) { e.preventDefault(); reveal(a.getAttribute('href')); return; }
     const b = e.target.closest('button'); if (!b) return;
     const d = b.dataset;
     if (d.country) {
       const p = CALC_PRESETS.find(x => x.id === (d.country === 'GBP' ? 'gb-tj' : 'us'));
-      stack.clear(); dsSel = ''; setCur(d.country); load(p ? p.rows : [[10e6, 2]]);
-    } else if (d.more || d.less) {
-      const id = d.more || d.less, n = (stack.get(id) || 0) + (d.more ? 1 : -1);
-      if (n > 0) stack.set(id, n); else stack.delete(id);
+      stack.clear(); open.clear(); dsSel = ''; setCur(d.country); load(p ? p.rows : [[10e6, 2]]);
+      return;
+    }
+    const key = ['toggle', 'more', 'less', 'info'].find(k => d[k]);
+    if (key) {
+      const id = d[key], n = stack.get(id) || 0;
+      if (key === 'info') { if (open.has(id)) open.delete(id); else open.add(id); }
+      else {
+        const next = key === 'toggle' ? (n ? 0 : 1) : n + (key === 'more' ? 1 : -1);
+        if (next > 0) stack.set(id, next); else stack.delete(id);
+      }
       update();
-      const again = $(`#build [data-more="${id}"]`); if (again) again.focus({preventScroll: true});
+      const again = $(`#build [data-${key}="${id}"]`) || $(`#build [data-toggle="${id}"]`); if (again) again.focus({preventScroll: true});
     } else if ('fix' in d && built && built.fix) load(built.fix);
   });
 
