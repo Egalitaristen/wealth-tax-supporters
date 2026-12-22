@@ -452,7 +452,16 @@ def load_wealth():
                              payers=int(float(c["published_payers"])) if c["published_payers"] else None,
                              assumption=c["published_assumption"], url=c["source_url"], ref=c["source_ref"], gap=c["gap_note"])
                         for c in checks if c["dataset_id"] == d["dataset_id"]]))
-        out[folder.name] = dict(name=meta["name"], currency=ds_out[0]["currency"], datasets=ds_out)
+        costs, prices = read(folder, "costs.csv"), read(folder, "cost_prices.csv")
+        entry = dict(name=meta["name"], currency=ds_out[0]["currency"], datasets=ds_out)
+        if costs and prices:  # a country without sourced costs gets the revenue estimate but no comparison
+            entry["prices"] = {int(r["year"]): dict(index=float(r["index"]), base=r["base"], measure=r["measure"], url=r["source_url"], ref=r["source_ref"],
+                                                    derived=r["derived"] == "y", note=r["note"]) for r in prices}
+            entry["costs"] = [dict(id=c["cost_id"], label=c["label"], unit=c["unit"], cost=float(c["cost"]), currency=c["currency"], year=int(c["cost_year"]),
+                                   period=c["period"], includes=c["includes"], excludes=c["excludes"], derived=c["derived"] == "y", formula=c["formula"],
+                                   url=c["source_url"], others=[x.split("|", 1) for x in c["other_sources"].split(";") if x.strip()], ref=c["source_ref"],
+                                   note=c["note"]) for c in costs]
+        out[folder.name] = entry
     return out
 
 

@@ -187,7 +187,7 @@ def calculator_body(presets):
                  "Set your net wealth and the brackets and see what a wealth tax would take each year. Only the part of a fortune above each line is taxed, "
                  "so a fortune just over the first threshold pays almost nothing. For the United Kingdom (pounds) and the United States (dollars) the page also "
                  "estimates what the brackets would raise a year for the whole country, as a range from no response to high avoidance, with the number of payers "
-                 "and the share of GDP. It is arithmetic on sourced wealth data, not a forecast, and the method is on the page. Start from a scheme that a country had or proposed:") + _list(rows))
+                 "and the share of GDP. It is arithmetic on sourced wealth data, not a forecast, and the method is on the page. Under the figure it also shows how many nurses, teachers, school meals and similar things that money could pay for each year at official national costs, as an illustration of scale and not a spending plan. Start from a scheme that a country had or proposed:") + _list(rows))
 
 
 def changelog_body(days):
