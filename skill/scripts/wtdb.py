@@ -665,6 +665,8 @@ def _num(x):
 
 COST_COLS = ["cost_id", "label", "unit", "cost", "currency", "cost_year", "period", "includes", "excludes", "derived", "formula", "source_url",
              "other_sources", "source_ref", "note"]
+PACKAGE_COLS = ["package_id", "title", "unit_word", "cost_id", "base", "share", "max_steps", "currency", "cost_year", "base_date",
+                "source_url", "source_ref", "note"]
 COST_PRICE_COLS = ["year", "index", "base", "measure", "derived", "source_url", "source_ref", "note"]
 
 
@@ -731,6 +733,21 @@ def check_costs(d, wealth_years, wealth_currencies):
         for y in sorted(wealth_years):
             if y not in pyears:
                 errs.append(f"cost_prices.csv: no price index for wealth year {y}, so revenue cannot be brought to the cost year")
+        packages, e3 = _read_plain(d, "packages.csv", PACKAGE_COLS)
+        errs += e3
+        by_id = {c["cost_id"]: c for c in costs}
+        for i, p in enumerate(packages, start=2):
+            w = f"packages.csv line {i} ({p['package_id'] or 'no id'})"
+            errs += [f"{w}: missing {k}" for k in PACKAGE_COLS if k not in ("unit_word", "cost_id") and not p[k]]
+            if not all((_num(p[k]) or 0) > 0 for k in ("base", "share", "max_steps")):
+                errs.append(f"{w}: base, share and max_steps must be positive numbers")
+            c = by_id.get(p["cost_id"])
+            if p["cost_id"] and (not c or (c["currency"], c["cost_year"]) != (p["currency"], p["cost_year"])):
+                errs.append(f"{w}: cost_id must name a row of costs.csv with the same currency and cost_year")
+            if p["cost_year"] not in pyears:
+                errs.append(f"{w}: cost_year {p['cost_year']} has no row in cost_prices.csv")
+            if p["source_url"] and not https(p["source_url"]):
+                errs.append(f"{w}: source_url must be an https link")
         if len(costs) < 4:
             warns.append("costs.csv: fewer than 4 costs; a comparison of this size says little")
     return errs, warns

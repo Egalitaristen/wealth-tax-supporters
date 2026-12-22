@@ -1047,6 +1047,26 @@ body:not(.ready) .foot { visibility: hidden; }
 .res-k a .flag { margin-right: 6px; }
 
 /* ---------- the bracket calculator (/calculator) ---------- */
+.build { margin-top: 14px; }
+.bd-pick { display: flex; gap: 8px; margin-bottom: 14px; }
+.bd-pick .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.bd-tax, .bd-who { margin: 0; color: var(--ink-2); }
+.bd-sum { margin: 2px 0; font: 400 22px/1.1 var(--serif); }
+.bd-sum b { font-weight: 400; font-size: clamp(48px, 8vw, 80px); color: var(--signal); }
+.bd-bar { position: relative; display: flex; gap: 2px; height: 18px; margin: 16px 0 8px; background: var(--paper-2); border: 1px solid var(--rule-2); }
+.bd-bar span { background: var(--signal); min-width: 0; }
+.bd-bar i { position: absolute; top: -5px; bottom: -5px; width: 3px; background: var(--ink); }
+.bd-v { margin: 0 0 8px; font-size: 18px; }
+.bd-short b { color: var(--signal); }
+.bd-cards { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.bd-cards li { display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--rule-2); background: var(--card); padding: 14px; }
+.bd-cards li.on { border-color: var(--signal); box-shadow: inset 0 0 0 1px var(--signal); }
+.bd-cost { font: 400 32px/1 var(--serif); font-variant-numeric: tabular-nums; }
+.bd-title { font-weight: 600; font-size: 17px; line-height: 1.25; }
+.bd-ctl { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 6px; }
+.bd-ctl .btn[disabled] { opacity: .4; cursor: default; }
+.bd-note { font-size: 13px; color: var(--ink-3); margin: 12px 0 8px; }
+
 .calc { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 14px; align-items: start; min-width: 0; }
 .calc-out { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .calc-ph { padding-top: 18px; padding-bottom: 0; }
