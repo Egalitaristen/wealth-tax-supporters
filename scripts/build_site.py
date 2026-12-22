@@ -461,6 +461,11 @@ def load_wealth():
                                    period=c["period"], includes=c["includes"], excludes=c["excludes"], derived=c["derived"] == "y", formula=c["formula"],
                                    url=c["source_url"], others=[x.split("|", 1) for x in c["other_sources"].split(";") if x.strip()], ref=c["source_ref"],
                                    note=c["note"]) for c in costs]
+            unit_cost = {c["cost_id"]: float(c["cost"]) for c in costs}
+            entry["packages"] = [dict(id=p["package_id"], title=p["title"], kind=p["kind"], detail=p["detail"], unit=p["unit_word"], base=float(p["base"]), share=float(p["share"]),
+                                      each=unit_cost.get(p["cost_id"]), cost_id=p["cost_id"], max=int(p["max_steps"]), year=int(p["cost_year"]),
+                                      amount=float(p["base"]) * float(p["share"]) * unit_cost.get(p["cost_id"], 1), when=p["base_date"],
+                                      url=p["source_url"], ref=p["source_ref"], note=p["note"]) for p in read(folder, "packages.csv")]
         out[folder.name] = entry
     return out
 
