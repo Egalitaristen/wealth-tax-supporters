@@ -1055,6 +1055,8 @@ body:not(.ready) .foot { visibility: hidden; }
 .bd-sum { margin: 8px 0 0; font: 400 20px/1.1 var(--serif); }
 .bd-sum b { font-weight: 400; font-size: 52px; color: var(--signal); }
 .calc .bd-who { margin: 0 0 8px; }
+.calc .bd-once { margin: 0 0 8px; font-size: 13.5px; }
+.calc-svg .ccap { fill: var(--signal); opacity: .18; }
 .bd-row { display: flex; gap: 8px; align-items: center; margin-top: 4px; }
 .bd-row .field { flex: 1; min-width: 0; }
 .bd-you { margin: 6px 0 0; font-size: 14px; }

@@ -2074,7 +2074,25 @@ function revFit(pts, t) {
 // Revenue per year of the brackets `rows` ([threshold, rate in %]) on dataset `ds`, with response `e`.
 // Revenue is the sum, over brackets, of the step in rate times the wealth above the bracket's threshold. The response cuts each payer's
 // tax by (1 - e x marginal rate): wealth falls by e x the average rate, and the tax on it by the marginal rate times that.
+// A rate of 100% or more is a wealth cap: what is above it is taken once and is not there to tax again the next year.
+const REV_CAP = 100;
+// Revenue per year. revenueSum below is a first-order response, which breaks at very high rates (it would wipe out a top payer's whole
+// bill, lower brackets included). The most a payer does about a steep top bracket is to hold no more than its threshold, and they then
+// still pay the lower brackets up to there. So a top bracket never lowers revenue below that floor, and a cap collects exactly it.
 function revenueAt(ds, rows, e) {
+  const o = revenueSum(ds, rows, e); if (o.none || o.below !== undefined) return o;
+  const rs = rows.filter(r => r[1] >= 0).slice(); while (rs.length && !(rs[0][1] > 0)) rs.shift();
+  const [top, rate] = rs[rs.length - 1], under = rs.slice(0, -1), cap = rate >= REV_CAP;
+  const above = revFit(ds.anchors.map(a => [a[0], a[2] / (1 - a[3])]), top).v;
+  let floor = 0, floor0 = 0;
+  if (under.length) {
+    const l = revenueAt(ds, under, e), p = under[under.length - 1][1] / 100;
+    if (!l.none) { floor0 = Math.max(0, l.R0 - p * above); floor = Math.max(0, l.R - p * above * Math.max(0, 1 - e * p)); }
+  }
+  if (cap) return Object.assign(o, {R: floor, R0: floor0, cap: top, once: above});
+  return Object.assign(o, {R: Math.max(o.R, floor)});
+}
+function revenueSum(ds, rows, e) {
   const rs = rows.filter(r => r[1] >= 0).slice(); while (rs.length && !(rs[0][1] > 0)) rs.shift();
   if (!rs.length) return {none: true};
   const B = ds.anchors.map(a => [a[0], a[2] / (1 - a[3])]), N = ds.anchors.filter(a => a[1]).map(a => [a[0], a[1]]);
@@ -2172,12 +2190,12 @@ function calcPage(params) {
   const stackParam = () => [...stack].map(([k, n]) => k + ':' + n).join(',');
   const big = (cur, n) => (CALC_CUR[cur] || cur + ' ') + (n >= 1e9 ? +(n / 1e9).toPrecision(n >= 1e11 ? 3 : 2) + 'bn' : n >= 1e6 ? +(n / 1e6).toPrecision(2) + 'm' : Math.round(n).toLocaleString('en'));
   const count = n => n >= 1e6 ? (+(n / 1e6).toPrecision(2)).toLocaleString('en') + ' million' : Math.round(+n.toPrecision(3)).toLocaleString('en');
-  const taxText = (ds, rs) => rs.filter(r => r[1] > 0).map(([t, p]) => `${+p.toFixed(2)}% above ${rmoney(ds, t)}`).join(', ');
+  const taxText = (ds, rs) => rs.filter(r => r[1] > 0).map(([t, p]) => p >= REV_CAP ? `a cap at ${rmoney(ds, t)}` : `${+p.toFixed(2)}% above ${rmoney(ds, t)}`).join(', ');
   // The smallest scaling of the rates (up to a top rate of 10%) whose middle-case revenue reaches `need`, in the wealth year's money.
   const ratesFor = (ds, rs, need) => {
-    const top = Math.max(...rs.map(r => r[1]));
-    for (let k = 1.01; top * k <= 10; k *= 1.01) {
-      const t = rs.map(([a, p]) => [a, Math.ceil(p * k * 10 - 1e-9) / 10]);
+    const top = Math.max(...rs.filter(r => r[1] < REV_CAP).map(r => r[1]));
+    for (let k = 1.01; top > 0 && top * k <= 10; k *= 1.01) {
+      const t = rs.map(([a, p]) => [a, p < REV_CAP ? Math.ceil(p * k * 10 - 1e-9) / 10 : p]);
       if (revenueAt(ds, t, 7).R >= need) return t;
     }
     return null;
@@ -2255,7 +2273,7 @@ function calcPage(params) {
     if (r0.extShare > 0.005) warn.push(`${Math.round(r0.extShare * 100)}% of the no-response figure comes from brackets above ${rmoney(ds, ds.anchors[ds.anchors.length - 1][0])}, beyond our last sourced figure. That part is extended from the trend and is the least certain.`);
     else if (r0.payersOut) warn.push(`The count of payers is extended beyond our last sourced figure.`);
     if (lo <= 0) warn.push(`In the high-avoidance case the response is larger than the whole tax base, so the model gives zero. That is a limit of the model at this rate, not a finding that the tax would raise nothing.`);
-    if (r0.maxRate > 0.03) warn.push(`Rates above 3% are beyond what studies of real wealth taxes have measured (they cover about 1% to 2%), so treat the range as a rough guide.`);
+    if (r0.maxRate > 0.03 && !r0.cap) warn.push(`Rates above 3% are beyond what studies of real wealth taxes have measured (they cover about 1% to 2%), so treat the range as a rough guide.`);
     box.innerHTML = `${head}
       <div class="calc-stats rv-stats"><div><span class="kicker">Per year, full range</span><b>${esc(rmoney(ds, lo))} to ${esc(rmoney(ds, hi))}</b></div>
         <div><span class="kicker">Middle case</span><b>${esc(rmoney(ds, mid))}</b></div>
@@ -2266,6 +2284,7 @@ function calcPage(params) {
       ${warn.map(w => `<p class="calc-err rv-warn" style="margin-top:8px">${esc(w)}</p>`).join('')}${pick}
       <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>`;
     builder(ds, lo, mid, hi, rs, r0.payers);
+    if (r0.cap) $('#bd-head').insertAdjacentHTML('beforeend', `<p class="bd-once"><b>Cap at ${esc(rmoney(ds, r0.cap))}:</b> the first year takes everything above it, at most ${esc(rmoney(ds, r0.once))} once. It is not there to tax again, so the yearly figure leaves it out.</p>`);
     if (warn.length) $('#bd-head').insertAdjacentHTML('beforeend', '<p class="fine bd-who">A rough figure at these settings. See the estimate in detail below.</p>');
     // One yearly figure per case, in the dataset's currency: what a later comparison with national costs (teachers, nurses, hospital beds) reads.
     window.WTS_REVENUE = {country: ds.slug, dataset: ds.id, currency: ds.currency, wealth_year: ds.year, unit: ds.unit, payers: r0.payers, rows: rs,
@@ -2351,17 +2370,19 @@ function calcPage(params) {
   };
   const chart = (rs, md, w, eff) => {
     const W = 420, H = 290, L = 46, R = 14, T = 18, B = 40, pw = W - L - R, ph = H - T - B;
-    const pts = sample(rs, md), mx = Math.max(...pts.map(p => p[1]));
+    const capAt = (rs.find(r => r[1] >= REV_CAP) || [Infinity])[0];
+    const all = sample(rs, md), pts = all.filter(p => p[0] <= capAt), mx = Math.max(0.5, ...pts.map(p => p[1]), w <= capAt ? eff : 0);
     const ymax = [1, 2, 4, 8, 12, 20, 40, 100].find(v => v >= mx * 1.1) || 100;
     const X = v => L + pw * (Math.log10(Math.min(CALC_MAX, Math.max(CALC_MIN, v))) - 6) / 5, Y = v => T + ph * (1 - v / ymax);
     const d = pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join('');
     const xs = [[1e6, '1M'], [1e7, '10M'], [1e8, '100M'], [1e9, '1bn'], [1e10, '10bn'], [1e11, '100bn']];
     const yt = [0, 1, 2, 3, 4].map(i => ymax * i / 4), yl = v => (+v.toFixed(v >= 1 ? 1 : 2)) + '%';
-    const mxp = X(w), myp = Y(eff), right = mxp > W * 0.6, below = myp < T + 26;
-    return `<svg class="calc-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chart: share of total wealth paid as tax, from 0% at 1 million to ${calcPct(pts[pts.length - 1][1])}% at 100 billion. Your fortune of ${esc(money(w))} pays ${calcPct(eff)}%.">
+    const mxp = X(w), myp = Y(Math.min(eff, ymax)), right = mxp > W * 0.6, below = myp < T + 26;
+    return `<svg class="calc-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chart: share of total wealth paid as tax, from 0% at 1 million to ${calcPct(pts[pts.length - 1][1])}% at 100 billion${capAt < CALC_MAX ? ', capped' : ''}. Your fortune of ${esc(money(w))} pays ${calcPct(eff)}%.">
       ${yt.map(v => `<line class="cg" x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text class="ct" x="${L - 6}" y="${(Y(v) + 4).toFixed(1)}" text-anchor="end">${yl(v)}</text>`).join('')}
       ${xs.map(([v, l]) => `<line class="cg" x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${T}" y2="${T + ph}"/><text class="ct" x="${X(v).toFixed(1)}" y="${H - B + 18}" text-anchor="${v === 1e11 ? 'end' : 'middle'}">${l}</text>`).join('')}
       <text class="ct" x="${L + pw / 2}" y="${H - 4}" text-anchor="middle">Net wealth (log scale)</text>
+      ${capAt < CALC_MAX ? `<rect class="ccap" x="${X(capAt).toFixed(1)}" y="${T}" width="${(L + pw - X(capAt)).toFixed(1)}" height="${ph}"/><text class="ct cy" x="${((X(capAt) + L + pw) / 2).toFixed(1)}" y="${T + 16}" text-anchor="middle">Cap</text>` : ''}
       <path class="cl" d="${d}"/>
       <line class="cm" x1="${mxp.toFixed(1)}" x2="${mxp.toFixed(1)}" y1="${T}" y2="${T + ph}"/>
       <circle class="cd" cx="${mxp.toFixed(1)}" cy="${myp.toFixed(1)}" r="5"/>
@@ -2383,9 +2404,10 @@ function calcPage(params) {
     cs.setAttribute('aria-valuetext', money(wealth));
     const tax = calcTax(rs, mode, wealth), eff = wealth ? tax / wealth * 100 : 0, marg = calcMarginal(rs, wealth);
     const first = rs[0][0];
-    const line = tax === 0 ? (wealth > first ? 'This bracket has a 0% rate here, so nothing is due.' : `A fortune of ${money(wealth)} is below the first threshold of ${money(first)} and pays nothing.`)
+    const capAt = (rs.find(r => r[1] >= REV_CAP) || [Infinity])[0];
+    const line = wealth > capAt ? `A fortune of ${money(wealth)} is over the cap: it pays ${money(tax)} the first year and keeps ${money(wealth - tax)}.` : tax === 0 ? (wealth > first ? 'This bracket has a 0% rate here, so nothing is due.' : `A fortune of ${money(wealth)} is below the first threshold of ${money(first)} and pays nothing.`)
       : `A fortune of ${money(wealth)} pays ${money(tax)} a year, ${calcPct(eff)}% of everything it owns.`;
-    res.innerHTML = `<p class="bd-you">${esc(line)}${tax ? ` Marginal rate ${+marg.toFixed(2)}%.` : ''}</p>`;
+    res.innerHTML = `<p class="bd-you">${esc(line)}${tax && wealth <= capAt ? ` Marginal rate ${+marg.toFixed(2)}%.` : ''}</p>`;
     const base = [0.9, 1.01, 1.5, 5, 100].map(f => +(first * f).toPrecision(3));
     const exs = [['Your wealth', wealth]].concat(base.map(v => [calcShort(v), v]));
     ex.innerHTML = `<table class="calc-t"><thead><tr><th scope="col">Net wealth</th><th scope="col">Tax per year</th><th scope="col">Share of wealth</th></tr></thead><tbody>${exs.map(([l, v], i) => {
