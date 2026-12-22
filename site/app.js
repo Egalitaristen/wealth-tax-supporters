@@ -2074,7 +2074,54 @@ function revFit(pts, t) {
 // Revenue per year of the brackets `rows` ([threshold, rate in %]) on dataset `ds`, with response `e`.
 // Revenue is the sum, over brackets, of the step in rate times the wealth above the bracket's threshold. The response cuts each payer's
 // tax by (1 - e x marginal rate): wealth falls by e x the average rate, and the tax on it by the marginal rate times that.
+// A rate of 100% or more is a wealth cap: what is above it is taken once and is not there to tax again the next year.
+const REV_CAP = 100;
+// Revenue per year. revenueSum below is a first-order response, which breaks at very high rates (it would wipe out a top payer's whole
+// bill, lower brackets included). The most a payer does about a steep top bracket is to hold no more than its threshold, and they then
+// still pay the lower brackets up to there. So a top bracket never lowers revenue below that floor, and a cap collects exactly it.
 function revenueAt(ds, rows, e) {
+  const o = revenueSum(ds, rows, e); if (o.none || o.below !== undefined) return o;
+  const rs = rows.filter(r => r[1] >= 0).slice(); while (rs.length && !(rs[0][1] > 0)) rs.shift();
+  const [top, rate] = rs[rs.length - 1], under = rs.slice(0, -1), cap = rate >= REV_CAP;
+  const above = revFit(ds.anchors.map(a => [a[0], a[2] / (1 - a[3])]), top).v;
+  let floor = 0, floor0 = 0;
+  if (under.length) {
+    const l = revenueAt(ds, under, e), p = under[under.length - 1][1] / 100;
+    if (!l.none) { floor0 = Math.max(0, l.R0 - p * above); floor = Math.max(0, l.R - p * above * Math.max(0, 1 - e * p)); }
+  }
+  if (cap) return Object.assign(o, {R: floor, R0: floor0, cap: top, once: above});
+  return Object.assign(o, {R: Math.max(o.R, floor)});
+}
+// Five years, with every fortune growing. REV_GROWTH is the pre-tax return to the wealth of the very rich, after inflation, over four
+// decades (G. Zucman, report to the G20, June 2024). A synthetic population is read off the sourced curve (the number above t is minus the
+// slope of the wealth above t), taxed, grown and taxed again. Returns, per year, what the brackets take and what a cap takes, before any
+// avoidance. Fortunes below the first published point are not in the data, so those that would grow into the tax from there are missed.
+const REV_GROWTH = 7.5, REV_YEARS = 5;
+function revPath(ds, rows, growth) {
+  const B = ds.anchors.map(a => [a[0], a[2] / (1 - a[3])]), lo = B[0][0], hi = 1e12, M = 600, pop = [];
+  const at = i => lo * Math.pow(hi / lo, i / M);
+  let prev = Infinity, last = null;
+  for (let i = 0; i <= M; i++) {
+    const t = at(i), v = revFit(B, t).v, k = Math.log(revFit(B, t * 1.001).v / v) / Math.log(1.001);
+    prev = Math.min(prev, Math.max(0, -k * v / t));
+    if (last !== null) pop.push([Math.sqrt(at(i - 1) * t), last - prev]);
+    last = prev;
+  }
+  pop.push([hi, last]);
+  const cap = (rows.find(r => r[1] >= REV_CAP) || [Infinity])[0], lower = rows.filter(r => r[1] < REV_CAP);
+  const out = [];
+  for (let y = 0; y < REV_YEARS; y++) {
+    let tax = 0, over = 0;
+    for (const p of pop) {
+      const excess = Math.max(0, p[0] - cap), held = p[0] - excess, due = lower.length ? calcTax(lower, 'm', held) : 0;
+      tax += p[1] * due; over += p[1] * excess;
+      p[0] = (held - due) * (1 + growth / 100);
+    }
+    out.push({tax, over});
+  }
+  return out;
+}
+function revenueSum(ds, rows, e) {
   const rs = rows.filter(r => r[1] >= 0).slice(); while (rs.length && !(rs[0][1] > 0)) rs.shift();
   if (!rs.length) return {none: true};
   const B = ds.anchors.map(a => [a[0], a[2] / (1 - a[3])]), N = ds.anchors.filter(a => a[1]).map(a => [a[0], a[1]]);
@@ -2103,6 +2150,8 @@ function calcPage(params) {
   let rows = (params.get('b') || '').split(',').map(x => x.split(':').map(Number));
   if (!rows.length || rows.some(r => r.length !== 2 || !(r[0] >= 0) || !(r[1] >= 0 && r[1] <= 100) || !isFinite(r[0])) || rows.some((r, i) => i && r[0] <= rows[i - 1][0]) || !params.get('b')) rows = [[10e6, 2]];
   const mode = 'm';
+  let growth = Number(params.get('g'));
+  if (!params.has('g') || !(growth >= -10 && growth <= 20)) growth = REV_GROWTH;
   let cur = (params.get('c') || 'GBP').replace(/[^\p{L}\p{N}$€£¥]/gu, '').slice(0, 5) || 'EUR';
   main.innerHTML = `
   <div class="wrap calc-wrap">
@@ -2112,6 +2161,8 @@ function calcPage(params) {
         <div class="bd-pick" role="group" aria-label="Country">${[['GBP', 'United Kingdom'], ['USD', 'United States']].map(([c, l]) =>
           `<button type="button" class="btn sm ghost" data-country="${c}">${l}</button>`).join('')}</div>
         <div id="bd-head" aria-live="polite"></div>
+        <div id="bd-five"></div>
+        <label class="bd-grow">Fortunes grow <input class="field num" id="cg" inputmode="decimal" autocomplete="off" value="${esc(growth)}"> % a year after inflation</label>
         <div class="calc-rows" id="cb"></div>
         <div class="bd-row"><button type="button" class="btn sm ghost" id="c-add">Add a bracket</button>
           <select class="field" id="cp" aria-label="Start from a real scheme"><option value="">Try a real scheme…</option>${[['in', 'In force'], ['end', 'Repealed or expired'], ['prop', 'Proposals']].map(([g, l]) => `<optgroup label="${l}">${CALC_PRESETS.filter(p => p.g === g).map(p => `<option value="${p.id}">${esc(p.label)}</option>`).join('')}</optgroup>`).join('')}</select></div>
@@ -2172,12 +2223,12 @@ function calcPage(params) {
   const stackParam = () => [...stack].map(([k, n]) => k + ':' + n).join(',');
   const big = (cur, n) => (CALC_CUR[cur] || cur + ' ') + (n >= 1e9 ? +(n / 1e9).toPrecision(n >= 1e11 ? 3 : 2) + 'bn' : n >= 1e6 ? +(n / 1e6).toPrecision(2) + 'm' : Math.round(n).toLocaleString('en'));
   const count = n => n >= 1e6 ? (+(n / 1e6).toPrecision(2)).toLocaleString('en') + ' million' : Math.round(+n.toPrecision(3)).toLocaleString('en');
-  const taxText = (ds, rs) => rs.filter(r => r[1] > 0).map(([t, p]) => `${+p.toFixed(2)}% above ${rmoney(ds, t)}`).join(', ');
+  const taxText = (ds, rs) => rs.filter(r => r[1] > 0).map(([t, p]) => p >= REV_CAP ? `a cap at ${rmoney(ds, t)}` : `${+p.toFixed(2)}% above ${rmoney(ds, t)}`).join(', ');
   // The smallest scaling of the rates (up to a top rate of 10%) whose middle-case revenue reaches `need`, in the wealth year's money.
   const ratesFor = (ds, rs, need) => {
-    const top = Math.max(...rs.map(r => r[1]));
-    for (let k = 1.01; top * k <= 10; k *= 1.01) {
-      const t = rs.map(([a, p]) => [a, Math.ceil(p * k * 10 - 1e-9) / 10]);
+    const top = Math.max(...rs.filter(r => r[1] < REV_CAP).map(r => r[1]));
+    for (let k = 1.01; top > 0 && top * k <= 10; k *= 1.01) {
+      const t = rs.map(([a, p]) => [a, p < REV_CAP ? Math.ceil(p * k * 10 - 1e-9) / 10 : p]);
       if (revenueAt(ds, t, 7).R >= need) return t;
     }
     return null;
@@ -2189,11 +2240,19 @@ function calcPage(params) {
   const open = new Set();
   let mslug = '';
   const pickCountry = c => $$('[data-country]').forEach(b => b.setAttribute('aria-pressed', b.dataset.country === c));
-  const noBuild = why => { built = null; pickCountry(cc.value); $('#bd-head').innerHTML = ''; $('#build').innerHTML = `<p class="bd-why">${why}</p>`; };
+  const noBuild = why => { built = null; pickCountry(cc.value); $('#bd-head').innerHTML = ''; $('#bd-five').innerHTML = ''; $('#build').innerHTML = `<p class="bd-why">${why}</p>`; };
   const builder = (ds, lo, mid, hi, rs, payers) => {
     const co = WEALTH[ds.slug]; if (!co.packages || !co.packages.length) return noBuild('No priced list for this country yet.');
     const year = Math.max(...co.packages.map(p => p.year)), P = co.prices;
-    const toNow = y => P[year].index / P[y].index, have = mid * toNow(ds.year);
+    const toNow = y => P[year].index / P[y].index;
+    // Year by year, in today's prices. The brackets' share follows the middle case; what a cap takes is an upper bound.
+    const path = revPath(ds, rs, growth), o = revenueAt(ds, rs, 7), t1 = path[0].tax;
+    const yrs = path.map((x, i) => ({tax: (t1 > 0 ? mid * x.tax / t1 : 0) * toNow(ds.year), cap: o.cap && i && path[0].over > 0 ? x.over * o.once / path[0].over * toNow(ds.year) : 0}));
+    const ref = o.cap ? 1 : 0, have = yrs[ref].tax + yrs[ref].cap, capped = yrs[ref].cap;
+    const top = Math.max(...yrs.map(y => y.tax + y.cap)) || 1;
+    $('#bd-five').innerHTML = `<div class="bd-five" role="img" aria-label="Revenue over ${REV_YEARS} years: ${yrs.map((y, i) => `year ${i + 1}, ${big(ds.currency, y.tax + y.cap)}`).join('; ')}">${yrs.map((y, i) =>
+      `<div title="${y.cap ? `Rates ${big(ds.currency, y.tax)}, cap at most ${big(ds.currency, y.cap)}` : `About ${big(ds.currency, y.tax)}`}"><b>${big(ds.currency, y.tax + y.cap)}</b><span>${y.cap ? `<i class="c" style="height:${y.cap / top * 60}px"></i>` : ''}<i style="height:${y.tax / top * 60}px"></i></span><em>Year ${i + 1}</em></div>`).join('')}</div>
+      <p class="fine bd-who">${big(ds.currency, yrs.reduce((a, y) => a + y.tax + y.cap, 0))} over ${REV_YEARS} years${o.cap ? `. Lighter: what the cap takes as fortunes grow past it, at most. Year 1 also takes at most ${big(ds.currency, o.once * toNow(ds.year))} once` : ''}.</p>`;
     const price = p => p.amount * toNow(p.year);
     const chosen = co.packages.filter(p => stack.get(p.id) > 0).map(p => [p, Math.min(p.max, stack.get(p.id))]);
     const spent = chosen.reduce((s, [p, n]) => s + price(p) * n, 0), left = have - spent;
@@ -2203,15 +2262,15 @@ function calcPage(params) {
     let fix = null;
     if (spent && left >= 0) verdict = `<p class="bd-v"><b>Paid for.</b> ${big(ds.currency, spent)} used, <b>${big(ds.currency, left)}</b> still to spend every year.</p>`;
     if (left < 0) {
-      const need = spent / toNow(ds.year), up = ratesFor(ds, rs, need), low = lowerFor(ds, rs);
+      const need = (spent - capped) / toNow(ds.year), up = ratesFor(ds, rs, need), low = lowerFor(ds, rs);
       fix = up || low;
       verdict = `<p class="bd-v bd-short"><b>${big(ds.currency, -left)} short.</b> ${up ? `${esc(taxText(ds, up))} would cover it.` : 'No top rate up to 10% covers it on this threshold.'}</p>`
         + (up ? `<button type="button" class="btn" data-fix>Raise the tax to pay for it</button>` : low ? `<button type="button" class="btn" data-fix>Tax from ${esc(rmoney(ds, low[0][0]))} instead</button>` : '');
     }
     built = {fix, ds};
     pickCountry(ds.currency);
-    $('#bd-head').innerHTML = `<p class="bd-sum"><b>${big(ds.currency, have)}</b> a year</p>
-      <p class="fine bd-who">From about ${esc(about(payers))} ${UNITS[ds.unit]}. Estimate: ${big(ds.currency, lo * toNow(ds.year))} to ${big(ds.currency, hi * toNow(ds.year))}.</p>`;
+    $('#bd-head').innerHTML = `<p class="bd-sum"><b>${big(ds.currency, have)}</b> ${o.cap ? 'in year two' : 'the first year'}</p>
+      <p class="fine bd-who">From about ${esc(about(payers))} ${UNITS[ds.unit]}. Estimate: ${big(ds.currency, lo * toNow(ds.year) * (mid > 0 ? (have - capped) / (mid * toNow(ds.year)) : 1) + capped)} to ${big(ds.currency, hi * toNow(ds.year) * (mid > 0 ? (have - capped) / (mid * toNow(ds.year)) : 1) + capped)}.</p>`;
     const card = p => {
       const n = Math.min(p.max, stack.get(p.id) || 0), m = Math.max(n, 1), units = p.base * p.share * m, shown = open.has(p.id);
       const detail = p.detail ? p.detail : p.share >= 1 ? `All ${count(p.base)} pupils, every school day` : p.each && p.unit ? `${count(units)} ${p.unit}, on top of ${count(p.base)}` : p.each ? `For all ${count(p.base)} pupils` : `On top of ${big(ds.currency, p.base)} a year today`;
@@ -2255,7 +2314,7 @@ function calcPage(params) {
     if (r0.extShare > 0.005) warn.push(`${Math.round(r0.extShare * 100)}% of the no-response figure comes from brackets above ${rmoney(ds, ds.anchors[ds.anchors.length - 1][0])}, beyond our last sourced figure. That part is extended from the trend and is the least certain.`);
     else if (r0.payersOut) warn.push(`The count of payers is extended beyond our last sourced figure.`);
     if (lo <= 0) warn.push(`In the high-avoidance case the response is larger than the whole tax base, so the model gives zero. That is a limit of the model at this rate, not a finding that the tax would raise nothing.`);
-    if (r0.maxRate > 0.03) warn.push(`Rates above 3% are beyond what studies of real wealth taxes have measured (they cover about 1% to 2%), so treat the range as a rough guide.`);
+    if (r0.maxRate > 0.03 && !r0.cap) warn.push(`Rates above 3% are beyond what studies of real wealth taxes have measured (they cover about 1% to 2%), so treat the range as a rough guide.`);
     box.innerHTML = `${head}
       <div class="calc-stats rv-stats"><div><span class="kicker">Per year, full range</span><b>${esc(rmoney(ds, lo))} to ${esc(rmoney(ds, hi))}</b></div>
         <div><span class="kicker">Middle case</span><b>${esc(rmoney(ds, mid))}</b></div>
@@ -2266,6 +2325,7 @@ function calcPage(params) {
       ${warn.map(w => `<p class="calc-err rv-warn" style="margin-top:8px">${esc(w)}</p>`).join('')}${pick}
       <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>`;
     builder(ds, lo, mid, hi, rs, r0.payers);
+    if (r0.cap) $('#bd-head').insertAdjacentHTML('beforeend', `<p class="bd-once"><b>Cap at ${esc(rmoney(ds, r0.cap))}:</b> everything above it is taken, and again each year as fortunes grow past it.</p>`);
     if (warn.length) $('#bd-head').insertAdjacentHTML('beforeend', '<p class="fine bd-who">A rough figure at these settings. See the estimate in detail below.</p>');
     // One yearly figure per case, in the dataset's currency: what a later comparison with national costs (teachers, nurses, hospital beds) reads.
     window.WTS_REVENUE = {country: ds.slug, dataset: ds.id, currency: ds.currency, wealth_year: ds.year, unit: ds.unit, payers: r0.payers, rows: rs,
@@ -2303,8 +2363,10 @@ function calcPage(params) {
     <p>We run each published scheme through the model with the response that study assumed, and show both numbers. Where ours differs, the last column says why. Differences come from the data (an older year, a different survey), from how the study treated avoidance, and from reading a scheme's rates; they are not hidden.</p>
     <div class="calc-tw"><table class="calc-t rv-check"><thead><tr><th scope="col">Published estimate</th><th scope="col">Published, per year</th><th scope="col">Ours, same assumption</th><th scope="col">Difference</th><th scope="col">Assumption and gap</th></tr></thead><tbody>${rowsHtml || '<tr><td colspan="5">Loading…</td></tr>'}</tbody></table></div>
     <p class="fine">Figures are in each study's own currency and year. Where a source quotes a ten-year total we compare a single year, because that is what the model produces.</p>
-    <h3>6. What it leaves out</h3>
-    <p>Growth in wealth since the data year, so older data understate what the tax would raise today. The cost of collecting the tax. Any effect on investment, growth or other taxes. Valuation disputes beyond what each study allowed for. These are choices of a simple model, with the assumptions on the page, so that anyone can check the arithmetic. If you find a number that is wrong or a better source, <a href="/feedback">tell us</a>.</p>`;
+    <h3>6. Five years</h3>
+    <p>The chart under the figure follows the same fortunes for five years. Each year they pay the tax, what is left grows, and they pay again. The default growth, 7.5% a year after inflation, is the pre-tax return to the wealth of the very rich over four decades in <a href="https://gabriel-zucman.eu/files/report-g20.pdf" rel="noopener">Gabriel Zucman's report to the G20 (June 2024)</a>. Smaller fortunes have usually grown more slowly, so change the figure to see what difference it makes. Avoidance is held at the first year's share. A cap takes everything above it, then what grows past it, and that part is shown as an upper bound. Figures are in today's prices. Fortunes below the first published point of the data are not followed.</p>
+    <h3>7. What it leaves out</h3>
+    <p>Growth in wealth between the data year and today, so older data understate what the tax would raise today. The cost of collecting the tax. Any effect on investment, growth or other taxes. Valuation disputes beyond what each study allowed for. These are choices of a simple model, with the assumptions on the page, so that anyone can check the arithmetic. If you find a number that is wrong or a better source, <a href="/feedback">tell us</a>.</p>`;
     const withCosts = Object.entries(WEALTH || {}).filter(([k, c]) => k === mslug && c.costs && c.costs.length);
     if (withCosts.length) sec.insertAdjacentHTML('beforeend', `<div id="cost-method"><h2 style="margin-top:44px">What the money could pay for: how the comparison is made</h2>
     <p class="lede">The calculator prices things a reader can pick, such as more teachers or nurses, at what they cost in the same country, against today's totals. It shows the scale of the money. It is not a spending plan, and not a forecast: the tax would have to be passed, collected and spent, and every item below is a bill that comes back each year.</p>
@@ -2351,17 +2413,19 @@ function calcPage(params) {
   };
   const chart = (rs, md, w, eff) => {
     const W = 420, H = 290, L = 46, R = 14, T = 18, B = 40, pw = W - L - R, ph = H - T - B;
-    const pts = sample(rs, md), mx = Math.max(...pts.map(p => p[1]));
+    const capAt = (rs.find(r => r[1] >= REV_CAP) || [Infinity])[0];
+    const all = sample(rs, md), pts = all.filter(p => p[0] <= capAt), mx = Math.max(0.5, ...pts.map(p => p[1]), w <= capAt ? eff : 0);
     const ymax = [1, 2, 4, 8, 12, 20, 40, 100].find(v => v >= mx * 1.1) || 100;
     const X = v => L + pw * (Math.log10(Math.min(CALC_MAX, Math.max(CALC_MIN, v))) - 6) / 5, Y = v => T + ph * (1 - v / ymax);
     const d = pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join('');
     const xs = [[1e6, '1M'], [1e7, '10M'], [1e8, '100M'], [1e9, '1bn'], [1e10, '10bn'], [1e11, '100bn']];
     const yt = [0, 1, 2, 3, 4].map(i => ymax * i / 4), yl = v => (+v.toFixed(v >= 1 ? 1 : 2)) + '%';
-    const mxp = X(w), myp = Y(eff), right = mxp > W * 0.6, below = myp < T + 26;
-    return `<svg class="calc-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chart: share of total wealth paid as tax, from 0% at 1 million to ${calcPct(pts[pts.length - 1][1])}% at 100 billion. Your fortune of ${esc(money(w))} pays ${calcPct(eff)}%.">
+    const mxp = X(w), myp = Y(Math.min(eff, ymax)), right = mxp > W * 0.6, below = myp < T + 26;
+    return `<svg class="calc-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chart: share of total wealth paid as tax, from 0% at 1 million to ${calcPct(pts[pts.length - 1][1])}% at 100 billion${capAt < CALC_MAX ? ', capped' : ''}. Your fortune of ${esc(money(w))} pays ${calcPct(eff)}%.">
       ${yt.map(v => `<line class="cg" x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text class="ct" x="${L - 6}" y="${(Y(v) + 4).toFixed(1)}" text-anchor="end">${yl(v)}</text>`).join('')}
       ${xs.map(([v, l]) => `<line class="cg" x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${T}" y2="${T + ph}"/><text class="ct" x="${X(v).toFixed(1)}" y="${H - B + 18}" text-anchor="${v === 1e11 ? 'end' : 'middle'}">${l}</text>`).join('')}
       <text class="ct" x="${L + pw / 2}" y="${H - 4}" text-anchor="middle">Net wealth (log scale)</text>
+      ${capAt < CALC_MAX ? `<rect class="ccap" x="${X(capAt).toFixed(1)}" y="${T}" width="${(L + pw - X(capAt)).toFixed(1)}" height="${ph}"/><text class="ct cy" x="${((X(capAt) + L + pw) / 2).toFixed(1)}" y="${T + 16}" text-anchor="middle">Cap</text>` : ''}
       <path class="cl" d="${d}"/>
       <line class="cm" x1="${mxp.toFixed(1)}" x2="${mxp.toFixed(1)}" y1="${T}" y2="${T + ph}"/>
       <circle class="cd" cx="${mxp.toFixed(1)}" cy="${myp.toFixed(1)}" r="5"/>
@@ -2383,9 +2447,10 @@ function calcPage(params) {
     cs.setAttribute('aria-valuetext', money(wealth));
     const tax = calcTax(rs, mode, wealth), eff = wealth ? tax / wealth * 100 : 0, marg = calcMarginal(rs, wealth);
     const first = rs[0][0];
-    const line = tax === 0 ? (wealth > first ? 'This bracket has a 0% rate here, so nothing is due.' : `A fortune of ${money(wealth)} is below the first threshold of ${money(first)} and pays nothing.`)
+    const capAt = (rs.find(r => r[1] >= REV_CAP) || [Infinity])[0];
+    const line = wealth > capAt ? `A fortune of ${money(wealth)} is over the cap: it pays ${money(tax)} the first year and keeps ${money(wealth - tax)}.` : tax === 0 ? (wealth > first ? 'This bracket has a 0% rate here, so nothing is due.' : `A fortune of ${money(wealth)} is below the first threshold of ${money(first)} and pays nothing.`)
       : `A fortune of ${money(wealth)} pays ${money(tax)} a year, ${calcPct(eff)}% of everything it owns.`;
-    res.innerHTML = `<p class="bd-you">${esc(line)}${tax ? ` Marginal rate ${+marg.toFixed(2)}%.` : ''}</p>`;
+    res.innerHTML = `<p class="bd-you">${esc(line)}${tax && wealth <= capAt ? ` Marginal rate ${+marg.toFixed(2)}%.` : ''}</p>`;
     const base = [0.9, 1.01, 1.5, 5, 100].map(f => +(first * f).toPrecision(3));
     const exs = [['Your wealth', wealth]].concat(base.map(v => [calcShort(v), v]));
     ex.innerHTML = `<table class="calc-t"><thead><tr><th scope="col">Net wealth</th><th scope="col">Tax per year</th><th scope="col">Share of wealth</th></tr></thead><tbody>${exs.map(([l, v], i) => {
@@ -2394,6 +2459,7 @@ function calcPage(params) {
     // The address holds the state, so the result can be shared.
     const q = new URLSearchParams({w: String(Math.round(wealth * 100) / 100), b: rs.map(r => r[0] + ':' + r[1]).join(','), c: urlCur()});
     if (stack.size) q.set('s', stackParam());
+    if (growth !== REV_GROWTH) q.set('g', String(growth));
     history.replaceState(null, '', '/calculator?' + q.toString().replace(/%3A/g, ':').replace(/%2C/g, ',') + location.hash);
     $('#c-share').href = location.pathname + location.search;
     const hit = CALC_PRESETS.find(x => JSON.stringify(x.rows) === JSON.stringify(rs)); $('#cp').value = hit ? hit.id : '';
@@ -2437,6 +2503,7 @@ function calcPage(params) {
   cs.addEventListener('input', () => { cw.value = fromSlider(+cs.value).toLocaleString('en'); update('slider'); });
   cc.addEventListener('change', () => { $('#co-wrap').hidden = cc.value !== 'OTHER'; if (cc.value === 'OTHER') co.focus(); update(); });
   co.addEventListener('input', () => update());
+  $('#cg').addEventListener('input', e => { const v = Number(e.target.value.trim().replace(',', '.')); if (e.target.value.trim() && v >= -10 && v <= 20) { growth = v; update(); } });
   cb.addEventListener('input', () => update());
   cb.addEventListener('change', e => { const v = parseAmount(e.target.value); if (e.target.dataset.k === 't' && v >= 0) e.target.value = v.toLocaleString('en', {maximumFractionDigits: 2}); });
   cb.addEventListener('click', e => {
