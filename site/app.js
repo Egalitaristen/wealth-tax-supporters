@@ -2217,12 +2217,12 @@ function calcPage(params) {
       <p class="bd-who">Paid by about ${esc(about(payers))} ${UNITS[ds.unit]}. <a href="#c-rates">Change the tax</a></p>
       <div class="bd-bar" role="img" aria-label="${big(ds.currency, spent)} of ${big(ds.currency, have)} used">${chosen.map(([p, n]) => `<span style="width:${price(p) * n / whole * 100}%" title="${esc(title(p, n))}"></span>`).join('')}${left < 0 ? `<i style="left:${have / whole * 100}%"></i>` : ''}</div>
       ${verdict}
-      <ul class="bd-cards">${co.packages.map(p => {
+      ${[...new Set(co.packages.map(p => p.kind))].map(kind => `<h2 class="bd-kind">${esc(kind)}</h2><ul class="bd-cards">${co.packages.filter(p => p.kind === kind).map(p => {
         const n = Math.min(p.max, stack.get(p.id) || 0), m = Math.max(n, 1), units = p.base * p.share * m;
-        const detail = p.share >= 1 ? `All ${count(p.base)} pupils, every school day` : p.each && p.unit ? `${count(units)} ${p.unit}, on top of ${count(p.base)}` : p.each ? `For all ${count(p.base)} pupils` : `On top of ${big(ds.currency, p.base)} a year today`;
+        const detail = p.detail ? p.detail : p.share >= 1 ? `All ${count(p.base)} pupils, every school day` : p.each && p.unit ? `${count(units)} ${p.unit}, on top of ${count(p.base)}` : p.each ? `For all ${count(p.base)} pupils` : `On top of ${big(ds.currency, p.base)} a year today`;
         return `<li class="${n ? 'on' : ''}"><b class="bd-cost">${big(ds.currency, price(p) * m)}</b><span class="bd-title">${esc(title(p, m))}</span><span class="fine">${esc(detail)}</span>
           <span class="bd-ctl">${n ? `<button type="button" class="btn sm ghost" data-less="${esc(p.id)}" aria-label="Less: ${esc(title(p, 1))}">−</button><span aria-live="polite">${n > 1 ? '×' + n : 'Added'}</span>` : ''}<button type="button" class="btn sm${n ? ' ghost' : ''}" data-more="${esc(p.id)}" aria-label="Add: ${esc(title(p, 1))}"${n >= p.max ? ' disabled' : ''}>${n ? '+' : 'Add'}</button></span></li>`;
-      }).join('')}</ul>
+      }).join('')}</ul>`).join('')}
       <p class="fine bd-note">Each is a bill that comes back every year, and the tax brings the money in every year. An estimate, not a forecast: ${big(ds.currency, lo * toNow(ds.year))} to ${big(ds.currency, hi * toNow(ds.year))} depending on how much is hidden or moved. ${ds.slug === 'united-kingdom' ? 'School and NHS figures are for England. ' : ''}In ${year} prices, on wealth data from ${ds.year}. <a href="#cost-method">Sources and method</a></p>`;
   };
   const revBox = rs => {

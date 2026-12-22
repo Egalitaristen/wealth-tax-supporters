@@ -23,9 +23,9 @@ A card that cannot meet them is left out for that country.
 | Make it free | what users pay today (fees, fares, charges) | all of it | public transport, school lunches, tuition |
 | Tax cut | static revenue forgone, from official tax statistics | scrap, or halve | income tax on pensions; on the lower half of earners |
 | Build | homes or places per year x public cost of one | a round number per year | social, council or public housing |
-| Bring it back | (level in the baseline year, in today's prices and per head) minus today | back to the baseline | police, youth services, libraries, legal aid |
+| Bring it back | (level in the baseline year, in today's prices) minus today | back to the baseline | police, youth services, libraries, legal aid |
 
-**Baseline year for "bring it back":** one year per country, fixed before the figures are looked up: the last budget year before that country's main round of cuts (United Kingdom: 2009-10). Every "bring it back" card in the country uses it, including the ones where the difference turns out small. A service that has not fallen gets no card.
+**Baseline year for "bring it back":** one year per country, fixed before the figures are looked up: the last budget year before that country's main round of cuts (United Kingdom: 2009-10). Every "bring it back" card in the country uses it, including the ones where the difference turns out small. A service that has not fallen gets no card. Population growth since the baseline is not counted, so these cards are on the low side.
 
 ## Country names
 
@@ -34,5 +34,13 @@ Titles use the country's own words ("council homes", "public housing", "HLM"). T
 ## Not yet meeting the rules
 
 - `uk-lunch` counts the whole bill, including pupils already fed free (rule 2).
+- `uk-tuition` counts all fee loans, although some are never repaid (rule 2). Said on the page.
+- `uk-tax-pensioners` is all income tax paid by people over pension age; no official figure separates the tax on pensions.
 - `uk-nurses` uses a research institute because NHS Digital refused the request (allowed by rule 5, said on the page).
-- The "Make it free" and "Tax cut" kinds need a step that `packages.csv` cannot yet express in words ("halve", "scrap").
+
+## Looked for and left out (December 2026)
+
+- Social housing: no official total cost of building a home was found for either country.
+- Police (UK): officer numbers are not below 2010. Legal aid and per-student college funding (US): not below 2008 on the figures read.
+- Youth services and children's centres (UK), libraries (US): no comparable official figure for both years was read.
+- Free public transport and tax on pensions (US): the official sources refused or do not publish the figure.

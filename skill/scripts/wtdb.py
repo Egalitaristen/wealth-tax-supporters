@@ -665,7 +665,7 @@ def _num(x):
 
 COST_COLS = ["cost_id", "label", "unit", "cost", "currency", "cost_year", "period", "includes", "excludes", "derived", "formula", "source_url",
              "other_sources", "source_ref", "note"]
-PACKAGE_COLS = ["package_id", "title", "unit_word", "cost_id", "base", "share", "max_steps", "currency", "cost_year", "base_date",
+PACKAGE_COLS = ["package_id", "kind", "title", "detail", "unit_word", "cost_id", "base", "share", "max_steps", "currency", "cost_year", "base_date",
                 "source_url", "source_ref", "note"]
 COST_PRICE_COLS = ["year", "index", "base", "measure", "derived", "source_url", "source_ref", "note"]
 
@@ -738,7 +738,7 @@ def check_costs(d, wealth_years, wealth_currencies):
         by_id = {c["cost_id"]: c for c in costs}
         for i, p in enumerate(packages, start=2):
             w = f"packages.csv line {i} ({p['package_id'] or 'no id'})"
-            errs += [f"{w}: missing {k}" for k in PACKAGE_COLS if k not in ("unit_word", "cost_id") and not p[k]]
+            errs += [f"{w}: missing {k}" for k in PACKAGE_COLS if k not in ("unit_word", "cost_id", "detail") and not p[k]]
             if not all((_num(p[k]) or 0) > 0 for k in ("base", "share", "max_steps")):
                 errs.append(f"{w}: base, share and max_steps must be positive numbers")
             c = by_id.get(p["cost_id"])

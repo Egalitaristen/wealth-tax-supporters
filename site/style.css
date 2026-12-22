@@ -1059,6 +1059,8 @@ body:not(.ready) .foot { visibility: hidden; }
 .bd-v { margin: 0 0 8px; font-size: 18px; }
 .bd-short b { color: var(--signal); }
 .bd-cards { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.bd-kind { font: 400 22px/1.1 var(--serif); margin: 18px 0 0; }
+.bd-kind + .bd-cards { margin-top: 8px; }
 .bd-cards li { display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--rule-2); background: var(--card); padding: 14px; }
 .bd-cards li.on { border-color: var(--signal); box-shadow: inset 0 0 0 1px var(--signal); }
 .bd-cost { font: 400 32px/1 var(--serif); font-variant-numeric: tabular-nums; }
