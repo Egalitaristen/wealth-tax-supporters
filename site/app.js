@@ -157,6 +157,7 @@ async function render(fresh) {
     else if (parts[0] === 'directory' && parts.length === 2 && typeFromSlug(parts[1])) { params.set('type', typeFromSlug(parts[1])); await globalDirectory(W, params); }
     else if ((parts[0] === 'contribute' || parts[0] === 'suggest') && parts.length === 1) contributePage(W, params);
     else if (parts[0] === 'calculator' && parts.length === 1) calcPage(params);
+    else if (parts[0] === 'wealth-inequality' && parts.length === 1) await inequalityPage(params);
     else if (parts[0] === 'feedback' && parts.length === 1) feedbackPage(params);
     else if (parts[0] === 'report' && parts.length === 1) reportPage(params);
     else if (parts[0] === 'quiz' && parts.length === 1) await quizPage();
@@ -167,7 +168,7 @@ async function render(fresh) {
     else if (country && parts.length === 3 && parts[1] === 'seats') { params.set('level', parts[2]); await countryPage(country.slug, params, 'seats'); }
     else if (country && parts.length === 2) await personPage(country.slug, parts[1]);
     else notFound();
-    const navKey = {countries: '/countries', parliaments: '/parliaments', directory: '/directory', arguments: '/arguments', resources: '/resources', calculator: '/calculator', method: '/method', about: '/about', changelog: '/changelog', contribute: '/contribute', suggest: '/contribute', feedback: '/feedback', report: '/feedback', quiz: '/quiz', certificate: '/quiz', volunteer: '/quiz'}[parts[0]] || null;
+    const navKey = {countries: '/countries', parliaments: '/parliaments', directory: '/directory', arguments: '/arguments', resources: '/resources', calculator: '/calculator', 'wealth-inequality': '/wealth-inequality', method: '/method', about: '/about', changelog: '/changelog', contribute: '/contribute', suggest: '/contribute', feedback: '/feedback', report: '/feedback', quiz: '/quiz', certificate: '/quiz', volunteer: '/quiz'}[parts[0]] || null;
     if (navKey) $$('.nav a, .fb-link').forEach(a => { if (a.getAttribute('href') === navKey) a.setAttribute('aria-current', 'page'); });
   } catch (err) {
     console.error(err);
@@ -1983,6 +1984,81 @@ function msHtml(id, what, searchPh) {
     <div class="ms-panel">${searchPh ? `<input class="field ms-s" type="search" placeholder="${searchPh}" aria-label="${searchPh}" autocomplete="off">` : ''}
       <div class="ms-opts" role="group" aria-labelledby="${id}-l"></div>
       <button type="button" class="ms-clear" hidden>Clear ${what}</button></div></details>`;
+}
+
+// ---------- the Wealth Inequality Database ----------
+// Net wealth by tenth from /data/inequality.json (built from inequality/). Published figures are shown as published; where we have our own
+// estimate it leads, with the published figure beside it. Below zero is drawn leftwards from the zero line, never floored.
+async function inequalityPage(params) {
+  setTitle('Wealth Inequality Database');
+  const D = await getJSON('/data/inequality.json');
+  let slug = D[params.get('c')] ? params.get('c') : 'netherlands';
+  const money = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, maximumFractionDigits: 0}).format(Math.abs(v));
+  const pct = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(1) + '%';
+  const latest = c => Object.keys(c.years).sort().pop();
+  const estimate = (c, year, tenth) => c.estimates[year] && c.estimates[year][tenth];
+  const bn = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, minimumFractionDigits: 2, maximumFractionDigits: 2}).format(Math.abs(v) / 1e9) + 'bn';
+  // rows of [label, value, text, title]; one zero line, the scale set by the rows shown
+  const bars = (rows, label) => {
+    const lo = Math.min(0, ...rows.map(r => r[1])), hi = Math.max(0, ...rows.map(r => r[1])), span = hi - lo || 1, zero = -lo / span * 100;
+    return `<div class="wi-bars" role="table" aria-label="${esc(label)}">${rows.map(([name, v, text, title]) => `<div class="wi-row" role="row" title="${esc(title || name + ': ' + text)}">
+      <span role="rowheader">${esc(name)}</span>
+      <span class="wi-track" role="cell" aria-hidden="true"><i class="${v < 0 ? 'neg' : 'pos'}" style="left:${v < 0 ? zero + v / span * 100 : zero}%;width:${Math.max(Math.abs(v) / span * 100, v ? .4 : 0)}%"></i><b style="left:${zero}%"></b></span>
+      <span class="wi-val${v < 0 ? ' neg' : ''}" role="cell">${esc(text)}</span></div>`).join('')}</div>`;
+  };
+  const poorest = bars(Object.values(D).map(c => { const y = latest(c), t = c.years[y][0]; return [`${c.name} ${y}`, t[2], pct(t[2]), `${c.name} ${y}: ${money(t[1], c.currency)} on average, ${pct(t[2])} of all net wealth (published)`]; })
+    .sort((a, b) => a[1] - b[1]), 'Share of all net wealth held by the poorest tenth');
+  const fields = [...new Set(Object.values(D).flatMap(c => Object.keys(c.definitions)))];
+  main.innerHTML = `<div class="wrap fade wi">
+    <div class="page-head"><div class="kicker">Preliminary</div><h1>Wealth Inequality <em>Database</em></h1>
+      <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
+    <section><h2>The poorest tenth, as published</h2>
+      <p>Its share of all net wealth. A negative share means the tenth owes more than it owns.</p>${poorest}
+      <p class="fine">The offices do not count the same things, so compare with care. <a href="#wi-counted">What each one counts</a>.</p></section>
+    <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>
+      <div id="wi-country"></div></section>
+    <section id="wi-counted"><h2>What each source counts</h2>
+      <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col"></th>${Object.values(D).map(c => `<th scope="col">${esc(c.name)}</th>`).join('')}</tr></thead>
+      <tbody><tr><th scope="row">Unit</th>${Object.values(D).map(c => `<td>${esc(c.unit)}</td>`).join('')}</tr>
+      ${fields.map(f => `<tr><th scope="row">${esc(f)}</th>${Object.values(D).map(c => `<td>${esc(c.definitions[f] || 'Not stated')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>
+    <section><h2>How we work</h2>
+      <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals.</p>
+      <p><b>Our estimate</b> takes the published total and subtracts debts the source says, or we know, it does not record. Each step is listed with its source. Where no source gives an amount or says who owes it, we assume one, mark it as an assumption, and show a low and a high case. The tenths are not re-sorted after the debts are added.</p>
+      <p><b>This is a first version.</b> Four countries, one estimate, and that estimate rests mostly on assumptions. If you work with household wealth data and can replace one of them with evidence, <a href="/feedback">please tell us</a>.</p>
+      <p>Download: <a href="/data/wealth-inequality-tenths.csv" download>every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>the adjustments behind our estimate (CSV)</a></p></section>
+  </div>`;
+  const draw = () => {
+    const c = D[slug], year = Object.keys(c.estimates).sort().pop() || latest(c), T = c.years[year], cur = c.currency, est = estimate(c, year, '1');
+    $$('.wi-pick [data-c]').forEach(b => { b.classList.toggle('on', b.dataset.c === slug); b.setAttribute('aria-pressed', b.dataset.c === slug); });
+    const value = i => { const e = estimate(c, year, String(i + 1)); return e ? e.mean[1] : T[i][1]; };
+    const rows = (from, to) => T.slice(from, to).map((t, k) => { const i = from + k, e = estimate(c, year, String(i + 1));
+      return [i === 0 ? 'Poorest tenth' : i === 9 ? 'Richest tenth' : `Tenth ${i + 1}`, value(i), money(value(i), cur) + (e ? ' *' : ''),
+        e ? `Our estimate, range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. Published: ${money(t[1], cur)}` : `Published: ${money(t[1], cur)}, ${pct(t[2])} of all net wealth`]; });
+    const lead = [0, 1].map(i => { const e = estimate(c, year, String(i + 1)), name = i ? 'Second tenth' : 'Poorest tenth';
+      return `<div><span class="kicker">${name}, average${e ? ', our estimate' : ', as published'}</span><b class="${value(i) < 0 ? 'neg' : ''}">${money(value(i), cur)}</b>
+        <span class="fine">${e ? `Range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. Published: ${money(T[i][1], cur)}` : `${pct(T[i][2])} of all net wealth. We have no estimate of our own yet`}</span></div>`; }).join('');
+    const bridge = est ? `<h3>From the published figure to ours, poorest tenth</h3>
+      <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step, combined for the tenth</th><th scope="col">Low</th><th scope="col">Central</th><th scope="col">High</th><th scope="col">Basis</th></tr></thead><tbody>
+      <tr><th scope="row">Published net wealth</th>${[0, 1, 2].map(() => `<td>${bn(T[0][3] * 1e6, cur)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
+      ${est.items.map(it => `<tr><th scope="row">${esc(it.label)} not recorded</th>${it.missing_bn.map(m => `<td>${bn(-m * 1e9, cur)}</td>`).join('')}<td>${it.basis === 'assumption' ? '<b>Assumption.</b> ' : ''}${esc(it.note)}${it.url ? ` <a href="${esc(it.url)}" rel="noopener">Source</a>` : ''}</td></tr>`).join('')}
+      <tr><th scope="row">Our estimate</th>${est.missing_bn.map(m => `<td><b>${bn(T[0][3] * 1e6 - m * 1e9, cur)}</b></td>`).join('')}<td></td></tr></tbody></table></div>` : '';
+    const years = Object.keys(c.years).sort(), shares = years.map(y => c.years[y][0][2]), depth = Math.min(...shares, -0.1);
+    $('#wi-country').innerHTML = `<h2>${esc(c.name)}, ${year}</h2><p class="fine">${esc(c.kind)}. ${esc(c.unit[0].toUpperCase() + c.unit.slice(1))}, ranked by net wealth. <a href="${esc(c.url)}" rel="noopener">${esc(c.source)}</a>.${year < latest(c) ? ` Shown for ${year}, the year our estimate covers; ${latest(c)} is published.` : ''}</p>
+      <div class="wi-lead">${lead}</div>
+      <h3>The bottom half, on its own scale</h3>${bars(rows(0, 5), 'Average net wealth, bottom five tenths')}
+      <h3>All ten tenths</h3>${bars(rows(0, 10), 'Average net wealth by tenth')}
+      ${Object.keys(c.estimates[year] || {}).length ? '<p class="fine">* Our estimate. The other tenths are as published.</p>' : ''}
+      ${bridge}
+      <h3>The poorest tenth over time</h3><p class="fine">Its share of all net wealth, as published, ${years[0]} to ${years[years.length - 1]}. Longer bars go further below zero.</p>
+      <div class="wi-years" role="img" aria-label="Poorest tenth's share of net wealth: ${years.map((y, i) => `${y} ${pct(shares[i])}`).join(', ')}">${years.map((y, i) => `<span title="${y}: ${pct(shares[i])}"><i style="height:${Math.max(0, shares[i] / depth) * 100}%"></i></span>`).join('')}</div>
+      <p class="fine wi-ends"><span>${years[0]}: ${pct(shares[0])}</span><span>Lowest: ${pct(Math.min(...shares))}</span><span>${years[years.length - 1]}: ${pct(shares[shares.length - 1])}</span></p>
+      ${c.caveats.map(t => `<p class="fine">${esc(t)}</p>`).join('')}`;
+  };
+  $('.wi-pick').addEventListener('click', e => {
+    const b = e.target.closest('[data-c]'); if (!b) return;
+    slug = b.dataset.c; history.replaceState(null, '', '/wealth-inequality?c=' + slug); draw();
+  });
+  draw();
 }
 
 // ---------- the bracket calculator ----------
