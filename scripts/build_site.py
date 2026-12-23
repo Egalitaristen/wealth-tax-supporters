@@ -493,6 +493,20 @@ def load_inequality():
     return countries
 
 
+HFCS_NAMES = dict(BE="Belgium", CZ="Czechia", DE="Germany", EE="Estonia", IE="Ireland", GR="Greece", ES="Spain", FR="France", HR="Croatia", IT="Italy",
+                  CY="Cyprus", LV="Latvia", LT="Lithuania", LU="Luxembourg", HU="Hungary", MT="Malta", NL="Netherlands", AT="Austria", PT="Portugal",
+                  SI="Slovenia", SK="Slovakia", FI="Finland")
+
+
+def load_fifths():
+    """The euro-area survey's groups by country (inequality/fifths.csv): coarser than the tenths, so kept and shown apart."""
+    out = {}
+    for r in csv.DictReader(open(ROOT / "inequality" / "fifths.csv", encoding="utf-8", newline="")):
+        c = out.setdefault(r["country"], dict(name=HFCS_NAMES[r["country"]], year=int(r["year"]), below=float(r["below_zero_pct"]), groups=[]))
+        c["groups"].append([r["group"], int(r["mean"]), float(r["share_pct"])])
+    return list(out.values())
+
+
 def load_resources(countries, people):
     """Polls (from each country's meta.json) and the papers, reports and bills in data/resources.json, as one list for the Resources page.
     `people` maps (country folder, actor id) to a name, so a resource can link its authors and sponsors to their profiles."""
@@ -2096,7 +2110,8 @@ def main():
     json.dump(dict(paths=paths), open(out / "data" / "map.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(load_wealth(), open(out / "data" / "wealth.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(load_inequality(), open(out / "data" / "inequality.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
-    for name in ("tenths", "adjustments"):  # the downloads
+    json.dump(load_fifths(), open(out / "data" / "inequality-fifths.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    for name in ("tenths", "adjustments", "fifths"):  # the downloads
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
     json.dump(dict(people=index, places=places), open(out / "data" / "index.json", "w", encoding="utf-8"),
               separators=(",", ":"), ensure_ascii=False)

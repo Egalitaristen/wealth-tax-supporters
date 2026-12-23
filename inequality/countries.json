@@ -112,5 +112,28 @@
    "It is a sample: 4,360 families in the public file, about 360 of them below zero.",
    "Without cars and retirement accounts: both are taken out of assets, car loans stay as debt, and families are ranked again."
   ]
+ },
+ "canada": {
+  "name": "Canada",
+  "currency": "CAD",
+  "unit": "families and single people",
+  "kind": "A sample survey, some years",
+  "source": "Statistics Canada, table 11-10-0075 (Survey of Financial Security)",
+  "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110007501",
+  "licence": "Statistics Canada Open Licence",
+  "definitions": {
+   "Homes": "Counted",
+   "Bank deposits": "Counted",
+   "Debt": "All mortgage and other debt",
+   "Cars and household goods": "Counted among non-financial assets",
+   "Pensions": "Counted, including employer pension plans",
+   "Business shares": "Counted (equity in business)",
+   "Cash": "Not stated",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "Counting employer pensions lifts the lower tenths compared with countries that leave them out.",
+   "A sample survey; Statistics Canada publishes confidence intervals with each figure."
+  ]
  }
 }
