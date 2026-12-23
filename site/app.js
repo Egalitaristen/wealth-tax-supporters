@@ -2249,16 +2249,18 @@ function calcPage(params) {
     const path = revPath(ds, rs, growth), o = revenueAt(ds, rs, 7), t1 = path[0].tax;
     const yrs = path.map((x, i) => ({tax: (t1 > 0 ? mid * x.tax / t1 : 0) * toNow(ds.year), cap: o.cap && i && path[0].over > 0 ? x.over * o.once / path[0].over * toNow(ds.year) : 0}));
     const ref = o.cap ? 1 : 0, have = yrs[ref].tax + yrs[ref].cap, capped = yrs[ref].cap;
-    const top = Math.max(...yrs.map(y => y.tax + y.cap)) || 1;
-    $('#bd-five').innerHTML = `<div class="bd-five" role="img" aria-label="Revenue over ${REV_YEARS} years: ${yrs.map((y, i) => `year ${i + 1}, ${big(ds.currency, y.tax + y.cap)}`).join('; ')}">${yrs.map((y, i) =>
-      `<div title="${y.cap ? `Rates ${big(ds.currency, y.tax)}, cap at most ${big(ds.currency, y.cap)}` : `About ${big(ds.currency, y.tax)}`}"><b>${big(ds.currency, y.tax + y.cap)}</b><span>${y.cap ? `<i class="c" style="height:${y.cap / top * 60}px"></i>` : ''}<i style="height:${y.tax / top * 60}px"></i></span><em>Year ${i + 1}</em></div>`).join('')}</div>
-      <p class="fine bd-who">${big(ds.currency, yrs.reduce((a, y) => a + y.tax + y.cap, 0))} over ${REV_YEARS} years${o.cap ? `. Lighter: what the cap takes as fortunes grow past it, at most. Year 1 also takes at most ${big(ds.currency, o.once * toNow(ds.year))} once` : ''}.</p>`;
+    // The year a cap starts it also takes everything already above it: that belongs in year one, though it cannot pay a yearly bill.
+    yrs.forEach((y, i) => { y.once = o.cap && !i ? o.once * toNow(ds.year) : 0; y.all = y.tax + y.cap + y.once; });
+    const top = Math.max(...yrs.map(y => y.all)) || 1;
+    $('#bd-five').innerHTML = `<div class="bd-five" role="img" aria-label="Revenue over ${REV_YEARS} years: ${yrs.map((y, i) => `year ${i + 1}, ${big(ds.currency, y.all)}`).join('; ')}">${yrs.map((y, i) =>
+      `<div title="${y.once ? `Rates ${big(ds.currency, y.tax)}, everything already above the cap at most ${big(ds.currency, y.once)}` : y.cap ? `Rates ${big(ds.currency, y.tax)}, cap at most ${big(ds.currency, y.cap)}` : `About ${big(ds.currency, y.tax)}`}"><b>${big(ds.currency, y.all)}</b><span>${y.once ? `<i class="c" style="height:${y.once / top * 60}px"></i>` : ''}${y.cap ? `<i class="c" style="height:${y.cap / top * 60}px"></i>` : ''}<i style="height:${y.tax / top * 60}px"></i></span><em>Year ${i + 1}</em></div>`).join('')}</div>
+      <p class="fine bd-who">${big(ds.currency, yrs.reduce((a, y) => a + y.all, 0))} over ${REV_YEARS} years${o.cap ? '. Lighter: what the cap takes, at most' : ''}.</p>`;
     const price = p => p.amount * toNow(p.year);
     const chosen = co.packages.filter(p => stack.get(p.id) > 0).map(p => [p, Math.min(p.max, stack.get(p.id))]);
     const spent = chosen.reduce((s, [p, n]) => s + price(p) * n, 0), left = have - spent;
     const title = (p, n) => p.title.replace('{pct}', Math.round(p.share * 100 * n));
     const whole = Math.max(have, spent) || 1;
-    let verdict = `<p class="bd-v">Tap what you want. You have <b>${big(ds.currency, have)}</b> a year.</p>`;
+    let verdict = `<p class="bd-v">Tap what you want. You have <b>${big(ds.currency, have)}</b> a year${o.cap ? ', from year two' : ''}.</p>`;
     let fix = null;
     if (spent && left >= 0) verdict = `<p class="bd-v"><b>Paid for.</b> ${big(ds.currency, spent)} used, <b>${big(ds.currency, left)}</b> still to spend every year.</p>`;
     if (left < 0) {
@@ -2269,7 +2271,7 @@ function calcPage(params) {
     }
     built = {fix, ds};
     pickCountry(ds.currency);
-    $('#bd-head').innerHTML = `<p class="bd-sum"><b>${big(ds.currency, have)}</b> ${o.cap ? 'in year two' : 'the first year'}</p>
+    $('#bd-head').innerHTML = `<p class="bd-sum"><b>${big(ds.currency, o.cap ? yrs[0].all : have)}</b> ${o.cap ? 'in year one, at most' : 'the first year'}</p>${o.cap ? `<p class="bd-once">Then about <b>${big(ds.currency, have)}</b> a year, which is what the cards are priced against.</p>` : ''}
       <p class="fine bd-who">From about ${esc(about(payers))} ${UNITS[ds.unit]}. Estimate: ${big(ds.currency, lo * toNow(ds.year) * (mid > 0 ? (have - capped) / (mid * toNow(ds.year)) : 1) + capped)} to ${big(ds.currency, hi * toNow(ds.year) * (mid > 0 ? (have - capped) / (mid * toNow(ds.year)) : 1) + capped)}.</p>`;
     const card = p => {
       const n = Math.min(p.max, stack.get(p.id) || 0), m = Math.max(n, 1), units = p.base * p.share * m, shown = open.has(p.id);
@@ -2325,7 +2327,7 @@ function calcPage(params) {
       ${warn.map(w => `<p class="calc-err rv-warn" style="margin-top:8px">${esc(w)}</p>`).join('')}${pick}
       <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>`;
     builder(ds, lo, mid, hi, rs, r0.payers);
-    if (r0.cap) $('#bd-head').insertAdjacentHTML('beforeend', `<p class="bd-once"><b>Cap at ${esc(rmoney(ds, r0.cap))}:</b> everything above it is taken, and again each year as fortunes grow past it.</p>`);
+    if (r0.cap) $('#bd-head').insertAdjacentHTML('beforeend', `<p class="bd-once"><b>Cap at ${esc(rmoney(ds, r0.cap))}:</b> everything above it is taken in year one, and again each year as fortunes grow past it.</p>`);
     if (warn.length) $('#bd-head').insertAdjacentHTML('beforeend', '<p class="fine bd-who">A rough figure at these settings. See the estimate in detail below.</p>');
     // One yearly figure per case, in the dataset's currency: what a later comparison with national costs (teachers, nurses, hospital beds) reads.
     window.WTS_REVENUE = {country: ds.slug, dataset: ds.id, currency: ds.currency, wealth_year: ds.year, unit: ds.unit, payers: r0.payers, rows: rs,
@@ -2364,7 +2366,7 @@ function calcPage(params) {
     <div class="calc-tw"><table class="calc-t rv-check"><thead><tr><th scope="col">Published estimate</th><th scope="col">Published, per year</th><th scope="col">Ours, same assumption</th><th scope="col">Difference</th><th scope="col">Assumption and gap</th></tr></thead><tbody>${rowsHtml || '<tr><td colspan="5">Loading…</td></tr>'}</tbody></table></div>
     <p class="fine">Figures are in each study's own currency and year. Where a source quotes a ten-year total we compare a single year, because that is what the model produces.</p>
     <h3>6. Five years</h3>
-    <p>The chart under the figure follows the same fortunes for five years. Each year they pay the tax, what is left grows, and they pay again. The default growth, 7.5% a year after inflation, is the pre-tax return to the wealth of the very rich over four decades in <a href="https://gabriel-zucman.eu/files/report-g20.pdf" rel="noopener">Gabriel Zucman's report to the G20 (June 2024)</a>. Smaller fortunes have usually grown more slowly, so change the figure to see what difference it makes. Avoidance is held at the first year's share. A cap takes everything above it, then what grows past it, and that part is shown as an upper bound. Figures are in today's prices. Fortunes below the first published point of the data are not followed.</p>
+    <p>The chart under the figure follows the same fortunes for five years. Each year they pay the tax, what is left grows, and they pay again. The default growth, 7.5% a year after inflation, is the pre-tax return to the wealth of the very rich over four decades in <a href="https://gabriel-zucman.eu/files/report-g20.pdf" rel="noopener">Gabriel Zucman's report to the G20 (June 2024)</a>. Smaller fortunes have usually grown more slowly, so change the figure to see what difference it makes. Avoidance is held at the first year's share. A cap takes everything above it in year one, then each year what has grown past it; both are shown as upper bounds. The cards are priced against the yearly figure from year two, because a one-off cannot pay a yearly bill. Figures are in today's prices. Fortunes below the first published point of the data are not followed.</p>
     <h3>7. What it leaves out</h3>
     <p>Growth in wealth between the data year and today, so older data understate what the tax would raise today. The cost of collecting the tax. Any effect on investment, growth or other taxes. Valuation disputes beyond what each study allowed for. These are choices of a simple model, with the assumptions on the page, so that anyone can check the arithmetic. If you find a number that is wrong or a better source, <a href="/feedback">tell us</a>.</p>`;
     const withCosts = Object.entries(WEALTH || {}).filter(([k, c]) => k === mslug && c.costs && c.costs.length);
