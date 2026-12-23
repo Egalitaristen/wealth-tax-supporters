@@ -2,8 +2,9 @@
 
 **Headline tenths** are Statistics Norway's table 10318, unchanged: households ranked by estimated net wealth.
 
-**Grade B.** Within the standard on dwellings, financial assets, debt, pensions and unit. One deviation we cannot remove: cars and other
-movable property are counted, at tax value, inside "real capital" together with commercial property, forests and farms.
+**Grade B.** Within the standard on dwellings, financial assets, cars, debt, pensions and unit. Two deviations we cannot remove: cars are at
+tax value and not market value, and household goods are counted with them, inside "real capital" together with commercial property, forests
+and farms.
 
 **No estimate of our own is added.** The registers hold the debts, so there is no missing-debt step.
 

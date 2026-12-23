@@ -4,9 +4,13 @@ Norway is the reference for what good data looks like. It does not meet the stan
 
 ## What is measured
 
-**Net wealth** = deposits + securities and fund units + business equity + dwellings and other property, minus all debts.
+**Net wealth** = deposits + securities and fund units + business equity + dwellings and other property + cars and other vehicles, minus all
+debts, car loans included.
 
-- Recorded separately and **left out of the headline**: pensions of every kind, cars, household goods.
+- **Cars** count at market value when the household owns them. A car loan counts as debt.
+- **Leased cars** are not an asset. Record how many households lease and what they are committed to pay, and keep both out of the headline:
+  the commitment pays for future use of the car, much as a tenancy does.
+- Recorded separately and **left out of the headline**: pensions of every kind, household goods.
 - Assets at market value. Where a source uses tax value or face value, say so and say which way it pushes the figure.
 - Unit: household. Where a source uses families or adults, say so; do not convert without household-level data.
 - Year: the date the wealth is measured.
