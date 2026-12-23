@@ -10,7 +10,7 @@ are counted, at the survey's market values. Leasing is recorded and not counted.
 
 **How fine it can go.** Percentiles are in `figures.csv`. Each rests on about 44 interviews, so read them as rough.
 
-## Debt the survey misses (computed, not yet on the page)
+## Debt the survey misses (our estimate on the page, for the two poorest tenths)
 
 - The survey's consumer debt (installment, card, credit line and other) is USD 3.47tn. Total consumer credit recorded by lenders was
   USD 5.06tn in July 2025 (Federal Reserve G.19), a gap of USD 1.58tn.

@@ -484,8 +484,9 @@ def load_inequality():
         year[int(r["tenth"]) - 1] = [int(r["households"]), int(r["mean"]), float(r["share_pct"]), float(r["total_m"])]
     for r in read("adjustments.csv"):
         c = countries[r["country"]]
-        households, mean, _, total_m = c["years"][r["year"]][int(r["tenth"]) - 1]
-        e = c["estimates"].setdefault(r["year"], {}).setdefault(r["tenth"], dict(published=mean, items=[], missing_bn=[0, 0, 0]))
+        # where we have our own basis (the US without retirement accounts) the estimate starts from it
+        households, mean, _, total_m = (c["narrow"].get(r["year"]) or c["years"][r["year"]])[int(r["tenth"]) - 1]
+        e = c["estimates"].setdefault(r["year"], {}).setdefault(r["tenth"], dict(start=mean, start_total_m=total_m, items=[], missing_bn=[0, 0, 0]))
         missing = [float(r[f"total_{k}_bn"]) * float(r[f"share_{k}"]) for k in ("low", "central", "high")]
         e["items"].append(dict(label=r["item"], missing_bn=missing, basis=r["basis"], url=r["source_url"], note=r["note"]))
         e["missing_bn"] = [a + b for a, b in zip(e["missing_bn"], missing)]
