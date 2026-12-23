@@ -6,6 +6,7 @@ Net wealth by tenth of households, with negative wealth left in. Page: `/wealth-
 |---|---|
 | `tenths.csv` | One row per country, year, tenth and basis: published figures, and for the US our tabulation of the Survey of Consumer Finances (`basis=narrow` leaves out cars and retirement accounts). Written by `python scripts/fetch_inequality.py`; do not edit by hand. |
 | `fifths.csv` | The euro-area survey by country in fifths (ECB HFCS), written by `python scripts/fetch_hfcs.py` (needs pymupdf). |
+| `tops.csv`, `lines.csv` | The top groups and wealth above set sums, written by `python scripts/fetch_tops.py`; the US has the Forbes 400 added. |
 | `countries.json` | What each source is and counts. |
 | `adjustments.csv` | Debts a source does not record, by tenth: a low, central and high total and share. `basis` says whether it is sourced or an assumption. |
 

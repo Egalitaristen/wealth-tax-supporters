@@ -1991,7 +1991,7 @@ function msHtml(id, what, searchPh) {
 // estimate it leads, with the published figure beside it. Below zero is drawn leftwards from the zero line, never floored.
 async function inequalityPage(params) {
   setTitle('Wealth Inequality Database');
-  const [D, F] = await Promise.all([getJSON('/data/inequality.json'), getJSON('/data/inequality-fifths.json')]);
+  const [D, F, X] = await Promise.all([getJSON('/data/inequality.json'), getJSON('/data/inequality-fifths.json'), getJSON('/data/inequality-tops.json')]);
   let slug = D[params.get('c')] ? params.get('c') : 'netherlands';
   const money = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, maximumFractionDigits: 0}).format(Math.abs(v));
   const pct = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(v && Math.abs(v) < 0.1 ? 2 : 1) + '%';
@@ -2023,6 +2023,23 @@ async function inequalityPage(params) {
         `<tr><th scope="row">${esc(c.name)}</th><td>${money(c.groups[0][1], 'EUR')}</td><td>${money(c.groups[1][1], 'EUR')}</td><td>${c.below < 0.1 ? 'under 0.1' : c.below}%</td><td>${c.groups[5][2].toFixed(1)}%</td></tr>`).join('')}</tbody></table></div>
       <p class="fine">Source: <a href="https://www.ecb.europa.eu/stats/ecb_surveys/hfcs" rel="noopener">ECB Household Finance and Consumption Survey</a>, statistical tables A4 and F3. Interviews ran from 2022 to 2025 depending on the country. <a href="/data/wealth-inequality-fifths.csv" download>Download (CSV)</a></p></section>`;
   };
+  // The top is finer than tenths, and where a survey cannot reach the very rich a rich list is added and named.
+  const NAMES = {'united-states': 'United States', norway: 'Norway', netherlands: 'Netherlands', 'united-kingdom': 'United Kingdom'};
+  const topSection = () => {
+    const groups = [...new Set(X.shares.map(r => r.group))], who = [...new Set(X.shares.map(r => r.country))];
+    const share = (k, g) => X.shares.find(r => r.country === k && r.group === g);
+    const sum = (v, cur) => new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, notation: 'compact', maximumFractionDigits: 1}).format(v);
+    const lines = [...new Set(X.lines.map(r => r.country))].map(k => `<h3>${NAMES[k]}: wealth above set sums, ${X.lines.find(r => r.country === k).year}</h3>
+      <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Line</th><th scope="col">Households above it</th><th scope="col">Wealth above the line</th></tr></thead><tbody>${X.lines.filter(r => r.country === k).map(r =>
+        `<tr><th scope="row">${sum(+r.above, r.currency)}</th><td>${(+r.households).toLocaleString('en-GB')}</td><td>${sum(r.wealth_above_bn * 1e9, r.currency)}</td></tr>`).join('')}</tbody></table></div>`).join('');
+    return `<section id="wi-top"><h2>The very top</h2>
+      <p>The share of all net wealth held by the richest households. In the United States the survey leaves out the 400 richest families by design, so we add the Forbes 400 and show both figures.</p>
+      <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Share of net wealth</th>${who.map(k => `<th scope="col">${NAMES[k]} ${share(k, 'Top 1%').year}</th>`).join('')}</tr></thead><tbody>${groups.map(g =>
+        `<tr><th scope="row">${g}</th>${who.map(k => { const r = share(k, g); return `<td>${r ? (+r.share_pct).toFixed(1) + '%' : 'Not published'}${r && r.share_without_list_pct ? ` <span class="fine">(survey alone ${(+r.share_without_list_pct).toFixed(1)}%)</span>` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>
+      <p class="fine">Norway and the Netherlands come from registers, which value private companies well below what they might sell for, so their top is likely understated. The Forbes values are a magazine's estimates.</p>
+      ${lines}
+      <p class="fine">The United Kingdom figures come from a rich list extended statistically (Tippet and Zucman 2026). <a href="/data/wealth-inequality-tops.csv" download>Top shares (CSV)</a> · <a href="/data/wealth-inequality-lines.csv" download>Above set sums (CSV)</a> · <a href="${esc(X.shares[0].source_url)}" rel="noopener">Forbes 400, 2025</a></p></section>`;
+  };
   main.innerHTML = `<div class="wrap fade wi">
     <div class="page-head"><div class="kicker">Preliminary</div><h1>Wealth Inequality <em>Database</em></h1>
       <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
@@ -2031,6 +2048,7 @@ async function inequalityPage(params) {
       <p class="fine">The offices do not count the same things, so compare with care. <a href="#wi-counted">What each one counts</a>.</p></section>
     <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>
       <div id="wi-country"></div></section>
+    ${topSection()}
     ${fifthsSection()}
     <section id="wi-counted"><h2>What each source counts</h2>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col"></th>${Object.values(D).map(c => `<th scope="col">${esc(c.name)}</th>`).join('')}</tr></thead>
