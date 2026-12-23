@@ -478,9 +478,9 @@ def load_inequality():
         return list(csv.DictReader(open(folder / name, encoding="utf-8", newline="")))
     countries = json.load(open(folder / "countries.json", encoding="utf-8"))
     for slug, c in countries.items():
-        c["years"], c["estimates"] = {}, {}
+        c["years"], c["estimates"], c["narrow"] = {}, {}, {}
     for r in read("tenths.csv"):
-        year = countries[r["country"]]["years"].setdefault(r["year"], [None] * 10)
+        year = countries[r["country"]]["narrow" if r["basis"] else "years"].setdefault(r["year"], [None] * 10)
         year[int(r["tenth"]) - 1] = [int(r["households"]), int(r["mean"]), float(r["share_pct"]), float(r["total_m"])]
     for r in read("adjustments.csv"):
         c = countries[r["country"]]

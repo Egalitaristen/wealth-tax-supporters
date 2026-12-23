@@ -1,18 +1,22 @@
-"""Net wealth by tenth, every published year, from four statistics offices, into inequality/tenths.csv.
+"""Net wealth by tenth, from four statistics offices and the US Survey of Consumer Finances, into inequality/tenths.csv.
 
 Run it when an office publishes a new year: `python scripts/fetch_inequality.py`. Nothing here is estimated: each row is a published
-figure, or a mean or share worked out from published totals. Tenth 1 is the poorest tenth, ranked by net wealth. Negative values are kept.
+figure, or a mean or share worked out from published totals; for the US it is our own tabulation of the survey's public records. Tenth 1 is the poorest tenth, ranked by net wealth. Negative values are kept.
 """
 import csv
+import io
 import itertools
 import json
 import time
 import urllib.parse
 import urllib.request
+import zipfile
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "inequality" / "tenths.csv"
-FIELDS = ["country", "year", "tenth", "households", "mean", "share_pct", "total_m"]
+FIELDS = ["country", "year", "tenth", "households", "mean", "share_pct", "total_m", "basis"]
+# basis is empty for the source's own definition of net wealth; "narrow" leaves out vehicles and account-type retirement savings
+SCF = "https://www.federalreserve.gov/econres/files/scfp{year}excel.zip"
 
 
 def get(url, query=None):
@@ -41,9 +45,39 @@ def only(texts, values, wanted):
     return [v for v, t in zip(values, texts) if t in wanted]
 
 
-def row(country, year, tenth, households, mean, share, total_m):
+def row(country, year, tenth, households, mean, share, total_m, basis=""):
     return dict(country=country, year=year, tenth=tenth, households=round(households), mean=round(mean), share_pct=round(share, 2),
-                total_m=round(total_m, 1))
+                total_m=round(total_m, 1), basis=basis)
+
+
+def tenths_of(records):
+    """Weighted tenths of (value, weight) records, poorest first; a record on a boundary is split between the two tenths."""
+    records = sorted(records)
+    step = sum(w for _, w in records) / 10
+    weight, total, i, room = [0.0] * 10, [0.0] * 10, 0, step
+    for value, w in records:
+        while w > 0:
+            part = w if i == 9 else min(w, room)
+            weight[i] += part
+            total[i] += part * value
+            w -= part
+            room -= part
+            if room <= 1e-9 and i < 9:
+                i, room = i + 1, step
+    return weight, total
+
+
+def united_states(year=2025):
+    request = urllib.request.Request(SCF.format(year=year), headers={"User-Agent": "household-wealth-fetch/1.0"})  # the Fed refuses the library default
+    with urllib.request.urlopen(request, timeout=120) as r:
+        archive = zipfile.ZipFile(io.BytesIO(r.read()))
+    name = next(n for n in archive.namelist() if n.lower().endswith(".csv"))
+    with archive.open(name) as f:  # five rows per family (the survey's implicates), each carrying a fifth of its weight
+        families = [(float(x["NETWORTH"]), float(x["VEHIC"]), float(x["RETQLIQ"]), float(x["WGT"])) for x in csv.DictReader(io.TextIOWrapper(f, "utf-8"))]
+    for basis, records in (("", [(net, w) for net, _, _, w in families]), ("narrow", [(net - cars - retirement, w) for net, cars, retirement, w in families])):
+        weight, total = tenths_of(records)
+        for i in range(10):
+            yield row("united-states", year, i + 1, weight[i], total[i] / weight[i], 100 * total[i] / sum(total), total[i] / 1e6, basis)
 
 
 def norway():
@@ -112,7 +146,7 @@ def finland():
 
 
 def main():
-    rows = [r for source in (norway, netherlands, iceland, finland) for r in source()]
+    rows = [r for source in (norway, netherlands, iceland, finland, united_states) for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, FIELDS, lineterminator="\n")
