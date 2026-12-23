@@ -1,0 +1,13 @@
+component,standard,statistics_netherlands,deviation,effect
+Dwellings,Counted at market value,Own home at tax-return value or official WOZ value,WOZ value dates from a year earlier,Small
+Other property,Counted at market value,Counted,Valuation method not stated,
+Deposits,Counted,"Counted, foreign balances included",None,
+Securities,Counted at market value,Listed shares at market value,None,
+Business and substantial holdings,Counted at market value,Counted; company property at WOZ value,Private companies not at sale value,Understates the top
+Cars,Counted at market value,Left out,Missing,Added in our estimate
+Car loans,Counted,Inside consumer credit,None found,
+Leased cars,"Not an asset; commitment recorded separately",Not identified,Not recorded,None on the headline
+Household goods,Left out of headline,Left out,None,
+Pensions,Left out of headline,Left out,None,
+Debt,All debts,"Consumer credit, overdrafts, tax, benefit and care debts, student debt","Credit cards, arrears and web-shop debts missing",Understates debt at the bottom
+Unit,Household,Household,None,
