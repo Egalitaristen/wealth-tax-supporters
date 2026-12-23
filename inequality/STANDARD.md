@@ -1,0 +1,46 @@
+# The standard every country is measured against (draft 1)
+
+Norway is the reference for what good data looks like. It does not meet the standard fully either.
+
+## What is measured
+
+**Net wealth** = deposits + securities and fund units + business equity + dwellings and other property, minus all debts.
+
+- Recorded separately and **left out of the headline**: pensions of every kind, cars, household goods.
+- Assets at market value. Where a source uses tax value or face value, say so and say which way it pushes the figure.
+- Unit: household. Where a source uses families or adults, say so; do not convert without household-level data.
+- Year: the date the wealth is measured.
+
+## Groups
+
+Ten tenths at least. Percentiles where household-level files or published tables allow it. Only the detail that exists is drawn.
+
+## Debt
+
+Never netted away, never set to zero. Debts a source does not record are estimated as a low, central and high case, step by step.
+
+## Grades for a figure
+
+| Grade | Meaning |
+|---|---|
+| A | Computed to the standard from registers or household-level files |
+| B | A published register or survey table within the standard, or adjusted to it, with every deviation listed |
+| C | A published figure with known deviations we cannot remove |
+| D | A block wider than a tenth, or another database's summary |
+
+A country page shows the grade beside each figure.
+
+## The files for each country (`inequality/<country>/`)
+
+| File | What it holds |
+|---|---|
+| `sources.csv` | Every publication looked at: used, kept as a check, or rejected, and why |
+| `figures.csv` | Every number, by year and breakdown, tied to its table |
+| `mapping.csv` | What the source counts and how it values it, set against this standard |
+| `method.md` | How our figures follow from the sources |
+| `wid.csv` | The World Inequality Database's figures for the same country |
+| `differences.md` | Why our figures differ from WID's, with the evidence and how sure we are |
+| `gaps.md` | What is missing and who holds it |
+
+In `differences.md` each claim is **confirmed** (a source says so), **likely** (the numbers fit and nothing else we know explains them) or
+**unknown**. "WID is wrong" is only written where the claim is confirmed.
