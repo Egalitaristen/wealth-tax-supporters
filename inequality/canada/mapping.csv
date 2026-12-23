@@ -1,0 +1,12 @@
+component,standard,source,deviation,effect
+Homes and other property,Counted at market value,Inside non-financial assets at reported value,Self-reported,Unknown
+Deposits and securities,Counted,Financial assets other than pensions,None,
+Business,Counted at market value,Equity in business,Self-reported,
+Cars,Counted at market value,Inside non-financial assets,Not separable,None
+Car loans,Counted,Inside non-mortgage debt,None,
+Leased cars,Not an asset; commitment recorded separately,Not identified,Not recorded,None on the headline
+Household goods,Left out of headline,Contents of non-financial assets not fully listed,Not confirmed,Small
+Pensions,Left out of headline,"Private pension assets included, listed separately",Removed on the standard basis,Lowers the middle
+Debt,All debts,"Mortgage and non-mortgage debt, student and card debt included",None found,
+Unit,Household,Economic family or person on their own,Unit differs,
+Very rich,Included,Statistics Canada says the sample is insufficient for very high wealth,Top understated,No rich list added yet

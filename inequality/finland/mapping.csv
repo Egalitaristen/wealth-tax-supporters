@@ -1,0 +1,13 @@
+component,standard,source,deviation,effect
+Dwellings and other property,Counted at market value,Estimated from purchase prices,Estimate,Unknown
+Deposits,Counted,From interviews in 2023; from 2025 registers that set negative balances to zero,Negative balances floored from 2025 data,Understates debt at the bottom
+Securities,Counted at market value,Counted,None,
+Business,Counted at market value,Unlisted companies at tax value,Below market value,Understates the top
+Cars,Counted at market value,Vehicles from registers and asking prices,None,
+Car loans,Counted,Inside consumer and other loans,None,
+Leased cars,Not an asset; commitment recorded separately,Not identified,Not recorded,None on the headline
+Cash,Counted,Left out,Missing,Very small
+Pensions,Left out of headline,Job pensions out; individual pension insurance in,Voluntary pensions included,Lifts the middle slightly
+Debt,All debts,"Housing, consumer, student and other loans",None found,
+Unit,Household,Household,None,
+Very rich,Included,Sample-based survey of the household population,Top may be under-covered,Understates the top

@@ -22,6 +22,8 @@ No source we found splits car ownership or value by wealth. We use:
 - Car loans are already inside consumer credit, so only the asset is added.
 - For comparison, 61% of the poorest tenth of US families have a vehicle (SCF 2025, `../united-states/figures.csv`). Another country, so it
   is a check on the range, not a source for it.
+- In Finland the poorest tenth's vehicles average EUR 3,652 (2023) and in Iceland about ISK 736,000 (2025), both from registers. This points to
+  the upper end of the range.
 
 ## Missing debts
 

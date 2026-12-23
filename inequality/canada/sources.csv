@@ -1,0 +1,7 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+11-10-0075,Statistics Canada,Selected assets and debts by net worth decile,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110007501,1999-2023,family unit,Tenths with assets and debts by type,used,Sample survey,Statistics Canada Open Licence,2026-12-24
+sfs,Statistics Canada,Survey of Financial Security: description,https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=2620,2023,,Definitions and sample,used,,,2026-12-24
+daily,Statistics Canada,The Daily: Survey of Financial Security 2023,https://www150.statcan.gc.ca/n1/daily-quotidien/241029/dq241029a-eng.htm,2023,,Coverage of the very wealthy,used,,,2026-12-24
+36-10-0660,Statistics Canada,"Distributions of household economic accounts, wealth",https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610066001,quarterly,household,Cross-check on national accounts totals,to check,By fifth; not read,Statistics Canada Open Licence,2026-12-24
+wid-data,World Inequality Database,Net personal wealth shares,https://wid.world/data/,2012-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-24
+dina,World Inequality Lab,Distributional National Accounts Guidelines,https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/,,,What WID counts,check,Table 3.1 includes life insurance and pension funds,,2026-12-24
