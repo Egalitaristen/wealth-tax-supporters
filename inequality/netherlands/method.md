@@ -20,6 +20,8 @@ No source we found splits car ownership or value by wealth. We use:
 - KiM has 73% of households with a car, and much lower ownership at low incomes.
 - The shares and the two lower values are **our judgement** between those points. Poorer households buy older cars.
 - Car loans are already inside consumer credit, so only the asset is added.
+- For comparison, 61% of the poorest tenth of US families have a vehicle (SCF 2025, `../united-states/figures.csv`). Another country, so it
+  is a check on the range, not a source for it.
 
 ## Missing debts
 

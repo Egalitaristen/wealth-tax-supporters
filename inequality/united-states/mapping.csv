@@ -1,0 +1,13 @@
+component,standard,survey_of_consumer_finances,deviation,effect
+Dwellings and other property,Counted at market value,Values reported by the family,Self-reported,Unknown
+Deposits,Counted,Counted,None,
+Securities,Counted at market value,Counted,None,
+Business,Counted at market value,"Counted: net value if active, market value if not",Self-reported,
+Cars,Counted at market value,Counted at guide-book values,None,
+Car loans,Counted,Counted,None,
+Leased cars,"Not an asset; commitment recorded separately",Holding a lease recorded,Payments not totalled,None on the headline
+Household goods,Left out of headline,Only miscellaneous non-financial assets,Small,
+Pensions,Left out of headline,Account-type savings included; defined-benefit not,Accounts removed on the standard basis,
+Debt,All debts,"Mortgages, installment, card, credit line, pay-later, other",Under-reported against lenders' totals,Understates debt
+Unit,Household,Family (economically dominant unit),Others in the household left out,
+Very rich,Included,Forbes 400 left out by design,Added for the top groups only,
