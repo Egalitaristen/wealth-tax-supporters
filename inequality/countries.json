@@ -1,38 +1,116 @@
 {
  "norway": {
-  "name": "Norway", "currency": "NOK", "unit": "households", "kind": "Registers, all households",
-  "source": "Statistics Norway, table 10318", "url": "https://www.ssb.no/en/statbank/table/10318", "licence": "CC BY 4.0",
+  "name": "Norway",
+  "currency": "NOK",
+  "unit": "households",
+  "kind": "Registers, all households",
+  "source": "Statistics Norway, table 10318",
+  "url": "https://www.ssb.no/en/statbank/table/10318",
+  "licence": "CC BY 4.0",
   "definitions": {
-   "Homes": "Counted, at estimated market value", "Bank deposits": "Counted", "Debt": "All debt in the tax return, including student debt",
-   "Cars and household goods": "Counted at tax value", "Pensions": "Left out", "Business shares": "Not yet checked", "Cash": "Not stated",
-   "Source type": "Registers"},
-  "caveats": ["Statistics Norway's table 10320 puts every household below zero in one group, \"less than 250,000 kroner\"."]
+   "Homes": "Counted, at estimated market value",
+   "Bank deposits": "Counted",
+   "Debt": "All debt in the tax return, including student debt",
+   "Cars and household goods": "Counted at tax value",
+   "Pensions": "Left out",
+   "Business shares": "Not yet checked",
+   "Cash": "Not stated",
+   "Source type": "Registers"
+  },
+  "caveats": [
+   "Statistics Norway's table 10320 puts every household below zero in one group, \"less than 250,000 kroner\"."
+  ]
  },
  "netherlands": {
-  "name": "Netherlands", "currency": "EUR", "unit": "households", "kind": "Registers, all households, 1 January",
-  "source": "Statistics Netherlands, table 83835NED", "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83835NED/table", "licence": "Reuse with attribution to CBS",
+  "name": "Netherlands",
+  "currency": "EUR",
+  "unit": "households",
+  "kind": "Registers, all households, 1 January",
+  "source": "Statistics Netherlands, table 83835NED",
+  "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83835NED/table",
+  "licence": "Reuse with attribution to CBS",
   "definitions": {
-   "Homes": "Counted, at tax return or official (WOZ) value", "Bank deposits": "Counted", "Debt": "Includes student debt and consumer credit; credit cards, arrears and web-shop debts are missing",
-   "Cars and household goods": "Left out", "Pensions": "Left out", "Business shares": "Counted", "Cash": "Counted",
-   "Source type": "Registers"},
-  "caveats": ["The latest year is provisional."]
+   "Homes": "Counted, at tax return or official (WOZ) value",
+   "Bank deposits": "Counted",
+   "Debt": "Includes student debt and consumer credit; credit cards, arrears and web-shop debts are missing",
+   "Cars and household goods": "Left out",
+   "Pensions": "Left out",
+   "Business shares": "Counted",
+   "Cash": "Counted",
+   "Source type": "Registers"
+  },
+  "caveats": [
+   "The latest year is provisional."
+  ]
  },
  "iceland": {
-  "name": "Iceland", "currency": "ISK", "unit": "families", "kind": "Tax returns, all families",
-  "source": "Statistics Iceland, table THJ09005", "url": "https://px.hagstofa.is/pxen/pxweb/en/Samfelag/Samfelag__lifskjor__5_skuldastada_heimili__1_skuldir_eignir/THJ09005.px/", "licence": "Terms not yet checked",
+  "name": "Iceland",
+  "currency": "ISK",
+  "unit": "families",
+  "kind": "Tax returns, all families",
+  "source": "Statistics Iceland, table THJ09005",
+  "url": "https://px.hagstofa.is/pxen/pxweb/en/Samfelag/Samfelag__lifskjor__5_skuldastada_heimili__1_skuldir_eignir/THJ09005.px/",
+  "licence": "Terms not yet checked",
   "definitions": {
-   "Homes": "Counted, at property valuation", "Bank deposits": "Counted, children's deposits included", "Debt": "All family debt, including student loans and credit cards; debt on rental apartments is left out",
-   "Cars and household goods": "Cars counted", "Pensions": "No pension item listed", "Business shares": "Counted at face value, well below market value", "Cash": "Not listed",
-   "Source type": "Tax returns"},
-  "caveats": ["The source does not define \"family\" on the table page."]
+   "Homes": "Counted, at property valuation",
+   "Bank deposits": "Counted, children's deposits included",
+   "Debt": "All family debt, including student loans and credit cards; debt on rental apartments is left out",
+   "Cars and household goods": "Cars counted",
+   "Pensions": "No pension item listed",
+   "Business shares": "Counted at face value, well below market value",
+   "Cash": "Not listed",
+   "Source type": "Tax returns"
+  },
+  "caveats": [
+   "The source does not define \"family\" on the table page."
+  ]
  },
  "finland": {
-  "name": "Finland", "currency": "EUR", "unit": "households", "kind": "Registers and a household sample, some years",
-  "source": "Statistics Finland, table 152a", "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vtutk/152a.px/", "licence": "CC BY 4.0",
+  "name": "Finland",
+  "currency": "EUR",
+  "unit": "households",
+  "kind": "Registers and a household sample, some years",
+  "source": "Statistics Finland, table 152a",
+  "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vtutk/152a.px/",
+  "licence": "CC BY 4.0",
   "definitions": {
-   "Homes": "Counted, at estimated price", "Bank deposits": "Counted", "Debt": "Housing, consumer, student and other loans",
-   "Cars and household goods": "Vehicles counted", "Pensions": "Job pensions left out; voluntary pension insurance counted", "Business shares": "Unlisted companies at tax value", "Cash": "Left out",
-   "Source type": "Registers and interviews"},
-  "caveats": ["The method changed in 2009 and the years are not fully comparable.", "From its 2025 data Statistics Finland sets negative bank balances to zero."]
+   "Homes": "Counted, at estimated price",
+   "Bank deposits": "Counted",
+   "Debt": "Housing, consumer, student and other loans",
+   "Cars and household goods": "Vehicles counted",
+   "Pensions": "Job pensions left out; voluntary pension insurance counted",
+   "Business shares": "Unlisted companies at tax value",
+   "Cash": "Left out",
+   "Source type": "Registers and interviews"
+  },
+  "caveats": [
+   "The method changed in 2009 and the years are not fully comparable.",
+   "From its 2025 data Statistics Finland sets negative bank balances to zero."
+  ]
+ },
+ "united-states": {
+  "name": "United States",
+  "currency": "USD",
+  "unit": "families",
+  "kind": "A sample survey of families, interviewed mostly in 2025",
+  "computed": true,
+  "source": "Federal Reserve, Survey of Consumer Finances 2025 (our tabulation of the public file)",
+  "url": "https://www.federalreserve.gov/econres/scfindex.htm",
+  "licence": "US government work",
+  "definitions": {
+   "Homes": "Counted, at the value the family reports",
+   "Bank deposits": "Counted",
+   "Debt": "All debt, including student, car and credit card debt",
+   "Cars and household goods": "Cars counted",
+   "Pensions": "401(k) and IRA-type savings counted; defined-benefit pensions left out",
+   "Business shares": "Counted",
+   "Cash": "Not stated",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "The survey leaves out the Forbes 400, so the richest tenth is understated.",
+   "It is a sample: 4,360 families in the public file, about 360 of them below zero.",
+   "Without cars and retirement accounts: both are taken out of assets, car loans stay as debt, and families are ranked again."
+  ]
  }
 }
