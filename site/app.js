@@ -1991,7 +1991,7 @@ function msHtml(id, what, searchPh) {
 // estimate it leads, with the published figure beside it. Below zero is drawn leftwards from the zero line, never floored.
 async function inequalityPage(params) {
   setTitle('Wealth Inequality Database');
-  const [D, F] = await Promise.all([getJSON('/data/inequality.json'), getJSON('/data/inequality-fifths.json')]);
+  const [D, F, G] = await Promise.all([getJSON('/data/inequality.json'), getJSON('/data/inequality-fifths.json'), getJSON('/data/inequality-forty.json')]);
   let slug = D[params.get('c')] ? params.get('c') : 'netherlands';
   const money = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, maximumFractionDigits: 0}).format(Math.abs(v));
   const pct = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(v && Math.abs(v) < 0.1 ? 2 : 1) + '%';
@@ -2023,6 +2023,13 @@ async function inequalityPage(params) {
         `<tr><th scope="row">${esc(c.name)}</th><td>${money(c.groups[0][1], 'EUR')}</td><td>${money(c.groups[1][1], 'EUR')}</td><td>${c.below < 0.1 ? 'under 0.1' : c.below}%</td><td>${c.groups[5][2].toFixed(1)}%</td></tr>`).join('')}</tbody></table></div>
       <p class="fine">Source: <a href="https://www.ecb.europa.eu/stats/ecb_surveys/hfcs" rel="noopener">ECB Household Finance and Consumption Survey</a>, statistical tables A4 and F3. Interviews ran from 2022 to 2025 depending on the country. <a href="/data/wealth-inequality-fifths.csv" download>Download (CSV)</a></p></section>`;
   };
+  const fortySection = () => {
+    const rows = G.slice().sort((a, b) => a.bottom - b.bottom);
+    return `<section id="wi-forty"><h2>${rows.length} more countries, poorest 40%</h2>
+      <p>The share of all net wealth held by the poorest 40% of households, taken together. This is the finest the OECD publishes for them, and a block this wide hides the debts at the very bottom behind the savings above them. A negative share means the debts are larger even so.</p>
+      ${bars(rows.map(c => [`${c.name} ${c.year}`, c.bottom, pct(c.bottom), `${c.name} ${c.year}: the poorest 40% hold ${pct(c.bottom)}${c.top ? `, the richest 10% ${c.top}%` : ''}`]), 'Share of net wealth held by the poorest 40%')}
+      <p class="fine">Source: <a href="https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_WEALTH%40DF_WEALTH&df[ag]=OECD.WISE.INE" rel="noopener">OECD Wealth Distribution Database</a>, latest year for each country. National sources differ in what they count. <a href="/data/wealth-inequality-forty.csv" download>Download (CSV)</a></p></section>`;
+  };
   main.innerHTML = `<div class="wrap fade wi">
     <div class="page-head"><div class="kicker">Preliminary</div><h1>Wealth Inequality <em>Database</em></h1>
       <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
@@ -2032,6 +2039,7 @@ async function inequalityPage(params) {
     <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>
       <div id="wi-country"></div></section>
     ${fifthsSection()}
+    ${fortySection()}
     <section id="wi-counted"><h2>What each source counts</h2>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col"></th>${Object.values(D).map(c => `<th scope="col">${esc(c.name)}</th>`).join('')}</tr></thead>
       <tbody><tr><th scope="row">Unit</th>${Object.values(D).map(c => `<td>${esc(c.unit)}</td>`).join('')}</tr>
@@ -2039,7 +2047,7 @@ async function inequalityPage(params) {
     <section><h2>How we work</h2>
       <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals. For the United States we work out the tenths ourselves from the Federal Reserve's public survey file.</p>
       <p><b>Our estimate</b> takes the published total and subtracts debts the source says, or we know, it does not record. Each step is listed with its source. Where the sources do not give the figure outright, each step says how we got from what they do give to ours, with a low, a central and a high case. The tenths are not re-sorted after the debts are added.</p>
-      <p><b>This is a first version.</b> Tenths for six countries and fifths for the European survey countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
+      <p><b>This is a first version.</b> So far: tenths for six countries, fifths for the European survey countries, and the poorest 40% for eight more. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
       <p>Download: <a href="/data/wealth-inequality-tenths.csv" download>every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>the adjustments behind our estimate (CSV)</a></p></section>
   </div>`;
   const draw = () => {
