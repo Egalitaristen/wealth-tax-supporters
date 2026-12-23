@@ -145,8 +145,28 @@ def finland():
         yield row("finland", year, tenth, n, mean, c["Wealth share (%)"], n * mean / 1e6)
 
 
+def canada():
+    """Statistics Canada table 11-10-0075 (Survey of Financial Security) through its web data service: net worth by published tenth."""
+    url = "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromCubePidCoordAndLatestNPeriods"
+    # coordinate: Canada, net worth, tenth (1 is all, 2 to 11 the tenths), statistic (1 total, 3 number, 6 average), estimate
+    query = [{"productId": 11100075, "coordinate": f"1.9.{d}.{s}.1.0.0.0.0.0", "latestN": 10} for d in range(1, 12) for s in (1, 3, 6)]
+    request = urllib.request.Request(url, json.dumps(query).encode(), {"Content-Type": "application/json", "User-Agent": "household-wealth-fetch/1.0"})
+    with urllib.request.urlopen(request, timeout=60) as r:
+        answer = json.load(r)
+    cells = {}
+    for item in answer:
+        o = item["object"]
+        _, _, tenth, stat = (int(x) for x in o["coordinate"].split(".")[:4])
+        for point in o["vectorDataPoint"]:
+            if point["value"] is not None:
+                cells.setdefault(int(point["refPer"][:4]), {})[(tenth, stat)] = point["value"] * 10 ** point["scalarFactorCode"]
+    for year, c in sorted(cells.items()):
+        for d in range(2, 12):
+            yield row("canada", year, d - 1, c[(d, 3)], c[(d, 6)], 100 * c[(d, 1)] / c[(1, 1)], c[(d, 1)] / 1e6)
+
+
 def main():
-    rows = [r for source in (norway, netherlands, iceland, finland, united_states) for r in source()]
+    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada) for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, FIELDS, lineterminator="\n")
