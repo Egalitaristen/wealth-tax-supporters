@@ -51,6 +51,7 @@ def home_body(tot, countries):
                f'{_link("/arguments", "Arguments")}: the objections to a wealth tax, each answered with sources',
                f'{_link("/resources", "Resources")}: polls, papers, reports and bills',
                f'{_link("/calculator", "Calculator")}: try the wealth taxes that countries have had or proposed',
+               f'{_link("/wealth-inequality", "Wealth Inequality Database")}: net wealth by tenth, with the debts left in',
                f'{_link("/method", "Method")}: what counts as support and how every entry is sourced']
     inner = (_head("An open, sourced register", "Who backs a wealth tax near you?",
                    f'{tot["supporters"]:,} public figures and organisations in {tot["countries"]} countries have backed a wealth tax on the record, '
@@ -188,6 +189,16 @@ def calculator_body(presets):
                  "so a fortune just over the first threshold pays almost nothing. For the United Kingdom (pounds) and the United States (dollars) the page also "
                  "estimates what the brackets would raise a year for the whole country, as a range from no response to high avoidance, with the number of payers "
                  "and the share of GDP. It is arithmetic on sourced wealth data, not a forecast, and the method is on the page. At the top you can pick things such as more teachers or nurses, priced at official national costs, and see whether the tax covers them or how high it would need to be. It is an illustration of scale, not a spending plan. Start from a scheme that a country had or proposed:") + _list(rows))
+
+
+def inequality_body(countries):
+    rows = []
+    for c in countries.values():
+        year = max(c["years"])
+        n, mean, share, _ = c["years"][year][0]
+        rows.append(f'{h(c["name"])}, {year}: the poorest tenth of {c["unit"]} averages {mean:,} {c["currency"]} net of debts, {share}% of all net wealth ({h(c["source"])})')
+    return _page("wealth-inequality", _head("Preliminary", "Wealth Inequality Database",
+                 "What each tenth of households owns after what it owes, with nothing below zero netted away or set to zero.") + _list(rows))
 
 
 def changelog_body(days):

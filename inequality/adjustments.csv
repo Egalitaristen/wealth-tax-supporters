@@ -1,0 +1,7 @@
+country,year,item,tenth,total_low_bn,total_central_bn,total_high_bn,share_low,share_central,share_high,basis,source_url,note
+netherlands,2024,Credit card balances,1,0.5,1,2,0.15,0.25,0.40,assumption,,No published total found
+netherlands,2024,Buy now pay later,1,0.4,0.8,1.6,0.15,0.20,0.30,assumption,https://www.afm.nl/~/profmedia/files/rapporten/2025/rapport-marketupdate-bnpl-2025-eng.pdf,"AFM reports EUR 5.1bn of purchases in 2024; the amount owed at one time and the web-shop share are our assumptions"
+netherlands,2024,Arrears on bills,1,0.7,2,3.6,0.25,0.35,0.50,assumption,https://www.cbs.nl/nl-nl/maatwerk/2026/03/schuldenproblematiek-in-beeld-2025,"CBS counts 724,110 households with registered problem debts on 1 January 2025; the amount per household is our assumption"
+netherlands,2024,Credit card balances,2,0.5,1,2,0.10,0.15,0.20,assumption,,No published total found
+netherlands,2024,Buy now pay later,2,0.4,0.8,1.6,0.10,0.15,0.20,assumption,https://www.afm.nl/~/profmedia/files/rapporten/2025/rapport-marketupdate-bnpl-2025-eng.pdf,Same totals as for the first tenth
+netherlands,2024,Arrears on bills,2,0.7,2,3.6,0.10,0.15,0.20,assumption,https://www.cbs.nl/nl-nl/maatwerk/2026/03/schuldenproblematiek-in-beeld-2025,Same totals as for the first tenth

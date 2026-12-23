@@ -470,6 +470,29 @@ def load_wealth():
     return out
 
 
+def load_inequality():
+    """The Wealth Inequality Database (inequality/): published net wealth by tenth for each country and year, what each source counts, and
+    our own estimate where we have adjustments. An estimate is the published total less the debts the source misses; see inequality/README.md."""
+    folder = ROOT / "inequality"
+    def read(name):
+        return list(csv.DictReader(open(folder / name, encoding="utf-8", newline="")))
+    countries = json.load(open(folder / "countries.json", encoding="utf-8"))
+    for slug, c in countries.items():
+        c["years"], c["estimates"] = {}, {}
+    for r in read("tenths.csv"):
+        year = countries[r["country"]]["years"].setdefault(r["year"], [None] * 10)
+        year[int(r["tenth"]) - 1] = [int(r["households"]), int(r["mean"]), float(r["share_pct"]), float(r["total_m"])]
+    for r in read("adjustments.csv"):
+        c = countries[r["country"]]
+        households, mean, _, total_m = c["years"][r["year"]][int(r["tenth"]) - 1]
+        e = c["estimates"].setdefault(r["year"], {}).setdefault(r["tenth"], dict(published=mean, items=[], missing_bn=[0, 0, 0]))
+        missing = [float(r[f"total_{k}_bn"]) * float(r[f"share_{k}"]) for k in ("low", "central", "high")]
+        e["items"].append(dict(label=r["item"], missing_bn=missing, basis=r["basis"], url=r["source_url"], note=r["note"]))
+        e["missing_bn"] = [a + b for a, b in zip(e["missing_bn"], missing)]
+        e["mean"] = [round((total_m - m * 1000) * 1e6 / households, -2) for m in e["missing_bn"]]  # to the hundred: it rests on assumptions
+    return countries
+
+
 def load_resources(countries, people):
     """Polls (from each country's meta.json) and the papers, reports and bills in data/resources.json, as one list for the Resources page.
     `people` maps (country folder, actor id) to a name, so a resource can link its authors and sponsors to their profiles."""
@@ -1206,7 +1229,7 @@ def referenced_countries():
     return out
 
 
-PAGE_ROUTES = {"/", "/countries", "/parliaments", "/directory", "/resources", "/method", "/about", "/contribute", "/calculator", "/feedback", "/report", "/quiz", "/certificate", "/volunteer", "/arguments", "/changelog"}
+PAGE_ROUTES = {"/", "/countries", "/parliaments", "/directory", "/resources", "/method", "/about", "/contribute", "/calculator", "/feedback", "/report", "/quiz", "/certificate", "/volunteer", "/arguments", "/changelog", "/wealth-inequality"}
 
 
 def check_argument_links(args, full, stories, preview):
@@ -1780,6 +1803,12 @@ def share_pages(out, base, countries, full, unique=None, bodies=(), resources=()
               "Scales from Spain to the US, in force, ended and proposed. Only the part above each line is taxed. Change the rates and share the result."),
               body=sp.calculator_body(calc_presets()))
 
+    write("/wealth-inequality", "Wealth Inequality Database · Wealth Tax Supporters",
+          "Net wealth by tenth of households, with the debts left in: who owns less than nothing, country by country, from official statistics and our own estimates.",
+          "wealth-inequality", "Wealth Inequality Database", lambda o: cards.page_card(o, "Preliminary", "Wealth Inequality Database", "What each tenth owns after what it owes, with the debts left in.",
+                                    [("1", "Ten tenths per country"), ("2", "Nothing below zero hidden"), ("3", "Every source named")]),
+          body=sp.inequality_body(load_inequality()))
+
     write("/report", "Report a mistake · Wealth Tax Supporters",
           "Something wrong in an entry, or want one about you removed or corrected? Tell us here. No account needed.",
           "report", "Report a mistake", lambda o: cards.page_card(o, "Report", "Spotted a mistake?", "Wrong, broken or out of date? Tell us, with a source if you can.",
@@ -2066,6 +2095,9 @@ def main():
     # The outlines are two thirds of the world file; only the map pages need them, so they load separately.
     json.dump(dict(paths=paths), open(out / "data" / "map.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(load_wealth(), open(out / "data" / "wealth.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    json.dump(load_inequality(), open(out / "data" / "inequality.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    for name in ("tenths", "adjustments"):  # the downloads
+        shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
     json.dump(dict(people=index, places=places), open(out / "data" / "index.json", "w", encoding="utf-8"),
               separators=(",", ":"), ensure_ascii=False)
     # A hash of the data files goes into the page (meta data-version) and onto each data request.
