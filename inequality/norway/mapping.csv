@@ -1,0 +1,14 @@
+component,standard,statistics_norway,deviation,effect
+Dwellings,Counted at market value,Primary and secondary dwellings at estimated market value,None,
+Other property,Counted at market value,Commercial property and forests and farms at market value; other real estate at tax value,Some real estate at tax value,Understates wealth mostly higher up
+Deposits,Counted,Counted (domestic; foreign taxable wealth listed separately),None,
+Securities and funds,Counted at market value,Tax values adjusted up to estimated market or sales value,None found,
+Unlisted shares,Counted at market value,Not named on the statistics page,Not checked; DP 1028 says book values in its own series,Would understate the top if book values
+Cars,Counted at market value,Movable property at tax value inside real capital,Tax value and not market value; not separable,Direction and size not checked
+Car loans,Counted,Inside debt,None,
+Leased cars,"Not an asset; commitment recorded separately",Not in the tables we read,Not recorded,None on the headline
+Household goods,Left out of headline,Movable property at tax value inside real capital,Included and not separable,Lifts the bottom and middle slightly
+Cash,Counted,Not mentioned,Not counted as far as stated,Very small
+Pensions,Left out of headline,Pension wealth not included,None,
+Debt,All debts,"All liabilities in the tax return, adjusted to market value; study debt and unsecured debt shown separately",Informal debt only if reported,Small
+Unit,Household,Household,None,

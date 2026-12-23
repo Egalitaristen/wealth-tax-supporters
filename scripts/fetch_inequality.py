@@ -15,7 +15,7 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "inequality" / "tenths.csv"
 FIELDS = ["country", "year", "tenth", "households", "mean", "share_pct", "total_m", "basis"]
-# basis is empty for the source's own definition of net wealth; "narrow" leaves out vehicles and account-type retirement savings
+# basis is empty for the source's own definition of net wealth; "narrow" leaves out account-type retirement savings (cars stay in)
 SCF = "https://www.federalreserve.gov/econres/files/scfp{year}excel.zip"
 
 
@@ -73,8 +73,8 @@ def united_states(year=2025):
         archive = zipfile.ZipFile(io.BytesIO(r.read()))
     name = next(n for n in archive.namelist() if n.lower().endswith(".csv"))
     with archive.open(name) as f:  # five rows per family (the survey's implicates), each carrying a fifth of its weight
-        families = [(float(x["NETWORTH"]), float(x["VEHIC"]), float(x["RETQLIQ"]), float(x["WGT"])) for x in csv.DictReader(io.TextIOWrapper(f, "utf-8"))]
-    for basis, records in (("", [(net, w) for net, _, _, w in families]), ("narrow", [(net - cars - retirement, w) for net, cars, retirement, w in families])):
+        families = [(float(x["NETWORTH"]), float(x["RETQLIQ"]), float(x["WGT"])) for x in csv.DictReader(io.TextIOWrapper(f, "utf-8"))]
+    for basis, records in (("", [(net, w) for net, _, w in families]), ("narrow", [(net - retirement, w) for net, retirement, w in families])):
         weight, total = tenths_of(records)
         for i in range(10):
             yield row("united-states", year, i + 1, weight[i], total[i] / weight[i], 100 * total[i] / sum(total), total[i] / 1e6, basis)

@@ -2007,7 +2007,7 @@ async function inequalityPage(params) {
       <span class="wi-val${v < 0 ? ' neg' : ''}" role="cell">${esc(text)}</span></div>`).join('')}</div>`;
   };
   const poorRow = (c, t, y, extra) => [`${c.name} ${y}${extra}`, t[2], pct(t[2]), `${c.name} ${y}${extra}: ${money(t[1], c.currency)} on average, ${pct(t[2])} of all net wealth`];
-  const poorest = bars(Object.values(D).flatMap(c => { const y = latest(c), n = c.narrow[y]; return [poorRow(c, c.years[y][0], y, '')].concat(n ? [poorRow(c, n[0], y, ', no cars or retirement')] : []); })
+  const poorest = bars(Object.values(D).flatMap(c => { const y = latest(c), n = c.narrow[y]; return [poorRow(c, c.years[y][0], y, '')].concat(n ? [poorRow(c, n[0], y, ', no pensions')] : []); })
     .sort((a, b) => a[1] - b[1]), 'Share of all net wealth held by the poorest tenth');
   const fields = [...new Set(Object.values(D).flatMap(c => Object.keys(c.definitions)))];
   // The euro-area survey publishes fifths, not tenths, so it has its own section: nothing finer is drawn than is published.
@@ -2016,7 +2016,7 @@ async function inequalityPage(params) {
     const bottom = k => { const t = D[k].years['2023']; return money((t[0][1] + t[1][1]) / 2, D[k].currency); };
     const find = n => rows.find(c => c.name === n);
     return `<section id="wi-fifths"><h2>${rows.length} European countries, by fifths</h2>
-      <p>The average net wealth of the poorest fifth of households in the European Central Bank's household finance survey, ${wave} wave. It counts cars, voluntary pensions and life insurance, so it puts the bottom higher than a count without them.</p>
+      <p>The average net wealth of the poorest fifth of households in the European Central Bank's household finance survey, ${wave} wave. It counts cars, voluntary pensions and life insurance, so it puts the bottom higher than a count without pensions.</p>
       ${bars(rows.map(c => [c.name, c.groups[0][1], money(c.groups[0][1], 'EUR'), `${c.name}: ${money(c.groups[0][1], 'EUR')}, ${c.below}% of households below zero`]), 'Average net wealth of the poorest fifth')}
       <p><b>A survey can put the bottom much higher than registers do,</b> partly from what it counts and partly from debts people do not report. Where we have both: in the Netherlands the survey has the poorest fifth at ${money(find('Netherlands').groups[0][1], 'EUR')}, the registers at ${bottom('netherlands')}. In Finland, where the survey draws on registers, they agree: ${money(find('Finland').groups[0][1], 'EUR')} and ${bottom('finland')}.</p>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Country</th><th scope="col">Poorest fifth</th><th scope="col">Second fifth</th><th scope="col">Households below zero</th><th scope="col">Richest tenth's share</th></tr></thead><tbody>${rows.map(c =>
@@ -2049,9 +2049,9 @@ async function inequalityPage(params) {
     const value = i => { const e = estimate(c, year, String(i + 1)); return e ? e.mean[1] : (narrow || T)[i][1]; };
     const rows = (from, to) => T.slice(from, to).map((t, k) => { const i = from + k, e = estimate(c, year, String(i + 1));
       return [i === 0 ? 'Poorest tenth' : i === 9 ? 'Richest tenth' : `Tenth ${i + 1}`, value(i), money(value(i), cur) + (e ? ' *' : ''),
-        e ? `Our estimate, range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. Published: ${money(t[1], cur)}` : narrow ? `Without cars and retirement accounts: ${money(narrow[i][1], cur)}. With them: ${money(t[1], cur)}` : `Published: ${money(t[1], cur)}, ${pct(t[2])} of all net wealth`]; });
+        e ? `Our estimate, range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. Published: ${money(t[1], cur)}` : narrow ? `Without retirement accounts: ${money(narrow[i][1], cur)}. With them: ${money(t[1], cur)}` : `Published: ${money(t[1], cur)}, ${pct(t[2])} of all net wealth`]; });
     const lead = [0, 1].map(i => { const e = estimate(c, year, String(i + 1)), name = i ? 'Second tenth' : 'Poorest tenth';
-      return `<div><span class="kicker">${name}, average${e ? ', our estimate' : narrow ? ', without cars and retirement accounts' : c.computed ? '' : ', as published'}</span><b class="${value(i) < 0 ? 'neg' : ''}">${money(value(i), cur)}</b>
+      return `<div><span class="kicker">${name}, average${e ? ', our estimate' : narrow ? ', without retirement accounts' : c.computed ? '' : ', as published'}</span><b class="${value(i) < 0 ? 'neg' : ''}">${money(value(i), cur)}</b>
         <span class="fine">${e ? `Range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. Published: ${money(T[i][1], cur)}` : narrow ? `${pct(narrow[i][2])} of all net wealth. With them counted: ${money(T[i][1], cur)}` : `${pct(T[i][2])} of all net wealth. We have no estimate of our own yet`}</span></div>`; }).join('');
     const bridge = est ? `<h3>From the published figure to ours, poorest tenth</h3>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step, combined for the tenth</th><th scope="col">Low</th><th scope="col">Central</th><th scope="col">High</th><th scope="col">Basis</th></tr></thead><tbody>
@@ -2061,7 +2061,7 @@ async function inequalityPage(params) {
     const years = Object.keys(c.years).sort(), shares = years.map(y => c.years[y][0][2]), depth = Math.min(...shares, -0.1);
     $('#wi-country').innerHTML = `<h2>${esc(c.name)}, ${year}</h2><p class="fine">${esc(c.kind)}. ${esc(c.unit[0].toUpperCase() + c.unit.slice(1))}, ranked by net wealth. <a href="${esc(c.url)}" rel="noopener">${esc(c.source)}</a>.${year < latest(c) ? ` Shown for ${year}, the year our estimate covers; ${latest(c)} is published.` : ''}</p>
       <div class="wi-lead">${lead}</div>
-      ${narrow ? '<p class="fine">The charts leave out cars and retirement accounts, to come closer to what the other countries count.</p>' : ''}
+      ${narrow ? '<p class="fine">The charts leave out retirement accounts, as our standard does.</p>' : ''}
       <h3>The bottom half, on its own scale</h3>${bars(rows(0, 5), 'Average net wealth, bottom five tenths')}
       <h3>All ten tenths</h3>${bars(rows(0, 10), 'Average net wealth by tenth')}
       ${Object.keys(c.estimates[year] || {}).length ? '<p class="fine">* Our estimate. The other tenths are as published.</p>' : ''}
