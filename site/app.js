@@ -2062,7 +2062,10 @@ const calcPct = (x, d = 2) => x.toFixed(d);
 // Arithmetic on a sourced wealth distribution (data/<country>/wealth*.csv, built into /data/wealth.json), not a forecast. See the method
 // section of the calculator page and skill/references/data-format.md. `e` is the response: a payer cuts their taxable wealth by e times
 // their average tax rate (7 means 7% of wealth for each 1% of average rate).
-const REV_CASES = [['none', 'No response', 0], ['mid', 'Middle case', 7], ['high', 'High avoidance', 17]];
+// How much is not declared depends on how the tax is built. A number e grows with the rate (see revYears); {flat} is a fixed share
+// whatever the rate, as for a tax with a full base, third-party reporting and an exit charge: Tippet and Zucman (2026) take 10%.
+const REV_CASES = [['none', 'No avoidance', 0, 'everything is declared', 'none lost'], ['flat', 'Loopholes closed', {flat: 0.1}, '10% is lost, whatever the rate', '10% lost'],
+  ['mid', 'Avoidance rises with the rate', 7, '7% less declared per 1% of tax', '7% per 1% of tax'], ['high', 'Leaky tax', 17, '17% less declared per 1% of tax', '17% per 1% of tax']];
 // A power law between sourced points (a Pareto tail): pts are [threshold, value] with rising thresholds and falling values.
 // Below the first point there is no estimate (null); above the last it is extrapolated from the last two, and flagged.
 function revFit(pts, t) {
@@ -2100,10 +2103,12 @@ function revYears(ds, rows, e, growth, years) {
   for (const [start, n] of revPeople(ds)) {
     let w = start;
     for (let y = 0; y < years; y++) {
-      const held = Math.min(w, cap), full = rates.length && held > 0 ? calcTax(rates, 'm', held) : 0;
-      const due = full ? calcTax(rates, 'm', held * Math.exp(-e * full / held)) : 0;
-      out[y].tax += n * due; out[y].over += n * (w - held);
-      w = (held - due) * (1 + growth / 100);
+      const held = Math.min(w, cap), over = w - held, full = rates.length && held > 0 ? calcTax(rates, 'm', held) : 0;
+      // A response that rises with the rate lowers what is declared; it is not applied to a cap. A fixed share lost comes off everything
+      // collected, the cap too, and what escapes is not caught again the next year.
+      const due = !full || e.flat !== undefined ? full : calcTax(rates, 'm', held * Math.exp(-e * full / held)), kept = 1 - (e.flat || 0);
+      out[y].tax += n * due * kept; out[y].over += n * over * kept;
+      w = (w - over - due) * (1 + growth / 100);
     }
   }
   return out;
@@ -2134,6 +2139,8 @@ function calcPage(params) {
   const mode = 'm';
   let growth = Number(params.get('g'));
   if (!params.has('g') || !(growth >= -10 && growth <= 20)) growth = REV_GROWTH;
+  let av = REV_CASES.some(c => c[0] === params.get('a')) ? params.get('a') : 'flat';
+  const avCase = () => REV_CASES.find(c => c[0] === av);
   let cur = (params.get('c') || 'GBP').replace(/[^\p{L}\p{N}$€£¥]/gu, '').slice(0, 5) || 'EUR';
   main.innerHTML = `
   <div class="wrap calc-wrap">
@@ -2144,6 +2151,7 @@ function calcPage(params) {
           `<button type="button" class="btn sm ghost" data-country="${c}">${l}</button>`).join('')}</div>
         <div id="bd-head" aria-live="polite"></div>
         <div id="bd-five"></div>
+        <label class="bd-grow">Avoidance <select class="field" id="cav">${REV_CASES.map(c => `<option value="${c[0]}"${c[0] === av ? ' selected' : ''}>${c[1]} (${c[4]})</option>`).join('')}</select></label>
         <label class="bd-grow">Fortunes grow <input class="field num" id="cg" inputmode="decimal" autocomplete="off" value="${esc(growth)}"> % a year after inflation</label>
         <div class="calc-rows" id="cb"></div>
         <div class="bd-row"><button type="button" class="btn sm ghost" id="c-add">Add a bracket</button>
@@ -2211,7 +2219,7 @@ function calcPage(params) {
     const top = Math.max(...rs.filter(r => r[1] < REV_CAP).map(r => r[1]));
     for (let k = 1.01; top > 0 && top * k <= 10; k *= 1.01) {
       const t = rs.map(([a, p]) => [a, p < REV_CAP ? Math.ceil(p * k * 10 - 1e-9) / 10 : p]);
-      if (revenueAt(ds, t, 7, growth).R >= need) return t;
+      if (revenueAt(ds, t, avCase()[2], growth).R >= need) return t;
     }
     return null;
   };
@@ -2228,12 +2236,12 @@ function calcPage(params) {
     const year = Math.max(...co.packages.map(p => p.year)), P = co.prices;
     const toNow = y => P[year].index / P[y].index;
     // Year by year, in today's prices, for no response, the middle case and high avoidance.
-    const runs = REV_CASES.map(c => revYears(ds, rs.filter((r, i) => r[1] > 0 || i), c[2], growth, REV_YEARS)), o = revenueAt(ds, rs, 7, growth);
+    const runs = REV_CASES.map(c => revYears(ds, rs.filter((r, i) => r[1] > 0 || i), c[2], growth, REV_YEARS)), o = revenueAt(ds, rs, avCase()[2], growth), me = runs[REV_CASES.indexOf(avCase())];
     const ref = o.cap ? 1 : 0, at = run => (run[ref].tax + run[ref].over) * toNow(ds.year);
-    const yrs = runs[1].map((x, i) => ({tax: x.tax * toNow(ds.year), cap: i ? x.over * toNow(ds.year) : 0}));
+    const yrs = me.map((x, i) => ({tax: x.tax * toNow(ds.year), cap: i ? x.over * toNow(ds.year) : 0}));
     const have = yrs[ref].tax + yrs[ref].cap;
     // The year a cap starts it also takes everything already above it: that belongs in year one, though it cannot pay a yearly bill.
-    yrs.forEach((y, i) => { y.once = o.cap && !i ? runs[1][0].over * toNow(ds.year) : 0; y.all = y.tax + y.cap + y.once; });
+    yrs.forEach((y, i) => { y.once = o.cap && !i ? me[0].over * toNow(ds.year) : 0; y.all = y.tax + y.cap + y.once; });
     const top = Math.max(...yrs.map(y => y.all)) || 1;
     $('#bd-five').innerHTML = `<div class="bd-five" role="img" aria-label="Revenue over ${REV_YEARS} years: ${yrs.map((y, i) => `year ${i + 1}, ${big(ds.currency, y.all)}`).join('; ')}">${yrs.map((y, i) =>
       `<div title="${y.once ? `Rates ${big(ds.currency, y.tax)}, everything already above the cap at most ${big(ds.currency, y.once)}` : y.cap ? `Rates ${big(ds.currency, y.tax)}, cap at most ${big(ds.currency, y.cap)}` : `About ${big(ds.currency, y.tax)}`}"><b>${big(ds.currency, y.all)}</b><span>${y.once ? `<i class="c" style="height:${y.once / top * 60}px"></i>` : ''}${y.cap ? `<i class="c" style="height:${y.cap / top * 60}px"></i>` : ''}<i style="height:${y.tax / top * 60}px"></i></span><em>Year ${i + 1}</em></div>`).join('')}</div>
@@ -2254,8 +2262,8 @@ function calcPage(params) {
     }
     built = {fix, ds};
     pickCountry(ds.currency);
-    $('#bd-head').innerHTML = `<p class="bd-sum"><b>${big(ds.currency, o.cap ? yrs[0].all : have)}</b> ${o.cap ? 'in year one, at most' : 'the first year'}</p>${o.cap ? `<p class="bd-once">Then about <b>${big(ds.currency, have)}</b> a year, which is what the cards are priced against.</p>` : ''}
-      <p class="fine bd-who">From about ${esc(about(payers))} ${UNITS[ds.unit]}. Estimate: ${big(ds.currency, at(runs[2]))} to ${big(ds.currency, at(runs[0]))}.</p>`;
+    $('#bd-head').innerHTML = `<p class="bd-sum"><b>${big(ds.currency, o.cap ? yrs[0].all : have)}</b> ${o.cap ? (av === 'flat' ? 'in year one' : 'in year one, at most') : 'the first year'}</p>${o.cap ? `<p class="bd-once">Then about <b>${big(ds.currency, have)}</b> a year, which is what the cards are priced against.</p>` : ''}
+      <p class="fine bd-who">From about ${esc(about(payers))} ${UNITS[ds.unit]}. From ${big(ds.currency, Math.min(...runs.map(at)))} with a leaky tax to ${big(ds.currency, Math.max(...runs.map(at)))} with no avoidance.</p>`;
     const card = p => {
       const n = Math.min(p.max, stack.get(p.id) || 0), m = Math.max(n, 1), units = p.base * p.share * m, shown = open.has(p.id);
       const detail = p.detail ? p.detail : p.share >= 1 ? `All ${count(p.base)} pupils, every school day` : p.each && p.unit ? `${count(units)} ${p.unit}, on top of ${count(p.base)}` : p.each ? `For all ${count(p.base)} pupils` : `On top of ${big(ds.currency, p.base)} a year today`;
@@ -2294,7 +2302,7 @@ function calcPage(params) {
       box.innerHTML = head + `<p style="margin:0 0 8px">No estimate for a first threshold of ${esc(rmoney(ds, first))}. Our sourced wealth data for ${ds.year} start at ${esc(rmoney(ds, r0.below))}, and we do not guess below the data.</p>${pick}<p class="fine" style="margin:8px 0 0"><a href="#revenue-method">How the estimate is made</a></p>`;
       window.WTS_REVENUE = null; return noBuild('Raise the first threshold: our wealth data do not go that low.');
     }
-    const lo = res[2][3].R, mid = res[1][3].R, hi = r0.R, u = UNITS[ds.unit];
+    const all = res.map(x => x[3].R), lo = Math.min(...all), hi = Math.max(...all), sel = REV_CASES.indexOf(avCase()), mid = all[sel], u = UNITS[ds.unit];
     const warn = [];
     if (r0.extShare > 0.005) warn.push(`${Math.round(r0.extShare * 100)}% of the no-response figure comes from brackets above ${rmoney(ds, ds.anchors[ds.anchors.length - 1][0])}, beyond our last sourced figure. That part is extended from the trend and is the least certain.`);
     else if (r0.payersOut) warn.push(`The count of payers is extended beyond our last sourced figure.`);
@@ -2302,10 +2310,10 @@ function calcPage(params) {
     if (r0.maxRate > 0.03) warn.unshift(`Rates above 3% are far beyond what studies of real wealth taxes have measured (about 1% to 2%). Read the figure as a thought experiment, not an estimate.`);
     box.innerHTML = `${head}
       <div class="calc-stats rv-stats"><div><span class="kicker">Per year, full range</span><b>${esc(rmoney(ds, lo))} to ${esc(rmoney(ds, hi))}</b></div>
-        <div><span class="kicker">Middle case</span><b>${esc(rmoney(ds, mid))}</b></div>
+        <div><span class="kicker">${esc(avCase()[1])}</span><b>${esc(rmoney(ds, mid))}</b></div>
         <div><span class="kicker">Pay the tax</span><b>about ${esc(about(r0.payers))}</b>${u} above ${esc(rmoney(ds, r0.from))}</div></div>
       <div class="calc-tw"><table class="calc-t rv-t"><thead><tr><th scope="col">Case</th><th scope="col">Per year</th><th scope="col">Share of GDP</th></tr></thead><tbody>${res.map(([k, l, e, r]) =>
-        `<tr${k === 'mid' ? ' class="you"' : ''}><th scope="row">${l}<span class="fine"> · ${e ? e + '% of wealth per 1% of tax' : 'nothing hidden or moved'}</span></th><td>${esc(rmoney(ds, r.R))}</td><td>${share(r.R, ds)}</td></tr>`).join('')}</tbody></table></div>
+        `<tr${k === av ? ' class="you"' : ''}><th scope="row">${l}<span class="fine"> · ${REV_CASES.find(c => c[0] === k)[3]}</span></th><td>${esc(rmoney(ds, r.R))}</td><td>${share(r.R, ds)}</td></tr>`).join('')}</tbody></table></div>
       <p class="rv-est"><b>This is an estimate, not a forecast.</b> It is arithmetic on a published wealth distribution (${esc(ds.label.split(' (')[0])}): wealth as it was in ${ds.year}, in ${ds.year} money, against GDP of ${ds.gdp_year}. Nothing is projected forward and the cost of collecting the tax is not deducted. <a href="#revenue-method">How it is made and how it compares with published estimates</a></p>
       ${warn.map(w => `<p class="calc-err rv-warn" style="margin-top:8px">${esc(w)}</p>`).join('')}${pick}
       <details class="rv-det"><summary>What is counted and what is left out</summary><p class="fine"><b>Counted:</b> ${esc(ds.includes)}</p><p class="fine"><b>Left out:</b> ${esc(ds.excludes)}</p><p class="fine">Source: <a href="${esc(ds.url)}" rel="noopener">${esc(ds.label.split(' (')[0])}</a>. ${esc(ds.note)}</p></details>`;
@@ -2314,7 +2322,7 @@ function calcPage(params) {
     if (warn.length) $('#bd-head').insertAdjacentHTML('beforeend', `<p class="${r0.maxRate > 0.03 ? 'calc-err' : 'fine bd-who'}">${esc(r0.maxRate > 0.03 ? warn[0] : 'A rough figure at these settings. See the estimate in detail below.')}</p>`);
     // One yearly figure per case, in the dataset's currency: what a later comparison with national costs (teachers, nurses, hospital beds) reads.
     window.WTS_REVENUE = {country: ds.slug, dataset: ds.id, currency: ds.currency, wealth_year: ds.year, unit: ds.unit, payers: r0.payers, rows: rs,
-      per_year: {none: hi, mid, high: lo}, share_of_gdp: {none: hi / ds.gdp, mid: mid / ds.gdp, high: lo / ds.gdp}, gdp: ds.gdp, gdp_year: ds.gdp_year, extrapolated_share: r0.extShare,
+      per_year: {none: hi, chosen: mid, high: lo}, share_of_gdp: {none: hi / ds.gdp, chosen: mid / ds.gdp, high: lo / ds.gdp}, gdp: ds.gdp, gdp_year: ds.gdp_year, extrapolated_share: r0.extShare,
       pays_for: (WEALTH[ds.slug].costs || []).map(c => { const a = WEALTH[ds.slug].prices[c.year], b = WEALTH[ds.slug].prices[ds.year]; const f = r => a && b ? Math.max(0, r * a.index / b.index) / c.cost : null; return {id: c.id, label: c.label, cost: c.cost, cost_year: c.year, units: {none: f(hi), mid: f(mid), high: f(lo)}}; })};
     box.dataset.revenue = JSON.stringify(window.WTS_REVENUE);
   };
@@ -2341,7 +2349,7 @@ function calcPage(params) {
     <h3>2. From a few published points to any threshold</h3>
     <p>A study gives wealth above a handful of lines, such as £1 million, £2 million and £5 million. Between two published points we join them with a straight line on a log scale, the shape that wealth at the top follows (a Pareto tail). Revenue is then each bracket's rate step times the wealth above its threshold, added up. Below the lowest published point we give no estimate. Above the highest we extend the last stretch and tell you how much of the figure depends on it.</p>
     <h3>3. What the rich do in response: the range</h3>
-    <p>People can move, hide or give away wealth, or value it low. Studies of real wealth taxes measure how much taxable wealth falls for each percentage point of tax. We show three cases. <b>No response</b>: nothing changes, the ceiling. <b>Middle case</b>: declared wealth falls by about 7% for each 1% of average tax rate, the low end of the UK Wealth Tax Commission's range and close to the 7.5% Saez and Zucman take from four studies. <b>High avoidance</b>: 17%, the commission's high end. Penn Wharton's model for the US uses 13%, between the two. The fall compounds (declared wealth is wealth × e<sup>−response × average rate</sup>), so it can never exceed the fortune. The studies measure rates of about 1% to 2%; at 5% or more the figures are a thought experiment. Strong enforcement, no exemptions and reporting by banks and registries keep the response near the low end.</p>
+    <p>People can move, hide or give away wealth, or value it low. How much they manage depends on how the tax is written and enforced, so you can choose. <b>Loopholes closed</b>, the default: 10% of the tax is lost whatever the rate. This is for a tax on all assets, with values reported by banks and registries and a charge that follows people who leave; <a href="https://taxobservatory.world//www-site/uploads/2026/07/Taxing-Extreme-Wealth-in-the-United-Kingdom-Revenue-Estimates-for-a-2-Minimum-Tax-on-Ultra-High-Net-Worth-Households.pdf" rel="noopener">Tippet and Zucman (2026)</a> assume it for a 2% tax that stays due for ten years after a move abroad. It is an assumption about a well-built tax, not a measurement, and nobody has tested it at high rates. <b>Avoidance rises with the rate</b>: declared wealth falls by about 7% for each 1% of average rate, the low end of the UK Wealth Tax Commission's range. <b>Leaky tax</b>: 17%, the high end, from taxes with exemptions and weak reporting. These two compound (wealth × e<sup>−response × average rate</sup>), so they never exceed the fortune. <b>No avoidance</b> is the ceiling.</p>
     <h3>4. What counts as wealth</h3>
     <ul>${inc}</ul>
     <h3>5. How it compares with published estimates</h3>
@@ -2349,7 +2357,7 @@ function calcPage(params) {
     <div class="calc-tw"><table class="calc-t rv-check"><thead><tr><th scope="col">Published estimate</th><th scope="col">Published, per year</th><th scope="col">Ours, same assumption</th><th scope="col">Difference</th><th scope="col">Assumption and gap</th></tr></thead><tbody>${rowsHtml || '<tr><td colspan="5">Loading…</td></tr>'}</tbody></table></div>
     <p class="fine">Figures are in each study's own currency and year. Where a source quotes a ten-year total we compare a single year, because that is what the model produces.</p>
     <h3>6. Five years</h3>
-    <p>The chart under the figure follows the same fortunes for five years. Each year they pay the tax, what is left grows, and they pay again. The default growth, 7.5% a year after inflation, is the pre-tax return to the wealth of the very rich over four decades in <a href="https://gabriel-zucman.eu/files/report-g20.pdf" rel="noopener">Gabriel Zucman's report to the G20 (June 2024)</a>. Smaller fortunes have usually grown more slowly, so change the figure to see what difference it makes. The same response applies every year. A cap takes everything above it in year one, then each year what has grown past it; both are shown as upper bounds. The cards are priced against the yearly figure from year two, because a one-off cannot pay a yearly bill. Figures are in today's prices. Fortunes below the first published point of the data are not followed.</p>
+    <p>The chart under the figure follows the same fortunes for five years. Each year they pay the tax, what is left grows, and they pay again. The default growth, 7.5% a year after inflation, is the pre-tax return to the wealth of the very rich over four decades in <a href="https://gabriel-zucman.eu/files/report-g20.pdf" rel="noopener">Gabriel Zucman's report to the G20 (June 2024)</a>. Smaller fortunes have usually grown more slowly, so change the figure to see what difference it makes. The avoidance you chose applies every year. A cap takes everything above it in year one, then each year what has grown past it. With loopholes closed, 10% is lost from that too; in the other cases no response is applied to the cap, so read it as an upper bound. The cards are priced against the yearly figure from year two, because a one-off cannot pay a yearly bill. Figures are in today's prices. Fortunes below the first published point of the data are not followed.</p>
     <h3>7. What it leaves out</h3>
     <p>Growth in wealth between the data year and today, so older data understate what the tax would raise today. The cost of collecting the tax. Any effect on investment, growth or other taxes. Valuation disputes beyond what each study allowed for. These are choices of a simple model, with the assumptions on the page, so that anyone can check the arithmetic. If you find a number that is wrong or a better source, <a href="/feedback">tell us</a>.</p>`;
     const withCosts = Object.entries(WEALTH || {}).filter(([k, c]) => k === mslug && c.costs && c.costs.length);
@@ -2357,7 +2365,7 @@ function calcPage(params) {
     <p class="lede">The calculator prices things a reader can pick, such as more teachers or nurses, at what they cost in the same country, against today's totals. It shows the scale of the money. It is not a spending plan, and not a forecast: the tax would have to be passed, collected and spent, and every item below is a bill that comes back each year.</p>
     <ul><li><b>Costs.</b> Each cost has its year, its currency, what it includes and leaves out, and its source below. Where we worked it out from published parts (for example pay plus the employer's pension and National Insurance), the formula is shown. Where no official source could be read, the item is left out, and a country with no sourced costs gets no comparison.</li>
     <li><b>Same year's prices.</b> The revenue is in the money of the wealth data's year; each cost is in its own year. We multiply the revenue by the official GDP deflator of the cost's year divided by that of the wealth year, so both are in the same prices.</li>
-    <li><b>The sum.</b> One step costs today's total × the step (for example 10%) × the cost of one. We set that against the revenue in the middle case. When the list costs more, the button raises every rate by the same factor until it fits. The arithmetic runs in your browser on the numbers in the tables below.</li>
+    <li><b>The sum.</b> One step costs today's total × the step (for example 10%) × the cost of one. We set that against the revenue with the avoidance you chose. When the list costs more, the button raises every rate by the same factor until it fits. The arithmetic runs in your browser on the numbers in the tables below.</li>
     <li><b>What it leaves out.</b> Costs vary across the country and with the size of a programme, and a very large programme would not cost the average. The numbers are rounded.</li></ul>
     ${withCosts.map(([slug, c]) => `<h3>${esc(c.name)}</h3>
     <div class="calc-tw"><table class="calc-t rv-check"><thead><tr><th scope="col">Item</th><th scope="col">Cost of one</th><th scope="col">What it includes and leaves out</th><th scope="col">Source</th></tr></thead><tbody>${c.costs.map(k => `<tr id="cost-${esc(k.id)}"><th scope="row">${esc(k.label[0].toUpperCase() + k.label.slice(1))}<span class="fine"> · ${esc(k.unit)}</span></th><td>${esc(costMoney(k, k.cost))}<span class="fine"> · ${esc(k.period)}</span></td><td class="rv-why"><b>Includes:</b> ${esc(k.includes)} <b>Leaves out:</b> ${esc(k.excludes)}${k.derived ? ` <b>Worked out:</b> ${esc(k.formula)}.` : ''} ${esc(k.note)}</td><td class="rv-why"><a href="${esc(k.url)}" rel="noopener">${esc(k.ref)}</a>${k.others.map(o => `<br><a href="${esc(o[1])}" rel="noopener">${esc(o[0])}</a>`).join('')}</td></tr>`).join('')}</tbody></table></div>
@@ -2447,6 +2455,7 @@ function calcPage(params) {
     const q = new URLSearchParams({w: String(Math.round(wealth * 100) / 100), b: rs.map(r => r[0] + ':' + r[1]).join(','), c: urlCur()});
     if (stack.size) q.set('s', stackParam());
     if (growth !== REV_GROWTH) q.set('g', String(growth));
+    if (av !== 'flat') q.set('a', av);
     history.replaceState(null, '', '/calculator?' + q.toString().replace(/%3A/g, ':').replace(/%2C/g, ',') + location.hash);
     $('#c-share').href = location.pathname + location.search;
     const hit = CALC_PRESETS.find(x => JSON.stringify(x.rows) === JSON.stringify(rs)); $('#cp').value = hit ? hit.id : '';
@@ -2490,6 +2499,7 @@ function calcPage(params) {
   cs.addEventListener('input', () => { cw.value = fromSlider(+cs.value).toLocaleString('en'); update('slider'); });
   cc.addEventListener('change', () => { $('#co-wrap').hidden = cc.value !== 'OTHER'; if (cc.value === 'OTHER') co.focus(); update(); });
   co.addEventListener('input', () => update());
+  $('#cav').addEventListener('change', e => { av = e.target.value; update(); });
   $('#cg').addEventListener('input', e => { const v = Number(e.target.value.trim().replace(',', '.')); if (e.target.value.trim() && v >= -10 && v <= 20) { growth = v; update(); } });
   cb.addEventListener('input', () => update());
   cb.addEventListener('change', e => { const v = parseAmount(e.target.value); if (e.target.dataset.k === 't' && v >= 0) e.target.value = v.toLocaleString('en', {maximumFractionDigits: 2}); });
