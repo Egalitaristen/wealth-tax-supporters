@@ -1,0 +1,12 @@
+component,standard,source,deviation,effect
+Dwellings and other property,Counted at market value,"Property at official valuation, foreign property included",Official valuation and not sale price,Not checked
+Deposits,Counted,"Counted, children's deposits included",None,
+Securities and business,Counted at market value,Shares at nominal value,Far below market value,Understates the top
+Cars,Counted at market value,Vehicles counted,Valuation method not stated,
+Car loans,Counted,Inside other liabilities,None,
+Leased cars,Not an asset; commitment recorded separately,Not identified,Not recorded,None on the headline
+Household goods,Left out of headline,Some may sit in other assets,Not stated,Small
+Pensions,Left out of headline,No pension item listed,None found,
+Debt,All debts,"Mortgages, vehicle, student, construction, overdraft and card debt",Debt on rental apartments left out,Not checked
+Unit,Household,Family (not defined on the table page),Unit differs,Unknown
+Very rich,Included,In the tax returns,Nominal share values,Understates the top

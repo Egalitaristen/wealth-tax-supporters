@@ -1,0 +1,8 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+152a,Statistics Finland,Wealth shares and means of decile groups (table 152a),https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vtutk/152a.px/,1987-2023,household,Headline tenths,used,,CC BY 4.0,2026-12-24
+151v,Statistics Finland,Assets and debts by net wealth decile (table 151v),https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vtutk/151v.px/,1987-2023,household,Assets and debts by type and tenth,used,,CC BY 4.0,2026-12-24
+151u-z,Statistics Finland,"Assets and debts by income, age, household type and tenure",https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vtutk/,1987-2023,household,Looked at,rejected,Not ranked by wealth; not stored,CC BY 4.0,2026-12-24
+about,Statistics Finland,Documentation: households' assets,https://stat.fi/en/statistics/documentation/vtutk,,,Definitions,used,,CC BY 4.0,2026-12-23
+hfcs,European Central Bank,Household Finance and Consumption Survey (2023 wave),https://www.ecb.europa.eu/stats/ecb_surveys/hfcs,2023,household,Cross-check,check,Its Finnish data come from the same registers,,2026-12-23
+wid-data,World Inequality Database,Net personal wealth shares,https://wid.world/data/,2012-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-24
+dina,World Inequality Lab,Distributional National Accounts Guidelines,https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/,,,What WID counts,check,Table 3.1 includes life insurance and pension funds,,2026-12-24
