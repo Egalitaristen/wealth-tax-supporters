@@ -1,0 +1,12 @@
+country,year,group,households,share_pct,threshold,share_without_list_pct,basis,source_url
+united-states,2025,Top 10%,13496369,73.1,2538520,72.1,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,Top 1%,1349637,33.9,16272900,31.3,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,Top 0.1%,134964,15.4,64049540,12.1,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,Top 0.01%,13496,7.4,270137000,3.8,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+norway,2024,Top 10%,261683,51.9,8454200,,registers,https://www.ssb.no/en/statbank/table/10318
+norway,2024,Top 5%,130842,39.1,12140200,,registers,https://www.ssb.no/en/statbank/table/10318
+norway,2024,Top 1%,26169,21.7,28250400,,registers,https://www.ssb.no/en/statbank/table/10318
+norway,2024,Top 0.1%,2617,10.3,133425400,,registers,https://www.ssb.no/en/statbank/table/10318
+netherlands,2025,Top 10%,831860,54.7,,,registers,https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84476NED/table
+netherlands,2025,Top 1%,83186,23.3,,,registers,https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84476NED/table
+netherlands,2025,Top 0.1%,8319,9.4,,,registers,https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84476NED/table

@@ -507,6 +507,13 @@ def load_fifths():
     return list(out.values())
 
 
+def load_tops():
+    """The top of the distribution (inequality/tops.csv and lines.csv): shares of the richest groups, and households and wealth above set sums."""
+    def read(name):
+        return list(csv.DictReader(open(ROOT / "inequality" / f"{name}.csv", encoding="utf-8", newline="")))
+    return dict(shares=read("tops"), lines=read("lines"))
+
+
 def load_resources(countries, people):
     """Polls (from each country's meta.json) and the papers, reports and bills in data/resources.json, as one list for the Resources page.
     `people` maps (country folder, actor id) to a name, so a resource can link its authors and sponsors to their profiles."""
@@ -2111,7 +2118,8 @@ def main():
     json.dump(load_wealth(), open(out / "data" / "wealth.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(load_inequality(), open(out / "data" / "inequality.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(load_fifths(), open(out / "data" / "inequality-fifths.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
-    for name in ("tenths", "adjustments", "fifths"):  # the downloads
+    json.dump(load_tops(), open(out / "data" / "inequality-tops.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    for name in ("tenths", "adjustments", "fifths", "tops", "lines"):  # the downloads
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
     json.dump(dict(people=index, places=places), open(out / "data" / "index.json", "w", encoding="utf-8"),
               separators=(",", ":"), ensure_ascii=False)

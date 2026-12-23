@@ -1,0 +1,11 @@
+country,year,above,currency,households,wealth_above_bn,basis,source_url
+united-states,2025,1000000,USD,29064721,121435,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,5000000,USD,6669839,69607,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,10000000,USD,2704023,48606,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,50000000,USD,209876,20427,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,100000000,USD,79879,14248,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-states,2025,1000000000,USD,1437,6759,survey plus Forbes 400,https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/
+united-kingdom,2026,50000000,GBP,1710,610,"rich list, extended statistically",https://taxobservatory.world//www-site/uploads/2026/07/Taxing-Extreme-Wealth-in-the-United-Kingdom-Revenue-Estimates-for-a-2-Minimum-Tax-on-Ultra-High-Net-Worth-Households.pdf
+united-kingdom,2026,100000000,GBP,946,548,"rich list, extended statistically",https://taxobservatory.world//www-site/uploads/2026/07/Taxing-Extreme-Wealth-in-the-United-Kingdom-Revenue-Estimates-for-a-2-Minimum-Tax-on-Ultra-High-Net-Worth-Households.pdf
+united-kingdom,2026,250000000,GBP,444,455,"rich list, extended statistically",https://taxobservatory.world//www-site/uploads/2026/07/Taxing-Extreme-Wealth-in-the-United-Kingdom-Revenue-Estimates-for-a-2-Minimum-Tax-on-Ultra-High-Net-Worth-Households.pdf
+united-kingdom,2026,1000000000,GBP,129,288,"rich list, extended statistically",https://taxobservatory.world//www-site/uploads/2026/07/Taxing-Extreme-Wealth-in-the-United-Kingdom-Revenue-Estimates-for-a-2-Minimum-Tax-on-Ultra-High-Net-Worth-Households.pdf

@@ -108,7 +108,7 @@
    "Source type": "Sample survey"
   },
   "caveats": [
-   "The survey leaves out the Forbes 400, so the richest tenth is understated.",
+   "The survey leaves out the Forbes 400, so the richest tenth below is understated; see The very top, where they are added.",
    "It is a sample: 4,360 families in the public file, about 360 of them below zero.",
    "Without retirement accounts: they are taken out of assets and families are ranked again. Cars and car loans stay."
   ]

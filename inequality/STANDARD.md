@@ -19,6 +19,12 @@ debts, car loans included.
 
 Ten tenths at least. Percentiles where household-level files or published tables allow it. Only the detail that exists is drawn.
 
+## The top
+
+Every country also gets the top 10%, 1%, 0.1% and 0.01% shares, and households and wealth above set sums including 1 billion, as far as the
+data allow. Where a survey or register does not reach the very rich, a rich list is added, both figures are shown, and the list's values are
+marked as estimates. A rich list is added only where the source leaves those families out, so that nobody is counted twice.
+
 ## Debt
 
 Never netted away, never set to zero. Debts a source does not record are estimated as a low, central and high case, step by step.
