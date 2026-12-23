@@ -1064,6 +1064,7 @@ body:not(.ready) .foot { visibility: hidden; }
 .bd-five i.c { opacity: .45; }
 .bd-five em { display: block; font: 12px var(--sans); color: var(--ink-3); }
 .calc label.bd-grow { flex-direction: row; align-items: center; gap: 6px; font-size: 13px; margin-bottom: 8px; }
+.calc label.bd-grow select.field { width: auto; flex: 1; min-width: 0; padding-right: 24px; }
 .calc label.bd-grow .field { width: 58px; padding: 2px 6px; height: 28px; }
 .bd-row { display: flex; gap: 8px; align-items: center; margin-top: 4px; }
 .bd-row .field { flex: 1; min-width: 0; }
