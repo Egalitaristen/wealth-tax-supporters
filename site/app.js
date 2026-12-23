@@ -2023,8 +2023,8 @@ async function inequalityPage(params) {
       ${fields.map(f => `<tr><th scope="row">${esc(f)}</th>${Object.values(D).map(c => `<td>${esc(c.definitions[f] || 'Not stated')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>
     <section><h2>How we work</h2>
       <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals.</p>
-      <p><b>Our estimate</b> takes the published total and subtracts debts the source says, or we know, it does not record. Each step is listed with its source. Where no source gives an amount or says who owes it, we assume one, mark it as an assumption, and show a low and a high case. The tenths are not re-sorted after the debts are added.</p>
-      <p><b>This is a first version.</b> Four countries, one estimate, and that estimate rests mostly on assumptions. If you work with household wealth data and can replace one of them with evidence, <a href="/feedback">please tell us</a>.</p>
+      <p><b>Our estimate</b> takes the published total and subtracts debts the source says, or we know, it does not record. Each step is listed with its source. Where the sources do not give the figure outright, each step says how we got from what they do give to ours, with a low, a central and a high case. The tenths are not re-sorted after the debts are added.</p>
+      <p><b>This is a first version.</b> Four countries and one estimate so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
       <p>Download: <a href="/data/wealth-inequality-tenths.csv" download>every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>the adjustments behind our estimate (CSV)</a></p></section>
   </div>`;
   const draw = () => {
@@ -2040,7 +2040,7 @@ async function inequalityPage(params) {
     const bridge = est ? `<h3>From the published figure to ours, poorest tenth</h3>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step, combined for the tenth</th><th scope="col">Low</th><th scope="col">Central</th><th scope="col">High</th><th scope="col">Basis</th></tr></thead><tbody>
       <tr><th scope="row">Published net wealth</th>${[0, 1, 2].map(() => `<td>${bn(T[0][3] * 1e6, cur)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
-      ${est.items.map(it => `<tr><th scope="row">${esc(it.label)} not recorded</th>${it.missing_bn.map(m => `<td>${bn(-m * 1e9, cur)}</td>`).join('')}<td>${it.basis === 'assumption' ? '<b>Assumption.</b> ' : ''}${esc(it.note)}${it.url ? ` <a href="${esc(it.url)}" rel="noopener">Source</a>` : ''}</td></tr>`).join('')}
+      ${est.items.map(it => `<tr><th scope="row">${esc(it.label)} not recorded</th>${it.missing_bn.map(m => `<td>${bn(-m * 1e9, cur)}</td>`).join('')}<td>${it.basis === 'assumption' ? '<b>Assumption.</b> ' : ''}${esc(it.note)}${it.url ? it.url.split('|').map((u, k) => ` <a href="${esc(u)}" rel="noopener">Source ${k + 1}</a>`).join('') : ''}</td></tr>`).join('')}
       <tr><th scope="row">Our estimate</th>${est.missing_bn.map(m => `<td><b>${bn(T[0][3] * 1e6 - m * 1e9, cur)}</b></td>`).join('')}<td></td></tr></tbody></table></div>` : '';
     const years = Object.keys(c.years).sort(), shares = years.map(y => c.years[y][0][2]), depth = Math.min(...shares, -0.1);
     $('#wi-country').innerHTML = `<h2>${esc(c.name)}, ${year}</h2><p class="fine">${esc(c.kind)}. ${esc(c.unit[0].toUpperCase() + c.unit.slice(1))}, ranked by net wealth. <a href="${esc(c.url)}" rel="noopener">${esc(c.source)}</a>.${year < latest(c) ? ` Shown for ${year}, the year our estimate covers; ${latest(c)} is published.` : ''}</p>

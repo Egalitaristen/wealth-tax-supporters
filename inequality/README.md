@@ -13,7 +13,7 @@ Net wealth by tenth of households, with negative wealth left in. Page: `/wealth-
 1. Negative wealth is never netted away or set to zero.
 2. Only the detail that exists is drawn: ten published figures are ten bars.
 3. A published figure is shown as published. Our estimate is a separate figure with its steps listed.
-4. An assumption is marked as one, with a low and a high case. Replacing assumptions with evidence is the main work ahead.
+4. Each step names its sources and says how the figure follows from them, with a low, central and high case. A figure with no source is marked as an assumption.
 
 ## Estimate
 

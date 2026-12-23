@@ -1541,4 +1541,4 @@ body:not(.ready) .foot { visibility: hidden; }
 .wi-ends { display: flex; justify-content: space-between; gap: 10px; }
 @media (max-width: 560px) { .wi-row { grid-template-columns: 6.5em 1fr 6.8em; gap: 8px; font-size: 13px; } }
 .wi .calc-t td, .wi .calc-t th { white-space: normal; }
-.wi .calc-t td:not(:last-child) { font-variant-numeric: tabular-nums; }
+.wi .calc-t td:not(:last-child) { font-variant-numeric: tabular-nums; white-space: nowrap; }
