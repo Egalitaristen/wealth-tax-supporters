@@ -19,7 +19,8 @@ Net wealth by tenth of households, with negative wealth left in. Page: `/wealth-
 
 ## Estimate
 
-`estimate = published total for the tenth - sum(total of a missing debt x share owed by the tenth)`, divided by the tenth's households.
+`estimate = published total for the tenth - sum(total of a missing debt x share owed by the tenth)`, divided by the tenth's households. A missing
+asset (cars) is a row with a negative total.
 The tenths are not re-sorted after the debts are added. Corrections go both ways: assets a source leaves out (cars in the Netherlands)
 belong here too once there is something to base them on.
 
