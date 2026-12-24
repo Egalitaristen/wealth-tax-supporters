@@ -18,12 +18,14 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import wid_scaling_austria as austria  # noqa: E402
 import wid_scaling_greece as greece  # noqa: E402
+import wid_scaling_ireland as ireland  # noqa: E402
 import wid_scaling_portugal as portugal  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent / "inequality"
 N = 200_000
 GRID = (0.55, 0.70, 0.85, 1.00, 1.25)  # home values as a multiple of the survey's
 GREEK_GRID = (0.70, 1.00, 1.25, 1.50, 2.00)
+IRISH_GRID = (0.40, 0.55, 0.70, 1.00, 1.25)
 
 
 def inputs(country):
@@ -35,6 +37,18 @@ def inputs(country):
         return dict(households=households, adults=greece.ADULTS, mortgaged=y["mortgaged"] / 100, larger=2.5, financial=y["survey_financial"],
                     debt=y["survey_debt"], wid_financial=y["wid_financial"], wid_debt=y["wid_debt"], wid_net=y["wid_net"],
                     wid=y["wid_percentiles"], prices=1.20, year=2018, grid=GREEK_GRID)
+    if country == "ireland":
+        y = ireland.Y
+        ireland.N = N
+        households = [dict(h, mortgage=h["mortgage"] + h["other mortgage"]) for h in ireland.households(y)]
+        a = ireland.ADULTS  # the totals are the ECB accounts' per household, in the survey year's euros: no price change to apply
+        return dict(households=households, adults=a, mortgaged=y["mortgaged"] / 100, larger=2.4, financial=y["survey_financial"],
+                    debt=y["survey_debt"], wid_financial=y["accounts_financial"] / a, wid_debt=y["accounts_debt"] / a, wid_net=y["wid_net"],
+                    wid=y["wid_percentiles"], prices=1.0, year=2018, grid=IRISH_GRID, price_variants=False,
+                    # the statistics office's stock of dwellings EXCLUDING LAND (net, 2018), over what the accounts put on homes with their land
+                    dwellings_without_land=257322 / 537100,
+                    # the same households with the loan-to-value spread exactly as the survey's table prints it
+                    as_published=[dict(h, mortgage=h["mortgage"] + h["other mortgage"]) for h in ireland.households(y, ltv_p90=0.939)])
     if country == "portugal":
         y = portugal.YEARS[2017]
         portugal.N = N
@@ -76,7 +90,7 @@ def solve(x, target, **kwargs):
 
 
 def main():
-    for country in ("austria", "portugal", "greece"):
+    for country in ("austria", "portugal", "greece", "ireland"):
         x = inputs(country)
         target = sum(x["wid"]) / 10 / x["wid_net"]
         rows = []
@@ -88,9 +102,17 @@ def main():
 
         for homes in x["grid"]:
             add("homes at a set value", homes)
+        if x.get("dwellings_without_land"):  # not fitted: a published total
+            add("homes scaled to dwellings without land", x["dwellings_without_land"])
+        if x.get("as_published"):
+            for name, homes in (("without land", x["dwellings_without_land"]), ("at market value", 1.0)):
+                tenth, shares, financial, debt = build(dict(x, households=x["as_published"]), homes)
+                rows.append(dict(variant=f"published loan spread, homes {name}", price_rise=x["prices"], home_factor=round(homes, 2),
+                                 financial_factor=round(financial, 2), debt_factor=round(debt, 2), poorest_tenth=round(tenth, 3),
+                                 **{f"p{i}p{i + 1}": round(s, 3) for i, s in enumerate(shares)}))
         fitted = solve(x, target)
         add("fitted to WID's share", fitted)
-        for prices in (x["prices"] - 0.05, x["prices"] + 0.05):
+        for prices in (x["prices"] - 0.05, x["prices"] + 0.05) if x.get("price_variants", True) else ():
             add("fitted, another price rise", solve(x, target, prices=prices), prices)
         add("fitted value, cars counted", fitted, cars=True)
         add("fitted value, households all one size", fitted, larger=False)

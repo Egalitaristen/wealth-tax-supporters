@@ -1,0 +1,3699 @@
+table,year,group,item,measure,value
+CSO HFC2036,2018,all,Median gross wealth,Euro,240000
+CSO HFC2036,2020,all,Median gross wealth,Euro,269100
+CSO HFC2036,2023,all,Median gross wealth,Euro,335900
+CSO HFC2036,2018,all,Mean gross wealth,Euro,410700
+CSO HFC2036,2020,all,Mean gross wealth,Euro,449800
+CSO HFC2036,2023,all,Mean gross wealth,Euro,545100
+CSO HFC2036,2018,all,Median net wealth,Euro,159700
+CSO HFC2036,2020,all,Median net wealth,Euro,198400
+CSO HFC2036,2023,all,Median net wealth,Euro,256900
+CSO HFC2036,2018,all,Mean net wealth,Euro,334300
+CSO HFC2036,2020,all,Mean net wealth,Euro,384400
+CSO HFC2036,2023,all,Mean net wealth,Euro,485700
+CSO HFC2036,2018,all,Share of total net wealth,%,100
+CSO HFC2036,2020,all,Share of total net wealth,%,100
+CSO HFC2036,2023,all,Share of total net wealth,%,100
+CSO HFC2036,2018,all,Share of households,%,100
+CSO HFC2036,2020,all,Share of households,%,100
+CSO HFC2036,2023,all,Share of households,%,100
+CSO HFC2050,2018,1st decile,Median net wealth,Euro,-3773
+CSO HFC2050,2018,2nd decile,Median net wealth,Euro,2812
+CSO HFC2050,2018,3rd decile,Median net wealth,Euro,16927
+CSO HFC2050,2018,4th decile,Median net wealth,Euro,72132
+CSO HFC2050,2018,5th decile,Median net wealth,Euro,127333
+CSO HFC2050,2018,6th decile,Median net wealth,Euro,193669
+CSO HFC2050,2018,7th decile,Median net wealth,Euro,266012
+CSO HFC2050,2018,8th decile,Median net wealth,Euro,362940
+CSO HFC2050,2018,9th decile,Median net wealth,Euro,575749
+CSO HFC2050,2018,10th decile,Median net wealth,Euro,1225582
+CSO HFC2050,2020,1st decile,Median net wealth,Euro,-1449
+CSO HFC2050,2020,2nd decile,Median net wealth,Euro,5740
+CSO HFC2050,2020,3rd decile,Median net wealth,Euro,27099
+CSO HFC2050,2020,4th decile,Median net wealth,Euro,94292
+CSO HFC2050,2020,5th decile,Median net wealth,Euro,163475
+CSO HFC2050,2020,6th decile,Median net wealth,Euro,232355
+CSO HFC2050,2020,7th decile,Median net wealth,Euro,314419
+CSO HFC2050,2020,8th decile,Median net wealth,Euro,429296
+CSO HFC2050,2020,9th decile,Median net wealth,Euro,638726
+CSO HFC2050,2020,10th decile,Median net wealth,Euro,1288202
+CSO HFC2050,2023,1st decile,Median net wealth,Euro,-1921
+CSO HFC2050,2023,2nd decile,Median net wealth,Euro,7906
+CSO HFC2050,2023,3rd decile,Median net wealth,Euro,30295
+CSO HFC2050,2023,4th decile,Median net wealth,Euro,138540
+CSO HFC2050,2023,5th decile,Median net wealth,Euro,216514
+CSO HFC2050,2023,6th decile,Median net wealth,Euro,297506
+CSO HFC2050,2023,7th decile,Median net wealth,Euro,389685
+CSO HFC2050,2023,8th decile,Median net wealth,Euro,509522
+CSO HFC2050,2023,9th decile,Median net wealth,Euro,778677
+CSO HFC2050,2023,10th decile,Median net wealth,Euro,1533382
+CSO HFC2050,2018,2nd decile,Lower decile boundary,Euro,442
+CSO HFC2050,2018,3rd decile,Lower decile boundary,Euro,8196
+CSO HFC2050,2018,4th decile,Lower decile boundary,Euro,41973
+CSO HFC2050,2018,5th decile,Lower decile boundary,Euro,100696
+CSO HFC2050,2018,6th decile,Lower decile boundary,Euro,159724
+CSO HFC2050,2018,7th decile,Lower decile boundary,Euro,226710
+CSO HFC2050,2018,8th decile,Lower decile boundary,Euro,311956
+CSO HFC2050,2018,9th decile,Lower decile boundary,Euro,438304
+CSO HFC2050,2018,10th decile,Lower decile boundary,Euro,763502
+CSO HFC2050,2020,2nd decile,Lower decile boundary,Euro,1326
+CSO HFC2050,2020,3rd decile,Lower decile boundary,Euro,12934
+CSO HFC2050,2020,4th decile,Lower decile boundary,Euro,56039
+CSO HFC2050,2020,5th decile,Lower decile boundary,Euro,123726
+CSO HFC2050,2020,6th decile,Lower decile boundary,Euro,198426
+CSO HFC2050,2020,7th decile,Lower decile boundary,Euro,268120
+CSO HFC2050,2020,8th decile,Lower decile boundary,Euro,365816
+CSO HFC2050,2020,9th decile,Lower decile boundary,Euro,513571
+CSO HFC2050,2020,10th decile,Lower decile boundary,Euro,837853
+CSO HFC2050,2023,2nd decile,Lower decile boundary,Euro,2440
+CSO HFC2050,2023,3rd decile,Lower decile boundary,Euro,17267
+CSO HFC2050,2023,4th decile,Lower decile boundary,Euro,82239
+CSO HFC2050,2023,5th decile,Lower decile boundary,Euro,178760
+CSO HFC2050,2023,6th decile,Lower decile boundary,Euro,256877
+CSO HFC2050,2023,7th decile,Lower decile boundary,Euro,337887
+CSO HFC2050,2023,8th decile,Lower decile boundary,Euro,446551
+CSO HFC2050,2023,9th decile,Lower decile boundary,Euro,616127
+CSO HFC2050,2023,10th decile,Lower decile boundary,Euro,1024033
+CSO HFC2050,2018,1st decile,Upper decile boundary,Euro,441
+CSO HFC2050,2018,2nd decile,Upper decile boundary,Euro,8195
+CSO HFC2050,2018,3rd decile,Upper decile boundary,Euro,41972
+CSO HFC2050,2018,4th decile,Upper decile boundary,Euro,100695
+CSO HFC2050,2018,5th decile,Upper decile boundary,Euro,159723
+CSO HFC2050,2018,6th decile,Upper decile boundary,Euro,226709
+CSO HFC2050,2018,7th decile,Upper decile boundary,Euro,311955
+CSO HFC2050,2018,8th decile,Upper decile boundary,Euro,438303
+CSO HFC2050,2018,9th decile,Upper decile boundary,Euro,763501
+CSO HFC2050,2020,1st decile,Upper decile boundary,Euro,1325
+CSO HFC2050,2020,2nd decile,Upper decile boundary,Euro,12933
+CSO HFC2050,2020,3rd decile,Upper decile boundary,Euro,56038
+CSO HFC2050,2020,4th decile,Upper decile boundary,Euro,123725
+CSO HFC2050,2020,5th decile,Upper decile boundary,Euro,198425
+CSO HFC2050,2020,6th decile,Upper decile boundary,Euro,268119
+CSO HFC2050,2020,7th decile,Upper decile boundary,Euro,365815
+CSO HFC2050,2020,8th decile,Upper decile boundary,Euro,513570
+CSO HFC2050,2020,9th decile,Upper decile boundary,Euro,837852
+CSO HFC2050,2023,1st decile,Upper decile boundary,Euro,2439
+CSO HFC2050,2023,2nd decile,Upper decile boundary,Euro,17266
+CSO HFC2050,2023,3rd decile,Upper decile boundary,Euro,82238
+CSO HFC2050,2023,4th decile,Upper decile boundary,Euro,178759
+CSO HFC2050,2023,5th decile,Upper decile boundary,Euro,256876
+CSO HFC2050,2023,6th decile,Upper decile boundary,Euro,337886
+CSO HFC2050,2023,7th decile,Upper decile boundary,Euro,446550
+CSO HFC2050,2023,8th decile,Upper decile boundary,Euro,616126
+CSO HFC2050,2023,9th decile,Upper decile boundary,Euro,1024032
+CSO HFC2053,2023,1st decile,Any real asset,"Median Value of Asset, Euro",1500
+CSO HFC2053,2023,1st decile,Any financial asset,"Median Value of Asset, Euro",500
+CSO HFC2053,2023,2nd decile,Any real asset,"Median Value of Asset, Euro",6400
+CSO HFC2053,2023,2nd decile,Any financial asset,"Median Value of Asset, Euro",2900
+CSO HFC2053,2023,3rd decile,Any real asset,"Median Value of Asset, Euro",18200
+CSO HFC2053,2023,3rd decile,Any financial asset,"Median Value of Asset, Euro",16400
+CSO HFC2053,2023,4th decile,Any real asset,"Median Value of Asset, Euro",189400
+CSO HFC2053,2023,4th decile,Any financial asset,"Median Value of Asset, Euro",11000
+CSO HFC2053,2023,5th decile,Any real asset,"Median Value of Asset, Euro",248600
+CSO HFC2053,2023,5th decile,Any financial asset,"Median Value of Asset, Euro",11300
+CSO HFC2053,2023,6th decile,Any real asset,"Median Value of Asset, Euro",314400
+CSO HFC2053,2023,6th decile,Any financial asset,"Median Value of Asset, Euro",14900
+CSO HFC2053,2023,7th decile,Any real asset,"Median Value of Asset, Euro",387900
+CSO HFC2053,2023,7th decile,Any financial asset,"Median Value of Asset, Euro",29000
+CSO HFC2053,2023,8th decile,Any real asset,"Median Value of Asset, Euro",475900
+CSO HFC2053,2023,8th decile,Any financial asset,"Median Value of Asset, Euro",54000
+CSO HFC2053,2023,9th decile,Any real asset,"Median Value of Asset, Euro",702200
+CSO HFC2053,2023,9th decile,Any financial asset,"Median Value of Asset, Euro",97500
+CSO HFC2053,2023,10th decile,Any real asset,"Median Value of Asset, Euro",1340600
+CSO HFC2053,2023,10th decile,Any financial asset,"Median Value of Asset, Euro",188900
+CSO HFC2054,2023,1st decile,Median value of debt,Euro,10500
+CSO HFC2054,2023,2nd decile,Median value of debt,Euro,4100
+CSO HFC2054,2023,3rd decile,Median value of debt,Euro,8400
+CSO HFC2054,2023,4th decile,Median value of debt,Euro,119600
+CSO HFC2054,2023,5th decile,Median value of debt,Euro,98200
+CSO HFC2054,2023,6th decile,Median value of debt,Euro,65200
+CSO HFC2054,2023,7th decile,Median value of debt,Euro,74500
+CSO HFC2054,2023,8th decile,Median value of debt,Euro,33800
+CSO HFC2054,2023,9th decile,Median value of debt,Euro,52200
+CSO HFC2054,2023,10th decile,Median value of debt,Euro,55500
+CSO HFC2055,2023,1st decile,Mean Gross Wealth,Euro,17900
+CSO HFC2055,2023,2nd decile,Mean Gross Wealth,Euro,12500
+CSO HFC2055,2023,3rd decile,Mean Gross Wealth,Euro,74100
+CSO HFC2055,2023,4th decile,Mean Gross Wealth,Euro,231100
+CSO HFC2055,2023,5th decile,Mean Gross Wealth,Euro,295800
+CSO HFC2055,2023,6th decile,Mean Gross Wealth,Euro,369000
+CSO HFC2055,2023,7th decile,Mean Gross Wealth,Euro,459500
+CSO HFC2055,2023,8th decile,Mean Gross Wealth,Euro,574100
+CSO HFC2055,2023,9th decile,Mean Gross Wealth,Euro,859800
+CSO HFC2055,2023,10th decile,Mean Gross Wealth,Euro,2563100
+CSO HFC2057,2018,0 percentile,Cumulative Wealth,%,0
+CSO HFC2057,2018,1st percentile,Cumulative Wealth,%,-1.1
+CSO HFC2057,2018,2nd percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,3rd percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,4th percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,5th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,6th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,7th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,8th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,9th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,10th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,11th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,12th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,13th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,14th percentile,Cumulative Wealth,%,-1.3
+CSO HFC2057,2018,15th percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,16th percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,17th percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,18th percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,19th percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,20th percentile,Cumulative Wealth,%,-1.2
+CSO HFC2057,2018,21st percentile,Cumulative Wealth,%,-1.1
+CSO HFC2057,2018,22nd percentile,Cumulative Wealth,%,-1.1
+CSO HFC2057,2018,23rd percentile,Cumulative Wealth,%,-1.1
+CSO HFC2057,2018,24th percentile,Cumulative Wealth,%,-1
+CSO HFC2057,2018,25th percentile,Cumulative Wealth,%,-1
+CSO HFC2057,2018,26th percentile,Cumulative Wealth,%,-0.9
+CSO HFC2057,2018,27th percentile,Cumulative Wealth,%,-0.8
+CSO HFC2057,2018,28th percentile,Cumulative Wealth,%,-0.7
+CSO HFC2057,2018,29th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2018,30th percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2018,31st percentile,Cumulative Wealth,%,-0.4
+CSO HFC2057,2018,32nd percentile,Cumulative Wealth,%,-0.2
+CSO HFC2057,2018,33rd percentile,Cumulative Wealth,%,0
+CSO HFC2057,2018,34th percentile,Cumulative Wealth,%,0.2
+CSO HFC2057,2018,35th percentile,Cumulative Wealth,%,0.4
+CSO HFC2057,2018,36th percentile,Cumulative Wealth,%,0.7
+CSO HFC2057,2018,37th percentile,Cumulative Wealth,%,0.9
+CSO HFC2057,2018,38th percentile,Cumulative Wealth,%,1.2
+CSO HFC2057,2018,39th percentile,Cumulative Wealth,%,1.5
+CSO HFC2057,2018,40th percentile,Cumulative Wealth,%,1.8
+CSO HFC2057,2018,41st percentile,Cumulative Wealth,%,2.1
+CSO HFC2057,2018,42nd percentile,Cumulative Wealth,%,2.4
+CSO HFC2057,2018,43rd percentile,Cumulative Wealth,%,2.7
+CSO HFC2057,2018,44th percentile,Cumulative Wealth,%,3.1
+CSO HFC2057,2018,45th percentile,Cumulative Wealth,%,3.5
+CSO HFC2057,2018,46th percentile,Cumulative Wealth,%,3.9
+CSO HFC2057,2018,47th percentile,Cumulative Wealth,%,4.3
+CSO HFC2057,2018,48th percentile,Cumulative Wealth,%,4.7
+CSO HFC2057,2018,49th percentile,Cumulative Wealth,%,5.2
+CSO HFC2057,2018,50th percentile,Cumulative Wealth,%,5.7
+CSO HFC2057,2018,51st percentile,Cumulative Wealth,%,6.2
+CSO HFC2057,2018,52nd percentile,Cumulative Wealth,%,6.7
+CSO HFC2057,2018,53rd percentile,Cumulative Wealth,%,7.2
+CSO HFC2057,2018,54th percentile,Cumulative Wealth,%,7.8
+CSO HFC2057,2018,55th percentile,Cumulative Wealth,%,8.4
+CSO HFC2057,2018,56th percentile,Cumulative Wealth,%,8.9
+CSO HFC2057,2018,57th percentile,Cumulative Wealth,%,9.6
+CSO HFC2057,2018,58th percentile,Cumulative Wealth,%,10.2
+CSO HFC2057,2018,59th percentile,Cumulative Wealth,%,10.9
+CSO HFC2057,2018,60th percentile,Cumulative Wealth,%,11.5
+CSO HFC2057,2018,61st percentile,Cumulative Wealth,%,12.2
+CSO HFC2057,2018,62nd percentile,Cumulative Wealth,%,13
+CSO HFC2057,2018,63rd percentile,Cumulative Wealth,%,13.7
+CSO HFC2057,2018,64th percentile,Cumulative Wealth,%,14.5
+CSO HFC2057,2018,65th percentile,Cumulative Wealth,%,15.3
+CSO HFC2057,2018,66th percentile,Cumulative Wealth,%,16.1
+CSO HFC2057,2018,67th percentile,Cumulative Wealth,%,17
+CSO HFC2057,2018,68th percentile,Cumulative Wealth,%,17.8
+CSO HFC2057,2018,69th percentile,Cumulative Wealth,%,18.7
+CSO HFC2057,2018,70th percentile,Cumulative Wealth,%,19.7
+CSO HFC2057,2018,71st percentile,Cumulative Wealth,%,20.5
+CSO HFC2057,2018,72nd percentile,Cumulative Wealth,%,21.6
+CSO HFC2057,2018,73rd percentile,Cumulative Wealth,%,22.6
+CSO HFC2057,2018,74th percentile,Cumulative Wealth,%,23.6
+CSO HFC2057,2018,75th percentile,Cumulative Wealth,%,24.8
+CSO HFC2057,2018,76th percentile,Cumulative Wealth,%,25.8
+CSO HFC2057,2018,77th percentile,Cumulative Wealth,%,27.1
+CSO HFC2057,2018,78th percentile,Cumulative Wealth,%,28.3
+CSO HFC2057,2018,79th percentile,Cumulative Wealth,%,29.5
+CSO HFC2057,2018,80th percentile,Cumulative Wealth,%,30.8
+CSO HFC2057,2018,81st percentile,Cumulative Wealth,%,32.2
+CSO HFC2057,2018,82nd percentile,Cumulative Wealth,%,33.6
+CSO HFC2057,2018,83rd percentile,Cumulative Wealth,%,35.2
+CSO HFC2057,2018,84th percentile,Cumulative Wealth,%,36.8
+CSO HFC2057,2018,85th percentile,Cumulative Wealth,%,38.5
+CSO HFC2057,2018,86th percentile,Cumulative Wealth,%,40.5
+CSO HFC2057,2018,87th percentile,Cumulative Wealth,%,42.3
+CSO HFC2057,2018,88th percentile,Cumulative Wealth,%,44.3
+CSO HFC2057,2018,89th percentile,Cumulative Wealth,%,46.4
+CSO HFC2057,2018,90th percentile,Cumulative Wealth,%,48.7
+CSO HFC2057,2018,91st percentile,Cumulative Wealth,%,51.2
+CSO HFC2057,2018,92nd percentile,Cumulative Wealth,%,53.9
+CSO HFC2057,2018,93rd percentile,Cumulative Wealth,%,56.6
+CSO HFC2057,2018,94th percentile,Cumulative Wealth,%,59.8
+CSO HFC2057,2018,95th percentile,Cumulative Wealth,%,63.6
+CSO HFC2057,2018,96th percentile,Cumulative Wealth,%,67.7
+CSO HFC2057,2018,97th percentile,Cumulative Wealth,%,72.2
+CSO HFC2057,2018,98th percentile,Cumulative Wealth,%,78.2
+CSO HFC2057,2018,99th percentile,Cumulative Wealth,%,88.6
+CSO HFC2057,2018,100th percentile,Cumulative Wealth,%,100
+CSO HFC2057,2020,0 percentile,Cumulative Wealth,%,0
+CSO HFC2057,2020,1st percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,2nd percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,3rd percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,4th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,5th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,6th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,7th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,8th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,9th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,10th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,11th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,12th percentile,Cumulative Wealth,%,-0.6
+CSO HFC2057,2020,13th percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,14th percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,15th percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,16th percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,17th percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,18th percentile,Cumulative Wealth,%,-0.5
+CSO HFC2057,2020,19th percentile,Cumulative Wealth,%,-0.4
+CSO HFC2057,2020,20th percentile,Cumulative Wealth,%,-0.4
+CSO HFC2057,2020,21st percentile,Cumulative Wealth,%,-0.4
+CSO HFC2057,2020,22nd percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2020,23rd percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2020,24th percentile,Cumulative Wealth,%,-0.2
+CSO HFC2057,2020,25th percentile,Cumulative Wealth,%,-0.1
+CSO HFC2057,2020,26th percentile,Cumulative Wealth,%,0
+CSO HFC2057,2020,27th percentile,Cumulative Wealth,%,0.1
+CSO HFC2057,2020,28th percentile,Cumulative Wealth,%,0.2
+CSO HFC2057,2020,29th percentile,Cumulative Wealth,%,0.3
+CSO HFC2057,2020,30th percentile,Cumulative Wealth,%,0.4
+CSO HFC2057,2020,31st percentile,Cumulative Wealth,%,0.6
+CSO HFC2057,2020,32nd percentile,Cumulative Wealth,%,0.8
+CSO HFC2057,2020,33rd percentile,Cumulative Wealth,%,1
+CSO HFC2057,2020,34th percentile,Cumulative Wealth,%,1.2
+CSO HFC2057,2020,35th percentile,Cumulative Wealth,%,1.5
+CSO HFC2057,2020,36th percentile,Cumulative Wealth,%,1.7
+CSO HFC2057,2020,37th percentile,Cumulative Wealth,%,2
+CSO HFC2057,2020,38th percentile,Cumulative Wealth,%,2.3
+CSO HFC2057,2020,39th percentile,Cumulative Wealth,%,2.6
+CSO HFC2057,2020,40th percentile,Cumulative Wealth,%,2.9
+CSO HFC2057,2020,41st percentile,Cumulative Wealth,%,3.3
+CSO HFC2057,2020,42nd percentile,Cumulative Wealth,%,3.6
+CSO HFC2057,2020,43rd percentile,Cumulative Wealth,%,4
+CSO HFC2057,2020,44th percentile,Cumulative Wealth,%,4.4
+CSO HFC2057,2020,45th percentile,Cumulative Wealth,%,4.9
+CSO HFC2057,2020,46th percentile,Cumulative Wealth,%,5.3
+CSO HFC2057,2020,47th percentile,Cumulative Wealth,%,5.8
+CSO HFC2057,2020,48th percentile,Cumulative Wealth,%,6.2
+CSO HFC2057,2020,49th percentile,Cumulative Wealth,%,6.7
+CSO HFC2057,2020,50th percentile,Cumulative Wealth,%,7.2
+CSO HFC2057,2020,51st percentile,Cumulative Wealth,%,7.8
+CSO HFC2057,2020,52nd percentile,Cumulative Wealth,%,8.3
+CSO HFC2057,2020,53rd percentile,Cumulative Wealth,%,8.9
+CSO HFC2057,2020,54th percentile,Cumulative Wealth,%,9.5
+CSO HFC2057,2020,55th percentile,Cumulative Wealth,%,10.1
+CSO HFC2057,2020,56th percentile,Cumulative Wealth,%,10.7
+CSO HFC2057,2020,57th percentile,Cumulative Wealth,%,11.4
+CSO HFC2057,2020,58th percentile,Cumulative Wealth,%,12
+CSO HFC2057,2020,59th percentile,Cumulative Wealth,%,12.7
+CSO HFC2057,2020,60th percentile,Cumulative Wealth,%,13.4
+CSO HFC2057,2020,61st percentile,Cumulative Wealth,%,14.1
+CSO HFC2057,2020,62nd percentile,Cumulative Wealth,%,14.8
+CSO HFC2057,2020,63rd percentile,Cumulative Wealth,%,15.6
+CSO HFC2057,2020,64th percentile,Cumulative Wealth,%,16.4
+CSO HFC2057,2020,65th percentile,Cumulative Wealth,%,17.2
+CSO HFC2057,2020,66th percentile,Cumulative Wealth,%,18.1
+CSO HFC2057,2020,67th percentile,Cumulative Wealth,%,18.9
+CSO HFC2057,2020,68th percentile,Cumulative Wealth,%,19.8
+CSO HFC2057,2020,69th percentile,Cumulative Wealth,%,20.8
+CSO HFC2057,2020,70th percentile,Cumulative Wealth,%,21.8
+CSO HFC2057,2020,71st percentile,Cumulative Wealth,%,22.7
+CSO HFC2057,2020,72nd percentile,Cumulative Wealth,%,23.7
+CSO HFC2057,2020,73rd percentile,Cumulative Wealth,%,24.8
+CSO HFC2057,2020,74th percentile,Cumulative Wealth,%,25.8
+CSO HFC2057,2020,75th percentile,Cumulative Wealth,%,26.9
+CSO HFC2057,2020,76th percentile,Cumulative Wealth,%,28.1
+CSO HFC2057,2020,77th percentile,Cumulative Wealth,%,29.3
+CSO HFC2057,2020,78th percentile,Cumulative Wealth,%,30.8
+CSO HFC2057,2020,79th percentile,Cumulative Wealth,%,31.9
+CSO HFC2057,2020,80th percentile,Cumulative Wealth,%,33.2
+CSO HFC2057,2020,81st percentile,Cumulative Wealth,%,34.6
+CSO HFC2057,2020,82nd percentile,Cumulative Wealth,%,36
+CSO HFC2057,2020,83rd percentile,Cumulative Wealth,%,37.6
+CSO HFC2057,2020,84th percentile,Cumulative Wealth,%,39.2
+CSO HFC2057,2020,85th percentile,Cumulative Wealth,%,40.9
+CSO HFC2057,2020,86th percentile,Cumulative Wealth,%,42.6
+CSO HFC2057,2020,87th percentile,Cumulative Wealth,%,44.3
+CSO HFC2057,2020,88th percentile,Cumulative Wealth,%,46.3
+CSO HFC2057,2020,89th percentile,Cumulative Wealth,%,48.3
+CSO HFC2057,2020,90th percentile,Cumulative Wealth,%,50.6
+CSO HFC2057,2020,91st percentile,Cumulative Wealth,%,52.9
+CSO HFC2057,2020,92nd percentile,Cumulative Wealth,%,55.4
+CSO HFC2057,2020,93rd percentile,Cumulative Wealth,%,58.2
+CSO HFC2057,2020,94th percentile,Cumulative Wealth,%,61.3
+CSO HFC2057,2020,95th percentile,Cumulative Wealth,%,64.6
+CSO HFC2057,2020,96th percentile,Cumulative Wealth,%,68.3
+CSO HFC2057,2020,97th percentile,Cumulative Wealth,%,72.7
+CSO HFC2057,2020,98th percentile,Cumulative Wealth,%,78.9
+CSO HFC2057,2020,99th percentile,Cumulative Wealth,%,89.4
+CSO HFC2057,2020,100th percentile,Cumulative Wealth,%,100
+CSO HFC2057,2023,0 percentile,Cumulative Wealth,%,0
+CSO HFC2057,2023,1st percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,2nd percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,3rd percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,4th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,5th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,6th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,7th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,8th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,9th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,10th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,11th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,12th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,13th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,14th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,15th percentile,Cumulative Wealth,%,-0.3
+CSO HFC2057,2023,16th percentile,Cumulative Wealth,%,-0.2
+CSO HFC2057,2023,17th percentile,Cumulative Wealth,%,-0.2
+CSO HFC2057,2023,18th percentile,Cumulative Wealth,%,-0.2
+CSO HFC2057,2023,19th percentile,Cumulative Wealth,%,-0.2
+CSO HFC2057,2023,20th percentile,Cumulative Wealth,%,-0.1
+CSO HFC2057,2023,21st percentile,Cumulative Wealth,%,-0.1
+CSO HFC2057,2023,22nd percentile,Cumulative Wealth,%,0
+CSO HFC2057,2023,23rd percentile,Cumulative Wealth,%,0
+CSO HFC2057,2023,24th percentile,Cumulative Wealth,%,0.1
+CSO HFC2057,2023,25th percentile,Cumulative Wealth,%,0.1
+CSO HFC2057,2023,26th percentile,Cumulative Wealth,%,0.2
+CSO HFC2057,2023,27th percentile,Cumulative Wealth,%,0.3
+CSO HFC2057,2023,28th percentile,Cumulative Wealth,%,0.4
+CSO HFC2057,2023,29th percentile,Cumulative Wealth,%,0.6
+CSO HFC2057,2023,30th percentile,Cumulative Wealth,%,0.7
+CSO HFC2057,2023,31st percentile,Cumulative Wealth,%,0.9
+CSO HFC2057,2023,32nd percentile,Cumulative Wealth,%,1.2
+CSO HFC2057,2023,33rd percentile,Cumulative Wealth,%,1.4
+CSO HFC2057,2023,34th percentile,Cumulative Wealth,%,1.7
+CSO HFC2057,2023,35th percentile,Cumulative Wealth,%,2
+CSO HFC2057,2023,36th percentile,Cumulative Wealth,%,2.2
+CSO HFC2057,2023,37th percentile,Cumulative Wealth,%,2.6
+CSO HFC2057,2023,38th percentile,Cumulative Wealth,%,2.9
+CSO HFC2057,2023,39th percentile,Cumulative Wealth,%,3.3
+CSO HFC2057,2023,40th percentile,Cumulative Wealth,%,3.6
+CSO HFC2057,2023,41st percentile,Cumulative Wealth,%,4
+CSO HFC2057,2023,42nd percentile,Cumulative Wealth,%,4.4
+CSO HFC2057,2023,43rd percentile,Cumulative Wealth,%,4.8
+CSO HFC2057,2023,44th percentile,Cumulative Wealth,%,5.3
+CSO HFC2057,2023,45th percentile,Cumulative Wealth,%,5.7
+CSO HFC2057,2023,46th percentile,Cumulative Wealth,%,6.2
+CSO HFC2057,2023,47th percentile,Cumulative Wealth,%,6.6
+CSO HFC2057,2023,48th percentile,Cumulative Wealth,%,7.2
+CSO HFC2057,2023,49th percentile,Cumulative Wealth,%,7.6
+CSO HFC2057,2023,50th percentile,Cumulative Wealth,%,8.2
+CSO HFC2057,2023,51st percentile,Cumulative Wealth,%,8.7
+CSO HFC2057,2023,52nd percentile,Cumulative Wealth,%,9.3
+CSO HFC2057,2023,53rd percentile,Cumulative Wealth,%,9.8
+CSO HFC2057,2023,54th percentile,Cumulative Wealth,%,10.4
+CSO HFC2057,2023,55th percentile,Cumulative Wealth,%,11
+CSO HFC2057,2023,56th percentile,Cumulative Wealth,%,11.7
+CSO HFC2057,2023,57th percentile,Cumulative Wealth,%,12.3
+CSO HFC2057,2023,58th percentile,Cumulative Wealth,%,13
+CSO HFC2057,2023,59th percentile,Cumulative Wealth,%,13.7
+CSO HFC2057,2023,60th percentile,Cumulative Wealth,%,14.4
+CSO HFC2057,2023,61st percentile,Cumulative Wealth,%,15.1
+CSO HFC2057,2023,62nd percentile,Cumulative Wealth,%,15.9
+CSO HFC2057,2023,63rd percentile,Cumulative Wealth,%,16.6
+CSO HFC2057,2023,64th percentile,Cumulative Wealth,%,17.3
+CSO HFC2057,2023,65th percentile,Cumulative Wealth,%,18.2
+CSO HFC2057,2023,66th percentile,Cumulative Wealth,%,19
+CSO HFC2057,2023,67th percentile,Cumulative Wealth,%,19.8
+CSO HFC2057,2023,68th percentile,Cumulative Wealth,%,20.7
+CSO HFC2057,2023,69th percentile,Cumulative Wealth,%,21.6
+CSO HFC2057,2023,70th percentile,Cumulative Wealth,%,22.5
+CSO HFC2057,2023,71st percentile,Cumulative Wealth,%,23.4
+CSO HFC2057,2023,72nd percentile,Cumulative Wealth,%,24.4
+CSO HFC2057,2023,73rd percentile,Cumulative Wealth,%,25.4
+CSO HFC2057,2023,74th percentile,Cumulative Wealth,%,26.5
+CSO HFC2057,2023,75th percentile,Cumulative Wealth,%,27.5
+CSO HFC2057,2023,76th percentile,Cumulative Wealth,%,28.6
+CSO HFC2057,2023,77th percentile,Cumulative Wealth,%,29.7
+CSO HFC2057,2023,78th percentile,Cumulative Wealth,%,30.9
+CSO HFC2057,2023,79th percentile,Cumulative Wealth,%,32.2
+CSO HFC2057,2023,80th percentile,Cumulative Wealth,%,33.4
+CSO HFC2057,2023,81st percentile,Cumulative Wealth,%,34.7
+CSO HFC2057,2023,82nd percentile,Cumulative Wealth,%,36.1
+CSO HFC2057,2023,83rd percentile,Cumulative Wealth,%,37.6
+CSO HFC2057,2023,84th percentile,Cumulative Wealth,%,39
+CSO HFC2057,2023,85th percentile,Cumulative Wealth,%,40.7
+CSO HFC2057,2023,86th percentile,Cumulative Wealth,%,42.3
+CSO HFC2057,2023,87th percentile,Cumulative Wealth,%,44.2
+CSO HFC2057,2023,88th percentile,Cumulative Wealth,%,46
+CSO HFC2057,2023,89th percentile,Cumulative Wealth,%,48
+CSO HFC2057,2023,90th percentile,Cumulative Wealth,%,50.2
+CSO HFC2057,2023,91st percentile,Cumulative Wealth,%,52.3
+CSO HFC2057,2023,92nd percentile,Cumulative Wealth,%,54.8
+CSO HFC2057,2023,93rd percentile,Cumulative Wealth,%,57.5
+CSO HFC2057,2023,94th percentile,Cumulative Wealth,%,60.2
+CSO HFC2057,2023,95th percentile,Cumulative Wealth,%,63.4
+CSO HFC2057,2023,96th percentile,Cumulative Wealth,%,66.9
+CSO HFC2057,2023,97th percentile,Cumulative Wealth,%,71.6
+CSO HFC2057,2023,98th percentile,Cumulative Wealth,%,77
+CSO HFC2057,2023,99th percentile,Cumulative Wealth,%,87
+CSO HFC2057,2023,100th percentile,Cumulative Wealth,%,100
+CSO HFC2059,2018,1st decile,Household main residence (HMR),"Contribution to gross wealth, %",64.2
+CSO HFC2059,2018,1st decile,Land,"Contribution to gross wealth, %",3.7
+CSO HFC2059,2018,1st decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",16.9
+CSO HFC2059,2018,1st decile,Self employment business wealth,"Contribution to gross wealth, %",1
+CSO HFC2059,2018,1st decile,Vehicles,"Contribution to gross wealth, %",5
+CSO HFC2059,2018,1st decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",3.8
+CSO HFC2059,2018,1st decile,Any financial asset,"Contribution to gross wealth, %",5.5
+CSO HFC2059,2018,2nd decile,Household main residence (HMR),"Contribution to gross wealth, %",43.9
+CSO HFC2059,2018,2nd decile,Land,"Contribution to gross wealth, %",0.2
+CSO HFC2059,2018,2nd decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",13.2
+CSO HFC2059,2018,2nd decile,Self employment business wealth,"Contribution to gross wealth, %",1.1
+CSO HFC2059,2018,2nd decile,Vehicles,"Contribution to gross wealth, %",15.3
+CSO HFC2059,2018,2nd decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",11.3
+CSO HFC2059,2018,2nd decile,Any financial asset,"Contribution to gross wealth, %",15
+CSO HFC2059,2018,3rd decile,Household main residence (HMR),"Contribution to gross wealth, %",59.6
+CSO HFC2059,2018,3rd decile,Land,"Contribution to gross wealth, %",0.1
+CSO HFC2059,2018,3rd decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",6.4
+CSO HFC2059,2018,3rd decile,Self employment business wealth,"Contribution to gross wealth, %",0.7
+CSO HFC2059,2018,3rd decile,Vehicles,"Contribution to gross wealth, %",9.8
+CSO HFC2059,2018,3rd decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",6
+CSO HFC2059,2018,3rd decile,Any financial asset,"Contribution to gross wealth, %",17.4
+CSO HFC2059,2018,4th decile,Household main residence (HMR),"Contribution to gross wealth, %",71.2
+CSO HFC2059,2018,4th decile,Land,"Contribution to gross wealth, %",0.7
+CSO HFC2059,2018,4th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",7.6
+CSO HFC2059,2018,4th decile,Self employment business wealth,"Contribution to gross wealth, %",1.2
+CSO HFC2059,2018,4th decile,Vehicles,"Contribution to gross wealth, %",4.7
+CSO HFC2059,2018,4th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",3.5
+CSO HFC2059,2018,4th decile,Any financial asset,"Contribution to gross wealth, %",11.3
+CSO HFC2059,2018,5th decile,Household main residence (HMR),"Contribution to gross wealth, %",79.4
+CSO HFC2059,2018,5th decile,Land,"Contribution to gross wealth, %",0.5
+CSO HFC2059,2018,5th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",5.1
+CSO HFC2059,2018,5th decile,Self employment business wealth,"Contribution to gross wealth, %",0.8
+CSO HFC2059,2018,5th decile,Vehicles,"Contribution to gross wealth, %",3.5
+CSO HFC2059,2018,5th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.5
+CSO HFC2059,2018,5th decile,Any financial asset,"Contribution to gross wealth, %",8.1
+CSO HFC2059,2018,6th decile,Household main residence (HMR),"Contribution to gross wealth, %",79.1
+CSO HFC2059,2018,6th decile,Land,"Contribution to gross wealth, %",1.5
+CSO HFC2059,2018,6th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",4.7
+CSO HFC2059,2018,6th decile,Self employment business wealth,"Contribution to gross wealth, %",0.6
+CSO HFC2059,2018,6th decile,Vehicles,"Contribution to gross wealth, %",3.6
+CSO HFC2059,2018,6th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.6
+CSO HFC2059,2018,6th decile,Any financial asset,"Contribution to gross wealth, %",7.8
+CSO HFC2059,2018,7th decile,Household main residence (HMR),"Contribution to gross wealth, %",75.5
+CSO HFC2059,2018,7th decile,Land,"Contribution to gross wealth, %",2.7
+CSO HFC2059,2018,7th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",5.6
+CSO HFC2059,2018,7th decile,Self employment business wealth,"Contribution to gross wealth, %",1
+CSO HFC2059,2018,7th decile,Vehicles,"Contribution to gross wealth, %",3.1
+CSO HFC2059,2018,7th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.3
+CSO HFC2059,2018,7th decile,Any financial asset,"Contribution to gross wealth, %",9.8
+CSO HFC2059,2018,8th decile,Household main residence (HMR),"Contribution to gross wealth, %",69.9
+CSO HFC2059,2018,8th decile,Land,"Contribution to gross wealth, %",4.7
+CSO HFC2059,2018,8th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",6.2
+CSO HFC2059,2018,8th decile,Self employment business wealth,"Contribution to gross wealth, %",1.9
+CSO HFC2059,2018,8th decile,Vehicles,"Contribution to gross wealth, %",3.1
+CSO HFC2059,2018,8th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.5
+CSO HFC2059,2018,8th decile,Any financial asset,"Contribution to gross wealth, %",11.7
+CSO HFC2059,2018,9th decile,Household main residence (HMR),"Contribution to gross wealth, %",57.4
+CSO HFC2059,2018,9th decile,Land,"Contribution to gross wealth, %",8.8
+CSO HFC2059,2018,9th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",9.8
+CSO HFC2059,2018,9th decile,Self employment business wealth,"Contribution to gross wealth, %",4.3
+CSO HFC2059,2018,9th decile,Vehicles,"Contribution to gross wealth, %",2.4
+CSO HFC2059,2018,9th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",1.7
+CSO HFC2059,2018,9th decile,Any financial asset,"Contribution to gross wealth, %",15.6
+CSO HFC2059,2018,10th decile,Household main residence (HMR),"Contribution to gross wealth, %",26.3
+CSO HFC2059,2018,10th decile,Land,"Contribution to gross wealth, %",18.2
+CSO HFC2059,2018,10th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",17.1
+CSO HFC2059,2018,10th decile,Self employment business wealth,"Contribution to gross wealth, %",18.4
+CSO HFC2059,2018,10th decile,Vehicles,"Contribution to gross wealth, %",1.1
+CSO HFC2059,2018,10th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",1.1
+CSO HFC2059,2018,10th decile,Any financial asset,"Contribution to gross wealth, %",17.8
+CSO HFC2059,2020,1st decile,Household main residence (HMR),"Contribution to gross wealth, %",53
+CSO HFC2059,2020,1st decile,Land,"Contribution to gross wealth, %",11.7
+CSO HFC2059,2020,1st decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",6.6
+CSO HFC2059,2020,1st decile,Self employment business wealth,"Contribution to gross wealth, %",4.3
+CSO HFC2059,2020,1st decile,Vehicles,"Contribution to gross wealth, %",8.6
+CSO HFC2059,2020,1st decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",4.8
+CSO HFC2059,2020,1st decile,Any financial asset,"Contribution to gross wealth, %",10.9
+CSO HFC2059,2020,2nd decile,Household main residence (HMR),"Contribution to gross wealth, %",42.7
+CSO HFC2059,2020,2nd decile,Land,"Contribution to gross wealth, %",0
+CSO HFC2059,2020,2nd decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",6.2
+CSO HFC2059,2020,2nd decile,Self employment business wealth,"Contribution to gross wealth, %",0.3
+CSO HFC2059,2020,2nd decile,Vehicles,"Contribution to gross wealth, %",14.8
+CSO HFC2059,2020,2nd decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",10.9
+CSO HFC2059,2020,2nd decile,Any financial asset,"Contribution to gross wealth, %",25.1
+CSO HFC2059,2020,3rd decile,Household main residence (HMR),"Contribution to gross wealth, %",45.5
+CSO HFC2059,2020,3rd decile,Land,"Contribution to gross wealth, %",0
+CSO HFC2059,2020,3rd decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",2.7
+CSO HFC2059,2020,3rd decile,Self employment business wealth,"Contribution to gross wealth, %",1.5
+CSO HFC2059,2020,3rd decile,Vehicles,"Contribution to gross wealth, %",13.3
+CSO HFC2059,2020,3rd decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",8.2
+CSO HFC2059,2020,3rd decile,Any financial asset,"Contribution to gross wealth, %",28.8
+CSO HFC2059,2020,4th decile,Household main residence (HMR),"Contribution to gross wealth, %",74.8
+CSO HFC2059,2020,4th decile,Land,"Contribution to gross wealth, %",0.6
+CSO HFC2059,2020,4th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",3.1
+CSO HFC2059,2020,4th decile,Self employment business wealth,"Contribution to gross wealth, %",1.2
+CSO HFC2059,2020,4th decile,Vehicles,"Contribution to gross wealth, %",5
+CSO HFC2059,2020,4th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.8
+CSO HFC2059,2020,4th decile,Any financial asset,"Contribution to gross wealth, %",12.6
+CSO HFC2059,2020,5th decile,Household main residence (HMR),"Contribution to gross wealth, %",80.1
+CSO HFC2059,2020,5th decile,Land,"Contribution to gross wealth, %",1.1
+CSO HFC2059,2020,5th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",3
+CSO HFC2059,2020,5th decile,Self employment business wealth,"Contribution to gross wealth, %",1.1
+CSO HFC2059,2020,5th decile,Vehicles,"Contribution to gross wealth, %",3.6
+CSO HFC2059,2020,5th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.2
+CSO HFC2059,2020,5th decile,Any financial asset,"Contribution to gross wealth, %",8.9
+CSO HFC2059,2020,6th decile,Household main residence (HMR),"Contribution to gross wealth, %",77.8
+CSO HFC2059,2020,6th decile,Land,"Contribution to gross wealth, %",1.8
+CSO HFC2059,2020,6th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",3.2
+CSO HFC2059,2020,6th decile,Self employment business wealth,"Contribution to gross wealth, %",1.1
+CSO HFC2059,2020,6th decile,Vehicles,"Contribution to gross wealth, %",3.7
+CSO HFC2059,2020,6th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.2
+CSO HFC2059,2020,6th decile,Any financial asset,"Contribution to gross wealth, %",10.2
+CSO HFC2059,2020,7th decile,Household main residence (HMR),"Contribution to gross wealth, %",76
+CSO HFC2059,2020,7th decile,Land,"Contribution to gross wealth, %",1.9
+CSO HFC2059,2020,7th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",3.5
+CSO HFC2059,2020,7th decile,Self employment business wealth,"Contribution to gross wealth, %",0.9
+CSO HFC2059,2020,7th decile,Vehicles,"Contribution to gross wealth, %",3.4
+CSO HFC2059,2020,7th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2
+CSO HFC2059,2020,7th decile,Any financial asset,"Contribution to gross wealth, %",12.3
+CSO HFC2059,2020,8th decile,Household main residence (HMR),"Contribution to gross wealth, %",67.4
+CSO HFC2059,2020,8th decile,Land,"Contribution to gross wealth, %",5.7
+CSO HFC2059,2020,8th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",6.8
+CSO HFC2059,2020,8th decile,Self employment business wealth,"Contribution to gross wealth, %",1.9
+CSO HFC2059,2020,8th decile,Vehicles,"Contribution to gross wealth, %",3.1
+CSO HFC2059,2020,8th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2
+CSO HFC2059,2020,8th decile,Any financial asset,"Contribution to gross wealth, %",13.1
+CSO HFC2059,2020,9th decile,Household main residence (HMR),"Contribution to gross wealth, %",54.2
+CSO HFC2059,2020,9th decile,Land,"Contribution to gross wealth, %",10.4
+CSO HFC2059,2020,9th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",12.3
+CSO HFC2059,2020,9th decile,Self employment business wealth,"Contribution to gross wealth, %",3.9
+CSO HFC2059,2020,9th decile,Vehicles,"Contribution to gross wealth, %",2.3
+CSO HFC2059,2020,9th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",1.7
+CSO HFC2059,2020,9th decile,Any financial asset,"Contribution to gross wealth, %",15.1
+CSO HFC2059,2020,10th decile,Household main residence (HMR),"Contribution to gross wealth, %",25.6
+CSO HFC2059,2020,10th decile,Land,"Contribution to gross wealth, %",15.1
+CSO HFC2059,2020,10th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",17
+CSO HFC2059,2020,10th decile,Self employment business wealth,"Contribution to gross wealth, %",20.9
+CSO HFC2059,2020,10th decile,Vehicles,"Contribution to gross wealth, %",1.1
+CSO HFC2059,2020,10th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",1
+CSO HFC2059,2020,10th decile,Any financial asset,"Contribution to gross wealth, %",19.3
+CSO HFC2059,2023,1st decile,Household main residence (HMR),"Contribution to gross wealth, %",52.8
+CSO HFC2059,2023,1st decile,Land,"Contribution to gross wealth, %",3.7
+CSO HFC2059,2023,1st decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",0
+CSO HFC2059,2023,1st decile,Self employment business wealth,"Contribution to gross wealth, %",2.7
+CSO HFC2059,2023,1st decile,Vehicles,"Contribution to gross wealth, %",12.2
+CSO HFC2059,2023,1st decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",10.3
+CSO HFC2059,2023,1st decile,Any financial asset,"Contribution to gross wealth, %",18.3
+CSO HFC2059,2023,2nd decile,Household main residence (HMR),"Contribution to gross wealth, %",3.2
+CSO HFC2059,2023,2nd decile,Land,"Contribution to gross wealth, %",0
+CSO HFC2059,2023,2nd decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",0
+CSO HFC2059,2023,2nd decile,Self employment business wealth,"Contribution to gross wealth, %",0.3
+CSO HFC2059,2023,2nd decile,Vehicles,"Contribution to gross wealth, %",35.6
+CSO HFC2059,2023,2nd decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",25.3
+CSO HFC2059,2023,2nd decile,Any financial asset,"Contribution to gross wealth, %",35.5
+CSO HFC2059,2023,3rd decile,Household main residence (HMR),"Contribution to gross wealth, %",45
+CSO HFC2059,2023,3rd decile,Land,"Contribution to gross wealth, %",1
+CSO HFC2059,2023,3rd decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",4.1
+CSO HFC2059,2023,3rd decile,Self employment business wealth,"Contribution to gross wealth, %",3
+CSO HFC2059,2023,3rd decile,Vehicles,"Contribution to gross wealth, %",12.7
+CSO HFC2059,2023,3rd decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",7.8
+CSO HFC2059,2023,3rd decile,Any financial asset,"Contribution to gross wealth, %",26.4
+CSO HFC2059,2023,4th decile,Household main residence (HMR),"Contribution to gross wealth, %",76.4
+CSO HFC2059,2023,4th decile,Land,"Contribution to gross wealth, %",0.5
+CSO HFC2059,2023,4th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",1.4
+CSO HFC2059,2023,4th decile,Self employment business wealth,"Contribution to gross wealth, %",1.9
+CSO HFC2059,2023,4th decile,Vehicles,"Contribution to gross wealth, %",4.2
+CSO HFC2059,2023,4th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",3
+CSO HFC2059,2023,4th decile,Any financial asset,"Contribution to gross wealth, %",12.7
+CSO HFC2059,2023,5th decile,Household main residence (HMR),"Contribution to gross wealth, %",79.3
+CSO HFC2059,2023,5th decile,Land,"Contribution to gross wealth, %",1.8
+CSO HFC2059,2023,5th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",3.2
+CSO HFC2059,2023,5th decile,Self employment business wealth,"Contribution to gross wealth, %",1.2
+CSO HFC2059,2023,5th decile,Vehicles,"Contribution to gross wealth, %",3.9
+CSO HFC2059,2023,5th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.3
+CSO HFC2059,2023,5th decile,Any financial asset,"Contribution to gross wealth, %",8.3
+CSO HFC2059,2023,6th decile,Household main residence (HMR),"Contribution to gross wealth, %",80.4
+CSO HFC2059,2023,6th decile,Land,"Contribution to gross wealth, %",0.7
+CSO HFC2059,2023,6th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",3
+CSO HFC2059,2023,6th decile,Self employment business wealth,"Contribution to gross wealth, %",0.6
+CSO HFC2059,2023,6th decile,Vehicles,"Contribution to gross wealth, %",3.7
+CSO HFC2059,2023,6th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.4
+CSO HFC2059,2023,6th decile,Any financial asset,"Contribution to gross wealth, %",9.3
+CSO HFC2059,2023,7th decile,Household main residence (HMR),"Contribution to gross wealth, %",74.9
+CSO HFC2059,2023,7th decile,Land,"Contribution to gross wealth, %",3.1
+CSO HFC2059,2023,7th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",3.3
+CSO HFC2059,2023,7th decile,Self employment business wealth,"Contribution to gross wealth, %",1.7
+CSO HFC2059,2023,7th decile,Vehicles,"Contribution to gross wealth, %",3.7
+CSO HFC2059,2023,7th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.6
+CSO HFC2059,2023,7th decile,Any financial asset,"Contribution to gross wealth, %",10.9
+CSO HFC2059,2023,8th decile,Household main residence (HMR),"Contribution to gross wealth, %",68.9
+CSO HFC2059,2023,8th decile,Land,"Contribution to gross wealth, %",3.8
+CSO HFC2059,2023,8th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",4.8
+CSO HFC2059,2023,8th decile,Self employment business wealth,"Contribution to gross wealth, %",1.8
+CSO HFC2059,2023,8th decile,Vehicles,"Contribution to gross wealth, %",3.6
+CSO HFC2059,2023,8th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",2.4
+CSO HFC2059,2023,8th decile,Any financial asset,"Contribution to gross wealth, %",14.7
+CSO HFC2059,2023,9th decile,Household main residence (HMR),"Contribution to gross wealth, %",55.3
+CSO HFC2059,2023,9th decile,Land,"Contribution to gross wealth, %",8.5
+CSO HFC2059,2023,9th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",11.2
+CSO HFC2059,2023,9th decile,Self employment business wealth,"Contribution to gross wealth, %",3.7
+CSO HFC2059,2023,9th decile,Vehicles,"Contribution to gross wealth, %",2.8
+CSO HFC2059,2023,9th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",1.9
+CSO HFC2059,2023,9th decile,Any financial asset,"Contribution to gross wealth, %",16.6
+CSO HFC2059,2023,10th decile,Household main residence (HMR),"Contribution to gross wealth, %",24.4
+CSO HFC2059,2023,10th decile,Land,"Contribution to gross wealth, %",16.1
+CSO HFC2059,2023,10th decile,"Other real estate property, excl HMR & land","Contribution to gross wealth, %",12.7
+CSO HFC2059,2023,10th decile,Self employment business wealth,"Contribution to gross wealth, %",27.4
+CSO HFC2059,2023,10th decile,Vehicles,"Contribution to gross wealth, %",1.2
+CSO HFC2059,2023,10th decile,"Valuables (jewellery, electronics, works of art, antiques)","Contribution to gross wealth, %",1
+CSO HFC2059,2023,10th decile,Any financial asset,"Contribution to gross wealth, %",17.2
+CSO HFC2060,2018,1st decile,Owner-occupied,"Household tenure status, %",19.2
+CSO HFC2060,2018,2nd decile,Owner-occupied,"Household tenure status, %",3.5
+CSO HFC2060,2018,3rd decile,Owner-occupied,"Household tenure status, %",18.4
+CSO HFC2060,2018,4th decile,Owner-occupied,"Household tenure status, %",69.6
+CSO HFC2060,2018,5th decile,Owner-occupied,"Household tenure status, %",92.9
+CSO HFC2060,2018,6th decile,Owner-occupied,"Household tenure status, %",95.4
+CSO HFC2060,2018,7th decile,Owner-occupied,"Household tenure status, %",96.7
+CSO HFC2060,2018,8th decile,Owner-occupied,"Household tenure status, %",97.7
+CSO HFC2060,2018,9th decile,Owner-occupied,"Household tenure status, %",97.4
+CSO HFC2060,2018,10th decile,Owner-occupied,"Household tenure status, %",96.9
+CSO HFC2060,2018,1st decile,Rented or rent free,"Household tenure status, %",80.8
+CSO HFC2060,2018,2nd decile,Rented or rent free,"Household tenure status, %",96.5
+CSO HFC2060,2018,3rd decile,Rented or rent free,"Household tenure status, %",81.6
+CSO HFC2060,2018,4th decile,Rented or rent free,"Household tenure status, %",30.4
+CSO HFC2060,2018,5th decile,Rented or rent free,"Household tenure status, %",7.1
+CSO HFC2060,2018,6th decile,Rented or rent free,"Household tenure status, %",4.6
+CSO HFC2060,2018,7th decile,Rented or rent free,"Household tenure status, %",3.3
+CSO HFC2060,2018,8th decile,Rented or rent free,"Household tenure status, %",2.3
+CSO HFC2060,2018,9th decile,Rented or rent free,"Household tenure status, %",2.6
+CSO HFC2060,2018,10th decile,Rented or rent free,"Household tenure status, %",3.1
+CSO HFC2060,2020,1st decile,Owner-occupied,"Household tenure status, %",8.4
+CSO HFC2060,2020,2nd decile,Owner-occupied,"Household tenure status, %",3.6
+CSO HFC2060,2020,3rd decile,Owner-occupied,"Household tenure status, %",17.5
+CSO HFC2060,2020,4th decile,Owner-occupied,"Household tenure status, %",81.8
+CSO HFC2060,2020,5th decile,Owner-occupied,"Household tenure status, %",93.7
+CSO HFC2060,2020,6th decile,Owner-occupied,"Household tenure status, %",97.1
+CSO HFC2060,2020,7th decile,Owner-occupied,"Household tenure status, %",98.5
+CSO HFC2060,2020,8th decile,Owner-occupied,"Household tenure status, %",97.8
+CSO HFC2060,2020,9th decile,Owner-occupied,"Household tenure status, %",99.2
+CSO HFC2060,2020,10th decile,Owner-occupied,"Household tenure status, %",98.3
+CSO HFC2060,2020,1st decile,Rented or rent free,"Household tenure status, %",91.6
+CSO HFC2060,2020,2nd decile,Rented or rent free,"Household tenure status, %",96.4
+CSO HFC2060,2020,3rd decile,Rented or rent free,"Household tenure status, %",82.5
+CSO HFC2060,2020,4th decile,Rented or rent free,"Household tenure status, %",18.2
+CSO HFC2060,2020,5th decile,Rented or rent free,"Household tenure status, %",6.3
+CSO HFC2060,2020,6th decile,Rented or rent free,"Household tenure status, %",2.9
+CSO HFC2060,2020,7th decile,Rented or rent free,"Household tenure status, %",1.5
+CSO HFC2060,2020,8th decile,Rented or rent free,"Household tenure status, %",2.2
+CSO HFC2060,2020,9th decile,Rented or rent free,"Household tenure status, %",0.8
+CSO HFC2060,2020,10th decile,Rented or rent free,"Household tenure status, %",1.7
+CSO HFC2060,2023,1st decile,Owner-occupied,"Household tenure status, %",4.4
+CSO HFC2060,2023,2nd decile,Owner-occupied,"Household tenure status, %",0.2
+CSO HFC2060,2023,3rd decile,Owner-occupied,"Household tenure status, %",15.4
+CSO HFC2060,2023,4th decile,Owner-occupied,"Household tenure status, %",79.1
+CSO HFC2060,2023,5th decile,Owner-occupied,"Household tenure status, %",92.3
+CSO HFC2060,2023,6th decile,Owner-occupied,"Household tenure status, %",96.4
+CSO HFC2060,2023,7th decile,Owner-occupied,"Household tenure status, %",98.5
+CSO HFC2060,2023,8th decile,Owner-occupied,"Household tenure status, %",97.3
+CSO HFC2060,2023,9th decile,Owner-occupied,"Household tenure status, %",97.5
+CSO HFC2060,2023,10th decile,Owner-occupied,"Household tenure status, %",98.5
+CSO HFC2060,2023,1st decile,Rented or rent free,"Household tenure status, %",95.6
+CSO HFC2060,2023,2nd decile,Rented or rent free,"Household tenure status, %",99.8
+CSO HFC2060,2023,3rd decile,Rented or rent free,"Household tenure status, %",84.6
+CSO HFC2060,2023,4th decile,Rented or rent free,"Household tenure status, %",20.9
+CSO HFC2060,2023,5th decile,Rented or rent free,"Household tenure status, %",7.7
+CSO HFC2060,2023,6th decile,Rented or rent free,"Household tenure status, %",3.6
+CSO HFC2060,2023,7th decile,Rented or rent free,"Household tenure status, %",1.5
+CSO HFC2060,2023,8th decile,Rented or rent free,"Household tenure status, %",2.7
+CSO HFC2060,2023,9th decile,Rented or rent free,"Household tenure status, %",2.5
+CSO HFC2060,2023,10th decile,Rented or rent free,"Household tenure status, %",1.5
+CSO capital stock,2018,all,"dwellings, excluding land",million euro,257322
+CSO capital stock,2023,all,"dwellings, excluding land",million euro,396599
+ECB DWA,2018-Q4,B50,F2M A,EUR,22058.87
+ECB DWA,2018-Q4,B50,F2M A,EUR_R_NH,24.61
+ECB DWA,2018-Q4,B50,F2M A,EUR_R_POP,9.12
+ECB DWA,2018-Q4,D10,F2M A,EUR,60145.97
+ECB DWA,2018-Q4,D10,F2M A,EUR_R_NH,335.08
+ECB DWA,2018-Q4,D10,F2M A,EUR_R_POP,116.18
+ECB DWA,2018-Q4,D6,F2M A,EUR,6192.36
+ECB DWA,2018-Q4,D6,F2M A,EUR_R_NH,34.53
+ECB DWA,2018-Q4,D6,F2M A,EUR_R_POP,13.12
+ECB DWA,2018-Q4,D7,F2M A,EUR,8177.91
+ECB DWA,2018-Q4,D7,F2M A,EUR_R_NH,45.57
+ECB DWA,2018-Q4,D7,F2M A,EUR_R_POP,16.57
+ECB DWA,2018-Q4,D8,F2M A,EUR,12510.3
+ECB DWA,2018-Q4,D8,F2M A,EUR_R_NH,69.9
+ECB DWA,2018-Q4,D8,F2M A,EUR_R_POP,24.36
+ECB DWA,2018-Q4,D9,F2M A,EUR,19056.6
+ECB DWA,2018-Q4,D9,F2M A,EUR_R_NH,106.29
+ECB DWA,2018-Q4,D9,F2M A,EUR_R_POP,38
+ECB DWA,2018-Q4,HSO,F2M A,EUR,108286.63
+ECB DWA,2018-Q4,HSO,F2M A,EUR_R_NH,87.85
+ECB DWA,2018-Q4,HSO,F2M A,EUR_R_POP,31.44
+ECB DWA,2018-Q4,HST,F2M A,EUR,19855.38
+ECB DWA,2018-Q4,HST,F2M A,EUR_R_NH,35.43
+ECB DWA,2018-Q4,HST,F2M A,EUR_R_POP,13.47
+ECB DWA,2018-Q4,Q1,F2M A,EUR,4346.04
+ECB DWA,2018-Q4,Q1,F2M A,EUR_R_NH,12.12
+ECB DWA,2018-Q4,Q1,F2M A,EUR_R_POP,4.59
+ECB DWA,2018-Q4,Q2,F2M A,EUR,12149.24
+ECB DWA,2018-Q4,Q2,F2M A,EUR_R_NH,33.85
+ECB DWA,2018-Q4,Q2,F2M A,EUR_R_POP,12.12
+ECB DWA,2018-Q4,Q3,F2M A,EUR,11755.94
+ECB DWA,2018-Q4,Q3,F2M A,EUR_R_NH,32.8
+ECB DWA,2018-Q4,Q3,F2M A,EUR_R_POP,12.47
+ECB DWA,2018-Q4,Q4,F2M A,EUR,20688.2
+ECB DWA,2018-Q4,Q4,F2M A,EUR_R_NH,57.72
+ECB DWA,2018-Q4,Q4,F2M A,EUR_R_POP,20.54
+ECB DWA,2018-Q4,Q5,F2M A,EUR,79202.57
+ECB DWA,2018-Q4,Q5,F2M A,EUR_R_NH,220.75
+ECB DWA,2018-Q4,Q5,F2M A,EUR_R_POP,77.7
+ECB DWA,2018-Q4,WSE,F2M A,EUR,53663.03
+ECB DWA,2018-Q4,WSE,F2M A,EUR_R_NH,51.62
+ECB DWA,2018-Q4,WSE,F2M A,EUR_R_POP,16.84
+ECB DWA,2018-Q4,WSR,F2M A,EUR,31599.27
+ECB DWA,2018-Q4,WSR,F2M A,EUR_R_NH,91.18
+ECB DWA,2018-Q4,WSR,F2M A,EUR_R_POP,49.19
+ECB DWA,2018-Q4,WSS,F2M A,EUR,21640.94
+ECB DWA,2018-Q4,WSS,F2M A,EUR_R_NH,119.92
+ECB DWA,2018-Q4,WSS,F2M A,EUR_R_POP,38.7
+ECB DWA,2018-Q4,WSU,F2M A,EUR,2186.98
+ECB DWA,2018-Q4,WSU,F2M A,EUR_R_NH,36.84
+ECB DWA,2018-Q4,WSU,F2M A,EUR_R_POP,14.56
+ECB DWA,2018-Q4,WSX,F2M A,EUR,19051.78
+ECB DWA,2018-Q4,WSX,F2M A,EUR_R_NH,113.96
+ECB DWA,2018-Q4,WSX,F2M A,EUR_R_POP,50.22
+ECB DWA,2018-Q4,_Z,F2M A,EUR,128142.01
+ECB DWA,2018-Q4,_Z,F2M A,EUR_R_NH,71.47
+ECB DWA,2018-Q4,_Z,F2M A,EUR_R_POP,26.05
+ECB DWA,2018-Q4,B50,F3 A,EUR,28.08
+ECB DWA,2018-Q4,B50,F3 A,EUR_R_NH,0.03
+ECB DWA,2018-Q4,B50,F3 A,EUR_R_POP,0.01
+ECB DWA,2018-Q4,D10,F3 A,EUR,276.11
+ECB DWA,2018-Q4,D10,F3 A,EUR_R_NH,1.54
+ECB DWA,2018-Q4,D10,F3 A,EUR_R_POP,0.53
+ECB DWA,2018-Q4,D6,F3 A,EUR,18.99
+ECB DWA,2018-Q4,D6,F3 A,EUR_R_NH,0.11
+ECB DWA,2018-Q4,D6,F3 A,EUR_R_POP,0.04
+ECB DWA,2018-Q4,D7,F3 A,EUR,14.86
+ECB DWA,2018-Q4,D7,F3 A,EUR_R_NH,0.08
+ECB DWA,2018-Q4,D7,F3 A,EUR_R_POP,0.03
+ECB DWA,2018-Q4,D8,F3 A,EUR,119.56
+ECB DWA,2018-Q4,D8,F3 A,EUR_R_NH,0.67
+ECB DWA,2018-Q4,D8,F3 A,EUR_R_POP,0.23
+ECB DWA,2018-Q4,D9,F3 A,EUR,166.85
+ECB DWA,2018-Q4,D9,F3 A,EUR_R_NH,0.93
+ECB DWA,2018-Q4,D9,F3 A,EUR_R_POP,0.33
+ECB DWA,2018-Q4,HSO,F3 A,EUR,611.12
+ECB DWA,2018-Q4,HSO,F3 A,EUR_R_NH,0.5
+ECB DWA,2018-Q4,HSO,F3 A,EUR_R_POP,0.18
+ECB DWA,2018-Q4,HST,F3 A,EUR,13.33
+ECB DWA,2018-Q4,HST,F3 A,EUR_R_NH,0.02
+ECB DWA,2018-Q4,HST,F3 A,EUR_R_POP,0.01
+ECB DWA,2018-Q4,Q1,F3 A,EUR,7.52
+ECB DWA,2018-Q4,Q1,F3 A,EUR_R_NH,0.02
+ECB DWA,2018-Q4,Q1,F3 A,EUR_R_POP,0.01
+ECB DWA,2018-Q4,Q2,F3 A,EUR,4.88
+ECB DWA,2018-Q4,Q2,F3 A,EUR_R_NH,0.01
+ECB DWA,2018-Q4,Q2,F3 A,EUR_R_POP,0
+ECB DWA,2018-Q4,Q3,F3 A,EUR,34.67
+ECB DWA,2018-Q4,Q3,F3 A,EUR_R_NH,0.1
+ECB DWA,2018-Q4,Q3,F3 A,EUR_R_POP,0.04
+ECB DWA,2018-Q4,Q4,F3 A,EUR,134.42
+ECB DWA,2018-Q4,Q4,F3 A,EUR_R_NH,0.38
+ECB DWA,2018-Q4,Q4,F3 A,EUR_R_POP,0.13
+ECB DWA,2018-Q4,Q5,F3 A,EUR,442.96
+ECB DWA,2018-Q4,Q5,F3 A,EUR_R_NH,1.23
+ECB DWA,2018-Q4,Q5,F3 A,EUR_R_POP,0.43
+ECB DWA,2018-Q4,WSE,F3 A,EUR,244.65
+ECB DWA,2018-Q4,WSE,F3 A,EUR_R_NH,0.24
+ECB DWA,2018-Q4,WSE,F3 A,EUR_R_POP,0.08
+ECB DWA,2018-Q4,WSR,F3 A,EUR,267.97
+ECB DWA,2018-Q4,WSR,F3 A,EUR_R_NH,0.77
+ECB DWA,2018-Q4,WSR,F3 A,EUR_R_POP,0.42
+ECB DWA,2018-Q4,WSS,F3 A,EUR,71.13
+ECB DWA,2018-Q4,WSS,F3 A,EUR_R_NH,0.39
+ECB DWA,2018-Q4,WSS,F3 A,EUR_R_POP,0.13
+ECB DWA,2018-Q4,WSU,F3 A,EUR,11.73
+ECB DWA,2018-Q4,WSU,F3 A,EUR_R_NH,0.2
+ECB DWA,2018-Q4,WSU,F3 A,EUR_R_POP,0.08
+ECB DWA,2018-Q4,WSX,F3 A,EUR,28.97
+ECB DWA,2018-Q4,WSX,F3 A,EUR_R_NH,0.17
+ECB DWA,2018-Q4,WSX,F3 A,EUR_R_POP,0.08
+ECB DWA,2018-Q4,_Z,F3 A,EUR,624.45
+ECB DWA,2018-Q4,_Z,F3 A,EUR_R_NH,0.35
+ECB DWA,2018-Q4,_Z,F3 A,EUR_R_POP,0.13
+ECB DWA,2018-Q4,B50,F5 A,EUR,359.16
+ECB DWA,2018-Q4,B50,F5 A,EUR_R_NH,0.4
+ECB DWA,2018-Q4,B50,F5 A,EUR_R_POP,0.15
+ECB DWA,2018-Q4,D10,F5 A,EUR,47784.62
+ECB DWA,2018-Q4,D10,F5 A,EUR_R_NH,266.21
+ECB DWA,2018-Q4,D10,F5 A,EUR_R_POP,92.3
+ECB DWA,2018-Q4,D6,F5 A,EUR,214.76
+ECB DWA,2018-Q4,D6,F5 A,EUR_R_NH,1.2
+ECB DWA,2018-Q4,D6,F5 A,EUR_R_POP,0.46
+ECB DWA,2018-Q4,D7,F5 A,EUR,334.91
+ECB DWA,2018-Q4,D7,F5 A,EUR_R_NH,1.86
+ECB DWA,2018-Q4,D7,F5 A,EUR_R_POP,0.67
+ECB DWA,2018-Q4,D8,F5 A,EUR,711.91
+ECB DWA,2018-Q4,D8,F5 A,EUR_R_NH,3.97
+ECB DWA,2018-Q4,D8,F5 A,EUR_R_POP,1.38
+ECB DWA,2018-Q4,D9,F5 A,EUR,2585.15
+ECB DWA,2018-Q4,D9,F5 A,EUR_R_NH,14.42
+ECB DWA,2018-Q4,D9,F5 A,EUR_R_POP,5.15
+ECB DWA,2018-Q4,HSO,F5 A,EUR,48794.55
+ECB DWA,2018-Q4,HSO,F5 A,EUR_R_NH,39.59
+ECB DWA,2018-Q4,HSO,F5 A,EUR_R_POP,14.17
+ECB DWA,2018-Q4,HST,F5 A,EUR,3195.96
+ECB DWA,2018-Q4,HST,F5 A,EUR_R_NH,5.7
+ECB DWA,2018-Q4,HST,F5 A,EUR_R_POP,2.17
+ECB DWA,2018-Q4,Q1,F5 A,EUR,93.42
+ECB DWA,2018-Q4,Q1,F5 A,EUR_R_NH,0.26
+ECB DWA,2018-Q4,Q1,F5 A,EUR_R_POP,0.1
+ECB DWA,2018-Q4,Q2,F5 A,EUR,116.74
+ECB DWA,2018-Q4,Q2,F5 A,EUR_R_NH,0.33
+ECB DWA,2018-Q4,Q2,F5 A,EUR_R_POP,0.12
+ECB DWA,2018-Q4,Q3,F5 A,EUR,363.76
+ECB DWA,2018-Q4,Q3,F5 A,EUR_R_NH,1.02
+ECB DWA,2018-Q4,Q3,F5 A,EUR_R_POP,0.39
+ECB DWA,2018-Q4,Q4,F5 A,EUR,1046.82
+ECB DWA,2018-Q4,Q4,F5 A,EUR_R_NH,2.92
+ECB DWA,2018-Q4,Q4,F5 A,EUR_R_POP,1.04
+ECB DWA,2018-Q4,Q5,F5 A,EUR,50369.77
+ECB DWA,2018-Q4,Q5,F5 A,EUR_R_NH,140.38
+ECB DWA,2018-Q4,Q5,F5 A,EUR_R_POP,49.42
+ECB DWA,2018-Q4,WSE,F5 A,EUR,16277.13
+ECB DWA,2018-Q4,WSE,F5 A,EUR_R_NH,15.66
+ECB DWA,2018-Q4,WSE,F5 A,EUR_R_POP,5.11
+ECB DWA,2018-Q4,WSR,F5 A,EUR,3455.85
+ECB DWA,2018-Q4,WSR,F5 A,EUR_R_NH,9.97
+ECB DWA,2018-Q4,WSR,F5 A,EUR_R_POP,5.38
+ECB DWA,2018-Q4,WSS,F5 A,EUR,23461.05
+ECB DWA,2018-Q4,WSS,F5 A,EUR_R_NH,129.95
+ECB DWA,2018-Q4,WSS,F5 A,EUR_R_POP,41.93
+ECB DWA,2018-Q4,WSU,F5 A,EUR,48.64
+ECB DWA,2018-Q4,WSU,F5 A,EUR_R_NH,0.82
+ECB DWA,2018-Q4,WSU,F5 A,EUR_R_POP,0.33
+ECB DWA,2018-Q4,WSX,F5 A,EUR,8747.85
+ECB DWA,2018-Q4,WSX,F5 A,EUR_R_NH,52.33
+ECB DWA,2018-Q4,WSX,F5 A,EUR_R_POP,23.06
+ECB DWA,2018-Q4,_Z,F5 A,EUR,51990.51
+ECB DWA,2018-Q4,_Z,F5 A,EUR_R_NH,29
+ECB DWA,2018-Q4,_Z,F5 A,EUR_R_POP,10.57
+ECB DWA,2018-Q4,B50,F51 A,EUR,326.71
+ECB DWA,2018-Q4,B50,F51 A,EUR_R_NH,0.36
+ECB DWA,2018-Q4,B50,F51 A,EUR_R_POP,0.13
+ECB DWA,2018-Q4,D10,F51 A,EUR,46318.86
+ECB DWA,2018-Q4,D10,F51 A,EUR_R_NH,258.04
+ECB DWA,2018-Q4,D10,F51 A,EUR_R_POP,89.47
+ECB DWA,2018-Q4,D6,F51 A,EUR,202.08
+ECB DWA,2018-Q4,D6,F51 A,EUR_R_NH,1.13
+ECB DWA,2018-Q4,D6,F51 A,EUR_R_POP,0.43
+ECB DWA,2018-Q4,D7,F51 A,EUR,268.54
+ECB DWA,2018-Q4,D7,F51 A,EUR_R_NH,1.49
+ECB DWA,2018-Q4,D7,F51 A,EUR_R_POP,0.54
+ECB DWA,2018-Q4,D8,F51 A,EUR,591.31
+ECB DWA,2018-Q4,D8,F51 A,EUR_R_NH,3.3
+ECB DWA,2018-Q4,D8,F51 A,EUR_R_POP,1.15
+ECB DWA,2018-Q4,D9,F51 A,EUR,2288.81
+ECB DWA,2018-Q4,D9,F51 A,EUR_R_NH,12.77
+ECB DWA,2018-Q4,D9,F51 A,EUR_R_POP,4.56
+ECB DWA,2018-Q4,HSO,F51 A,EUR,47049.85
+ECB DWA,2018-Q4,HSO,F51 A,EUR_R_NH,38.17
+ECB DWA,2018-Q4,HSO,F51 A,EUR_R_POP,13.66
+ECB DWA,2018-Q4,HST,F51 A,EUR,2946.47
+ECB DWA,2018-Q4,HST,F51 A,EUR_R_NH,5.26
+ECB DWA,2018-Q4,HST,F51 A,EUR_R_POP,2
+ECB DWA,2018-Q4,Q1,F51 A,EUR,87.96
+ECB DWA,2018-Q4,Q1,F51 A,EUR_R_NH,0.25
+ECB DWA,2018-Q4,Q1,F51 A,EUR_R_POP,0.09
+ECB DWA,2018-Q4,Q2,F51 A,EUR,100.2
+ECB DWA,2018-Q4,Q2,F51 A,EUR_R_NH,0.28
+ECB DWA,2018-Q4,Q2,F51 A,EUR_R_POP,0.1
+ECB DWA,2018-Q4,Q3,F51 A,EUR,340.63
+ECB DWA,2018-Q4,Q3,F51 A,EUR_R_NH,0.95
+ECB DWA,2018-Q4,Q3,F51 A,EUR_R_POP,0.36
+ECB DWA,2018-Q4,Q4,F51 A,EUR,859.85
+ECB DWA,2018-Q4,Q4,F51 A,EUR_R_NH,2.4
+ECB DWA,2018-Q4,Q4,F51 A,EUR_R_POP,0.85
+ECB DWA,2018-Q4,Q5,F51 A,EUR,48607.67
+ECB DWA,2018-Q4,Q5,F51 A,EUR_R_NH,135.47
+ECB DWA,2018-Q4,Q5,F51 A,EUR_R_POP,47.69
+ECB DWA,2018-Q4,WSE,F51 A,EUR,15601.38
+ECB DWA,2018-Q4,WSE,F51 A,EUR_R_NH,15.01
+ECB DWA,2018-Q4,WSE,F51 A,EUR_R_POP,4.89
+ECB DWA,2018-Q4,WSR,F51 A,EUR,2833.09
+ECB DWA,2018-Q4,WSR,F51 A,EUR_R_NH,8.18
+ECB DWA,2018-Q4,WSR,F51 A,EUR_R_POP,4.41
+ECB DWA,2018-Q4,WSS,F51 A,EUR,23258.43
+ECB DWA,2018-Q4,WSS,F51 A,EUR_R_NH,128.83
+ECB DWA,2018-Q4,WSS,F51 A,EUR_R_POP,41.57
+ECB DWA,2018-Q4,WSU,F51 A,EUR,47.73
+ECB DWA,2018-Q4,WSU,F51 A,EUR_R_NH,0.81
+ECB DWA,2018-Q4,WSU,F51 A,EUR_R_POP,0.32
+ECB DWA,2018-Q4,WSX,F51 A,EUR,8255.69
+ECB DWA,2018-Q4,WSX,F51 A,EUR_R_NH,49.38
+ECB DWA,2018-Q4,WSX,F51 A,EUR_R_POP,21.76
+ECB DWA,2018-Q4,_Z,F51 A,EUR,49996.32
+ECB DWA,2018-Q4,_Z,F51 A,EUR_R_NH,27.88
+ECB DWA,2018-Q4,_Z,F51 A,EUR_R_POP,10.16
+ECB DWA,2018-Q4,B50,F511 A,EUR,149.92
+ECB DWA,2018-Q4,B50,F511 A,EUR_R_NH,0.17
+ECB DWA,2018-Q4,B50,F511 A,EUR_R_POP,0.06
+ECB DWA,2018-Q4,D10,F511 A,EUR,4495.13
+ECB DWA,2018-Q4,D10,F511 A,EUR_R_NH,25.04
+ECB DWA,2018-Q4,D10,F511 A,EUR_R_POP,8.68
+ECB DWA,2018-Q4,D6,F511 A,EUR,90.42
+ECB DWA,2018-Q4,D6,F511 A,EUR_R_NH,0.5
+ECB DWA,2018-Q4,D6,F511 A,EUR_R_POP,0.19
+ECB DWA,2018-Q4,D7,F511 A,EUR,58.4
+ECB DWA,2018-Q4,D7,F511 A,EUR_R_NH,0.33
+ECB DWA,2018-Q4,D7,F511 A,EUR_R_POP,0.12
+ECB DWA,2018-Q4,D8,F511 A,EUR,157.74
+ECB DWA,2018-Q4,D8,F511 A,EUR_R_NH,0.88
+ECB DWA,2018-Q4,D8,F511 A,EUR_R_POP,0.31
+ECB DWA,2018-Q4,D9,F511 A,EUR,281.7
+ECB DWA,2018-Q4,D9,F511 A,EUR_R_NH,1.57
+ECB DWA,2018-Q4,D9,F511 A,EUR_R_POP,0.56
+ECB DWA,2018-Q4,HSO,F511 A,EUR,4677.8
+ECB DWA,2018-Q4,HSO,F511 A,EUR_R_NH,3.79
+ECB DWA,2018-Q4,HSO,F511 A,EUR_R_POP,1.36
+ECB DWA,2018-Q4,HST,F511 A,EUR,555.52
+ECB DWA,2018-Q4,HST,F511 A,EUR_R_NH,0.99
+ECB DWA,2018-Q4,HST,F511 A,EUR_R_POP,0.38
+ECB DWA,2018-Q4,Q1,F511 A,EUR,26.84
+ECB DWA,2018-Q4,Q1,F511 A,EUR_R_NH,0.07
+ECB DWA,2018-Q4,Q1,F511 A,EUR_R_POP,0.03
+ECB DWA,2018-Q4,Q2,F511 A,EUR,82.64
+ECB DWA,2018-Q4,Q2,F511 A,EUR_R_NH,0.23
+ECB DWA,2018-Q4,Q2,F511 A,EUR_R_POP,0.08
+ECB DWA,2018-Q4,Q3,F511 A,EUR,130.86
+ECB DWA,2018-Q4,Q3,F511 A,EUR_R_NH,0.37
+ECB DWA,2018-Q4,Q3,F511 A,EUR_R_POP,0.14
+ECB DWA,2018-Q4,Q4,F511 A,EUR,216.14
+ECB DWA,2018-Q4,Q4,F511 A,EUR_R_NH,0.6
+ECB DWA,2018-Q4,Q4,F511 A,EUR_R_POP,0.21
+ECB DWA,2018-Q4,Q5,F511 A,EUR,4776.83
+ECB DWA,2018-Q4,Q5,F511 A,EUR_R_NH,13.31
+ECB DWA,2018-Q4,Q5,F511 A,EUR_R_POP,4.69
+ECB DWA,2018-Q4,WSE,F511 A,EUR,1350.4
+ECB DWA,2018-Q4,WSE,F511 A,EUR_R_NH,1.3
+ECB DWA,2018-Q4,WSE,F511 A,EUR_R_POP,0.42
+ECB DWA,2018-Q4,WSR,F511 A,EUR,966.96
+ECB DWA,2018-Q4,WSR,F511 A,EUR_R_NH,2.79
+ECB DWA,2018-Q4,WSR,F511 A,EUR_R_POP,1.51
+ECB DWA,2018-Q4,WSS,F511 A,EUR,682.59
+ECB DWA,2018-Q4,WSS,F511 A,EUR_R_NH,3.78
+ECB DWA,2018-Q4,WSS,F511 A,EUR_R_POP,1.22
+ECB DWA,2018-Q4,WSU,F511 A,EUR,2.75
+ECB DWA,2018-Q4,WSU,F511 A,EUR_R_NH,0.05
+ECB DWA,2018-Q4,WSU,F511 A,EUR_R_POP,0.02
+ECB DWA,2018-Q4,WSX,F511 A,EUR,2230.62
+ECB DWA,2018-Q4,WSX,F511 A,EUR_R_NH,13.34
+ECB DWA,2018-Q4,WSX,F511 A,EUR_R_POP,5.88
+ECB DWA,2018-Q4,_Z,F511 A,EUR,5233.32
+ECB DWA,2018-Q4,_Z,F511 A,EUR_R_NH,2.92
+ECB DWA,2018-Q4,_Z,F511 A,EUR_R_POP,1.06
+ECB DWA,2018-Q4,B50,F51M A,EUR,176.79
+ECB DWA,2018-Q4,B50,F51M A,EUR_R_NH,0.2
+ECB DWA,2018-Q4,B50,F51M A,EUR_R_POP,0.07
+ECB DWA,2018-Q4,D10,F51M A,EUR,41823.73
+ECB DWA,2018-Q4,D10,F51M A,EUR_R_NH,233
+ECB DWA,2018-Q4,D10,F51M A,EUR_R_POP,80.79
+ECB DWA,2018-Q4,D6,F51M A,EUR,111.66
+ECB DWA,2018-Q4,D6,F51M A,EUR_R_NH,0.62
+ECB DWA,2018-Q4,D6,F51M A,EUR_R_POP,0.24
+ECB DWA,2018-Q4,D7,F51M A,EUR,210.14
+ECB DWA,2018-Q4,D7,F51M A,EUR_R_NH,1.17
+ECB DWA,2018-Q4,D7,F51M A,EUR_R_POP,0.42
+ECB DWA,2018-Q4,D8,F51M A,EUR,433.57
+ECB DWA,2018-Q4,D8,F51M A,EUR_R_NH,2.42
+ECB DWA,2018-Q4,D8,F51M A,EUR_R_POP,0.84
+ECB DWA,2018-Q4,D9,F51M A,EUR,2007.1
+ECB DWA,2018-Q4,D9,F51M A,EUR_R_NH,11.2
+ECB DWA,2018-Q4,D9,F51M A,EUR_R_POP,4
+ECB DWA,2018-Q4,HSO,F51M A,EUR,42372.05
+ECB DWA,2018-Q4,HSO,F51M A,EUR_R_NH,34.38
+ECB DWA,2018-Q4,HSO,F51M A,EUR_R_POP,12.3
+ECB DWA,2018-Q4,HST,F51M A,EUR,2390.95
+ECB DWA,2018-Q4,HST,F51M A,EUR_R_NH,4.27
+ECB DWA,2018-Q4,HST,F51M A,EUR_R_POP,1.62
+ECB DWA,2018-Q4,Q1,F51M A,EUR,61.12
+ECB DWA,2018-Q4,Q1,F51M A,EUR_R_NH,0.17
+ECB DWA,2018-Q4,Q1,F51M A,EUR_R_POP,0.06
+ECB DWA,2018-Q4,Q2,F51M A,EUR,17.56
+ECB DWA,2018-Q4,Q2,F51M A,EUR_R_NH,0.05
+ECB DWA,2018-Q4,Q2,F51M A,EUR_R_POP,0.02
+ECB DWA,2018-Q4,Q3,F51M A,EUR,209.77
+ECB DWA,2018-Q4,Q3,F51M A,EUR_R_NH,0.59
+ECB DWA,2018-Q4,Q3,F51M A,EUR_R_POP,0.22
+ECB DWA,2018-Q4,Q4,F51M A,EUR,643.71
+ECB DWA,2018-Q4,Q4,F51M A,EUR_R_NH,1.8
+ECB DWA,2018-Q4,Q4,F51M A,EUR_R_POP,0.64
+ECB DWA,2018-Q4,Q5,F51M A,EUR,43830.84
+ECB DWA,2018-Q4,Q5,F51M A,EUR_R_NH,122.16
+ECB DWA,2018-Q4,Q5,F51M A,EUR_R_POP,43
+ECB DWA,2018-Q4,WSE,F51M A,EUR,14250.98
+ECB DWA,2018-Q4,WSE,F51M A,EUR_R_NH,13.71
+ECB DWA,2018-Q4,WSE,F51M A,EUR_R_POP,4.47
+ECB DWA,2018-Q4,WSR,F51M A,EUR,1866.12
+ECB DWA,2018-Q4,WSR,F51M A,EUR_R_NH,5.39
+ECB DWA,2018-Q4,WSR,F51M A,EUR_R_POP,2.91
+ECB DWA,2018-Q4,WSS,F51M A,EUR,22575.84
+ECB DWA,2018-Q4,WSS,F51M A,EUR_R_NH,125.05
+ECB DWA,2018-Q4,WSS,F51M A,EUR_R_POP,40.35
+ECB DWA,2018-Q4,WSU,F51M A,EUR,44.98
+ECB DWA,2018-Q4,WSU,F51M A,EUR_R_NH,0.76
+ECB DWA,2018-Q4,WSU,F51M A,EUR_R_POP,0.3
+ECB DWA,2018-Q4,WSX,F51M A,EUR,6025.07
+ECB DWA,2018-Q4,WSX,F51M A,EUR_R_NH,36.04
+ECB DWA,2018-Q4,WSX,F51M A,EUR_R_POP,15.88
+ECB DWA,2018-Q4,_Z,F51M A,EUR,44763
+ECB DWA,2018-Q4,_Z,F51M A,EUR_R_NH,24.96
+ECB DWA,2018-Q4,_Z,F51M A,EUR_R_POP,9.1
+ECB DWA,2018-Q4,B50,F52 A,EUR,32.45
+ECB DWA,2018-Q4,B50,F52 A,EUR_R_NH,0.04
+ECB DWA,2018-Q4,B50,F52 A,EUR_R_POP,0.01
+ECB DWA,2018-Q4,D10,F52 A,EUR,1465.76
+ECB DWA,2018-Q4,D10,F52 A,EUR_R_NH,8.17
+ECB DWA,2018-Q4,D10,F52 A,EUR_R_POP,2.83
+ECB DWA,2018-Q4,D6,F52 A,EUR,12.68
+ECB DWA,2018-Q4,D6,F52 A,EUR_R_NH,0.07
+ECB DWA,2018-Q4,D6,F52 A,EUR_R_POP,0.03
+ECB DWA,2018-Q4,D7,F52 A,EUR,66.37
+ECB DWA,2018-Q4,D7,F52 A,EUR_R_NH,0.37
+ECB DWA,2018-Q4,D7,F52 A,EUR_R_POP,0.13
+ECB DWA,2018-Q4,D8,F52 A,EUR,120.6
+ECB DWA,2018-Q4,D8,F52 A,EUR_R_NH,0.67
+ECB DWA,2018-Q4,D8,F52 A,EUR_R_POP,0.23
+ECB DWA,2018-Q4,D9,F52 A,EUR,296.34
+ECB DWA,2018-Q4,D9,F52 A,EUR_R_NH,1.65
+ECB DWA,2018-Q4,D9,F52 A,EUR_R_POP,0.59
+ECB DWA,2018-Q4,HSO,F52 A,EUR,1744.7
+ECB DWA,2018-Q4,HSO,F52 A,EUR_R_NH,1.42
+ECB DWA,2018-Q4,HSO,F52 A,EUR_R_POP,0.51
+ECB DWA,2018-Q4,HST,F52 A,EUR,249.49
+ECB DWA,2018-Q4,HST,F52 A,EUR_R_NH,0.45
+ECB DWA,2018-Q4,HST,F52 A,EUR_R_POP,0.17
+ECB DWA,2018-Q4,Q1,F52 A,EUR,5.46
+ECB DWA,2018-Q4,Q1,F52 A,EUR_R_NH,0.02
+ECB DWA,2018-Q4,Q1,F52 A,EUR_R_POP,0.01
+ECB DWA,2018-Q4,Q2,F52 A,EUR,16.54
+ECB DWA,2018-Q4,Q2,F52 A,EUR_R_NH,0.05
+ECB DWA,2018-Q4,Q2,F52 A,EUR_R_POP,0.02
+ECB DWA,2018-Q4,Q3,F52 A,EUR,23.13
+ECB DWA,2018-Q4,Q3,F52 A,EUR_R_NH,0.06
+ECB DWA,2018-Q4,Q3,F52 A,EUR_R_POP,0.02
+ECB DWA,2018-Q4,Q4,F52 A,EUR,186.97
+ECB DWA,2018-Q4,Q4,F52 A,EUR_R_NH,0.52
+ECB DWA,2018-Q4,Q4,F52 A,EUR_R_POP,0.19
+ECB DWA,2018-Q4,Q5,F52 A,EUR,1762.1
+ECB DWA,2018-Q4,Q5,F52 A,EUR_R_NH,4.91
+ECB DWA,2018-Q4,Q5,F52 A,EUR_R_POP,1.73
+ECB DWA,2018-Q4,WSE,F52 A,EUR,675.75
+ECB DWA,2018-Q4,WSE,F52 A,EUR_R_NH,0.65
+ECB DWA,2018-Q4,WSE,F52 A,EUR_R_POP,0.21
+ECB DWA,2018-Q4,WSR,F52 A,EUR,622.76
+ECB DWA,2018-Q4,WSR,F52 A,EUR_R_NH,1.8
+ECB DWA,2018-Q4,WSR,F52 A,EUR_R_POP,0.97
+ECB DWA,2018-Q4,WSS,F52 A,EUR,202.62
+ECB DWA,2018-Q4,WSS,F52 A,EUR_R_NH,1.12
+ECB DWA,2018-Q4,WSS,F52 A,EUR_R_POP,0.36
+ECB DWA,2018-Q4,WSU,F52 A,EUR,0.91
+ECB DWA,2018-Q4,WSU,F52 A,EUR_R_NH,0.02
+ECB DWA,2018-Q4,WSU,F52 A,EUR_R_POP,0.01
+ECB DWA,2018-Q4,WSX,F52 A,EUR,492.16
+ECB DWA,2018-Q4,WSX,F52 A,EUR_R_NH,2.94
+ECB DWA,2018-Q4,WSX,F52 A,EUR_R_POP,1.3
+ECB DWA,2018-Q4,_Z,F52 A,EUR,1994.19
+ECB DWA,2018-Q4,_Z,F52 A,EUR_R_NH,1.11
+ECB DWA,2018-Q4,_Z,F52 A,EUR_R_POP,0.41
+ECB DWA,2018-Q4,B50,F61 A,EUR,188.8
+ECB DWA,2018-Q4,B50,F61 A,EUR_R_NH,0.21
+ECB DWA,2018-Q4,B50,F61 A,EUR_R_POP,0.08
+ECB DWA,2018-Q4,D10,F61 A,EUR,435.03
+ECB DWA,2018-Q4,D10,F61 A,EUR_R_NH,2.42
+ECB DWA,2018-Q4,D10,F61 A,EUR_R_POP,0.84
+ECB DWA,2018-Q4,D6,F61 A,EUR,58.48
+ECB DWA,2018-Q4,D6,F61 A,EUR_R_NH,0.33
+ECB DWA,2018-Q4,D6,F61 A,EUR_R_POP,0.12
+ECB DWA,2018-Q4,D7,F61 A,EUR,77.89
+ECB DWA,2018-Q4,D7,F61 A,EUR_R_NH,0.43
+ECB DWA,2018-Q4,D7,F61 A,EUR_R_POP,0.16
+ECB DWA,2018-Q4,D8,F61 A,EUR,88.89
+ECB DWA,2018-Q4,D8,F61 A,EUR_R_NH,0.5
+ECB DWA,2018-Q4,D8,F61 A,EUR_R_POP,0.17
+ECB DWA,2018-Q4,D9,F61 A,EUR,121.78
+ECB DWA,2018-Q4,D9,F61 A,EUR_R_NH,0.68
+ECB DWA,2018-Q4,D9,F61 A,EUR_R_POP,0.24
+ECB DWA,2018-Q4,HSO,F61 A,EUR,868.1
+ECB DWA,2018-Q4,HSO,F61 A,EUR_R_NH,0.7
+ECB DWA,2018-Q4,HSO,F61 A,EUR_R_POP,0.25
+ECB DWA,2018-Q4,HST,F61 A,EUR,102.78
+ECB DWA,2018-Q4,HST,F61 A,EUR_R_NH,0.18
+ECB DWA,2018-Q4,HST,F61 A,EUR_R_POP,0.07
+ECB DWA,2018-Q4,Q1,F61 A,EUR,57.26
+ECB DWA,2018-Q4,Q1,F61 A,EUR_R_NH,0.16
+ECB DWA,2018-Q4,Q1,F61 A,EUR_R_POP,0.06
+ECB DWA,2018-Q4,Q2,F61 A,EUR,79.63
+ECB DWA,2018-Q4,Q2,F61 A,EUR_R_NH,0.22
+ECB DWA,2018-Q4,Q2,F61 A,EUR_R_POP,0.08
+ECB DWA,2018-Q4,Q3,F61 A,EUR,110.39
+ECB DWA,2018-Q4,Q3,F61 A,EUR_R_NH,0.31
+ECB DWA,2018-Q4,Q3,F61 A,EUR_R_POP,0.12
+ECB DWA,2018-Q4,Q4,F61 A,EUR,166.78
+ECB DWA,2018-Q4,Q4,F61 A,EUR_R_NH,0.47
+ECB DWA,2018-Q4,Q4,F61 A,EUR_R_POP,0.17
+ECB DWA,2018-Q4,Q5,F61 A,EUR,556.81
+ECB DWA,2018-Q4,Q5,F61 A,EUR_R_NH,1.55
+ECB DWA,2018-Q4,Q5,F61 A,EUR_R_POP,0.55
+ECB DWA,2018-Q4,WSE,F61 A,EUR,478.13
+ECB DWA,2018-Q4,WSE,F61 A,EUR_R_NH,0.46
+ECB DWA,2018-Q4,WSE,F61 A,EUR_R_POP,0.15
+ECB DWA,2018-Q4,WSR,F61 A,EUR,133.06
+ECB DWA,2018-Q4,WSR,F61 A,EUR_R_NH,0.38
+ECB DWA,2018-Q4,WSR,F61 A,EUR_R_POP,0.21
+ECB DWA,2018-Q4,WSS,F61 A,EUR,184.35
+ECB DWA,2018-Q4,WSS,F61 A,EUR_R_NH,1.02
+ECB DWA,2018-Q4,WSS,F61 A,EUR_R_POP,0.33
+ECB DWA,2018-Q4,WSU,F61 A,EUR,7.63
+ECB DWA,2018-Q4,WSU,F61 A,EUR_R_NH,0.13
+ECB DWA,2018-Q4,WSU,F61 A,EUR_R_POP,0.05
+ECB DWA,2018-Q4,WSX,F61 A,EUR,167.71
+ECB DWA,2018-Q4,WSX,F61 A,EUR_R_NH,1
+ECB DWA,2018-Q4,WSX,F61 A,EUR_R_POP,0.44
+ECB DWA,2018-Q4,_Z,F61 A,EUR,970.88
+ECB DWA,2018-Q4,_Z,F61 A,EUR_R_NH,0.54
+ECB DWA,2018-Q4,_Z,F61 A,EUR_R_POP,0.2
+ECB DWA,2018-Q4,B50,F62 A,EUR,2922.56
+ECB DWA,2018-Q4,B50,F62 A,EUR_R_NH,3.26
+ECB DWA,2018-Q4,B50,F62 A,EUR_R_POP,1.21
+ECB DWA,2018-Q4,D10,F62 A,EUR,35081.59
+ECB DWA,2018-Q4,D10,F62 A,EUR_R_NH,195.44
+ECB DWA,2018-Q4,D10,F62 A,EUR_R_POP,67.76
+ECB DWA,2018-Q4,D6,F62 A,EUR,1573.06
+ECB DWA,2018-Q4,D6,F62 A,EUR_R_NH,8.77
+ECB DWA,2018-Q4,D6,F62 A,EUR_R_POP,3.34
+ECB DWA,2018-Q4,D7,F62 A,EUR,2283.41
+ECB DWA,2018-Q4,D7,F62 A,EUR_R_NH,12.72
+ECB DWA,2018-Q4,D7,F62 A,EUR_R_POP,4.62
+ECB DWA,2018-Q4,D8,F62 A,EUR,3509.5
+ECB DWA,2018-Q4,D8,F62 A,EUR_R_NH,19.61
+ECB DWA,2018-Q4,D8,F62 A,EUR_R_POP,6.83
+ECB DWA,2018-Q4,D9,F62 A,EUR,7821.82
+ECB DWA,2018-Q4,D9,F62 A,EUR_R_NH,43.63
+ECB DWA,2018-Q4,D9,F62 A,EUR_R_POP,15.59
+ECB DWA,2018-Q4,HSO,F62 A,EUR,50227.12
+ECB DWA,2018-Q4,HSO,F62 A,EUR_R_NH,40.75
+ECB DWA,2018-Q4,HSO,F62 A,EUR_R_POP,14.58
+ECB DWA,2018-Q4,HST,F62 A,EUR,2964.81
+ECB DWA,2018-Q4,HST,F62 A,EUR_R_NH,5.29
+ECB DWA,2018-Q4,HST,F62 A,EUR_R_POP,2.01
+ECB DWA,2018-Q4,Q1,F62 A,EUR,271.31
+ECB DWA,2018-Q4,Q1,F62 A,EUR_R_NH,0.76
+ECB DWA,2018-Q4,Q1,F62 A,EUR_R_POP,0.29
+ECB DWA,2018-Q4,Q2,F62 A,EUR,1450.73
+ECB DWA,2018-Q4,Q2,F62 A,EUR_R_NH,4.04
+ECB DWA,2018-Q4,Q2,F62 A,EUR_R_POP,1.45
+ECB DWA,2018-Q4,Q3,F62 A,EUR,2773.58
+ECB DWA,2018-Q4,Q3,F62 A,EUR_R_NH,7.74
+ECB DWA,2018-Q4,Q3,F62 A,EUR_R_POP,2.94
+ECB DWA,2018-Q4,Q4,F62 A,EUR,5792.91
+ECB DWA,2018-Q4,Q4,F62 A,EUR_R_NH,16.16
+ECB DWA,2018-Q4,Q4,F62 A,EUR_R_POP,5.75
+ECB DWA,2018-Q4,Q5,F62 A,EUR,42903.4
+ECB DWA,2018-Q4,Q5,F62 A,EUR_R_NH,119.58
+ECB DWA,2018-Q4,Q5,F62 A,EUR_R_POP,42.09
+ECB DWA,2018-Q4,WSE,F62 A,EUR,21050.32
+ECB DWA,2018-Q4,WSE,F62 A,EUR_R_NH,20.25
+ECB DWA,2018-Q4,WSE,F62 A,EUR_R_POP,6.6
+ECB DWA,2018-Q4,WSR,F62 A,EUR,2939.97
+ECB DWA,2018-Q4,WSR,F62 A,EUR_R_NH,8.48
+ECB DWA,2018-Q4,WSR,F62 A,EUR_R_POP,4.58
+ECB DWA,2018-Q4,WSS,F62 A,EUR,11762.72
+ECB DWA,2018-Q4,WSS,F62 A,EUR_R_NH,65.19
+ECB DWA,2018-Q4,WSS,F62 A,EUR_R_POP,21.04
+ECB DWA,2018-Q4,WSU,F62 A,EUR,379.49
+ECB DWA,2018-Q4,WSU,F62 A,EUR_R_NH,6.39
+ECB DWA,2018-Q4,WSU,F62 A,EUR_R_POP,2.52
+ECB DWA,2018-Q4,WSX,F62 A,EUR,17059.43
+ECB DWA,2018-Q4,WSX,F62 A,EUR_R_NH,102.04
+ECB DWA,2018-Q4,WSX,F62 A,EUR_R_POP,44.97
+ECB DWA,2018-Q4,_Z,F62 A,EUR,53191.93
+ECB DWA,2018-Q4,_Z,F62 A,EUR_R_NH,29.67
+ECB DWA,2018-Q4,_Z,F62 A,EUR_R_POP,10.81
+ECB DWA,2018-Q4,B50,F_NNA A,EUR,115265.57
+ECB DWA,2018-Q4,B50,F_NNA A,EUR_R_NH,128.57
+ECB DWA,2018-Q4,B50,F_NNA A,EUR_R_POP,47.63
+ECB DWA,2018-Q4,D10,F_NNA A,EUR,418728.21
+ECB DWA,2018-Q4,D10,F_NNA A,EUR_R_NH,2332.72
+ECB DWA,2018-Q4,D10,F_NNA A,EUR_R_POP,808.8
+ECB DWA,2018-Q4,D6,F_NNA A,EUR,55824.66
+ECB DWA,2018-Q4,D6,F_NNA A,EUR_R_NH,311.27
+ECB DWA,2018-Q4,D6,F_NNA A,EUR_R_POP,118.3
+ECB DWA,2018-Q4,D7,F_NNA A,EUR,73449.37
+ECB DWA,2018-Q4,D7,F_NNA A,EUR_R_NH,409.3
+ECB DWA,2018-Q4,D7,F_NNA A,EUR_R_POP,148.75
+ECB DWA,2018-Q4,D8,F_NNA A,EUR,97104.12
+ECB DWA,2018-Q4,D8,F_NNA A,EUR_R_NH,542.56
+ECB DWA,2018-Q4,D8,F_NNA A,EUR_R_POP,189.07
+ECB DWA,2018-Q4,D9,F_NNA A,EUR,138344.63
+ECB DWA,2018-Q4,D9,F_NNA A,EUR_R_NH,771.61
+ECB DWA,2018-Q4,D9,F_NNA A,EUR_R_POP,275.82
+ECB DWA,2018-Q4,HSO,F_NNA A,EUR,854219.14
+ECB DWA,2018-Q4,HSO,F_NNA A,EUR_R_NH,693
+ECB DWA,2018-Q4,HSO,F_NNA A,EUR_R_POP,248.03
+ECB DWA,2018-Q4,HST,F_NNA A,EUR,44497.42
+ECB DWA,2018-Q4,HST,F_NNA A,EUR_R_NH,79.4
+ECB DWA,2018-Q4,HST,F_NNA A,EUR_R_POP,30.18
+ECB DWA,2018-Q4,Q1,F_NNA A,EUR,17746.2
+ECB DWA,2018-Q4,Q1,F_NNA A,EUR_R_NH,49.49
+ECB DWA,2018-Q4,Q1,F_NNA A,EUR_R_POP,18.75
+ECB DWA,2018-Q4,Q2,F_NNA A,EUR,51792.74
+ECB DWA,2018-Q4,Q2,F_NNA A,EUR_R_NH,144.32
+ECB DWA,2018-Q4,Q2,F_NNA A,EUR_R_POP,51.65
+ECB DWA,2018-Q4,Q3,F_NNA A,EUR,101551.29
+ECB DWA,2018-Q4,Q3,F_NNA A,EUR_R_NH,283.38
+ECB DWA,2018-Q4,Q3,F_NNA A,EUR_R_POP,107.71
+ECB DWA,2018-Q4,Q4,F_NNA A,EUR,170553.48
+ECB DWA,2018-Q4,Q4,F_NNA A,EUR_R_NH,475.85
+ECB DWA,2018-Q4,Q4,F_NNA A,EUR_R_POP,169.3
+ECB DWA,2018-Q4,Q5,F_NNA A,EUR,557072.85
+ECB DWA,2018-Q4,Q5,F_NNA A,EUR_R_NH,1552.61
+ECB DWA,2018-Q4,Q5,F_NNA A,EUR_R_POP,546.52
+ECB DWA,2018-Q4,WSE,F_NNA A,EUR,425278.68
+ECB DWA,2018-Q4,WSE,F_NNA A,EUR_R_NH,409.11
+ECB DWA,2018-Q4,WSE,F_NNA A,EUR_R_POP,133.42
+ECB DWA,2018-Q4,WSR,F_NNA A,EUR,177392.82
+ECB DWA,2018-Q4,WSR,F_NNA A,EUR_R_NH,511.87
+ECB DWA,2018-Q4,WSR,F_NNA A,EUR_R_POP,276.17
+ECB DWA,2018-Q4,WSS,F_NNA A,EUR,201843.76
+ECB DWA,2018-Q4,WSS,F_NNA A,EUR_R_NH,1118.49
+ECB DWA,2018-Q4,WSS,F_NNA A,EUR_R_POP,360.91
+ECB DWA,2018-Q4,WSU,F_NNA A,EUR,9133.67
+ECB DWA,2018-Q4,WSU,F_NNA A,EUR_R_NH,153.83
+ECB DWA,2018-Q4,WSU,F_NNA A,EUR_R_POP,60.78
+ECB DWA,2018-Q4,WSX,F_NNA A,EUR,85067.63
+ECB DWA,2018-Q4,WSX,F_NNA A,EUR_R_NH,508.84
+ECB DWA,2018-Q4,WSX,F_NNA A,EUR_R_POP,224.24
+ECB DWA,2018-Q4,_Z,F_NNA A,EUR,898716.55
+ECB DWA,2018-Q4,_Z,F_NNA A,EUR_R_NH,501.22
+ECB DWA,2018-Q4,_Z,F_NNA A,EUR_R_POP,182.72
+ECB DWA,2018-Q4,B50,NUB A,EUR,2333.62
+ECB DWA,2018-Q4,B50,NUB A,EUR_R_NH,2.6
+ECB DWA,2018-Q4,B50,NUB A,EUR_R_POP,0.96
+ECB DWA,2018-Q4,D10,NUB A,EUR,97114.39
+ECB DWA,2018-Q4,D10,NUB A,EUR_R_NH,541.03
+ECB DWA,2018-Q4,D10,NUB A,EUR_R_POP,187.58
+ECB DWA,2018-Q4,D6,NUB A,EUR,1692.36
+ECB DWA,2018-Q4,D6,NUB A,EUR_R_NH,9.44
+ECB DWA,2018-Q4,D6,NUB A,EUR_R_POP,3.58
+ECB DWA,2018-Q4,D7,NUB A,EUR,2986.29
+ECB DWA,2018-Q4,D7,NUB A,EUR_R_NH,16.65
+ECB DWA,2018-Q4,D7,NUB A,EUR_R_POP,6.05
+ECB DWA,2018-Q4,D8,NUB A,EUR,6719.19
+ECB DWA,2018-Q4,D8,NUB A,EUR_R_NH,37.54
+ECB DWA,2018-Q4,D8,NUB A,EUR_R_POP,13.08
+ECB DWA,2018-Q4,D9,NUB A,EUR,15837.01
+ECB DWA,2018-Q4,D9,NUB A,EUR_R_NH,88.34
+ECB DWA,2018-Q4,D9,NUB A,EUR_R_POP,31.58
+ECB DWA,2018-Q4,HSO,NUB A,EUR,122351.65
+ECB DWA,2018-Q4,HSO,NUB A,EUR_R_NH,99.26
+ECB DWA,2018-Q4,HSO,NUB A,EUR_R_POP,35.53
+ECB DWA,2018-Q4,HST,NUB A,EUR,4331.21
+ECB DWA,2018-Q4,HST,NUB A,EUR_R_NH,7.73
+ECB DWA,2018-Q4,HST,NUB A,EUR_R_POP,2.94
+ECB DWA,2018-Q4,Q1,NUB A,EUR,925.34
+ECB DWA,2018-Q4,Q1,NUB A,EUR_R_NH,2.58
+ECB DWA,2018-Q4,Q1,NUB A,EUR_R_POP,0.98
+ECB DWA,2018-Q4,Q2,NUB A,EUR,793.16
+ECB DWA,2018-Q4,Q2,NUB A,EUR_R_NH,2.21
+ECB DWA,2018-Q4,Q2,NUB A,EUR_R_POP,0.79
+ECB DWA,2018-Q4,Q3,NUB A,EUR,2307.47
+ECB DWA,2018-Q4,Q3,NUB A,EUR_R_NH,6.44
+ECB DWA,2018-Q4,Q3,NUB A,EUR_R_POP,2.45
+ECB DWA,2018-Q4,Q4,NUB A,EUR,9705.48
+ECB DWA,2018-Q4,Q4,NUB A,EUR_R_NH,27.08
+ECB DWA,2018-Q4,Q4,NUB A,EUR_R_POP,9.64
+ECB DWA,2018-Q4,Q5,NUB A,EUR,112951.4
+ECB DWA,2018-Q4,Q5,NUB A,EUR_R_NH,314.81
+ECB DWA,2018-Q4,Q5,NUB A,EUR_R_POP,110.81
+ECB DWA,2018-Q4,WSE,NUB A,EUR,36099.32
+ECB DWA,2018-Q4,WSE,NUB A,EUR_R_NH,34.73
+ECB DWA,2018-Q4,WSE,NUB A,EUR_R_POP,11.33
+ECB DWA,2018-Q4,WSR,NUB A,EUR,19393.62
+ECB DWA,2018-Q4,WSR,NUB A,EUR_R_NH,55.96
+ECB DWA,2018-Q4,WSR,NUB A,EUR_R_POP,30.19
+ECB DWA,2018-Q4,WSS,NUB A,EUR,59106.08
+ECB DWA,2018-Q4,WSS,NUB A,EUR_R_NH,327.53
+ECB DWA,2018-Q4,WSS,NUB A,EUR_R_POP,105.69
+ECB DWA,2018-Q4,WSU,NUB A,EUR,455.85
+ECB DWA,2018-Q4,WSU,NUB A,EUR_R_NH,7.67
+ECB DWA,2018-Q4,WSU,NUB A,EUR_R_POP,3.03
+ECB DWA,2018-Q4,WSX,NUB A,EUR,11627.99
+ECB DWA,2018-Q4,WSX,NUB A,EUR_R_NH,69.56
+ECB DWA,2018-Q4,WSX,NUB A,EUR_R_POP,30.66
+ECB DWA,2018-Q4,_Z,NUB A,EUR,126682.86
+ECB DWA,2018-Q4,_Z,NUB A,EUR_R_NH,70.65
+ECB DWA,2018-Q4,_Z,NUB A,EUR_R_POP,25.76
+ECB DWA,2018-Q4,B50,NUN A,EUR,87374.47
+ECB DWA,2018-Q4,B50,NUN A,EUR_R_NH,97.46
+ECB DWA,2018-Q4,B50,NUN A,EUR_R_POP,36.11
+ECB DWA,2018-Q4,D10,NUN A,EUR,177890.5
+ECB DWA,2018-Q4,D10,NUN A,EUR_R_NH,991.01
+ECB DWA,2018-Q4,D10,NUN A,EUR_R_POP,343.61
+ECB DWA,2018-Q4,D6,NUN A,EUR,46074.65
+ECB DWA,2018-Q4,D6,NUN A,EUR_R_NH,256.91
+ECB DWA,2018-Q4,D6,NUN A,EUR_R_POP,97.64
+ECB DWA,2018-Q4,D7,NUN A,EUR,59574.1
+ECB DWA,2018-Q4,D7,NUN A,EUR_R_NH,331.98
+ECB DWA,2018-Q4,D7,NUN A,EUR_R_POP,120.65
+ECB DWA,2018-Q4,D8,NUN A,EUR,73444.77
+ECB DWA,2018-Q4,D8,NUN A,EUR_R_NH,410.37
+ECB DWA,2018-Q4,D8,NUN A,EUR_R_POP,143.01
+ECB DWA,2018-Q4,D9,NUN A,EUR,92755.43
+ECB DWA,2018-Q4,D9,NUN A,EUR_R_NH,517.33
+ECB DWA,2018-Q4,D9,NUN A,EUR_R_POP,184.93
+ECB DWA,2018-Q4,HSO,NUN A,EUR,523079.96
+ECB DWA,2018-Q4,HSO,NUN A,EUR_R_NH,424.36
+ECB DWA,2018-Q4,HSO,NUN A,EUR_R_POP,151.88
+ECB DWA,2018-Q4,HST,NUN A,EUR,14033.96
+ECB DWA,2018-Q4,HST,NUN A,EUR_R_NH,25.04
+ECB DWA,2018-Q4,HST,NUN A,EUR_R_POP,9.52
+ECB DWA,2018-Q4,Q1,NUN A,EUR,12045.29
+ECB DWA,2018-Q4,Q1,NUN A,EUR_R_NH,33.59
+ECB DWA,2018-Q4,Q1,NUN A,EUR_R_POP,12.73
+ECB DWA,2018-Q4,Q2,NUN A,EUR,37198.36
+ECB DWA,2018-Q4,Q2,NUN A,EUR_R_NH,103.65
+ECB DWA,2018-Q4,Q2,NUN A,EUR_R_POP,37.1
+ECB DWA,2018-Q4,Q3,NUN A,EUR,84205.47
+ECB DWA,2018-Q4,Q3,NUN A,EUR_R_NH,234.97
+ECB DWA,2018-Q4,Q3,NUN A,EUR_R_POP,89.31
+ECB DWA,2018-Q4,Q4,NUN A,EUR,133018.87
+ECB DWA,2018-Q4,Q4,NUN A,EUR_R_NH,371.13
+ECB DWA,2018-Q4,Q4,NUN A,EUR_R_POP,132.04
+ECB DWA,2018-Q4,Q5,NUN A,EUR,270645.92
+ECB DWA,2018-Q4,Q5,NUN A,EUR_R_NH,754.31
+ECB DWA,2018-Q4,Q5,NUN A,EUR_R_POP,265.52
+ECB DWA,2018-Q4,WSE,NUN A,EUR,297466.09
+ECB DWA,2018-Q4,WSE,NUN A,EUR_R_NH,286.16
+ECB DWA,2018-Q4,WSE,NUN A,EUR_R_POP,93.33
+ECB DWA,2018-Q4,WSR,NUN A,EUR,119603.08
+ECB DWA,2018-Q4,WSR,NUN A,EUR_R_NH,345.12
+ECB DWA,2018-Q4,WSR,NUN A,EUR_R_POP,186.2
+ECB DWA,2018-Q4,WSS,NUN A,EUR,85617.49
+ECB DWA,2018-Q4,WSS,NUN A,EUR_R_NH,474.48
+ECB DWA,2018-Q4,WSS,NUN A,EUR_R_POP,153.11
+ECB DWA,2018-Q4,WSU,NUN A,EUR,6043.35
+ECB DWA,2018-Q4,WSU,NUN A,EUR_R_NH,101.78
+ECB DWA,2018-Q4,WSU,NUN A,EUR_R_POP,40.21
+ECB DWA,2018-Q4,WSX,NUN A,EUR,28383.9
+ECB DWA,2018-Q4,WSX,NUN A,EUR_R_NH,169.78
+ECB DWA,2018-Q4,WSX,NUN A,EUR_R_POP,74.82
+ECB DWA,2018-Q4,_Z,NUN A,EUR,537113.92
+ECB DWA,2018-Q4,_Z,NUN A,EUR_R_NH,299.55
+ECB DWA,2018-Q4,_Z,NUN A,EUR_R_POP,109.2
+ECB DWA,2018-Q4,B50,F4B L,EUR,-52765.78
+ECB DWA,2018-Q4,B50,F4B L,EUR_R_NH,-58.86
+ECB DWA,2018-Q4,B50,F4B L,EUR_R_POP,-21.81
+ECB DWA,2018-Q4,D10,F4B L,EUR,-27864.85
+ECB DWA,2018-Q4,D10,F4B L,EUR_R_NH,-155.22
+ECB DWA,2018-Q4,D10,F4B L,EUR_R_POP,-53.82
+ECB DWA,2018-Q4,D6,F4B L,EUR,-11765.14
+ECB DWA,2018-Q4,D6,F4B L,EUR_R_NH,-65.6
+ECB DWA,2018-Q4,D6,F4B L,EUR_R_POP,-24.92
+ECB DWA,2018-Q4,D7,F4B L,EUR,-12955.47
+ECB DWA,2018-Q4,D7,F4B L,EUR_R_NH,-72.19
+ECB DWA,2018-Q4,D7,F4B L,EUR_R_POP,-26.22
+ECB DWA,2018-Q4,D8,F4B L,EUR,-15127.4
+ECB DWA,2018-Q4,D8,F4B L,EUR_R_NH,-84.52
+ECB DWA,2018-Q4,D8,F4B L,EUR_R_POP,-29.45
+ECB DWA,2018-Q4,D9,F4B L,EUR,-14449.73
+ECB DWA,2018-Q4,D9,F4B L,EUR_R_NH,-80.6
+ECB DWA,2018-Q4,D9,F4B L,EUR_R_POP,-28.81
+ECB DWA,2018-Q4,HSO,F4B L,EUR,-128590.92
+ECB DWA,2018-Q4,HSO,F4B L,EUR_R_NH,-104.32
+ECB DWA,2018-Q4,HSO,F4B L,EUR_R_POP,-37.34
+ECB DWA,2018-Q4,HST,F4B L,EUR,-6337.45
+ECB DWA,2018-Q4,HST,F4B L,EUR_R_NH,-11.31
+ECB DWA,2018-Q4,HST,F4B L,EUR_R_POP,-4.3
+ECB DWA,2018-Q4,Q1,F4B L,EUR,-14733.75
+ECB DWA,2018-Q4,Q1,F4B L,EUR_R_NH,-41.09
+ECB DWA,2018-Q4,Q1,F4B L,EUR_R_POP,-15.57
+ECB DWA,2018-Q4,Q2,F4B L,EUR,-23456.61
+ECB DWA,2018-Q4,Q2,F4B L,EUR_R_NH,-65.36
+ECB DWA,2018-Q4,Q2,F4B L,EUR_R_POP,-23.39
+ECB DWA,2018-Q4,Q3,F4B L,EUR,-26340.57
+ECB DWA,2018-Q4,Q3,F4B L,EUR_R_NH,-73.5
+ECB DWA,2018-Q4,Q3,F4B L,EUR_R_POP,-27.93
+ECB DWA,2018-Q4,Q4,F4B L,EUR,-28082.87
+ECB DWA,2018-Q4,Q4,F4B L,EUR_R_NH,-78.35
+ECB DWA,2018-Q4,Q4,F4B L,EUR_R_POP,-27.87
+ECB DWA,2018-Q4,Q5,F4B L,EUR,-42314.58
+ECB DWA,2018-Q4,Q5,F4B L,EUR_R_NH,-117.93
+ECB DWA,2018-Q4,Q5,F4B L,EUR_R_POP,-41.51
+ECB DWA,2018-Q4,WSE,F4B L,EUR,-99219.59
+ECB DWA,2018-Q4,WSE,F4B L,EUR_R_NH,-95.45
+ECB DWA,2018-Q4,WSE,F4B L,EUR_R_POP,-31.13
+ECB DWA,2018-Q4,WSR,F4B L,EUR,-4950.45
+ECB DWA,2018-Q4,WSR,F4B L,EUR_R_NH,-14.28
+ECB DWA,2018-Q4,WSR,F4B L,EUR_R_POP,-7.71
+ECB DWA,2018-Q4,WSS,F4B L,EUR,-24329.79
+ECB DWA,2018-Q4,WSS,F4B L,EUR_R_NH,-134.83
+ECB DWA,2018-Q4,WSS,F4B L,EUR_R_POP,-43.51
+ECB DWA,2018-Q4,WSU,F4B L,EUR,-1395.36
+ECB DWA,2018-Q4,WSU,F4B L,EUR_R_NH,-23.51
+ECB DWA,2018-Q4,WSU,F4B L,EUR_R_POP,-9.29
+ECB DWA,2018-Q4,WSX,F4B L,EUR,-5033.18
+ECB DWA,2018-Q4,WSX,F4B L,EUR_R_NH,-30.11
+ECB DWA,2018-Q4,WSX,F4B L,EUR_R_POP,-13.27
+ECB DWA,2018-Q4,_Z,F4B L,EUR,-134928.37
+ECB DWA,2018-Q4,_Z,F4B L,EUR_R_NH,-75.25
+ECB DWA,2018-Q4,_Z,F4B L,EUR_R_POP,-27.43
+ECB DWA,2018-Q4,B50,F4X L,EUR,-10545.42
+ECB DWA,2018-Q4,B50,F4X L,EUR_R_NH,-11.76
+ECB DWA,2018-Q4,B50,F4X L,EUR_R_POP,-4.36
+ECB DWA,2018-Q4,D10,F4X L,EUR,-4086.37
+ECB DWA,2018-Q4,D10,F4X L,EUR_R_NH,-22.77
+ECB DWA,2018-Q4,D10,F4X L,EUR_R_POP,-7.89
+ECB DWA,2018-Q4,D6,F4X L,EUR,-1587.3
+ECB DWA,2018-Q4,D6,F4X L,EUR_R_NH,-8.85
+ECB DWA,2018-Q4,D6,F4X L,EUR_R_POP,-3.36
+ECB DWA,2018-Q4,D7,F4X L,EUR,-1631.8
+ECB DWA,2018-Q4,D7,F4X L,EUR_R_NH,-9.09
+ECB DWA,2018-Q4,D7,F4X L,EUR_R_POP,-3.3
+ECB DWA,2018-Q4,D8,F4X L,EUR,-1598.39
+ECB DWA,2018-Q4,D8,F4X L,EUR_R_NH,-8.93
+ECB DWA,2018-Q4,D8,F4X L,EUR_R_POP,-3.11
+ECB DWA,2018-Q4,D9,F4X L,EUR,-1706.89
+ECB DWA,2018-Q4,D9,F4X L,EUR_R_NH,-9.52
+ECB DWA,2018-Q4,D9,F4X L,EUR_R_POP,-3.4
+ECB DWA,2018-Q4,HSO,F4X L,EUR,-17524.79
+ECB DWA,2018-Q4,HSO,F4X L,EUR_R_NH,-14.22
+ECB DWA,2018-Q4,HSO,F4X L,EUR_R_POP,-5.09
+ECB DWA,2018-Q4,HST,F4X L,EUR,-3631.38
+ECB DWA,2018-Q4,HST,F4X L,EUR_R_NH,-6.48
+ECB DWA,2018-Q4,HST,F4X L,EUR_R_POP,-2.46
+ECB DWA,2018-Q4,Q1,F4X L,EUR,-5713.41
+ECB DWA,2018-Q4,Q1,F4X L,EUR_R_NH,-15.93
+ECB DWA,2018-Q4,Q1,F4X L,EUR_R_POP,-6.04
+ECB DWA,2018-Q4,Q2,F4X L,EUR,-2990.68
+ECB DWA,2018-Q4,Q2,F4X L,EUR_R_NH,-8.33
+ECB DWA,2018-Q4,Q2,F4X L,EUR_R_POP,-2.98
+ECB DWA,2018-Q4,Q3,F4X L,EUR,-3428.65
+ECB DWA,2018-Q4,Q3,F4X L,EUR_R_NH,-9.57
+ECB DWA,2018-Q4,Q3,F4X L,EUR_R_POP,-3.64
+ECB DWA,2018-Q4,Q4,F4X L,EUR,-3230.18
+ECB DWA,2018-Q4,Q4,F4X L,EUR_R_NH,-9.01
+ECB DWA,2018-Q4,Q4,F4X L,EUR_R_POP,-3.21
+ECB DWA,2018-Q4,Q5,F4X L,EUR,-5793.27
+ECB DWA,2018-Q4,Q5,F4X L,EUR_R_NH,-16.15
+ECB DWA,2018-Q4,Q5,F4X L,EUR_R_POP,-5.68
+ECB DWA,2018-Q4,WSE,F4X L,EUR,-12306.74
+ECB DWA,2018-Q4,WSE,F4X L,EUR_R_NH,-11.84
+ECB DWA,2018-Q4,WSE,F4X L,EUR_R_POP,-3.86
+ECB DWA,2018-Q4,WSR,F4X L,EUR,-3652.95
+ECB DWA,2018-Q4,WSR,F4X L,EUR_R_NH,-10.54
+ECB DWA,2018-Q4,WSR,F4X L,EUR_R_POP,-5.69
+ECB DWA,2018-Q4,WSS,F4X L,EUR,-2237.85
+ECB DWA,2018-Q4,WSS,F4X L,EUR_R_NH,-12.4
+ECB DWA,2018-Q4,WSS,F4X L,EUR_R_POP,-4
+ECB DWA,2018-Q4,WSU,F4X L,EUR,-285.81
+ECB DWA,2018-Q4,WSU,F4X L,EUR_R_NH,-4.81
+ECB DWA,2018-Q4,WSU,F4X L,EUR_R_POP,-1.9
+ECB DWA,2018-Q4,WSX,F4X L,EUR,-2672.82
+ECB DWA,2018-Q4,WSX,F4X L,EUR_R_NH,-15.99
+ECB DWA,2018-Q4,WSX,F4X L,EUR_R_POP,-7.05
+ECB DWA,2018-Q4,_Z,F4X L,EUR,-21156.17
+ECB DWA,2018-Q4,_Z,F4X L,EUR_R_NH,-11.8
+ECB DWA,2018-Q4,_Z,F4X L,EUR_R_POP,-4.3
+ECB DWA,2018-Q4,B50,F_NNA L,EUR,-63311.2
+ECB DWA,2018-Q4,B50,F_NNA L,EUR_R_NH,-70.62
+ECB DWA,2018-Q4,B50,F_NNA L,EUR_R_POP,-26.16
+ECB DWA,2018-Q4,D10,F_NNA L,EUR,-31951.22
+ECB DWA,2018-Q4,D10,F_NNA L,EUR_R_NH,-177.99
+ECB DWA,2018-Q4,D10,F_NNA L,EUR_R_POP,-61.71
+ECB DWA,2018-Q4,D6,F_NNA L,EUR,-13352.45
+ECB DWA,2018-Q4,D6,F_NNA L,EUR_R_NH,-74.45
+ECB DWA,2018-Q4,D6,F_NNA L,EUR_R_POP,-28.28
+ECB DWA,2018-Q4,D7,F_NNA L,EUR,-14587.27
+ECB DWA,2018-Q4,D7,F_NNA L,EUR_R_NH,-81.28
+ECB DWA,2018-Q4,D7,F_NNA L,EUR_R_POP,-29.52
+ECB DWA,2018-Q4,D8,F_NNA L,EUR,-16725.78
+ECB DWA,2018-Q4,D8,F_NNA L,EUR_R_NH,-93.46
+ECB DWA,2018-Q4,D8,F_NNA L,EUR_R_POP,-32.56
+ECB DWA,2018-Q4,D9,F_NNA L,EUR,-16156.62
+ECB DWA,2018-Q4,D9,F_NNA L,EUR_R_NH,-90.12
+ECB DWA,2018-Q4,D9,F_NNA L,EUR_R_POP,-32.21
+ECB DWA,2018-Q4,HSO,F_NNA L,EUR,-146115.71
+ECB DWA,2018-Q4,HSO,F_NNA L,EUR_R_NH,-118.54
+ECB DWA,2018-Q4,HSO,F_NNA L,EUR_R_POP,-42.43
+ECB DWA,2018-Q4,HST,F_NNA L,EUR,-9968.83
+ECB DWA,2018-Q4,HST,F_NNA L,EUR_R_NH,-17.79
+ECB DWA,2018-Q4,HST,F_NNA L,EUR_R_POP,-6.76
+ECB DWA,2018-Q4,Q1,F_NNA L,EUR,-20447.15
+ECB DWA,2018-Q4,Q1,F_NNA L,EUR_R_NH,-57.02
+ECB DWA,2018-Q4,Q1,F_NNA L,EUR_R_POP,-21.6
+ECB DWA,2018-Q4,Q2,F_NNA L,EUR,-26447.29
+ECB DWA,2018-Q4,Q2,F_NNA L,EUR_R_NH,-73.69
+ECB DWA,2018-Q4,Q2,F_NNA L,EUR_R_POP,-26.38
+ECB DWA,2018-Q4,Q3,F_NNA L,EUR,-29769.21
+ECB DWA,2018-Q4,Q3,F_NNA L,EUR_R_NH,-83.07
+ECB DWA,2018-Q4,Q3,F_NNA L,EUR_R_POP,-31.57
+ECB DWA,2018-Q4,Q4,F_NNA L,EUR,-31313.05
+ECB DWA,2018-Q4,Q4,F_NNA L,EUR_R_NH,-87.36
+ECB DWA,2018-Q4,Q4,F_NNA L,EUR_R_POP,-31.08
+ECB DWA,2018-Q4,Q5,F_NNA L,EUR,-48107.84
+ECB DWA,2018-Q4,Q5,F_NNA L,EUR_R_NH,-134.08
+ECB DWA,2018-Q4,Q5,F_NNA L,EUR_R_POP,-47.2
+ECB DWA,2018-Q4,WSE,F_NNA L,EUR,-111526.33
+ECB DWA,2018-Q4,WSE,F_NNA L,EUR_R_NH,-107.29
+ECB DWA,2018-Q4,WSE,F_NNA L,EUR_R_POP,-34.99
+ECB DWA,2018-Q4,WSR,F_NNA L,EUR,-8603.4
+ECB DWA,2018-Q4,WSR,F_NNA L,EUR_R_NH,-24.83
+ECB DWA,2018-Q4,WSR,F_NNA L,EUR_R_POP,-13.39
+ECB DWA,2018-Q4,WSS,F_NNA L,EUR,-26567.65
+ECB DWA,2018-Q4,WSS,F_NNA L,EUR_R_NH,-147.23
+ECB DWA,2018-Q4,WSS,F_NNA L,EUR_R_POP,-47.51
+ECB DWA,2018-Q4,WSU,F_NNA L,EUR,-1681.17
+ECB DWA,2018-Q4,WSU,F_NNA L,EUR_R_NH,-28.32
+ECB DWA,2018-Q4,WSU,F_NNA L,EUR_R_POP,-11.19
+ECB DWA,2018-Q4,WSX,F_NNA L,EUR,-7706
+ECB DWA,2018-Q4,WSX,F_NNA L,EUR_R_NH,-46.09
+ECB DWA,2018-Q4,WSX,F_NNA L,EUR_R_POP,-20.31
+ECB DWA,2018-Q4,_Z,F_NNA L,EUR,-156084.54
+ECB DWA,2018-Q4,_Z,F_NNA L,EUR_R_NH,-87.05
+ECB DWA,2018-Q4,_Z,F_NNA L,EUR_R_POP,-31.73
+ECB DWA,2018-Q4,B50,NWA N,EUR,51954.37
+ECB DWA,2018-Q4,B50,NWA N,EUR_R_NH,57.95
+ECB DWA,2018-Q4,B50,NWA N,EUR_R_POP,21.47
+ECB DWA,2018-Q4,D10,NWA N,EUR,386776.99
+ECB DWA,2018-Q4,D10,NWA N,EUR_R_NH,2154.74
+ECB DWA,2018-Q4,D10,NWA N,EUR_R_POP,747.08
+ECB DWA,2018-Q4,D10,NWA N,EUR_T,887.77
+ECB DWA,2018-Q4,D6,NWA N,EUR,42472.21
+ECB DWA,2018-Q4,D6,NWA N,EUR_R_NH,236.82
+ECB DWA,2018-Q4,D6,NWA N,EUR_R_POP,90.01
+ECB DWA,2018-Q4,D6,NWA N,EUR_T,195.77
+ECB DWA,2018-Q4,D7,NWA N,EUR,58862.1
+ECB DWA,2018-Q4,D7,NWA N,EUR_R_NH,328.03
+ECB DWA,2018-Q4,D7,NWA N,EUR_R_POP,119.22
+ECB DWA,2018-Q4,D7,NWA N,EUR_T,278.21
+ECB DWA,2018-Q4,D8,NWA N,EUR,80378.33
+ECB DWA,2018-Q4,D8,NWA N,EUR_R_NH,449.11
+ECB DWA,2018-Q4,D8,NWA N,EUR_R_POP,156.51
+ECB DWA,2018-Q4,D8,NWA N,EUR_T,380.93
+ECB DWA,2018-Q4,D9,NWA N,EUR,122188.01
+ECB DWA,2018-Q4,D9,NWA N,EUR_R_NH,681.49
+ECB DWA,2018-Q4,D9,NWA N,EUR_R_POP,243.61
+ECB DWA,2018-Q4,D9,NWA N,EUR_T,541.78
+ECB DWA,2018-Q4,HSO,NWA N,EUR,708103.42
+ECB DWA,2018-Q4,HSO,NWA N,EUR_R_NH,574.46
+ECB DWA,2018-Q4,HSO,NWA N,EUR_R_POP,205.6
+ECB DWA,2018-Q4,HST,NWA N,EUR,34528.58
+ECB DWA,2018-Q4,HST,NWA N,EUR_R_NH,61.61
+ECB DWA,2018-Q4,HST,NWA N,EUR_R_POP,23.42
+ECB DWA,2018-Q4,Q1,NWA N,EUR,-2700.96
+ECB DWA,2018-Q4,Q1,NWA N,EUR_R_NH,-7.53
+ECB DWA,2018-Q4,Q1,NWA N,EUR_R_POP,-2.85
+ECB DWA,2018-Q4,Q2,NWA N,EUR,25345.45
+ECB DWA,2018-Q4,Q2,NWA N,EUR_R_NH,70.62
+ECB DWA,2018-Q4,Q2,NWA N,EUR_R_POP,25.28
+ECB DWA,2018-Q4,Q2,NWA N,EUR_T,30.31
+ECB DWA,2018-Q4,Q3,NWA N,EUR,71782.08
+ECB DWA,2018-Q4,Q3,NWA N,EUR_R_NH,200.31
+ECB DWA,2018-Q4,Q3,NWA N,EUR_R_POP,76.14
+ECB DWA,2018-Q4,Q3,NWA N,EUR_T,131.09
+ECB DWA,2018-Q4,Q4,NWA N,EUR,139240.43
+ECB DWA,2018-Q4,Q4,NWA N,EUR_R_NH,388.49
+ECB DWA,2018-Q4,Q4,NWA N,EUR_R_POP,138.22
+ECB DWA,2018-Q4,Q4,NWA N,EUR_T,278.21
+ECB DWA,2018-Q4,Q5,NWA N,EUR,508965
+ECB DWA,2018-Q4,Q5,NWA N,EUR_R_NH,1418.53
+ECB DWA,2018-Q4,Q5,NWA N,EUR_R_POP,499.33
+ECB DWA,2018-Q4,Q5,NWA N,EUR_T,541.78
+ECB DWA,2018-Q4,WSE,NWA N,EUR,313752.36
+ECB DWA,2018-Q4,WSE,NWA N,EUR_R_NH,301.82
+ECB DWA,2018-Q4,WSE,NWA N,EUR_R_POP,98.43
+ECB DWA,2018-Q4,WSR,NWA N,EUR,168789.42
+ECB DWA,2018-Q4,WSR,NWA N,EUR_R_NH,487.05
+ECB DWA,2018-Q4,WSR,NWA N,EUR_R_POP,262.78
+ECB DWA,2018-Q4,WSS,NWA N,EUR,175276.11
+ECB DWA,2018-Q4,WSS,NWA N,EUR_R_NH,971.26
+ECB DWA,2018-Q4,WSS,NWA N,EUR_R_POP,313.41
+ECB DWA,2018-Q4,WSU,NWA N,EUR,7452.5
+ECB DWA,2018-Q4,WSU,NWA N,EUR_R_NH,125.52
+ECB DWA,2018-Q4,WSU,NWA N,EUR_R_POP,49.59
+ECB DWA,2018-Q4,WSX,NWA N,EUR,77361.62
+ECB DWA,2018-Q4,WSX,NWA N,EUR_R_NH,462.74
+ECB DWA,2018-Q4,WSX,NWA N,EUR_R_POP,203.93
+ECB DWA,2018-Q4,_Z,NWA N,EUR,742632.01
+ECB DWA,2018-Q4,_Z,NWA N,EUR_MD,195769.13
+ECB DWA,2018-Q4,_Z,NWA N,EUR_MN,414167.97
+ECB DWA,2018-Q4,_Z,NWA N,EUR_R_NH,414.17
+ECB DWA,2018-Q4,_Z,NWA N,EUR_R_POP,150.98
+ECB DWA,2018-Q4,D1,ADA _Z,PT,153.27
+ECB DWA,2018-Q4,D10,ADA _Z,PT,7.63
+ECB DWA,2018-Q4,D2,ADA _Z,PT,66.42
+ECB DWA,2018-Q4,D3,ADA _Z,PT,47.24
+ECB DWA,2018-Q4,D4,ADA _Z,PT,52.61
+ECB DWA,2018-Q4,D5,ADA _Z,PT,35.9
+ECB DWA,2018-Q4,D6,ADA _Z,PT,23.92
+ECB DWA,2018-Q4,D7,ADA _Z,PT,19.86
+ECB DWA,2018-Q4,D8,ADA _Z,PT,17.22
+ECB DWA,2018-Q4,D9,ADA _Z,PT,11.68
+ECB DWA,2018-Q4,_Z,ADA _Z,PT,17.37
+ECB DWA,2018-Q4,B50,NWA _Z,PT,7
+ECB DWA,2018-Q4,T10,NWA _Z,PT,52.06
+ECB DWA,2018-Q4,T5,NWA _Z,PT,38.99
+ECB DWA,2018-Q4,_Z,NWA _Z,GI,68.13
+ECB DWA,2023-Q3,B50,F2M A,EUR,32326.64
+ECB DWA,2023-Q4,B50,F2M A,EUR,32493.85
+ECB DWA,2023-Q3,B50,F2M A,EUR_R_NH,32.77
+ECB DWA,2023-Q4,B50,F2M A,EUR_R_NH,32.97
+ECB DWA,2023-Q3,B50,F2M A,EUR_R_POP,12.56
+ECB DWA,2023-Q4,B50,F2M A,EUR_R_POP,12.66
+ECB DWA,2023-Q3,D10,F2M A,EUR,72480.56
+ECB DWA,2023-Q4,D10,F2M A,EUR,71771.69
+ECB DWA,2023-Q3,D10,F2M A,EUR_R_NH,367.38
+ECB DWA,2023-Q4,D10,F2M A,EUR_R_NH,364.37
+ECB DWA,2023-Q3,D10,F2M A,EUR_R_POP,125.43
+ECB DWA,2023-Q4,D10,F2M A,EUR_R_POP,123.76
+ECB DWA,2023-Q3,D6,F2M A,EUR,9566.84
+ECB DWA,2023-Q4,D6,F2M A,EUR,9531.32
+ECB DWA,2023-Q3,D6,F2M A,EUR_R_NH,48.53
+ECB DWA,2023-Q4,D6,F2M A,EUR_R_NH,48.2
+ECB DWA,2023-Q3,D6,F2M A,EUR_R_POP,18.34
+ECB DWA,2023-Q4,D6,F2M A,EUR_R_POP,18.15
+ECB DWA,2023-Q3,D7,F2M A,EUR,12928.59
+ECB DWA,2023-Q4,D7,F2M A,EUR,13076.96
+ECB DWA,2023-Q3,D7,F2M A,EUR_R_NH,65.45
+ECB DWA,2023-Q4,D7,F2M A,EUR_R_NH,66.28
+ECB DWA,2023-Q3,D7,F2M A,EUR_R_POP,24.69
+ECB DWA,2023-Q4,D7,F2M A,EUR_R_POP,24.96
+ECB DWA,2023-Q3,D8,F2M A,EUR,18387.04
+ECB DWA,2023-Q4,D8,F2M A,EUR,18248.95
+ECB DWA,2023-Q3,D8,F2M A,EUR_R_NH,93.43
+ECB DWA,2023-Q4,D8,F2M A,EUR_R_NH,92.44
+ECB DWA,2023-Q3,D8,F2M A,EUR_R_POP,34.48
+ECB DWA,2023-Q4,D8,F2M A,EUR_R_POP,34.23
+ECB DWA,2023-Q3,D9,F2M A,EUR,28788.14
+ECB DWA,2023-Q4,D9,F2M A,EUR,29087.22
+ECB DWA,2023-Q3,D9,F2M A,EUR_R_NH,145.96
+ECB DWA,2023-Q4,D9,F2M A,EUR_R_NH,147.33
+ECB DWA,2023-Q3,D9,F2M A,EUR_R_POP,50.47
+ECB DWA,2023-Q4,D9,F2M A,EUR_R_POP,50.92
+ECB DWA,2023-Q3,HSO,F2M A,EUR,147789.96
+ECB DWA,2023-Q4,HSO,F2M A,EUR,147563.1
+ECB DWA,2023-Q3,HSO,F2M A,EUR_R_NH,110.27
+ECB DWA,2023-Q4,HSO,F2M A,EUR_R_NH,110.1
+ECB DWA,2023-Q3,HSO,F2M A,EUR_R_POP,40.38
+ECB DWA,2023-Q4,HSO,F2M A,EUR_R_POP,40.32
+ECB DWA,2023-Q3,HST,F2M A,EUR,26687.87
+ECB DWA,2023-Q4,HST,F2M A,EUR,26646.9
+ECB DWA,2023-Q3,HST,F2M A,EUR_R_NH,42.22
+ECB DWA,2023-Q4,HST,F2M A,EUR_R_NH,42.15
+ECB DWA,2023-Q3,HST,F2M A,EUR_R_POP,16.26
+ECB DWA,2023-Q4,HST,F2M A,EUR_R_POP,16.24
+ECB DWA,2023-Q3,Q1,F2M A,EUR,5692.2
+ECB DWA,2023-Q4,Q1,F2M A,EUR,5895.06
+ECB DWA,2023-Q3,Q1,F2M A,EUR_R_NH,14.43
+ECB DWA,2023-Q4,Q1,F2M A,EUR_R_NH,14.95
+ECB DWA,2023-Q3,Q1,F2M A,EUR_R_POP,5.77
+ECB DWA,2023-Q4,Q1,F2M A,EUR_R_POP,5.98
+ECB DWA,2023-Q3,Q2,F2M A,EUR,17104.88
+ECB DWA,2023-Q4,Q2,F2M A,EUR,17068.66
+ECB DWA,2023-Q3,Q2,F2M A,EUR_R_NH,43.37
+ECB DWA,2023-Q4,Q2,F2M A,EUR_R_NH,43.23
+ECB DWA,2023-Q3,Q2,F2M A,EUR_R_POP,15.74
+ECB DWA,2023-Q4,Q2,F2M A,EUR_R_POP,15.75
+ECB DWA,2023-Q3,Q3,F2M A,EUR,19096.4
+ECB DWA,2023-Q4,Q3,F2M A,EUR,19061.45
+ECB DWA,2023-Q3,Q3,F2M A,EUR_R_NH,48.38
+ECB DWA,2023-Q4,Q3,F2M A,EUR_R_NH,48.37
+ECB DWA,2023-Q3,Q3,F2M A,EUR_R_POP,18.68
+ECB DWA,2023-Q4,Q3,F2M A,EUR_R_POP,18.65
+ECB DWA,2023-Q3,Q4,F2M A,EUR,31315.63
+ECB DWA,2023-Q4,Q4,F2M A,EUR,31325.91
+ECB DWA,2023-Q3,Q4,F2M A,EUR_R_NH,79.41
+ECB DWA,2023-Q4,Q4,F2M A,EUR_R_NH,79.36
+ECB DWA,2023-Q3,Q4,F2M A,EUR_R_POP,29.62
+ECB DWA,2023-Q4,Q4,F2M A,EUR_R_POP,29.63
+ECB DWA,2023-Q3,Q5,F2M A,EUR,101268.71
+ECB DWA,2023-Q4,Q5,F2M A,EUR,100858.92
+ECB DWA,2023-Q3,Q5,F2M A,EUR_R_NH,256.67
+ECB DWA,2023-Q4,Q5,F2M A,EUR_R_NH,255.71
+ECB DWA,2023-Q3,Q5,F2M A,EUR_R_POP,88.18
+ECB DWA,2023-Q4,Q5,F2M A,EUR_R_POP,87.6
+ECB DWA,2023-Q3,WSE,F2M A,EUR,75911.06
+ECB DWA,2023-Q4,WSE,F2M A,EUR,75794.53
+ECB DWA,2023-Q3,WSE,F2M A,EUR_R_NH,65.61
+ECB DWA,2023-Q4,WSE,F2M A,EUR_R_NH,65.51
+ECB DWA,2023-Q3,WSE,F2M A,EUR_R_POP,21.79
+ECB DWA,2023-Q4,WSE,F2M A,EUR_R_POP,21.76
+ECB DWA,2023-Q3,WSR,F2M A,EUR,50532.55
+ECB DWA,2023-Q4,WSR,F2M A,EUR,50454.98
+ECB DWA,2023-Q3,WSR,F2M A,EUR_R_NH,116.21
+ECB DWA,2023-Q4,WSR,F2M A,EUR_R_NH,116.03
+ECB DWA,2023-Q3,WSR,F2M A,EUR_R_POP,63.7
+ECB DWA,2023-Q4,WSR,F2M A,EUR_R_POP,63.6
+ECB DWA,2023-Q3,WSS,F2M A,EUR,27912.25
+ECB DWA,2023-Q4,WSS,F2M A,EUR,27869.4
+ECB DWA,2023-Q3,WSS,F2M A,EUR_R_NH,141.33
+ECB DWA,2023-Q4,WSS,F2M A,EUR_R_NH,141.12
+ECB DWA,2023-Q3,WSS,F2M A,EUR_R_POP,48.88
+ECB DWA,2023-Q4,WSS,F2M A,EUR_R_POP,48.8
+ECB DWA,2023-Q3,WSU,F2M A,EUR,2427.77
+ECB DWA,2023-Q4,WSU,F2M A,EUR,2424.04
+ECB DWA,2023-Q3,WSU,F2M A,EUR_R_NH,42.83
+ECB DWA,2023-Q4,WSU,F2M A,EUR_R_NH,42.76
+ECB DWA,2023-Q3,WSU,F2M A,EUR_R_POP,16.1
+ECB DWA,2023-Q4,WSU,F2M A,EUR_R_POP,16.08
+ECB DWA,2023-Q3,WSX,F2M A,EUR,17694.2
+ECB DWA,2023-Q4,WSX,F2M A,EUR,17667.04
+ECB DWA,2023-Q3,WSX,F2M A,EUR_R_NH,140.05
+ECB DWA,2023-Q4,WSX,F2M A,EUR_R_NH,139.83
+ECB DWA,2023-Q3,WSX,F2M A,EUR_R_POP,58.56
+ECB DWA,2023-Q4,WSX,F2M A,EUR_R_POP,58.47
+ECB DWA,2023-Q3,_Z,F2M A,EUR,174477.82
+ECB DWA,2023-Q4,_Z,F2M A,EUR,174209.99
+ECB DWA,2023-Q3,_Z,F2M A,EUR_R_NH,88.46
+ECB DWA,2023-Q4,_Z,F2M A,EUR_R_NH,88.32
+ECB DWA,2023-Q3,_Z,F2M A,EUR_R_POP,32.91
+ECB DWA,2023-Q4,_Z,F2M A,EUR_R_POP,32.86
+ECB DWA,2023-Q3,B50,F3 A,EUR,79.53
+ECB DWA,2023-Q4,B50,F3 A,EUR,105
+ECB DWA,2023-Q3,B50,F3 A,EUR_R_NH,0.08
+ECB DWA,2023-Q4,B50,F3 A,EUR_R_NH,0.11
+ECB DWA,2023-Q3,B50,F3 A,EUR_R_POP,0.03
+ECB DWA,2023-Q4,B50,F3 A,EUR_R_POP,0.04
+ECB DWA,2023-Q3,D10,F3 A,EUR,814.96
+ECB DWA,2023-Q4,D10,F3 A,EUR,1201.34
+ECB DWA,2023-Q3,D10,F3 A,EUR_R_NH,4.13
+ECB DWA,2023-Q4,D10,F3 A,EUR_R_NH,6.1
+ECB DWA,2023-Q3,D10,F3 A,EUR_R_POP,1.41
+ECB DWA,2023-Q4,D10,F3 A,EUR_R_POP,2.07
+ECB DWA,2023-Q3,D6,F3 A,EUR,39.03
+ECB DWA,2023-Q4,D6,F3 A,EUR,57.01
+ECB DWA,2023-Q3,D6,F3 A,EUR_R_NH,0.2
+ECB DWA,2023-Q4,D6,F3 A,EUR_R_NH,0.29
+ECB DWA,2023-Q3,D6,F3 A,EUR_R_POP,0.07
+ECB DWA,2023-Q4,D6,F3 A,EUR_R_POP,0.11
+ECB DWA,2023-Q3,D7,F3 A,EUR,88.55
+ECB DWA,2023-Q4,D7,F3 A,EUR,113.42
+ECB DWA,2023-Q3,D7,F3 A,EUR_R_NH,0.45
+ECB DWA,2023-Q4,D7,F3 A,EUR_R_NH,0.57
+ECB DWA,2023-Q3,D7,F3 A,EUR_R_POP,0.17
+ECB DWA,2023-Q4,D7,F3 A,EUR_R_POP,0.22
+ECB DWA,2023-Q3,D8,F3 A,EUR,144.3
+ECB DWA,2023-Q4,D8,F3 A,EUR,217.85
+ECB DWA,2023-Q3,D8,F3 A,EUR_R_NH,0.73
+ECB DWA,2023-Q4,D8,F3 A,EUR_R_NH,1.1
+ECB DWA,2023-Q3,D8,F3 A,EUR_R_POP,0.27
+ECB DWA,2023-Q4,D8,F3 A,EUR_R_POP,0.41
+ECB DWA,2023-Q3,D9,F3 A,EUR,442.35
+ECB DWA,2023-Q4,D9,F3 A,EUR,563.86
+ECB DWA,2023-Q3,D9,F3 A,EUR_R_NH,2.24
+ECB DWA,2023-Q4,D9,F3 A,EUR_R_NH,2.86
+ECB DWA,2023-Q3,D9,F3 A,EUR_R_POP,0.78
+ECB DWA,2023-Q4,D9,F3 A,EUR_R_POP,0.99
+ECB DWA,2023-Q3,HSO,F3 A,EUR,1543.27
+ECB DWA,2023-Q4,HSO,F3 A,EUR,2166.58
+ECB DWA,2023-Q3,HSO,F3 A,EUR_R_NH,1.15
+ECB DWA,2023-Q4,HSO,F3 A,EUR_R_NH,1.62
+ECB DWA,2023-Q3,HSO,F3 A,EUR_R_POP,0.42
+ECB DWA,2023-Q4,HSO,F3 A,EUR_R_POP,0.59
+ECB DWA,2023-Q3,HST,F3 A,EUR,65.46
+ECB DWA,2023-Q4,HST,F3 A,EUR,91.89
+ECB DWA,2023-Q3,HST,F3 A,EUR_R_NH,0.1
+ECB DWA,2023-Q4,HST,F3 A,EUR_R_NH,0.15
+ECB DWA,2023-Q3,HST,F3 A,EUR_R_POP,0.04
+ECB DWA,2023-Q4,HST,F3 A,EUR_R_POP,0.06
+ECB DWA,2023-Q3,Q1,F3 A,EUR,26.45
+ECB DWA,2023-Q4,Q1,F3 A,EUR,32.78
+ECB DWA,2023-Q3,Q1,F3 A,EUR_R_NH,0.07
+ECB DWA,2023-Q4,Q1,F3 A,EUR_R_NH,0.08
+ECB DWA,2023-Q3,Q1,F3 A,EUR_R_POP,0.03
+ECB DWA,2023-Q4,Q1,F3 A,EUR_R_POP,0.03
+ECB DWA,2023-Q3,Q2,F3 A,EUR,31.83
+ECB DWA,2023-Q4,Q2,F3 A,EUR,50.19
+ECB DWA,2023-Q3,Q2,F3 A,EUR_R_NH,0.08
+ECB DWA,2023-Q4,Q2,F3 A,EUR_R_NH,0.13
+ECB DWA,2023-Q3,Q2,F3 A,EUR_R_POP,0.03
+ECB DWA,2023-Q4,Q2,F3 A,EUR_R_POP,0.05
+ECB DWA,2023-Q3,Q3,F3 A,EUR,60.29
+ECB DWA,2023-Q4,Q3,F3 A,EUR,79.03
+ECB DWA,2023-Q3,Q3,F3 A,EUR_R_NH,0.15
+ECB DWA,2023-Q4,Q3,F3 A,EUR_R_NH,0.2
+ECB DWA,2023-Q3,Q3,F3 A,EUR_R_POP,0.06
+ECB DWA,2023-Q4,Q3,F3 A,EUR_R_POP,0.08
+ECB DWA,2023-Q3,Q4,F3 A,EUR,232.84
+ECB DWA,2023-Q4,Q4,F3 A,EUR,331.28
+ECB DWA,2023-Q3,Q4,F3 A,EUR_R_NH,0.59
+ECB DWA,2023-Q4,Q4,F3 A,EUR_R_NH,0.84
+ECB DWA,2023-Q3,Q4,F3 A,EUR_R_POP,0.22
+ECB DWA,2023-Q4,Q4,F3 A,EUR_R_POP,0.31
+ECB DWA,2023-Q3,Q5,F3 A,EUR,1257.31
+ECB DWA,2023-Q4,Q5,F3 A,EUR,1765.19
+ECB DWA,2023-Q3,Q5,F3 A,EUR_R_NH,3.19
+ECB DWA,2023-Q4,Q5,F3 A,EUR_R_NH,4.48
+ECB DWA,2023-Q3,Q5,F3 A,EUR_R_POP,1.09
+ECB DWA,2023-Q4,Q5,F3 A,EUR_R_POP,1.53
+ECB DWA,2023-Q3,WSE,F3 A,EUR,486.54
+ECB DWA,2023-Q4,WSE,F3 A,EUR,683.05
+ECB DWA,2023-Q3,WSE,F3 A,EUR_R_NH,0.42
+ECB DWA,2023-Q4,WSE,F3 A,EUR_R_NH,0.59
+ECB DWA,2023-Q3,WSE,F3 A,EUR_R_POP,0.14
+ECB DWA,2023-Q4,WSE,F3 A,EUR_R_POP,0.2
+ECB DWA,2023-Q3,WSR,F3 A,EUR,780.92
+ECB DWA,2023-Q4,WSR,F3 A,EUR,1096.32
+ECB DWA,2023-Q3,WSR,F3 A,EUR_R_NH,1.8
+ECB DWA,2023-Q4,WSR,F3 A,EUR_R_NH,2.52
+ECB DWA,2023-Q3,WSR,F3 A,EUR_R_POP,0.98
+ECB DWA,2023-Q4,WSR,F3 A,EUR_R_POP,1.38
+ECB DWA,2023-Q3,WSS,F3 A,EUR,257.46
+ECB DWA,2023-Q4,WSS,F3 A,EUR,361.44
+ECB DWA,2023-Q3,WSS,F3 A,EUR_R_NH,1.3
+ECB DWA,2023-Q4,WSS,F3 A,EUR_R_NH,1.83
+ECB DWA,2023-Q3,WSS,F3 A,EUR_R_POP,0.45
+ECB DWA,2023-Q4,WSS,F3 A,EUR_R_POP,0.63
+ECB DWA,2023-Q3,WSU,F3 A,EUR,15.54
+ECB DWA,2023-Q4,WSU,F3 A,EUR,21.82
+ECB DWA,2023-Q3,WSU,F3 A,EUR_R_NH,0.27
+ECB DWA,2023-Q4,WSU,F3 A,EUR_R_NH,0.39
+ECB DWA,2023-Q3,WSU,F3 A,EUR_R_POP,0.1
+ECB DWA,2023-Q4,WSU,F3 A,EUR_R_POP,0.14
+ECB DWA,2023-Q3,WSX,F3 A,EUR,68.26
+ECB DWA,2023-Q4,WSX,F3 A,EUR,95.83
+ECB DWA,2023-Q3,WSX,F3 A,EUR_R_NH,0.54
+ECB DWA,2023-Q4,WSX,F3 A,EUR_R_NH,0.76
+ECB DWA,2023-Q3,WSX,F3 A,EUR_R_POP,0.23
+ECB DWA,2023-Q4,WSX,F3 A,EUR_R_POP,0.32
+ECB DWA,2023-Q3,_Z,F3 A,EUR,1608.72
+ECB DWA,2023-Q4,_Z,F3 A,EUR,2258.47
+ECB DWA,2023-Q3,_Z,F3 A,EUR_R_NH,0.82
+ECB DWA,2023-Q4,_Z,F3 A,EUR_R_NH,1.15
+ECB DWA,2023-Q3,_Z,F3 A,EUR_R_POP,0.3
+ECB DWA,2023-Q4,_Z,F3 A,EUR_R_POP,0.43
+ECB DWA,2023-Q3,B50,F5 A,EUR,1104.44
+ECB DWA,2023-Q4,B50,F5 A,EUR,1099.23
+ECB DWA,2023-Q3,B50,F5 A,EUR_R_NH,1.12
+ECB DWA,2023-Q4,B50,F5 A,EUR_R_NH,1.12
+ECB DWA,2023-Q3,B50,F5 A,EUR_R_POP,0.43
+ECB DWA,2023-Q4,B50,F5 A,EUR_R_POP,0.43
+ECB DWA,2023-Q3,D10,F5 A,EUR,69850.18
+ECB DWA,2023-Q4,D10,F5 A,EUR,65632.52
+ECB DWA,2023-Q3,D10,F5 A,EUR_R_NH,354.05
+ECB DWA,2023-Q4,D10,F5 A,EUR_R_NH,333.2
+ECB DWA,2023-Q3,D10,F5 A,EUR_R_POP,120.87
+ECB DWA,2023-Q4,D10,F5 A,EUR_R_POP,113.17
+ECB DWA,2023-Q3,D6,F5 A,EUR,718.94
+ECB DWA,2023-Q4,D6,F5 A,EUR,719.1
+ECB DWA,2023-Q3,D6,F5 A,EUR_R_NH,3.65
+ECB DWA,2023-Q4,D6,F5 A,EUR_R_NH,3.63
+ECB DWA,2023-Q3,D6,F5 A,EUR_R_POP,1.38
+ECB DWA,2023-Q4,D6,F5 A,EUR_R_POP,1.37
+ECB DWA,2023-Q3,D7,F5 A,EUR,791.71
+ECB DWA,2023-Q4,D7,F5 A,EUR,873.56
+ECB DWA,2023-Q3,D7,F5 A,EUR_R_NH,4.01
+ECB DWA,2023-Q4,D7,F5 A,EUR_R_NH,4.43
+ECB DWA,2023-Q3,D7,F5 A,EUR_R_POP,1.51
+ECB DWA,2023-Q4,D7,F5 A,EUR_R_POP,1.67
+ECB DWA,2023-Q3,D8,F5 A,EUR,2284.7
+ECB DWA,2023-Q4,D8,F5 A,EUR,2383.85
+ECB DWA,2023-Q3,D8,F5 A,EUR_R_NH,11.61
+ECB DWA,2023-Q4,D8,F5 A,EUR_R_NH,12.07
+ECB DWA,2023-Q3,D8,F5 A,EUR_R_POP,4.28
+ECB DWA,2023-Q4,D8,F5 A,EUR_R_POP,4.47
+ECB DWA,2023-Q3,D9,F5 A,EUR,5633.37
+ECB DWA,2023-Q4,D9,F5 A,EUR,5607.51
+ECB DWA,2023-Q3,D9,F5 A,EUR_R_NH,28.56
+ECB DWA,2023-Q4,D9,F5 A,EUR_R_NH,28.4
+ECB DWA,2023-Q3,D9,F5 A,EUR_R_POP,9.87
+ECB DWA,2023-Q4,D9,F5 A,EUR_R_POP,9.81
+ECB DWA,2023-Q3,HSO,F5 A,EUR,78021.22
+ECB DWA,2023-Q4,HSO,F5 A,EUR,74019.52
+ECB DWA,2023-Q3,HSO,F5 A,EUR_R_NH,58.21
+ECB DWA,2023-Q4,HSO,F5 A,EUR_R_NH,55.23
+ECB DWA,2023-Q3,HSO,F5 A,EUR_R_POP,21.32
+ECB DWA,2023-Q4,HSO,F5 A,EUR_R_POP,20.22
+ECB DWA,2023-Q3,HST,F5 A,EUR,2362.12
+ECB DWA,2023-Q4,HST,F5 A,EUR,2296.25
+ECB DWA,2023-Q3,HST,F5 A,EUR_R_NH,3.74
+ECB DWA,2023-Q4,HST,F5 A,EUR_R_NH,3.63
+ECB DWA,2023-Q3,HST,F5 A,EUR_R_POP,1.44
+ECB DWA,2023-Q4,HST,F5 A,EUR_R_POP,1.4
+ECB DWA,2023-Q3,Q1,F5 A,EUR,229.03
+ECB DWA,2023-Q4,Q1,F5 A,EUR,180.58
+ECB DWA,2023-Q3,Q1,F5 A,EUR_R_NH,0.58
+ECB DWA,2023-Q4,Q1,F5 A,EUR_R_NH,0.46
+ECB DWA,2023-Q3,Q1,F5 A,EUR_R_POP,0.23
+ECB DWA,2023-Q4,Q1,F5 A,EUR_R_POP,0.18
+ECB DWA,2023-Q3,Q2,F5 A,EUR,610.11
+ECB DWA,2023-Q4,Q2,F5 A,EUR,667.73
+ECB DWA,2023-Q3,Q2,F5 A,EUR_R_NH,1.55
+ECB DWA,2023-Q4,Q2,F5 A,EUR_R_NH,1.69
+ECB DWA,2023-Q3,Q2,F5 A,EUR_R_POP,0.56
+ECB DWA,2023-Q4,Q2,F5 A,EUR_R_POP,0.62
+ECB DWA,2023-Q3,Q3,F5 A,EUR,984.25
+ECB DWA,2023-Q4,Q3,F5 A,EUR,970.02
+ECB DWA,2023-Q3,Q3,F5 A,EUR_R_NH,2.49
+ECB DWA,2023-Q4,Q3,F5 A,EUR_R_NH,2.46
+ECB DWA,2023-Q3,Q3,F5 A,EUR_R_POP,0.96
+ECB DWA,2023-Q4,Q3,F5 A,EUR_R_POP,0.95
+ECB DWA,2023-Q3,Q4,F5 A,EUR,3076.4
+ECB DWA,2023-Q4,Q4,F5 A,EUR,3257.41
+ECB DWA,2023-Q3,Q4,F5 A,EUR_R_NH,7.8
+ECB DWA,2023-Q4,Q4,F5 A,EUR_R_NH,8.25
+ECB DWA,2023-Q3,Q4,F5 A,EUR_R_POP,2.91
+ECB DWA,2023-Q4,Q4,F5 A,EUR_R_POP,3.08
+ECB DWA,2023-Q3,Q5,F5 A,EUR,75483.56
+ECB DWA,2023-Q4,Q5,F5 A,EUR,71240.03
+ECB DWA,2023-Q3,Q5,F5 A,EUR_R_NH,191.32
+ECB DWA,2023-Q4,Q5,F5 A,EUR_R_NH,180.62
+ECB DWA,2023-Q3,Q5,F5 A,EUR_R_POP,65.73
+ECB DWA,2023-Q4,Q5,F5 A,EUR_R_POP,61.88
+ECB DWA,2023-Q3,WSE,F5 A,EUR,35154.93
+ECB DWA,2023-Q4,WSE,F5 A,EUR,32910.72
+ECB DWA,2023-Q3,WSE,F5 A,EUR_R_NH,30.39
+ECB DWA,2023-Q4,WSE,F5 A,EUR_R_NH,28.45
+ECB DWA,2023-Q3,WSE,F5 A,EUR_R_POP,10.09
+ECB DWA,2023-Q4,WSE,F5 A,EUR_R_POP,9.45
+ECB DWA,2023-Q3,WSR,F5 A,EUR,7184.71
+ECB DWA,2023-Q4,WSR,F5 A,EUR,7734.27
+ECB DWA,2023-Q3,WSR,F5 A,EUR_R_NH,16.52
+ECB DWA,2023-Q4,WSR,F5 A,EUR_R_NH,17.79
+ECB DWA,2023-Q3,WSR,F5 A,EUR_R_POP,9.06
+ECB DWA,2023-Q4,WSR,F5 A,EUR_R_POP,9.75
+ECB DWA,2023-Q3,WSS,F5 A,EUR,32282.89
+ECB DWA,2023-Q4,WSS,F5 A,EUR,29849.4
+ECB DWA,2023-Q3,WSS,F5 A,EUR_R_NH,163.55
+ECB DWA,2023-Q4,WSS,F5 A,EUR_R_NH,151.22
+ECB DWA,2023-Q3,WSS,F5 A,EUR_R_POP,56.57
+ECB DWA,2023-Q4,WSS,F5 A,EUR_R_POP,52.3
+ECB DWA,2023-Q3,WSU,F5 A,EUR,302.36
+ECB DWA,2023-Q4,WSU,F5 A,EUR,349.82
+ECB DWA,2023-Q3,WSU,F5 A,EUR_R_NH,5.34
+ECB DWA,2023-Q4,WSU,F5 A,EUR_R_NH,6.18
+ECB DWA,2023-Q3,WSU,F5 A,EUR_R_POP,2.01
+ECB DWA,2023-Q4,WSU,F5 A,EUR_R_POP,2.32
+ECB DWA,2023-Q3,WSX,F5 A,EUR,5458.45
+ECB DWA,2023-Q4,WSX,F5 A,EUR,5471.56
+ECB DWA,2023-Q3,WSX,F5 A,EUR_R_NH,43.21
+ECB DWA,2023-Q4,WSX,F5 A,EUR_R_NH,43.31
+ECB DWA,2023-Q3,WSX,F5 A,EUR_R_POP,18.06
+ECB DWA,2023-Q4,WSX,F5 A,EUR_R_POP,18.11
+ECB DWA,2023-Q3,_Z,F5 A,EUR,80383.34
+ECB DWA,2023-Q4,_Z,F5 A,EUR,76315.77
+ECB DWA,2023-Q3,_Z,F5 A,EUR_R_NH,40.75
+ECB DWA,2023-Q4,_Z,F5 A,EUR_R_NH,38.69
+ECB DWA,2023-Q3,_Z,F5 A,EUR_R_POP,15.16
+ECB DWA,2023-Q4,_Z,F5 A,EUR_R_POP,14.4
+ECB DWA,2023-Q3,B50,F51 A,EUR,885.39
+ECB DWA,2023-Q4,B50,F51 A,EUR,847.69
+ECB DWA,2023-Q3,B50,F51 A,EUR_R_NH,0.9
+ECB DWA,2023-Q4,B50,F51 A,EUR_R_NH,0.86
+ECB DWA,2023-Q3,B50,F51 A,EUR_R_POP,0.34
+ECB DWA,2023-Q4,B50,F51 A,EUR_R_POP,0.33
+ECB DWA,2023-Q3,D10,F51 A,EUR,63525.93
+ECB DWA,2023-Q4,D10,F51 A,EUR,58004.76
+ECB DWA,2023-Q3,D10,F51 A,EUR_R_NH,322
+ECB DWA,2023-Q4,D10,F51 A,EUR_R_NH,294.47
+ECB DWA,2023-Q3,D10,F51 A,EUR_R_POP,109.93
+ECB DWA,2023-Q4,D10,F51 A,EUR_R_POP,100.01
+ECB DWA,2023-Q3,D6,F51 A,EUR,593.6
+ECB DWA,2023-Q4,D6,F51 A,EUR,590.25
+ECB DWA,2023-Q3,D6,F51 A,EUR_R_NH,3.01
+ECB DWA,2023-Q4,D6,F51 A,EUR_R_NH,2.98
+ECB DWA,2023-Q3,D6,F51 A,EUR_R_POP,1.14
+ECB DWA,2023-Q4,D6,F51 A,EUR_R_POP,1.12
+ECB DWA,2023-Q3,D7,F51 A,EUR,395.85
+ECB DWA,2023-Q4,D7,F51 A,EUR,399.71
+ECB DWA,2023-Q3,D7,F51 A,EUR_R_NH,2
+ECB DWA,2023-Q4,D7,F51 A,EUR_R_NH,2.03
+ECB DWA,2023-Q3,D7,F51 A,EUR_R_POP,0.76
+ECB DWA,2023-Q4,D7,F51 A,EUR_R_POP,0.76
+ECB DWA,2023-Q3,D8,F51 A,EUR,1879.97
+ECB DWA,2023-Q4,D8,F51 A,EUR,1886.65
+ECB DWA,2023-Q3,D8,F51 A,EUR_R_NH,9.55
+ECB DWA,2023-Q4,D8,F51 A,EUR_R_NH,9.55
+ECB DWA,2023-Q3,D8,F51 A,EUR_R_POP,3.52
+ECB DWA,2023-Q4,D8,F51 A,EUR_R_POP,3.53
+ECB DWA,2023-Q3,D9,F51 A,EUR,4617.17
+ECB DWA,2023-Q4,D9,F51 A,EUR,4468.4
+ECB DWA,2023-Q3,D9,F51 A,EUR_R_NH,23.4
+ECB DWA,2023-Q4,D9,F51 A,EUR_R_NH,22.63
+ECB DWA,2023-Q3,D9,F51 A,EUR_R_POP,8.09
+ECB DWA,2023-Q4,D9,F51 A,EUR_R_POP,7.82
+ECB DWA,2023-Q3,HSO,F51 A,EUR,69830.32
+ECB DWA,2023-Q4,HSO,F51 A,EUR,64252.43
+ECB DWA,2023-Q3,HSO,F51 A,EUR_R_NH,52.1
+ECB DWA,2023-Q4,HSO,F51 A,EUR_R_NH,47.94
+ECB DWA,2023-Q3,HSO,F51 A,EUR_R_POP,19.08
+ECB DWA,2023-Q4,HSO,F51 A,EUR_R_POP,17.56
+ECB DWA,2023-Q3,HST,F51 A,EUR,2067.59
+ECB DWA,2023-Q4,HST,F51 A,EUR,1945.04
+ECB DWA,2023-Q3,HST,F51 A,EUR_R_NH,3.27
+ECB DWA,2023-Q4,HST,F51 A,EUR_R_NH,3.08
+ECB DWA,2023-Q3,HST,F51 A,EUR_R_POP,1.26
+ECB DWA,2023-Q4,HST,F51 A,EUR_R_POP,1.19
+ECB DWA,2023-Q3,Q1,F51 A,EUR,174.78
+ECB DWA,2023-Q4,Q1,F51 A,EUR,162.46
+ECB DWA,2023-Q3,Q1,F51 A,EUR_R_NH,0.44
+ECB DWA,2023-Q4,Q1,F51 A,EUR_R_NH,0.41
+ECB DWA,2023-Q3,Q1,F51 A,EUR_R_POP,0.18
+ECB DWA,2023-Q4,Q1,F51 A,EUR_R_POP,0.17
+ECB DWA,2023-Q3,Q2,F51 A,EUR,494.6
+ECB DWA,2023-Q4,Q2,F51 A,EUR,484.01
+ECB DWA,2023-Q3,Q2,F51 A,EUR_R_NH,1.25
+ECB DWA,2023-Q4,Q2,F51 A,EUR_R_NH,1.23
+ECB DWA,2023-Q3,Q2,F51 A,EUR_R_POP,0.46
+ECB DWA,2023-Q4,Q2,F51 A,EUR_R_POP,0.45
+ECB DWA,2023-Q3,Q3,F51 A,EUR,809.6
+ECB DWA,2023-Q4,Q3,F51 A,EUR,791.48
+ECB DWA,2023-Q3,Q3,F51 A,EUR_R_NH,2.05
+ECB DWA,2023-Q4,Q3,F51 A,EUR_R_NH,2.01
+ECB DWA,2023-Q3,Q3,F51 A,EUR_R_POP,0.79
+ECB DWA,2023-Q4,Q3,F51 A,EUR_R_POP,0.77
+ECB DWA,2023-Q3,Q4,F51 A,EUR,2275.82
+ECB DWA,2023-Q4,Q4,F51 A,EUR,2286.36
+ECB DWA,2023-Q3,Q4,F51 A,EUR_R_NH,5.77
+ECB DWA,2023-Q4,Q4,F51 A,EUR_R_NH,5.79
+ECB DWA,2023-Q3,Q4,F51 A,EUR_R_POP,2.15
+ECB DWA,2023-Q4,Q4,F51 A,EUR_R_POP,2.16
+ECB DWA,2023-Q3,Q5,F51 A,EUR,68143.1
+ECB DWA,2023-Q4,Q5,F51 A,EUR,62473.17
+ECB DWA,2023-Q3,Q5,F51 A,EUR_R_NH,172.71
+ECB DWA,2023-Q4,Q5,F51 A,EUR_R_NH,158.39
+ECB DWA,2023-Q3,Q5,F51 A,EUR_R_POP,59.34
+ECB DWA,2023-Q4,Q5,F51 A,EUR_R_POP,54.26
+ECB DWA,2023-Q3,WSE,F51 A,EUR,32965.27
+ECB DWA,2023-Q4,WSE,F51 A,EUR,30299.69
+ECB DWA,2023-Q3,WSE,F51 A,EUR_R_NH,28.49
+ECB DWA,2023-Q4,WSE,F51 A,EUR_R_NH,26.19
+ECB DWA,2023-Q3,WSE,F51 A,EUR_R_POP,9.46
+ECB DWA,2023-Q4,WSE,F51 A,EUR_R_POP,8.7
+ECB DWA,2023-Q3,WSR,F51 A,EUR,4091.02
+ECB DWA,2023-Q4,WSR,F51 A,EUR,4045.26
+ECB DWA,2023-Q3,WSR,F51 A,EUR_R_NH,9.41
+ECB DWA,2023-Q4,WSR,F51 A,EUR_R_NH,9.3
+ECB DWA,2023-Q3,WSR,F51 A,EUR_R_POP,5.16
+ECB DWA,2023-Q4,WSR,F51 A,EUR_R_POP,5.1
+ECB DWA,2023-Q3,WSS,F51 A,EUR,30816.91
+ECB DWA,2023-Q4,WSS,F51 A,EUR,28101.32
+ECB DWA,2023-Q3,WSS,F51 A,EUR_R_NH,156.13
+ECB DWA,2023-Q4,WSS,F51 A,EUR_R_NH,142.37
+ECB DWA,2023-Q3,WSS,F51 A,EUR_R_POP,54
+ECB DWA,2023-Q4,WSS,F51 A,EUR_R_POP,49.24
+ECB DWA,2023-Q3,WSU,F51 A,EUR,55.03
+ECB DWA,2023-Q4,WSU,F51 A,EUR,54.89
+ECB DWA,2023-Q3,WSU,F51 A,EUR_R_NH,0.97
+ECB DWA,2023-Q4,WSU,F51 A,EUR_R_NH,0.97
+ECB DWA,2023-Q3,WSU,F51 A,EUR_R_POP,0.37
+ECB DWA,2023-Q4,WSU,F51 A,EUR_R_POP,0.36
+ECB DWA,2023-Q3,WSX,F51 A,EUR,3969.68
+ECB DWA,2023-Q4,WSX,F51 A,EUR,3696.31
+ECB DWA,2023-Q3,WSX,F51 A,EUR_R_NH,31.42
+ECB DWA,2023-Q4,WSX,F51 A,EUR_R_NH,29.26
+ECB DWA,2023-Q3,WSX,F51 A,EUR_R_POP,13.14
+ECB DWA,2023-Q4,WSX,F51 A,EUR_R_POP,12.23
+ECB DWA,2023-Q3,_Z,F51 A,EUR,71897.91
+ECB DWA,2023-Q4,_Z,F51 A,EUR,66197.47
+ECB DWA,2023-Q3,_Z,F51 A,EUR_R_NH,36.45
+ECB DWA,2023-Q4,_Z,F51 A,EUR_R_NH,33.56
+ECB DWA,2023-Q3,_Z,F51 A,EUR_R_POP,13.56
+ECB DWA,2023-Q4,_Z,F51 A,EUR_R_POP,12.49
+ECB DWA,2023-Q3,B50,F511 A,EUR,541.6
+ECB DWA,2023-Q4,B50,F511 A,EUR,539.24
+ECB DWA,2023-Q3,B50,F511 A,EUR_R_NH,0.55
+ECB DWA,2023-Q4,B50,F511 A,EUR_R_NH,0.55
+ECB DWA,2023-Q3,B50,F511 A,EUR_R_POP,0.21
+ECB DWA,2023-Q4,B50,F511 A,EUR_R_POP,0.21
+ECB DWA,2023-Q3,D10,F511 A,EUR,7382.45
+ECB DWA,2023-Q4,D10,F511 A,EUR,7573.92
+ECB DWA,2023-Q3,D10,F511 A,EUR_R_NH,37.42
+ECB DWA,2023-Q4,D10,F511 A,EUR_R_NH,38.45
+ECB DWA,2023-Q3,D10,F511 A,EUR_R_POP,12.77
+ECB DWA,2023-Q4,D10,F511 A,EUR_R_POP,13.06
+ECB DWA,2023-Q3,D6,F511 A,EUR,356.31
+ECB DWA,2023-Q4,D6,F511 A,EUR,373.7
+ECB DWA,2023-Q3,D6,F511 A,EUR_R_NH,1.81
+ECB DWA,2023-Q4,D6,F511 A,EUR_R_NH,1.89
+ECB DWA,2023-Q3,D6,F511 A,EUR_R_POP,0.68
+ECB DWA,2023-Q4,D6,F511 A,EUR_R_POP,0.71
+ECB DWA,2023-Q3,D7,F511 A,EUR,242.99
+ECB DWA,2023-Q4,D7,F511 A,EUR,261.61
+ECB DWA,2023-Q3,D7,F511 A,EUR_R_NH,1.23
+ECB DWA,2023-Q4,D7,F511 A,EUR_R_NH,1.33
+ECB DWA,2023-Q3,D7,F511 A,EUR_R_POP,0.46
+ECB DWA,2023-Q4,D7,F511 A,EUR_R_POP,0.5
+ECB DWA,2023-Q3,D8,F511 A,EUR,761.51
+ECB DWA,2023-Q4,D8,F511 A,EUR,765.06
+ECB DWA,2023-Q3,D8,F511 A,EUR_R_NH,3.87
+ECB DWA,2023-Q4,D8,F511 A,EUR_R_NH,3.88
+ECB DWA,2023-Q3,D8,F511 A,EUR_R_POP,1.43
+ECB DWA,2023-Q4,D8,F511 A,EUR_R_POP,1.44
+ECB DWA,2023-Q3,D9,F511 A,EUR,1548.13
+ECB DWA,2023-Q4,D9,F511 A,EUR,1596.95
+ECB DWA,2023-Q3,D9,F511 A,EUR_R_NH,7.85
+ECB DWA,2023-Q4,D9,F511 A,EUR_R_NH,8.09
+ECB DWA,2023-Q3,D9,F511 A,EUR_R_POP,2.71
+ECB DWA,2023-Q4,D9,F511 A,EUR_R_POP,2.79
+ECB DWA,2023-Q3,HSO,F511 A,EUR,10186.38
+ECB DWA,2023-Q4,HSO,F511 A,EUR,10447.29
+ECB DWA,2023-Q3,HSO,F511 A,EUR_R_NH,7.6
+ECB DWA,2023-Q4,HSO,F511 A,EUR_R_NH,7.79
+ECB DWA,2023-Q3,HSO,F511 A,EUR_R_POP,2.78
+ECB DWA,2023-Q4,HSO,F511 A,EUR_R_POP,2.85
+ECB DWA,2023-Q3,HST,F511 A,EUR,646.62
+ECB DWA,2023-Q4,HST,F511 A,EUR,663.19
+ECB DWA,2023-Q3,HST,F511 A,EUR_R_NH,1.02
+ECB DWA,2023-Q4,HST,F511 A,EUR_R_NH,1.05
+ECB DWA,2023-Q3,HST,F511 A,EUR_R_POP,0.39
+ECB DWA,2023-Q4,HST,F511 A,EUR_R_POP,0.4
+ECB DWA,2023-Q3,Q1,F511 A,EUR,43.73
+ECB DWA,2023-Q4,Q1,F511 A,EUR,43.91
+ECB DWA,2023-Q3,Q1,F511 A,EUR_R_NH,0.11
+ECB DWA,2023-Q4,Q1,F511 A,EUR_R_NH,0.11
+ECB DWA,2023-Q3,Q1,F511 A,EUR_R_POP,0.04
+ECB DWA,2023-Q4,Q1,F511 A,EUR_R_POP,0.04
+ECB DWA,2023-Q3,Q2,F511 A,EUR,307.91
+ECB DWA,2023-Q4,Q2,F511 A,EUR,315.48
+ECB DWA,2023-Q3,Q2,F511 A,EUR_R_NH,0.78
+ECB DWA,2023-Q4,Q2,F511 A,EUR_R_NH,0.8
+ECB DWA,2023-Q3,Q2,F511 A,EUR_R_POP,0.28
+ECB DWA,2023-Q4,Q2,F511 A,EUR_R_POP,0.29
+ECB DWA,2023-Q3,Q3,F511 A,EUR,546.27
+ECB DWA,2023-Q4,Q3,F511 A,EUR,553.55
+ECB DWA,2023-Q3,Q3,F511 A,EUR_R_NH,1.38
+ECB DWA,2023-Q4,Q3,F511 A,EUR_R_NH,1.4
+ECB DWA,2023-Q3,Q3,F511 A,EUR_R_POP,0.53
+ECB DWA,2023-Q4,Q3,F511 A,EUR_R_POP,0.54
+ECB DWA,2023-Q3,Q4,F511 A,EUR,1004.51
+ECB DWA,2023-Q4,Q4,F511 A,EUR,1026.67
+ECB DWA,2023-Q3,Q4,F511 A,EUR_R_NH,2.55
+ECB DWA,2023-Q4,Q4,F511 A,EUR_R_NH,2.6
+ECB DWA,2023-Q3,Q4,F511 A,EUR_R_POP,0.95
+ECB DWA,2023-Q4,Q4,F511 A,EUR_R_POP,0.97
+ECB DWA,2023-Q3,Q5,F511 A,EUR,8930.59
+ECB DWA,2023-Q4,Q5,F511 A,EUR,9170.86
+ECB DWA,2023-Q3,Q5,F511 A,EUR_R_NH,22.64
+ECB DWA,2023-Q4,Q5,F511 A,EUR_R_NH,23.25
+ECB DWA,2023-Q3,Q5,F511 A,EUR_R_POP,7.78
+ECB DWA,2023-Q4,Q5,F511 A,EUR_R_POP,7.97
+ECB DWA,2023-Q3,WSE,F511 A,EUR,4546.56
+ECB DWA,2023-Q4,WSE,F511 A,EUR,4663.01
+ECB DWA,2023-Q3,WSE,F511 A,EUR_R_NH,3.93
+ECB DWA,2023-Q4,WSE,F511 A,EUR_R_NH,4.03
+ECB DWA,2023-Q3,WSE,F511 A,EUR_R_POP,1.31
+ECB DWA,2023-Q4,WSE,F511 A,EUR_R_POP,1.34
+ECB DWA,2023-Q3,WSR,F511 A,EUR,2872.11
+ECB DWA,2023-Q4,WSR,F511 A,EUR,2945.67
+ECB DWA,2023-Q3,WSR,F511 A,EUR_R_NH,6.61
+ECB DWA,2023-Q4,WSR,F511 A,EUR_R_NH,6.77
+ECB DWA,2023-Q3,WSR,F511 A,EUR_R_POP,3.62
+ECB DWA,2023-Q4,WSR,F511 A,EUR_R_POP,3.71
+ECB DWA,2023-Q3,WSS,F511 A,EUR,2438.81
+ECB DWA,2023-Q4,WSS,F511 A,EUR,2501.27
+ECB DWA,2023-Q3,WSS,F511 A,EUR_R_NH,12.34
+ECB DWA,2023-Q4,WSS,F511 A,EUR_R_NH,12.66
+ECB DWA,2023-Q3,WSS,F511 A,EUR_R_POP,4.27
+ECB DWA,2023-Q4,WSS,F511 A,EUR_R_POP,4.38
+ECB DWA,2023-Q3,WSU,F511 A,EUR,42.5
+ECB DWA,2023-Q4,WSU,F511 A,EUR,43.58
+ECB DWA,2023-Q3,WSU,F511 A,EUR_R_NH,0.75
+ECB DWA,2023-Q4,WSU,F511 A,EUR_R_NH,0.77
+ECB DWA,2023-Q3,WSU,F511 A,EUR_R_POP,0.28
+ECB DWA,2023-Q4,WSU,F511 A,EUR_R_POP,0.29
+ECB DWA,2023-Q3,WSX,F511 A,EUR,933.04
+ECB DWA,2023-Q4,WSX,F511 A,EUR,956.93
+ECB DWA,2023-Q3,WSX,F511 A,EUR_R_NH,7.39
+ECB DWA,2023-Q4,WSX,F511 A,EUR_R_NH,7.57
+ECB DWA,2023-Q3,WSX,F511 A,EUR_R_POP,3.09
+ECB DWA,2023-Q4,WSX,F511 A,EUR_R_POP,3.17
+ECB DWA,2023-Q3,_Z,F511 A,EUR,10833.01
+ECB DWA,2023-Q4,_Z,F511 A,EUR,11110.47
+ECB DWA,2023-Q3,_Z,F511 A,EUR_R_NH,5.49
+ECB DWA,2023-Q4,_Z,F511 A,EUR_R_NH,5.63
+ECB DWA,2023-Q3,_Z,F511 A,EUR_R_POP,2.04
+ECB DWA,2023-Q4,_Z,F511 A,EUR_R_POP,2.1
+ECB DWA,2023-Q3,B50,F51M A,EUR,343.79
+ECB DWA,2023-Q4,B50,F51M A,EUR,308.45
+ECB DWA,2023-Q3,B50,F51M A,EUR_R_NH,0.35
+ECB DWA,2023-Q4,B50,F51M A,EUR_R_NH,0.31
+ECB DWA,2023-Q3,B50,F51M A,EUR_R_POP,0.13
+ECB DWA,2023-Q4,B50,F51M A,EUR_R_POP,0.12
+ECB DWA,2023-Q3,D10,F51M A,EUR,56143.48
+ECB DWA,2023-Q4,D10,F51M A,EUR,50430.85
+ECB DWA,2023-Q3,D10,F51M A,EUR_R_NH,284.58
+ECB DWA,2023-Q4,D10,F51M A,EUR_R_NH,256.02
+ECB DWA,2023-Q3,D10,F51M A,EUR_R_POP,97.16
+ECB DWA,2023-Q4,D10,F51M A,EUR_R_POP,86.96
+ECB DWA,2023-Q3,D6,F51M A,EUR,237.28
+ECB DWA,2023-Q4,D6,F51M A,EUR,216.56
+ECB DWA,2023-Q3,D6,F51M A,EUR_R_NH,1.2
+ECB DWA,2023-Q4,D6,F51M A,EUR_R_NH,1.09
+ECB DWA,2023-Q3,D6,F51M A,EUR_R_POP,0.45
+ECB DWA,2023-Q4,D6,F51M A,EUR_R_POP,0.41
+ECB DWA,2023-Q3,D7,F51M A,EUR,152.86
+ECB DWA,2023-Q4,D7,F51M A,EUR,138.09
+ECB DWA,2023-Q3,D7,F51M A,EUR_R_NH,0.77
+ECB DWA,2023-Q4,D7,F51M A,EUR_R_NH,0.7
+ECB DWA,2023-Q3,D7,F51M A,EUR_R_POP,0.29
+ECB DWA,2023-Q4,D7,F51M A,EUR_R_POP,0.26
+ECB DWA,2023-Q3,D8,F51M A,EUR,1118.46
+ECB DWA,2023-Q4,D8,F51M A,EUR,1121.6
+ECB DWA,2023-Q3,D8,F51M A,EUR_R_NH,5.68
+ECB DWA,2023-Q4,D8,F51M A,EUR_R_NH,5.68
+ECB DWA,2023-Q3,D8,F51M A,EUR_R_POP,2.09
+ECB DWA,2023-Q4,D8,F51M A,EUR_R_POP,2.1
+ECB DWA,2023-Q3,D9,F51M A,EUR,3069.03
+ECB DWA,2023-Q4,D9,F51M A,EUR,2871.45
+ECB DWA,2023-Q3,D9,F51M A,EUR_R_NH,15.56
+ECB DWA,2023-Q4,D9,F51M A,EUR_R_NH,14.54
+ECB DWA,2023-Q3,D9,F51M A,EUR_R_POP,5.38
+ECB DWA,2023-Q4,D9,F51M A,EUR_R_POP,5.02
+ECB DWA,2023-Q3,HSO,F51M A,EUR,59643.94
+ECB DWA,2023-Q4,HSO,F51M A,EUR,53805.14
+ECB DWA,2023-Q3,HSO,F51M A,EUR_R_NH,44.5
+ECB DWA,2023-Q4,HSO,F51M A,EUR_R_NH,40.15
+ECB DWA,2023-Q3,HSO,F51M A,EUR_R_POP,16.3
+ECB DWA,2023-Q4,HSO,F51M A,EUR_R_POP,14.7
+ECB DWA,2023-Q3,HST,F51M A,EUR,1420.96
+ECB DWA,2023-Q4,HST,F51M A,EUR,1281.86
+ECB DWA,2023-Q3,HST,F51M A,EUR_R_NH,2.25
+ECB DWA,2023-Q4,HST,F51M A,EUR_R_NH,2.03
+ECB DWA,2023-Q3,HST,F51M A,EUR_R_POP,0.87
+ECB DWA,2023-Q4,HST,F51M A,EUR_R_POP,0.78
+ECB DWA,2023-Q3,Q1,F51M A,EUR,131.05
+ECB DWA,2023-Q4,Q1,F51M A,EUR,118.55
+ECB DWA,2023-Q3,Q1,F51M A,EUR_R_NH,0.33
+ECB DWA,2023-Q4,Q1,F51M A,EUR_R_NH,0.3
+ECB DWA,2023-Q3,Q1,F51M A,EUR_R_POP,0.13
+ECB DWA,2023-Q4,Q1,F51M A,EUR_R_POP,0.12
+ECB DWA,2023-Q3,Q2,F51M A,EUR,186.69
+ECB DWA,2023-Q4,Q2,F51M A,EUR,168.53
+ECB DWA,2023-Q3,Q2,F51M A,EUR_R_NH,0.47
+ECB DWA,2023-Q4,Q2,F51M A,EUR_R_NH,0.43
+ECB DWA,2023-Q3,Q2,F51M A,EUR_R_POP,0.17
+ECB DWA,2023-Q4,Q2,F51M A,EUR_R_POP,0.16
+ECB DWA,2023-Q3,Q3,F51M A,EUR,263.33
+ECB DWA,2023-Q4,Q3,F51M A,EUR,237.92
+ECB DWA,2023-Q3,Q3,F51M A,EUR_R_NH,0.67
+ECB DWA,2023-Q4,Q3,F51M A,EUR_R_NH,0.6
+ECB DWA,2023-Q3,Q3,F51M A,EUR_R_POP,0.26
+ECB DWA,2023-Q4,Q3,F51M A,EUR_R_POP,0.23
+ECB DWA,2023-Q3,Q4,F51M A,EUR,1271.31
+ECB DWA,2023-Q4,Q4,F51M A,EUR,1259.69
+ECB DWA,2023-Q3,Q4,F51M A,EUR_R_NH,3.22
+ECB DWA,2023-Q4,Q4,F51M A,EUR_R_NH,3.19
+ECB DWA,2023-Q3,Q4,F51M A,EUR_R_POP,1.2
+ECB DWA,2023-Q4,Q4,F51M A,EUR_R_POP,1.19
+ECB DWA,2023-Q3,Q5,F51M A,EUR,59212.52
+ECB DWA,2023-Q4,Q5,F51M A,EUR,53302.3
+ECB DWA,2023-Q3,Q5,F51M A,EUR_R_NH,150.08
+ECB DWA,2023-Q4,Q5,F51M A,EUR_R_NH,135.14
+ECB DWA,2023-Q3,Q5,F51M A,EUR_R_POP,51.56
+ECB DWA,2023-Q4,Q5,F51M A,EUR_R_POP,46.3
+ECB DWA,2023-Q3,WSE,F51M A,EUR,28418.71
+ECB DWA,2023-Q4,WSE,F51M A,EUR,25636.68
+ECB DWA,2023-Q3,WSE,F51M A,EUR_R_NH,24.56
+ECB DWA,2023-Q4,WSE,F51M A,EUR_R_NH,22.16
+ECB DWA,2023-Q3,WSE,F51M A,EUR_R_POP,8.16
+ECB DWA,2023-Q4,WSE,F51M A,EUR_R_POP,7.36
+ECB DWA,2023-Q3,WSR,F51M A,EUR,1218.91
+ECB DWA,2023-Q4,WSR,F51M A,EUR,1099.59
+ECB DWA,2023-Q3,WSR,F51M A,EUR_R_NH,2.8
+ECB DWA,2023-Q4,WSR,F51M A,EUR_R_NH,2.53
+ECB DWA,2023-Q3,WSR,F51M A,EUR_R_POP,1.54
+ECB DWA,2023-Q4,WSR,F51M A,EUR_R_POP,1.39
+ECB DWA,2023-Q3,WSS,F51M A,EUR,28378.1
+ECB DWA,2023-Q4,WSS,F51M A,EUR,25600.05
+ECB DWA,2023-Q3,WSS,F51M A,EUR_R_NH,143.79
+ECB DWA,2023-Q4,WSS,F51M A,EUR_R_NH,129.71
+ECB DWA,2023-Q3,WSS,F51M A,EUR_R_POP,49.73
+ECB DWA,2023-Q4,WSS,F51M A,EUR_R_POP,44.87
+ECB DWA,2023-Q3,WSU,F51M A,EUR,12.54
+ECB DWA,2023-Q4,WSU,F51M A,EUR,11.31
+ECB DWA,2023-Q3,WSU,F51M A,EUR_R_NH,0.22
+ECB DWA,2023-Q4,WSU,F51M A,EUR_R_NH,0.2
+ECB DWA,2023-Q3,WSU,F51M A,EUR_R_POP,0.08
+ECB DWA,2023-Q4,WSU,F51M A,EUR_R_POP,0.08
+ECB DWA,2023-Q3,WSX,F51M A,EUR,3036.65
+ECB DWA,2023-Q4,WSX,F51M A,EUR,2739.38
+ECB DWA,2023-Q3,WSX,F51M A,EUR_R_NH,24.04
+ECB DWA,2023-Q4,WSX,F51M A,EUR_R_NH,21.68
+ECB DWA,2023-Q3,WSX,F51M A,EUR_R_POP,10.05
+ECB DWA,2023-Q4,WSX,F51M A,EUR_R_POP,9.07
+ECB DWA,2023-Q3,_Z,F51M A,EUR,61064.9
+ECB DWA,2023-Q4,_Z,F51M A,EUR,55087
+ECB DWA,2023-Q3,_Z,F51M A,EUR_R_NH,30.96
+ECB DWA,2023-Q4,_Z,F51M A,EUR_R_NH,27.93
+ECB DWA,2023-Q3,_Z,F51M A,EUR_R_POP,11.52
+ECB DWA,2023-Q4,_Z,F51M A,EUR_R_POP,10.39
+ECB DWA,2023-Q3,B50,F52 A,EUR,219.05
+ECB DWA,2023-Q4,B50,F52 A,EUR,251.54
+ECB DWA,2023-Q3,B50,F52 A,EUR_R_NH,0.22
+ECB DWA,2023-Q4,B50,F52 A,EUR_R_NH,0.26
+ECB DWA,2023-Q3,B50,F52 A,EUR_R_POP,0.09
+ECB DWA,2023-Q4,B50,F52 A,EUR_R_POP,0.1
+ECB DWA,2023-Q3,D10,F52 A,EUR,6324.25
+ECB DWA,2023-Q4,D10,F52 A,EUR,7627.76
+ECB DWA,2023-Q3,D10,F52 A,EUR_R_NH,32.06
+ECB DWA,2023-Q4,D10,F52 A,EUR_R_NH,38.72
+ECB DWA,2023-Q3,D10,F52 A,EUR_R_POP,10.94
+ECB DWA,2023-Q4,D10,F52 A,EUR_R_POP,13.15
+ECB DWA,2023-Q3,D6,F52 A,EUR,125.34
+ECB DWA,2023-Q4,D6,F52 A,EUR,128.85
+ECB DWA,2023-Q3,D6,F52 A,EUR_R_NH,0.64
+ECB DWA,2023-Q4,D6,F52 A,EUR_R_NH,0.65
+ECB DWA,2023-Q3,D6,F52 A,EUR_R_POP,0.24
+ECB DWA,2023-Q4,D6,F52 A,EUR_R_POP,0.25
+ECB DWA,2023-Q3,D7,F52 A,EUR,395.86
+ECB DWA,2023-Q4,D7,F52 A,EUR,473.86
+ECB DWA,2023-Q3,D7,F52 A,EUR_R_NH,2
+ECB DWA,2023-Q4,D7,F52 A,EUR_R_NH,2.4
+ECB DWA,2023-Q3,D7,F52 A,EUR_R_POP,0.76
+ECB DWA,2023-Q4,D7,F52 A,EUR_R_POP,0.91
+ECB DWA,2023-Q3,D8,F52 A,EUR,404.72
+ECB DWA,2023-Q4,D8,F52 A,EUR,497.19
+ECB DWA,2023-Q3,D8,F52 A,EUR_R_NH,2.06
+ECB DWA,2023-Q4,D8,F52 A,EUR_R_NH,2.52
+ECB DWA,2023-Q3,D8,F52 A,EUR_R_POP,0.76
+ECB DWA,2023-Q4,D8,F52 A,EUR_R_POP,0.93
+ECB DWA,2023-Q3,D9,F52 A,EUR,1016.21
+ECB DWA,2023-Q4,D9,F52 A,EUR,1139.1
+ECB DWA,2023-Q3,D9,F52 A,EUR_R_NH,5.15
+ECB DWA,2023-Q4,D9,F52 A,EUR_R_NH,5.77
+ECB DWA,2023-Q3,D9,F52 A,EUR_R_POP,1.78
+ECB DWA,2023-Q4,D9,F52 A,EUR_R_POP,1.99
+ECB DWA,2023-Q3,HSO,F52 A,EUR,8190.9
+ECB DWA,2023-Q4,HSO,F52 A,EUR,9767.09
+ECB DWA,2023-Q3,HSO,F52 A,EUR_R_NH,6.11
+ECB DWA,2023-Q4,HSO,F52 A,EUR_R_NH,7.29
+ECB DWA,2023-Q3,HSO,F52 A,EUR_R_POP,2.24
+ECB DWA,2023-Q4,HSO,F52 A,EUR_R_POP,2.67
+ECB DWA,2023-Q3,HST,F52 A,EUR,294.53
+ECB DWA,2023-Q4,HST,F52 A,EUR,351.21
+ECB DWA,2023-Q3,HST,F52 A,EUR_R_NH,0.47
+ECB DWA,2023-Q4,HST,F52 A,EUR_R_NH,0.56
+ECB DWA,2023-Q3,HST,F52 A,EUR_R_POP,0.18
+ECB DWA,2023-Q4,HST,F52 A,EUR_R_POP,0.21
+ECB DWA,2023-Q3,Q1,F52 A,EUR,54.25
+ECB DWA,2023-Q4,Q1,F52 A,EUR,18.13
+ECB DWA,2023-Q3,Q1,F52 A,EUR_R_NH,0.14
+ECB DWA,2023-Q4,Q1,F52 A,EUR_R_NH,0.05
+ECB DWA,2023-Q3,Q1,F52 A,EUR_R_POP,0.06
+ECB DWA,2023-Q4,Q1,F52 A,EUR_R_POP,0.02
+ECB DWA,2023-Q3,Q2,F52 A,EUR,115.51
+ECB DWA,2023-Q4,Q2,F52 A,EUR,183.72
+ECB DWA,2023-Q3,Q2,F52 A,EUR_R_NH,0.29
+ECB DWA,2023-Q4,Q2,F52 A,EUR_R_NH,0.47
+ECB DWA,2023-Q3,Q2,F52 A,EUR_R_POP,0.11
+ECB DWA,2023-Q4,Q2,F52 A,EUR_R_POP,0.17
+ECB DWA,2023-Q3,Q3,F52 A,EUR,174.64
+ECB DWA,2023-Q4,Q3,F52 A,EUR,178.54
+ECB DWA,2023-Q3,Q3,F52 A,EUR_R_NH,0.44
+ECB DWA,2023-Q4,Q3,F52 A,EUR_R_NH,0.45
+ECB DWA,2023-Q3,Q3,F52 A,EUR_R_POP,0.17
+ECB DWA,2023-Q4,Q3,F52 A,EUR_R_POP,0.17
+ECB DWA,2023-Q3,Q4,F52 A,EUR,800.58
+ECB DWA,2023-Q4,Q4,F52 A,EUR,971.05
+ECB DWA,2023-Q3,Q4,F52 A,EUR_R_NH,2.03
+ECB DWA,2023-Q4,Q4,F52 A,EUR_R_NH,2.46
+ECB DWA,2023-Q3,Q4,F52 A,EUR_R_POP,0.76
+ECB DWA,2023-Q4,Q4,F52 A,EUR_R_POP,0.92
+ECB DWA,2023-Q3,Q5,F52 A,EUR,7340.45
+ECB DWA,2023-Q4,Q5,F52 A,EUR,8766.86
+ECB DWA,2023-Q3,Q5,F52 A,EUR_R_NH,18.6
+ECB DWA,2023-Q4,Q5,F52 A,EUR_R_NH,22.23
+ECB DWA,2023-Q3,Q5,F52 A,EUR_R_POP,6.39
+ECB DWA,2023-Q4,Q5,F52 A,EUR_R_POP,7.61
+ECB DWA,2023-Q3,WSE,F52 A,EUR,2189.67
+ECB DWA,2023-Q4,WSE,F52 A,EUR,2611.03
+ECB DWA,2023-Q3,WSE,F52 A,EUR_R_NH,1.89
+ECB DWA,2023-Q4,WSE,F52 A,EUR_R_NH,2.26
+ECB DWA,2023-Q3,WSE,F52 A,EUR_R_POP,0.63
+ECB DWA,2023-Q4,WSE,F52 A,EUR_R_POP,0.75
+ECB DWA,2023-Q3,WSR,F52 A,EUR,3093.69
+ECB DWA,2023-Q4,WSR,F52 A,EUR,3689.01
+ECB DWA,2023-Q3,WSR,F52 A,EUR_R_NH,7.11
+ECB DWA,2023-Q4,WSR,F52 A,EUR_R_NH,8.48
+ECB DWA,2023-Q3,WSR,F52 A,EUR_R_POP,3.9
+ECB DWA,2023-Q4,WSR,F52 A,EUR_R_POP,4.65
+ECB DWA,2023-Q3,WSS,F52 A,EUR,1465.98
+ECB DWA,2023-Q4,WSS,F52 A,EUR,1748.08
+ECB DWA,2023-Q3,WSS,F52 A,EUR_R_NH,7.42
+ECB DWA,2023-Q4,WSS,F52 A,EUR_R_NH,8.85
+ECB DWA,2023-Q3,WSS,F52 A,EUR_R_POP,2.57
+ECB DWA,2023-Q4,WSS,F52 A,EUR_R_POP,3.06
+ECB DWA,2023-Q3,WSU,F52 A,EUR,247.33
+ECB DWA,2023-Q4,WSU,F52 A,EUR,294.93
+ECB DWA,2023-Q3,WSU,F52 A,EUR_R_NH,4.36
+ECB DWA,2023-Q4,WSU,F52 A,EUR_R_NH,5.2
+ECB DWA,2023-Q3,WSU,F52 A,EUR_R_POP,1.64
+ECB DWA,2023-Q4,WSU,F52 A,EUR_R_POP,1.96
+ECB DWA,2023-Q3,WSX,F52 A,EUR,1488.77
+ECB DWA,2023-Q4,WSX,F52 A,EUR,1775.25
+ECB DWA,2023-Q3,WSX,F52 A,EUR_R_NH,11.78
+ECB DWA,2023-Q4,WSX,F52 A,EUR_R_NH,14.05
+ECB DWA,2023-Q3,WSX,F52 A,EUR_R_POP,4.93
+ECB DWA,2023-Q4,WSX,F52 A,EUR_R_POP,5.87
+ECB DWA,2023-Q3,_Z,F52 A,EUR,8485.43
+ECB DWA,2023-Q4,_Z,F52 A,EUR,10118.3
+ECB DWA,2023-Q3,_Z,F52 A,EUR_R_NH,4.3
+ECB DWA,2023-Q4,_Z,F52 A,EUR_R_NH,5.13
+ECB DWA,2023-Q3,_Z,F52 A,EUR_R_POP,1.6
+ECB DWA,2023-Q4,_Z,F52 A,EUR_R_POP,1.91
+ECB DWA,2023-Q3,B50,F61 A,EUR,271.71
+ECB DWA,2023-Q4,B50,F61 A,EUR,152.45
+ECB DWA,2023-Q3,B50,F61 A,EUR_R_NH,0.28
+ECB DWA,2023-Q4,B50,F61 A,EUR_R_NH,0.15
+ECB DWA,2023-Q3,B50,F61 A,EUR_R_POP,0.11
+ECB DWA,2023-Q4,B50,F61 A,EUR_R_POP,0.06
+ECB DWA,2023-Q3,D10,F61 A,EUR,648.41
+ECB DWA,2023-Q4,D10,F61 A,EUR,363.92
+ECB DWA,2023-Q3,D10,F61 A,EUR_R_NH,3.29
+ECB DWA,2023-Q4,D10,F61 A,EUR_R_NH,1.85
+ECB DWA,2023-Q3,D10,F61 A,EUR_R_POP,1.12
+ECB DWA,2023-Q4,D10,F61 A,EUR_R_POP,0.63
+ECB DWA,2023-Q3,D6,F61 A,EUR,100.78
+ECB DWA,2023-Q4,D6,F61 A,EUR,56.55
+ECB DWA,2023-Q3,D6,F61 A,EUR_R_NH,0.51
+ECB DWA,2023-Q4,D6,F61 A,EUR_R_NH,0.29
+ECB DWA,2023-Q3,D6,F61 A,EUR_R_POP,0.19
+ECB DWA,2023-Q4,D6,F61 A,EUR_R_POP,0.11
+ECB DWA,2023-Q3,D7,F61 A,EUR,113.05
+ECB DWA,2023-Q4,D7,F61 A,EUR,63.7
+ECB DWA,2023-Q3,D7,F61 A,EUR_R_NH,0.57
+ECB DWA,2023-Q4,D7,F61 A,EUR_R_NH,0.32
+ECB DWA,2023-Q3,D7,F61 A,EUR_R_POP,0.22
+ECB DWA,2023-Q4,D7,F61 A,EUR_R_POP,0.12
+ECB DWA,2023-Q3,D8,F61 A,EUR,140.85
+ECB DWA,2023-Q4,D8,F61 A,EUR,79.07
+ECB DWA,2023-Q3,D8,F61 A,EUR_R_NH,0.72
+ECB DWA,2023-Q4,D8,F61 A,EUR_R_NH,0.4
+ECB DWA,2023-Q3,D8,F61 A,EUR_R_POP,0.26
+ECB DWA,2023-Q4,D8,F61 A,EUR_R_POP,0.15
+ECB DWA,2023-Q3,D9,F61 A,EUR,209.2
+ECB DWA,2023-Q4,D9,F61 A,EUR,118.3
+ECB DWA,2023-Q3,D9,F61 A,EUR_R_NH,1.06
+ECB DWA,2023-Q4,D9,F61 A,EUR_R_NH,0.6
+ECB DWA,2023-Q3,D9,F61 A,EUR_R_POP,0.37
+ECB DWA,2023-Q4,D9,F61 A,EUR_R_POP,0.21
+ECB DWA,2023-Q3,HSO,F61 A,EUR,1332.68
+ECB DWA,2023-Q4,HSO,F61 A,EUR,748.96
+ECB DWA,2023-Q3,HSO,F61 A,EUR_R_NH,0.99
+ECB DWA,2023-Q4,HSO,F61 A,EUR_R_NH,0.56
+ECB DWA,2023-Q3,HSO,F61 A,EUR_R_POP,0.36
+ECB DWA,2023-Q4,HSO,F61 A,EUR_R_POP,0.2
+ECB DWA,2023-Q3,HST,F61 A,EUR,151.32
+ECB DWA,2023-Q4,HST,F61 A,EUR,85.04
+ECB DWA,2023-Q3,HST,F61 A,EUR_R_NH,0.24
+ECB DWA,2023-Q4,HST,F61 A,EUR_R_NH,0.13
+ECB DWA,2023-Q3,HST,F61 A,EUR_R_POP,0.09
+ECB DWA,2023-Q4,HST,F61 A,EUR_R_POP,0.05
+ECB DWA,2023-Q3,Q1,F61 A,EUR,69.5
+ECB DWA,2023-Q4,Q1,F61 A,EUR,38.45
+ECB DWA,2023-Q3,Q1,F61 A,EUR_R_NH,0.18
+ECB DWA,2023-Q4,Q1,F61 A,EUR_R_NH,0.1
+ECB DWA,2023-Q3,Q1,F61 A,EUR_R_POP,0.07
+ECB DWA,2023-Q4,Q1,F61 A,EUR_R_POP,0.04
+ECB DWA,2023-Q3,Q2,F61 A,EUR,126.78
+ECB DWA,2023-Q4,Q2,F61 A,EUR,71.62
+ECB DWA,2023-Q3,Q2,F61 A,EUR_R_NH,0.32
+ECB DWA,2023-Q4,Q2,F61 A,EUR_R_NH,0.18
+ECB DWA,2023-Q3,Q2,F61 A,EUR_R_POP,0.12
+ECB DWA,2023-Q4,Q2,F61 A,EUR_R_POP,0.07
+ECB DWA,2023-Q3,Q3,F61 A,EUR,176.21
+ECB DWA,2023-Q4,Q3,F61 A,EUR,98.94
+ECB DWA,2023-Q3,Q3,F61 A,EUR_R_NH,0.45
+ECB DWA,2023-Q4,Q3,F61 A,EUR_R_NH,0.25
+ECB DWA,2023-Q3,Q3,F61 A,EUR_R_POP,0.17
+ECB DWA,2023-Q4,Q3,F61 A,EUR_R_POP,0.1
+ECB DWA,2023-Q3,Q4,F61 A,EUR,253.89
+ECB DWA,2023-Q4,Q4,F61 A,EUR,142.78
+ECB DWA,2023-Q3,Q4,F61 A,EUR_R_NH,0.64
+ECB DWA,2023-Q4,Q4,F61 A,EUR_R_NH,0.36
+ECB DWA,2023-Q3,Q4,F61 A,EUR_R_POP,0.24
+ECB DWA,2023-Q4,Q4,F61 A,EUR_R_POP,0.14
+ECB DWA,2023-Q3,Q5,F61 A,EUR,857.61
+ECB DWA,2023-Q4,Q5,F61 A,EUR,482.22
+ECB DWA,2023-Q3,Q5,F61 A,EUR_R_NH,2.17
+ECB DWA,2023-Q4,Q5,F61 A,EUR_R_NH,1.22
+ECB DWA,2023-Q3,Q5,F61 A,EUR_R_POP,0.75
+ECB DWA,2023-Q4,Q5,F61 A,EUR_R_POP,0.42
+ECB DWA,2023-Q3,WSE,F61 A,EUR,710.29
+ECB DWA,2023-Q4,WSE,F61 A,EUR,399.18
+ECB DWA,2023-Q3,WSE,F61 A,EUR_R_NH,0.61
+ECB DWA,2023-Q4,WSE,F61 A,EUR_R_NH,0.34
+ECB DWA,2023-Q3,WSE,F61 A,EUR_R_POP,0.2
+ECB DWA,2023-Q4,WSE,F61 A,EUR_R_POP,0.11
+ECB DWA,2023-Q3,WSR,F61 A,EUR,268.45
+ECB DWA,2023-Q4,WSR,F61 A,EUR,150.87
+ECB DWA,2023-Q3,WSR,F61 A,EUR_R_NH,0.62
+ECB DWA,2023-Q4,WSR,F61 A,EUR_R_NH,0.35
+ECB DWA,2023-Q3,WSR,F61 A,EUR_R_POP,0.34
+ECB DWA,2023-Q4,WSR,F61 A,EUR_R_POP,0.19
+ECB DWA,2023-Q3,WSS,F61 A,EUR,256.26
+ECB DWA,2023-Q4,WSS,F61 A,EUR,144.01
+ECB DWA,2023-Q3,WSS,F61 A,EUR_R_NH,1.3
+ECB DWA,2023-Q4,WSS,F61 A,EUR_R_NH,0.73
+ECB DWA,2023-Q3,WSS,F61 A,EUR_R_POP,0.45
+ECB DWA,2023-Q4,WSS,F61 A,EUR_R_POP,0.25
+ECB DWA,2023-Q3,WSU,F61 A,EUR,11.31
+ECB DWA,2023-Q4,WSU,F61 A,EUR,6.35
+ECB DWA,2023-Q3,WSU,F61 A,EUR_R_NH,0.2
+ECB DWA,2023-Q4,WSU,F61 A,EUR_R_NH,0.11
+ECB DWA,2023-Q3,WSU,F61 A,EUR_R_POP,0.07
+ECB DWA,2023-Q4,WSU,F61 A,EUR_R_POP,0.04
+ECB DWA,2023-Q3,WSX,F61 A,EUR,237.69
+ECB DWA,2023-Q4,WSX,F61 A,EUR,133.58
+ECB DWA,2023-Q3,WSX,F61 A,EUR_R_NH,1.88
+ECB DWA,2023-Q4,WSX,F61 A,EUR_R_NH,1.06
+ECB DWA,2023-Q3,WSX,F61 A,EUR_R_POP,0.79
+ECB DWA,2023-Q4,WSX,F61 A,EUR_R_POP,0.44
+ECB DWA,2023-Q3,_Z,F61 A,EUR,1484
+ECB DWA,2023-Q4,_Z,F61 A,EUR,834
+ECB DWA,2023-Q3,_Z,F61 A,EUR_R_NH,0.75
+ECB DWA,2023-Q4,_Z,F61 A,EUR_R_NH,0.42
+ECB DWA,2023-Q3,_Z,F61 A,EUR_R_POP,0.28
+ECB DWA,2023-Q4,_Z,F61 A,EUR_R_POP,0.16
+ECB DWA,2023-Q3,B50,F62 A,EUR,4687.13
+ECB DWA,2023-Q4,B50,F62 A,EUR,4879.86
+ECB DWA,2023-Q3,B50,F62 A,EUR_R_NH,4.75
+ECB DWA,2023-Q4,B50,F62 A,EUR_R_NH,4.95
+ECB DWA,2023-Q3,B50,F62 A,EUR_R_POP,1.82
+ECB DWA,2023-Q4,B50,F62 A,EUR_R_POP,1.9
+ECB DWA,2023-Q3,D10,F62 A,EUR,69084.04
+ECB DWA,2023-Q4,D10,F62 A,EUR,79193.51
+ECB DWA,2023-Q3,D10,F62 A,EUR_R_NH,350.17
+ECB DWA,2023-Q4,D10,F62 A,EUR_R_NH,402.04
+ECB DWA,2023-Q3,D10,F62 A,EUR_R_POP,119.55
+ECB DWA,2023-Q4,D10,F62 A,EUR_R_POP,136.54
+ECB DWA,2023-Q3,D6,F62 A,EUR,2272.35
+ECB DWA,2023-Q4,D6,F62 A,EUR,2589.08
+ECB DWA,2023-Q3,D6,F62 A,EUR_R_NH,11.53
+ECB DWA,2023-Q4,D6,F62 A,EUR_R_NH,13.1
+ECB DWA,2023-Q3,D6,F62 A,EUR_R_POP,4.38
+ECB DWA,2023-Q4,D6,F62 A,EUR_R_POP,4.94
+ECB DWA,2023-Q3,D7,F62 A,EUR,2877.05
+ECB DWA,2023-Q4,D7,F62 A,EUR,3371.53
+ECB DWA,2023-Q3,D7,F62 A,EUR_R_NH,14.57
+ECB DWA,2023-Q4,D7,F62 A,EUR_R_NH,17.08
+ECB DWA,2023-Q3,D7,F62 A,EUR_R_POP,5.49
+ECB DWA,2023-Q4,D7,F62 A,EUR_R_POP,6.43
+ECB DWA,2023-Q3,D8,F62 A,EUR,7207.28
+ECB DWA,2023-Q4,D8,F62 A,EUR,7862.25
+ECB DWA,2023-Q3,D8,F62 A,EUR_R_NH,36.62
+ECB DWA,2023-Q4,D8,F62 A,EUR_R_NH,39.82
+ECB DWA,2023-Q3,D8,F62 A,EUR_R_POP,13.51
+ECB DWA,2023-Q4,D8,F62 A,EUR_R_POP,14.74
+ECB DWA,2023-Q3,D9,F62 A,EUR,11359.15
+ECB DWA,2023-Q4,D9,F62 A,EUR,13040.78
+ECB DWA,2023-Q3,D9,F62 A,EUR_R_NH,57.59
+ECB DWA,2023-Q4,D9,F62 A,EUR_R_NH,66.05
+ECB DWA,2023-Q3,D9,F62 A,EUR_R_POP,19.9
+ECB DWA,2023-Q4,D9,F62 A,EUR_R_POP,22.81
+ECB DWA,2023-Q3,HSO,F62 A,EUR,91169.61
+ECB DWA,2023-Q4,HSO,F62 A,EUR,103748.01
+ECB DWA,2023-Q3,HSO,F62 A,EUR_R_NH,68.02
+ECB DWA,2023-Q4,HSO,F62 A,EUR_R_NH,77.41
+ECB DWA,2023-Q3,HSO,F62 A,EUR_R_POP,24.91
+ECB DWA,2023-Q4,HSO,F62 A,EUR_R_POP,28.35
+ECB DWA,2023-Q3,HST,F62 A,EUR,6317.39
+ECB DWA,2023-Q4,HST,F62 A,EUR,7188.99
+ECB DWA,2023-Q3,HST,F62 A,EUR_R_NH,9.99
+ECB DWA,2023-Q4,HST,F62 A,EUR_R_NH,11.37
+ECB DWA,2023-Q3,HST,F62 A,EUR_R_POP,3.85
+ECB DWA,2023-Q4,HST,F62 A,EUR_R_POP,4.38
+ECB DWA,2023-Q3,Q1,F62 A,EUR,373.03
+ECB DWA,2023-Q4,Q1,F62 A,EUR,285.03
+ECB DWA,2023-Q3,Q1,F62 A,EUR_R_NH,0.95
+ECB DWA,2023-Q4,Q1,F62 A,EUR_R_NH,0.72
+ECB DWA,2023-Q3,Q1,F62 A,EUR_R_POP,0.38
+ECB DWA,2023-Q4,Q1,F62 A,EUR_R_POP,0.29
+ECB DWA,2023-Q3,Q2,F62 A,EUR,2304.57
+ECB DWA,2023-Q4,Q2,F62 A,EUR,2551.99
+ECB DWA,2023-Q3,Q2,F62 A,EUR_R_NH,5.84
+ECB DWA,2023-Q4,Q2,F62 A,EUR_R_NH,6.46
+ECB DWA,2023-Q3,Q2,F62 A,EUR_R_POP,2.12
+ECB DWA,2023-Q4,Q2,F62 A,EUR_R_POP,2.35
+ECB DWA,2023-Q3,Q3,F62 A,EUR,4281.89
+ECB DWA,2023-Q4,Q3,F62 A,EUR,4631.92
+ECB DWA,2023-Q3,Q3,F62 A,EUR_R_NH,10.85
+ECB DWA,2023-Q4,Q3,F62 A,EUR_R_NH,11.76
+ECB DWA,2023-Q3,Q3,F62 A,EUR_R_POP,4.19
+ECB DWA,2023-Q4,Q3,F62 A,EUR_R_POP,4.53
+ECB DWA,2023-Q3,Q4,F62 A,EUR,10084.33
+ECB DWA,2023-Q4,Q4,F62 A,EUR,11233.78
+ECB DWA,2023-Q3,Q4,F62 A,EUR_R_NH,25.57
+ECB DWA,2023-Q4,Q4,F62 A,EUR_R_NH,28.46
+ECB DWA,2023-Q3,Q4,F62 A,EUR_R_POP,9.54
+ECB DWA,2023-Q4,Q4,F62 A,EUR_R_POP,10.63
+ECB DWA,2023-Q3,Q5,F62 A,EUR,80443.19
+ECB DWA,2023-Q4,Q5,F62 A,EUR,92234.29
+ECB DWA,2023-Q3,Q5,F62 A,EUR_R_NH,203.89
+ECB DWA,2023-Q4,Q5,F62 A,EUR_R_NH,233.84
+ECB DWA,2023-Q3,Q5,F62 A,EUR_R_POP,70.04
+ECB DWA,2023-Q4,Q5,F62 A,EUR_R_POP,80.11
+ECB DWA,2023-Q3,WSE,F62 A,EUR,39961.24
+ECB DWA,2023-Q4,WSE,F62 A,EUR,45474.58
+ECB DWA,2023-Q3,WSE,F62 A,EUR_R_NH,34.54
+ECB DWA,2023-Q4,WSE,F62 A,EUR_R_NH,39.3
+ECB DWA,2023-Q3,WSE,F62 A,EUR_R_POP,11.47
+ECB DWA,2023-Q4,WSE,F62 A,EUR_R_POP,13.06
+ECB DWA,2023-Q3,WSR,F62 A,EUR,5676.76
+ECB DWA,2023-Q4,WSR,F62 A,EUR,6459.96
+ECB DWA,2023-Q3,WSR,F62 A,EUR_R_NH,13.05
+ECB DWA,2023-Q4,WSR,F62 A,EUR_R_NH,14.85
+ECB DWA,2023-Q3,WSR,F62 A,EUR_R_POP,7.15
+ECB DWA,2023-Q4,WSR,F62 A,EUR_R_POP,8.14
+ECB DWA,2023-Q3,WSS,F62 A,EUR,16633
+ECB DWA,2023-Q4,WSS,F62 A,EUR,18927.81
+ECB DWA,2023-Q3,WSS,F62 A,EUR_R_NH,84.25
+ECB DWA,2023-Q4,WSS,F62 A,EUR_R_NH,95.87
+ECB DWA,2023-Q3,WSS,F62 A,EUR_R_POP,29.14
+ECB DWA,2023-Q4,WSS,F62 A,EUR_R_POP,33.16
+ECB DWA,2023-Q3,WSU,F62 A,EUR,930.6
+ECB DWA,2023-Q4,WSU,F62 A,EUR,1058.99
+ECB DWA,2023-Q3,WSU,F62 A,EUR_R_NH,16.41
+ECB DWA,2023-Q4,WSU,F62 A,EUR_R_NH,18.68
+ECB DWA,2023-Q3,WSU,F62 A,EUR_R_POP,6.17
+ECB DWA,2023-Q4,WSU,F62 A,EUR_R_POP,7.02
+ECB DWA,2023-Q3,WSX,F62 A,EUR,34285.4
+ECB DWA,2023-Q4,WSX,F62 A,EUR,39015.66
+ECB DWA,2023-Q3,WSX,F62 A,EUR_R_NH,271.37
+ECB DWA,2023-Q4,WSX,F62 A,EUR_R_NH,308.81
+ECB DWA,2023-Q3,WSX,F62 A,EUR_R_POP,113.47
+ECB DWA,2023-Q4,WSX,F62 A,EUR_R_POP,129.12
+ECB DWA,2023-Q3,_Z,F62 A,EUR,97487
+ECB DWA,2023-Q4,_Z,F62 A,EUR,110937
+ECB DWA,2023-Q3,_Z,F62 A,EUR_R_NH,49.42
+ECB DWA,2023-Q4,_Z,F62 A,EUR_R_NH,56.24
+ECB DWA,2023-Q3,_Z,F62 A,EUR_R_POP,18.39
+ECB DWA,2023-Q4,_Z,F62 A,EUR_R_POP,20.93
+ECB DWA,2023-Q3,B50,F_NNA A,EUR,159171.58
+ECB DWA,2023-Q4,B50,F_NNA A,EUR,162120.36
+ECB DWA,2023-Q3,B50,F_NNA A,EUR_R_NH,161.36
+ECB DWA,2023-Q4,B50,F_NNA A,EUR_R_NH,164.49
+ECB DWA,2023-Q3,B50,F_NNA A,EUR_R_POP,61.84
+ECB DWA,2023-Q4,B50,F_NNA A,EUR_R_POP,63.14
+ECB DWA,2023-Q3,D10,F_NNA A,EUR,548672.39
+ECB DWA,2023-Q4,D10,F_NNA A,EUR,566658.99
+ECB DWA,2023-Q3,D10,F_NNA A,EUR_R_NH,2781.07
+ECB DWA,2023-Q4,D10,F_NNA A,EUR_R_NH,2876.76
+ECB DWA,2023-Q3,D10,F_NNA A,EUR_R_POP,949.46
+ECB DWA,2023-Q4,D10,F_NNA A,EUR_R_POP,977.05
+ECB DWA,2023-Q3,D6,F_NNA A,EUR,88216.16
+ECB DWA,2023-Q4,D6,F_NNA A,EUR,92509.57
+ECB DWA,2023-Q3,D6,F_NNA A,EUR_R_NH,447.52
+ECB DWA,2023-Q4,D6,F_NNA A,EUR_R_NH,467.93
+ECB DWA,2023-Q3,D6,F_NNA A,EUR_R_POP,169.29
+ECB DWA,2023-Q4,D6,F_NNA A,EUR_R_POP,176.28
+ECB DWA,2023-Q3,D7,F_NNA A,EUR,107472.02
+ECB DWA,2023-Q4,D7,F_NNA A,EUR,111505.74
+ECB DWA,2023-Q3,D7,F_NNA A,EUR_R_NH,544
+ECB DWA,2023-Q4,D7,F_NNA A,EUR_R_NH,565.19
+ECB DWA,2023-Q3,D7,F_NNA A,EUR_R_POP,205.16
+ECB DWA,2023-Q4,D7,F_NNA A,EUR_R_POP,212.84
+ECB DWA,2023-Q3,D8,F_NNA A,EUR,137564.13
+ECB DWA,2023-Q4,D8,F_NNA A,EUR,143319.37
+ECB DWA,2023-Q3,D8,F_NNA A,EUR_R_NH,699.02
+ECB DWA,2023-Q4,D8,F_NNA A,EUR_R_NH,725.94
+ECB DWA,2023-Q3,D8,F_NNA A,EUR_R_POP,257.91
+ECB DWA,2023-Q4,D8,F_NNA A,EUR_R_POP,268.81
+ECB DWA,2023-Q3,D9,F_NNA A,EUR,200502.02
+ECB DWA,2023-Q4,D9,F_NNA A,EUR,207100.97
+ECB DWA,2023-Q3,D9,F_NNA A,EUR_R_NH,1016.46
+ECB DWA,2023-Q4,D9,F_NNA A,EUR_R_NH,1048.91
+ECB DWA,2023-Q3,D9,F_NNA A,EUR_R_POP,351.43
+ECB DWA,2023-Q4,D9,F_NNA A,EUR_R_POP,362.47
+ECB DWA,2023-Q3,HSO,F_NNA A,EUR,1189319.85
+ECB DWA,2023-Q4,HSO,F_NNA A,EUR,1229669.78
+ECB DWA,2023-Q3,HSO,F_NNA A,EUR_R_NH,887.38
+ECB DWA,2023-Q4,HSO,F_NNA A,EUR_R_NH,917.48
+ECB DWA,2023-Q3,HSO,F_NNA A,EUR_R_POP,324.95
+ECB DWA,2023-Q4,HSO,F_NNA A,EUR_R_POP,335.97
+ECB DWA,2023-Q3,HST,F_NNA A,EUR,52278.45
+ECB DWA,2023-Q4,HST,F_NNA A,EUR,53545.22
+ECB DWA,2023-Q3,HST,F_NNA A,EUR_R_NH,82.69
+ECB DWA,2023-Q4,HST,F_NNA A,EUR_R_NH,84.7
+ECB DWA,2023-Q3,HST,F_NNA A,EUR_R_POP,31.86
+ECB DWA,2023-Q4,HST,F_NNA A,EUR_R_POP,32.63
+ECB DWA,2023-Q3,Q1,F_NNA A,EUR,9993.02
+ECB DWA,2023-Q4,Q1,F_NNA A,EUR,8989.64
+ECB DWA,2023-Q3,Q1,F_NNA A,EUR_R_NH,25.34
+ECB DWA,2023-Q4,Q1,F_NNA A,EUR_R_NH,22.79
+ECB DWA,2023-Q3,Q1,F_NNA A,EUR_R_POP,10.13
+ECB DWA,2023-Q4,Q1,F_NNA A,EUR_R_POP,9.12
+ECB DWA,2023-Q3,Q2,F_NNA A,EUR,76601.18
+ECB DWA,2023-Q4,Q2,F_NNA A,EUR,79365.09
+ECB DWA,2023-Q3,Q2,F_NNA A,EUR_R_NH,194.21
+ECB DWA,2023-Q4,Q2,F_NNA A,EUR_R_NH,201
+ECB DWA,2023-Q3,Q2,F_NNA A,EUR_R_POP,70.48
+ECB DWA,2023-Q4,Q2,F_NNA A,EUR_R_POP,73.22
+ECB DWA,2023-Q3,Q3,F_NNA A,EUR,160793.55
+ECB DWA,2023-Q4,Q3,F_NNA A,EUR,166275.2
+ECB DWA,2023-Q3,Q3,F_NNA A,EUR_R_NH,407.35
+ECB DWA,2023-Q4,Q3,F_NNA A,EUR_R_NH,421.94
+ECB DWA,2023-Q3,Q3,F_NNA A,EUR_R_POP,157.28
+ECB DWA,2023-Q4,Q3,F_NNA A,EUR_R_POP,162.63
+ECB DWA,2023-Q3,Q4,F_NNA A,EUR,245036.15
+ECB DWA,2023-Q4,Q4,F_NNA A,EUR,254825.11
+ECB DWA,2023-Q3,Q4,F_NNA A,EUR_R_NH,621.35
+ECB DWA,2023-Q4,Q4,F_NNA A,EUR_R_NH,645.6
+ECB DWA,2023-Q3,Q4,F_NNA A,EUR_R_POP,231.76
+ECB DWA,2023-Q4,Q4,F_NNA A,EUR_R_POP,241.04
+ECB DWA,2023-Q3,Q5,F_NNA A,EUR,749174.41
+ECB DWA,2023-Q4,Q5,F_NNA A,EUR,773759.96
+ECB DWA,2023-Q3,Q5,F_NNA A,EUR_R_NH,1898.84
+ECB DWA,2023-Q4,Q5,F_NNA A,EUR_R_NH,1961.74
+ECB DWA,2023-Q3,Q5,F_NNA A,EUR_R_POP,652.34
+ECB DWA,2023-Q4,Q5,F_NNA A,EUR_R_POP,672.05
+ECB DWA,2023-Q3,WSE,F_NNA A,EUR,587398
+ECB DWA,2023-Q4,WSE,F_NNA A,EUR,606771.53
+ECB DWA,2023-Q3,WSE,F_NNA A,EUR_R_NH,507.67
+ECB DWA,2023-Q4,WSE,F_NNA A,EUR_R_NH,524.41
+ECB DWA,2023-Q3,WSE,F_NNA A,EUR_R_POP,168.62
+ECB DWA,2023-Q4,WSE,F_NNA A,EUR_R_POP,174.19
+ECB DWA,2023-Q3,WSR,F_NNA A,EUR,299476.76
+ECB DWA,2023-Q4,WSR,F_NNA A,EUR,309725.34
+ECB DWA,2023-Q3,WSR,F_NNA A,EUR_R_NH,688.72
+ECB DWA,2023-Q4,WSR,F_NNA A,EUR_R_NH,712.29
+ECB DWA,2023-Q3,WSR,F_NNA A,EUR_R_POP,377.48
+ECB DWA,2023-Q4,WSR,F_NNA A,EUR_R_POP,390.4
+ECB DWA,2023-Q3,WSS,F_NNA A,EUR,235014.07
+ECB DWA,2023-Q4,WSS,F_NNA A,EUR,240118.37
+ECB DWA,2023-Q3,WSS,F_NNA A,EUR_R_NH,1189.99
+ECB DWA,2023-Q4,WSS,F_NNA A,EUR_R_NH,1215.83
+ECB DWA,2023-Q3,WSS,F_NNA A,EUR_R_POP,411.52
+ECB DWA,2023-Q4,WSS,F_NNA A,EUR_R_POP,420.46
+ECB DWA,2023-Q3,WSU,F_NNA A,EUR,11750.12
+ECB DWA,2023-Q4,WSU,F_NNA A,EUR,12237.43
+ECB DWA,2023-Q3,WSU,F_NNA A,EUR_R_NH,207.37
+ECB DWA,2023-Q4,WSU,F_NNA A,EUR_R_NH,215.97
+ECB DWA,2023-Q3,WSU,F_NNA A,EUR_R_POP,77.97
+ECB DWA,2023-Q4,WSU,F_NNA A,EUR_R_POP,81.21
+ECB DWA,2023-Q3,WSX,F_NNA A,EUR,107959.36
+ECB DWA,2023-Q4,WSX,F_NNA A,EUR,114362.34
+ECB DWA,2023-Q3,WSX,F_NNA A,EUR_R_NH,854.47
+ECB DWA,2023-Q4,WSX,F_NNA A,EUR_R_NH,905.15
+ECB DWA,2023-Q3,WSX,F_NNA A,EUR_R_POP,357.27
+ECB DWA,2023-Q4,WSX,F_NNA A,EUR_R_POP,378.46
+ECB DWA,2023-Q3,_Z,F_NNA A,EUR,1241598.3
+ECB DWA,2023-Q4,_Z,F_NNA A,EUR,1283215.01
+ECB DWA,2023-Q3,_Z,F_NNA A,EUR_R_NH,629.47
+ECB DWA,2023-Q4,_Z,F_NNA A,EUR_R_NH,650.57
+ECB DWA,2023-Q3,_Z,F_NNA A,EUR_R_POP,234.22
+ECB DWA,2023-Q4,_Z,F_NNA A,EUR_R_POP,242.07
+ECB DWA,2023-Q3,B50,NUB A,EUR,3477.15
+ECB DWA,2023-Q4,B50,NUB A,EUR,3605.33
+ECB DWA,2023-Q3,B50,NUB A,EUR_R_NH,3.53
+ECB DWA,2023-Q4,B50,NUB A,EUR_R_NH,3.66
+ECB DWA,2023-Q3,B50,NUB A,EUR_R_POP,1.35
+ECB DWA,2023-Q4,B50,NUB A,EUR_R_POP,1.4
+ECB DWA,2023-Q3,D10,NUB A,EUR,101583.23
+ECB DWA,2023-Q4,D10,NUB A,EUR,103623.26
+ECB DWA,2023-Q3,D10,NUB A,EUR_R_NH,514.9
+ECB DWA,2023-Q4,D10,NUB A,EUR_R_NH,526.07
+ECB DWA,2023-Q3,D10,NUB A,EUR_R_POP,175.79
+ECB DWA,2023-Q4,D10,NUB A,EUR_R_POP,178.67
+ECB DWA,2023-Q3,D6,NUB A,EUR,2722.99
+ECB DWA,2023-Q4,D6,NUB A,EUR,2553.93
+ECB DWA,2023-Q3,D6,NUB A,EUR_R_NH,13.81
+ECB DWA,2023-Q4,D6,NUB A,EUR_R_NH,12.89
+ECB DWA,2023-Q3,D6,NUB A,EUR_R_POP,5.23
+ECB DWA,2023-Q4,D6,NUB A,EUR_R_POP,4.87
+ECB DWA,2023-Q3,D7,NUB A,EUR,4695.15
+ECB DWA,2023-Q4,D7,NUB A,EUR,5278.15
+ECB DWA,2023-Q3,D7,NUB A,EUR_R_NH,23.76
+ECB DWA,2023-Q4,D7,NUB A,EUR_R_NH,26.74
+ECB DWA,2023-Q3,D7,NUB A,EUR_R_POP,8.95
+ECB DWA,2023-Q4,D7,NUB A,EUR_R_POP,10.06
+ECB DWA,2023-Q3,D8,NUB A,EUR,7334.65
+ECB DWA,2023-Q4,D8,NUB A,EUR,7323.44
+ECB DWA,2023-Q3,D8,NUB A,EUR_R_NH,37.27
+ECB DWA,2023-Q4,D8,NUB A,EUR_R_NH,37.09
+ECB DWA,2023-Q3,D8,NUB A,EUR_R_POP,13.75
+ECB DWA,2023-Q4,D8,NUB A,EUR_R_POP,13.74
+ECB DWA,2023-Q3,D9,NUB A,EUR,21838.69
+ECB DWA,2023-Q4,D9,NUB A,EUR,22706.16
+ECB DWA,2023-Q3,D9,NUB A,EUR_R_NH,110.71
+ECB DWA,2023-Q4,D9,NUB A,EUR_R_NH,114.99
+ECB DWA,2023-Q3,D9,NUB A,EUR_R_POP,38.28
+ECB DWA,2023-Q4,D9,NUB A,EUR_R_POP,39.75
+ECB DWA,2023-Q3,HSO,NUB A,EUR,134211.19
+ECB DWA,2023-Q4,HSO,NUB A,EUR,137468.99
+ECB DWA,2023-Q3,HSO,NUB A,EUR_R_NH,100.14
+ECB DWA,2023-Q4,HSO,NUB A,EUR_R_NH,102.57
+ECB DWA,2023-Q3,HSO,NUB A,EUR_R_POP,36.67
+ECB DWA,2023-Q4,HSO,NUB A,EUR_R_POP,37.56
+ECB DWA,2023-Q3,HST,NUB A,EUR,7440.66
+ECB DWA,2023-Q4,HST,NUB A,EUR,7621.27
+ECB DWA,2023-Q3,HST,NUB A,EUR_R_NH,11.77
+ECB DWA,2023-Q4,HST,NUB A,EUR_R_NH,12.06
+ECB DWA,2023-Q3,HST,NUB A,EUR_R_POP,4.53
+ECB DWA,2023-Q4,HST,NUB A,EUR_R_POP,4.64
+ECB DWA,2023-Q3,Q1,NUB A,EUR,518.94
+ECB DWA,2023-Q4,Q1,NUB A,EUR,372.14
+ECB DWA,2023-Q3,Q1,NUB A,EUR_R_NH,1.32
+ECB DWA,2023-Q4,Q1,NUB A,EUR_R_NH,0.94
+ECB DWA,2023-Q3,Q1,NUB A,EUR_R_POP,0.53
+ECB DWA,2023-Q4,Q1,NUB A,EUR_R_POP,0.38
+ECB DWA,2023-Q3,Q2,NUB A,EUR,1412.93
+ECB DWA,2023-Q4,Q2,NUB A,EUR,1701.43
+ECB DWA,2023-Q3,Q2,NUB A,EUR_R_NH,3.58
+ECB DWA,2023-Q4,Q2,NUB A,EUR_R_NH,4.31
+ECB DWA,2023-Q3,Q2,NUB A,EUR_R_POP,1.3
+ECB DWA,2023-Q4,Q2,NUB A,EUR_R_POP,1.57
+ECB DWA,2023-Q3,Q3,NUB A,EUR,4268.26
+ECB DWA,2023-Q4,Q3,NUB A,EUR,4085.7
+ECB DWA,2023-Q3,Q3,NUB A,EUR_R_NH,10.81
+ECB DWA,2023-Q4,Q3,NUB A,EUR_R_NH,10.37
+ECB DWA,2023-Q3,Q3,NUB A,EUR_R_POP,4.18
+ECB DWA,2023-Q4,Q3,NUB A,EUR_R_POP,4
+ECB DWA,2023-Q3,Q4,NUB A,EUR,12029.8
+ECB DWA,2023-Q4,Q4,NUB A,EUR,12601.59
+ECB DWA,2023-Q3,Q4,NUB A,EUR_R_NH,30.5
+ECB DWA,2023-Q4,Q4,NUB A,EUR_R_NH,31.92
+ECB DWA,2023-Q3,Q4,NUB A,EUR_R_POP,11.38
+ECB DWA,2023-Q4,Q4,NUB A,EUR_R_POP,11.92
+ECB DWA,2023-Q3,Q5,NUB A,EUR,123421.92
+ECB DWA,2023-Q4,Q5,NUB A,EUR,126329.42
+ECB DWA,2023-Q3,Q5,NUB A,EUR_R_NH,312.82
+ECB DWA,2023-Q4,Q5,NUB A,EUR_R_NH,320.29
+ECB DWA,2023-Q3,Q5,NUB A,EUR_R_POP,107.47
+ECB DWA,2023-Q4,Q5,NUB A,EUR_R_POP,109.73
+ECB DWA,2023-Q3,WSE,NUB A,EUR,44211.78
+ECB DWA,2023-Q4,WSE,NUB A,EUR,45284.96
+ECB DWA,2023-Q3,WSE,NUB A,EUR_R_NH,38.21
+ECB DWA,2023-Q4,WSE,NUB A,EUR_R_NH,39.14
+ECB DWA,2023-Q3,WSE,NUB A,EUR_R_POP,12.69
+ECB DWA,2023-Q4,WSE,NUB A,EUR_R_POP,13
+ECB DWA,2023-Q3,WSR,NUB A,EUR,25713.99
+ECB DWA,2023-Q4,WSR,NUB A,EUR,26338.16
+ECB DWA,2023-Q3,WSR,NUB A,EUR_R_NH,59.13
+ECB DWA,2023-Q4,WSR,NUB A,EUR_R_NH,60.57
+ECB DWA,2023-Q3,WSR,NUB A,EUR_R_POP,32.41
+ECB DWA,2023-Q4,WSR,NUB A,EUR_R_POP,33.2
+ECB DWA,2023-Q3,WSS,NUB A,EUR,58323.78
+ECB DWA,2023-Q4,WSS,NUB A,EUR,59739.51
+ECB DWA,2023-Q3,WSS,NUB A,EUR_R_NH,295.21
+ECB DWA,2023-Q4,WSS,NUB A,EUR_R_NH,302.38
+ECB DWA,2023-Q3,WSS,NUB A,EUR_R_POP,102.08
+ECB DWA,2023-Q4,WSS,NUB A,EUR_R_POP,104.56
+ECB DWA,2023-Q3,WSU,NUB A,EUR,59.68
+ECB DWA,2023-Q4,WSU,NUB A,EUR,61.13
+ECB DWA,2023-Q3,WSU,NUB A,EUR_R_NH,1.06
+ECB DWA,2023-Q4,WSU,NUB A,EUR_R_NH,1.08
+ECB DWA,2023-Q3,WSU,NUB A,EUR_R_POP,0.4
+ECB DWA,2023-Q4,WSU,NUB A,EUR_R_POP,0.41
+ECB DWA,2023-Q3,WSX,NUB A,EUR,13342.63
+ECB DWA,2023-Q4,WSX,NUB A,EUR,13666.5
+ECB DWA,2023-Q3,WSX,NUB A,EUR_R_NH,105.6
+ECB DWA,2023-Q4,WSX,NUB A,EUR_R_NH,108.16
+ECB DWA,2023-Q3,WSX,NUB A,EUR_R_POP,44.15
+ECB DWA,2023-Q4,WSX,NUB A,EUR_R_POP,45.22
+ECB DWA,2023-Q3,_Z,NUB A,EUR,141651.85
+ECB DWA,2023-Q4,_Z,NUB A,EUR,145090.26
+ECB DWA,2023-Q3,_Z,NUB A,EUR_R_NH,71.81
+ECB DWA,2023-Q4,_Z,NUB A,EUR_R_NH,73.56
+ECB DWA,2023-Q3,_Z,NUB A,EUR_R_POP,26.72
+ECB DWA,2023-Q4,_Z,NUB A,EUR_R_POP,27.37
+ECB DWA,2023-Q3,B50,NUN A,EUR,117224.97
+ECB DWA,2023-Q4,B50,NUN A,EUR,119784.65
+ECB DWA,2023-Q3,B50,NUN A,EUR_R_NH,118.84
+ECB DWA,2023-Q4,B50,NUN A,EUR_R_NH,121.53
+ECB DWA,2023-Q3,B50,NUN A,EUR_R_POP,45.54
+ECB DWA,2023-Q4,B50,NUN A,EUR_R_POP,46.65
+ECB DWA,2023-Q3,D10,NUN A,EUR,234211
+ECB DWA,2023-Q4,D10,NUN A,EUR,244872.76
+ECB DWA,2023-Q3,D10,NUN A,EUR_R_NH,1187.15
+ECB DWA,2023-Q4,D10,NUN A,EUR_R_NH,1243.14
+ECB DWA,2023-Q3,D10,NUN A,EUR_R_POP,405.29
+ECB DWA,2023-Q4,D10,NUN A,EUR_R_POP,422.21
+ECB DWA,2023-Q3,D6,NUN A,EUR,72795.22
+ECB DWA,2023-Q4,D6,NUN A,EUR,77002.58
+ECB DWA,2023-Q3,D6,NUN A,EUR_R_NH,369.29
+ECB DWA,2023-Q4,D6,NUN A,EUR_R_NH,389.53
+ECB DWA,2023-Q3,D6,NUN A,EUR_R_POP,139.69
+ECB DWA,2023-Q4,D6,NUN A,EUR_R_POP,146.72
+ECB DWA,2023-Q3,D7,NUN A,EUR,85977.92
+ECB DWA,2023-Q4,D7,NUN A,EUR,88728.42
+ECB DWA,2023-Q3,D7,NUN A,EUR_R_NH,435.19
+ECB DWA,2023-Q4,D7,NUN A,EUR_R_NH,449.77
+ECB DWA,2023-Q3,D7,NUN A,EUR_R_POP,164.14
+ECB DWA,2023-Q4,D7,NUN A,EUR_R_POP,169.39
+ECB DWA,2023-Q3,D8,NUN A,EUR,102065.33
+ECB DWA,2023-Q4,D8,NUN A,EUR,107203.96
+ECB DWA,2023-Q3,D8,NUN A,EUR_R_NH,518.65
+ECB DWA,2023-Q4,D8,NUN A,EUR_R_NH,543.01
+ECB DWA,2023-Q3,D8,NUN A,EUR_R_POP,191.36
+ECB DWA,2023-Q4,D8,NUN A,EUR_R_POP,201.07
+ECB DWA,2023-Q3,D9,NUN A,EUR,132231.12
+ECB DWA,2023-Q4,D9,NUN A,EUR,135977.15
+ECB DWA,2023-Q3,D9,NUN A,EUR_R_NH,670.35
+ECB DWA,2023-Q4,D9,NUN A,EUR_R_NH,688.68
+ECB DWA,2023-Q3,D9,NUN A,EUR_R_POP,231.77
+ECB DWA,2023-Q4,D9,NUN A,EUR_R_POP,237.99
+ECB DWA,2023-Q3,HSO,NUN A,EUR,735251.93
+ECB DWA,2023-Q4,HSO,NUN A,EUR,763954.63
+ECB DWA,2023-Q3,HSO,NUN A,EUR_R_NH,548.59
+ECB DWA,2023-Q4,HSO,NUN A,EUR_R_NH,570
+ECB DWA,2023-Q3,HSO,NUN A,EUR_R_POP,200.89
+ECB DWA,2023-Q4,HSO,NUN A,EUR_R_POP,208.73
+ECB DWA,2023-Q3,HST,NUN A,EUR,9253.64
+ECB DWA,2023-Q4,HST,NUN A,EUR,9614.88
+ECB DWA,2023-Q3,HST,NUN A,EUR_R_NH,14.64
+ECB DWA,2023-Q4,HST,NUN A,EUR_R_NH,15.21
+ECB DWA,2023-Q3,HST,NUN A,EUR_R_POP,5.64
+ECB DWA,2023-Q4,HST,NUN A,EUR_R_POP,5.86
+ECB DWA,2023-Q3,Q1,NUN A,EUR,3083.87
+ECB DWA,2023-Q4,Q1,NUN A,EUR,2185.6
+ECB DWA,2023-Q3,Q1,NUN A,EUR_R_NH,7.82
+ECB DWA,2023-Q4,Q1,NUN A,EUR_R_NH,5.54
+ECB DWA,2023-Q3,Q1,NUN A,EUR_R_POP,3.13
+ECB DWA,2023-Q4,Q1,NUN A,EUR_R_POP,2.22
+ECB DWA,2023-Q3,Q2,NUN A,EUR,55010.07
+ECB DWA,2023-Q4,Q2,NUN A,EUR,57253.47
+ECB DWA,2023-Q3,Q2,NUN A,EUR_R_NH,139.47
+ECB DWA,2023-Q4,Q2,NUN A,EUR_R_NH,145
+ECB DWA,2023-Q3,Q2,NUN A,EUR_R_POP,50.61
+ECB DWA,2023-Q4,Q2,NUN A,EUR_R_POP,52.82
+ECB DWA,2023-Q3,Q3,NUN A,EUR,131926.25
+ECB DWA,2023-Q4,Q3,NUN A,EUR,137348.16
+ECB DWA,2023-Q3,Q3,NUN A,EUR_R_NH,334.22
+ECB DWA,2023-Q4,Q3,NUN A,EUR_R_NH,348.53
+ECB DWA,2023-Q3,Q3,NUN A,EUR_R_POP,129.04
+ECB DWA,2023-Q4,Q3,NUN A,EUR_R_POP,134.33
+ECB DWA,2023-Q3,Q4,NUN A,EUR,188043.25
+ECB DWA,2023-Q4,Q4,NUN A,EUR,195932.37
+ECB DWA,2023-Q3,Q4,NUN A,EUR_R_NH,476.84
+ECB DWA,2023-Q4,Q4,NUN A,EUR_R_NH,496.4
+ECB DWA,2023-Q3,Q4,NUN A,EUR_R_POP,177.85
+ECB DWA,2023-Q4,Q4,NUN A,EUR_R_POP,185.33
+ECB DWA,2023-Q3,Q5,NUN A,EUR,366442.12
+ECB DWA,2023-Q4,Q5,NUN A,EUR,380849.91
+ECB DWA,2023-Q3,Q5,NUN A,EUR_R_NH,928.78
+ECB DWA,2023-Q4,Q5,NUN A,EUR_R_NH,965.58
+ECB DWA,2023-Q3,Q5,NUN A,EUR_R_POP,319.07
+ECB DWA,2023-Q4,Q5,NUN A,EUR_R_POP,330.79
+ECB DWA,2023-Q3,WSE,NUN A,EUR,390962.16
+ECB DWA,2023-Q4,WSE,NUN A,EUR,406224.5
+ECB DWA,2023-Q3,WSE,NUN A,EUR_R_NH,337.89
+ECB DWA,2023-Q4,WSE,NUN A,EUR_R_NH,351.08
+ECB DWA,2023-Q3,WSE,NUN A,EUR_R_POP,112.23
+ECB DWA,2023-Q4,WSE,NUN A,EUR_R_POP,116.61
+ECB DWA,2023-Q3,WSR,NUN A,EUR,209319.38
+ECB DWA,2023-Q4,WSR,NUN A,EUR,217490.77
+ECB DWA,2023-Q3,WSR,NUN A,EUR_R_NH,481.38
+ECB DWA,2023-Q4,WSR,NUN A,EUR_R_NH,500.17
+ECB DWA,2023-Q3,WSR,NUN A,EUR_R_POP,263.84
+ECB DWA,2023-Q4,WSR,NUN A,EUR_R_POP,274.14
+ECB DWA,2023-Q3,WSS,NUN A,EUR,99348.44
+ECB DWA,2023-Q4,WSS,NUN A,EUR,103226.79
+ECB DWA,2023-Q3,WSS,NUN A,EUR_R_NH,503.04
+ECB DWA,2023-Q4,WSS,NUN A,EUR_R_NH,522.68
+ECB DWA,2023-Q3,WSS,NUN A,EUR_R_POP,173.96
+ECB DWA,2023-Q4,WSS,NUN A,EUR_R_POP,180.75
+ECB DWA,2023-Q3,WSU,NUN A,EUR,8002.87
+ECB DWA,2023-Q4,WSU,NUN A,EUR,8315.28
+ECB DWA,2023-Q3,WSU,NUN A,EUR_R_NH,141.25
+ECB DWA,2023-Q4,WSU,NUN A,EUR_R_NH,146.77
+ECB DWA,2023-Q3,WSU,NUN A,EUR_R_POP,53.11
+ECB DWA,2023-Q4,WSU,NUN A,EUR_R_POP,55.19
+ECB DWA,2023-Q3,WSX,NUN A,EUR,36872.73
+ECB DWA,2023-Q4,WSX,NUN A,EUR,38312.16
+ECB DWA,2023-Q3,WSX,NUN A,EUR_R_NH,291.83
+ECB DWA,2023-Q4,WSX,NUN A,EUR_R_NH,303.22
+ECB DWA,2023-Q3,WSX,NUN A,EUR_R_POP,122.02
+ECB DWA,2023-Q4,WSX,NUN A,EUR_R_POP,126.78
+ECB DWA,2023-Q3,_Z,NUN A,EUR,744505.57
+ECB DWA,2023-Q4,_Z,NUN A,EUR,773569.51
+ECB DWA,2023-Q3,_Z,NUN A,EUR_R_NH,377.45
+ECB DWA,2023-Q4,_Z,NUN A,EUR_R_NH,392.19
+ECB DWA,2023-Q3,_Z,NUN A,EUR_R_POP,140.44
+ECB DWA,2023-Q4,_Z,NUN A,EUR_R_POP,145.93
+ECB DWA,2023-Q3,B50,F4B L,EUR,-43463.66
+ECB DWA,2023-Q4,B50,F4B L,EUR,-41018.64
+ECB DWA,2023-Q3,B50,F4B L,EUR_R_NH,-44.06
+ECB DWA,2023-Q4,B50,F4B L,EUR_R_NH,-41.62
+ECB DWA,2023-Q3,B50,F4B L,EUR_R_POP,-16.89
+ECB DWA,2023-Q4,B50,F4B L,EUR_R_POP,-15.98
+ECB DWA,2023-Q3,D10,F4B L,EUR,-17932.21
+ECB DWA,2023-Q4,D10,F4B L,EUR,-18684.8
+ECB DWA,2023-Q3,D10,F4B L,EUR_R_NH,-90.89
+ECB DWA,2023-Q4,D10,F4B L,EUR_R_NH,-94.86
+ECB DWA,2023-Q3,D10,F4B L,EUR_R_POP,-31.03
+ECB DWA,2023-Q4,D10,F4B L,EUR_R_POP,-32.22
+ECB DWA,2023-Q3,D6,F4B L,EUR,-14133.23
+ECB DWA,2023-Q4,D6,F4B L,EUR,-14523.1
+ECB DWA,2023-Q3,D6,F4B L,EUR_R_NH,-71.7
+ECB DWA,2023-Q4,D6,F4B L,EUR_R_NH,-73.46
+ECB DWA,2023-Q3,D6,F4B L,EUR_R_POP,-27.12
+ECB DWA,2023-Q4,D6,F4B L,EUR_R_POP,-27.67
+ECB DWA,2023-Q3,D7,F4B L,EUR,-11372.22
+ECB DWA,2023-Q4,D7,F4B L,EUR,-11497.01
+ECB DWA,2023-Q3,D7,F4B L,EUR_R_NH,-57.56
+ECB DWA,2023-Q4,D7,F4B L,EUR_R_NH,-58.27
+ECB DWA,2023-Q3,D7,F4B L,EUR_R_POP,-21.71
+ECB DWA,2023-Q4,D7,F4B L,EUR_R_POP,-21.94
+ECB DWA,2023-Q3,D8,F4B L,EUR,-11863.01
+ECB DWA,2023-Q4,D8,F4B L,EUR,-11830.33
+ECB DWA,2023-Q3,D8,F4B L,EUR_R_NH,-60.28
+ECB DWA,2023-Q4,D8,F4B L,EUR_R_NH,-59.92
+ECB DWA,2023-Q3,D8,F4B L,EUR_R_POP,-22.24
+ECB DWA,2023-Q4,D8,F4B L,EUR_R_POP,-22.18
+ECB DWA,2023-Q3,D9,F4B L,EUR,-14103.32
+ECB DWA,2023-Q4,D9,F4B L,EUR,-13140.18
+ECB DWA,2023-Q3,D9,F4B L,EUR_R_NH,-71.49
+ECB DWA,2023-Q4,D9,F4B L,EUR_R_NH,-66.55
+ECB DWA,2023-Q3,D9,F4B L,EUR_R_POP,-24.72
+ECB DWA,2023-Q4,D9,F4B L,EUR_R_POP,-22.99
+ECB DWA,2023-Q3,HSO,F4B L,EUR,-108741.81
+ECB DWA,2023-Q4,HSO,F4B L,EUR,-106647.67
+ECB DWA,2023-Q3,HSO,F4B L,EUR_R_NH,-81.13
+ECB DWA,2023-Q4,HSO,F4B L,EUR_R_NH,-79.57
+ECB DWA,2023-Q3,HSO,F4B L,EUR_R_POP,-29.71
+ECB DWA,2023-Q4,HSO,F4B L,EUR_R_POP,-29.14
+ECB DWA,2023-Q3,HST,F4B L,EUR,-4125.84
+ECB DWA,2023-Q4,HST,F4B L,EUR,-4046.38
+ECB DWA,2023-Q3,HST,F4B L,EUR_R_NH,-6.53
+ECB DWA,2023-Q4,HST,F4B L,EUR_R_NH,-6.4
+ECB DWA,2023-Q3,HST,F4B L,EUR_R_POP,-2.51
+ECB DWA,2023-Q4,HST,F4B L,EUR_R_POP,-2.47
+ECB DWA,2023-Q3,Q1,F4B L,EUR,-4273.54
+ECB DWA,2023-Q4,Q1,F4B L,EUR,-3165.12
+ECB DWA,2023-Q3,Q1,F4B L,EUR_R_NH,-10.84
+ECB DWA,2023-Q4,Q1,F4B L,EUR_R_NH,-8.03
+ECB DWA,2023-Q3,Q1,F4B L,EUR_R_POP,-4.34
+ECB DWA,2023-Q4,Q1,F4B L,EUR_R_POP,-3.21
+ECB DWA,2023-Q3,Q2,F4B L,EUR,-23949.9
+ECB DWA,2023-Q4,Q2,F4B L,EUR,-23726.97
+ECB DWA,2023-Q3,Q2,F4B L,EUR_R_NH,-60.72
+ECB DWA,2023-Q4,Q2,F4B L,EUR_R_NH,-60.09
+ECB DWA,2023-Q3,Q2,F4B L,EUR_R_POP,-22.04
+ECB DWA,2023-Q4,Q2,F4B L,EUR_R_POP,-21.89
+ECB DWA,2023-Q3,Q3,F4B L,EUR,-29373.45
+ECB DWA,2023-Q4,Q3,F4B L,EUR,-28649.65
+ECB DWA,2023-Q3,Q3,F4B L,EUR_R_NH,-74.41
+ECB DWA,2023-Q4,Q3,F4B L,EUR_R_NH,-72.7
+ECB DWA,2023-Q3,Q3,F4B L,EUR_R_POP,-28.73
+ECB DWA,2023-Q4,Q3,F4B L,EUR_R_POP,-28.02
+ECB DWA,2023-Q3,Q4,F4B L,EUR,-23235.23
+ECB DWA,2023-Q4,Q4,F4B L,EUR,-23327.34
+ECB DWA,2023-Q3,Q4,F4B L,EUR_R_NH,-58.92
+ECB DWA,2023-Q4,Q4,F4B L,EUR_R_NH,-59.1
+ECB DWA,2023-Q3,Q4,F4B L,EUR_R_POP,-21.98
+ECB DWA,2023-Q4,Q4,F4B L,EUR_R_POP,-22.06
+ECB DWA,2023-Q3,Q5,F4B L,EUR,-32035.53
+ECB DWA,2023-Q4,Q5,F4B L,EUR,-31824.98
+ECB DWA,2023-Q3,Q5,F4B L,EUR_R_NH,-81.19
+ECB DWA,2023-Q4,Q5,F4B L,EUR_R_NH,-80.69
+ECB DWA,2023-Q3,Q5,F4B L,EUR_R_POP,-27.9
+ECB DWA,2023-Q4,Q5,F4B L,EUR_R_POP,-27.64
+ECB DWA,2023-Q3,WSE,F4B L,EUR,-87966.12
+ECB DWA,2023-Q4,WSE,F4B L,EUR,-86272.07
+ECB DWA,2023-Q3,WSE,F4B L,EUR_R_NH,-76.03
+ECB DWA,2023-Q4,WSE,F4B L,EUR_R_NH,-74.56
+ECB DWA,2023-Q3,WSE,F4B L,EUR_R_POP,-25.25
+ECB DWA,2023-Q4,WSE,F4B L,EUR_R_POP,-24.77
+ECB DWA,2023-Q3,WSR,F4B L,EUR,-4600.29
+ECB DWA,2023-Q4,WSR,F4B L,EUR,-4511.7
+ECB DWA,2023-Q3,WSR,F4B L,EUR_R_NH,-10.58
+ECB DWA,2023-Q4,WSR,F4B L,EUR_R_NH,-10.38
+ECB DWA,2023-Q3,WSR,F4B L,EUR_R_POP,-5.8
+ECB DWA,2023-Q4,WSR,F4B L,EUR_R_POP,-5.69
+ECB DWA,2023-Q3,WSS,F4B L,EUR,-14938.3
+ECB DWA,2023-Q4,WSS,F4B L,EUR,-14650.62
+ECB DWA,2023-Q3,WSS,F4B L,EUR_R_NH,-75.64
+ECB DWA,2023-Q4,WSS,F4B L,EUR_R_NH,-74.19
+ECB DWA,2023-Q3,WSS,F4B L,EUR_R_POP,-26.16
+ECB DWA,2023-Q4,WSS,F4B L,EUR_R_POP,-25.65
+ECB DWA,2023-Q3,WSU,F4B L,EUR,-1127.2
+ECB DWA,2023-Q4,WSU,F4B L,EUR,-1105.49
+ECB DWA,2023-Q3,WSU,F4B L,EUR_R_NH,-19.9
+ECB DWA,2023-Q4,WSU,F4B L,EUR_R_NH,-19.51
+ECB DWA,2023-Q3,WSU,F4B L,EUR_R_POP,-7.48
+ECB DWA,2023-Q4,WSU,F4B L,EUR_R_POP,-7.34
+ECB DWA,2023-Q3,WSX,F4B L,EUR,-4235.74
+ECB DWA,2023-Q4,WSX,F4B L,EUR,-4154.17
+ECB DWA,2023-Q3,WSX,F4B L,EUR_R_NH,-33.52
+ECB DWA,2023-Q4,WSX,F4B L,EUR_R_NH,-32.88
+ECB DWA,2023-Q3,WSX,F4B L,EUR_R_POP,-14.02
+ECB DWA,2023-Q4,WSX,F4B L,EUR_R_POP,-13.75
+ECB DWA,2023-Q3,_Z,F4B L,EUR,-112867.65
+ECB DWA,2023-Q4,_Z,F4B L,EUR,-110694.06
+ECB DWA,2023-Q3,_Z,F4B L,EUR_R_NH,-57.22
+ECB DWA,2023-Q4,_Z,F4B L,EUR_R_NH,-56.12
+ECB DWA,2023-Q3,_Z,F4B L,EUR_R_POP,-21.29
+ECB DWA,2023-Q4,_Z,F4B L,EUR_R_POP,-20.88
+ECB DWA,2023-Q3,B50,F4X L,EUR,-10442.31
+ECB DWA,2023-Q4,B50,F4X L,EUR,-10014.31
+ECB DWA,2023-Q3,B50,F4X L,EUR_R_NH,-10.59
+ECB DWA,2023-Q4,B50,F4X L,EUR_R_NH,-10.16
+ECB DWA,2023-Q3,B50,F4X L,EUR_R_POP,-4.06
+ECB DWA,2023-Q4,B50,F4X L,EUR_R_POP,-3.9
+ECB DWA,2023-Q3,D10,F4X L,EUR,-4279.12
+ECB DWA,2023-Q4,D10,F4X L,EUR,-4374.54
+ECB DWA,2023-Q3,D10,F4X L,EUR_R_NH,-21.69
+ECB DWA,2023-Q4,D10,F4X L,EUR_R_NH,-22.21
+ECB DWA,2023-Q3,D10,F4X L,EUR_R_POP,-7.4
+ECB DWA,2023-Q4,D10,F4X L,EUR_R_POP,-7.54
+ECB DWA,2023-Q3,D6,F4X L,EUR,-2146.88
+ECB DWA,2023-Q4,D6,F4X L,EUR,-2358.93
+ECB DWA,2023-Q3,D6,F4X L,EUR_R_NH,-10.89
+ECB DWA,2023-Q4,D6,F4X L,EUR_R_NH,-11.93
+ECB DWA,2023-Q3,D6,F4X L,EUR_R_POP,-4.12
+ECB DWA,2023-Q4,D6,F4X L,EUR_R_POP,-4.5
+ECB DWA,2023-Q3,D7,F4X L,EUR,-2360.77
+ECB DWA,2023-Q4,D7,F4X L,EUR,-2294.22
+ECB DWA,2023-Q3,D7,F4X L,EUR_R_NH,-11.95
+ECB DWA,2023-Q4,D7,F4X L,EUR_R_NH,-11.63
+ECB DWA,2023-Q3,D7,F4X L,EUR_R_POP,-4.51
+ECB DWA,2023-Q4,D7,F4X L,EUR_R_POP,-4.38
+ECB DWA,2023-Q3,D8,F4X L,EUR,-1806.75
+ECB DWA,2023-Q4,D8,F4X L,EUR,-1842.04
+ECB DWA,2023-Q3,D8,F4X L,EUR_R_NH,-9.18
+ECB DWA,2023-Q4,D8,F4X L,EUR_R_NH,-9.33
+ECB DWA,2023-Q3,D8,F4X L,EUR_R_POP,-3.39
+ECB DWA,2023-Q4,D8,F4X L,EUR_R_POP,-3.45
+ECB DWA,2023-Q3,D9,F4X L,EUR,-2312.11
+ECB DWA,2023-Q4,D9,F4X L,EUR,-2116.87
+ECB DWA,2023-Q3,D9,F4X L,EUR_R_NH,-11.72
+ECB DWA,2023-Q4,D9,F4X L,EUR_R_NH,-10.72
+ECB DWA,2023-Q3,D9,F4X L,EUR_R_POP,-4.05
+ECB DWA,2023-Q4,D9,F4X L,EUR_R_POP,-3.7
+ECB DWA,2023-Q3,HSO,F4X L,EUR,-18512.1
+ECB DWA,2023-Q4,HSO,F4X L,EUR,-18236.95
+ECB DWA,2023-Q3,HSO,F4X L,EUR_R_NH,-13.81
+ECB DWA,2023-Q4,HSO,F4X L,EUR_R_NH,-13.61
+ECB DWA,2023-Q3,HSO,F4X L,EUR_R_POP,-5.06
+ECB DWA,2023-Q4,HSO,F4X L,EUR_R_POP,-4.98
+ECB DWA,2023-Q3,HST,F4X L,EUR,-4835.83
+ECB DWA,2023-Q4,HST,F4X L,EUR,-4763.95
+ECB DWA,2023-Q3,HST,F4X L,EUR_R_NH,-7.65
+ECB DWA,2023-Q4,HST,F4X L,EUR_R_NH,-7.54
+ECB DWA,2023-Q3,HST,F4X L,EUR_R_POP,-2.95
+ECB DWA,2023-Q4,HST,F4X L,EUR_R_POP,-2.9
+ECB DWA,2023-Q3,Q1,F4X L,EUR,-3724.88
+ECB DWA,2023-Q4,Q1,F4X L,EUR,-3578.41
+ECB DWA,2023-Q3,Q1,F4X L,EUR_R_NH,-9.44
+ECB DWA,2023-Q4,Q1,F4X L,EUR_R_NH,-9.07
+ECB DWA,2023-Q3,Q1,F4X L,EUR_R_POP,-3.78
+ECB DWA,2023-Q4,Q1,F4X L,EUR_R_POP,-3.63
+ECB DWA,2023-Q3,Q2,F4X L,EUR,-4231.65
+ECB DWA,2023-Q4,Q2,F4X L,EUR,-4153.15
+ECB DWA,2023-Q3,Q2,F4X L,EUR_R_NH,-10.73
+ECB DWA,2023-Q4,Q2,F4X L,EUR_R_NH,-10.52
+ECB DWA,2023-Q3,Q2,F4X L,EUR_R_POP,-3.89
+ECB DWA,2023-Q4,Q2,F4X L,EUR_R_POP,-3.83
+ECB DWA,2023-Q3,Q3,F4X L,EUR,-4632.65
+ECB DWA,2023-Q4,Q3,F4X L,EUR,-4641.68
+ECB DWA,2023-Q3,Q3,F4X L,EUR_R_NH,-11.74
+ECB DWA,2023-Q4,Q3,F4X L,EUR_R_NH,-11.78
+ECB DWA,2023-Q3,Q3,F4X L,EUR_R_POP,-4.53
+ECB DWA,2023-Q4,Q3,F4X L,EUR_R_POP,-4.54
+ECB DWA,2023-Q3,Q4,F4X L,EUR,-4167.52
+ECB DWA,2023-Q4,Q4,F4X L,EUR,-4136.26
+ECB DWA,2023-Q3,Q4,F4X L,EUR_R_NH,-10.57
+ECB DWA,2023-Q4,Q4,F4X L,EUR_R_NH,-10.48
+ECB DWA,2023-Q3,Q4,F4X L,EUR_R_POP,-3.94
+ECB DWA,2023-Q4,Q4,F4X L,EUR_R_POP,-3.91
+ECB DWA,2023-Q3,Q5,F4X L,EUR,-6591.23
+ECB DWA,2023-Q4,Q5,F4X L,EUR,-6491.41
+ECB DWA,2023-Q3,Q5,F4X L,EUR_R_NH,-16.71
+ECB DWA,2023-Q4,Q5,F4X L,EUR_R_NH,-16.46
+ECB DWA,2023-Q3,Q5,F4X L,EUR_R_POP,-5.74
+ECB DWA,2023-Q4,Q5,F4X L,EUR_R_POP,-5.64
+ECB DWA,2023-Q3,WSE,F4X L,EUR,-15055.26
+ECB DWA,2023-Q4,WSE,F4X L,EUR,-14831.49
+ECB DWA,2023-Q3,WSE,F4X L,EUR_R_NH,-13.01
+ECB DWA,2023-Q4,WSE,F4X L,EUR_R_NH,-12.82
+ECB DWA,2023-Q3,WSE,F4X L,EUR_R_POP,-4.32
+ECB DWA,2023-Q4,WSE,F4X L,EUR_R_POP,-4.26
+ECB DWA,2023-Q3,WSR,F4X L,EUR,-2440.47
+ECB DWA,2023-Q4,WSR,F4X L,EUR,-2404.19
+ECB DWA,2023-Q3,WSR,F4X L,EUR_R_NH,-5.61
+ECB DWA,2023-Q4,WSR,F4X L,EUR_R_NH,-5.53
+ECB DWA,2023-Q3,WSR,F4X L,EUR_R_POP,-3.08
+ECB DWA,2023-Q4,WSR,F4X L,EUR_R_POP,-3.03
+ECB DWA,2023-Q3,WSS,F4X L,EUR,-3050.02
+ECB DWA,2023-Q4,WSS,F4X L,EUR,-3004.69
+ECB DWA,2023-Q3,WSS,F4X L,EUR_R_NH,-15.44
+ECB DWA,2023-Q4,WSS,F4X L,EUR_R_NH,-15.21
+ECB DWA,2023-Q3,WSS,F4X L,EUR_R_POP,-5.34
+ECB DWA,2023-Q4,WSS,F4X L,EUR_R_POP,-5.26
+ECB DWA,2023-Q3,WSU,F4X L,EUR,-307.75
+ECB DWA,2023-Q4,WSU,F4X L,EUR,-303.18
+ECB DWA,2023-Q3,WSU,F4X L,EUR_R_NH,-5.43
+ECB DWA,2023-Q4,WSU,F4X L,EUR_R_NH,-5.35
+ECB DWA,2023-Q3,WSU,F4X L,EUR_R_POP,-2.04
+ECB DWA,2023-Q4,WSU,F4X L,EUR_R_POP,-2.01
+ECB DWA,2023-Q3,WSX,F4X L,EUR,-2494.43
+ECB DWA,2023-Q4,WSX,F4X L,EUR,-2457.36
+ECB DWA,2023-Q3,WSX,F4X L,EUR_R_NH,-19.74
+ECB DWA,2023-Q4,WSX,F4X L,EUR_R_NH,-19.45
+ECB DWA,2023-Q3,WSX,F4X L,EUR_R_POP,-8.25
+ECB DWA,2023-Q4,WSX,F4X L,EUR_R_POP,-8.13
+ECB DWA,2023-Q3,_Z,F4X L,EUR,-23347.93
+ECB DWA,2023-Q4,_Z,F4X L,EUR,-23000.9
+ECB DWA,2023-Q3,_Z,F4X L,EUR_R_NH,-11.84
+ECB DWA,2023-Q4,_Z,F4X L,EUR_R_NH,-11.66
+ECB DWA,2023-Q3,_Z,F4X L,EUR_R_POP,-4.4
+ECB DWA,2023-Q4,_Z,F4X L,EUR_R_POP,-4.34
+ECB DWA,2023-Q3,B50,F_NNA L,EUR,-53905.97
+ECB DWA,2023-Q4,B50,F_NNA L,EUR,-51032.95
+ECB DWA,2023-Q3,B50,F_NNA L,EUR_R_NH,-54.65
+ECB DWA,2023-Q4,B50,F_NNA L,EUR_R_NH,-51.78
+ECB DWA,2023-Q3,B50,F_NNA L,EUR_R_POP,-20.94
+ECB DWA,2023-Q4,B50,F_NNA L,EUR_R_POP,-19.88
+ECB DWA,2023-Q3,D10,F_NNA L,EUR,-22211.32
+ECB DWA,2023-Q4,D10,F_NNA L,EUR,-23059.34
+ECB DWA,2023-Q3,D10,F_NNA L,EUR_R_NH,-112.58
+ECB DWA,2023-Q4,D10,F_NNA L,EUR_R_NH,-117.06
+ECB DWA,2023-Q3,D10,F_NNA L,EUR_R_POP,-38.43
+ECB DWA,2023-Q4,D10,F_NNA L,EUR_R_POP,-39.76
+ECB DWA,2023-Q3,D6,F_NNA L,EUR,-16280.1
+ECB DWA,2023-Q4,D6,F_NNA L,EUR,-16882.02
+ECB DWA,2023-Q3,D6,F_NNA L,EUR_R_NH,-82.59
+ECB DWA,2023-Q4,D6,F_NNA L,EUR_R_NH,-85.39
+ECB DWA,2023-Q3,D6,F_NNA L,EUR_R_POP,-31.24
+ECB DWA,2023-Q4,D6,F_NNA L,EUR_R_POP,-32.17
+ECB DWA,2023-Q3,D7,F_NNA L,EUR,-13732.99
+ECB DWA,2023-Q4,D7,F_NNA L,EUR,-13791.23
+ECB DWA,2023-Q3,D7,F_NNA L,EUR_R_NH,-69.51
+ECB DWA,2023-Q4,D7,F_NNA L,EUR_R_NH,-69.9
+ECB DWA,2023-Q3,D7,F_NNA L,EUR_R_POP,-26.22
+ECB DWA,2023-Q4,D7,F_NNA L,EUR_R_POP,-26.32
+ECB DWA,2023-Q3,D8,F_NNA L,EUR,-13669.76
+ECB DWA,2023-Q4,D8,F_NNA L,EUR,-13672.37
+ECB DWA,2023-Q3,D8,F_NNA L,EUR_R_NH,-69.46
+ECB DWA,2023-Q4,D8,F_NNA L,EUR_R_NH,-69.25
+ECB DWA,2023-Q3,D8,F_NNA L,EUR_R_POP,-25.62
+ECB DWA,2023-Q4,D8,F_NNA L,EUR_R_POP,-25.63
+ECB DWA,2023-Q3,D9,F_NNA L,EUR,-16415.43
+ECB DWA,2023-Q4,D9,F_NNA L,EUR,-15257.05
+ECB DWA,2023-Q3,D9,F_NNA L,EUR_R_NH,-83.21
+ECB DWA,2023-Q4,D9,F_NNA L,EUR_R_NH,-77.27
+ECB DWA,2023-Q3,D9,F_NNA L,EUR_R_POP,-28.78
+ECB DWA,2023-Q4,D9,F_NNA L,EUR_R_POP,-26.7
+ECB DWA,2023-Q3,HSO,F_NNA L,EUR,-127253.91
+ECB DWA,2023-Q4,HSO,F_NNA L,EUR,-124884.62
+ECB DWA,2023-Q3,HSO,F_NNA L,EUR_R_NH,-94.95
+ECB DWA,2023-Q4,HSO,F_NNA L,EUR_R_NH,-93.18
+ECB DWA,2023-Q3,HSO,F_NNA L,EUR_R_POP,-34.77
+ECB DWA,2023-Q4,HSO,F_NNA L,EUR_R_POP,-34.12
+ECB DWA,2023-Q3,HST,F_NNA L,EUR,-8961.67
+ECB DWA,2023-Q4,HST,F_NNA L,EUR,-8810.33
+ECB DWA,2023-Q3,HST,F_NNA L,EUR_R_NH,-14.18
+ECB DWA,2023-Q4,HST,F_NNA L,EUR_R_NH,-13.94
+ECB DWA,2023-Q3,HST,F_NNA L,EUR_R_POP,-5.46
+ECB DWA,2023-Q4,HST,F_NNA L,EUR_R_POP,-5.37
+ECB DWA,2023-Q3,Q1,F_NNA L,EUR,-7998.42
+ECB DWA,2023-Q4,Q1,F_NNA L,EUR,-6743.53
+ECB DWA,2023-Q3,Q1,F_NNA L,EUR_R_NH,-20.28
+ECB DWA,2023-Q4,Q1,F_NNA L,EUR_R_NH,-17.1
+ECB DWA,2023-Q3,Q1,F_NNA L,EUR_R_POP,-8.11
+ECB DWA,2023-Q4,Q1,F_NNA L,EUR_R_POP,-6.84
+ECB DWA,2023-Q3,Q2,F_NNA L,EUR,-28181.55
+ECB DWA,2023-Q4,Q2,F_NNA L,EUR,-27880.11
+ECB DWA,2023-Q3,Q2,F_NNA L,EUR_R_NH,-71.45
+ECB DWA,2023-Q4,Q2,F_NNA L,EUR_R_NH,-70.61
+ECB DWA,2023-Q3,Q2,F_NNA L,EUR_R_POP,-25.93
+ECB DWA,2023-Q4,Q2,F_NNA L,EUR_R_POP,-25.72
+ECB DWA,2023-Q3,Q3,F_NNA L,EUR,-34006.1
+ECB DWA,2023-Q4,Q3,F_NNA L,EUR,-33291.33
+ECB DWA,2023-Q3,Q3,F_NNA L,EUR_R_NH,-86.15
+ECB DWA,2023-Q4,Q3,F_NNA L,EUR_R_NH,-84.48
+ECB DWA,2023-Q3,Q3,F_NNA L,EUR_R_POP,-33.26
+ECB DWA,2023-Q4,Q3,F_NNA L,EUR_R_POP,-32.56
+ECB DWA,2023-Q3,Q4,F_NNA L,EUR,-27402.75
+ECB DWA,2023-Q4,Q4,F_NNA L,EUR,-27463.6
+ECB DWA,2023-Q3,Q4,F_NNA L,EUR_R_NH,-69.49
+ECB DWA,2023-Q4,Q4,F_NNA L,EUR_R_NH,-69.58
+ECB DWA,2023-Q3,Q4,F_NNA L,EUR_R_POP,-25.92
+ECB DWA,2023-Q4,Q4,F_NNA L,EUR_R_POP,-25.98
+ECB DWA,2023-Q3,Q5,F_NNA L,EUR,-38626.75
+ECB DWA,2023-Q4,Q5,F_NNA L,EUR,-38316.39
+ECB DWA,2023-Q3,Q5,F_NNA L,EUR_R_NH,-97.9
+ECB DWA,2023-Q4,Q5,F_NNA L,EUR_R_NH,-97.15
+ECB DWA,2023-Q3,Q5,F_NNA L,EUR_R_POP,-33.64
+ECB DWA,2023-Q4,Q5,F_NNA L,EUR_R_POP,-33.28
+ECB DWA,2023-Q3,WSE,F_NNA L,EUR,-103021.38
+ECB DWA,2023-Q4,WSE,F_NNA L,EUR,-101103.56
+ECB DWA,2023-Q3,WSE,F_NNA L,EUR_R_NH,-89.04
+ECB DWA,2023-Q4,WSE,F_NNA L,EUR_R_NH,-87.38
+ECB DWA,2023-Q3,WSE,F_NNA L,EUR_R_POP,-29.57
+ECB DWA,2023-Q4,WSE,F_NNA L,EUR_R_POP,-29.02
+ECB DWA,2023-Q3,WSR,F_NNA L,EUR,-7040.76
+ECB DWA,2023-Q4,WSR,F_NNA L,EUR,-6915.9
+ECB DWA,2023-Q3,WSR,F_NNA L,EUR_R_NH,-16.19
+ECB DWA,2023-Q4,WSR,F_NNA L,EUR_R_NH,-15.9
+ECB DWA,2023-Q3,WSR,F_NNA L,EUR_R_POP,-8.87
+ECB DWA,2023-Q4,WSR,F_NNA L,EUR_R_POP,-8.72
+ECB DWA,2023-Q3,WSS,F_NNA L,EUR,-17988.32
+ECB DWA,2023-Q4,WSS,F_NNA L,EUR,-17655.3
+ECB DWA,2023-Q3,WSS,F_NNA L,EUR_R_NH,-91.08
+ECB DWA,2023-Q4,WSS,F_NNA L,EUR_R_NH,-89.39
+ECB DWA,2023-Q3,WSS,F_NNA L,EUR_R_POP,-31.5
+ECB DWA,2023-Q4,WSS,F_NNA L,EUR_R_POP,-30.91
+ECB DWA,2023-Q3,WSU,F_NNA L,EUR,-1434.95
+ECB DWA,2023-Q4,WSU,F_NNA L,EUR,-1408.67
+ECB DWA,2023-Q3,WSU,F_NNA L,EUR_R_NH,-25.32
+ECB DWA,2023-Q4,WSU,F_NNA L,EUR_R_NH,-24.86
+ECB DWA,2023-Q3,WSU,F_NNA L,EUR_R_POP,-9.52
+ECB DWA,2023-Q4,WSU,F_NNA L,EUR_R_POP,-9.35
+ECB DWA,2023-Q3,WSX,F_NNA L,EUR,-6730.17
+ECB DWA,2023-Q4,WSX,F_NNA L,EUR,-6611.52
+ECB DWA,2023-Q3,WSX,F_NNA L,EUR_R_NH,-53.27
+ECB DWA,2023-Q4,WSX,F_NNA L,EUR_R_NH,-52.33
+ECB DWA,2023-Q3,WSX,F_NNA L,EUR_R_POP,-22.27
+ECB DWA,2023-Q4,WSX,F_NNA L,EUR_R_POP,-21.88
+ECB DWA,2023-Q3,_Z,F_NNA L,EUR,-136215.58
+ECB DWA,2023-Q4,_Z,F_NNA L,EUR,-133694.96
+ECB DWA,2023-Q3,_Z,F_NNA L,EUR_R_NH,-69.06
+ECB DWA,2023-Q4,_Z,F_NNA L,EUR_R_NH,-67.78
+ECB DWA,2023-Q3,_Z,F_NNA L,EUR_R_POP,-25.7
+ECB DWA,2023-Q4,_Z,F_NNA L,EUR_R_POP,-25.22
+ECB DWA,2023-Q3,B50,NWA N,EUR,105265.61
+ECB DWA,2023-Q4,B50,NWA N,EUR,111087.41
+ECB DWA,2023-Q3,B50,NWA N,EUR_R_NH,106.71
+ECB DWA,2023-Q4,B50,NWA N,EUR_R_NH,112.71
+ECB DWA,2023-Q3,B50,NWA N,EUR_R_POP,40.9
+ECB DWA,2023-Q4,B50,NWA N,EUR_R_POP,43.27
+ECB DWA,2023-Q3,D10,NWA N,EUR,526461.07
+ECB DWA,2023-Q4,D10,NWA N,EUR,543599.65
+ECB DWA,2023-Q3,D10,NWA N,EUR_R_NH,2668.49
+ECB DWA,2023-Q4,D10,NWA N,EUR_R_NH,2759.69
+ECB DWA,2023-Q3,D10,NWA N,EUR_R_POP,911.03
+ECB DWA,2023-Q4,D10,NWA N,EUR_R_POP,937.29
+ECB DWA,2023-Q3,D10,NWA N,EUR_T,1180.22
+ECB DWA,2023-Q4,D10,NWA N,EUR_T,1231.92
+ECB DWA,2023-Q3,D6,NWA N,EUR,71936.06
+ECB DWA,2023-Q4,D6,NWA N,EUR,75627.55
+ECB DWA,2023-Q3,D6,NWA N,EUR_R_NH,364.93
+ECB DWA,2023-Q4,D6,NWA N,EUR_R_NH,382.54
+ECB DWA,2023-Q3,D6,NWA N,EUR_R_POP,138.04
+ECB DWA,2023-Q4,D6,NWA N,EUR_R_POP,144.11
+ECB DWA,2023-Q3,D6,NWA N,EUR_T,319.53
+ECB DWA,2023-Q4,D6,NWA N,EUR_T,334.49
+ECB DWA,2023-Q3,D7,NWA N,EUR,93739.02
+ECB DWA,2023-Q4,D7,NWA N,EUR,97714.51
+ECB DWA,2023-Q3,D7,NWA N,EUR_R_NH,474.49
+ECB DWA,2023-Q4,D7,NWA N,EUR_R_NH,495.29
+ECB DWA,2023-Q3,D7,NWA N,EUR_R_POP,178.95
+ECB DWA,2023-Q4,D7,NWA N,EUR_R_POP,186.52
+ECB DWA,2023-Q3,D7,NWA N,EUR_T,411.38
+ECB DWA,2023-Q4,D7,NWA N,EUR_T,430.01
+ECB DWA,2023-Q3,D8,NWA N,EUR,123894.37
+ECB DWA,2023-Q4,D8,NWA N,EUR,129647
+ECB DWA,2023-Q3,D8,NWA N,EUR_R_NH,629.56
+ECB DWA,2023-Q4,D8,NWA N,EUR_R_NH,656.69
+ECB DWA,2023-Q3,D8,NWA N,EUR_R_POP,232.28
+ECB DWA,2023-Q4,D8,NWA N,EUR_R_POP,243.18
+ECB DWA,2023-Q3,D8,NWA N,EUR_T,543.55
+ECB DWA,2023-Q4,D8,NWA N,EUR_T,564.75
+ECB DWA,2023-Q3,D9,NWA N,EUR,184086.59
+ECB DWA,2023-Q4,D9,NWA N,EUR,191843.93
+ECB DWA,2023-Q3,D9,NWA N,EUR_R_NH,933.25
+ECB DWA,2023-Q4,D9,NWA N,EUR_R_NH,971.64
+ECB DWA,2023-Q3,D9,NWA N,EUR_R_POP,322.66
+ECB DWA,2023-Q4,D9,NWA N,EUR_R_POP,335.77
+ECB DWA,2023-Q3,D9,NWA N,EUR_T,741.4
+ECB DWA,2023-Q4,D9,NWA N,EUR_T,773.56
+ECB DWA,2023-Q3,HSO,NWA N,EUR,1062065.94
+ECB DWA,2023-Q4,HSO,NWA N,EUR,1104785.16
+ECB DWA,2023-Q3,HSO,NWA N,EUR_R_NH,792.43
+ECB DWA,2023-Q4,HSO,NWA N,EUR_R_NH,824.3
+ECB DWA,2023-Q3,HSO,NWA N,EUR_R_POP,290.18
+ECB DWA,2023-Q4,HSO,NWA N,EUR_R_POP,301.85
+ECB DWA,2023-Q3,HST,NWA N,EUR,43316.78
+ECB DWA,2023-Q4,HST,NWA N,EUR,44734.89
+ECB DWA,2023-Q3,HST,NWA N,EUR_R_NH,68.52
+ECB DWA,2023-Q4,HST,NWA N,EUR_R_NH,70.76
+ECB DWA,2023-Q3,HST,NWA N,EUR_R_POP,26.4
+ECB DWA,2023-Q4,HST,NWA N,EUR_R_POP,27.26
+ECB DWA,2023-Q3,Q1,NWA N,EUR,1994.6
+ECB DWA,2023-Q4,Q1,NWA N,EUR,2246.11
+ECB DWA,2023-Q3,Q1,NWA N,EUR_R_NH,5.06
+ECB DWA,2023-Q4,Q1,NWA N,EUR_R_NH,5.69
+ECB DWA,2023-Q3,Q1,NWA N,EUR_R_POP,2.02
+ECB DWA,2023-Q4,Q1,NWA N,EUR_R_POP,2.28
+ECB DWA,2023-Q3,Q2,NWA N,EUR,48419.63
+ECB DWA,2023-Q4,Q2,NWA N,EUR,51484.98
+ECB DWA,2023-Q3,Q2,NWA N,EUR_R_NH,122.76
+ECB DWA,2023-Q4,Q2,NWA N,EUR_R_NH,130.39
+ECB DWA,2023-Q3,Q2,NWA N,EUR_R_POP,44.55
+ECB DWA,2023-Q4,Q2,NWA N,EUR_R_POP,47.49
+ECB DWA,2023-Q3,Q2,NWA N,EUR_T,37.43
+ECB DWA,2023-Q4,Q2,NWA N,EUR_T,38.47
+ECB DWA,2023-Q3,Q3,NWA N,EUR,126787.44
+ECB DWA,2023-Q4,Q3,NWA N,EUR,132983.87
+ECB DWA,2023-Q3,Q3,NWA N,EUR_R_NH,321.2
+ECB DWA,2023-Q4,Q3,NWA N,EUR_R_NH,337.46
+ECB DWA,2023-Q3,Q3,NWA N,EUR_R_POP,124.02
+ECB DWA,2023-Q4,Q3,NWA N,EUR_R_POP,130.07
+ECB DWA,2023-Q3,Q3,NWA N,EUR_T,236.27
+ECB DWA,2023-Q4,Q3,NWA N,EUR_T,250.03
+ECB DWA,2023-Q3,Q4,NWA N,EUR,217633.39
+ECB DWA,2023-Q4,Q4,NWA N,EUR,227361.51
+ECB DWA,2023-Q3,Q4,NWA N,EUR_R_NH,551.87
+ECB DWA,2023-Q4,Q4,NWA N,EUR_R_NH,576.02
+ECB DWA,2023-Q3,Q4,NWA N,EUR_R_POP,205.84
+ECB DWA,2023-Q4,Q4,NWA N,EUR_R_POP,215.06
+ECB DWA,2023-Q3,Q4,NWA N,EUR_T,411.38
+ECB DWA,2023-Q4,Q4,NWA N,EUR_T,430.01
+ECB DWA,2023-Q3,Q5,NWA N,EUR,710547.66
+ECB DWA,2023-Q4,Q5,NWA N,EUR,735443.58
+ECB DWA,2023-Q3,Q5,NWA N,EUR_R_NH,1800.94
+ECB DWA,2023-Q4,Q5,NWA N,EUR_R_NH,1864.6
+ECB DWA,2023-Q3,Q5,NWA N,EUR_R_POP,618.7
+ECB DWA,2023-Q4,Q5,NWA N,EUR_R_POP,638.77
+ECB DWA,2023-Q3,Q5,NWA N,EUR_T,741.4
+ECB DWA,2023-Q4,Q5,NWA N,EUR_T,773.56
+ECB DWA,2023-Q3,WSE,NWA N,EUR,484376.63
+ECB DWA,2023-Q4,WSE,NWA N,EUR,505667.96
+ECB DWA,2023-Q3,WSE,NWA N,EUR_R_NH,418.63
+ECB DWA,2023-Q4,WSE,NWA N,EUR_R_NH,437.03
+ECB DWA,2023-Q3,WSE,NWA N,EUR_R_POP,139.05
+ECB DWA,2023-Q4,WSE,NWA N,EUR_R_POP,145.16
+ECB DWA,2023-Q3,WSR,NWA N,EUR,292435.99
+ECB DWA,2023-Q4,WSR,NWA N,EUR,302809.45
+ECB DWA,2023-Q3,WSR,NWA N,EUR_R_NH,672.52
+ECB DWA,2023-Q4,WSR,NWA N,EUR_R_NH,696.38
+ECB DWA,2023-Q3,WSR,NWA N,EUR_R_POP,368.6
+ECB DWA,2023-Q4,WSR,NWA N,EUR_R_POP,381.68
+ECB DWA,2023-Q3,WSS,NWA N,EUR,217025.75
+ECB DWA,2023-Q4,WSS,NWA N,EUR,222463.07
+ECB DWA,2023-Q3,WSS,NWA N,EUR_R_NH,1098.91
+ECB DWA,2023-Q4,WSS,NWA N,EUR_R_NH,1126.43
+ECB DWA,2023-Q3,WSS,NWA N,EUR_R_POP,380.03
+ECB DWA,2023-Q4,WSS,NWA N,EUR_R_POP,389.55
+ECB DWA,2023-Q3,WSU,NWA N,EUR,10315.17
+ECB DWA,2023-Q4,WSU,NWA N,EUR,10828.76
+ECB DWA,2023-Q3,WSU,NWA N,EUR_R_NH,182.04
+ECB DWA,2023-Q4,WSU,NWA N,EUR_R_NH,191.11
+ECB DWA,2023-Q3,WSU,NWA N,EUR_R_POP,68.45
+ECB DWA,2023-Q4,WSU,NWA N,EUR_R_POP,71.86
+ECB DWA,2023-Q3,WSX,NWA N,EUR,101229.19
+ECB DWA,2023-Q4,WSX,NWA N,EUR,107750.81
+ECB DWA,2023-Q3,WSX,NWA N,EUR_R_NH,801.2
+ECB DWA,2023-Q4,WSX,NWA N,EUR_R_NH,852.82
+ECB DWA,2023-Q3,WSX,NWA N,EUR_R_POP,335
+ECB DWA,2023-Q4,WSX,NWA N,EUR_R_POP,356.58
+ECB DWA,2023-Q3,_Z,NWA N,EUR,1105382.72
+ECB DWA,2023-Q4,_Z,NWA N,EUR,1149520.05
+ECB DWA,2023-Q3,_Z,NWA N,EUR_MD,319417.47
+ECB DWA,2023-Q4,_Z,NWA N,EUR_MD,334472.16
+ECB DWA,2023-Q3,_Z,NWA N,EUR_MN,560408.76
+ECB DWA,2023-Q4,_Z,NWA N,EUR_MN,582785.57
+ECB DWA,2023-Q3,_Z,NWA N,EUR_R_NH,560.41
+ECB DWA,2023-Q4,_Z,NWA N,EUR_R_NH,582.79
+ECB DWA,2023-Q3,_Z,NWA N,EUR_R_POP,208.52
+ECB DWA,2023-Q4,_Z,NWA N,EUR_R_POP,216.85
+ECB DWA,2023-Q3,D1,ADA _Z,PT,151.48
+ECB DWA,2023-Q4,D1,ADA _Z,PT,158.43
+ECB DWA,2023-Q3,D10,ADA _Z,PT,4.05
+ECB DWA,2023-Q4,D10,ADA _Z,PT,4.07
+ECB DWA,2023-Q3,D2,ADA _Z,PT,39.07
+ECB DWA,2023-Q4,D2,ADA _Z,PT,33.54
+ECB DWA,2023-Q3,D3,ADA _Z,PT,33.78
+ECB DWA,2023-Q4,D3,ADA _Z,PT,33.36
+ECB DWA,2023-Q3,D4,ADA _Z,PT,37.79
+ECB DWA,2023-Q4,D4,ADA _Z,PT,35.71
+ECB DWA,2023-Q3,D5,ADA _Z,PT,24.42
+ECB DWA,2023-Q4,D5,ADA _Z,PT,22.25
+ECB DWA,2023-Q3,D6,ADA _Z,PT,18.45
+ECB DWA,2023-Q4,D6,ADA _Z,PT,18.25
+ECB DWA,2023-Q3,D7,ADA _Z,PT,12.78
+ECB DWA,2023-Q4,D7,ADA _Z,PT,12.37
+ECB DWA,2023-Q3,D8,ADA _Z,PT,9.94
+ECB DWA,2023-Q4,D8,ADA _Z,PT,9.54
+ECB DWA,2023-Q3,D9,ADA _Z,PT,8.19
+ECB DWA,2023-Q4,D9,ADA _Z,PT,7.37
+ECB DWA,2023-Q3,_Z,ADA _Z,PT,10.97
+ECB DWA,2023-Q4,_Z,ADA _Z,PT,10.42
+ECB DWA,2023-Q3,B50,NWA _Z,PT,9.52
+ECB DWA,2023-Q4,B50,NWA _Z,PT,9.68
+ECB DWA,2023-Q3,T10,NWA _Z,PT,47.62
+ECB DWA,2023-Q4,T10,NWA _Z,PT,47.32
+ECB DWA,2023-Q3,T5,NWA _Z,PT,35.05
+ECB DWA,2023-Q4,T5,NWA _Z,PT,34.76
+ECB DWA,2023-Q3,_Z,NWA _Z,GI,63.45
+ECB DWA,2023-Q4,_Z,NWA _Z,GI,63.14
+ECB tables,2023,all,mean net wealth,thousand euro,486.6
+ECB tables,2023,all,households with debt,percent,65.6
+ECB tables,2023,all,non-mortgage debt in all debt,percent,12.8
+ECB tables,2023,all,mortgage debt in all debt,percent,87.2
+ECB tables,2023,all,voluntary pensions and life insurance in financial assets,percent,29.5
+ECB tables,2023,all,voluntary pensions and life insurance,percent holding,20.7
+ECB tables,2023,all,"net wealth, P10",thousand euro,3.1
+ECB tables,2023,all,"net wealth, P20",thousand euro,18.3
+ECB tables,2023,all,households below zero,percent,5.5
+ECB tables,2023,indebted,mean debt,thousand euro,91.6
+ECB tables,2023,indebted,median debt,thousand euro,34.7
+ECB tables 2017,2018,all,mean total assets,thousand euro,415.4
+ECB tables 2017,2018,all,mean net wealth,thousand euro,336.9
+ECB tables 2017,2018,all,"net wealth, P10",thousand euro,0.4
+ECB tables 2017,2018,all,"net wealth, P20",thousand euro,8.3
+ECB tables 2017,2018,all,households below zero,percent,7.9
+ECB tables 2017,2018,all,households with debt,percent,74.1
+ECB tables 2017,2018,all,real assets in all assets,percent,85.8
+ECB tables 2017,2018,all,financial assets in all assets,percent,14.2
+ECB tables 2017,2018,all,main residence in real assets,percent,56.6
+ECB tables 2017,2018,all,other property in real assets,percent,27.6
+ECB tables 2017,2018,all,vehicles in real assets,percent,2.7
+ECB tables 2017,2018,all,valuables in real assets,percent,2.1
+ECB tables 2017,2018,all,business in real assets,percent,11.0
+ECB tables 2017,2018,all,main residence,percent holding,68.8
+ECB tables 2017,2018,all,home mortgage,percent holding,34.3
+ECB tables 2017,2018,all,non-mortgage debt,percent holding,67.7
+ECB tables 2017,2018,all,main residence,"thousand euro, median among holders",250.0
+ECB tables 2017,2018,all,other property,"thousand euro, median among holders",261.2
+ECB tables 2017,2018,all,vehicles,"thousand euro, median among holders",8.0
+ECB tables 2017,2018,all,business,"thousand euro, median among holders",20.0
+ECB tables 2017,2018,all,financial assets,"thousand euro, median among holders",9.5
+ECB tables 2017,2018,all,non-mortgage debt,"thousand euro, median among holders",4.9
+ECB tables 2017,2018,all,"median loan-to-value, home",percent,47.2
+ECB tables 2017,2018,all,"90th percentile loan-to-value, home",percent,93.9
+ECB tables 2017,2018,0-20%,"net wealth, mean",thousand euro,-15.6
+Revenue 2025,2025,all,"outstanding tax debt, all taxpayers",million euro,2300
+wid-data,2010,p0p100,average net wealth per adult,euro,242791
+wid-data,2011,p0p100,average net wealth per adult,euro,215480
+wid-data,2012,p0p100,average net wealth per adult,euro,203043
+wid-data,2013,p0p100,average net wealth per adult,euro,208328
+wid-data,2014,p0p100,average net wealth per adult,euro,228949
+wid-data,2015,p0p100,average net wealth per adult,euro,228684
+wid-data,2016,p0p100,average net wealth per adult,euro,241422
+wid-data,2017,p0p100,average net wealth per adult,euro,248394
+wid-data,2018,p0p100,average net wealth per adult,euro,256406
+wid-data,2019,p0p100,average net wealth per adult,euro,266483
+wid-data,2020,p0p100,average net wealth per adult,euro,277279
+wid-data,2021,p0p100,average net wealth per adult,euro,287392
+wid-data,2022,p0p100,average net wealth per adult,euro,293844
+wid-data,2023,p0p100,average net wealth per adult,euro,307427
+wid-data,2024,p0p100,average net wealth per adult,euro,326533
+wid-data,2025,p0p100,average net wealth per adult,euro,395289
+wid-data,2010,p0p10,average net wealth per adult,euro,-97972
+wid-data,2011,p0p10,average net wealth per adult,euro,-86383
+wid-data,2012,p0p10,average net wealth per adult,euro,-80874
+wid-data,2013,p0p10,average net wealth per adult,euro,-82982
+wid-data,2014,p0p10,average net wealth per adult,euro,-141500
+wid-data,2015,p0p10,average net wealth per adult,euro,-138023
+wid-data,2016,p0p10,average net wealth per adult,euro,-169931
+wid-data,2017,p0p10,average net wealth per adult,euro,-173098
+wid-data,2018,p0p10,average net wealth per adult,euro,-155562
+wid-data,2019,p0p10,average net wealth per adult,euro,-162696
+wid-data,2020,p0p10,average net wealth per adult,euro,-169874
+wid-data,2021,p0p10,average net wealth per adult,euro,-175349
+wid-data,2022,p0p10,average net wealth per adult,euro,-178261
+wid-data,2023,p0p10,average net wealth per adult,euro,-191149
+wid-data,2024,p0p10,average net wealth per adult,euro,-200736
+wid-data,2025,p0p10,average net wealth per adult,euro,-244808
+wid-data,2010,p10p20,average net wealth per adult,euro,-9023
+wid-data,2011,p10p20,average net wealth per adult,euro,-7956
+wid-data,2012,p10p20,average net wealth per adult,euro,-7449
+wid-data,2013,p10p20,average net wealth per adult,euro,-7643
+wid-data,2014,p10p20,average net wealth per adult,euro,-17753
+wid-data,2015,p10p20,average net wealth per adult,euro,-13759
+wid-data,2016,p10p20,average net wealth per adult,euro,-14377
+wid-data,2017,p10p20,average net wealth per adult,euro,-11934
+wid-data,2018,p10p20,average net wealth per adult,euro,-7292
+wid-data,2019,p10p20,average net wealth per adult,euro,-7628
+wid-data,2020,p10p20,average net wealth per adult,euro,-7961
+wid-data,2021,p10p20,average net wealth per adult,euro,-8218
+wid-data,2022,p10p20,average net wealth per adult,euro,-8357
+wid-data,2023,p10p20,average net wealth per adult,euro,-8967
+wid-data,2024,p10p20,average net wealth per adult,euro,-9415
+wid-data,2025,p10p20,average net wealth per adult,euro,-11483
+wid-data,2010,p0p50,average net wealth per adult,euro,-11948
+wid-data,2011,p0p50,average net wealth per adult,euro,-10565
+wid-data,2012,p0p50,average net wealth per adult,euro,-9839
+wid-data,2013,p0p50,average net wealth per adult,euro,-10122
+wid-data,2014,p0p50,average net wealth per adult,euro,-24000
+wid-data,2015,p0p50,average net wealth per adult,euro,-21463
+wid-data,2016,p0p50,average net wealth per adult,euro,-25265
+wid-data,2017,p0p50,average net wealth per adult,euro,-23841
+wid-data,2018,p0p50,average net wealth per adult,euro,-17099
+wid-data,2019,p0p50,average net wealth per adult,euro,-17939
+wid-data,2020,p0p50,average net wealth per adult,euro,-18621
+wid-data,2021,p0p50,average net wealth per adult,euro,-19235
+wid-data,2022,p0p50,average net wealth per adult,euro,-19634
+wid-data,2023,p0p50,average net wealth per adult,euro,-21198
+wid-data,2024,p0p50,average net wealth per adult,euro,-22214
+wid-data,2025,p0p50,average net wealth per adult,euro,-27133
+wid-data,2010,p90p100,average net wealth per adult,euro,1692239
+wid-data,2011,p90p100,average net wealth per adult,euro,1509066
+wid-data,2012,p90p100,average net wealth per adult,euro,1420433
+wid-data,2013,p90p100,average net wealth per adult,euro,1460441
+wid-data,2014,p90p100,average net wealth per adult,euro,1656171
+wid-data,2015,p90p100,average net wealth per adult,euro,1635904
+wid-data,2016,p90p100,average net wealth per adult,euro,1669203
+wid-data,2017,p90p100,average net wealth per adult,euro,1696286
+wid-data,2018,p90p100,average net wealth per adult,euro,1705022
+wid-data,2019,p90p100,average net wealth per adult,euro,1769882
+wid-data,2020,p90p100,average net wealth per adult,euro,1831500
+wid-data,2021,p90p100,average net wealth per adult,euro,1903142
+wid-data,2022,p90p100,average net wealth per adult,euro,1956574
+wid-data,2023,p90p100,average net wealth per adult,euro,2029868
+wid-data,2024,p90p100,average net wealth per adult,euro,2165825
+wid-data,2025,p90p100,average net wealth per adult,euro,2614399
+wid-data,2009,p0p1,average net wealth per adult,euro,-313564
+wid-data,2009,p1p2,average net wealth per adult,euro,-174259
+wid-data,2009,p2p3,average net wealth per adult,euro,-132882
+wid-data,2009,p3p4,average net wealth per adult,euro,-108462
+wid-data,2009,p4p5,average net wealth per adult,euro,-91863
+wid-data,2009,p5p6,average net wealth per adult,euro,-76598
+wid-data,2009,p6p7,average net wealth per adult,euro,-64710
+wid-data,2009,p7p8,average net wealth per adult,euro,-54382
+wid-data,2009,p8p9,average net wealth per adult,euro,-45454
+wid-data,2009,p9p10,average net wealth per adult,euro,-36681
+wid-data,2013,p0p1,average net wealth per adult,euro,-236686
+wid-data,2013,p1p2,average net wealth per adult,euro,-131604
+wid-data,2013,p2p3,average net wealth per adult,euro,-100365
+wid-data,2013,p3p4,average net wealth per adult,euro,-81923
+wid-data,2013,p4p5,average net wealth per adult,euro,-69386
+wid-data,2013,p5p6,average net wealth per adult,euro,-57857
+wid-data,2013,p6p7,average net wealth per adult,euro,-48879
+wid-data,2013,p7p8,average net wealth per adult,euro,-41078
+wid-data,2013,p8p9,average net wealth per adult,euro,-34335
+wid-data,2013,p9p10,average net wealth per adult,euro,-27709
+wid-data,2018,p0p1,average net wealth per adult,euro,-582512
+wid-data,2018,p1p2,average net wealth per adult,euro,-221801
+wid-data,2018,p2p3,average net wealth per adult,euro,-160292
+wid-data,2018,p3p4,average net wealth per adult,euro,-139622
+wid-data,2018,p4p5,average net wealth per adult,euro,-117366
+wid-data,2018,p5p6,average net wealth per adult,euro,-96817
+wid-data,2018,p6p7,average net wealth per adult,euro,-77923
+wid-data,2018,p7p8,average net wealth per adult,euro,-65019
+wid-data,2018,p8p9,average net wealth per adult,euro,-53701
+wid-data,2018,p9p10,average net wealth per adult,euro,-40570
+wid-data,2023,p0p1,average net wealth per adult,euro,-717778
+wid-data,2023,p1p2,average net wealth per adult,euro,-272251
+wid-data,2023,p2p3,average net wealth per adult,euro,-196611
+wid-data,2023,p3p4,average net wealth per adult,euro,-171237
+wid-data,2023,p4p5,average net wealth per adult,euro,-143954
+wid-data,2023,p5p6,average net wealth per adult,euro,-118747
+wid-data,2023,p6p7,average net wealth per adult,euro,-95569
+wid-data,2023,p7p8,average net wealth per adult,euro,-79740
+wid-data,2023,p8p9,average net wealth per adult,euro,-65855
+wid-data,2023,p9p10,average net wealth per adult,euro,-49745
+wid-data,2025,p0p1,average net wealth per adult,euro,-919110
+wid-data,2025,p1p2,average net wealth per adult,euro,-348701
+wid-data,2025,p2p3,average net wealth per adult,euro,-251832
+wid-data,2025,p3p4,average net wealth per adult,euro,-219334
+wid-data,2025,p4p5,average net wealth per adult,euro,-184387
+wid-data,2025,p5p6,average net wealth per adult,euro,-152099
+wid-data,2025,p6p7,average net wealth per adult,euro,-122411
+wid-data,2025,p7p8,average net wealth per adult,euro,-102137
+wid-data,2025,p8p9,average net wealth per adult,euro,-84352
+wid-data,2025,p9p10,average net wealth per adult,euro,-63718

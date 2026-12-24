@@ -7,6 +7,7 @@
  {"folder": "austria", "code": "AT", "name": "Austria", "survey": "Austrian National Bank household survey 2023", "grade": "C"},
  {"folder": "greece", "code": "GR", "name": "Greece", "survey": "Bank of Greece household survey, interviews in 2025", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},
+ {"folder": "ireland", "code": "IE", "name": "Ireland", "survey": "Central Statistics Office household survey 2023", "grade": "B"},
  {"folder": "portugal", "code": "PT", "name": "Portugal", "survey": "Statistics Portugal and Banco de Portugal household survey 2024", "grade": "C",
   "modelled": ["tenth1", "tenth2"]}
 ]
