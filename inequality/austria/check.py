@@ -51,8 +51,14 @@ for name, key in (("WID_DEBT", "average household debt per adult"), ("WID_FINANC
                   ("WID_NET", "average net wealth per adult")):
     if getattr(sim, name) != wid[(key, "p0p100")]:
         problems.append(f"the simulation's {name} is not the figure in figures.csv")
+medians = {r["item"]: float(r["value"]) * 1000 for r in figures
+           if r["table"] == "ECB tables 2017" and r["measure"] == "thousand euro, median among holders"}
+for name, item in (("home", "main residence"), ("vehicles", "vehicles"), ("other property", "other property"), ("business", "business"),
+                   ("financial", "financial assets"), ("unsecured", "non-mortgage debt")):
+    if abs(sim.ITEMS_2017[name][1] - medians[item]) > 1:
+        problems.append(f"2017: the simulation's {name} median is not the table's")
 runs = read("wid_scaling.csv")
-if len(runs) != 3 * len(sim.VARIANTS) + 1:
+if len(runs) != 3 * (len(sim.VARIANTS) + len(sim.VARIANTS_2017)) + 2:
     problems.append("wid_scaling.csv is not a full run")
 
 known = {s["id"] for s in sources}

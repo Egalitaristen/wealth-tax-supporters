@@ -5,6 +5,8 @@ We cannot repeat that on the survey's records, which we do not have. Instead we 
 figures, apply WID's factors and see what the poorest tenth becomes. THE HOUSEHOLDS ARE SIMULATED. Their links between items are our
 assumptions, so read the result for its size, not its digits.
 
+It is run on the 2023 survey and on the 2017 survey, the last one WID builds Austria from.
+
 Run: python scripts/wid_scaling_austria.py
 """
 import csv
@@ -34,6 +36,16 @@ BASE = dict(ltv_median=LTV_MEDIAN, ltv_90=LTV_90, link=0.0, home=1.0, renters=RE
 VARIANTS = [("main case", {}), ("renters save 60% of average", dict(renters=0.6)), ("renters save 20% of average", dict(renters=0.2)),
             ("savings and home value move together", dict(link=0.5)), ("mortgaged homes worth a quarter less", dict(home=0.75)),
             ("lower loan-to-value (median 15%)", dict(ltv_median=0.15)), ("fewer above 90% (2%, as in 2023)", dict(ltv_90=0.02))]
+# The same from the 2017 survey (ECB survey tables, wave 2017; means worked out from their totals and shares) and WID 2017
+ITEMS_2017 = {"financial": (100.0, 15500, 38700), "home": (45.9, 250000, 289400), "vehicles": (78.7, 8000, 13200),
+              "other property": (13.0, 123700, 297600), "business": (7.0, 108100, 658000), "unsecured": (20.3, 2300, 11000)}
+MORTGAGED_2017 = 15.6
+LTV_MEDIAN_2017, LTV_90_2017 = 0.240, 0.052  # median loan-to-value; the share at 90% or more, from the median and 90th percentile (67.9%)
+WID_2017 = dict(financial=120820, debt=33702, net=254003, p0p10=-49196, p10p20=4411)
+SURVEY_2017 = dict(financial=38700, debt=18700, net=250300)
+RENTERS_2017 = 0.2  # fits the 2017 survey's poorest fifth (-2,900) and percentiles better than 0.3
+VARIANTS_2017 = [("main case", {}), ("renters save 30% of average", dict(renters=0.3)), ("renters save 60% of average", dict(renters=0.6)),
+                 ("savings and home value move together", dict(link=0.5)), ("mortgaged homes worth a quarter less", dict(home=0.75))]
 
 
 def lognormal(median, mean):
@@ -94,30 +106,49 @@ def nets(hh, financial, other, debt, capped=False):
     return sorted(((assets - owed - raise_by(owed, gain, debt), h) for assets, owed, gain, h in rows), key=lambda x: x[0])
 
 
-def main():
+def run(year, variants, base, wid, survey):
+    """The three methods for every variant of one survey year."""
     rows = []
-    for name, change in VARIANTS:
-        v = {**BASE, **change}
+    for name, change in variants:
+        v = {**base, **change}
         hh = households(**v)
         a = ADULTS
-        f_fin = WID_FINANCIAL * a / SURVEY_FINANCIAL
-        f_debt = WID_DEBT * a / SURVEY_DEBT
-        f_other = (WID_NET - WID_FINANCIAL + WID_DEBT) * a / (SURVEY_NET + SURVEY_DEBT - SURVEY_FINANCIAL)
+        f_fin = wid["financial"] * a / survey["financial"]
+        f_debt = wid["debt"] * a / survey["debt"]
+        f_other = (wid["net"] - wid["financial"] + wid["debt"]) * a / (survey["net"] + survey["debt"] - survey["financial"])
         for method, factors, capped in (("as the survey records", (1, 1, 1), False), ("scaled as WID does", (f_fin, f_other, f_debt), False),
                                         ("scaled with the central bank's cap", (f_fin, f_other, f_debt), True)):
             ranked = nets(hh, *factors, capped=capped)
             values = [x[0] for x in ranked]
             poorest = ranked[:N // 10]
-            rows.append(dict(variant=name, method=method, factor_financial=round(factors[0], 2), factor_other_assets=round(factors[1], 2),
+            rows.append(dict(year=year, variant=name, method=method, factor_financial=round(factors[0], 2), factor_other_assets=round(factors[1], 2),
                              factor_debt=round(factors[2], 2), poorest_tenth_per_household=round(bottom(values, 0, .1), -2),
                              poorest_tenth_per_adult=round(bottom(values, 0, .1) / a, -2), second_tenth_per_adult=round(bottom(values, .1, .2) / a, -2),
                              below_zero_percent=round(100 * sum(x < 0 for x in values) / N, 1),
                              poorest_tenth_with_mortgage_percent=round(100 * sum(h["mortgage"] > 0 for _, h in poorest) / len(poorest)),
                              poorest_tenth_share_of_debt_percent=round(100 * sum(h["mortgage"] + h["unsecured"] for _, h in poorest)
                                                                        / sum(h["mortgage"] + h["unsecured"] for h in hh))))
-    rows.append(dict(rows[0], variant="published", method="WID 2023", factor_financial="", factor_other_assets="", factor_debt="",
-                     poorest_tenth_per_household="", poorest_tenth_per_adult=WID_P0P10, second_tenth_per_adult=WID_P10P20,
-                     below_zero_percent="", poorest_tenth_with_mortgage_percent="", poorest_tenth_share_of_debt_percent=""))
+    return rows
+
+
+def published(rows, year, p0p10, p10p20):
+    return dict(dict.fromkeys(rows[0], ""), year=year, variant="published", method="WID", poorest_tenth_per_adult=p0p10, second_tenth_per_adult=p10p20)
+
+
+def main():
+    global ITEMS, MORTGAGED
+    rows = run(2023, VARIANTS, BASE, dict(financial=WID_FINANCIAL, debt=WID_DEBT, net=WID_NET),
+               dict(financial=SURVEY_FINANCIAL, debt=SURVEY_DEBT, net=SURVEY_NET))
+    rows.append(published(rows, 2023, WID_P0P10, WID_P10P20))
+    newer = ITEMS, MORTGAGED
+    ITEMS, MORTGAGED = ITEMS_2017, MORTGAGED_2017
+    base = dict(ltv_median=LTV_MEDIAN_2017, ltv_90=LTV_90_2017, link=0.0, home=1.0, renters=RENTERS_2017)
+    rows += run(2017, VARIANTS_2017, base, WID_2017, SURVEY_2017)
+    rows.append(published(rows, 2017, WID_2017["p0p10"], WID_2017["p10p20"]))
+    fit = [x for x, _ in nets(households(**base), 1, 1, 1)]
+    print(f"check 2017: simulated fifths {bottom(fit, 0, 0.2):.0f}, {bottom(fit, 0.2, 0.4):.0f} (survey -2,900, 19,400); "
+          f"P10 {fit[N // 10]:.0f}, P20 {fit[N // 5]:.0f} (survey 2,000, 8,400)")
+    ITEMS, MORTGAGED = newer
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()

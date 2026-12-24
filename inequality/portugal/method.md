@@ -20,7 +20,7 @@ Nothing finer than fifths is published. The percentiles (P10 EUR 1,300, P20 EUR 
 between -EUR 11,600 and +EUR 1,300 (`../tenth_limits.csv`). We take the middle, -EUR 5,200; the second tenth is then +EUR 9,600.
 
 The same rule tried where the poorest tenth is known (`split_check.csv`) misses by EUR 400 (Finland), 800 (Austria), 1,500 (Spain) and
-2,400 (Italy). Only Austria's is the same survey. The simulation in `differences.md`, built another way, gives -EUR 6,400.
+2,400 (Italy). Only Austria's is the same survey. The simulation in `differences.md`, built another way, gives -EUR 6,300.
 
 ## Pensions and valuables out
 

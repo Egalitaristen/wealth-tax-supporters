@@ -761,6 +761,39 @@ Kennickell et al 2021,2017,bottom 50%,"share, highest variant",percent,1.0
 Kennickell et al 2021,2017,top 1%,"share, survey as published",percent,23.67
 Kennickell et al 2021,2017,top 1%,"share, lowest variant",percent,30.6
 Kennickell et al 2021,2017,top 1%,"share, highest variant",percent,50.7
+ECB tables 2017,2017,all,mean total assets,thousand euro,269.0
+ECB tables 2017,2017,indebted,mean debt,thousand euro,57.3
+ECB tables 2017,2017,all,households with debt,percent,32.7
+ECB tables 2017,2017,all,mean net wealth,thousand euro,250.3
+ECB tables 2017,2017,all,real assets in all assets,percent,85.6
+ECB tables 2017,2017,all,financial assets in all assets,percent,14.4
+ECB tables 2017,2017,all,main residence in real assets,percent,57.7
+ECB tables 2017,2017,all,other property in real assets,percent,16.8
+ECB tables 2017,2017,all,vehicles in real assets,percent,4.5
+ECB tables 2017,2017,all,business in real assets,percent,20.0
+ECB tables 2017,2017,all,main residence,percent holding,45.9
+ECB tables 2017,2017,all,other property,percent holding,13.0
+ECB tables 2017,2017,all,vehicles,percent holding,78.7
+ECB tables 2017,2017,all,business,percent holding,7.0
+ECB tables 2017,2017,all,financial assets,percent holding,99.7
+ECB tables 2017,2017,all,home mortgage,percent holding,15.6
+ECB tables 2017,2017,all,non-mortgage debt,percent holding,20.3
+ECB tables 2017,2017,all,main residence,"thousand euro, median among holders",250.0
+ECB tables 2017,2017,all,other property,"thousand euro, median among holders",123.7
+ECB tables 2017,2017,all,vehicles,"thousand euro, median among holders",8.0
+ECB tables 2017,2017,all,business,"thousand euro, median among holders",108.1
+ECB tables 2017,2017,all,financial assets,"thousand euro, median among holders",15.5
+ECB tables 2017,2017,all,home mortgage,"thousand euro, median among holders",64.8
+ECB tables 2017,2017,all,non-mortgage debt,"thousand euro, median among holders",2.3
+ECB tables 2017,2017,all,home mortgage in all debt,percent,81.9
+ECB tables 2017,2017,all,non-mortgage debt in all debt,percent,11.9
+ECB tables 2017,2017,all,"median loan-to-value, home",percent,24.0
+ECB tables 2017,2017,all,"90th percentile loan-to-value, home",percent,67.9
+ECB tables 2017,2017,all,households below zero,percent,3.9
+ECB tables 2017,2017,all,"net wealth, P10",thousand euro,2.0
+ECB tables 2017,2017,all,"net wealth, P20",thousand euro,8.4
+ECB tables 2017,2017,0-20%,"net wealth, mean",thousand euro,-2.9
+ECB tables 2017,2017,20-40%,"net wealth, mean",thousand euro,19.4
 asb report,2025,over-indebted,first consultations,count,21599
 asb report,2025,over-indebted,people supported,count,61221
 asb report,2025,over-indebted,private bankruptcies opened,count,8768

@@ -34,23 +34,35 @@ if abs(loans / fig("ECB DWA", "_Z", "F4X L", "EUR") - 1) > 0.001:
     problems.append("the accounts' groups do not add to their non-mortgage loans")
 
 # the numbers typed into the simulation are the ones in figures.csv
+new = sim.YEARS[2024]
 survey = lambda group, item, measure: fig("ISFF 2024", group, item, measure)
 median = "thousand euro, median among holders"
-for name, value in (("OWNERS", survey("all", "main residence", "percent holding")), ("MORTGAGED", survey("all", "home mortgage", "percent holding")),
-                    ("RENTERS_WITH_CAR", survey("0-20%", "vehicles", "percent holding")),
-                    ("SURVEY_NET", survey("all", "net wealth, mean", "thousand euro") * 1000),
-                    ("SURVEY_DEBT", round(fig("ECB tables", "indebted", "mean debt", "thousand euro") * fig("ECB tables", "all", "households with debt", "percent"), -1) * 10),
-                    ("SURVEY_FINANCIAL", round(fig("ECB tables", "all", "mean total assets", "thousand euro") * survey("all", "financial assets", "share of assets, percent") / 100, 1) * 1000),
-                    ("WID_DEBT", fig("wid-data", "p0p100", "average household debt per adult", "euro", "2024")),
-                    ("WID_FINANCIAL", fig("wid-data", "p0p100", "average financial assets per adult", "euro", "2024")),
-                    ("WID_NET", fig("wid-data", "p0p100", "average net wealth per adult", "euro", "2024"))):
-    if abs(getattr(sim, name) - value) > 0.002 * value:
-        problems.append(f"the simulation's {name} is {getattr(sim, name)}, figures.csv gives {value}")
-for name, group, item in (("FINANCIAL", "all", "all financial assets"), ("HOME", "all", "main residence"), ("CAR", "all", "vehicles"),
-                          ("PROPERTY", "all", "other property"), ("BUSINESS", "all", "business"), ("RENTER_CAR", "0-20%", "vehicles")):
-    if getattr(sim, name)[0] != round(survey(group, item, median) * 1000):
+for name, value in (("owners", survey("all", "main residence", "percent holding")), ("mortgaged", survey("all", "home mortgage", "percent holding")),
+                    ("renters_with_car", survey("0-20%", "vehicles", "percent holding")),
+                    ("survey_net", survey("all", "net wealth, mean", "thousand euro") * 1000),
+                    ("survey_debt", round(fig("ECB tables", "indebted", "mean debt", "thousand euro") * fig("ECB tables", "all", "households with debt", "percent"), -1) * 10),
+                    ("survey_financial", round(fig("ECB tables", "all", "mean total assets", "thousand euro") * survey("all", "financial assets", "share of assets, percent") / 100, 1) * 1000),
+                    ("wid_debt", fig("wid-data", "p0p100", "average household debt per adult", "euro", "2024")),
+                    ("wid_financial", fig("wid-data", "p0p100", "average financial assets per adult", "euro", "2024")),
+                    ("wid_net", fig("wid-data", "p0p100", "average net wealth per adult", "euro", "2024"))):
+    if abs(new[name] - value) > 0.002 * value:
+        problems.append(f"the simulation's {name} is {new[name]}, figures.csv gives {value}")
+for name, group, item in (("financial", "all", "all financial assets"), ("home", "all", "main residence"), ("car", "all", "vehicles"),
+                          ("property", "all", "other property"), ("business", "all", "business"), ("renter_car", "0-20%", "vehicles")):
+    if new[name][0] != round(survey(group, item, median) * 1000):
         problems.append(f"the simulation's {name} median is not the survey's")
-if len(read("wid_scaling.csv")) != 3 * len(sim.VARIANTS) + 2:
+old = sim.YEARS[2017]
+g17 = lambda item, measure: fig("ECB tables 2017", "all", item, measure)
+for name, item in (("home", "main residence"), ("car", "vehicles"), ("property", "other property"), ("business", "business"),
+                   ("financial", "financial assets"), ("unsecured", "non-mortgage debt")):
+    if abs(old[name][0] - 1000 * g17(item, "thousand euro, median among holders")) > 1:
+        problems.append(f"2017: the simulation's {name} median is not the table's")
+for name, item in (("owners", "main residence"), ("mortgaged", "home mortgage"), ("owe_unsecured", "non-mortgage debt")):
+    if old[name] != g17(item, "percent holding"):
+        problems.append(f"2017: the simulation's {name} is not the table's")
+if old["survey_debt"] != round(1000 * fig("ECB tables 2017", "indebted", "mean debt", "thousand euro") * g17("households with debt", "percent") / 100, -2):
+    problems.append("2017: the simulation's mean debt is not the table's")
+if len(read("wid_scaling.csv")) != 3 * sum(map(len, sim.VARIANTS.values())) + 2 * len(sim.YEARS):
     problems.append("wid_scaling.csv is not a full run")
 
 known = {s["id"] for s in sources}

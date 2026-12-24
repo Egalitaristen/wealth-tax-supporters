@@ -42,6 +42,22 @@ LAYOUT = {1: (["households", "net wealth, median", "net wealth, mean"], ["percen
 # ECB survey statistical tables, wave 2023 (Portugal: the 2024 survey), tables A2 and F1-F2
 ECB = [("all", "mean total assets", "thousand euro", 303.0), ("indebted", "mean debt", "thousand euro", 59.2), ("all", "households with debt", "percent", 41.7),
        ("all", "median loan-to-value, home", "percent", 30.3), ("all", "90th percentile loan-to-value, home", "percent", 64.4)]
+# ECB survey statistical tables, wave 2017 (tables A2, B1, B2, C1, C2, D1, D2, E1, E2, E3, F1, F2, F3): what the 2017 simulation is built from
+_P, _M, _S, _E = "percent holding", "thousand euro, median among holders", "percent", "thousand euro"
+ECB17 = [(g, i, m, v) for i, g, m, v in [
+    ("mean total assets", "all", _E, 186.4), ("mean debt", "indebted", _E, 52.8), ("households with debt", "all", _S, 45.7),
+    ("mean net wealth", "all", _E, 162.3), ("real assets in all assets", "all", _S, 87.7), ("financial assets in all assets", "all", _S, 12.3),
+    ("main residence in real assets", "all", _S, 54.3), ("other property in real assets", "all", _S, 21.7),
+    ("vehicles in real assets", "all", _S, 4.4), ("business in real assets", "all", _S, 19.0),
+    ("main residence", "all", _P, 74.5), ("other property", "all", _P, 29.2), ("vehicles", "all", _P, 74.6),
+    ("business", "all", _P, 14.1), ("financial assets", "all", _P, 96.6), ("home mortgage", "all", _P, 31.8),
+    ("non-mortgage debt", "all", _P, 22.6), ("main residence", "all", _M, 99.7), ("other property", "all", _M, 50.0),
+    ("vehicles", "all", _M, 5.0), ("business", "all", _M, 23.7), ("financial assets", "all", _M, 4.6),
+    ("home mortgage", "all", _M, 50.3), ("non-mortgage debt", "all", _M, 3.1), ("home mortgage in all debt", "all", _S, 81.6),
+    ("non-mortgage debt in all debt", "all", _S, 6.4), ("median loan-to-value, home", "all", _S, 46.8),
+    ("90th percentile loan-to-value, home", "all", _S, 91.2), ("households below zero", "all", _S, 3.1),
+    ("net wealth, P10", "all", _E, 0.9), ("net wealth, P20", "all", _E, 11.1),
+    ("net wealth, mean", "0-20%", _E, 0.8), ("net wealth, mean", "20-40%", _E, 33.0)]]
 # Statistics Portugal, 2017 report, text: what the poorest fifth held of all households' totals
 TEXT17 = [("0-20%", "share of all real assets", "percent", 1.4), ("0-20%", "share of all financial assets", "percent", 1.2), ("0-20%", "share of all debt", "percent", 10)]
 # WID data page, net personal wealth, euros per adult (equal split): poorest tenth, second, bottom half, top tenth, all; then debt and financial assets
@@ -159,6 +175,7 @@ def main():
     figures += list(accounts(text))
     figures += [row("ECB tables", 2024, g, i, m, v) for g, i, m, v in ECB]
     figures += [row("ISFF 2017", 2017, g, i, m, v) for g, i, m, v in TEXT17]
+    figures += [row("ECB tables 2017", 2017, g, i, m, v) for g, i, m, v in ECB17]
     for year, values in WID.items():
         figures += [row("wid-data", year, group, item, "euro", value) for (group, _, item), value in zip(WID_ITEMS, values)]
     OUT.mkdir(parents=True, exist_ok=True)

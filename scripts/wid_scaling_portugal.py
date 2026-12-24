@@ -1,10 +1,9 @@
 """How much of the gap to WID in Portugal can WID's scaling explain? A simulation, written to inequality/portugal/wid_scaling.csv.
 
-The method is that of wid_scaling_austria.py. THE HOUSEHOLDS ARE SIMULATED from the 2024 survey's published figures. Here renters are
-drawn separately, from what the poorest fifth holds, because drawing everyone alike gave lower groups far richer than the survey's.
+The method is that of wid_scaling_austria.py. THE HOUSEHOLDS ARE SIMULATED from the survey's published figures. Here renters are drawn
+separately, from what the poorest fifth holds, because drawing everyone alike gave lower groups far richer than the survey's.
 
-WID carries the 2017 survey's pattern forward, and mortgages were then larger against home values. We lack the 2017 loan-to-value
-figures, so the "higher loan-to-value" variant is an assumption, not a measurement.
+It is run on the 2024 survey and on the 2017 survey, the last one WID builds Portugal from.
 
 Run: python scripts/wid_scaling_portugal.py
 """
@@ -21,43 +20,65 @@ from wid_scaling_austria import lognormal, nets  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "inequality" / "portugal" / "wid_scaling.csv"
 N = 200_000
-ADULTS = 2.05  # adults per household, an assumption
-OWNERS, MORTGAGED, OWE_UNSECURED, RENTERS_WITH_CAR = 70.2, 24.7, 26.0, 56.9
-# median and mean among holders, euros. Medians: survey 2024 tables. Means: worked out from the tables' shares of assets and debt
-FINANCIAL, HOME, CAR = (5800, 33000), (177800, 217000), (9200, 12900)
-PROPERTY, BUSINESS, UNSECURED, RENTER_CAR = (101700, 239000), (27100, 211000), (4000, 9600), (2800, 4500)
-# WID data page 2024, per adult; survey 2024 per household: financial assets, debt, net wealth
-WID_FINANCIAL, WID_DEBT, WID_NET, WID_P0P10, WID_P10P20 = 65574, 21314, 184683, -33048, 792
-SURVEY_FINANCIAL, SURVEY_DEBT, SURVEY_NET = 32400, 24700, 278300
-BASE = dict(ltv_median=0.303, ltv_p90=0.644, link=0.0, renters=0.3)  # loan-to-value: ECB survey tables F1 and F2
-VARIANTS = [("main case", {}), ("renters save 10% of average", dict(renters=0.1)),
-            ("savings and home value move together", dict(link=0.6)), ("higher loan-to-value (assumed)", dict(ltv_median=0.45, ltv_p90=0.90))]
+ADULTS = 2.05  # adults per household, an assumption; it cancels in debt against other assets
 
 
-def households(ltv_median, ltv_p90, link, renters):
+def from_2017():
+    """2017 inputs. Medians and shares are the ECB survey tables'; each mean is worked out from the same tables' totals and shares."""
+    assets, debt = 186_400, 52_800 * 0.457  # mean total assets and mean debt per household
+    real = assets * 0.877
+    held = lambda share_of_real, holders: round(real * share_of_real / holders, -2)
+    return dict(owners=74.5, mortgaged=31.8, owe_unsecured=22.6, renters_with_car=49.9,  # renters' cars: the poorest fifth, national tables
+                financial=(4600, round(assets * 0.123 / 0.966, -2)), home=(99700, held(0.543, 0.745)), car=(5000, held(0.044, 0.746)),
+                property=(50000, held(0.217, 0.292)), business=(23700, held(0.190, 0.141)), unsecured=(3100, round(debt * 0.064 / 0.226, -2)),
+                renter_car=(2000, 3200), ltv_median=0.468, ltv_p90=0.912,
+                survey_financial=round(assets * 0.123, -2), survey_debt=round(debt, -2), survey_net=162_300,
+                wid_financial=63684, wid_debt=23353, wid_net=159539, wid_p0p10=-28382, wid_p10p20=665,
+                fifth1=800, fifth2=33000, p10=900, p20=11100, below=3.1)
+
+
+YEARS = {
+    # medians: survey 2024 tables. Means: worked out from the tables' shares of assets and debt. Loan-to-value: ECB tables F1 and F2
+    2024: dict(owners=70.2, mortgaged=24.7, owe_unsecured=26.0, renters_with_car=56.9,
+               financial=(5800, 33000), home=(177800, 217000), car=(9200, 12900), property=(101700, 239000), business=(27100, 211000),
+               unsecured=(4000, 9600), renter_car=(2800, 4500), ltv_median=0.303, ltv_p90=0.644,
+               survey_financial=32400, survey_debt=24700, survey_net=278300,
+               wid_financial=65574, wid_debt=21314, wid_net=184683, wid_p0p10=-33048, wid_p10p20=792,
+               fifth1=2200, fifth2=59400, p10=1300, p20=16000, below=3.4),
+    2017: from_2017(),
+}
+SAME = [("main case", {}), ("renters save 10% of average", dict(renters=0.1)), ("savings and home value move together", dict(link=0.6))]
+# the last one goes past what the survey published, to see what it would take to reach WID
+VARIANTS = {2024: SAME, 2017: SAME + [("loan-to-value stretched past the survey's", dict(ltv_median=0.60, ltv_p90=1.20))]}
+
+
+def households(y, ltv_median, ltv_p90, link, renters):
     rng = random.Random(1)
     draw = lambda pair, z=None: math.exp(lognormal(*pair)[0] + lognormal(*pair)[1] * (rng.gauss(0, 1) if z is None else z))
     sigma = (math.log(ltv_p90) - math.log(ltv_median)) / NormalDist().inv_cdf(0.9)
-    share = OWNERS / 100
+    share = y["owners"] / 100
+    # among owners: who holds a car or a second property, so that all households' holdings match the tables
+    car, second = 0.9 if y is YEARS[2024] else 0.85, 0.38 if y is YEARS[2024] else 0.35
+    business = 0.16 if y is YEARS[2024] else 0.17
     out = []
     for _ in range(N):
         u, zh = rng.random() * 100, rng.gauss(0, 1)
-        owner, mortgaged = u < OWNERS, u < MORTGAGED
+        owner, mortgaged = u < y["owners"], u < y["mortgaged"]
         h = dict.fromkeys(("home", "vehicles", "other property", "business", "mortgage", "unsecured"), 0)
         if owner:
             z = link * zh + math.sqrt(1 - link ** 2) * rng.gauss(0, 1)
-            h["financial"] = draw(FINANCIAL, z) * (1 - renters * (1 - share)) / share
-            h["home"] = draw(HOME, zh)
-            h["vehicles"] = draw(CAR) if rng.random() < 0.9 else 0
-            h["other property"] = draw(PROPERTY) if rng.random() < 0.38 else 0
-            h["business"] = draw(BUSINESS) if rng.random() < 0.16 else 0
+            h["financial"] = draw(y["financial"], z) * (1 - renters * (1 - share)) / share
+            h["home"] = draw(y["home"], zh)
+            h["vehicles"] = draw(y["car"]) if rng.random() < car else 0
+            h["other property"] = draw(y["property"]) if rng.random() < second else 0
+            h["business"] = draw(y["business"]) if rng.random() < business else 0
         else:
-            h["financial"] = draw(FINANCIAL) * renters
-            h["vehicles"] = draw(RENTER_CAR) if rng.random() * 100 < RENTERS_WITH_CAR else 0
+            h["financial"] = draw(y["financial"]) * renters
+            h["vehicles"] = draw(y["renter_car"]) if rng.random() * 100 < y["renters_with_car"] else 0
         if mortgaged:
             h["mortgage"] = h["home"] * math.exp(rng.gauss(math.log(ltv_median), sigma))
-        if rng.random() * 100 < OWE_UNSECURED:
-            h["unsecured"] = draw(UNSECURED)
+        if rng.random() * 100 < y["owe_unsecured"]:
+            h["unsecured"] = draw(y["unsecured"])
         out.append(h)
     return out
 
@@ -67,32 +88,46 @@ def part(values, share_from, share_to):
     return sum(chosen) / len(chosen)
 
 
+def fit_2017():
+    """The 2017 households set against debt ratios the survey published (they are not used to build them)."""
+    y = YEARS[2017]
+    hh = households(y, y["ltv_median"], y["ltv_p90"], 0.0, 0.3)
+    owned = lambda h: h["financial"] + h["home"] + h["vehicles"] + h["other property"] + h["business"]
+    ratios = sorted((h["mortgage"] + h["unsecured"]) / max(owned(h), 1) for h in hh if h["mortgage"] + h["unsecured"] > 0)
+    print(f"check 2017: debt to assets among the indebted, median {100 * ratios[len(ratios) // 2]:.0f}% (survey 31.5), "
+          f"90th percentile {100 * ratios[int(len(ratios) * 0.9)]:.0f}% (88.6), above 75%: {100 * sum(r > 0.75 for r in ratios) / len(ratios):.0f}% (16.0)")
+
+
 def main():
-    a = ADULTS
-    factors = (WID_FINANCIAL * a / SURVEY_FINANCIAL, (WID_NET - WID_FINANCIAL + WID_DEBT) * a / (SURVEY_NET + SURVEY_DEBT - SURVEY_FINANCIAL),
-               WID_DEBT * a / SURVEY_DEBT)
-    rows = []
-    for name, change in VARIANTS:
-        hh = households(**{**BASE, **change})
-        for method, use, capped in (("as the survey records", (1, 1, 1), False), ("scaled as WID does", factors, False),
-                                    ("scaled with a cap on debt", factors, True)):
-            values = [x for x, _ in nets(hh, *use, capped=capped)]
-            rows.append(dict(variant=name, method=method, factor_financial=round(use[0], 2), factor_other_assets=round(use[1], 2),
-                             factor_debt=round(use[2], 2), poorest_tenth_per_household=round(part(values, 0, 0.1), -2),
-                             poorest_tenth_per_adult=round(part(values, 0, 0.1) / a, -2), second_tenth_per_adult=round(part(values, 0.1, 0.2) / a, -2),
-                             fifth1_per_household=round(part(values, 0, 0.2), -2), fifth2_per_household=round(part(values, 0.2, 0.4), -2),
-                             p10=round(values[N // 10], -2), p20=round(values[N // 5], -2), below_zero_percent=round(100 * sum(x < 0 for x in values) / N, 1)))
-    published = dict.fromkeys(rows[0], "")
-    published.update(variant="published", method="survey 2024", fifth1_per_household=2200, fifth2_per_household=59400, p10=1300, p20=16000,
-                     below_zero_percent=3.4)
-    rows.append(published)
-    rows.append(dict(dict.fromkeys(rows[0], ""), variant="published", method="WID 2024", poorest_tenth_per_adult=WID_P0P10, second_tenth_per_adult=WID_P10P20))
+    fit_2017()
+    a, rows = ADULTS, []
+    for year, y in YEARS.items():
+        factors = (y["wid_financial"] * a / y["survey_financial"],
+                   (y["wid_net"] - y["wid_financial"] + y["wid_debt"]) * a / (y["survey_net"] + y["survey_debt"] - y["survey_financial"]),
+                   y["wid_debt"] * a / y["survey_debt"])
+        base = dict(ltv_median=y["ltv_median"], ltv_p90=y["ltv_p90"], link=0.0, renters=0.3)
+        for name, change in VARIANTS[year]:
+            hh = households(y, **{**base, **change})
+            for method, use, capped in (("as the survey records", (1, 1, 1), False), ("scaled as WID does", factors, False),
+                                        ("scaled with a cap on debt", factors, True)):
+                values = [x for x, _ in nets(hh, *use, capped=capped)]
+                rows.append(dict(year=year, variant=name, method=method, factor_financial=round(use[0], 2), factor_other_assets=round(use[1], 2),
+                                 factor_debt=round(use[2], 2), poorest_tenth_per_household=round(part(values, 0, 0.1), -2),
+                                 poorest_tenth_per_adult=round(part(values, 0, 0.1) / a, -2), second_tenth_per_adult=round(part(values, 0.1, 0.2) / a, -2),
+                                 fifth1_per_household=round(part(values, 0, 0.2), -2), fifth2_per_household=round(part(values, 0.2, 0.4), -2),
+                                 p10=round(values[N // 10], -2), p20=round(values[N // 5], -2), below_zero_percent=round(100 * sum(x < 0 for x in values) / N, 1)))
+    blank = dict.fromkeys(rows[0], "")
+    for year, y in YEARS.items():
+        rows.append(dict(blank, year=year, variant="published", method="survey", fifth1_per_household=y["fifth1"],
+                         fifth2_per_household=y["fifth2"], p10=y["p10"], p20=y["p20"], below_zero_percent=y["below"]))
+        rows.append(dict(blank, year=year, variant="published", method="WID", poorest_tenth_per_adult=y["wid_p0p10"],
+                         second_tenth_per_adult=y["wid_p10p20"]))
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     for r in rows:
-        print(f'{r["variant"][:36]:36} {r["method"]:26} p0p10 {r["poorest_tenth_per_adult"]!s:>9} p10p20 {r["second_tenth_per_adult"]!s:>7} '
+        print(f'{r["year"]} {r["variant"][:30]:30} {r["method"]:26} p0p10 {r["poorest_tenth_per_adult"]!s:>9} '
               f'fifths {r["fifth1_per_household"]!s:>8} {r["fifth2_per_household"]!s:>8} p10 {r["p10"]!s:>7} p20 {r["p20"]!s:>7} below {r["below_zero_percent"]}')
 
 

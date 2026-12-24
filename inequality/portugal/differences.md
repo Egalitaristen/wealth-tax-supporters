@@ -15,28 +15,46 @@ WID ranks adults with wealth split equally; the survey ranks households.
 the household surveys of 2010, 2013 and 2017, multiplying each component by one factor until the totals match the national accounts (Blanchet
 and Martinez-Toledano, the section on calibration and appendix A.11).
 
-## 2. That scaling explains part of the depth, not all of it
+## 2. That scaling explains about a third of the depth
 
-**Likely** for the part. WID's totals are 4.2 times the survey's financial assets and 1.8 times its debt, against 1.06 times everything else
-(2024, 2.05 adults per household). Debt is raised much less than in Austria (3.1 times).
+**Likely** for the part. We drew households that match the survey's published figures and applied WID's factors (`wid_scaling.csv`,
+`../../scripts/wid_scaling_portugal.py`). **The households are simulated.** We did this on the 2024 survey and on the 2017 survey, the one WID
+carries forward.
 
-We drew households that match the survey's published figures and applied the factors (`wid_scaling.csv`,
-`../../scripts/wid_scaling_portugal.py`). **The households are simulated.**
-
-| Average per adult | Poorest tenth | Range over variants with 2024 mortgages |
+| Average per adult, poorest tenth | 2024 | 2017 |
 |---|---|---|
-| Simulated households as the survey records them | -EUR 3,100 | -3,500 to -3,000 |
-| The same, scaled as WID does | -EUR 9,200 | -10,300 to -8,200 |
-| The same, with a cap on debt like the Austrian central bank's | -EUR 2,700 | -3,400 to -2,600 |
-| WID | -EUR 33,000 | |
+| Simulated households as the survey records them | -EUR 3,100 | -EUR 3,100 |
+| The same, scaled as WID does | -EUR 9,200 | -EUR 9,000 |
+| Range over variants | -10,300 to -8,200 | -9,800 to -7,300 |
+| The same, with a cap on debt like the Austrian central bank's | -EUR 2,700 | -EUR 2,300 |
+| WID | -EUR 33,000 | -EUR 28,400 |
 
-The fit is rougher than Austria's: the simulation puts the poorest fifth at -EUR 1,300 (survey +2,200), the second at 53,500 (59,400), P10 at
-1,400 (1,300) and P20 at 6,500 (16,000).
+WID's totals against the survey's, 2.05 adults per household:
 
-**Unknown:** the rest of the gap. The likeliest candidate is that WID carries the 2017 pattern forward. **Confirmed:** in 2017, 13.8% of the
-poorest fifth owned a home and 11.5% had a mortgage on it (median EUR 71,300); in 2024, 3.4% own one. Debts were then a median 31.5% of
-assets among the indebted, against 21.0% in 2024. Assuming a median loan-to-value of 45% instead of 30%, the same scaling gives -EUR 21,500. That figure is an assumption; testing it
-needs the ECB's 2017 survey tables.
+| | 2024 | 2017 |
+|---|---|---|
+| Financial assets | 4.2 times | 5.7 times |
+| Debt | 1.8 | 2.0 |
+| Everything else | 1.06 | 1.5 |
+
+Debt is raised much less against homes than in Austria, so fewer owners are pushed below zero.
+
+**How well the households fit.** Per household, the survey's figure in brackets:
+
+| | 2024 | 2017 |
+|---|---|---|
+| Poorest fifth | -1,300 (+2,200) | -1,500 (+800) |
+| Second fifth | 53,500 (59,400) | 36,400 (33,000) |
+| P10 | 1,400 (1,300) | 1,200 (900) |
+| P20 | 6,500 (16,000) | 6,400 (11,100) |
+| Below zero, percent | 4.1 (3.4) | 4.0 (3.1) |
+
+The 2017 households also come close to debt ratios that were not used to build them: among the indebted a median debt of 27% of assets (survey
+31.5%), a 90th percentile of 89% (88.6%), and 13% above 75% (16%). The fit is rougher than Austria's.
+
+**Unknown:** the other two thirds. An earlier version of this file guessed it came from the larger mortgages of 2017. **That guess is not
+borne out.** Median loan-to-value was 46.8% in 2017 against 30.3% in 2024, but WID's totals raise non-mortgage assets more in that year too.
+Even stretching loan-to-value past what the survey published, which puts 5.6% of households below zero instead of 3.1%, gives -EUR 23,100.
 
 ## 3. The top
 
@@ -44,5 +62,9 @@ WID's richest tenth holds 60% against the survey's 50%. The survey has no list o
 
 ## To check
 
-1. The ECB's 2017 survey tables, to repeat the simulation on the year WID builds from.
-2. The household records, to do it on households that exist.
+1. The household records of 2017, to repeat WID's steps on households that exist.
+2. What WID's Portuguese aggregate for homes is made of (Menghini 2019, per the paper), and how WID splits households into adults.
+
+**Prices.** WID's euro figures appear to be in 2025 prices (its data page labels them 2025). Rows that use WID's totals are in those prices, as
+WID's own figures are; rows "as the survey records" are in the survey year's money. Direct comparisons between the two are off by the
+inflation since the survey year, most for 2017.

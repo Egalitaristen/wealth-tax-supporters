@@ -1355,6 +1355,39 @@ ECB tables,2024,all,"90th percentile loan-to-value, home",percent,64.4
 ISFF 2017,2017,0-20%,share of all real assets,percent,1.4
 ISFF 2017,2017,0-20%,share of all financial assets,percent,1.2
 ISFF 2017,2017,0-20%,share of all debt,percent,10
+ECB tables 2017,2017,all,mean total assets,thousand euro,186.4
+ECB tables 2017,2017,indebted,mean debt,thousand euro,52.8
+ECB tables 2017,2017,all,households with debt,percent,45.7
+ECB tables 2017,2017,all,mean net wealth,thousand euro,162.3
+ECB tables 2017,2017,all,real assets in all assets,percent,87.7
+ECB tables 2017,2017,all,financial assets in all assets,percent,12.3
+ECB tables 2017,2017,all,main residence in real assets,percent,54.3
+ECB tables 2017,2017,all,other property in real assets,percent,21.7
+ECB tables 2017,2017,all,vehicles in real assets,percent,4.4
+ECB tables 2017,2017,all,business in real assets,percent,19.0
+ECB tables 2017,2017,all,main residence,percent holding,74.5
+ECB tables 2017,2017,all,other property,percent holding,29.2
+ECB tables 2017,2017,all,vehicles,percent holding,74.6
+ECB tables 2017,2017,all,business,percent holding,14.1
+ECB tables 2017,2017,all,financial assets,percent holding,96.6
+ECB tables 2017,2017,all,home mortgage,percent holding,31.8
+ECB tables 2017,2017,all,non-mortgage debt,percent holding,22.6
+ECB tables 2017,2017,all,main residence,"thousand euro, median among holders",99.7
+ECB tables 2017,2017,all,other property,"thousand euro, median among holders",50.0
+ECB tables 2017,2017,all,vehicles,"thousand euro, median among holders",5.0
+ECB tables 2017,2017,all,business,"thousand euro, median among holders",23.7
+ECB tables 2017,2017,all,financial assets,"thousand euro, median among holders",4.6
+ECB tables 2017,2017,all,home mortgage,"thousand euro, median among holders",50.3
+ECB tables 2017,2017,all,non-mortgage debt,"thousand euro, median among holders",3.1
+ECB tables 2017,2017,all,home mortgage in all debt,percent,81.6
+ECB tables 2017,2017,all,non-mortgage debt in all debt,percent,6.4
+ECB tables 2017,2017,all,"median loan-to-value, home",percent,46.8
+ECB tables 2017,2017,all,"90th percentile loan-to-value, home",percent,91.2
+ECB tables 2017,2017,all,households below zero,percent,3.1
+ECB tables 2017,2017,all,"net wealth, P10",thousand euro,0.9
+ECB tables 2017,2017,all,"net wealth, P20",thousand euro,11.1
+ECB tables 2017,2017,0-20%,"net wealth, mean",thousand euro,0.8
+ECB tables 2017,2017,20-40%,"net wealth, mean",thousand euro,33.0
 wid-data,2010,p0p10,average net wealth per adult,euro,-27025
 wid-data,2010,p10p20,average net wealth per adult,euro,1541
 wid-data,2010,p0p50,average net wealth per adult,euro,13975

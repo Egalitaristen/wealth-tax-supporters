@@ -25,23 +25,27 @@ substantial where much is missing (OeNB Report 2024/3, section 3.3).
 1.75 adults per household). So a home whose mortgage is more than a third of its value goes below zero on the home alone.
 
 **Likely:** this is what makes WID's bottom. We do not have the survey's records, so we drew households that match its published figures and
-applied the factors (`wid_scaling.csv`, `../../scripts/wid_scaling_austria.py`). **The households are simulated.**
+applied the factors (`wid_scaling.csv`, `../../scripts/wid_scaling_austria.py`). **The households are simulated.** We did this on the 2023
+survey and on the 2017 survey, the one WID carries forward.
 
-| Average per adult, 2023 | Poorest tenth | Range over our variants |
+| Average per adult, poorest tenth | 2023 | 2017 |
 |---|---|---|
-| Simulated households as the survey records them | -EUR 4,000 | -5,200 to -1,900 |
-| The same, scaled as WID does | -EUR 59,300 | -60,200 to -39,300 |
-| The same, with the central bank's cap (our reading of it) | -EUR 1,800 | -3,000 to +900 |
-| WID | -EUR 51,800 | |
+| Simulated households as the survey records them | -EUR 4,000 | -EUR 7,000 |
+| The same, scaled as WID does | -EUR 59,300 | -EUR 51,400 |
+| Range over variants | -60,200 to -39,300 | -51,400 to -38,700 |
+| The same, with the central bank's cap (our reading of it) | -EUR 1,800 | -EUR 5,500 |
+| WID | -EUR 51,800 | -EUR 49,200 |
 
-In the main case the scaled poorest tenth holds 42% of all debt (WID's figure needs at least 16%), and 18% of its households have a mortgage.
-It was under 3% of them before scaling.
+In 2017 WID's totals are 5.5 times the survey's financial assets and 3.2 times its debt, against 1.3 times everything else.
 
-**How far the simulation can be trusted.** It reproduces the survey's lower five tenths closely (-7,100, +11,400, +20,600, +37,700 and +95,800
-per household against -4,800, +8,300, +18,000, +36,700 and +84,400), after we set renters' savings at 30% of the average to get there.
-Mortgages come out at a median of EUR 60,000 (survey 68,600) and a mean of 121,000 (104,000). It puts 1.5% of mortgaged households below zero
-(survey 0.7%) and 1.8% of all households (survey 3.9%). Its second tenth after scaling is higher than WID's (12,800 against 4,600 per adult).
-It uses 2023 figures, while WID carries the 2017 pattern forward.
+In the main 2023 case the scaled poorest tenth holds 42% of all debt (WID's figure needs at least 16%), and 18% of its households have a
+mortgage. It was under 3% of them before scaling.
+
+**How far the simulation can be trusted.** For 2023 it reproduces the survey's lower five tenths closely (-7,100, +11,400, +20,600, +37,700
+and +95,800 per household against -4,800, +8,300, +18,000, +36,700 and +84,400), after we set renters' savings at 30% of the average to get
+there. Mortgages come out at a median of EUR 60,000 (survey 68,600) and a mean of 121,000 (104,000). It puts 1.5% of mortgaged households
+below zero (survey 0.7%) and 1.8% of all households (survey 3.9%). Its second tenth after scaling is higher than WID's (12,800 against 4,600
+per adult). For 2017 renters' savings are set at 20%.
 
 **Likely:** WID's figure is too deep. It rests on the missing debt belonging to the households that reported debt, each in proportion. The
 ECB's accounts, scaled to much the same totals, put 53% of all debt on the richest tenth, against about 26% in the survey. On Austrian data,
@@ -63,3 +67,7 @@ table 2). WID's richest tenth, 62%, sits above the survey's 51% as expected.
 
 1. The household records of 2017, to repeat WID's scaling on them instead of on simulated households.
 2. The Chamber of Labour's 2020 study of the missing top (not read).
+
+**Prices.** WID's euro figures appear to be in 2025 prices (its data page labels them 2025). Rows that use WID's totals are in those prices, as
+WID's own figures are; rows "as the survey records" are in the survey year's money. Direct comparisons between the two are off by the
+inflation since the survey year, most for 2017.
