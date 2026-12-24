@@ -1,6 +1,6 @@
 """WID's poorest tenth rebuilt from the recipe its paper states, written to inequality/<country>/wid_trace.csv.
 
-The recipe (Blanchet and Martinez-Toledano, appendix A.11): take the household survey (2017 is the last one used), multiply each part by one
+The recipe (Blanchet and Martinez-Toledano, appendix A.11): take the household survey (the 2017 wave is the last one used; Greek interviews in 2018), multiply each part by one
 factor until it matches a national total, count homes, businesses and financial assets less debts (cars and valuables left out), and split
 each household's wealth equally among its members. WID then rescales the percentiles to today's average, so only shares can be compared:
 every figure here is a percentile's average as a multiple of the average over all adults.
@@ -17,33 +17,42 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import wid_scaling_austria as austria  # noqa: E402
+import wid_scaling_greece as greece  # noqa: E402
 import wid_scaling_portugal as portugal  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent / "inequality"
 N = 200_000
 GRID = (0.55, 0.70, 0.85, 1.00, 1.25)  # home values as a multiple of the survey's
+GREEK_GRID = (0.70, 1.00, 1.25, 1.50, 2.00)
 
 
 def inputs(country):
-    """Households as the 2017 survey records them, and what else the recipe needs."""
+    """Households as the last survey WID uses records them, and what else the recipe needs."""
+    if country == "greece":
+        y = greece.YEARS[2018]
+        greece.N = N
+        households = greece.households(y, y["ltv_median"], y["ltv_p90"], 0.0, 0.5)
+        return dict(households=households, adults=greece.ADULTS, mortgaged=y["mortgaged"] / 100, larger=2.5, financial=y["survey_financial"],
+                    debt=y["survey_debt"], wid_financial=y["wid_financial"], wid_debt=y["wid_debt"], wid_net=y["wid_net"],
+                    wid=y["wid_percentiles"], prices=1.20, year=2018, grid=GREEK_GRID)
     if country == "portugal":
         y = portugal.YEARS[2017]
         portugal.N = N
         households = portugal.households(y, y["ltv_median"], y["ltv_p90"], 0.0, 0.3)
         return dict(households=households, adults=2.05, mortgaged=y["mortgaged"] / 100, larger=2.5, financial=y["survey_financial"],
                     debt=y["survey_debt"], wid_financial=y["wid_financial"], wid_debt=y["wid_debt"], wid_net=y["wid_net"],
-                    wid=y["wid_percentiles"], prices=1.23)
+                    wid=y["wid_percentiles"], prices=1.23, year=2017, grid=GRID)
     austria.N, austria.ITEMS, austria.MORTGAGED = N, austria.ITEMS_2017, austria.MORTGAGED_2017
     households = austria.households(austria.LTV_MEDIAN_2017, austria.LTV_90_2017, 0.0, 1.0, austria.RENTERS_2017)
     return dict(households=households, adults=austria.ADULTS, mortgaged=austria.MORTGAGED_2017 / 100, larger=3.0,
                 financial=austria.SURVEY_2017["financial"], debt=austria.SURVEY_2017["debt"], wid_financial=austria.WID_2017["financial"],
-                wid_debt=austria.WID_2017["debt"], wid_net=austria.WID_2017["net"], wid=austria.WID_PERCENTILES_2017, prices=1.28)
+                wid_debt=austria.WID_2017["debt"], wid_net=austria.WID_2017["net"], wid=austria.WID_PERCENTILES_2017, prices=1.28, year=2017, grid=GRID)
 
 
 def build(x, homes, prices=None, cars=False, larger=True):
     """The poorest tenth as multiples of the average: (tenth, its ten percentiles, the factor on financial assets, on debt).
 
-    `prices` turns WID's euros (recent prices) into 2017's. `larger`: households with a mortgage have more members than average (assumed).
+    `prices` turns WID's euros (recent prices) into the survey year's. `larger`: households with a mortgage have more members than average (assumed).
     """
     prices = prices or x["prices"]
     financial = x["wid_financial"] / prices * x["adults"] / x["financial"]
@@ -67,7 +76,7 @@ def solve(x, target, **kwargs):
 
 
 def main():
-    for country in ("austria", "portugal"):
+    for country in ("austria", "portugal", "greece"):
         x = inputs(country)
         target = sum(x["wid"]) / 10 / x["wid_net"]
         rows = []
@@ -77,7 +86,7 @@ def main():
             rows.append(dict(variant=variant, price_rise=prices or x["prices"], home_factor=round(homes, 2), financial_factor=round(financial, 2),
                              debt_factor=round(debt, 2), poorest_tenth=round(tenth, 3), **{f"p{i}p{i + 1}": round(s, 3) for i, s in enumerate(shares)}))
 
-        for homes in GRID:
+        for homes in x["grid"]:
             add("homes at a set value", homes)
         fitted = solve(x, target)
         add("fitted to WID's share", fitted)
@@ -85,7 +94,7 @@ def main():
             add("fitted, another price rise", solve(x, target, prices=prices), prices)
         add("fitted value, cars counted", fitted, cars=True)
         add("fitted value, households all one size", fitted, larger=False)
-        rows.append(dict(dict.fromkeys(rows[0], ""), variant="WID 2017", poorest_tenth=round(target, 3),
+        rows.append(dict(dict.fromkeys(rows[0], ""), variant=f"WID {x['year']}", poorest_tenth=round(target, 3),
                          **{f"p{i}p{i + 1}": round(v / x["wid_net"], 3) for i, v in enumerate(x["wid"])}))
         with open(ROOT / country / "wid_trace.csv", "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
