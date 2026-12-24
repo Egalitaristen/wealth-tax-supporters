@@ -1,0 +1,11 @@
+component,standard,eff_net_wealth,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Own business and unlisted shares,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,"Left out, published apart",We add them,None after adding
+"Jewellery, art, antiques",Left out,Counted,Removed in our estimate,None after removing
+Other durable goods,Left out,Left out,None,
+Pension plans and savings life insurance,Left out,Counted together,Removed in our estimate,Life insurance cannot be kept apart
+State pensions,Left out,Left out,None,
+Debts,"All, never netted or floored","As answered, leasing included among other debts",Under-reported against national accounts,Survey figure too high at the bottom
+Unit,Household,Household,None,
+Groups,Tenths,Quarters and two top groups; the poorest tenth's share,Only one tenth published,Other tenths not visible
