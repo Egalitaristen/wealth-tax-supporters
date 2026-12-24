@@ -1,0 +1,14 @@
+# Germany: what is missing
+
+| Missing | Why it matters | Who holds it |
+|---|---|---|
+| Tenths and percentiles of net wealth | The poorest tenth cannot be seen | Bundesbank (PHF files for researchers) |
+| Debt the survey misses, by wealth group | Our largest judgement | ECB and Bundesbank (the accounts publish only the poorest half together) |
+| Vehicles apart from valuables | Valuables should be left out | Bundesbank (PHF files) |
+| Cars leased by households, and what they are committed to pay | To record leasing beside the headline | Not found; not yet searched in depth |
+| Over-indebtedness and arrears by wealth | A check on the debt step | Creditreform, Destatis; not yet read |
+| Bank consumer credit | A second check on the debt gap | Bundesbank banking statistics; not yet read |
+| A newer top estimate, per household | DIW's is from 2017 and per adult | DIW Berlin |
+| Billionaire households | For wealth above set sums | A rich list, with the overlap with the survey removed |
+
+The next survey is planned for 2026.
