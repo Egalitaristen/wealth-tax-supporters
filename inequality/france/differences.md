@@ -14,18 +14,26 @@ WID has it at +0.02% every year from 2013. The ECB's accounts, built on the same
 about 139% of its assets (2023-2024), which makes its net wealth negative. The ratio is **confirmed**; that WID's positive figure is wrong
 rather than a matter of adults against households is **likely**.
 
+Acciari, Alvaredo and Morelli (2021), comparing countries, write that the French and Spanish wealth series they compare with were
+"bottom-coded at zero (no negative wealth)". That concerns the series as they stood then; whether today's WID figures still are is **unknown**.
+
 ## 2. The poorest fifth looks alike before our steps
 
 The survey's fifth (0.19%) and WID's (0.16%) nearly agree. Our estimate, which adds the missing debt, is about zero or below.
 
 ## 3. WID's poorest tenth stops moving after 2013
 
-It is 0.02% every year from 2013 to 2025. **Confirmed** that the series is flat; that it is carried forward or modelled flat is likely.
+It is 0.02% every year from 2013 to 2025. **Confirmed** that the series is flat. Carrying forward (see below) explains the years after 2014, not 2013.
 
 ## 4. WID is more unequal at the top
 
-59.6% against 51% in the survey. WID corrects the top with other data; which data for France is **unknown** to us.
+59.6% against 51% in the survey. WID's series takes the top from income tax records (see below).
+
+## Where WID's French series comes from
+
+**Confirmed** (Blanchet and Martinez-Toledano 2022, appendix A.3): Garbinti et al.'s series, built from income tax records and surveys for 1970
+to 2014, then carried forward by holding each percentile's assets to 2014's mix. So the bottom shown for recent years is not a new measurement.
 
 ## To check
 
-1. WID's metadata for France and the Garbinti, Goupille-Lebret and Piketty method behind it.
+1. How Garbinti et al. treat debts and negative wealth.
