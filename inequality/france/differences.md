@@ -14,6 +14,9 @@ WID has it at +0.02% every year from 2013. The ECB's accounts, built on the same
 about 139% of its assets (2023-2024), which makes its net wealth negative. The ratio is **confirmed**; that WID's positive figure is wrong
 rather than a matter of adults against households is **likely**.
 
+Acciari, Alvaredo and Morelli (2021), comparing countries, write that the French and Spanish wealth series they compare with were
+"bottom-coded at zero (no negative wealth)". That concerns the series as they stood then; whether today's WID figures still are is **unknown**.
+
 ## 2. The poorest fifth looks alike before our steps
 
 The survey's fifth (0.19%) and WID's (0.16%) nearly agree. Our estimate, which adds the missing debt, is about zero or below.

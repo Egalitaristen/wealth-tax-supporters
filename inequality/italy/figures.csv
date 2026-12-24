@@ -83,6 +83,18 @@ SHIW 2022,2022,p0p10,"net wealth (debts x3.33, 30% coverage)",percent of all wea
 SHIW 2022,2022,p0p50,"net wealth (debts x3.33, 30% coverage)",percent of all wealth,3.72
 SHIW 2022,2022,tenth 1,"net wealth (debts x3.33, 30% coverage)","euro, mean",-108140.53
 SHIW 2022,2022,all,"net wealth (debts x3.33, 30% coverage)",percent of households below zero,8.34
+SHIW 2022,2022,p0p1,net wealth (debts by type to the accounts),percent of all wealth,-1.07
+SHIW 2022,2022,p0p5,net wealth (debts by type to the accounts),percent of all wealth,-1.36
+SHIW 2022,2022,p0p10,net wealth (debts by type to the accounts),percent of all wealth,-1.35
+SHIW 2022,2022,p0p50,net wealth (debts by type to the accounts),percent of all wealth,7.52
+SHIW 2022,2022,tenth 1,net wealth (debts by type to the accounts),"euro, mean",-38119.98
+SHIW 2022,2022,all,net wealth (debts by type to the accounts),percent of households below zero,4.36
+SHIW 2022,2022,p0p1,net wealth (debts and financial assets by type to the accounts),percent of all wealth,-0.71
+SHIW 2022,2022,p0p5,net wealth (debts and financial assets by type to the accounts),percent of all wealth,-0.83
+SHIW 2022,2022,p0p10,net wealth (debts and financial assets by type to the accounts),percent of all wealth,-0.81
+SHIW 2022,2022,p0p50,net wealth (debts and financial assets by type to the accounts),percent of all wealth,7.37
+SHIW 2022,2022,tenth 1,net wealth (debts and financial assets by type to the accounts),"euro, mean",-32881.28
+SHIW 2022,2022,all,net wealth (debts and financial assets by type to the accounts),percent of households below zero,3.68
 SHIW 2022,2022,tenth 1,dwellings and property,"euro, mean",578.91
 SHIW 2022,2022,tenth 1,dwellings and property,percent of households,1.31
 SHIW 2022,2022,tenth 2,dwellings and property,"euro, mean",3238.47

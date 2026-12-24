@@ -23,8 +23,8 @@ For each tenth the central figure is the middle of the three. **Our judgement:**
 ## Not done
 
 - The tenths are not re-ranked after the debt step.
-- No case multiplies each household's own debts up, as WID's series does. That gives -EUR 33,000 for the poorest tenth: see
-  `differences.md`.
+- No case multiplies each household's own debts up (about -EUR 33,000 for the poorest tenth). Register matching says much of the missing
+  debt belongs to households that report none: see `differences.md`.
 - Tenths 6 to 10 are not adjusted.
 - Italy is not yet in `../tenths.csv`, so the site's page does not draw it.
 - No rich list is added. The survey's richest tenth holds 52%, the ECB accounts 58%.

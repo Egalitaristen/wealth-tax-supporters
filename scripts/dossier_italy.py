@@ -62,7 +62,7 @@ def groups(rows, rank, value, count=10):
     return [v / size for v in out]
 
 
-def survey_figures(rows):
+def survey_figures(rows, accounts):
     total = sum(h["weight"] for h in rows)
     add = lambda group, item, measure, value: dict(table="SHIW 2022", year=2022, group=group, item=item, measure=measure, value=round(value, 2))
     tenth = [f"tenth {i}" for i in range(1, 11)]
@@ -76,16 +76,26 @@ def survey_figures(rows):
         for label, count, keep in (("top 1%", 100, 1), ("top 5%", 20, 1)):
             top = groups(rows, net, net, count)[-keep]
             yield add(label, f"net wealth ({base})", "percent of all wealth", 100 * top * total / count / sum(net(h) * h["weight"] for h in rows))
-    # every household's debts multiplied up and households ranked again: how inheritance-tax and accounts-based series fill the gap
-    for factor, why in DEBT_FACTORS.items():
-        net = lambda h: BASES["standard"](h) - (factor - 1) * h["PF"]
+    # debts (and, in one test, financial assets) multiplied up household by household, then ranked again
+    totals = {r["INSTR_ASSET"]: abs(float(r["OBS_VALUE"])) * 1e6 for r in accounts if r["DWA_GRP"] == "_Z" and r["UNIT_MEASURE"] == "EUR" and r["OBS_VALUE"]}
+    count = totals["F4X"] / (abs(next(float(r["OBS_VALUE"]) for r in accounts if (r["INSTR_ASSET"], r["UNIT_MEASURE"], r["DWA_GRP"]) == ("F4X", "EUR_R_NH", "_Z"))) * 1e3)
+    mean = lambda key: sum(h[key] * h["weight"] for h in rows) / total
+    mortgages, other = totals["F4B"] / (mean("mortgage") * count), totals["F4X"] / ((mean("PF") - mean("mortgage")) * count)
+    savings = sum(totals[i] for i in ("F2M", "F3", "F5", "F62")) / (mean("AF") * count)
+    by_type = lambda h: (mortgages - 1) * h["mortgage"] + (other - 1) * (h["PF"] - h["mortgage"])
+    tests = {f"debts x{f}, {why}": (lambda h, f=f: (f - 1) * -h["PF"]) for f, why in DEBT_FACTORS.items()}
+    tests["debts by type to the accounts"] = lambda h: -by_type(h)
+    tests["debts and financial assets by type to the accounts"] = lambda h: (savings - 1) * h["AF"] - by_type(h)
+    for name, change in tests.items():
+        net = lambda h: BASES["standard"](h) + change(h)
         whole = sum(net(h) * h["weight"] for h in rows)
         hundredths, means = groups(rows, net, net, 100), groups(rows, net, net)
-        label = f"net wealth (debts x{factor}, {why})"
+        label = f"net wealth ({name})"
         for group, part in (("p0p1", hundredths[:1]), ("p0p5", hundredths[:5]), ("p0p10", hundredths[:10]), ("p0p50", hundredths[:50])):
             yield add(group, label, "percent of all wealth", 100 * sum(part) * total / 100 / whole)
         yield add("tenth 1", label, "euro, mean", means[0])
         yield add("all", label, "percent of households below zero", 100 * sum(h["weight"] for h in rows if net(h) < 0) / total)
+    print(f"accounts over survey: mortgages {mortgages:.2f}, other debt {other:.2f}, financial assets {savings:.2f}")
     standard = BASES["standard"]
     for item, key in (("dwellings and property", "AR1"), ("business", "AR2"), ("valuables", "AR3"), ("vehicles", "BD1"), ("furniture and appliances", "BD2"),
                       ("financial assets", "AF"), ("deposits", "AF1"), ("debts", "PF"), ("mortgages", "mortgage"), ("business loans", "business_debt"),
@@ -131,7 +141,7 @@ def main():
     read = lambda name, url: (folder / name).read_bytes() if folder else fetch(url)
     rows = households(read("ind22_ascii.zip", SHIW))
     accounts = list(csv.DictReader(io.StringIO(read("dwa_it.csv", DWA).decode("utf-8"))))
-    figures = list(survey_figures(rows))
+    figures = list(survey_figures(rows, accounts))
     figures += [dict(table="ECB DWA", year=r["TIME_PERIOD"], group=r["DWA_GRP"], item=f'{r["INSTR_ASSET"]} {r["ACCOUNT_ENTRY"]}', measure=r["UNIT_MEASURE"],
                      value=round(float(r["OBS_VALUE"]), 2)) for r in accounts if r["OBS_VALUE"] and r["UNIT_MEASURE"] in ("EUR", "EUR_R_NH", "PT", "EUR_T")]
     figures += [dict(table="BdI debt", year=2020, group="all", item=item, measure="percent of gross disposable income", value=v)
