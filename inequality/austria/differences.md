@@ -10,38 +10,49 @@ WID ranks adults with wealth split equally; the survey ranks households.
 | Bottom half, share | 3.8% | 3.1% |
 | Richest tenth, share | 51% | 62% |
 
-## 1. WID's poorest tenth is about ten times the survey's: its scaling creates the depth
+## 1. WID's poorest tenth is about ten times the survey's: traced to its recipe
 
-**Confirmed:** WID builds Austria from the household surveys of 2010, 2014 and 2017, split among household members and carried forward. For
-countries with only a survey it multiplies each component by one factor until the totals match the national accounts, and calls this an
-"unconstrained calibration" (Blanchet and Martinez-Toledano, the section on calibration and appendix A.11). Debt is such a component: WID's
-debt total is 3.1 times the survey's.
+**Confirmed**
 
-**Confirmed:** the Austrian National Bank says this step leaves some households with high negative net wealth, and caps it: where a household's
-debt would rise more than its assets, the debt side is held to the asset adjustment, repeated until such values are gone. It calls the effect
-substantial where much is missing (OeNB Report 2024/3, section 3.3).
+- WID's Austrian series is still Blanchet and Martinez-Toledano's, from the surveys of 2010, 2014 and 2017 (Bajard et al. 2026, section A and
+  table A1).
+- The recipe: each part of the survey is multiplied to match a national total; housing, business and financial assets less debts are counted,
+  **cars and valuables are not**; wealth is split among household members (the paper; Technical Note 2021/16, section B.11).
+- WID then rescales every percentile to today's average (`homogenize-all-distributions.do`), so only shares can be compared.
+- WID's public code loads the distribution from a file on the team's own drive (`add-wealth-distribution.do`), so the computation itself
+  cannot be read ([the code](https://github.com/world-inequality-database/wid-world)).
+- The Austrian National Bank says multiplying each part by one factor leaves some households with high negative wealth, and holds the debt
+  side back where that happens (OeNB Report 2024/3, section 3.3). The paper has no such limit.
+- For 2017, WID's totals make debts 2.5 times the survey's and financial assets 4.3 times.
 
-**Confirmed:** WID's own totals are 5.0 times the survey's financial assets and 3.1 times its debt, against 1.0 times everything else (2023,
-1.75 adults per household). So a home whose mortgage is more than a third of its value goes below zero on the home alone.
+**Traced, in simulated households** (`wid_trace.csv`, `../../scripts/wid_trace.py`). The one number we do not have is the paper's national
+figure for homes. With homes at 1.11 times the survey's values, the poorest tenth has WID's share, and the percentiles follow closely:
 
-**Likely:** this is what makes WID's bottom. We do not have the survey's records, so we drew households that match its published figures and
-applied the factors (`wid_scaling.csv`, `../../scripts/wid_scaling_austria.py`). **The households are simulated.**
+| Percentile of adults, as a multiple of the average adult | WID 2017 | Homes x1.11 (fitted) | Homes x1.00 | Homes x1.25 |
+|---|---|---|---|---|
+| 0-1 | -1.29 | -1.36 | -1.50 | -1.21 |
+| 1-2 | -0.32 | -0.34 | -0.41 | -0.28 |
+| 2-3 | -0.15 | -0.15 | -0.19 | -0.12 |
+| 3-4 | -0.09 | -0.07 | -0.09 | -0.05 |
+| 4-5 | -0.05 | -0.03 | -0.04 | -0.01 |
+| 5-6 | -0.03 | -0.01 | -0.01 | 0.00 |
+| 6-7 | -0.01 | 0.00 | 0.00 | 0.00 |
+| 7-8 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 8-9 | 0.00 | 0.01 | 0.01 | 0.01 |
+| 9-10 | 0.00 | 0.01 | 0.01 | 0.01 |
+| **Poorest tenth** | **-0.194** | **-0.194** | **-0.223** | **-0.165** |
 
-| Average per adult, 2023 | Poorest tenth | Range over our variants |
-|---|---|---|
-| Simulated households as the survey records them | -EUR 4,000 | -5,200 to -1,900 |
-| The same, scaled as WID does | -EUR 59,300 | -60,200 to -39,300 |
-| The same, with the central bank's cap (our reading of it) | -EUR 1,800 | -3,000 to +900 |
-| WID | -EUR 51,800 | |
+- The fitted value is 1.07 to 1.16 depending on how much prices rose from 2017 to WID's price year (assumed 28%).
+- So debts are raised about 2.2 times as much as home values. Counting cars would make the tenth shallower (-0.172).
+- Households with a mortgage are given 3 adults (assumed). That shapes the percentiles, not the tenth's average.
+- With a cap on debt like the central bank's, the depth disappears (`wid_scaling.csv`, on 2023 figures).
+- The 2017 households reproduce the survey's poorest fifth (-3,000 per household against -2,900), its second (18,000 against 19,400), P10
+  (3,800 against 2,000) and P20 (9,100 against 8,400).
 
-In the main case the scaled poorest tenth holds 42% of all debt (WID's figure needs at least 16%), and 18% of its households have a mortgage.
-It was under 3% of them before scaling.
+**Likely:** this is what makes WID's bottom. **Unknown:** the paper's figure for homes, and whether the file follows the paper exactly.
 
-**How far the simulation can be trusted.** It reproduces the survey's lower five tenths closely (-7,100, +11,400, +20,600, +37,700 and +95,800
-per household against -4,800, +8,300, +18,000, +36,700 and +84,400), after we set renters' savings at 30% of the average to get there.
-Mortgages come out at a median of EUR 60,000 (survey 68,600) and a mean of 121,000 (104,000). It puts 1.5% of mortgaged households below zero
-(survey 0.7%) and 1.8% of all households (survey 3.9%). Its second tenth after scaling is higher than WID's (12,800 against 4,600 per adult).
-It uses 2023 figures, while WID carries the 2017 pattern forward.
+**Earlier versions of this file** compared euro averages, and counted cars and scaled them with homes. That matched the average but not the
+shape; leaving cars out, as the paper does, removes the mismatch.
 
 **Likely:** WID's figure is too deep. It rests on the missing debt belonging to the households that reported debt, each in proportion. The
 ECB's accounts, scaled to much the same totals, put 53% of all debt on the richest tenth, against about 26% in the survey. On Austrian data,
@@ -63,3 +74,6 @@ table 2). WID's richest tenth, 62%, sits above the survey's 51% as expected.
 
 1. The household records of 2017, to repeat WID's scaling on them instead of on simulated households.
 2. The Chamber of Labour's 2020 study of the missing top (not read).
+
+**Prices.** WID's euro figures are in prices of a recent year, not of the survey year, so the euro comparisons in this file are off by the
+inflation in between. The trace compares shares, which prices do not move.

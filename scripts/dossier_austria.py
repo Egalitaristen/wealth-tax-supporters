@@ -51,6 +51,28 @@ WID_DEBT, WID_FINANCIAL = 31532, 122047  # WID, average household debt and finan
 LTV = [("median loan-to-value", "percent", 19.2), ("loan-to-value 90 percent or more", "percent of holders", 3.6)]
 
 
+# ECB survey statistical tables, wave 2017 (tables A2, B1, B2, C1, C2, D1, D2, E1, E2, E3, F1, F2, F3): what the 2017 simulation is built from
+_P, _M, _S, _E = "percent holding", "thousand euro, median among holders", "percent", "thousand euro"
+ECB17 = [(g, i, m, v) for i, g, m, v in [
+    ("mean total assets", "all", _E, 269.0), ("mean debt", "indebted", _E, 57.3), ("households with debt", "all", _S, 32.7),
+    ("mean net wealth", "all", _E, 250.3), ("real assets in all assets", "all", _S, 85.6), ("financial assets in all assets", "all", _S, 14.4),
+    ("main residence in real assets", "all", _S, 57.7), ("other property in real assets", "all", _S, 16.8),
+    ("vehicles in real assets", "all", _S, 4.5), ("business in real assets", "all", _S, 20.0),
+    ("main residence", "all", _P, 45.9), ("other property", "all", _P, 13.0), ("vehicles", "all", _P, 78.7),
+    ("business", "all", _P, 7.0), ("financial assets", "all", _P, 99.7), ("home mortgage", "all", _P, 15.6),
+    ("non-mortgage debt", "all", _P, 20.3), ("main residence", "all", _M, 250.0), ("other property", "all", _M, 123.7),
+    ("vehicles", "all", _M, 8.0), ("business", "all", _M, 108.1), ("financial assets", "all", _M, 15.5),
+    ("home mortgage", "all", _M, 64.8), ("non-mortgage debt", "all", _M, 2.3), ("home mortgage in all debt", "all", _S, 81.9),
+    ("non-mortgage debt in all debt", "all", _S, 11.9), ("median loan-to-value, home", "all", _S, 24.0),
+    ("90th percentile loan-to-value, home", "all", _S, 67.9), ("households below zero", "all", _S, 3.9),
+    ("net wealth, P10", "all", _E, 2.0), ("net wealth, P20", "all", _E, 8.4),
+    ("net wealth, mean", "0-20%", _E, -2.9), ("net wealth, mean", "20-40%", _E, 19.4)]]
+
+
+# WID data page 2017: the poorest tenth percentile by percentile, euros per adult
+WID_PERCENTILES = (-327930, -80851, -38790, -22499, -13276, -6279, -2347, -420, 23, 404)
+
+
 def row(table, year, group, item, measure, value):
     return dict(table=table, year=year, group=group, item=item, measure=measure, value=value)
 
@@ -165,7 +187,9 @@ def main():
     for item, (share, value) in HOLD.items():
         figures += [row("OeNB HFCS 2023", 2023, "all", item, "percent holding", share), row("OeNB HFCS 2023", 2023, "all", item, "euro, mean among holders", value)]
     figures += [row("Kennickell et al 2021", 2017, g, i, "percent", v) for g, i, v in MOP]
+    figures += [row("ECB tables 2017", 2017, g, i, m, v) for g, i, m, v in ECB17]
     figures += [row("asb report", 2025, "over-indebted", i, m, v) for i, m, v in ASB]
+    figures += [row("wid-data", 2017, f"p{i}p{i + 1}", "average net wealth per adult", "euro", v) for i, v in enumerate(WID_PERCENTILES)]
     for year, values in WID.items():
         for (group, _), value in zip(WID_GROUPS + (("p0p100", 1),), values):
             figures.append(row("wid-data", year, group, "average net wealth per adult", "euro", value))

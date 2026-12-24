@@ -1,0 +1,11 @@
+component,standard,household_survey,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business assets,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,Counted,None,
+"Jewellery, art and valuables",Left out,Counted at the household's own estimate,Removed in our estimate from the survey's own shares and medians,Small
+Voluntary pensions and life insurance,Left out,Counted,Removed in our estimate from the survey's own shares and medians,Small
+State and occupational pensions,Left out,Left out,None,
+Debts,"All, never netted or floored",As answered,Below the loans in the national accounts,Survey figure too high at the bottom
+Very rich households,Counted,Survey only; no list added,Missed,Top shares likely too low
+Unit,Household,Household,None,
+Groups,Tenths,Fifths and two top tenths,The two poorest tenths are modelled from limits,A few thousand euros either way

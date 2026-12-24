@@ -51,13 +51,27 @@ for name, key in (("WID_DEBT", "average household debt per adult"), ("WID_FINANC
                   ("WID_NET", "average net wealth per adult")):
     if getattr(sim, name) != wid[(key, "p0p100")]:
         problems.append(f"the simulation's {name} is not the figure in figures.csv")
+medians = {r["item"]: float(r["value"]) * 1000 for r in figures
+           if r["table"] == "ECB tables 2017" and r["measure"] == "thousand euro, median among holders"}
+for name, item in (("home", "main residence"), ("vehicles", "vehicles"), ("other property", "other property"), ("business", "business"),
+                   ("financial", "financial assets"), ("unsecured", "non-mortgage debt")):
+    if abs(sim.ITEMS_2017[name][1] - medians[item]) > 1:
+        problems.append(f"2017: the simulation's {name} median is not the table's")
+for i, value in enumerate(sim.WID_PERCENTILES_2017):
+    if not any(r["table"] == "wid-data" and r["group"] == f"p{i}p{i + 1}" and float(r["value"]) == value for r in figures):
+        problems.append(f"the simulation's WID percentile {i} is not in figures.csv")
 runs = read("wid_scaling.csv")
-if len(runs) != 3 * len(sim.VARIANTS) + 1:
+if len(runs) != 3 * (len(sim.VARIANTS) + len(sim.VARIANTS_2017)) + 2:
     problems.append("wid_scaling.csv is not a full run")
+
+# the trace gives WID's share at the fitted home value
+trace = {r["variant"]: r for r in read("wid_trace.csv")}
+if abs(float(trace["fitted to WID's share"]["poorest_tenth"]) - float(trace["WID 2017"]["poorest_tenth"])) > 0.002:
+    problems.append("wid_trace.csv: the fitted row does not give WID's share")
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
-problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv", "wid_scaling.csv")
+problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv", "wid_scaling.csv", "wid_trace.csv")
              if len({len(r) for r in csv.reader(open(HERE / name, encoding="utf-8", newline=""))}) != 1]
 
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(read('wid.csv'))} WID values")
