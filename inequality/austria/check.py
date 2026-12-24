@@ -1,0 +1,41 @@
+"""Checks that the Austrian files hang together. Run: python inequality/austria/check.py"""
+import csv
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
+figures, sources, estimate = read("figures.csv"), read("sources.csv"), read("estimate.csv")
+problems = []
+
+
+def total(item):
+    """The all-household mean of an item, from the ten tenths read off the 2023 chart."""
+    values = [float(r["value"]) for r in figures if r["item"] == item and r["measure"] == "euro, mean, read from chart"]
+    return sum(values) / 10 if len(values) == 10 else float("nan")
+
+
+held = lambda item: (lambda v: v["percent holding"] * v["euro, mean among holders"] / 100)(
+    {r["measure"]: float(r["value"]) for r in figures if r["item"] == item and r["table"] == "OeNB HFCS 2023"})
+# the chart readings must give back the report's own totals
+for item, expected, slack in (("net wealth", 336000, 0.02), ("secured debt", held("secured debt"), 0.02), ("unsecured debt", held("unsecured debt"), 0.1)):
+    if not abs(total(item) / expected - 1) <= slack:
+        problems.append(f"chart {item}: the tenths average {total(item):.0f}, the report has {expected:.0f}")
+
+printed = [float(r["value"]) for r in figures if r["table"] == "OeNB HFCS 2021" and r["measure"] == "euro, mean"]
+if len(printed) != 10 or abs(sum(printed) / 10 - 293000) > 1500:
+    problems.append("the 2021 tenths do not average the report's mean")
+
+for tenth in {r["tenth"] for r in estimate}:
+    rows = {r["step"]: r for r in estimate if r["tenth"] == tenth}
+    for case in ("deepest", "central", "shallowest"):
+        added = sum(float(r[case]) for s, r in rows.items() if s != "Our estimate")
+        if abs(added - float(rows["Our estimate"][case])) > 150:  # steps are rounded to the hundred
+            problems.append(f"{tenth} {case}: the steps add to {added:.0f}")
+
+known = {s["id"] for s in sources}
+problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
+problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv")
+             if len({len(r) for r in csv.reader(open(HERE / name, encoding="utf-8", newline=""))}) != 1]
+
+print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(read('wid.csv'))} WID values")
+raise SystemExit(1 if problems else 0)
