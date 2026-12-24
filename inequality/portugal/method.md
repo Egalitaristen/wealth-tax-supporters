@@ -8,9 +8,9 @@ figures count voluntary pension plans and valuables, which our standard leaves o
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest fifth | -6,100 | **-3,600** | -1,100 |
-| Poorest tenth, modelled | -19,900 | **-11,000** | -2,000 |
-| Second tenth, modelled | -5,200 | **+3,700** | +12,700 |
+| Poorest fifth | -7,600 | **-4,400** | -1,100 |
+| Poorest tenth, modelled | -21,400 | **-11,800** | -2,000 |
+| Second tenth, modelled | -6,700 | **+2,900** | +12,700 |
 
 Euros per household, 2024. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 
@@ -47,6 +47,15 @@ little above. Our central cases agree in sign. No amounts are published for sing
 
 **Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 22,900 per household; the survey publishes no average to
 set against it.
+
+## Unpaid tax
+
+All debtors owed the tax authority EUR 27.9bn at the end of 2025, of which 36% is classed as uncollectable (a press report of the
+authority's figures). We take individuals to owe 38% of the rest, their share in Italy and Greece: EUR 1,500 per household. Added: deep
+-EUR 1,500, central -800. Social security arrears were not found.
+
+**The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
+over all households, since nothing published says who owes it. Deep: all of it. Shallow: nothing. Central: the middle.
 
 ## Not done
 

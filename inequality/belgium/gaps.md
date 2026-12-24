@@ -9,3 +9,4 @@
 | Why WID's bottom is zero | | Apostel (2025), National Bank of Belgium Working Paper 477, not read |
 | Leasing | To record it beside the headline | Not searched |
 | A top estimate with the richest families added | The survey's top is low | The accounts add one; a rich list not yet read |
+| Tax and social security arrears of individuals | Other European estimates count them; this one does not | No total found; tax administration |

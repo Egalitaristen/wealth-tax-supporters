@@ -4,7 +4,7 @@ WID ranks adults with a couple's wealth split equally; we rank households.
 
 | Share of net wealth, 2022 | Survey, our standard | Our estimate | Accounts (ECB) | WID |
 |---|---|---|---|---|
-| Poorest tenth | 0.00% | about -0.2% | not published | -2.64% |
+| Poorest tenth | 0.00% | about -0.4% | not published | -2.64% |
 | Bottom half | 10% | about 9% | 7.8% | 2.5% |
 | Richest tenth | 52% | | 58% | 56% |
 
@@ -42,7 +42,7 @@ equally (an adjustment near zero in the poorest tenth), and carries it forward f
   leaves out cars, which would raise it.
 
 Our own test (`figures.csv`) multiplies the survey's debts up where they are. A factor near 3 gives figures like WID's, and about EUR 33,000 of
-net debt in the poorest tenth at the accounts' total. Our estimate (-EUR 5,500) keeps the debt spread; the proportional case is not in its
+net debt in the poorest tenth at the accounts' total. Our estimate (-EUR 5,500 before unpaid tax) keeps the debt spread; the proportional case is not in its
 range.
 
 ## 3. WID stops moving from 2016

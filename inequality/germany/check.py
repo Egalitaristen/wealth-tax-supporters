@@ -1,8 +1,13 @@
 """Checks that the German files hang together. Run: python inequality/germany/check.py"""
 import csv
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(HERE.parent.parent / "scripts"))
+import arrears_step  # noqa: E402
+
 read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
 figures, sources, estimate = read("figures.csv"), read("sources.csv"), read("estimate.csv")
 f = {(r["table"], r["year"], r["group"], r["item"], r["measure"]): float(r["value"]) for r in figures}
@@ -23,6 +28,8 @@ for fifth in {r["fifth"] for r in estimate}:
             problems.append(f"{fifth} {case}: the steps add to {total:.0f}")
     if float(rows["Published by the survey"]["central"]) != round(net(fifth), -2):
         problems.append(f"{fifth}: the published figure is not the survey's")
+
+problems += arrears_step.check("germany", estimate)  # unpaid tax, by the one rule for every country
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures})

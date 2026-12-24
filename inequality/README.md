@@ -10,7 +10,7 @@ Net wealth by tenth of households, with negative wealth left in. Page: `/wealth-
 | `fifths.csv` | The euro-area survey by country in fifths (ECB HFCS), written by `python scripts/fetch_hfcs.py` (needs pymupdf). |
 | `tops.csv`, `lines.csv` | The top groups and wealth above set sums, written by `python scripts/fetch_tops.py`; the US has the Forbes 400 added. |
 | `countries.json` | What each source is and counts. |
-| `arrears.csv`, `arrears.md` | Unpaid tax and social security by country, and what counting it would do. Only Greece's estimate counts it so far. |
+| `arrears.csv`, `arrears.md` | Unpaid tax and social security by country, and what counting it would do. Every European estimate and the US one count it by one rule (`scripts/arrears_step.py`). |
 | `europe.json` | The European countries whose estimate of the bottom groups is shown from their own file (`<country>/estimate.csv`). |
 | `adjustments.csv` | Debts a source does not record, by tenth: a low, central and high total and share. `basis` says whether it is sourced or an assumption. |
 

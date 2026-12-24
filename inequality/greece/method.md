@@ -8,9 +8,9 @@ of the debt that exists, and no unpaid tax or social security at all.
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest fifth | -14,400 | **-6,000** | +2,500 |
-| Poorest tenth, modelled | -26,300 | **-12,300** | +1,900 |
-| Second tenth, modelled | -13,800 | **+300** | +14,400 |
+| Poorest fifth | -12,900 | **-5,300** | +2,500 |
+| Poorest tenth, modelled | -24,800 | **-11,600** | +1,900 |
+| Second tenth, modelled | -12,300 | **+1,000** | +14,400 |
 
 Euros per household, 2025. The range is wide because nobody publishes which households owe Greece's unpaid tax. The fifth is **grade C**,
 the tenths **grade D**.
@@ -55,15 +55,18 @@ These are debts, and in Greece they are very large. The survey does not ask abou
 **Nothing published says which households owe them**, so every household takes the same average (4.56 million households, the accounts'
 count). This is an assumption, not a measurement.
 
-- **Shallow:** only individuals' tax debts below EUR 10,000 (EUR 3.6bn, owed by 3.1 million people): **EUR 800** a household.
-- **Deep:** all of it: **EUR 15,100**.
-- **Central:** the midpoint: **EUR 7,900**.
+**The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
+over all households, since nothing published says who owes it. Deep: all of it. Shallow: only individuals' tax debts below EUR 10,000. Central: the middle.
+
+- **Written off:** 15% of overdue tax is owed by insolvent debtors (EUR 8bn of 53bn) and is taken off what individuals owe the tax office.
+  No such share is published for social security.
+- **Shallow:** individuals' tax debts below EUR 10,000 (EUR 3.6bn, owed by 3.1 million people): **EUR 800** a household.
+- **Deep:** all that is not written off: **EUR 13,600**.
+- **Central:** the midpoint: **EUR 7,200**.
 
 What could make it too deep: much of the debt is old and will never be collected (the tax office gets 92% of what it collects from EUR 26bn
-of the debts, companies' included); some belongs to the dead or insolvent; a sole trader may already have subtracted it from the value of
-the business. What could make it too shallow: the people who cannot pay are likely to be poorer than average.
-
-The other country files do not add tax arrears; we have not looked for them there.
+of the debts, companies' included); some belongs to the dead; a sole trader may already have subtracted it from the value of the business.
+What could make it too shallow: the people who cannot pay are likely to be poorer than average.
 
 ## Cross-check
 

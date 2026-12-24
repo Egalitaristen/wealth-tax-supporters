@@ -25,9 +25,17 @@ end of 2024. The survey's unsecured and other secured debt for the two poorest q
 Three cases: that amount; the same in proportion to the debt each group reports (EUR 3,600); and nothing, since the accounts' line also holds
 sole traders' business loans. **Our judgement:** the choice of cases.
 
+## Step 4: unpaid tax
+
+All debtors owed the tax agency EUR 48.8bn at the end of 2024 (a press report of the agency's data). We take individuals to owe 38% of it,
+their share in Italy and Greece: EUR 1,000 per household. Added: deep -EUR 1,000, central -500.
+
+**The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
+over all households, since nothing published says who owes it. Deep: all of it. Shallow: nothing. Central: the middle.
+
 ## What this gives
 
-The poorest tenth: about -EUR 8,400 (-10,100 to -3,400). The poorest quarter: about +EUR 6,400. The quarter is too wide to show who is below
+The poorest tenth: about -EUR 8,900 (-11,100 to -3,400). The poorest quarter: about +EUR 5,900. The quarter is too wide to show who is below
 zero: in the European tables, 5.3% of households are (2022 survey).
 
 ## Not done
