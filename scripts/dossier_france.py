@@ -1,0 +1,148 @@
+"""France's household wealth breakdowns into inequality/france/figures.csv, and our estimate for the two poorest fifths into estimate.csv.
+
+Read: INSEE's Insee Focus 371 workbook and seven tables from its 2023-2024 wealth survey (Excel, needs openpyxl), and the ECB's
+distributional wealth accounts for France (CSV). The published fifths come from ../fifths.csv (the same survey, as the ECB tabulates it).
+With a folder as argument the files are read from it instead of being fetched. The Banque de France figures are typed in from its
+2025 over-indebtedness report.
+"""
+import csv
+import io
+import sys
+import urllib.request
+from pathlib import Path
+
+import openpyxl
+
+ROOT = Path(__file__).resolve().parent.parent / "inequality"
+OUT = ROOT / "france"
+FOCUS = "https://www.insee.fr/fr/statistiques/fichier/8672665/IF371.xlsx"
+TABLE = "https://www.insee.fr/fr/statistiques/fichier/8736842/{}.xlsx"
+TABLES = ["hvp_mtmoymed_patbrut_patnet", "hvp_mtpatbrut_composante", "hvp_mtpatbrut_composante_det", "hvp_distrib_composante",
+          "hvp_txdetention", "hvp_mtendett_composante_det", "hvp_partmenage_endett_motif"]
+DWA = "https://data-api.ecb.europa.eu/service/data/DWA/Q.FR........?startPeriod=2023-Q2&endPeriod=2024-Q1&format=csvdata"
+FIELDS = ["table", "year", "group", "item", "measure", "value"]
+TENTHS = ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G10"]  # tenths of GROSS wealth
+# Banque de France, over-indebtedness 2025 (households filing for debt relief)
+FILINGS = {("filings", "count"): 148013, ("debt excluding property loans, median", "euro"): 17951, ("debt excluding property loans, mean", "euro"): 30746,
+           ("total debt", "million euro"): 5000, ("consumer debt, share of total", "percent"): 44}
+
+
+def fetch(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "household-wealth-fetch/1.0"})
+    with urllib.request.urlopen(request, timeout=180) as r:
+        return r.read()
+
+
+def book(data):
+    return openpyxl.load_workbook(io.BytesIO(data), data_only=True)
+
+
+def clean(v):
+    return " ".join(str(v).split())
+
+
+def by_gross_tenth(data, name):
+    """The sheet split by tenth of gross wealth: every block of it, one row per group and column."""
+    sheet = book(data)[("PATBRUT")]
+    header, seen = None, 0
+    for r in sheet.iter_rows(values_only=True):
+        cells = [c for c in r if c not in (None, "")]
+        if len(cells) < 2:
+            continue
+        if isinstance(cells[0], str) and all(isinstance(c, str) for c in cells):
+            header = [clean(c) for c in cells]
+            continue
+        label, values = clean(cells[0]), cells[1:]
+        if header is None or not all(isinstance(v, (int, float)) for v in values):
+            continue
+        columns = header[-len(values):]
+        if label.startswith("Entre le 9") and "95" in label:
+            group = "P90-P95"
+        elif label.startswith("Entre le 95"):
+            group = "P95-P99"
+        elif "99" in label:
+            group = "top 1%"
+        elif label == "Ensemble":
+            group = "all"
+        else:
+            group = TENTHS[seen % 10]
+            seen += 1
+        for column, v in zip(columns, values):
+            yield dict(table=name, year=2024, group=group, item=column, measure="as published", value=round(v, 2))
+
+
+def thresholds(data):
+    for r in book(data)["Figure 1"].iter_rows(values_only=True):
+        cells = [c for c in r if c not in (None, "")]
+        if len(cells) == 3 and isinstance(cells[1], (int, float)):
+            for item, v in zip(("Gross wealth", "Net wealth"), cells[1:]):
+                yield dict(table="IF371 fig 1", year=2024, group=clean(cells[0]), item=item, measure="euro, threshold", value=v)
+
+
+def accounts(data):
+    for r in csv.DictReader(io.StringIO(data.decode("utf-8"))):
+        if r["OBS_VALUE"] and r["UNIT_MEASURE"] in ("EUR", "EUR_R_NH", "PT", "EUR_T"):
+            unit = {"EUR": "million euro", "EUR_R_NH": "thousand euro per household", "PT": "percent", "EUR_T": "thousand euro, threshold"}[r["UNIT_MEASURE"]]
+            yield dict(table="ECB DWA", year=r["TIME_PERIOD"], group=r["DWA_GRP"], item=f'{r["INSTR_ASSET"]} {r["ACCOUNT_ENTRY"]}', measure=unit,
+                       value=round(float(r["OBS_VALUE"]), 2))
+
+
+def estimate(figures):
+    rows = {(r["table"], r["group"], r["item"]): float(r["value"]) for r in figures if r["table"] != "ECB DWA"}
+    find = lambda table, group, *words: next(v for (t, g, i), v in rows.items() if t == table and g == group and all(w in i for w in words))
+    det, debt = "hvp_mtpatbrut_composante_det", "hvp_mtendett_composante_det"
+    consumer, retirement = {}, {}
+    for g in TENTHS[:5]:
+        consumer[g] = find(debt, g, "Montant moyen") * find(debt, g, "pour la consommation") / 100
+        retirement[g] = find(det, g, "Montant moyen") * find(det, g, "épargne retraite") / 100
+    survey_half = sum(consumer.values()) / 5
+    dwa = {(r["year"], r["item"], r["measure"]): float(r["value"]) for r in figures if r["table"] == "ECB DWA" and r["group"] == "B50"}
+    quarters = ["2023-Q2", "2023-Q3", "2023-Q4", "2024-Q1"]
+    loans = -sum(dwa[(q, "F4X L", "thousand euro per household")] for q in quarters) / 4 * 1000
+    gap = loans - survey_half
+    published = {r["group"]: float(r["mean"]) for r in csv.DictReader(open(ROOT / "fifths.csv", encoding="utf-8")) if r["country"] == "FR"}
+    for fifth, label, tenths in (("0-20%", "Bottom 20%", TENTHS[:2]), ("20-40%", "20-40%", TENTHS[2:4])):
+        as_survey = gap * sum(consumer[g] for g in tenths) / 2 / survey_half
+        low, high = sorted([gap, as_survey])
+        pension = sum(retirement[g] for g in tenths) / 2
+        base = published[label]
+        steps = [("Published by the survey", base, base, base), ("Retirement savings removed", -pension, -pension, -pension),
+                 ("Debt the survey misses", -high, -(low + high) / 2, -low)]
+        for item, deep, central, shallow in steps + [("Our estimate", *[sum(s[i] for s in steps) for i in (1, 2, 3)])]:
+            yield dict(year=2024, fifth=fifth, step=item, deepest=round(deep, -2) or 0, central=round(central, -2) or 0, shallowest=round(shallow, -2) or 0)
+    print(f"bottom half: accounts {loans:.0f}, survey {survey_half:.0f}, gap {gap:.0f} per household")
+
+
+def write(name, rows):
+    with open(OUT / name, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(f"{len(rows)} rows written to {OUT / name}")
+
+
+def main():
+    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else None
+    read = lambda name, url: (folder / name).read_bytes() if folder else fetch(url)
+    figures = list(thresholds(read("IF371.xlsx", FOCUS)))
+    for name in TABLES:
+        if name != "hvp_distrib_composante":
+            figures += list(by_gross_tenth(read(name + ".xlsx", TABLE.format(name)), name))
+    header = None
+    for r in book(read("hvp_distrib_composante.xlsx", TABLE.format("hvp_distrib_composante"))).worksheets[0].iter_rows(values_only=True):
+        cells = [c for c in r if c not in (None, "")]
+        if cells and clean(cells[0]) == "Indicateur":
+            header = [clean(c) for c in cells]
+        elif header and len(cells) == len(header) and isinstance(cells[1], (int, float)):
+            figures += [dict(table="hvp_distrib_composante", year=2024, group=clean(cells[0]), item=c, measure="as published", value=v)
+                        for c, v in zip(header[1:], cells[1:])]
+    figures += list(accounts(read("dwa_fr.csv", DWA)))
+    figures += [dict(table="BdF 2025", year=2025, group="households filing for debt relief", item=item, measure=unit, value=v)
+                for (item, unit), v in FILINGS.items()]
+    OUT.mkdir(parents=True, exist_ok=True)
+    write("figures.csv", [{k: r[k] for k in FIELDS} for r in figures])
+    write("estimate.csv", list(estimate(figures)))
+
+
+if __name__ == "__main__":
+    main()
