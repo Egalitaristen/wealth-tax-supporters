@@ -731,6 +731,8 @@ ECB DWA,2023-Q4,_Z,ADA _Z,PT,9.53
 ECB DWA,2023-Q4,B50,NWA _Z,PT,3.19
 ECB DWA,2023-Q4,T10,NWA _Z,PT,62.33
 ECB DWA,2023-Q4,T5,NWA _Z,PT,50.97
+ECB DWA,2023-Q4,D1,"net wealth, our reconstruction, assets split as in the survey",euro per household,-11900.0
+ECB DWA,2023-Q4,D1,"net wealth, our reconstruction, assets solved from the debt total",euro per household,-8700.0
 OeNB HFCS 2023,2023,all,mean net wealth,euro,336000
 OeNB HFCS 2023,2023,all,median net wealth,euro,125000
 OeNB HFCS 2023,2023,all,households with debt,percent,30
@@ -739,6 +741,8 @@ OeNB HFCS 2023,2023,secured debt,households below zero,percent,0.7
 OeNB HFCS 2023,2023,bottom 50%,share of net wealth,percent,3.8
 OeNB HFCS 2023,2023,top 10%,share of net wealth,percent,51.4
 OeNB HFCS 2023,2023,top 1%,share of net wealth,percent,16.8
+OeNB HFCS 2021,2021,mortgage holders,median loan-to-value,percent,19.2
+OeNB HFCS 2021,2021,mortgage holders,loan-to-value 90 percent or more,percent of holders,3.6
 OeNB HFCS 2023,2023,all,vehicles,percent holding,80.5
 OeNB HFCS 2023,2023,all,vehicles,"euro, mean among holders",17600
 OeNB HFCS 2023,2023,all,other valuables,percent holding,18.0
@@ -837,3 +841,4 @@ wid-data,2024,p0p50,average net wealth per adult,euro,16535
 wid-data,2024,p90p100,average net wealth per adult,euro,1637418
 wid-data,2024,p0p100,average net wealth per adult,euro,265416
 wid-data,2023,p0p100,average household debt per adult,euro,31532
+wid-data,2023,p0p100,average financial assets per adult,euro,122047

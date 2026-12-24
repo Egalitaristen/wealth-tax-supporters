@@ -27,6 +27,7 @@ HOLD = {"vehicles": (80.5, 17600), "other valuables": (18.0, 10100), "voluntary 
 # Each tenth's mean as a multiple of the all-household mean. Not published for Austria: pensions and life insurance (lower, higher) from
 # the German survey's fifths, valuables from the Spanish survey's quarters, as in the Belgian file
 PATTERN = {"0-10%": ((0.037, 0.053), 0.118), "10-20%": ((0.157, 0.231), 0.294)}
+LOWER_HALF = ("0-10%", "10-20%", "20-30%", "30-40%", "40-50%")
 # 2023 report: text and tables
 TEXT23 = [("all", "mean net wealth", "euro", 336000), ("all", "median net wealth", "euro", 125000), ("all", "households with debt", "percent", 30),
           ("unsecured debt only", "households below zero", "percent", 25.1), ("secured debt", "households below zero", "percent", 0.7),
@@ -45,7 +46,9 @@ WID = {2010: (-87608, 1872, 5490, 1481106, 241750), 2011: (-80952, 2059, 7125, 1
        2019: (-50771, 4556, 16605, 1619537, 264035), 2020: (-52421, 4707, 17161, 1660684, 271590), 2021: (-55157, 4952, 18052, 1772455, 288238),
        2022: (-54254, 4871, 17763, 1738932, 283121), 2023: (-51766, 4648, 16948, 1671442, 271359), 2024: (-50503, 4535, 16535, 1637418, 265416)}
 WID_GROUPS = (("p0p10", 0.1), ("p10p20", 0.1), ("p0p50", 0.5), ("p90p100", 0.1))
-WID_DEBT = 31532  # WID, average household debt per adult, 2023
+WID_DEBT, WID_FINANCIAL = 31532, 122047  # WID, average household debt and financial assets per adult, 2023
+# 2021 report, table A6b: mortgages on the main home against its value
+LTV = [("median loan-to-value", "percent", 19.2), ("loan-to-value 90 percent or more", "percent of holders", 3.6)]
 
 
 def row(table, year, group, item, measure, value):
@@ -91,12 +94,41 @@ def accounts(text):
                       round(float(r["OBS_VALUE"]), 2))
 
 
+def half_of_households(figures):
+    """Non-mortgage debt per household in the poorest half: the accounts' figure, and the survey's from the five lower tenths."""
+    accounts_half = next(-r["value"] * 1000 for r in figures if r["table"] == "ECB DWA" and r["group"] == "B50"
+                         and r["item"] == "F4X L" and r["measure"] == "EUR_R_NH")
+    survey_half = sum(r["value"] for r in figures if r["item"] == "unsecured debt" and r["measure"] == "euro, mean, read from chart"
+                      and r["group"] in LOWER_HALF) / 5
+    return accounts_half, survey_half
+
+
+def reconstruction(figures):
+    """The accounts' own poorest tenth. They publish only its debt as a share of its assets; assets are split with the survey's help."""
+    value = lambda group, item, measure: next(r["value"] for r in figures if r["table"] == "ECB DWA" and r["group"] == group
+                                              and r["item"] == item and r["measure"] == measure and r["year"] == "2023-Q4")
+    ratio = {f"D{i}": value(f"D{i}", "ADA _Z", "PT") / 100 for i in range(1, 6)}
+    assets, debts = value("B50", "F_NNA A", "EUR") * 1e6, -value("B50", "F_NNA L", "EUR") * 1e6
+    households = -value("B50", "F4X L", "EUR") / -value("B50", "F4X L", "EUR_R_NH") * 1000  # in the poorest half
+    gross = [sum(r["value"] * (1 if r["item"] in ("net wealth", "secured debt", "unsecured debt") else 0) for r in figures
+                 if r["measure"] == "euro, mean, read from chart" and r["group"] == g) for g in LOWER_HALF]
+    shape = [g / sum(gross) for g in gross]
+    # way 1: all five tenths split as in the survey. Way 2: tenths two to five split as in the survey, the first solved from the debt total
+    first = shape[0] * assets
+    rest = sum(shape[1:])
+    per_unit = sum(ratio[f"D{i + 1}"] * shape[i] for i in range(1, 5)) / rest
+    solved = (debts - per_unit * assets) / (ratio["D1"] - per_unit)
+    for way, a in (("assets split as in the survey", first), ("assets solved from the debt total", solved)):
+        yield row("ECB DWA", "2023-Q4", "D1", f"net wealth, our reconstruction, {way}", "euro per household",
+                  round(a * (1 - ratio["D1"]) / (households / 5), -2))
+
+
 def estimate(figures):
-    loans = [r for r in figures if r["table"] == "ECB DWA" and r["item"] == "F4X L" and r["measure"] == "EUR_R_NH"]
-    everyone, half = (next(-r["value"] * 1000 for r in loans if r["group"] == g) for g in ("_Z", "B50"))
+    accounts_half, survey_half = half_of_households(figures)
+    gap = accounts_half - survey_half  # non-mortgage debt the survey misses, per household of the poorest half
     mean = lambda item: HOLD[item][0] / 100 * HOLD[item][1]
-    survey = mean("unsecured debt")
-    deep, shallow = everyone - survey, max(half - survey, 0)
+    # shallow: the gap falls evenly on the poorest half. Deep: all of it on the poorest tenth, or on the poorest fifth for the second
+    deepest_share = {"0-10%": 5, "10-20%": 2.5}
     net = {r["group"]: r["value"] for r in figures if r["table"] == "OeNB HFCS 2023" and r["item"] == "net wealth"}
     pensions = mean("voluntary pension plans") + mean("life insurance")
     for tenth, ((less, more), goods) in PATTERN.items():
@@ -104,11 +136,11 @@ def estimate(figures):
         steps = [("Published by the survey", (net[tenth],) * 3),
                  ("Voluntary pensions and life insurance removed", (-pensions * more, -pensions * (less + more) / 2, -pensions * less)),
                  ("Jewellery and other valuables removed", (-goods,) * 3),
-                 ("Debt the survey misses", (-deep, -(deep + shallow) / 2, -shallow))]
+                 ("Debt the survey misses", (-gap * deepest_share[tenth], -gap * (deepest_share[tenth] + 1) / 2, -gap))]
         steps.append(("Our estimate", tuple(sum(v[i] for _, v in steps) for i in range(3))))
         for step, (d, c, s) in steps:
             yield dict(year=2023, tenth=tenth, step=step, deepest=round(d, -2) or 0, central=round(c, -2) or 0, shallowest=round(s, -2) or 0)
-    print(f"accounts: all {everyone:.0f}, poorest half {half:.0f}; survey {survey:.0f} per household")
+    print(f"poorest half, non-mortgage debt per household: accounts {accounts_half:.0f}, survey {survey_half:.0f}")
 
 
 def write(name, rows):
@@ -127,7 +159,9 @@ def main():
         with urllib.request.urlopen(urllib.request.Request(DWA, headers={"User-Agent": "household-wealth-fetch/1.0"}), timeout=180) as r:
             text = r.read().decode("utf-8")
     figures = list(chart(folder)) + list(table2021(folder)) + list(accounts(text))
+    figures += list(reconstruction(figures))
     figures += [row("OeNB HFCS 2023", 2023, g, i, m, v) for g, i, m, v in TEXT23]
+    figures += [row("OeNB HFCS 2021", 2021, "mortgage holders", i, m, v) for i, m, v in LTV]
     for item, (share, value) in HOLD.items():
         figures += [row("OeNB HFCS 2023", 2023, "all", item, "percent holding", share), row("OeNB HFCS 2023", 2023, "all", item, "euro, mean among holders", value)]
     figures += [row("Kennickell et al 2021", 2017, g, i, "percent", v) for g, i, v in MOP]
@@ -136,6 +170,7 @@ def main():
         for (group, _), value in zip(WID_GROUPS + (("p0p100", 1),), values):
             figures.append(row("wid-data", year, group, "average net wealth per adult", "euro", value))
     figures.append(row("wid-data", 2023, "p0p100", "average household debt per adult", "euro", WID_DEBT))
+    figures.append(row("wid-data", 2023, "p0p100", "average financial assets per adult", "euro", WID_FINANCIAL))
     OUT.mkdir(parents=True, exist_ok=True)
     write("figures.csv", [{k: r[k] for k in FIELDS} for r in figures])
     write("estimate.csv", list(estimate(figures)))

@@ -8,8 +8,8 @@ which our standard leaves out.
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -17,600 | **-12,400** | -7,200 |
-| Second tenth | -6,100 | **-700** | +4,800 |
+| Poorest tenth | -12,700 | **-9,700** | -6,700 |
+| Second tenth | +2,400 | **+3,800** | +5,200 |
 
 Euros per household, 2023.
 
@@ -32,17 +32,24 @@ valuables, the second 16% to 23% and 29%. This takes about EUR 500 from the poor
 
 ## Debt the survey misses
 
-- Survey, non-mortgage (unsecured) debt per household: EUR 1,800.
-- ECB distributional accounts, end of 2023, loans other than for house purchase: EUR 14,000 per household, EUR 3,700 in the poorest half.
+Non-mortgage debt per household of the poorest half, end of 2023:
 
-Two cases and their midpoint: the whole national gap spread evenly (EUR 12,200), or the poorest half's accounts figure less the survey's
-average (EUR 1,900).
+- Survey (the five lower tenths of chart 6): EUR 2,200.
+- ECB distributional accounts: EUR 3,700.
 
-**The deep case is very deep.** The accounts' household sector includes the self-employed, whose business loans the survey nets inside the
-value of the business. It should be read as a limit.
+The gap of EUR 1,500 per household of the poorest half is placed three ways. **Shallow:** evenly over the poorest half. **Deep:** all of it on
+the poorest tenth (EUR 7,400), or on the poorest fifth for the second tenth (EUR 3,700). **Central:** the midpoint.
 
-A second route gives a similar place: the accounts put the poorest tenth's debts at 239% of its assets (they leave cars and valuables out).
-Applied to the survey's EUR 6,900 of assets, that is about -EUR 9,600.
+**Why not the national gap.** The accounts hold EUR 14,000 of non-mortgage loans per household against about 1,800 in the survey, but they
+put **79% of those loans on the richest tenth** and 13% on the poorest half. Most sit in the group without a work status, where the accounts'
+simulated rich households are (OeNB Report 2024/3). Spreading the gap evenly over every household, as an earlier version of this file did,
+gave the poorest half more debt than the accounts give it.
+
+**Cross-check.** The accounts publish their own poorest tenth only as debts of 239% of assets. Splitting the poorest half's assets with the
+survey's help gives it **-EUR 8,700 to -11,900** net (cars and valuables left out). Our central case falls inside.
+
+**Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 9,900 per household against 3,500 in the survey, but they
+raise house values too. The cross-check above includes both.
 
 ## Not done
 

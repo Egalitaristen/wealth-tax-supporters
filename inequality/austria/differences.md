@@ -10,23 +10,43 @@ WID ranks adults with wealth split equally; the survey ranks households.
 | Bottom half, share | 3.8% | 3.1% |
 | Richest tenth, share | 51% | 62% |
 
-## 1. WID's poorest tenth is about ten times the survey's
+## 1. WID's poorest tenth is about ten times the survey's: its scaling creates the depth
 
-**Confirmed:** WID shows it, and builds Austria from the household surveys of 2010, 2014 and 2017, split among household members, scaled to
-national accounts and carried forward (Blanchet and Martinez-Toledano, appendix A.11).
+**Confirmed:** WID builds Austria from the household surveys of 2010, 2014 and 2017, split among household members and carried forward. For
+countries with only a survey it multiplies each component by one factor until the totals match the national accounts, and calls this an
+"unconstrained calibration" (Blanchet and Martinez-Toledano, the section on calibration and appendix A.11). Debt is such a component: WID's
+debt total is 3.1 times the survey's.
 
-**Confirmed:** WID's figure needs the poorest tenth of adults to hold at least 16% of all household debt (its net debt, EUR 5,200 averaged over
-all adults, against EUR 31,500 of debt per adult). In the 2023 survey the poorest tenth of households holds under 7%.
+**Confirmed:** the Austrian National Bank says this step leaves some households with high negative net wealth, and caps it: where a household's
+debt would rise more than its assets, the debt side is held to the asset adjustment, repeated until such values are gone. It calls the effect
+substantial where much is missing (OeNB Report 2024/3, section 3.3).
 
-**Confirmed:** on Austrian data, how totals are scaled and rich households added moves the bottom half from 2.5% of net wealth to anywhere
-between -2.4% and +1.0% (Kennickell, Lindner and Schuerz 2021, table 2).
+**Confirmed:** WID's own totals are 5.0 times the survey's financial assets and 3.1 times its debt, against 1.0 times everything else (2023,
+1.75 adults per household). So a home whose mortgage is more than a third of its value goes below zero on the home alone.
 
-**Likely:** scaling every debt by the same factor deepens the bottom. **It does not by itself explain the whole gap:** the accounts have 2.7
-times the survey's debt per household, and applying that to the poorest tenth with no asset scaled up gives about -EUR 25,000 per household,
-half of WID's figure per adult. The rest is **unknown**; re-ranking single records after scaling could add to it, and testing that needs the
-household records.
+**Likely:** this is what makes WID's bottom. We do not have the survey's records, so we drew households that match its published figures and
+applied the factors (`wid_scaling.csv`, `../../scripts/wid_scaling_austria.py`). **The households are simulated.**
 
-**Likely:** WID's figure is too deep. Nothing Austrian that we have read comes near it.
+| Average per adult, 2023 | Poorest tenth | Range over our variants |
+|---|---|---|
+| Simulated households as the survey records them | -EUR 4,000 | -5,200 to -1,900 |
+| The same, scaled as WID does | -EUR 59,300 | -60,200 to -39,300 |
+| The same, with the central bank's cap (our reading of it) | -EUR 1,800 | -3,000 to +900 |
+| WID | -EUR 51,800 | |
+
+In the main case the scaled poorest tenth holds 42% of all debt (WID's figure needs at least 16%), and 18% of its households have a mortgage.
+It was under 3% of them before scaling.
+
+**How far the simulation can be trusted.** It reproduces the survey's lower five tenths closely (-7,100, +11,400, +20,600, +37,700 and +95,800
+per household against -4,800, +8,300, +18,000, +36,700 and +84,400), after we set renters' savings at 30% of the average to get there.
+Mortgages come out at a median of EUR 60,000 (survey 68,600) and a mean of 121,000 (104,000). It puts 1.5% of mortgaged households below zero
+(survey 0.7%) and 1.8% of all households (survey 3.9%). Its second tenth after scaling is higher than WID's (12,800 against 4,600 per adult).
+It uses 2023 figures, while WID carries the 2017 pattern forward.
+
+**Likely:** WID's figure is too deep. It rests on the missing debt belonging to the households that reported debt, each in proportion. The
+ECB's accounts, scaled to much the same totals, put 53% of all debt on the richest tenth, against about 26% in the survey. On Austrian data,
+giving the added rich households 75% or only 1% of the missing debt moves the bottom half from +1.0% to -2.4% of net wealth (Kennickell,
+Lindner and Schuerz 2021, table 2).
 
 ## 2. The early years are one ratio carried back
 
@@ -41,5 +61,5 @@ table 2). WID's richest tenth, 62%, sits above the survey's 51% as expected.
 
 ## To check
 
-1. The household records of 2017, to repeat WID's scaling step by step.
+1. The household records of 2017, to repeat WID's scaling on them instead of on simulated households.
 2. The Chamber of Labour's 2020 study of the missing top (not read).
