@@ -1,0 +1,12 @@
+component,standard,household_survey,deviation,effect
+"Dwellings, land and other property",Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business assets,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,Counted,None,
+"Jewellery, art, electronics and other valuables",Left out,Counted,Removed by each tenth's published share,"Small in euros, large at the bottom"
+Voluntary pensions and life insurance,Left out,Counted,Removed: share of financial assets assumed,A few hundred euros
+Defined benefit and state pensions,Left out,Left out,None,
+Debts,"All, never netted or floored",Loans from the Central Credit Register,Debts outside the register missed,Small
+Unpaid tax and social security,Counted as debt,Not collected,Added by the one rule (../arrears.md),Small
+Very rich households,Counted,Survey only; no list added,Missed,Top shares likely too low
+Unit,Household,Household,None,
+Groups,Tenths,"Tenths, from a wealth curve given to one decimal",Rounding,A few thousand euros

@@ -17,6 +17,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 |---|---|---|---|---|---|
 | Greece | Tax, and self-employed social security | Individuals | EUR 69bn (October 2026) | 15% of the tax | 7,200 |
 | Italy | Tax, social security, fines, local charges | Individuals (18.8 million people) | EUR 457bn (January 2025) | 42% | 5,300 |
+| Ireland | Tax | Everyone | EUR 2.3bn (end 2025) | Already left out | 200 |
 | Portugal | Tax | Everyone | EUR 28bn (end 2025, press) | 36% | 800 |
 | Spain | Tax | Everyone | EUR 49bn (end 2024, press) | Already left out | 500 |
 | Austria | Tax | Everyone | EUR 8.7bn (end 2022) | Already left out | 400 |
