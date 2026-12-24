@@ -1,0 +1,13 @@
+component,standard,insee_survey,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business assets,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,"Counted, published apart from other goods",None,
+"Household goods, jewellery, art",Left out,Counted by INSEE; the ECB's definition keeps valuables,Still partly inside the published fifths,"Unknown, raises the bottom"
+Car loans,Subtracted,Inside consumer debt,None,
+Leased cars,Not an asset; commitments recorded apart,Not recorded in these tables,No figure,None on net wealth
+Overdrafts,A debt,"A debt in the headline tables, not in the debt-detail table",Debt detail slightly low,Small
+Retirement savings,Left out,Counted,Removed in our estimate,Survey figure higher
+Life insurance,Counted as a saving (redeemable),Counted,None,Germany's source does not let us keep it
+Debts,"All, never netted or floored",As answered,Under-reported against national accounts,Survey figure too high at the bottom
+Unit,Household,Household,None,
+Groups,Tenths of net wealth,Tenths of gross wealth; fifths of net wealth through the ECB,No net tenths published,Poorest tenth not visible
