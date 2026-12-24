@@ -1,0 +1,10 @@
+component,standard,household_survey,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business assets,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,Counted,None,
+Jewellery and valuables,Left out,Counted,Not removed: no split by group,Bottom slightly high
+Voluntary pensions and life insurance,Pensions left out,Counted,Not removed: no split by group,Bottom slightly high
+State and occupational pensions,Left out,Left out,None,
+Debts,"All, never netted or floored",As answered,About half of the non-mortgage debt in national accounts,Survey figure too high at the bottom
+Unit,Household,Household,None,
+Groups,Tenths,Fifths and two top tenths,No tenths published,Poorest tenth not visible

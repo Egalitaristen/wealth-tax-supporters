@@ -1,0 +1,79 @@
+"""Belgium's household wealth figures into inequality/belgium/figures.csv, and our estimate for the two poorest fifths into estimate.csv.
+
+Read: the ECB's distributional wealth accounts for Belgium, 2023 (CSV; fetched unless a folder holding `dwa_be.csv` is given), and
+../fifths.csv (the ECB household survey, 2023). Figures from the survey's statistical tables, the National Bank's credit register and
+WID's data page are typed in below with their source.
+"""
+import csv
+import io
+import sys
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent / "inequality"
+OUT = ROOT / "belgium"
+DWA = "https://data-api.ecb.europa.eu/service/data/DWA/Q.BE........?startPeriod=2023-Q1&endPeriod=2023-Q4&format=csvdata"
+FIELDS = ["table", "year", "group", "item", "measure", "value"]
+# HFCS statistical tables, wave 2023, Belgium, all households: debt participation, mean debt among the indebted (table A2), debt types (E3)
+HAS_DEBT, MEAN_DEBT, NON_MORTGAGE = 48.8, 107800, 5.9
+# National Bank of Belgium, Central Credit Register for individuals, situation in February 2023
+CCP = [("borrowers with a credit", "count", 6146895), ("borrowers in default", "count", 273068), ("amount in arrears", "million euro", 2130.33),
+       ("collective debt settlements running", "count", 58715)]
+# average net wealth per adult in the poorest tenth and the second, WID data page, euros
+WID_MEAN = {"p0p10": 0, "p10p20": 0, "p20p30": 14}
+
+
+def accounts(text):
+    for r in csv.DictReader(io.StringIO(text)):
+        if r["OBS_VALUE"] and r["UNIT_MEASURE"] in ("EUR", "EUR_R_NH", "PT", "EUR_T"):
+            yield dict(table="ECB DWA", year=r["TIME_PERIOD"], group=r["DWA_GRP"], item=f'{r["INSTR_ASSET"]} {r["ACCOUNT_ENTRY"]}',
+                       measure=r["UNIT_MEASURE"], value=round(float(r["OBS_VALUE"]), 2))
+
+
+def estimate(figures):
+    loans = {(r["group"], r["year"]): -r["value"] * 1000 for r in figures
+             if r["table"] == "ECB DWA" and r["item"] == "F4X L" and r["measure"] == "EUR_R_NH"}
+    quarters = ["2023-Q1", "2023-Q2", "2023-Q3", "2023-Q4"]
+    everyone = sum(loans[("_Z", q)] for q in quarters) / 4
+    half = sum(loans[("B50", q)] for q in quarters) / 4
+    survey = MEAN_DEBT * HAS_DEBT / 100 * NON_MORTGAGE / 100  # non-mortgage debt per household, all households
+    deep, shallow = everyone - survey, max(half - survey, 0)
+    published = {r["group"]: float(r["mean"]) for r in csv.DictReader(open(ROOT / "fifths.csv", encoding="utf-8")) if r["country"] == "BE"}
+    for fifth, label in (("0-20%", "Bottom 20%"), ("20-40%", "20-40%")):
+        steps = [("Published by the survey", (published[label],) * 3), ("Debt the survey misses", (-deep, -(deep + shallow) / 2, -shallow))]
+        steps.append(("Our estimate", tuple(sum(v[i] for _, v in steps) for i in range(3))))
+        for step, (d, c, s) in steps:
+            yield dict(year=2023, fifth=fifth, step=step, deepest=round(d, -2) or 0, central=round(c, -2) or 0, shallowest=round(s, -2) or 0)
+    print(f"accounts: all {everyone:.0f}, poorest half {half:.0f}; survey {survey:.0f} per household")
+
+
+def write(name, rows):
+    with open(OUT / name, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(f"{len(rows)} rows written to {OUT / name}")
+
+
+def main():
+    if len(sys.argv) > 1:
+        text = (Path(sys.argv[1]) / "dwa_be.csv").read_text(encoding="utf-8")
+    else:
+        with urllib.request.urlopen(urllib.request.Request(DWA, headers={"User-Agent": "household-wealth-fetch/1.0"}), timeout=180) as r:
+            text = r.read().decode("utf-8")
+    figures = list(accounts(text))
+    add = lambda table, year, group, item, measure, value: figures.append(dict(table=table, year=year, group=group, item=item, measure=measure, value=value))
+    for item, measure, value in (("households with debt", "percent", HAS_DEBT), ("debt among the indebted", "euro, mean", MEAN_DEBT),
+                                 ("non-mortgage share of all debt", "percent", NON_MORTGAGE)):
+        add("HFCS tables", 2023, "all", item, measure, value)
+    for item, measure, value in CCP:
+        add("BNB credit register", 2023, "all", item, measure, value)
+    for group, value in WID_MEAN.items():
+        add("wid-data", 2017, group, "average net wealth per adult", "euro", value)
+    OUT.mkdir(parents=True, exist_ok=True)
+    write("figures.csv", [{k: r[k] for k in FIELDS} for r in figures])
+    write("estimate.csv", list(estimate(figures)))
+
+
+if __name__ == "__main__":
+    main()
