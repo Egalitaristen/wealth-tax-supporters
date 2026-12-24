@@ -1,0 +1,15 @@
+variant,method,factor_financial,factor_other_assets,factor_debt,poorest_tenth_per_household,poorest_tenth_per_adult,second_tenth_per_adult,fifth1_per_household,fifth2_per_household,p10,p20,below_zero_percent
+main case,as the survey records,1,1,1,-6300.0,-3100.0,1800.0,-1300.0,53500.0,1400.0,6500.0,4.1
+main case,scaled as WID does,4.15,1.06,1.77,-18800.0,-9200.0,3900.0,-5300.0,69400.0,3400.0,14800.0,4.4
+main case,scaled with a cap on debt,4.15,1.06,1.77,-5500.0,-2700.0,4300.0,1700.0,76600.0,3800.0,16500.0,3.9
+renters save 10% of average,as the survey records,1,1,1,-7300.0,-3500.0,900.0,-2700.0,47900.0,500.0,3800.0,5.1
+renters save 10% of average,scaled as WID does,4.15,1.06,1.77,-21000.0,-10300.0,1800.0,-8700.0,53900.0,1300.0,6900.0,5.6
+renters save 10% of average,scaled with a cap on debt,4.15,1.06,1.77,-7000.0,-3400.0,2000.0,-1400.0,61200.0,1500.0,7600.0,4.9
+savings and home value move together,as the survey records,1,1,1,-6200.0,-3000.0,1700.0,-1300.0,49100.0,1400.0,6500.0,4.2
+savings and home value move together,scaled as WID does,4.15,1.06,1.77,-16900.0,-8200.0,3900.0,-4400.0,61800.0,3400.0,14600.0,4.4
+savings and home value move together,scaled with a cap on debt,4.15,1.06,1.77,-5200.0,-2600.0,4400.0,1900.0,69000.0,3900.0,16700.0,3.7
+higher loan-to-value (assumed),as the survey records,1,1,1,-10400.0,-5100.0,1600.0,-3500.0,45100.0,1300.0,6100.0,4.6
+higher loan-to-value (assumed),scaled as WID does,4.15,1.06,1.77,-44000.0,-21500.0,3000.0,-18900.0,53000.0,2300.0,11300.0,6.1
+higher loan-to-value (assumed),scaled with a cap on debt,4.15,1.06,1.77,-9900.0,-4800.0,3800.0,-1000.0,64700.0,3200.0,14600.0,4.6
+published,survey 2024,,,,,,,2200,59400,1300,16000,3.4
+published,WID 2024,,,,,-33048,792,,,,,

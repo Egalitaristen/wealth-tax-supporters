@@ -1,0 +1,1462 @@
+table,year,group,item,measure,value
+ISFF 2024,2024,all,households,percent,100
+ISFF 2024,2024,all,"net wealth, median",thousand euro,143.3
+ISFF 2024,2024,all,"net wealth, mean",thousand euro,278.3
+ISFF 2024,2024,0-20%,households,percent,20
+ISFF 2024,2024,0-20%,"net wealth, median",thousand euro,1.3
+ISFF 2024,2024,0-20%,"net wealth, mean",thousand euro,2.2
+ISFF 2024,2024,20-40%,households,percent,20
+ISFF 2024,2024,20-40%,"net wealth, median",thousand euro,59.5
+ISFF 2024,2024,20-40%,"net wealth, mean",thousand euro,59.4
+ISFF 2024,2024,40-60%,households,percent,20
+ISFF 2024,2024,40-60%,"net wealth, median",thousand euro,143.3
+ISFF 2024,2024,40-60%,"net wealth, mean",thousand euro,144.2
+ISFF 2024,2024,60-80%,households,percent,20
+ISFF 2024,2024,60-80%,"net wealth, median",thousand euro,257.3
+ISFF 2024,2024,60-80%,"net wealth, mean",thousand euro,262.3
+ISFF 2024,2024,80-90%,households,percent,10
+ISFF 2024,2024,80-90%,"net wealth, median",thousand euro,452.8
+ISFF 2024,2024,80-90%,"net wealth, mean",thousand euro,464.5
+ISFF 2024,2024,90-100%,households,percent,10
+ISFF 2024,2024,90-100%,"net wealth, median",thousand euro,962.1
+ISFF 2024,2024,90-100%,"net wealth, mean",thousand euro,1383.4
+ISFF 2024,2024,all,real assets,"share of assets, percent",89.3
+ISFF 2024,2024,all,financial assets,"share of assets, percent",10.7
+ISFF 2024,2024,all,all assets,"share of assets, percent",100
+ISFF 2024,2024,0-20%,real assets,"share of assets, percent",77.7
+ISFF 2024,2024,0-20%,financial assets,"share of assets, percent",22.3
+ISFF 2024,2024,0-20%,all assets,"share of assets, percent",100
+ISFF 2024,2024,20-40%,real assets,"share of assets, percent",87.9
+ISFF 2024,2024,20-40%,financial assets,"share of assets, percent",12.1
+ISFF 2024,2024,20-40%,all assets,"share of assets, percent",100
+ISFF 2024,2024,40-60%,real assets,"share of assets, percent",92.1
+ISFF 2024,2024,40-60%,financial assets,"share of assets, percent",7.9
+ISFF 2024,2024,40-60%,all assets,"share of assets, percent",100
+ISFF 2024,2024,60-80%,real assets,"share of assets, percent",90.8
+ISFF 2024,2024,60-80%,financial assets,"share of assets, percent",9.2
+ISFF 2024,2024,60-80%,all assets,"share of assets, percent",100
+ISFF 2024,2024,80-90%,real assets,"share of assets, percent",88.3
+ISFF 2024,2024,80-90%,financial assets,"share of assets, percent",11.7
+ISFF 2024,2024,80-90%,all assets,"share of assets, percent",100
+ISFF 2024,2024,90-100%,real assets,"share of assets, percent",88.6
+ISFF 2024,2024,90-100%,financial assets,"share of assets, percent",11.4
+ISFF 2024,2024,90-100%,all assets,"share of assets, percent",100
+ISFF 2024,2024,all,main residence,"share of real assets, percent",56.3
+ISFF 2024,2024,all,other property,"share of real assets, percent",26.5
+ISFF 2024,2024,all,business,"share of real assets, percent",12.7
+ISFF 2024,2024,all,vehicles,"share of real assets, percent",3.8
+ISFF 2024,2024,all,valuables,"share of real assets, percent",0.7
+ISFF 2024,2024,all,all real assets,"share of real assets, percent",100
+ISFF 2024,2024,all,real assets in all assets,"share of real assets, percent",89.3
+ISFF 2024,2024,0-20%,main residence,"share of real assets, percent",44.4
+ISFF 2024,2024,0-20%,business,"share of real assets, percent",2.1
+ISFF 2024,2024,0-20%,vehicles,"share of real assets, percent",42.9
+ISFF 2024,2024,0-20%,valuables,"share of real assets, percent",2
+ISFF 2024,2024,0-20%,all real assets,"share of real assets, percent",100
+ISFF 2024,2024,0-20%,real assets in all assets,"share of real assets, percent",77.7
+ISFF 2024,2024,20-40%,main residence,"share of real assets, percent",76.3
+ISFF 2024,2024,20-40%,other property,"share of real assets, percent",10
+ISFF 2024,2024,20-40%,business,"share of real assets, percent",2.7
+ISFF 2024,2024,20-40%,vehicles,"share of real assets, percent",10.8
+ISFF 2024,2024,20-40%,valuables,"share of real assets, percent",0.2
+ISFF 2024,2024,20-40%,all real assets,"share of real assets, percent",100
+ISFF 2024,2024,20-40%,real assets in all assets,"share of real assets, percent",87.9
+ISFF 2024,2024,40-60%,main residence,"share of real assets, percent",83.3
+ISFF 2024,2024,40-60%,other property,"share of real assets, percent",8.6
+ISFF 2024,2024,40-60%,business,"share of real assets, percent",1.9
+ISFF 2024,2024,40-60%,vehicles,"share of real assets, percent",6
+ISFF 2024,2024,40-60%,valuables,"share of real assets, percent",0.1
+ISFF 2024,2024,40-60%,all real assets,"share of real assets, percent",100
+ISFF 2024,2024,40-60%,real assets in all assets,"share of real assets, percent",92.1
+ISFF 2024,2024,60-80%,main residence,"share of real assets, percent",78.5
+ISFF 2024,2024,60-80%,other property,"share of real assets, percent",13.1
+ISFF 2024,2024,60-80%,business,"share of real assets, percent",3.4
+ISFF 2024,2024,60-80%,vehicles,"share of real assets, percent",4.7
+ISFF 2024,2024,60-80%,valuables,"share of real assets, percent",0.3
+ISFF 2024,2024,60-80%,all real assets,"share of real assets, percent",100
+ISFF 2024,2024,60-80%,real assets in all assets,"share of real assets, percent",90.8
+ISFF 2024,2024,80-90%,main residence,"share of real assets, percent",67.8
+ISFF 2024,2024,80-90%,other property,"share of real assets, percent",22.1
+ISFF 2024,2024,80-90%,business,"share of real assets, percent",5.8
+ISFF 2024,2024,80-90%,vehicles,"share of real assets, percent",3.8
+ISFF 2024,2024,80-90%,valuables,"share of real assets, percent",0.4
+ISFF 2024,2024,80-90%,all real assets,"share of real assets, percent",100
+ISFF 2024,2024,80-90%,real assets in all assets,"share of real assets, percent",88.3
+ISFF 2024,2024,90-100%,main residence,"share of real assets, percent",34.1
+ISFF 2024,2024,90-100%,other property,"share of real assets, percent",40.2
+ISFF 2024,2024,90-100%,business,"share of real assets, percent",22.9
+ISFF 2024,2024,90-100%,vehicles,"share of real assets, percent",1.8
+ISFF 2024,2024,90-100%,valuables,"share of real assets, percent",1.1
+ISFF 2024,2024,90-100%,all real assets,"share of real assets, percent",100
+ISFF 2024,2024,90-100%,real assets in all assets,"share of real assets, percent",88.6
+ISFF 2024,2024,all,main residence,percent holding,70.2
+ISFF 2024,2024,all,other property,percent holding,30
+ISFF 2024,2024,all,business,percent holding,16.3
+ISFF 2024,2024,all,vehicles,percent holding,80
+ISFF 2024,2024,all,valuables,percent holding,9.7
+ISFF 2024,2024,all,any real asset,percent holding,91.5
+ISFF 2024,2024,0-20%,main residence,percent holding,3.4
+ISFF 2024,2024,0-20%,business,percent holding,4.1
+ISFF 2024,2024,0-20%,vehicles,percent holding,56.9
+ISFF 2024,2024,0-20%,valuables,percent holding,3.4
+ISFF 2024,2024,0-20%,any real asset,percent holding,60.5
+ISFF 2024,2024,20-40%,main residence,percent holding,64.3
+ISFF 2024,2024,20-40%,other property,percent holding,17.6
+ISFF 2024,2024,20-40%,business,percent holding,10.3
+ISFF 2024,2024,20-40%,vehicles,percent holding,76.7
+ISFF 2024,2024,20-40%,valuables,percent holding,5.6
+ISFF 2024,2024,20-40%,any real asset,percent holding,97.3
+ISFF 2024,2024,40-60%,main residence,percent holding,91.5
+ISFF 2024,2024,40-60%,other property,percent holding,22.9
+ISFF 2024,2024,40-60%,business,percent holding,11.7
+ISFF 2024,2024,40-60%,vehicles,percent holding,84.6
+ISFF 2024,2024,40-60%,valuables,percent holding,8.4
+ISFF 2024,2024,40-60%,any real asset,percent holding,99.8
+ISFF 2024,2024,60-80%,main residence,percent holding,95.8
+ISFF 2024,2024,60-80%,other property,percent holding,38.2
+ISFF 2024,2024,60-80%,business,percent holding,18.4
+ISFF 2024,2024,60-80%,vehicles,percent holding,89.3
+ISFF 2024,2024,60-80%,valuables,percent holding,9.9
+ISFF 2024,2024,60-80%,any real asset,percent holding,100
+ISFF 2024,2024,80-90%,main residence,percent holding,96.7
+ISFF 2024,2024,80-90%,other property,percent holding,56.4
+ISFF 2024,2024,80-90%,business,percent holding,28
+ISFF 2024,2024,80-90%,vehicles,percent holding,93.4
+ISFF 2024,2024,80-90%,valuables,percent holding,15.4
+ISFF 2024,2024,80-90%,any real asset,percent holding,100
+ISFF 2024,2024,90-100%,main residence,percent holding,95.4
+ISFF 2024,2024,90-100%,other property,percent holding,80.9
+ISFF 2024,2024,90-100%,business,percent holding,46.2
+ISFF 2024,2024,90-100%,vehicles,percent holding,92.1
+ISFF 2024,2024,90-100%,valuables,percent holding,27.3
+ISFF 2024,2024,90-100%,any real asset,percent holding,100
+ISFF 2024,2024,all,main residence,"thousand euro, median among holders",177.8
+ISFF 2024,2024,all,other property,"thousand euro, median among holders",101.7
+ISFF 2024,2024,all,business,"thousand euro, median among holders",27.1
+ISFF 2024,2024,all,vehicles,"thousand euro, median among holders",9.2
+ISFF 2024,2024,all,valuables,"thousand euro, median among holders",3
+ISFF 2024,2024,all,all real assets,"thousand euro, median among holders",174.8
+ISFF 2024,2024,0-20%,main residence,"thousand euro, median among holders",80.5
+ISFF 2024,2024,0-20%,business,"thousand euro, median among holders",1.7
+ISFF 2024,2024,0-20%,vehicles,"thousand euro, median among holders",2.8
+ISFF 2024,2024,0-20%,valuables,"thousand euro, median among holders",1.5
+ISFF 2024,2024,0-20%,all real assets,"thousand euro, median among holders",3.7
+ISFF 2024,2024,20-40%,main residence,"thousand euro, median among holders",75.9
+ISFF 2024,2024,20-40%,other property,"thousand euro, median among holders",24.2
+ISFF 2024,2024,20-40%,business,"thousand euro, median among holders",13.5
+ISFF 2024,2024,20-40%,vehicles,"thousand euro, median among holders",7.1
+ISFF 2024,2024,20-40%,valuables,"thousand euro, median among holders",1
+ISFF 2024,2024,20-40%,all real assets,"thousand euro, median among holders",63
+ISFF 2024,2024,40-60%,main residence,"thousand euro, median among holders",140
+ISFF 2024,2024,40-60%,other property,"thousand euro, median among holders",39.2
+ISFF 2024,2024,40-60%,business,"thousand euro, median among holders",11.9
+ISFF 2024,2024,40-60%,vehicles,"thousand euro, median among holders",7.7
+ISFF 2024,2024,40-60%,valuables,"thousand euro, median among holders",1.1
+ISFF 2024,2024,40-60%,all real assets,"thousand euro, median among holders",151.2
+ISFF 2024,2024,60-80%,main residence,"thousand euro, median among holders",201
+ISFF 2024,2024,60-80%,other property,"thousand euro, median among holders",75.6
+ISFF 2024,2024,60-80%,business,"thousand euro, median among holders",21.7
+ISFF 2024,2024,60-80%,vehicles,"thousand euro, median among holders",10.3
+ISFF 2024,2024,60-80%,valuables,"thousand euro, median among holders",2.3
+ISFF 2024,2024,60-80%,all real assets,"thousand euro, median among holders",255.5
+ISFF 2024,2024,80-90%,main residence,"thousand euro, median among holders",300
+ISFF 2024,2024,80-90%,other property,"thousand euro, median among holders",156
+ISFF 2024,2024,80-90%,business,"thousand euro, median among holders",53
+ISFF 2024,2024,80-90%,vehicles,"thousand euro, median among holders",14.3
+ISFF 2024,2024,80-90%,valuables,"thousand euro, median among holders",4.3
+ISFF 2024,2024,80-90%,all real assets,"thousand euro, median among holders",426.7
+ISFF 2024,2024,90-100%,main residence,"thousand euro, median among holders",395
+ISFF 2024,2024,90-100%,other property,"thousand euro, median among holders",403
+ISFF 2024,2024,90-100%,business,"thousand euro, median among holders",164.6
+ISFF 2024,2024,90-100%,vehicles,"thousand euro, median among holders",17.6
+ISFF 2024,2024,90-100%,valuables,"thousand euro, median among holders",12.7
+ISFF 2024,2024,90-100%,all real assets,"thousand euro, median among holders",871.4
+ISFF 2024,2024,all,sight accounts,"share of financial assets, percent",25.1
+ISFF 2024,2024,all,saving accounts,"share of financial assets, percent",50.3
+ISFF 2024,2024,all,tradable assets,"share of financial assets, percent",13.5
+ISFF 2024,2024,all,voluntary pensions,"share of financial assets, percent",5.6
+ISFF 2024,2024,all,other financial assets,"share of financial assets, percent",5.6
+ISFF 2024,2024,all,all financial assets,"share of financial assets, percent",100
+ISFF 2024,2024,0-20%,sight accounts,"share of financial assets, percent",59
+ISFF 2024,2024,0-20%,saving accounts,"share of financial assets, percent",27.1
+ISFF 2024,2024,0-20%,voluntary pensions,"share of financial assets, percent",3.3
+ISFF 2024,2024,0-20%,other financial assets,"share of financial assets, percent",9.7
+ISFF 2024,2024,0-20%,all financial assets,"share of financial assets, percent",100
+ISFF 2024,2024,20-40%,sight accounts,"share of financial assets, percent",37.2
+ISFF 2024,2024,20-40%,saving accounts,"share of financial assets, percent",49.5
+ISFF 2024,2024,20-40%,tradable assets,"share of financial assets, percent",4.5
+ISFF 2024,2024,20-40%,voluntary pensions,"share of financial assets, percent",4.4
+ISFF 2024,2024,20-40%,other financial assets,"share of financial assets, percent",4.4
+ISFF 2024,2024,20-40%,all financial assets,"share of financial assets, percent",100
+ISFF 2024,2024,40-60%,sight accounts,"share of financial assets, percent",31.6
+ISFF 2024,2024,40-60%,saving accounts,"share of financial assets, percent",56.5
+ISFF 2024,2024,40-60%,tradable assets,"share of financial assets, percent",4.2
+ISFF 2024,2024,40-60%,voluntary pensions,"share of financial assets, percent",4.2
+ISFF 2024,2024,40-60%,other financial assets,"share of financial assets, percent",3.5
+ISFF 2024,2024,40-60%,all financial assets,"share of financial assets, percent",100
+ISFF 2024,2024,60-80%,sight accounts,"share of financial assets, percent",28
+ISFF 2024,2024,60-80%,saving accounts,"share of financial assets, percent",57.9
+ISFF 2024,2024,60-80%,tradable assets,"share of financial assets, percent",4.6
+ISFF 2024,2024,60-80%,voluntary pensions,"share of financial assets, percent",4.6
+ISFF 2024,2024,60-80%,other financial assets,"share of financial assets, percent",4.9
+ISFF 2024,2024,60-80%,all financial assets,"share of financial assets, percent",100
+ISFF 2024,2024,80-90%,sight accounts,"share of financial assets, percent",20.8
+ISFF 2024,2024,80-90%,saving accounts,"share of financial assets, percent",57.9
+ISFF 2024,2024,80-90%,tradable assets,"share of financial assets, percent",7.4
+ISFF 2024,2024,80-90%,voluntary pensions,"share of financial assets, percent",7.1
+ISFF 2024,2024,80-90%,other financial assets,"share of financial assets, percent",6.8
+ISFF 2024,2024,80-90%,all financial assets,"share of financial assets, percent",100
+ISFF 2024,2024,90-100%,sight accounts,"share of financial assets, percent",22.3
+ISFF 2024,2024,90-100%,saving accounts,"share of financial assets, percent",44.8
+ISFF 2024,2024,90-100%,tradable assets,"share of financial assets, percent",21.4
+ISFF 2024,2024,90-100%,voluntary pensions,"share of financial assets, percent",5.8
+ISFF 2024,2024,90-100%,other financial assets,"share of financial assets, percent",5.7
+ISFF 2024,2024,90-100%,all financial assets,"share of financial assets, percent",100
+ISFF 2024,2024,all,sight accounts,percent holding,98.1
+ISFF 2024,2024,all,saving accounts,percent holding,44.4
+ISFF 2024,2024,all,tradable assets,percent holding,7.9
+ISFF 2024,2024,all,voluntary pensions,percent holding,13.7
+ISFF 2024,2024,all,other financial assets,percent holding,7.6
+ISFF 2024,2024,all,any financial asset,percent holding,98.3
+ISFF 2024,2024,0-20%,sight accounts,percent holding,95.7
+ISFF 2024,2024,0-20%,saving accounts,percent holding,14.4
+ISFF 2024,2024,0-20%,voluntary pensions,percent holding,3
+ISFF 2024,2024,0-20%,other financial assets,percent holding,5.4
+ISFF 2024,2024,0-20%,any financial asset,percent holding,96.1
+ISFF 2024,2024,20-40%,sight accounts,percent holding,97.3
+ISFF 2024,2024,20-40%,saving accounts,percent holding,38.2
+ISFF 2024,2024,20-40%,tradable assets,percent holding,4.4
+ISFF 2024,2024,20-40%,voluntary pensions,percent holding,9.8
+ISFF 2024,2024,20-40%,other financial assets,percent holding,5.5
+ISFF 2024,2024,20-40%,any financial asset,percent holding,97.6
+ISFF 2024,2024,40-60%,sight accounts,percent holding,98.1
+ISFF 2024,2024,40-60%,saving accounts,percent holding,44.2
+ISFF 2024,2024,40-60%,tradable assets,percent holding,5
+ISFF 2024,2024,40-60%,voluntary pensions,percent holding,10.2
+ISFF 2024,2024,40-60%,other financial assets,percent holding,5.7
+ISFF 2024,2024,40-60%,any financial asset,percent holding,98.2
+ISFF 2024,2024,60-80%,sight accounts,percent holding,99.5
+ISFF 2024,2024,60-80%,saving accounts,percent holding,55.8
+ISFF 2024,2024,60-80%,tradable assets,percent holding,8.4
+ISFF 2024,2024,60-80%,voluntary pensions,percent holding,16.9
+ISFF 2024,2024,60-80%,other financial assets,percent holding,8.4
+ISFF 2024,2024,60-80%,any financial asset,percent holding,99.6
+ISFF 2024,2024,80-90%,sight accounts,percent holding,99.4
+ISFF 2024,2024,80-90%,saving accounts,percent holding,67.9
+ISFF 2024,2024,80-90%,tradable assets,percent holding,14.8
+ISFF 2024,2024,80-90%,voluntary pensions,percent holding,25.9
+ISFF 2024,2024,80-90%,other financial assets,percent holding,10.8
+ISFF 2024,2024,80-90%,any financial asset,percent holding,99.7
+ISFF 2024,2024,90-100%,sight accounts,percent holding,100
+ISFF 2024,2024,90-100%,saving accounts,percent holding,70.9
+ISFF 2024,2024,90-100%,tradable assets,percent holding,27.6
+ISFF 2024,2024,90-100%,voluntary pensions,percent holding,30.9
+ISFF 2024,2024,90-100%,other financial assets,percent holding,15.4
+ISFF 2024,2024,90-100%,any financial asset,percent holding,100
+ISFF 2024,2024,all,sight accounts,"thousand euro, median among holders",1.8
+ISFF 2024,2024,all,saving accounts,"thousand euro, median among holders",13.9
+ISFF 2024,2024,all,tradable assets,"thousand euro, median among holders",9.9
+ISFF 2024,2024,all,voluntary pensions,"thousand euro, median among holders",5.4
+ISFF 2024,2024,all,other financial assets,"thousand euro, median among holders",4.6
+ISFF 2024,2024,all,all financial assets,"thousand euro, median among holders",5.8
+ISFF 2024,2024,0-20%,sight accounts,"thousand euro, median among holders",0.5
+ISFF 2024,2024,0-20%,saving accounts,"thousand euro, median among holders",2.6
+ISFF 2024,2024,0-20%,voluntary pensions,"thousand euro, median among holders",1.7
+ISFF 2024,2024,0-20%,other financial assets,"thousand euro, median among holders",0.9
+ISFF 2024,2024,0-20%,all financial assets,"thousand euro, median among holders",0.7
+ISFF 2024,2024,20-40%,sight accounts,"thousand euro, median among holders",1.2
+ISFF 2024,2024,20-40%,saving accounts,"thousand euro, median among holders",7.6
+ISFF 2024,2024,20-40%,tradable assets,"thousand euro, median among holders",2.4
+ISFF 2024,2024,20-40%,voluntary pensions,"thousand euro, median among holders",2.1
+ISFF 2024,2024,20-40%,other financial assets,"thousand euro, median among holders",1.1
+ISFF 2024,2024,20-40%,all financial assets,"thousand euro, median among holders",3.5
+ISFF 2024,2024,40-60%,sight accounts,"thousand euro, median among holders",1.7
+ISFF 2024,2024,40-60%,saving accounts,"thousand euro, median among holders",9.6
+ISFF 2024,2024,40-60%,tradable assets,"thousand euro, median among holders",5.6
+ISFF 2024,2024,40-60%,voluntary pensions,"thousand euro, median among holders",3.2
+ISFF 2024,2024,40-60%,other financial assets,"thousand euro, median among holders",3.1
+ISFF 2024,2024,40-60%,all financial assets,"thousand euro, median among holders",5.4
+ISFF 2024,2024,60-80%,sight accounts,"thousand euro, median among holders",2.7
+ISFF 2024,2024,60-80%,saving accounts,"thousand euro, median among holders",15
+ISFF 2024,2024,60-80%,tradable assets,"thousand euro, median among holders",3.7
+ISFF 2024,2024,60-80%,voluntary pensions,"thousand euro, median among holders",5
+ISFF 2024,2024,60-80%,other financial assets,"thousand euro, median among holders",4.2
+ISFF 2024,2024,60-80%,all financial assets,"thousand euro, median among holders",12
+ISFF 2024,2024,80-90%,sight accounts,"thousand euro, median among holders",4.6
+ISFF 2024,2024,80-90%,saving accounts,"thousand euro, median among holders",24.9
+ISFF 2024,2024,80-90%,tradable assets,"thousand euro, median among holders",10
+ISFF 2024,2024,80-90%,voluntary pensions,"thousand euro, median among holders",8.7
+ISFF 2024,2024,80-90%,other financial assets,"thousand euro, median among holders",9.5
+ISFF 2024,2024,80-90%,all financial assets,"thousand euro, median among holders",28
+ISFF 2024,2024,90-100%,sight accounts,"thousand euro, median among holders",10
+ISFF 2024,2024,90-100%,saving accounts,"thousand euro, median among holders",55.3
+ISFF 2024,2024,90-100%,tradable assets,"thousand euro, median among holders",65.7
+ISFF 2024,2024,90-100%,voluntary pensions,"thousand euro, median among holders",17.2
+ISFF 2024,2024,90-100%,other financial assets,"thousand euro, median among holders",13.1
+ISFF 2024,2024,90-100%,all financial assets,"thousand euro, median among holders",77.6
+ISFF 2024,2024,all,home mortgage,"share of debt, percent",78.4
+ISFF 2024,2024,all,other mortgage,"share of debt, percent",11.6
+ISFF 2024,2024,all,non-mortgage loans,"share of debt, percent",9.1
+ISFF 2024,2024,all,cards and overdrafts,"share of debt, percent",1
+ISFF 2024,2024,all,all debt,"share of debt, percent",100
+ISFF 2024,2024,0-20%,non-mortgage loans,"share of debt, percent",43.2
+ISFF 2024,2024,0-20%,cards and overdrafts,"share of debt, percent",4.8
+ISFF 2024,2024,0-20%,all debt,"share of debt, percent",100
+ISFF 2024,2024,20-40%,home mortgage,"share of debt, percent",79.7
+ISFF 2024,2024,20-40%,other mortgage,"share of debt, percent",10.3
+ISFF 2024,2024,20-40%,non-mortgage loans,"share of debt, percent",9
+ISFF 2024,2024,20-40%,cards and overdrafts,"share of debt, percent",1
+ISFF 2024,2024,20-40%,all debt,"share of debt, percent",100
+ISFF 2024,2024,40-60%,home mortgage,"share of debt, percent",83.5
+ISFF 2024,2024,40-60%,other mortgage,"share of debt, percent",7.7
+ISFF 2024,2024,40-60%,non-mortgage loans,"share of debt, percent",7.8
+ISFF 2024,2024,40-60%,cards and overdrafts,"share of debt, percent",0.9
+ISFF 2024,2024,40-60%,all debt,"share of debt, percent",100
+ISFF 2024,2024,60-80%,home mortgage,"share of debt, percent",83.6
+ISFF 2024,2024,60-80%,other mortgage,"share of debt, percent",8.1
+ISFF 2024,2024,60-80%,non-mortgage loans,"share of debt, percent",7.4
+ISFF 2024,2024,60-80%,cards and overdrafts,"share of debt, percent",0.9
+ISFF 2024,2024,60-80%,all debt,"share of debt, percent",100
+ISFF 2024,2024,80-90%,home mortgage,"share of debt, percent",80.5
+ISFF 2024,2024,80-90%,other mortgage,"share of debt, percent",12.2
+ISFF 2024,2024,80-90%,non-mortgage loans,"share of debt, percent",6.6
+ISFF 2024,2024,80-90%,cards and overdrafts,"share of debt, percent",0.7
+ISFF 2024,2024,80-90%,all debt,"share of debt, percent",100
+ISFF 2024,2024,90-100%,home mortgage,"share of debt, percent",72.8
+ISFF 2024,2024,90-100%,other mortgage,"share of debt, percent",21.9
+ISFF 2024,2024,90-100%,non-mortgage loans,"share of debt, percent",4.8
+ISFF 2024,2024,90-100%,cards and overdrafts,"share of debt, percent",0.4
+ISFF 2024,2024,90-100%,all debt,"share of debt, percent",100
+ISFF 2024,2024,all,home mortgage,percent holding,24.7
+ISFF 2024,2024,all,other mortgage,percent holding,4.2
+ISFF 2024,2024,all,non-mortgage loans,percent holding,18.7
+ISFF 2024,2024,all,cards and overdrafts,percent holding,10.3
+ISFF 2024,2024,all,any debt,percent holding,41.7
+ISFF 2024,2024,0-20%,non-mortgage loans,percent holding,28.7
+ISFF 2024,2024,0-20%,cards and overdrafts,percent holding,11.5
+ISFF 2024,2024,0-20%,any debt,percent holding,34.9
+ISFF 2024,2024,20-40%,home mortgage,percent holding,23.8
+ISFF 2024,2024,20-40%,other mortgage,percent holding,2.9
+ISFF 2024,2024,20-40%,non-mortgage loans,percent holding,19.5
+ISFF 2024,2024,20-40%,cards and overdrafts,percent holding,9.8
+ISFF 2024,2024,20-40%,any debt,percent holding,39.1
+ISFF 2024,2024,40-60%,home mortgage,percent holding,34.9
+ISFF 2024,2024,40-60%,other mortgage,percent holding,3.6
+ISFF 2024,2024,40-60%,non-mortgage loans,percent holding,19.1
+ISFF 2024,2024,40-60%,cards and overdrafts,percent holding,10.5
+ISFF 2024,2024,40-60%,any debt,percent holding,46.6
+ISFF 2024,2024,60-80%,home mortgage,percent holding,33.6
+ISFF 2024,2024,60-80%,other mortgage,percent holding,4.8
+ISFF 2024,2024,60-80%,non-mortgage loans,percent holding,14.3
+ISFF 2024,2024,60-80%,cards and overdrafts,percent holding,10.6
+ISFF 2024,2024,60-80%,any debt,percent holding,46.7
+ISFF 2024,2024,80-90%,home mortgage,percent holding,30.1
+ISFF 2024,2024,80-90%,other mortgage,percent holding,7.1
+ISFF 2024,2024,80-90%,non-mortgage loans,percent holding,13.4
+ISFF 2024,2024,80-90%,cards and overdrafts,percent holding,11
+ISFF 2024,2024,80-90%,any debt,percent holding,41.8
+ISFF 2024,2024,90-100%,home mortgage,percent holding,27.8
+ISFF 2024,2024,90-100%,other mortgage,percent holding,11.6
+ISFF 2024,2024,90-100%,non-mortgage loans,percent holding,10.1
+ISFF 2024,2024,90-100%,cards and overdrafts,percent holding,7.4
+ISFF 2024,2024,90-100%,any debt,percent holding,40.5
+ISFF 2024,2024,all,home mortgage,"thousand euro, median among holders",63.2
+ISFF 2024,2024,all,other mortgage,"thousand euro, median among holders",44.5
+ISFF 2024,2024,all,non-mortgage loans,"thousand euro, median among holders",5.7
+ISFF 2024,2024,all,cards and overdrafts,"thousand euro, median among holders",1
+ISFF 2024,2024,all,all debt,"thousand euro, median among holders",34.5
+ISFF 2024,2024,0-20%,non-mortgage loans,"thousand euro, median among holders",4
+ISFF 2024,2024,0-20%,cards and overdrafts,"thousand euro, median among holders",1
+ISFF 2024,2024,0-20%,all debt,"thousand euro, median among holders",4
+ISFF 2024,2024,20-40%,home mortgage,"thousand euro, median among holders",63.5
+ISFF 2024,2024,20-40%,other mortgage,"thousand euro, median among holders",55.2
+ISFF 2024,2024,20-40%,non-mortgage loans,"thousand euro, median among holders",5.4
+ISFF 2024,2024,20-40%,cards and overdrafts,"thousand euro, median among holders",0.6
+ISFF 2024,2024,20-40%,all debt,"thousand euro, median among holders",42.6
+ISFF 2024,2024,40-60%,home mortgage,"thousand euro, median among holders",58.4
+ISFF 2024,2024,40-60%,other mortgage,"thousand euro, median among holders",34
+ISFF 2024,2024,40-60%,non-mortgage loans,"thousand euro, median among holders",6.9
+ISFF 2024,2024,40-60%,cards and overdrafts,"thousand euro, median among holders",0.9
+ISFF 2024,2024,40-60%,all debt,"thousand euro, median among holders",46.7
+ISFF 2024,2024,60-80%,home mortgage,"thousand euro, median among holders",57.6
+ISFF 2024,2024,60-80%,other mortgage,"thousand euro, median among holders",31.8
+ISFF 2024,2024,60-80%,non-mortgage loans,"thousand euro, median among holders",6.7
+ISFF 2024,2024,60-80%,cards and overdrafts,"thousand euro, median among holders",0.9
+ISFF 2024,2024,60-80%,all debt,"thousand euro, median among holders",38.9
+ISFF 2024,2024,80-90%,home mortgage,"thousand euro, median among holders",77.7
+ISFF 2024,2024,80-90%,other mortgage,"thousand euro, median among holders",40.5
+ISFF 2024,2024,80-90%,non-mortgage loans,"thousand euro, median among holders",8.6
+ISFF 2024,2024,80-90%,cards and overdrafts,"thousand euro, median among holders",1
+ISFF 2024,2024,80-90%,all debt,"thousand euro, median among holders",61.5
+ISFF 2024,2024,90-100%,home mortgage,"thousand euro, median among holders",93.8
+ISFF 2024,2024,90-100%,other mortgage,"thousand euro, median among holders",63.7
+ISFF 2024,2024,90-100%,non-mortgage loans,"thousand euro, median among holders",8.8
+ISFF 2024,2024,90-100%,cards and overdrafts,"thousand euro, median among holders",1.2
+ISFF 2024,2024,90-100%,all debt,"thousand euro, median among holders",80
+ISFF 2024,2024,all,debt service to income,"percent, median among the indebted",15
+ISFF 2024,2024,all,debt to income,"percent, median among the indebted",104.2
+ISFF 2024,2024,all,debt to assets,"percent, median among the indebted",21
+ISFF 2024,2024,0-20%,debt service to income,"percent, median among the indebted",11.3
+ISFF 2024,2024,0-20%,debt to income,"percent, median among the indebted",22.2
+ISFF 2024,2024,0-20%,debt to assets,"percent, median among the indebted",97.2
+ISFF 2024,2024,20-40%,debt service to income,"percent, median among the indebted",17.8
+ISFF 2024,2024,20-40%,debt to income,"percent, median among the indebted",160.8
+ISFF 2024,2024,20-40%,debt to assets,"percent, median among the indebted",42.3
+ISFF 2024,2024,40-60%,debt service to income,"percent, median among the indebted",16.8
+ISFF 2024,2024,40-60%,debt to income,"percent, median among the indebted",152.1
+ISFF 2024,2024,40-60%,debt to assets,"percent, median among the indebted",25
+ISFF 2024,2024,60-80%,debt service to income,"percent, median among the indebted",14.6
+ISFF 2024,2024,60-80%,debt to income,"percent, median among the indebted",106.7
+ISFF 2024,2024,60-80%,debt to assets,"percent, median among the indebted",13.3
+ISFF 2024,2024,80-90%,debt service to income,"percent, median among the indebted",13
+ISFF 2024,2024,80-90%,debt to income,"percent, median among the indebted",123.1
+ISFF 2024,2024,80-90%,debt to assets,"percent, median among the indebted",11.5
+ISFF 2024,2024,90-100%,debt service to income,"percent, median among the indebted",12.5
+ISFF 2024,2024,90-100%,debt to income,"percent, median among the indebted",133.2
+ISFF 2024,2024,90-100%,debt to assets,"percent, median among the indebted",7.2
+ISFF 2017,2017,all,households,percent,100
+ISFF 2017,2017,all,"net wealth, median",thousand euro,74.8
+ISFF 2017,2017,all,"net wealth, mean",thousand euro,162.3
+ISFF 2017,2017,0-20%,households,percent,20
+ISFF 2017,2017,0-20%,"net wealth, median",thousand euro,0.9
+ISFF 2017,2017,0-20%,"net wealth, mean",thousand euro,0.8
+ISFF 2017,2017,20-40%,households,percent,20
+ISFF 2017,2017,20-40%,"net wealth, median",thousand euro,33
+ISFF 2017,2017,20-40%,"net wealth, mean",thousand euro,33
+ISFF 2017,2017,40-60%,households,percent,20
+ISFF 2017,2017,40-60%,"net wealth, median",thousand euro,74.8
+ISFF 2017,2017,40-60%,"net wealth, mean",thousand euro,75.6
+ISFF 2017,2017,60-80%,households,percent,20
+ISFF 2017,2017,60-80%,"net wealth, median",thousand euro,136.6
+ISFF 2017,2017,60-80%,"net wealth, mean",thousand euro,139.2
+ISFF 2017,2017,80-90%,households,percent,10
+ISFF 2017,2017,80-90%,"net wealth, median",thousand euro,247.4
+ISFF 2017,2017,80-90%,"net wealth, mean",thousand euro,251
+ISFF 2017,2017,90-100%,households,percent,10
+ISFF 2017,2017,90-100%,"net wealth, median",thousand euro,516.1
+ISFF 2017,2017,90-100%,"net wealth, mean",thousand euro,876.6
+ISFF 2017,2017,all,real assets,"share of assets, percent",87.7
+ISFF 2017,2017,all,financial assets,"share of assets, percent",12.3
+ISFF 2017,2017,all,all assets,"share of assets, percent",100
+ISFF 2017,2017,0-20%,real assets,"share of assets, percent",89.4
+ISFF 2017,2017,0-20%,financial assets,"share of assets, percent",10.6
+ISFF 2017,2017,0-20%,all assets,"share of assets, percent",100
+ISFF 2017,2017,20-40%,real assets,"share of assets, percent",90.2
+ISFF 2017,2017,20-40%,financial assets,"share of assets, percent",9.8
+ISFF 2017,2017,20-40%,all assets,"share of assets, percent",100
+ISFF 2017,2017,40-60%,real assets,"share of assets, percent",90.6
+ISFF 2017,2017,40-60%,financial assets,"share of assets, percent",9.4
+ISFF 2017,2017,40-60%,all assets,"share of assets, percent",100
+ISFF 2017,2017,60-80%,real assets,"share of assets, percent",88.1
+ISFF 2017,2017,60-80%,financial assets,"share of assets, percent",11.9
+ISFF 2017,2017,60-80%,all assets,"share of assets, percent",100
+ISFF 2017,2017,80-90%,real assets,"share of assets, percent",86
+ISFF 2017,2017,80-90%,financial assets,"share of assets, percent",14
+ISFF 2017,2017,80-90%,all assets,"share of assets, percent",100
+ISFF 2017,2017,90-100%,real assets,"share of assets, percent",87.1
+ISFF 2017,2017,90-100%,financial assets,"share of assets, percent",12.9
+ISFF 2017,2017,90-100%,all assets,"share of assets, percent",100
+ISFF 2017,2017,all,main residence,"share of real assets, percent",54.3
+ISFF 2017,2017,all,other property,"share of real assets, percent",21.7
+ISFF 2017,2017,all,business,"share of real assets, percent",19
+ISFF 2017,2017,all,vehicles,"share of real assets, percent",4.4
+ISFF 2017,2017,all,valuables,"share of real assets, percent",0.6
+ISFF 2017,2017,all,all real assets,"share of real assets, percent",100
+ISFF 2017,2017,all,real assets in all assets,"share of real assets, percent",87.7
+ISFF 2017,2017,0-20%,main residence,"share of real assets, percent",75.5
+ISFF 2017,2017,0-20%,other property,"share of real assets, percent",6.8
+ISFF 2017,2017,0-20%,business,"share of real assets, percent",1.2
+ISFF 2017,2017,0-20%,vehicles,"share of real assets, percent",16.4
+ISFF 2017,2017,0-20%,valuables,"share of real assets, percent",0.2
+ISFF 2017,2017,0-20%,all real assets,"share of real assets, percent",100
+ISFF 2017,2017,0-20%,real assets in all assets,"share of real assets, percent",89.4
+ISFF 2017,2017,20-40%,main residence,"share of real assets, percent",84.7
+ISFF 2017,2017,20-40%,other property,"share of real assets, percent",5.5
+ISFF 2017,2017,20-40%,business,"share of real assets, percent",1.2
+ISFF 2017,2017,20-40%,vehicles,"share of real assets, percent",8.3
+ISFF 2017,2017,20-40%,valuables,"share of real assets, percent",0.3
+ISFF 2017,2017,20-40%,all real assets,"share of real assets, percent",100
+ISFF 2017,2017,20-40%,real assets in all assets,"share of real assets, percent",90.2
+ISFF 2017,2017,40-60%,main residence,"share of real assets, percent",83.7
+ISFF 2017,2017,40-60%,other property,"share of real assets, percent",7.3
+ISFF 2017,2017,40-60%,business,"share of real assets, percent",2
+ISFF 2017,2017,40-60%,vehicles,"share of real assets, percent",6.8
+ISFF 2017,2017,40-60%,valuables,"share of real assets, percent",0.2
+ISFF 2017,2017,40-60%,all real assets,"share of real assets, percent",100
+ISFF 2017,2017,40-60%,real assets in all assets,"share of real assets, percent",90.6
+ISFF 2017,2017,60-80%,main residence,"share of real assets, percent",78.9
+ISFF 2017,2017,60-80%,other property,"share of real assets, percent",11.9
+ISFF 2017,2017,60-80%,business,"share of real assets, percent",3.2
+ISFF 2017,2017,60-80%,vehicles,"share of real assets, percent",5.6
+ISFF 2017,2017,60-80%,valuables,"share of real assets, percent",0.3
+ISFF 2017,2017,60-80%,all real assets,"share of real assets, percent",100
+ISFF 2017,2017,60-80%,real assets in all assets,"share of real assets, percent",88.1
+ISFF 2017,2017,80-90%,main residence,"share of real assets, percent",65.7
+ISFF 2017,2017,80-90%,other property,"share of real assets, percent",22.7
+ISFF 2017,2017,80-90%,business,"share of real assets, percent",5.9
+ISFF 2017,2017,80-90%,vehicles,"share of real assets, percent",5.1
+ISFF 2017,2017,80-90%,valuables,"share of real assets, percent",0.6
+ISFF 2017,2017,80-90%,all real assets,"share of real assets, percent",100
+ISFF 2017,2017,80-90%,real assets in all assets,"share of real assets, percent",86
+ISFF 2017,2017,90-100%,main residence,"share of real assets, percent",30.8
+ISFF 2017,2017,90-100%,other property,"share of real assets, percent",30.7
+ISFF 2017,2017,90-100%,business,"share of real assets, percent",35.4
+ISFF 2017,2017,90-100%,vehicles,"share of real assets, percent",2.3
+ISFF 2017,2017,90-100%,valuables,"share of real assets, percent",0.8
+ISFF 2017,2017,90-100%,all real assets,"share of real assets, percent",100
+ISFF 2017,2017,90-100%,real assets in all assets,"share of real assets, percent",87.1
+ISFF 2017,2017,all,main residence,percent holding,74.5
+ISFF 2017,2017,all,other property,percent holding,29.2
+ISFF 2017,2017,all,business,percent holding,14.1
+ISFF 2017,2017,all,vehicles,percent holding,74.6
+ISFF 2017,2017,all,valuables,percent holding,11
+ISFF 2017,2017,all,any real asset,percent holding,90.7
+ISFF 2017,2017,0-20%,main residence,percent holding,13.8
+ISFF 2017,2017,0-20%,other property,percent holding,3
+ISFF 2017,2017,0-20%,business,percent holding,3.6
+ISFF 2017,2017,0-20%,vehicles,percent holding,49.9
+ISFF 2017,2017,0-20%,valuables,percent holding,3.3
+ISFF 2017,2017,0-20%,any real asset,percent holding,57
+ISFF 2017,2017,20-40%,main residence,percent holding,75.5
+ISFF 2017,2017,20-40%,other property,percent holding,18.3
+ISFF 2017,2017,20-40%,business,percent holding,6.9
+ISFF 2017,2017,20-40%,vehicles,percent holding,69
+ISFF 2017,2017,20-40%,valuables,percent holding,7.2
+ISFF 2017,2017,20-40%,any real asset,percent holding,97.4
+ISFF 2017,2017,40-60%,main residence,percent holding,91.8
+ISFF 2017,2017,40-60%,other property,percent holding,23.6
+ISFF 2017,2017,40-60%,business,percent holding,10.9
+ISFF 2017,2017,40-60%,vehicles,percent holding,80.2
+ISFF 2017,2017,40-60%,valuables,percent holding,8.1
+ISFF 2017,2017,40-60%,any real asset,percent holding,99.4
+ISFF 2017,2017,60-80%,main residence,percent holding,95.8
+ISFF 2017,2017,60-80%,other property,percent holding,35.1
+ISFF 2017,2017,60-80%,business,percent holding,16
+ISFF 2017,2017,60-80%,vehicles,percent holding,84.2
+ISFF 2017,2017,60-80%,valuables,percent holding,12.7
+ISFF 2017,2017,60-80%,any real asset,percent holding,99.9
+ISFF 2017,2017,80-90%,main residence,percent holding,94.8
+ISFF 2017,2017,80-90%,other property,percent holding,58.7
+ISFF 2017,2017,80-90%,business,percent holding,23.7
+ISFF 2017,2017,80-90%,vehicles,percent holding,89.8
+ISFF 2017,2017,80-90%,valuables,percent holding,18.4
+ISFF 2017,2017,80-90%,any real asset,percent holding,100
+ISFF 2017,2017,90-100%,main residence,percent holding,96.5
+ISFF 2017,2017,90-100%,other property,percent holding,73.5
+ISFF 2017,2017,90-100%,business,percent holding,43
+ISFF 2017,2017,90-100%,vehicles,percent holding,89.8
+ISFF 2017,2017,90-100%,valuables,percent holding,29.1
+ISFF 2017,2017,90-100%,any real asset,percent holding,100
+ISFF 2017,2017,all,main residence,"thousand euro, median among holders",99.7
+ISFF 2017,2017,all,other property,"thousand euro, median among holders",50
+ISFF 2017,2017,all,business,"thousand euro, median among holders",23.7
+ISFF 2017,2017,all,vehicles,"thousand euro, median among holders",5
+ISFF 2017,2017,all,valuables,"thousand euro, median among holders",1.5
+ISFF 2017,2017,all,all real assets,"thousand euro, median among holders",100.2
+ISFF 2017,2017,0-20%,main residence,"thousand euro, median among holders",62.6
+ISFF 2017,2017,0-20%,other property,"thousand euro, median among holders",8.5
+ISFF 2017,2017,0-20%,business,"thousand euro, median among holders",1
+ISFF 2017,2017,0-20%,vehicles,"thousand euro, median among holders",2
+ISFF 2017,2017,0-20%,valuables,"thousand euro, median among holders",0.3
+ISFF 2017,2017,0-20%,all real assets,"thousand euro, median among holders",3.8
+ISFF 2017,2017,20-40%,main residence,"thousand euro, median among holders",50
+ISFF 2017,2017,20-40%,other property,"thousand euro, median among holders",7
+ISFF 2017,2017,20-40%,business,"thousand euro, median among holders",6.2
+ISFF 2017,2017,20-40%,vehicles,"thousand euro, median among holders",4.3
+ISFF 2017,2017,20-40%,valuables,"thousand euro, median among holders",1
+ISFF 2017,2017,20-40%,all real assets,"thousand euro, median among holders",44.1
+ISFF 2017,2017,40-60%,main residence,"thousand euro, median among holders",75.2
+ISFF 2017,2017,40-60%,other property,"thousand euro, median among holders",15.9
+ISFF 2017,2017,40-60%,business,"thousand euro, median among holders",7.5
+ISFF 2017,2017,40-60%,vehicles,"thousand euro, median among holders",5
+ISFF 2017,2017,40-60%,valuables,"thousand euro, median among holders",0.8
+ISFF 2017,2017,40-60%,all real assets,"thousand euro, median among holders",82.2
+ISFF 2017,2017,60-80%,main residence,"thousand euro, median among holders",110
+ISFF 2017,2017,60-80%,other property,"thousand euro, median among holders",36.3
+ISFF 2017,2017,60-80%,business,"thousand euro, median among holders",13.4
+ISFF 2017,2017,60-80%,vehicles,"thousand euro, median among holders",6
+ISFF 2017,2017,60-80%,valuables,"thousand euro, median among holders",1.7
+ISFF 2017,2017,60-80%,all real assets,"thousand euro, median among holders",133.4
+ISFF 2017,2017,80-90%,main residence,"thousand euro, median among holders",152
+ISFF 2017,2017,80-90%,other property,"thousand euro, median among holders",83.8
+ISFF 2017,2017,80-90%,business,"thousand euro, median among holders",50
+ISFF 2017,2017,80-90%,vehicles,"thousand euro, median among holders",8.5
+ISFF 2017,2017,80-90%,valuables,"thousand euro, median among holders",2.5
+ISFF 2017,2017,80-90%,all real assets,"thousand euro, median among holders",233.2
+ISFF 2017,2017,90-100%,main residence,"thousand euro, median among holders",209.4
+ISFF 2017,2017,90-100%,other property,"thousand euro, median among holders",198.6
+ISFF 2017,2017,90-100%,business,"thousand euro, median among holders",164
+ISFF 2017,2017,90-100%,vehicles,"thousand euro, median among holders",13.6
+ISFF 2017,2017,90-100%,valuables,"thousand euro, median among holders",5
+ISFF 2017,2017,90-100%,all real assets,"thousand euro, median among holders",469.3
+ISFF 2017,2017,all,sight accounts,"share of financial assets, percent",17.8
+ISFF 2017,2017,all,saving accounts,"share of financial assets, percent",58.1
+ISFF 2017,2017,all,tradable assets,"share of financial assets, percent",8.3
+ISFF 2017,2017,all,voluntary pensions,"share of financial assets, percent",6.3
+ISFF 2017,2017,all,other financial assets,"share of financial assets, percent",9.5
+ISFF 2017,2017,all,all financial assets,"share of financial assets, percent",100
+ISFF 2017,2017,0-20%,sight accounts,"share of financial assets, percent",52.4
+ISFF 2017,2017,0-20%,saving accounts,"share of financial assets, percent",30.7
+ISFF 2017,2017,0-20%,voluntary pensions,"share of financial assets, percent",5.8
+ISFF 2017,2017,0-20%,other financial assets,"share of financial assets, percent",10.6
+ISFF 2017,2017,0-20%,all financial assets,"share of financial assets, percent",100
+ISFF 2017,2017,20-40%,sight accounts,"share of financial assets, percent",31.9
+ISFF 2017,2017,20-40%,saving accounts,"share of financial assets, percent",53.7
+ISFF 2017,2017,20-40%,voluntary pensions,"share of financial assets, percent",5.3
+ISFF 2017,2017,20-40%,other financial assets,"share of financial assets, percent",7.2
+ISFF 2017,2017,20-40%,all financial assets,"share of financial assets, percent",100
+ISFF 2017,2017,40-60%,sight accounts,"share of financial assets, percent",26
+ISFF 2017,2017,40-60%,saving accounts,"share of financial assets, percent",58.5
+ISFF 2017,2017,40-60%,tradable assets,"share of financial assets, percent",3.3
+ISFF 2017,2017,40-60%,voluntary pensions,"share of financial assets, percent",4.7
+ISFF 2017,2017,40-60%,other financial assets,"share of financial assets, percent",7.6
+ISFF 2017,2017,40-60%,all financial assets,"share of financial assets, percent",100
+ISFF 2017,2017,60-80%,sight accounts,"share of financial assets, percent",21.9
+ISFF 2017,2017,60-80%,saving accounts,"share of financial assets, percent",60.5
+ISFF 2017,2017,60-80%,tradable assets,"share of financial assets, percent",3.8
+ISFF 2017,2017,60-80%,voluntary pensions,"share of financial assets, percent",4.5
+ISFF 2017,2017,60-80%,other financial assets,"share of financial assets, percent",9.2
+ISFF 2017,2017,60-80%,all financial assets,"share of financial assets, percent",100
+ISFF 2017,2017,80-90%,sight accounts,"share of financial assets, percent",16.4
+ISFF 2017,2017,80-90%,saving accounts,"share of financial assets, percent",61.7
+ISFF 2017,2017,80-90%,tradable assets,"share of financial assets, percent",4.1
+ISFF 2017,2017,80-90%,voluntary pensions,"share of financial assets, percent",6
+ISFF 2017,2017,80-90%,other financial assets,"share of financial assets, percent",11.8
+ISFF 2017,2017,80-90%,all financial assets,"share of financial assets, percent",100
+ISFF 2017,2017,90-100%,sight accounts,"share of financial assets, percent",13.4
+ISFF 2017,2017,90-100%,saving accounts,"share of financial assets, percent",57.2
+ISFF 2017,2017,90-100%,tradable assets,"share of financial assets, percent",12.8
+ISFF 2017,2017,90-100%,voluntary pensions,"share of financial assets, percent",7.4
+ISFF 2017,2017,90-100%,other financial assets,"share of financial assets, percent",9.2
+ISFF 2017,2017,90-100%,all financial assets,"share of financial assets, percent",100
+ISFF 2017,2017,all,sight accounts,percent holding,96
+ISFF 2017,2017,all,saving accounts,percent holding,46.5
+ISFF 2017,2017,all,tradable assets,percent holding,6.4
+ISFF 2017,2017,all,voluntary pensions,percent holding,13.2
+ISFF 2017,2017,all,other financial assets,percent holding,9
+ISFF 2017,2017,all,any financial asset,percent holding,96.6
+ISFF 2017,2017,0-20%,sight accounts,percent holding,88.1
+ISFF 2017,2017,0-20%,saving accounts,percent holding,16.9
+ISFF 2017,2017,0-20%,voluntary pensions,percent holding,4.7
+ISFF 2017,2017,0-20%,other financial assets,percent holding,6.6
+ISFF 2017,2017,0-20%,any financial asset,percent holding,89.1
+ISFF 2017,2017,20-40%,sight accounts,percent holding,96.8
+ISFF 2017,2017,20-40%,saving accounts,percent holding,38.3
+ISFF 2017,2017,20-40%,voluntary pensions,percent holding,8
+ISFF 2017,2017,20-40%,other financial assets,percent holding,7.1
+ISFF 2017,2017,20-40%,any financial asset,percent holding,97
+ISFF 2017,2017,40-60%,sight accounts,percent holding,97.4
+ISFF 2017,2017,40-60%,saving accounts,percent holding,44.7
+ISFF 2017,2017,40-60%,tradable assets,percent holding,4.4
+ISFF 2017,2017,40-60%,voluntary pensions,percent holding,12.2
+ISFF 2017,2017,40-60%,other financial assets,percent holding,7.1
+ISFF 2017,2017,40-60%,any financial asset,percent holding,97.9
+ISFF 2017,2017,60-80%,sight accounts,percent holding,98.3
+ISFF 2017,2017,60-80%,saving accounts,percent holding,59.5
+ISFF 2017,2017,60-80%,tradable assets,percent holding,6.4
+ISFF 2017,2017,60-80%,voluntary pensions,percent holding,12.6
+ISFF 2017,2017,60-80%,other financial assets,percent holding,8.9
+ISFF 2017,2017,60-80%,any financial asset,percent holding,99
+ISFF 2017,2017,80-90%,sight accounts,percent holding,99.5
+ISFF 2017,2017,80-90%,saving accounts,percent holding,68.7
+ISFF 2017,2017,80-90%,tradable assets,percent holding,10.8
+ISFF 2017,2017,80-90%,voluntary pensions,percent holding,23
+ISFF 2017,2017,80-90%,other financial assets,percent holding,13.6
+ISFF 2017,2017,80-90%,any financial asset,percent holding,99.7
+ISFF 2017,2017,90-100%,sight accounts,percent holding,99.5
+ISFF 2017,2017,90-100%,saving accounts,percent holding,77.4
+ISFF 2017,2017,90-100%,tradable assets,percent holding,25.5
+ISFF 2017,2017,90-100%,voluntary pensions,percent holding,33.7
+ISFF 2017,2017,90-100%,other financial assets,percent holding,17.3
+ISFF 2017,2017,90-100%,any financial asset,percent holding,99.8
+ISFF 2017,2017,all,sight accounts,"thousand euro, median among holders",1.1
+ISFF 2017,2017,all,saving accounts,"thousand euro, median among holders",10
+ISFF 2017,2017,all,tradable assets,"thousand euro, median among holders",5.7
+ISFF 2017,2017,all,voluntary pensions,"thousand euro, median among holders",4
+ISFF 2017,2017,all,other financial assets,"thousand euro, median among holders",5
+ISFF 2017,2017,all,all financial assets,"thousand euro, median among holders",4.6
+ISFF 2017,2017,0-20%,sight accounts,"thousand euro, median among holders",0.4
+ISFF 2017,2017,0-20%,saving accounts,"thousand euro, median among holders",1.8
+ISFF 2017,2017,0-20%,voluntary pensions,"thousand euro, median among holders",0.9
+ISFF 2017,2017,0-20%,other financial assets,"thousand euro, median among holders",0.9
+ISFF 2017,2017,0-20%,all financial assets,"thousand euro, median among holders",0.6
+ISFF 2017,2017,20-40%,sight accounts,"thousand euro, median among holders",0.8
+ISFF 2017,2017,20-40%,saving accounts,"thousand euro, median among holders",5.4
+ISFF 2017,2017,20-40%,voluntary pensions,"thousand euro, median among holders",2.5
+ISFF 2017,2017,20-40%,other financial assets,"thousand euro, median among holders",2.5
+ISFF 2017,2017,20-40%,all financial assets,"thousand euro, median among holders",2.1
+ISFF 2017,2017,40-60%,sight accounts,"thousand euro, median among holders",1
+ISFF 2017,2017,40-60%,saving accounts,"thousand euro, median among holders",7.8
+ISFF 2017,2017,40-60%,tradable assets,"thousand euro, median among holders",3.7
+ISFF 2017,2017,40-60%,voluntary pensions,"thousand euro, median among holders",2.6
+ISFF 2017,2017,40-60%,other financial assets,"thousand euro, median among holders",4.8
+ISFF 2017,2017,40-60%,all financial assets,"thousand euro, median among holders",3.7
+ISFF 2017,2017,60-80%,sight accounts,"thousand euro, median among holders",2
+ISFF 2017,2017,60-80%,saving accounts,"thousand euro, median among holders",13.4
+ISFF 2017,2017,60-80%,tradable assets,"thousand euro, median among holders",4.7
+ISFF 2017,2017,60-80%,voluntary pensions,"thousand euro, median among holders",3.7
+ISFF 2017,2017,60-80%,other financial assets,"thousand euro, median among holders",8.8
+ISFF 2017,2017,60-80%,all financial assets,"thousand euro, median among holders",11.1
+ISFF 2017,2017,80-90%,sight accounts,"thousand euro, median among holders",2.5
+ISFF 2017,2017,80-90%,saving accounts,"thousand euro, median among holders",26.1
+ISFF 2017,2017,80-90%,tradable assets,"thousand euro, median among holders",6
+ISFF 2017,2017,80-90%,voluntary pensions,"thousand euro, median among holders",5.4
+ISFF 2017,2017,80-90%,other financial assets,"thousand euro, median among holders",7.3
+ISFF 2017,2017,80-90%,all financial assets,"thousand euro, median among holders",22.4
+ISFF 2017,2017,90-100%,sight accounts,"thousand euro, median among holders",5
+ISFF 2017,2017,90-100%,saving accounts,"thousand euro, median among holders",49.9
+ISFF 2017,2017,90-100%,tradable assets,"thousand euro, median among holders",19.1
+ISFF 2017,2017,90-100%,voluntary pensions,"thousand euro, median among holders",10.4
+ISFF 2017,2017,90-100%,other financial assets,"thousand euro, median among holders",21.3
+ISFF 2017,2017,90-100%,all financial assets,"thousand euro, median among holders",62.9
+ISFF 2017,2017,all,home mortgage,"share of debt, percent",81.6
+ISFF 2017,2017,all,other mortgage,"share of debt, percent",12
+ISFF 2017,2017,all,non-mortgage loans,"share of debt, percent",5.9
+ISFF 2017,2017,all,cards and overdrafts,"share of debt, percent",0.4
+ISFF 2017,2017,all,all debt,"share of debt, percent",100
+ISFF 2017,2017,0-20%,home mortgage,"share of debt, percent",73.1
+ISFF 2017,2017,0-20%,non-mortgage loans,"share of debt, percent",15
+ISFF 2017,2017,0-20%,cards and overdrafts,"share of debt, percent",1
+ISFF 2017,2017,0-20%,all debt,"share of debt, percent",100
+ISFF 2017,2017,20-40%,home mortgage,"share of debt, percent",91.9
+ISFF 2017,2017,20-40%,non-mortgage loans,"share of debt, percent",5.1
+ISFF 2017,2017,20-40%,cards and overdrafts,"share of debt, percent",0.3
+ISFF 2017,2017,20-40%,all debt,"share of debt, percent",100
+ISFF 2017,2017,40-60%,home mortgage,"share of debt, percent",87.1
+ISFF 2017,2017,40-60%,other mortgage,"share of debt, percent",6
+ISFF 2017,2017,40-60%,non-mortgage loans,"share of debt, percent",6.6
+ISFF 2017,2017,40-60%,cards and overdrafts,"share of debt, percent",0.3
+ISFF 2017,2017,40-60%,all debt,"share of debt, percent",100
+ISFF 2017,2017,60-80%,home mortgage,"share of debt, percent",84.6
+ISFF 2017,2017,60-80%,other mortgage,"share of debt, percent",10
+ISFF 2017,2017,60-80%,non-mortgage loans,"share of debt, percent",5
+ISFF 2017,2017,60-80%,cards and overdrafts,"share of debt, percent",0.4
+ISFF 2017,2017,60-80%,all debt,"share of debt, percent",100
+ISFF 2017,2017,80-90%,home mortgage,"share of debt, percent",76.7
+ISFF 2017,2017,80-90%,other mortgage,"share of debt, percent",18.8
+ISFF 2017,2017,80-90%,non-mortgage loans,"share of debt, percent",3.9
+ISFF 2017,2017,80-90%,cards and overdrafts,"share of debt, percent",0.6
+ISFF 2017,2017,80-90%,all debt,"share of debt, percent",100
+ISFF 2017,2017,90-100%,home mortgage,"share of debt, percent",67.7
+ISFF 2017,2017,90-100%,other mortgage,"share of debt, percent",28.5
+ISFF 2017,2017,90-100%,non-mortgage loans,"share of debt, percent",3.4
+ISFF 2017,2017,90-100%,cards and overdrafts,"share of debt, percent",0.4
+ISFF 2017,2017,90-100%,all debt,"share of debt, percent",100
+ISFF 2017,2017,all,home mortgage,percent holding,31.8
+ISFF 2017,2017,all,other mortgage,percent holding,4
+ISFF 2017,2017,all,non-mortgage loans,percent holding,17.9
+ISFF 2017,2017,all,cards and overdrafts,percent holding,8.6
+ISFF 2017,2017,all,any debt,percent holding,45.7
+ISFF 2017,2017,0-20%,home mortgage,percent holding,11.5
+ISFF 2017,2017,0-20%,non-mortgage loans,percent holding,27
+ISFF 2017,2017,0-20%,cards and overdrafts,percent holding,10.2
+ISFF 2017,2017,0-20%,any debt,percent holding,37
+ISFF 2017,2017,20-40%,home mortgage,percent holding,38.9
+ISFF 2017,2017,20-40%,non-mortgage loans,percent holding,21.5
+ISFF 2017,2017,20-40%,cards and overdrafts,percent holding,10.7
+ISFF 2017,2017,20-40%,any debt,percent holding,49.4
+ISFF 2017,2017,40-60%,home mortgage,percent holding,40
+ISFF 2017,2017,40-60%,other mortgage,percent holding,2.8
+ISFF 2017,2017,40-60%,non-mortgage loans,percent holding,17.8
+ISFF 2017,2017,40-60%,cards and overdrafts,percent holding,8.3
+ISFF 2017,2017,40-60%,any debt,percent holding,50.3
+ISFF 2017,2017,60-80%,home mortgage,percent holding,35.4
+ISFF 2017,2017,60-80%,other mortgage,percent holding,3.6
+ISFF 2017,2017,60-80%,non-mortgage loans,percent holding,12.7
+ISFF 2017,2017,60-80%,cards and overdrafts,percent holding,6.9
+ISFF 2017,2017,60-80%,any debt,percent holding,45.6
+ISFF 2017,2017,80-90%,home mortgage,percent holding,33
+ISFF 2017,2017,80-90%,other mortgage,percent holding,9.5
+ISFF 2017,2017,80-90%,non-mortgage loans,percent holding,11.8
+ISFF 2017,2017,80-90%,cards and overdrafts,percent holding,6.9
+ISFF 2017,2017,80-90%,any debt,percent holding,46.1
+ISFF 2017,2017,90-100%,home mortgage,percent holding,33.9
+ISFF 2017,2017,90-100%,other mortgage,percent holding,12.1
+ISFF 2017,2017,90-100%,non-mortgage loans,percent holding,8.9
+ISFF 2017,2017,90-100%,cards and overdrafts,percent holding,6.8
+ISFF 2017,2017,90-100%,any debt,percent holding,46
+ISFF 2017,2017,all,home mortgage,"thousand euro, median among holders",50.3
+ISFF 2017,2017,all,other mortgage,"thousand euro, median among holders",49.7
+ISFF 2017,2017,all,non-mortgage loans,"thousand euro, median among holders",4.4
+ISFF 2017,2017,all,cards and overdrafts,"thousand euro, median among holders",0.5
+ISFF 2017,2017,all,all debt,"thousand euro, median among holders",35
+ISFF 2017,2017,0-20%,home mortgage,"thousand euro, median among holders",71.3
+ISFF 2017,2017,0-20%,non-mortgage loans,"thousand euro, median among holders",3.6
+ISFF 2017,2017,0-20%,cards and overdrafts,"thousand euro, median among holders",0.6
+ISFF 2017,2017,0-20%,all debt,"thousand euro, median among holders",6.1
+ISFF 2017,2017,20-40%,home mortgage,"thousand euro, median among holders",54.9
+ISFF 2017,2017,20-40%,non-mortgage loans,"thousand euro, median among holders",3.9
+ISFF 2017,2017,20-40%,cards and overdrafts,"thousand euro, median among holders",0.5
+ISFF 2017,2017,20-40%,all debt,"thousand euro, median among holders",45
+ISFF 2017,2017,40-60%,home mortgage,"thousand euro, median among holders",41
+ISFF 2017,2017,40-60%,other mortgage,"thousand euro, median among holders",38.9
+ISFF 2017,2017,40-60%,non-mortgage loans,"thousand euro, median among holders",4.8
+ISFF 2017,2017,40-60%,cards and overdrafts,"thousand euro, median among holders",0.5
+ISFF 2017,2017,40-60%,all debt,"thousand euro, median among holders",34.3
+ISFF 2017,2017,60-80%,home mortgage,"thousand euro, median among holders",40.9
+ISFF 2017,2017,60-80%,other mortgage,"thousand euro, median among holders",40.9
+ISFF 2017,2017,60-80%,non-mortgage loans,"thousand euro, median among holders",4.6
+ISFF 2017,2017,60-80%,cards and overdrafts,"thousand euro, median among holders",0.6
+ISFF 2017,2017,60-80%,all debt,"thousand euro, median among holders",27.6
+ISFF 2017,2017,80-90%,home mortgage,"thousand euro, median among holders",56
+ISFF 2017,2017,80-90%,other mortgage,"thousand euro, median among holders",52
+ISFF 2017,2017,80-90%,non-mortgage loans,"thousand euro, median among holders",6.6
+ISFF 2017,2017,80-90%,cards and overdrafts,"thousand euro, median among holders",0.8
+ISFF 2017,2017,80-90%,all debt,"thousand euro, median among holders",47.3
+ISFF 2017,2017,90-100%,home mortgage,"thousand euro, median among holders",69.8
+ISFF 2017,2017,90-100%,other mortgage,"thousand euro, median among holders",53.2
+ISFF 2017,2017,90-100%,non-mortgage loans,"thousand euro, median among holders",11.9
+ISFF 2017,2017,90-100%,cards and overdrafts,"thousand euro, median among holders",0.9
+ISFF 2017,2017,90-100%,all debt,"thousand euro, median among holders",60.5
+ISFF 2017,2017,all,debt service to income,"percent, median among the indebted",14.4
+ISFF 2017,2017,all,debt to income,"percent, median among the indebted",132.6
+ISFF 2017,2017,all,debt to assets,"percent, median among the indebted",31.5
+ISFF 2017,2017,0-20%,debt service to income,"percent, median among the indebted",14.8
+ISFF 2017,2017,0-20%,debt to income,"percent, median among the indebted",51.4
+ISFF 2017,2017,0-20%,debt to assets,"percent, median among the indebted",95.3
+ISFF 2017,2017,20-40%,debt service to income,"percent, median among the indebted",17.5
+ISFF 2017,2017,20-40%,debt to income,"percent, median among the indebted",244.1
+ISFF 2017,2017,20-40%,debt to assets,"percent, median among the indebted",58.9
+ISFF 2017,2017,40-60%,debt service to income,"percent, median among the indebted",17
+ISFF 2017,2017,40-60%,debt to income,"percent, median among the indebted",166.6
+ISFF 2017,2017,40-60%,debt to assets,"percent, median among the indebted",32.8
+ISFF 2017,2017,60-80%,debt service to income,"percent, median among the indebted",11.1
+ISFF 2017,2017,60-80%,debt to income,"percent, median among the indebted",95.3
+ISFF 2017,2017,60-80%,debt to assets,"percent, median among the indebted",16.9
+ISFF 2017,2017,80-90%,debt service to income,"percent, median among the indebted",12.3
+ISFF 2017,2017,80-90%,debt to income,"percent, median among the indebted",123.7
+ISFF 2017,2017,80-90%,debt to assets,"percent, median among the indebted",15.7
+ISFF 2017,2017,90-100%,debt service to income,"percent, median among the indebted",10.8
+ISFF 2017,2017,90-100%,debt to income,"percent, median among the indebted",104.9
+ISFF 2017,2017,90-100%,debt to assets,"percent, median among the indebted",8.4
+ECB DWA,2024-Q2,B50,F2M A,EUR,28420.72
+ECB DWA,2024-Q2,B50,F2M A,EUR_R_NH,12.71
+ECB DWA,2024-Q2,D10,F2M A,EUR,119336.34
+ECB DWA,2024-Q2,D10,F2M A,EUR_R_NH,266.91
+ECB DWA,2024-Q2,D6,F2M A,EUR,12568.94
+ECB DWA,2024-Q2,D6,F2M A,EUR_R_NH,28.12
+ECB DWA,2024-Q2,D7,F2M A,EUR,15420.16
+ECB DWA,2024-Q2,D7,F2M A,EUR_R_NH,34.45
+ECB DWA,2024-Q2,D8,F2M A,EUR,24131.8
+ECB DWA,2024-Q2,D8,F2M A,EUR_R_NH,54.01
+ECB DWA,2024-Q2,D9,F2M A,EUR,37517.88
+ECB DWA,2024-Q2,D9,F2M A,EUR_R_NH,83.91
+ECB DWA,2024-Q2,Q1,F2M A,EUR,4000.23
+ECB DWA,2024-Q2,Q1,F2M A,EUR_R_NH,4.47
+ECB DWA,2024-Q2,Q2,F2M A,EUR,15404.03
+ECB DWA,2024-Q2,Q2,F2M A,EUR_R_NH,17.24
+ECB DWA,2024-Q2,Q3,F2M A,EUR,21585.41
+ECB DWA,2024-Q2,Q3,F2M A,EUR_R_NH,24.13
+ECB DWA,2024-Q2,Q4,F2M A,EUR,39551.96
+ECB DWA,2024-Q2,Q4,F2M A,EUR_R_NH,44.22
+ECB DWA,2024-Q2,Q5,F2M A,EUR,156854.22
+ECB DWA,2024-Q2,Q5,F2M A,EUR_R_NH,175.4
+ECB DWA,2024-Q2,WSE,F2M A,EUR,89817.17
+ECB DWA,2024-Q2,WSE,F2M A,EUR_R_NH,38.94
+ECB DWA,2024-Q2,WSR,F2M A,EUR,76413.79
+ECB DWA,2024-Q2,WSR,F2M A,EUR_R_NH,54.53
+ECB DWA,2024-Q2,WSS,F2M A,EUR,42501.75
+ECB DWA,2024-Q2,WSS,F2M A,EUR_R_NH,95.93
+ECB DWA,2024-Q2,WSU,F2M A,EUR,3241.34
+ECB DWA,2024-Q2,WSU,F2M A,EUR_R_NH,22.1
+ECB DWA,2024-Q2,WSX,F2M A,EUR,25421.8
+ECB DWA,2024-Q2,WSX,F2M A,EUR_R_NH,146.43
+ECB DWA,2024-Q2,_Z,F2M A,EUR,237395.84
+ECB DWA,2024-Q2,_Z,F2M A,EUR_R_NH,53.09
+ECB DWA,2024-Q2,B50,F3 A,EUR,28.19
+ECB DWA,2024-Q2,B50,F3 A,EUR_R_NH,0.01
+ECB DWA,2024-Q2,D10,F3 A,EUR,5692.25
+ECB DWA,2024-Q2,D10,F3 A,EUR_R_NH,12.73
+ECB DWA,2024-Q2,D6,F3 A,EUR,6.89
+ECB DWA,2024-Q2,D6,F3 A,EUR_R_NH,0.02
+ECB DWA,2024-Q2,D7,F3 A,EUR,28.83
+ECB DWA,2024-Q2,D7,F3 A,EUR_R_NH,0.06
+ECB DWA,2024-Q2,D8,F3 A,EUR,68.35
+ECB DWA,2024-Q2,D8,F3 A,EUR_R_NH,0.15
+ECB DWA,2024-Q2,D9,F3 A,EUR,66.07
+ECB DWA,2024-Q2,D9,F3 A,EUR_R_NH,0.15
+ECB DWA,2024-Q2,Q1,F3 A,EUR,15.44
+ECB DWA,2024-Q2,Q1,F3 A,EUR_R_NH,0.02
+ECB DWA,2024-Q2,Q2,F3 A,EUR,7.04
+ECB DWA,2024-Q2,Q2,F3 A,EUR_R_NH,0.01
+ECB DWA,2024-Q2,Q3,F3 A,EUR,12.59
+ECB DWA,2024-Q2,Q3,F3 A,EUR_R_NH,0.01
+ECB DWA,2024-Q2,Q4,F3 A,EUR,97.18
+ECB DWA,2024-Q2,Q4,F3 A,EUR_R_NH,0.11
+ECB DWA,2024-Q2,Q5,F3 A,EUR,5758.32
+ECB DWA,2024-Q2,Q5,F3 A,EUR_R_NH,6.44
+ECB DWA,2024-Q2,WSE,F3 A,EUR,396.19
+ECB DWA,2024-Q2,WSE,F3 A,EUR_R_NH,0.17
+ECB DWA,2024-Q2,WSR,F3 A,EUR,482.9
+ECB DWA,2024-Q2,WSR,F3 A,EUR_R_NH,0.34
+ECB DWA,2024-Q2,WSS,F3 A,EUR,104.96
+ECB DWA,2024-Q2,WSS,F3 A,EUR_R_NH,0.24
+ECB DWA,2024-Q2,WSU,F3 A,EUR,2.23
+ECB DWA,2024-Q2,WSU,F3 A,EUR_R_NH,0.02
+ECB DWA,2024-Q2,WSX,F3 A,EUR,4904.31
+ECB DWA,2024-Q2,WSX,F3 A,EUR_R_NH,28.25
+ECB DWA,2024-Q2,_Z,F3 A,EUR,5890.58
+ECB DWA,2024-Q2,_Z,F3 A,EUR_R_NH,1.32
+ECB DWA,2024-Q2,B50,F5 A,EUR,4088.24
+ECB DWA,2024-Q2,B50,F5 A,EUR_R_NH,1.83
+ECB DWA,2024-Q2,D10,F5 A,EUR,214457.83
+ECB DWA,2024-Q2,D10,F5 A,EUR_R_NH,479.65
+ECB DWA,2024-Q2,D6,F5 A,EUR,2917.25
+ECB DWA,2024-Q2,D6,F5 A,EUR_R_NH,6.53
+ECB DWA,2024-Q2,D7,F5 A,EUR,4307.97
+ECB DWA,2024-Q2,D7,F5 A,EUR_R_NH,9.62
+ECB DWA,2024-Q2,D8,F5 A,EUR,7874.9
+ECB DWA,2024-Q2,D8,F5 A,EUR_R_NH,17.62
+ECB DWA,2024-Q2,D9,F5 A,EUR,21208.75
+ECB DWA,2024-Q2,D9,F5 A,EUR_R_NH,47.43
+ECB DWA,2024-Q2,Q1,F5 A,EUR,502.08
+ECB DWA,2024-Q2,Q1,F5 A,EUR_R_NH,0.56
+ECB DWA,2024-Q2,Q2,F5 A,EUR,1861.68
+ECB DWA,2024-Q2,Q2,F5 A,EUR_R_NH,2.08
+ECB DWA,2024-Q2,Q3,F5 A,EUR,4641.73
+ECB DWA,2024-Q2,Q3,F5 A,EUR_R_NH,5.19
+ECB DWA,2024-Q2,Q4,F5 A,EUR,12182.87
+ECB DWA,2024-Q2,Q4,F5 A,EUR_R_NH,13.62
+ECB DWA,2024-Q2,Q5,F5 A,EUR,235666.57
+ECB DWA,2024-Q2,Q5,F5 A,EUR_R_NH,263.53
+ECB DWA,2024-Q2,WSE,F5 A,EUR,44760.98
+ECB DWA,2024-Q2,WSE,F5 A,EUR_R_NH,19.41
+ECB DWA,2024-Q2,WSR,F5 A,EUR,24070.96
+ECB DWA,2024-Q2,WSR,F5 A,EUR_R_NH,17.18
+ECB DWA,2024-Q2,WSS,F5 A,EUR,126143.7
+ECB DWA,2024-Q2,WSS,F5 A,EUR_R_NH,284.74
+ECB DWA,2024-Q2,WSU,F5 A,EUR,3213.26
+ECB DWA,2024-Q2,WSU,F5 A,EUR_R_NH,21.94
+ECB DWA,2024-Q2,WSX,F5 A,EUR,56666.02
+ECB DWA,2024-Q2,WSX,F5 A,EUR_R_NH,326.41
+ECB DWA,2024-Q2,_Z,F5 A,EUR,254854.93
+ECB DWA,2024-Q2,_Z,F5 A,EUR_R_NH,57.0
+ECB DWA,2024-Q2,B50,F51 A,EUR,3712.15
+ECB DWA,2024-Q2,B50,F51 A,EUR_R_NH,1.66
+ECB DWA,2024-Q2,D10,F51 A,EUR,184500.82
+ECB DWA,2024-Q2,D10,F51 A,EUR_R_NH,412.65
+ECB DWA,2024-Q2,D6,F51 A,EUR,2733.09
+ECB DWA,2024-Q2,D6,F51 A,EUR_R_NH,6.11
+ECB DWA,2024-Q2,D7,F51 A,EUR,4191.75
+ECB DWA,2024-Q2,D7,F51 A,EUR_R_NH,9.36
+ECB DWA,2024-Q2,D8,F51 A,EUR,7294.43
+ECB DWA,2024-Q2,D8,F51 A,EUR_R_NH,16.32
+ECB DWA,2024-Q2,D9,F51 A,EUR,19962.34
+ECB DWA,2024-Q2,D9,F51 A,EUR_R_NH,44.64
+ECB DWA,2024-Q2,Q1,F51 A,EUR,472.1
+ECB DWA,2024-Q2,Q1,F51 A,EUR_R_NH,0.53
+ECB DWA,2024-Q2,Q2,F51 A,EUR,1648.54
+ECB DWA,2024-Q2,Q2,F51 A,EUR_R_NH,1.85
+ECB DWA,2024-Q2,Q3,F51 A,EUR,4324.6
+ECB DWA,2024-Q2,Q3,F51 A,EUR_R_NH,4.83
+ECB DWA,2024-Q2,Q4,F51 A,EUR,11486.19
+ECB DWA,2024-Q2,Q4,F51 A,EUR_R_NH,12.84
+ECB DWA,2024-Q2,Q5,F51 A,EUR,204463.15
+ECB DWA,2024-Q2,Q5,F51 A,EUR_R_NH,228.64
+ECB DWA,2024-Q2,WSE,F51 A,EUR,39180.38
+ECB DWA,2024-Q2,WSE,F51 A,EUR_R_NH,16.99
+ECB DWA,2024-Q2,WSR,F51 A,EUR,20239.28
+ECB DWA,2024-Q2,WSR,F51 A,EUR_R_NH,14.44
+ECB DWA,2024-Q2,WSS,F51 A,EUR,120556.62
+ECB DWA,2024-Q2,WSS,F51 A,EUR_R_NH,272.13
+ECB DWA,2024-Q2,WSU,F51 A,EUR,3184.32
+ECB DWA,2024-Q2,WSU,F51 A,EUR_R_NH,21.74
+ECB DWA,2024-Q2,WSX,F51 A,EUR,39233.98
+ECB DWA,2024-Q2,WSX,F51 A,EUR_R_NH,226.01
+ECB DWA,2024-Q2,_Z,F51 A,EUR,222394.58
+ECB DWA,2024-Q2,_Z,F51 A,EUR_R_NH,49.74
+ECB DWA,2024-Q2,B50,F511 A,EUR,49.92
+ECB DWA,2024-Q2,B50,F511 A,EUR_R_NH,0.02
+ECB DWA,2024-Q2,D10,F511 A,EUR,7743.35
+ECB DWA,2024-Q2,D10,F511 A,EUR_R_NH,17.32
+ECB DWA,2024-Q2,D6,F511 A,EUR,54.11
+ECB DWA,2024-Q2,D6,F511 A,EUR_R_NH,0.12
+ECB DWA,2024-Q2,D7,F511 A,EUR,127.74
+ECB DWA,2024-Q2,D7,F511 A,EUR_R_NH,0.29
+ECB DWA,2024-Q2,D8,F511 A,EUR,120.49
+ECB DWA,2024-Q2,D8,F511 A,EUR_R_NH,0.27
+ECB DWA,2024-Q2,D9,F511 A,EUR,367.16
+ECB DWA,2024-Q2,D9,F511 A,EUR_R_NH,0.82
+ECB DWA,2024-Q2,Q1,F511 A,EUR,9.92
+ECB DWA,2024-Q2,Q1,F511 A,EUR_R_NH,0.01
+ECB DWA,2024-Q2,Q2,F511 A,EUR,25.97
+ECB DWA,2024-Q2,Q2,F511 A,EUR_R_NH,0.03
+ECB DWA,2024-Q2,Q3,F511 A,EUR,68.15
+ECB DWA,2024-Q2,Q3,F511 A,EUR_R_NH,0.08
+ECB DWA,2024-Q2,Q4,F511 A,EUR,248.23
+ECB DWA,2024-Q2,Q4,F511 A,EUR_R_NH,0.28
+ECB DWA,2024-Q2,Q5,F511 A,EUR,8110.51
+ECB DWA,2024-Q2,Q5,F511 A,EUR_R_NH,9.07
+ECB DWA,2024-Q2,_Z,F511 A,EUR,8462.78
+ECB DWA,2024-Q2,_Z,F511 A,EUR_R_NH,1.89
+ECB DWA,2024-Q2,B50,F51M A,EUR,3662.23
+ECB DWA,2024-Q2,B50,F51M A,EUR_R_NH,1.64
+ECB DWA,2024-Q2,D10,F51M A,EUR,176757.46
+ECB DWA,2024-Q2,D10,F51M A,EUR_R_NH,395.33
+ECB DWA,2024-Q2,D6,F51M A,EUR,2678.98
+ECB DWA,2024-Q2,D6,F51M A,EUR_R_NH,5.99
+ECB DWA,2024-Q2,D7,F51M A,EUR,4064.01
+ECB DWA,2024-Q2,D7,F51M A,EUR_R_NH,9.08
+ECB DWA,2024-Q2,D8,F51M A,EUR,7173.94
+ECB DWA,2024-Q2,D8,F51M A,EUR_R_NH,16.06
+ECB DWA,2024-Q2,D9,F51M A,EUR,19595.18
+ECB DWA,2024-Q2,D9,F51M A,EUR_R_NH,43.82
+ECB DWA,2024-Q2,Q1,F51M A,EUR,462.18
+ECB DWA,2024-Q2,Q1,F51M A,EUR_R_NH,0.52
+ECB DWA,2024-Q2,Q2,F51M A,EUR,1622.58
+ECB DWA,2024-Q2,Q2,F51M A,EUR_R_NH,1.82
+ECB DWA,2024-Q2,Q3,F51M A,EUR,4256.45
+ECB DWA,2024-Q2,Q3,F51M A,EUR_R_NH,4.76
+ECB DWA,2024-Q2,Q4,F51M A,EUR,11237.95
+ECB DWA,2024-Q2,Q4,F51M A,EUR_R_NH,12.56
+ECB DWA,2024-Q2,Q5,F51M A,EUR,196352.64
+ECB DWA,2024-Q2,Q5,F51M A,EUR_R_NH,219.57
+ECB DWA,2024-Q2,_Z,F51M A,EUR,213931.8
+ECB DWA,2024-Q2,_Z,F51M A,EUR_R_NH,47.85
+ECB DWA,2024-Q2,B50,F52 A,EUR,376.09
+ECB DWA,2024-Q2,B50,F52 A,EUR_R_NH,0.17
+ECB DWA,2024-Q2,D10,F52 A,EUR,29957.01
+ECB DWA,2024-Q2,D10,F52 A,EUR_R_NH,67.0
+ECB DWA,2024-Q2,D6,F52 A,EUR,184.16
+ECB DWA,2024-Q2,D6,F52 A,EUR_R_NH,0.41
+ECB DWA,2024-Q2,D7,F52 A,EUR,116.21
+ECB DWA,2024-Q2,D7,F52 A,EUR_R_NH,0.26
+ECB DWA,2024-Q2,D8,F52 A,EUR,580.47
+ECB DWA,2024-Q2,D8,F52 A,EUR_R_NH,1.3
+ECB DWA,2024-Q2,D9,F52 A,EUR,1246.41
+ECB DWA,2024-Q2,D9,F52 A,EUR_R_NH,2.79
+ECB DWA,2024-Q2,Q1,F52 A,EUR,29.98
+ECB DWA,2024-Q2,Q1,F52 A,EUR_R_NH,0.03
+ECB DWA,2024-Q2,Q2,F52 A,EUR,213.13
+ECB DWA,2024-Q2,Q2,F52 A,EUR_R_NH,0.24
+ECB DWA,2024-Q2,Q3,F52 A,EUR,317.13
+ECB DWA,2024-Q2,Q3,F52 A,EUR_R_NH,0.35
+ECB DWA,2024-Q2,Q4,F52 A,EUR,696.68
+ECB DWA,2024-Q2,Q4,F52 A,EUR_R_NH,0.78
+ECB DWA,2024-Q2,Q5,F52 A,EUR,31203.42
+ECB DWA,2024-Q2,Q5,F52 A,EUR_R_NH,34.89
+ECB DWA,2024-Q2,_Z,F52 A,EUR,32460.35
+ECB DWA,2024-Q2,_Z,F52 A,EUR_R_NH,7.26
+ECB DWA,2024-Q2,B50,F61 A,EUR,635.64
+ECB DWA,2024-Q2,B50,F61 A,EUR_R_NH,0.28
+ECB DWA,2024-Q2,D10,F61 A,EUR,857.91
+ECB DWA,2024-Q2,D10,F61 A,EUR_R_NH,1.92
+ECB DWA,2024-Q2,D6,F61 A,EUR,164.22
+ECB DWA,2024-Q2,D6,F61 A,EUR_R_NH,0.37
+ECB DWA,2024-Q2,D7,F61 A,EUR,195.79
+ECB DWA,2024-Q2,D7,F61 A,EUR_R_NH,0.44
+ECB DWA,2024-Q2,D8,F61 A,EUR,255.5
+ECB DWA,2024-Q2,D8,F61 A,EUR_R_NH,0.57
+ECB DWA,2024-Q2,D9,F61 A,EUR,359.62
+ECB DWA,2024-Q2,D9,F61 A,EUR_R_NH,0.8
+ECB DWA,2024-Q2,Q1,F61 A,EUR,201.65
+ECB DWA,2024-Q2,Q1,F61 A,EUR_R_NH,0.23
+ECB DWA,2024-Q2,Q2,F61 A,EUR,279.93
+ECB DWA,2024-Q2,Q2,F61 A,EUR_R_NH,0.31
+ECB DWA,2024-Q2,Q3,F61 A,EUR,318.29
+ECB DWA,2024-Q2,Q3,F61 A,EUR_R_NH,0.36
+ECB DWA,2024-Q2,Q4,F61 A,EUR,451.29
+ECB DWA,2024-Q2,Q4,F61 A,EUR_R_NH,0.5
+ECB DWA,2024-Q2,Q5,F61 A,EUR,1217.53
+ECB DWA,2024-Q2,Q5,F61 A,EUR_R_NH,1.36
+ECB DWA,2024-Q2,WSE,F61 A,EUR,1307.73
+ECB DWA,2024-Q2,WSE,F61 A,EUR_R_NH,0.57
+ECB DWA,2024-Q2,WSR,F61 A,EUR,616.51
+ECB DWA,2024-Q2,WSR,F61 A,EUR_R_NH,0.44
+ECB DWA,2024-Q2,WSS,F61 A,EUR,444.52
+ECB DWA,2024-Q2,WSS,F61 A,EUR_R_NH,1.0
+ECB DWA,2024-Q2,WSU,F61 A,EUR,42.07
+ECB DWA,2024-Q2,WSU,F61 A,EUR_R_NH,0.29
+ECB DWA,2024-Q2,WSX,F61 A,EUR,57.85
+ECB DWA,2024-Q2,WSX,F61 A,EUR_R_NH,0.33
+ECB DWA,2024-Q2,_Z,F61 A,EUR,2468.68
+ECB DWA,2024-Q2,_Z,F61 A,EUR_R_NH,0.55
+ECB DWA,2024-Q2,B50,F62 A,EUR,684.85
+ECB DWA,2024-Q2,B50,F62 A,EUR_R_NH,0.31
+ECB DWA,2024-Q2,D10,F62 A,EUR,33866.07
+ECB DWA,2024-Q2,D10,F62 A,EUR_R_NH,75.74
+ECB DWA,2024-Q2,D6,F62 A,EUR,317.7
+ECB DWA,2024-Q2,D6,F62 A,EUR_R_NH,0.71
+ECB DWA,2024-Q2,D7,F62 A,EUR,390.99
+ECB DWA,2024-Q2,D7,F62 A,EUR_R_NH,0.87
+ECB DWA,2024-Q2,D8,F62 A,EUR,725.52
+ECB DWA,2024-Q2,D8,F62 A,EUR_R_NH,1.62
+ECB DWA,2024-Q2,D9,F62 A,EUR,1691.09
+ECB DWA,2024-Q2,D9,F62 A,EUR_R_NH,3.78
+ECB DWA,2024-Q2,Q1,F62 A,EUR,108.93
+ECB DWA,2024-Q2,Q1,F62 A,EUR_R_NH,0.12
+ECB DWA,2024-Q2,Q2,F62 A,EUR,358.05
+ECB DWA,2024-Q2,Q2,F62 A,EUR_R_NH,0.4
+ECB DWA,2024-Q2,Q3,F62 A,EUR,535.58
+ECB DWA,2024-Q2,Q3,F62 A,EUR_R_NH,0.6
+ECB DWA,2024-Q2,Q4,F62 A,EUR,1116.51
+ECB DWA,2024-Q2,Q4,F62 A,EUR_R_NH,1.25
+ECB DWA,2024-Q2,Q5,F62 A,EUR,35557.17
+ECB DWA,2024-Q2,Q5,F62 A,EUR_R_NH,39.76
+ECB DWA,2024-Q2,WSE,F62 A,EUR,4109.95
+ECB DWA,2024-Q2,WSE,F62 A,EUR_R_NH,1.78
+ECB DWA,2024-Q2,WSR,F62 A,EUR,2167.97
+ECB DWA,2024-Q2,WSR,F62 A,EUR_R_NH,1.55
+ECB DWA,2024-Q2,WSS,F62 A,EUR,1932.39
+ECB DWA,2024-Q2,WSS,F62 A,EUR_R_NH,4.36
+ECB DWA,2024-Q2,WSU,F62 A,EUR,42.16
+ECB DWA,2024-Q2,WSU,F62 A,EUR_R_NH,0.29
+ECB DWA,2024-Q2,WSX,F62 A,EUR,29423.75
+ECB DWA,2024-Q2,WSX,F62 A,EUR_R_NH,169.51
+ECB DWA,2024-Q2,_Z,F62 A,EUR,37676.23
+ECB DWA,2024-Q2,_Z,F62 A,EUR_R_NH,8.43
+ECB DWA,2024-Q2,B50,F_NNA A,EUR,129614.23
+ECB DWA,2024-Q2,B50,F_NNA A,EUR_R_NH,57.98
+ECB DWA,2024-Q2,D10,F_NNA A,EUR,665909.12
+ECB DWA,2024-Q2,D10,F_NNA A,EUR_R_NH,1489.36
+ECB DWA,2024-Q2,D6,F_NNA A,EUR,61712.92
+ECB DWA,2024-Q2,D6,F_NNA A,EUR_R_NH,138.05
+ECB DWA,2024-Q2,D7,F_NNA A,EUR,79873.81
+ECB DWA,2024-Q2,D7,F_NNA A,EUR_R_NH,178.45
+ECB DWA,2024-Q2,D8,F_NNA A,EUR,112633.23
+ECB DWA,2024-Q2,D8,F_NNA A,EUR_R_NH,252.07
+ECB DWA,2024-Q2,D9,F_NNA A,EUR,174589.73
+ECB DWA,2024-Q2,D9,F_NNA A,EUR_R_NH,390.45
+ECB DWA,2024-Q2,Q1,F_NNA A,EUR,20301.86
+ECB DWA,2024-Q2,Q1,F_NNA A,EUR_R_NH,22.69
+ECB DWA,2024-Q2,Q2,F_NNA A,EUR,61577.75
+ECB DWA,2024-Q2,Q2,F_NNA A,EUR_R_NH,68.92
+ECB DWA,2024-Q2,Q3,F_NNA A,EUR,109447.54
+ECB DWA,2024-Q2,Q3,F_NNA A,EUR_R_NH,122.36
+ECB DWA,2024-Q2,Q4,F_NNA A,EUR,192507.03
+ECB DWA,2024-Q2,Q4,F_NNA A,EUR_R_NH,215.23
+ECB DWA,2024-Q2,Q5,F_NNA A,EUR,840498.85
+ECB DWA,2024-Q2,Q5,F_NNA A,EUR_R_NH,939.89
+ECB DWA,2024-Q2,WSE,F_NNA A,EUR,445998.0
+ECB DWA,2024-Q2,WSE,F_NNA A,EUR_R_NH,193.36
+ECB DWA,2024-Q2,WSR,F_NNA A,EUR,306575.74
+ECB DWA,2024-Q2,WSR,F_NNA A,EUR_R_NH,218.78
+ECB DWA,2024-Q2,WSS,F_NNA A,EUR,299438.17
+ECB DWA,2024-Q2,WSS,F_NNA A,EUR_R_NH,675.9
+ECB DWA,2024-Q2,WSU,F_NNA A,EUR,18040.18
+ECB DWA,2024-Q2,WSU,F_NNA A,EUR_R_NH,123.05
+ECB DWA,2024-Q2,WSX,F_NNA A,EUR,154280.92
+ECB DWA,2024-Q2,WSX,F_NNA A,EUR_R_NH,888.72
+ECB DWA,2024-Q2,_Z,F_NNA A,EUR,1224333.02
+ECB DWA,2024-Q2,_Z,F_NNA A,EUR_R_NH,273.83
+ECB DWA,2024-Q2,B50,NUB A,EUR,833.59
+ECB DWA,2024-Q2,B50,NUB A,EUR_R_NH,0.37
+ECB DWA,2024-Q2,D10,NUB A,EUR,40233.35
+ECB DWA,2024-Q2,D10,NUB A,EUR_R_NH,89.99
+ECB DWA,2024-Q2,D6,NUB A,EUR,609.79
+ECB DWA,2024-Q2,D6,NUB A,EUR_R_NH,1.36
+ECB DWA,2024-Q2,D7,NUB A,EUR,925.05
+ECB DWA,2024-Q2,D7,NUB A,EUR_R_NH,2.07
+ECB DWA,2024-Q2,D8,NUB A,EUR,1632.92
+ECB DWA,2024-Q2,D8,NUB A,EUR_R_NH,3.65
+ECB DWA,2024-Q2,D9,NUB A,EUR,4460.23
+ECB DWA,2024-Q2,D9,NUB A,EUR_R_NH,9.97
+ECB DWA,2024-Q2,Q1,NUB A,EUR,105.2
+ECB DWA,2024-Q2,Q1,NUB A,EUR_R_NH,0.12
+ECB DWA,2024-Q2,Q2,NUB A,EUR,369.33
+ECB DWA,2024-Q2,Q2,NUB A,EUR_R_NH,0.41
+ECB DWA,2024-Q2,Q3,NUB A,EUR,968.85
+ECB DWA,2024-Q2,Q3,NUB A,EUR_R_NH,1.08
+ECB DWA,2024-Q2,Q4,NUB A,EUR,2557.97
+ECB DWA,2024-Q2,Q4,NUB A,EUR_R_NH,2.86
+ECB DWA,2024-Q2,Q5,NUB A,EUR,44693.58
+ECB DWA,2024-Q2,Q5,NUB A,EUR_R_NH,49.98
+ECB DWA,2024-Q2,_Z,NUB A,EUR,48694.93
+ECB DWA,2024-Q2,_Z,NUB A,EUR_R_NH,10.89
+ECB DWA,2024-Q2,B50,NUN A,EUR,94922.99
+ECB DWA,2024-Q2,B50,NUN A,EUR_R_NH,42.46
+ECB DWA,2024-Q2,D10,NUN A,EUR,251465.37
+ECB DWA,2024-Q2,D10,NUN A,EUR_R_NH,562.42
+ECB DWA,2024-Q2,D6,NUN A,EUR,45128.13
+ECB DWA,2024-Q2,D6,NUN A,EUR_R_NH,100.95
+ECB DWA,2024-Q2,D7,NUN A,EUR,58605.03
+ECB DWA,2024-Q2,D7,NUN A,EUR_R_NH,130.94
+ECB DWA,2024-Q2,D8,NUN A,EUR,77944.23
+ECB DWA,2024-Q2,D8,NUN A,EUR_R_NH,174.44
+ECB DWA,2024-Q2,D9,NUN A,EUR,109286.08
+ECB DWA,2024-Q2,D9,NUN A,EUR_R_NH,244.41
+ECB DWA,2024-Q2,Q1,NUN A,EUR,15368.33
+ECB DWA,2024-Q2,Q1,NUN A,EUR_R_NH,17.18
+ECB DWA,2024-Q2,Q2,NUN A,EUR,43297.69
+ECB DWA,2024-Q2,Q2,NUN A,EUR_R_NH,48.46
+ECB DWA,2024-Q2,Q3,NUN A,EUR,81385.09
+ECB DWA,2024-Q2,Q3,NUN A,EUR_R_NH,90.99
+ECB DWA,2024-Q2,Q4,NUN A,EUR,136549.26
+ECB DWA,2024-Q2,Q4,NUN A,EUR_R_NH,152.67
+ECB DWA,2024-Q2,Q5,NUN A,EUR,360751.44
+ECB DWA,2024-Q2,Q5,NUN A,EUR_R_NH,403.41
+ECB DWA,2024-Q2,WSE,NUN A,EUR,296914.1
+ECB DWA,2024-Q2,WSE,NUN A,EUR_R_NH,128.72
+ECB DWA,2024-Q2,WSR,NUN A,EUR,198336.63
+ECB DWA,2024-Q2,WSR,NUN A,EUR_R_NH,141.54
+ECB DWA,2024-Q2,WSS,NUN A,EUR,101013.75
+ECB DWA,2024-Q2,WSS,NUN A,EUR_R_NH,228.01
+ECB DWA,2024-Q2,WSU,NUN A,EUR,10777.61
+ECB DWA,2024-Q2,WSU,NUN A,EUR_R_NH,73.5
+ECB DWA,2024-Q2,WSX,NUN A,EUR,30309.73
+ECB DWA,2024-Q2,WSX,NUN A,EUR_R_NH,174.6
+ECB DWA,2024-Q2,_Z,NUN A,EUR,637351.82
+ECB DWA,2024-Q2,_Z,NUN A,EUR_R_NH,142.55
+ECB DWA,2024-Q2,B50,F4B L,EUR,-51187.57
+ECB DWA,2024-Q2,B50,F4B L,EUR_R_NH,-22.9
+ECB DWA,2024-Q2,D10,F4B L,EUR,-22316.76
+ECB DWA,2024-Q2,D10,F4B L,EUR_R_NH,-49.91
+ECB DWA,2024-Q2,D6,F4B L,EUR,-8870.17
+ECB DWA,2024-Q2,D6,F4B L,EUR_R_NH,-19.85
+ECB DWA,2024-Q2,D7,F4B L,EUR,-7812.13
+ECB DWA,2024-Q2,D7,F4B L,EUR_R_NH,-17.46
+ECB DWA,2024-Q2,D8,F4B L,EUR,-9868.87
+ECB DWA,2024-Q2,D8,F4B L,EUR_R_NH,-22.08
+ECB DWA,2024-Q2,D9,F4B L,EUR,-12113.39
+ECB DWA,2024-Q2,D9,F4B L,EUR_R_NH,-27.09
+ECB DWA,2024-Q2,Q1,F4B L,EUR,-16324.76
+ECB DWA,2024-Q2,Q1,F4B L,EUR_R_NH,-18.25
+ECB DWA,2024-Q2,Q2,F4B L,EUR,-24604.97
+ECB DWA,2024-Q2,Q2,F4B L,EUR_R_NH,-27.54
+ECB DWA,2024-Q2,Q3,F4B L,EUR,-19128.02
+ECB DWA,2024-Q2,Q3,F4B L,EUR_R_NH,-21.38
+ECB DWA,2024-Q2,Q4,F4B L,EUR,-17681.0
+ECB DWA,2024-Q2,Q4,F4B L,EUR_R_NH,-19.77
+ECB DWA,2024-Q2,Q5,F4B L,EUR,-34430.15
+ECB DWA,2024-Q2,Q5,F4B L,EUR_R_NH,-38.5
+ECB DWA,2024-Q2,WSE,F4B L,EUR,-84158.44
+ECB DWA,2024-Q2,WSE,F4B L,EUR_R_NH,-36.49
+ECB DWA,2024-Q2,WSR,F4B L,EUR,-3311.06
+ECB DWA,2024-Q2,WSR,F4B L,EUR_R_NH,-2.36
+ECB DWA,2024-Q2,WSS,F4B L,EUR,-20203.49
+ECB DWA,2024-Q2,WSS,F4B L,EUR_R_NH,-45.6
+ECB DWA,2024-Q2,WSU,F4B L,EUR,-1362.5
+ECB DWA,2024-Q2,WSU,F4B L,EUR_R_NH,-9.29
+ECB DWA,2024-Q2,WSX,F4B L,EUR,-3133.4
+ECB DWA,2024-Q2,WSX,F4B L,EUR_R_NH,-18.06
+ECB DWA,2024-Q2,_Z,F4B L,EUR,-112168.89
+ECB DWA,2024-Q2,_Z,F4B L,EUR_R_NH,-25.09
+ECB DWA,2024-Q2,B50,F4X L,EUR,-12832.21
+ECB DWA,2024-Q2,B50,F4X L,EUR_R_NH,-5.74
+ECB DWA,2024-Q2,D10,F4X L,EUR,-13790.5
+ECB DWA,2024-Q2,D10,F4X L,EUR_R_NH,-30.84
+ECB DWA,2024-Q2,D6,F4X L,EUR,-1976.31
+ECB DWA,2024-Q2,D6,F4X L,EUR_R_NH,-4.42
+ECB DWA,2024-Q2,D7,F4X L,EUR,-1745.38
+ECB DWA,2024-Q2,D7,F4X L,EUR_R_NH,-3.9
+ECB DWA,2024-Q2,D8,F4X L,EUR,-1626.89
+ECB DWA,2024-Q2,D8,F4X L,EUR_R_NH,-3.64
+ECB DWA,2024-Q2,D9,F4X L,EUR,-2223.24
+ECB DWA,2024-Q2,D9,F4X L,EUR_R_NH,-4.97
+ECB DWA,2024-Q2,Q1,F4X L,EUR,-5254.53
+ECB DWA,2024-Q2,Q1,F4X L,EUR_R_NH,-5.87
+ECB DWA,2024-Q2,Q2,F4X L,EUR,-5589.19
+ECB DWA,2024-Q2,Q2,F4X L,EUR_R_NH,-6.26
+ECB DWA,2024-Q2,Q3,F4X L,EUR,-3964.81
+ECB DWA,2024-Q2,Q3,F4X L,EUR_R_NH,-4.43
+ECB DWA,2024-Q2,Q4,F4X L,EUR,-3372.27
+ECB DWA,2024-Q2,Q4,F4X L,EUR_R_NH,-3.77
+ECB DWA,2024-Q2,Q5,F4X L,EUR,-16013.74
+ECB DWA,2024-Q2,Q5,F4X L,EUR_R_NH,-17.91
+ECB DWA,2024-Q2,WSE,F4X L,EUR,-15817.7
+ECB DWA,2024-Q2,WSE,F4X L,EUR_R_NH,-6.86
+ECB DWA,2024-Q2,WSR,F4X L,EUR,-2079.57
+ECB DWA,2024-Q2,WSR,F4X L,EUR_R_NH,-1.48
+ECB DWA,2024-Q2,WSS,F4X L,EUR,-3403.41
+ECB DWA,2024-Q2,WSS,F4X L,EUR_R_NH,-7.68
+ECB DWA,2024-Q2,WSU,F4X L,EUR,-754.56
+ECB DWA,2024-Q2,WSU,F4X L,EUR_R_NH,-5.14
+ECB DWA,2024-Q2,WSX,F4X L,EUR,-12139.29
+ECB DWA,2024-Q2,WSX,F4X L,EUR_R_NH,-69.95
+ECB DWA,2024-Q2,_Z,F4X L,EUR,-34194.54
+ECB DWA,2024-Q2,_Z,F4X L,EUR_R_NH,-7.65
+ECB DWA,2024-Q2,B50,F_NNA L,EUR,-64019.79
+ECB DWA,2024-Q2,B50,F_NNA L,EUR_R_NH,-28.64
+ECB DWA,2024-Q2,D10,F_NNA L,EUR,-36107.26
+ECB DWA,2024-Q2,D10,F_NNA L,EUR_R_NH,-80.76
+ECB DWA,2024-Q2,D6,F_NNA L,EUR,-10846.49
+ECB DWA,2024-Q2,D6,F_NNA L,EUR_R_NH,-24.27
+ECB DWA,2024-Q2,D7,F_NNA L,EUR,-9557.51
+ECB DWA,2024-Q2,D7,F_NNA L,EUR_R_NH,-21.35
+ECB DWA,2024-Q2,D8,F_NNA L,EUR,-11495.76
+ECB DWA,2024-Q2,D8,F_NNA L,EUR_R_NH,-25.73
+ECB DWA,2024-Q2,D9,F_NNA L,EUR,-14336.63
+ECB DWA,2024-Q2,D9,F_NNA L,EUR_R_NH,-32.06
+ECB DWA,2024-Q2,Q1,F_NNA L,EUR,-21579.29
+ECB DWA,2024-Q2,Q1,F_NNA L,EUR_R_NH,-24.12
+ECB DWA,2024-Q2,Q2,F_NNA L,EUR,-30194.15
+ECB DWA,2024-Q2,Q2,F_NNA L,EUR_R_NH,-33.8
+ECB DWA,2024-Q2,Q3,F_NNA L,EUR,-23092.83
+ECB DWA,2024-Q2,Q3,F_NNA L,EUR_R_NH,-25.82
+ECB DWA,2024-Q2,Q4,F_NNA L,EUR,-21053.27
+ECB DWA,2024-Q2,Q4,F_NNA L,EUR_R_NH,-23.54
+ECB DWA,2024-Q2,Q5,F_NNA L,EUR,-50443.89
+ECB DWA,2024-Q2,Q5,F_NNA L,EUR_R_NH,-56.41
+ECB DWA,2024-Q2,WSE,F_NNA L,EUR,-99976.14
+ECB DWA,2024-Q2,WSE,F_NNA L,EUR_R_NH,-43.34
+ECB DWA,2024-Q2,WSR,F_NNA L,EUR,-5390.62
+ECB DWA,2024-Q2,WSR,F_NNA L,EUR_R_NH,-3.85
+ECB DWA,2024-Q2,WSS,F_NNA L,EUR,-23606.91
+ECB DWA,2024-Q2,WSS,F_NNA L,EUR_R_NH,-53.28
+ECB DWA,2024-Q2,WSU,F_NNA L,EUR,-2117.06
+ECB DWA,2024-Q2,WSU,F_NNA L,EUR_R_NH,-14.44
+ECB DWA,2024-Q2,WSX,F_NNA L,EUR,-15272.7
+ECB DWA,2024-Q2,WSX,F_NNA L,EUR_R_NH,-88.01
+ECB DWA,2024-Q2,_Z,F_NNA L,EUR,-146363.43
+ECB DWA,2024-Q2,_Z,F_NNA L,EUR_R_NH,-32.73
+ECB DWA,2024-Q2,B50,NWA N,EUR,65594.44
+ECB DWA,2024-Q2,B50,NWA N,EUR_R_NH,29.34
+ECB DWA,2024-Q2,D10,NWA N,EUR,629801.86
+ECB DWA,2024-Q2,D10,NWA N,EUR_R_NH,1408.61
+ECB DWA,2024-Q2,D6,NWA N,EUR,50866.43
+ECB DWA,2024-Q2,D6,NWA N,EUR_R_NH,113.79
+ECB DWA,2024-Q2,D7,NWA N,EUR,70316.3
+ECB DWA,2024-Q2,D7,NWA N,EUR_R_NH,157.1
+ECB DWA,2024-Q2,D8,NWA N,EUR,101137.46
+ECB DWA,2024-Q2,D8,NWA N,EUR_R_NH,226.35
+ECB DWA,2024-Q2,D9,NWA N,EUR,160253.1
+ECB DWA,2024-Q2,D9,NWA N,EUR_R_NH,358.39
+ECB DWA,2024-Q2,Q1,NWA N,EUR,-1277.43
+ECB DWA,2024-Q2,Q1,NWA N,EUR_R_NH,-1.43
+ECB DWA,2024-Q2,Q2,NWA N,EUR,31383.59
+ECB DWA,2024-Q2,Q2,NWA N,EUR_R_NH,35.13
+ECB DWA,2024-Q2,Q3,NWA N,EUR,86354.71
+ECB DWA,2024-Q2,Q3,NWA N,EUR_R_NH,96.54
+ECB DWA,2024-Q2,Q4,NWA N,EUR,171453.76
+ECB DWA,2024-Q2,Q4,NWA N,EUR_R_NH,191.69
+ECB DWA,2024-Q2,Q5,NWA N,EUR,790054.96
+ECB DWA,2024-Q2,Q5,NWA N,EUR_R_NH,883.48
+ECB DWA,2024-Q2,WSE,NWA N,EUR,346021.86
+ECB DWA,2024-Q2,WSE,NWA N,EUR_R_NH,150.01
+ECB DWA,2024-Q2,WSR,NWA N,EUR,301185.12
+ECB DWA,2024-Q2,WSR,NWA N,EUR_R_NH,214.94
+ECB DWA,2024-Q2,WSS,NWA N,EUR,275831.27
+ECB DWA,2024-Q2,WSS,NWA N,EUR_R_NH,622.61
+ECB DWA,2024-Q2,WSU,NWA N,EUR,15923.12
+ECB DWA,2024-Q2,WSU,NWA N,EUR_R_NH,108.61
+ECB DWA,2024-Q2,WSX,NWA N,EUR,139008.22
+ECB DWA,2024-Q2,WSX,NWA N,EUR_R_NH,800.71
+ECB DWA,2024-Q2,_Z,NWA N,EUR,1077969.59
+ECB DWA,2024-Q2,_Z,NWA N,EUR_R_NH,241.09
+ECB DWA,2024-Q2,D1,ADA _Z,PT,138.15
+ECB DWA,2024-Q2,D10,ADA _Z,PT,5.42
+ECB DWA,2024-Q2,D2,ADA _Z,PT,82.75
+ECB DWA,2024-Q2,D3,ADA _Z,PT,62.22
+ECB DWA,2024-Q2,D4,ADA _Z,PT,39.62
+ECB DWA,2024-Q2,D5,ADA _Z,PT,25.66
+ECB DWA,2024-Q2,D6,ADA _Z,PT,17.58
+ECB DWA,2024-Q2,D7,ADA _Z,PT,11.97
+ECB DWA,2024-Q2,D8,ADA _Z,PT,10.21
+ECB DWA,2024-Q2,D9,ADA _Z,PT,8.21
+ECB DWA,2024-Q2,_Z,ADA _Z,PT,11.95
+ECB DWA,2024-Q2,B50,NWA _Z,PT,6.09
+ECB DWA,2024-Q2,T10,NWA _Z,PT,58.43
+ECB DWA,2024-Q2,T5,NWA _Z,PT,45.79
+ECB tables,2024,all,mean total assets,thousand euro,303.0
+ECB tables,2024,indebted,mean debt,thousand euro,59.2
+ECB tables,2024,all,households with debt,percent,41.7
+ECB tables,2024,all,"median loan-to-value, home",percent,30.3
+ECB tables,2024,all,"90th percentile loan-to-value, home",percent,64.4
+ISFF 2017,2017,0-20%,share of all real assets,percent,1.4
+ISFF 2017,2017,0-20%,share of all financial assets,percent,1.2
+ISFF 2017,2017,0-20%,share of all debt,percent,10
+wid-data,2010,p0p10,average net wealth per adult,euro,-27025
+wid-data,2010,p10p20,average net wealth per adult,euro,1541
+wid-data,2010,p0p50,average net wealth per adult,euro,13975
+wid-data,2010,p90p100,average net wealth per adult,euro,902851
+wid-data,2010,p0p100,average net wealth per adult,euro,153799
+wid-data,2010,p0p100,average household debt per adult,euro,28818
+wid-data,2010,p0p100,average financial assets per adult,euro,61487
+wid-data,2011,p0p10,average net wealth per adult,euro,-35307
+wid-data,2011,p10p20,average net wealth per adult,euro,608
+wid-data,2011,p0p50,average net wealth per adult,euro,10237
+wid-data,2011,p90p100,average net wealth per adult,euro,904243
+wid-data,2011,p0p100,average net wealth per adult,euro,152652
+wid-data,2011,p0p100,average household debt per adult,euro,29156
+wid-data,2011,p0p100,average financial assets per adult,euro,62121
+wid-data,2012,p0p10,average net wealth per adult,euro,-35261
+wid-data,2012,p10p20,average net wealth per adult,euro,-11
+wid-data,2012,p0p50,average net wealth per adult,euro,7983
+wid-data,2012,p90p100,average net wealth per adult,euro,859768
+wid-data,2012,p0p100,average net wealth per adult,euro,144826
+wid-data,2012,p0p100,average household debt per adult,euro,28775
+wid-data,2012,p0p100,average financial assets per adult,euro,61989
+wid-data,2013,p0p10,average net wealth per adult,euro,-35123
+wid-data,2013,p10p20,average net wealth per adult,euro,-450
+wid-data,2013,p0p50,average net wealth per adult,euro,6241
+wid-data,2013,p90p100,average net wealth per adult,euro,831631
+wid-data,2013,p0p100,average net wealth per adult,euro,139551
+wid-data,2013,p0p100,average household debt per adult,euro,26970
+wid-data,2013,p0p100,average financial assets per adult,euro,60539
+wid-data,2014,p0p10,average net wealth per adult,euro,-31610
+wid-data,2014,p10p20,average net wealth per adult,euro,93
+wid-data,2014,p0p50,average net wealth per adult,euro,8557
+wid-data,2014,p90p100,average net wealth per adult,euro,875294
+wid-data,2014,p0p100,average net wealth per adult,euro,147534
+wid-data,2014,p0p100,average household debt per adult,euro,25896
+wid-data,2014,p0p100,average financial assets per adult,euro,61594
+wid-data,2015,p0p10,average net wealth per adult,euro,-29717
+wid-data,2015,p10p20,average net wealth per adult,euro,400
+wid-data,2015,p0p50,average net wealth per adult,euro,10161
+wid-data,2015,p90p100,average net wealth per adult,euro,914773
+wid-data,2015,p0p100,average net wealth per adult,euro,153975
+wid-data,2015,p0p100,average household debt per adult,euro,24878
+wid-data,2015,p0p100,average financial assets per adult,euro,62514
+wid-data,2016,p0p10,average net wealth per adult,euro,-27881
+wid-data,2016,p10p20,average net wealth per adult,euro,594
+wid-data,2016,p0p50,average net wealth per adult,euro,11063
+wid-data,2016,p90p100,average net wealth per adult,euro,925750
+wid-data,2016,p0p100,average net wealth per adult,euro,155193
+wid-data,2016,p0p100,average household debt per adult,euro,23929
+wid-data,2016,p0p100,average financial assets per adult,euro,62769
+wid-data,2017,p0p10,average net wealth per adult,euro,-28382
+wid-data,2017,p10p20,average net wealth per adult,euro,665
+wid-data,2017,p0p50,average net wealth per adult,euro,11187
+wid-data,2017,p90p100,average net wealth per adult,euro,971001
+wid-data,2017,p0p100,average net wealth per adult,euro,159539
+wid-data,2017,p0p100,average household debt per adult,euro,23353
+wid-data,2017,p0p100,average financial assets per adult,euro,63684
+wid-data,2018,p0p10,average net wealth per adult,euro,-29985
+wid-data,2018,p10p20,average net wealth per adult,euro,705
+wid-data,2018,p0p50,average net wealth per adult,euro,11852
+wid-data,2018,p90p100,average net wealth per adult,euro,1014016
+wid-data,2018,p0p100,average net wealth per adult,euro,167549
+wid-data,2018,p0p100,average household debt per adult,euro,22962
+wid-data,2018,p0p100,average financial assets per adult,euro,64564
+wid-data,2019,p0p10,average net wealth per adult,euro,-31191
+wid-data,2019,p10p20,average net wealth per adult,euro,738
+wid-data,2019,p0p50,average net wealth per adult,euro,12387
+wid-data,2019,p90p100,average net wealth per adult,euro,1051220
+wid-data,2019,p0p100,average net wealth per adult,euro,174265
+wid-data,2019,p0p100,average household debt per adult,euro,23090
+wid-data,2019,p0p100,average financial assets per adult,euro,65421
+wid-data,2020,p0p10,average net wealth per adult,euro,-31811
+wid-data,2020,p10p20,average net wealth per adult,euro,760
+wid-data,2020,p0p50,average net wealth per adult,euro,12724
+wid-data,2020,p90p100,average net wealth per adult,euro,1065485
+wid-data,2020,p0p100,average net wealth per adult,euro,177649
+wid-data,2020,p0p100,average household debt per adult,euro,23371
+wid-data,2020,p0p100,average financial assets per adult,euro,66170
+wid-data,2021,p0p10,average net wealth per adult,euro,-32683
+wid-data,2021,p10p20,average net wealth per adult,euro,780
+wid-data,2021,p0p50,average net wealth per adult,euro,13064
+wid-data,2021,p90p100,average net wealth per adult,euro,1098954
+wid-data,2021,p0p100,average net wealth per adult,euro,182882
+wid-data,2021,p0p100,average household debt per adult,euro,23585
+wid-data,2021,p0p100,average financial assets per adult,euro,67778
+wid-data,2022,p0p10,average net wealth per adult,euro,-32984
+wid-data,2022,p10p20,average net wealth per adult,euro,787
+wid-data,2022,p0p50,average net wealth per adult,euro,13180
+wid-data,2022,p90p100,average net wealth per adult,euro,1105910
+wid-data,2022,p0p100,average net wealth per adult,euro,184223
+wid-data,2022,p0p100,average household debt per adult,euro,23115
+wid-data,2022,p0p100,average financial assets per adult,euro,67014
+wid-data,2023,p0p10,average net wealth per adult,euro,-32813
+wid-data,2023,p10p20,average net wealth per adult,euro,786
+wid-data,2023,p0p50,average net wealth per adult,euro,13147
+wid-data,2023,p90p100,average net wealth per adult,euro,1097939
+wid-data,2023,p0p100,average net wealth per adult,euro,183283
+wid-data,2023,p0p100,average household debt per adult,euro,21784
+wid-data,2023,p0p100,average financial assets per adult,euro,64613
+wid-data,2024,p0p10,average net wealth per adult,euro,-33048
+wid-data,2024,p10p20,average net wealth per adult,euro,792
+wid-data,2024,p0p50,average net wealth per adult,euro,13240
+wid-data,2024,p90p100,average net wealth per adult,euro,1106714
+wid-data,2024,p0p100,average net wealth per adult,euro,184683
+wid-data,2024,p0p100,average household debt per adult,euro,21314
+wid-data,2024,p0p100,average financial assets per adult,euro,65574

@@ -1,0 +1,5 @@
+country,basis,lowest,highest,midway,known,miss
+AT,"same survey, read from its chart",-9400,-1700,-5550.0,-4800.0,-750.0
+FI,"national statistics, not the same survey",-24000,-18300,-21150.0,-21590.0,440.0
+ES,"national survey's published share, cars left out",-19600,1500,-9050.0,-10550.0,1500.0
+IT,national survey records,-12800,5200,-3800.0,-1400.0,-2400.0
