@@ -1388,6 +1388,20 @@ ECB tables 2017,2017,all,"net wealth, P10",thousand euro,0.9
 ECB tables 2017,2017,all,"net wealth, P20",thousand euro,11.1
 ECB tables 2017,2017,0-20%,"net wealth, mean",thousand euro,0.8
 ECB tables 2017,2017,20-40%,"net wealth, mean",thousand euro,33.0
+wid-data,2017,all,household dwellings,"euro, total",338768199680
+wid-data,2017,all,household net wealth,"euro, total",1330132287488
+wid-data,2017,all,household financial assets,"euro, total",530952060928
+wid-data,2017,all,household debt,"euro, total",194701131776
+wid-data,2017,p0p1,average net wealth per adult,euro,-107240
+wid-data,2017,p1p2,average net wealth per adult,euro,-54872
+wid-data,2017,p2p3,average net wealth per adult,euro,-39560
+wid-data,2017,p3p4,average net wealth per adult,euro,-27688
+wid-data,2017,p4p5,average net wealth per adult,euro,-20294
+wid-data,2017,p5p6,average net wealth per adult,euro,-14017
+wid-data,2017,p6p7,average net wealth per adult,euro,-9409
+wid-data,2017,p7p8,average net wealth per adult,euro,-5647
+wid-data,2017,p8p9,average net wealth per adult,euro,-3448
+wid-data,2017,p9p10,average net wealth per adult,euro,-1640
 wid-data,2010,p0p10,average net wealth per adult,euro,-27025
 wid-data,2010,p10p20,average net wealth per adult,euro,1541
 wid-data,2010,p0p50,average net wealth per adult,euro,13975

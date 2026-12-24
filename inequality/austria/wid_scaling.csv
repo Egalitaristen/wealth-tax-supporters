@@ -1,39 +1,45 @@
-year,variant,method,factor_financial,factor_other_assets,factor_debt,poorest_tenth_per_household,poorest_tenth_per_adult,second_tenth_per_adult,below_zero_percent,poorest_tenth_with_mortgage_percent,poorest_tenth_share_of_debt_percent
-2023,main case,as the survey records,1,1,1,-7100.0,-4000.0,6500.0,1.8,2,14
-2023,main case,scaled as WID does,4.97,1.02,3.12,-103800.0,-59300.0,12800.0,3.5,18,42
-2023,main case,scaled with the central bank's cap,4.97,1.02,3.12,-3100.0,-1800.0,13200.0,1.8,2,15
-2023,renters save 60% of average,as the survey records,1,1,1,-4600.0,-2600.0,9000.0,1.4,2,14
-2023,renters save 60% of average,scaled as WID does,4.97,1.02,3.12,-101700.0,-58100.0,20100.0,3.1,20,44
-2023,renters save 60% of average,scaled with the central bank's cap,4.97,1.02,3.12,1600.0,900.0,20300.0,1.4,3,15
-2023,renters save 20% of average,as the survey records,1,1,1,-8100.0,-4600.0,5500.0,2.0,2,14
-2023,renters save 20% of average,scaled as WID does,4.97,1.02,3.12,-105400.0,-60200.0,10000.0,3.9,17,42
-2023,renters save 20% of average,scaled with the central bank's cap,4.97,1.02,3.12,-5100.0,-2900.0,10500.0,2.0,2,14
-2023,savings and home value move together,as the survey records,1,1,1,-6700.0,-3800.0,6500.0,1.8,2,13
-2023,savings and home value move together,scaled as WID does,4.97,1.02,3.12,-92500.0,-52800.0,12800.0,3.6,18,39
-2023,savings and home value move together,scaled with the central bank's cap,4.97,1.02,3.12,-2600.0,-1500.0,13400.0,1.8,3,14
-2023,mortgaged homes worth a quarter less,as the survey records,1,1,1,-5300.0,-3000.0,6500.0,1.8,2,14
-2023,mortgaged homes worth a quarter less,scaled as WID does,4.97,1.02,3.12,-74100.0,-42300.0,13000.0,3.3,16,40
-2023,mortgaged homes worth a quarter less,scaled with the central bank's cap,4.97,1.02,3.12,-1200.0,-700.0,13500.0,1.8,2,15
-2023,lower loan-to-value (median 15%),as the survey records,1,1,1,-9200.0,-5200.0,6500.0,1.8,2,18
-2023,lower loan-to-value (median 15%),scaled as WID does,4.97,1.02,3.12,-103500.0,-59100.0,13100.0,3.3,15,43
-2023,lower loan-to-value (median 15%),scaled with the central bank's cap,4.97,1.02,3.12,-5200.0,-3000.0,13300.0,1.8,3,18
-2023,"fewer above 90% (2%, as in 2023)",as the survey records,1,1,1,-3300.0,-1900.0,6600.0,1.7,1,9
-2023,"fewer above 90% (2%, as in 2023)",scaled as WID does,4.97,1.02,3.12,-68800.0,-39300.0,13100.0,3.2,14,35
-2023,"fewer above 90% (2%, as in 2023)",scaled with the central bank's cap,4.97,1.02,3.12,800.0,500.0,13500.0,1.7,1,10
-2023,published,WID,,,,,-51766,4648,,,
-2017,main case,as the survey records,1,1,1,-12300.0,-7000.0,3600.0,2.9,4,18
-2017,main case,scaled as WID does,5.46,1.27,3.15,-89900.0,-51400.0,8700.0,4.4,17,37
-2017,main case,scaled with the central bank's cap,5.46,1.27,3.15,-9500.0,-5500.0,9300.0,2.9,4,18
-2017,renters save 30% of average,as the survey records,1,1,1,-11400.0,-6500.0,4500.0,2.6,4,18
-2017,renters save 30% of average,scaled as WID does,5.46,1.27,3.15,-88100.0,-50300.0,11400.0,4.0,18,38
-2017,renters save 30% of average,scaled with the central bank's cap,5.46,1.27,3.15,-7600.0,-4300.0,12200.0,2.6,4,19
-2017,renters save 60% of average,as the survey records,1,1,1,-9400.0,-5400.0,6600.0,2.0,4,18
-2017,renters save 60% of average,scaled as WID does,5.46,1.27,3.15,-85700.0,-49000.0,18400.0,3.5,21,40
-2017,renters save 60% of average,scaled with the central bank's cap,5.46,1.27,3.15,-2500.0,-1400.0,20000.0,2.0,5,19
-2017,savings and home value move together,as the survey records,1,1,1,-12000.0,-6800.0,3600.0,2.9,4,17
-2017,savings and home value move together,scaled as WID does,5.46,1.27,3.15,-82200.0,-47000.0,8700.0,4.4,17,35
-2017,savings and home value move together,scaled with the central bank's cap,5.46,1.27,3.15,-9100.0,-5200.0,9400.0,2.8,4,17
-2017,mortgaged homes worth a quarter less,as the survey records,1,1,1,-10500.0,-6000.0,3600.0,2.8,3,18
-2017,mortgaged homes worth a quarter less,scaled as WID does,5.46,1.27,3.15,-67700.0,-38700.0,8900.0,4.1,15,35
-2017,mortgaged homes worth a quarter less,scaled with the central bank's cap,5.46,1.27,3.15,-7600.0,-4400.0,9500.0,2.8,3,19
-2017,published,WID,,,,,-49196,4411,,,
+year,variant,method,factor_financial,factor_other_assets,factor_debt,poorest_tenth_per_household,poorest_tenth_per_adult,second_tenth_per_adult,below_zero_percent,poorest_tenth_with_mortgage_percent,poorest_tenth_share_of_debt_percent,p0p1,p1p2,p2p3,p3p4,p4p5,p5p6,p6p7,p7p8,p8p9,p9p10
+2023,main case,as the survey records,1,1,1,-7100.0,-4000.0,6500.0,1.8,2,14,-57000.0,-1400.0,400.0,900.0,1500.0,2000.0,2600.0,3100.0,3600.0,4000.0
+2023,main case,scaled as WID does,4.97,1.02,3.12,-103800.0,-59300.0,12800.0,3.5,18,42,-535500.0,-71600.0,-16100.0,-1100.0,2100.0,3600.0,4800.0,5900.0,6900.0,7800.0
+2023,main case,scaled with the central bank's cap,4.97,1.02,3.12,-3100.0,-1800.0,13200.0,1.8,2,15,-57000.0,-1400.0,1300.0,2600.0,3800.0,4800.0,5700.0,6600.0,7500.0,8300.0
+2023,renters save 60% of average,as the survey records,1,1,1,-4600.0,-2600.0,9000.0,1.4,2,14,-55500.0,-300.0,1100.0,2000.0,2800.0,3500.0,4100.0,4700.0,5300.0,5900.0
+2023,renters save 60% of average,scaled as WID does,4.97,1.02,3.12,-101700.0,-58100.0,20100.0,3.1,20,44,-548700.0,-74000.0,-13000.0,1700.0,4600.0,6600.0,8300.0,9700.0,11100.0,12500.0
+2023,renters save 60% of average,scaled with the central bank's cap,4.97,1.02,3.12,1600.0,900.0,20300.0,1.4,3,15,-55500.0,100.0,2900.0,4700.0,6200.0,7600.0,8900.0,10200.0,11400.0,12700.0
+2023,renters save 20% of average,as the survey records,1,1,1,-8100.0,-4600.0,5500.0,2.0,2,14,-57700.0,-2100.0,200.0,500.0,900.0,1400.0,1900.0,2400.0,2800.0,3200.0
+2023,renters save 20% of average,scaled as WID does,4.97,1.02,3.12,-105400.0,-60200.0,10000.0,3.9,17,42,-531800.0,-71900.0,-18100.0,-2900.0,1100.0,2400.0,3400.0,4300.0,5200.0,6000.0
+2023,renters save 20% of average,scaled with the central bank's cap,4.97,1.02,3.12,-5100.0,-2900.0,10500.0,2.0,2,14,-57700.0,-2100.0,600.0,1700.0,2700.0,3600.0,4400.0,5100.0,5900.0,6600.0
+2023,savings and home value move together,as the survey records,1,1,1,-6700.0,-3800.0,6500.0,1.8,2,13,-54900.0,-1500.0,400.0,900.0,1500.0,2000.0,2600.0,3100.0,3600.0,4000.0
+2023,savings and home value move together,scaled as WID does,4.97,1.02,3.12,-92500.0,-52800.0,12800.0,3.6,18,39,-478300.0,-64600.0,-15300.0,-1200.0,2100.0,3600.0,4800.0,5800.0,6800.0,7800.0
+2023,savings and home value move together,scaled with the central bank's cap,4.97,1.02,3.12,-2600.0,-1500.0,13400.0,1.8,3,14,-54900.0,-1400.0,1300.0,2700.0,3800.0,4900.0,5800.0,6700.0,7600.0,8500.0
+2023,mortgaged homes worth a quarter less,as the survey records,1,1,1,-5300.0,-3000.0,6500.0,1.8,2,14,-47100.0,-1300.0,400.0,900.0,1500.0,2000.0,2600.0,3100.0,3600.0,4000.0
+2023,mortgaged homes worth a quarter less,scaled as WID does,4.97,1.02,3.12,-74100.0,-42300.0,13000.0,3.3,16,40,-393900.0,-51000.0,-11100.0,100.0,2500.0,3900.0,5100.0,6100.0,7100.0,8000.0
+2023,mortgaged homes worth a quarter less,scaled with the central bank's cap,4.97,1.02,3.12,-1200.0,-700.0,13500.0,1.8,2,15,-47100.0,-1300.0,1300.0,2700.0,3900.0,4900.0,5900.0,6800.0,7700.0,8600.0
+2023,lower loan-to-value (median 15%),as the survey records,1,1,1,-9200.0,-5200.0,6500.0,1.8,2,18,-68900.0,-1500.0,400.0,900.0,1500.0,2000.0,2600.0,3100.0,3600.0,4000.0
+2023,lower loan-to-value (median 15%),scaled as WID does,4.97,1.02,3.12,-103500.0,-59100.0,13100.0,3.3,15,43,-555600.0,-58000.0,-11100.0,300.0,2500.0,4000.0,5100.0,6200.0,7100.0,8100.0
+2023,lower loan-to-value (median 15%),scaled with the central bank's cap,4.97,1.02,3.12,-5200.0,-3000.0,13300.0,1.8,3,18,-68900.0,-1500.0,1200.0,2600.0,3800.0,4800.0,5700.0,6600.0,7500.0,8400.0
+2023,"fewer above 90% (2%, as in 2023)",as the survey records,1,1,1,-3300.0,-1900.0,6600.0,1.7,1,9,-36300.0,-1000.0,500.0,1000.0,1500.0,2100.0,2600.0,3100.0,3600.0,4100.0
+2023,"fewer above 90% (2%, as in 2023)",scaled as WID does,4.97,1.02,3.12,-68800.0,-39300.0,13100.0,3.2,14,35,-371600.0,-46300.0,-9300.0,600.0,2600.0,4000.0,5200.0,6200.0,7200.0,8100.0
+2023,"fewer above 90% (2%, as in 2023)",scaled with the central bank's cap,4.97,1.02,3.12,800.0,500.0,13500.0,1.7,1,10,-36300.0,-900.0,1400.0,2800.0,3900.0,4900.0,5900.0,6800.0,7700.0,8500.0
+2023,published,WID,,,,,-51766,4648,,,,,,,,,,,,,
+2017,main case,as the survey records,1,1,1,-12300.0,-7000.0,3600.0,2.9,4,18,-71200.0,-5900.0,-900.0,200.0,500.0,800.0,1100.0,1400.0,1700.0,2000.0
+2017,main case,scaled as WID does,5.46,1.27,3.15,-89900.0,-51400.0,8700.0,4.4,17,37,-420400.0,-79000.0,-24300.0,-6600.0,-0.0,1600.0,2500.0,3400.0,4200.0,4900.0
+2017,main case,scaled with the central bank's cap,5.46,1.27,3.15,-9500.0,-5500.0,9300.0,2.9,4,18,-71200.0,-5900.0,-800.0,800.0,1800.0,2700.0,3400.0,4200.0,4900.0,5600.0
+2017,renters save 30% of average,as the survey records,1,1,1,-11400.0,-6500.0,4500.0,2.6,4,18,-70600.0,-5100.0,-400.0,400.0,800.0,1200.0,1600.0,1900.0,2300.0,2600.0
+2017,renters save 30% of average,scaled as WID does,5.46,1.27,3.15,-88100.0,-50300.0,11400.0,4.0,18,38,-422800.0,-78400.0,-22300.0,-4500.0,1200.0,2700.0,3800.0,4800.0,5700.0,6600.0
+2017,renters save 30% of average,scaled with the central bank's cap,5.46,1.27,3.15,-7600.0,-4300.0,12200.0,2.6,4,19,-70600.0,-5100.0,-200.0,1600.0,2800.0,3800.0,4800.0,5700.0,6600.0,7400.0
+2017,renters save 60% of average,as the survey records,1,1,1,-9400.0,-5400.0,6600.0,2.0,4,18,-69600.0,-3300.0,400.0,1100.0,1700.0,2200.0,2800.0,3200.0,3700.0,4100.0
+2017,renters save 60% of average,scaled as WID does,5.46,1.27,3.15,-85700.0,-49000.0,18400.0,3.5,21,40,-432400.0,-80900.0,-20400.0,-800.0,3500.0,5400.0,7000.0,8400.0,9800.0,11000.0
+2017,renters save 60% of average,scaled with the central bank's cap,5.46,1.27,3.15,-2500.0,-1400.0,20000.0,2.0,5,19,-69600.0,-3300.0,1400.0,3700.0,5400.0,6900.0,8400.0,9700.0,11000.0,12300.0
+2017,savings and home value move together,as the survey records,1,1,1,-12000.0,-6800.0,3600.0,2.9,4,17,-69200.0,-6000.0,-900.0,200.0,500.0,800.0,1100.0,1400.0,1700.0,2000.0
+2017,savings and home value move together,scaled as WID does,5.46,1.27,3.15,-82200.0,-47000.0,8700.0,4.4,17,35,-382400.0,-73300.0,-23800.0,-6500.0,-0.0,1600.0,2500.0,3400.0,4100.0,4900.0
+2017,savings and home value move together,scaled with the central bank's cap,5.46,1.27,3.15,-9100.0,-5200.0,9400.0,2.8,4,17,-69200.0,-6000.0,-800.0,900.0,1900.0,2700.0,3500.0,4300.0,5000.0,5700.0
+2017,mortgaged homes worth a quarter less,as the survey records,1,1,1,-10500.0,-6000.0,3600.0,2.8,3,18,-61600.0,-5500.0,-700.0,200.0,500.0,800.0,1100.0,1400.0,1700.0,2000.0
+2017,mortgaged homes worth a quarter less,scaled as WID does,5.46,1.27,3.15,-67700.0,-38700.0,8900.0,4.1,15,35,-324000.0,-59100.0,-18100.0,-4000.0,600.0,1900.0,2800.0,3600.0,4400.0,5100.0
+2017,mortgaged homes worth a quarter less,scaled with the central bank's cap,5.46,1.27,3.15,-7600.0,-4400.0,9500.0,2.8,3,19,-61600.0,-5500.0,-700.0,1000.0,1900.0,2800.0,3500.0,4300.0,5000.0,5700.0
+2017,homes scaled by 0.69 only,as the survey records,1,1,1,-12300.0,-7000.0,3600.0,2.9,4,18,-71200.0,-5900.0,-900.0,200.0,500.0,800.0,1100.0,1400.0,1700.0,2000.0
+2017,homes scaled by 0.69 only,scaled as WID does,5.46,1.27,3.15,-139400.0,-79700.0,7400.0,6.1,34,51,-535100.0,-151700.0,-70800.0,-32100.0,-12900.0,-3100.0,700.0,1900.0,2800.0,3600.0
+2017,homes scaled by 0.69 only,scaled with the central bank's cap,5.46,1.27,3.15,-21200.0,-12100.0,8400.0,3.8,13,33,-116600.0,-17200.0,-4400.0,-600.0,900.0,1800.0,2600.0,3300.0,4000.0,4800.0
+2017,3 adults where there is a mortgage,as the survey records,1,1,1,-12300.0,-6800.0,4900.0,2.9,4,18,-70200.0,-6900.0,-900.0,300.0,700.0,1100.0,1500.0,1900.0,2300.0,2700.0
+2017,3 adults where there is a mortgage,scaled as WID does,5.46,1.27,3.15,-89900.0,-51500.0,10200.0,4.4,17,37,-367700.0,-96600.0,-43200.0,-17800.0,-5000.0,600.0,2200.0,3300.0,4400.0,5300.0
+2017,3 adults where there is a mortgage,scaled with the central bank's cap,5.46,1.27,3.15,-9500.0,-4700.0,12200.0,2.9,4,18,-70200.0,-6900.0,-800.0,1200.0,2400.0,3500.0,4500.0,5400.0,6300.0,7200.0
+2017,published,WID,,,,,-49196,4411,,,,-327930,-80851,-38790,-22499,-13276,-6279,-2347,-420,23,404

@@ -75,6 +75,12 @@ WID_ITEMS = (("p0p10", 0.1, "average net wealth per adult"), ("p10p20", 0.1, "av
              ("p0p100", None, "average financial assets per adult"))
 
 
+# WID data page: household sector totals (euros) and the poorest tenth percentile by percentile (euros per adult), 2017
+WID_TOTALS = [("household dwellings", 338_768_199_680), ("household net wealth", 1_330_132_287_488),
+              ("household financial assets", 530_952_060_928), ("household debt", 194_701_131_776)]
+WID_PERCENTILES = (-107240, -54872, -39560, -27688, -20294, -14017, -9409, -5647, -3448, -1640)
+
+
 def row(table, year, group, item, measure, value):
     return dict(table=table, year=year, group=group, item=item, measure=measure, value=value)
 
@@ -176,6 +182,8 @@ def main():
     figures += [row("ECB tables", 2024, g, i, m, v) for g, i, m, v in ECB]
     figures += [row("ISFF 2017", 2017, g, i, m, v) for g, i, m, v in TEXT17]
     figures += [row("ECB tables 2017", 2017, g, i, m, v) for g, i, m, v in ECB17]
+    figures += [row("wid-data", 2017, "all", item, "euro, total", value) for item, value in WID_TOTALS]
+    figures += [row("wid-data", 2017, f"p{i}p{i + 1}", "average net wealth per adult", "euro", v) for i, v in enumerate(WID_PERCENTILES)]
     for year, values in WID.items():
         figures += [row("wid-data", year, group, item, "euro", value) for (group, _, item), value in zip(WID_ITEMS, values)]
     OUT.mkdir(parents=True, exist_ok=True)

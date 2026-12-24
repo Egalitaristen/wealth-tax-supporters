@@ -57,6 +57,9 @@ for name, item in (("home", "main residence"), ("vehicles", "vehicles"), ("other
                    ("financial", "financial assets"), ("unsecured", "non-mortgage debt")):
     if abs(sim.ITEMS_2017[name][1] - medians[item]) > 1:
         problems.append(f"2017: the simulation's {name} median is not the table's")
+for i, value in enumerate(sim.WID_PERCENTILES_2017):
+    if not any(r["table"] == "wid-data" and r["group"] == f"p{i}p{i + 1}" and float(r["value"]) == value for r in figures):
+        problems.append(f"the simulation's WID percentile {i} is not in figures.csv")
 runs = read("wid_scaling.csv")
 if len(runs) != 3 * (len(sim.VARIANTS) + len(sim.VARIANTS_2017)) + 2:
     problems.append("wid_scaling.csv is not a full run")

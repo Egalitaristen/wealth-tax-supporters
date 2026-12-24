@@ -15,29 +15,43 @@ WID ranks adults with wealth split equally; the survey ranks households.
 the household surveys of 2010, 2013 and 2017, multiplying each component by one factor until the totals match the national accounts (Blanchet
 and Martinez-Toledano, the section on calibration and appendix A.11).
 
-## 2. That scaling explains about a third of the depth
+## 2. Traced: homes are scaled down while debts are doubled
 
-**Likely** for the part. We drew households that match the survey's published figures and applied WID's factors (`wid_scaling.csv`,
-`../../scripts/wid_scaling_portugal.py`). **The households are simulated.** We did this on the 2024 survey and on the 2017 survey, the one WID
-carries forward.
+**Confirmed**
 
-| Average per adult, poorest tenth | 2024 | 2017 |
-|---|---|---|
-| Simulated households as the survey records them | -EUR 3,100 | -EUR 3,100 |
-| The same, scaled as WID does | -EUR 9,200 | -EUR 9,000 |
-| Range over variants | -10,300 to -8,200 | -9,800 to -7,300 |
-| The same, with a cap on debt like the Austrian central bank's | -EUR 2,700 | -EUR 2,300 |
-| WID | -EUR 33,000 | -EUR 28,400 |
+- WID's public code does not compute this distribution. `add-wealth-distribution.do` loads a finished file from the team's own drive, so the
+  last step cannot be read ([the code](https://github.com/world-inequality-database/wid-world/blob/master/stata-do/add-wealth-distribution.do)).
+- The method behind it multiplies each part of the survey until it matches a national total (Blanchet and Martinez-Toledano).
+- WID publishes Portugal's household **dwellings**: EUR 339 billion for 2017. In national accounts a dwelling is the building; the land under
+  it is a separate item. The survey's home values include the land, and the ECB's accounts match them to buildings **and** land (OeNB Report
+  2024/3, table 1).
+- Against that total the 2017 survey's homes are multiplied by 0.67, and its debts by 1.99. A home then goes below zero once the mortgage
+  passes a third of its value. The median mortgage was 46.8% of the home's value.
 
-WID's totals against the survey's, 2.05 adults per household:
+**Likely:** this is how WID gets its figure. We scaled simulated households this way (`wid_scaling.csv`,
+`../../scripts/wid_scaling_portugal.py`), and they follow WID percentile by percentile. **The households are simulated.**
 
-| | 2024 | 2017 |
-|---|---|---|
-| Financial assets | 4.2 times | 5.7 times |
-| Debt | 1.8 | 2.0 |
-| Everything else | 1.06 | 1.5 |
+| Percentile of adults, 2017, EUR thousand | WID | Homes scaled to WID's dwellings | One factor on everything non-financial |
+|---|---|---|---|
+| 0-1 | -107 | -128 | -68 |
+| 1-2 | -55 | -59 | -18 |
+| 2-3 | -40 | -39 | -7 |
+| 3-4 | -28 | -27 | -2 |
+| 4-5 | -20 | -20 | 0 |
+| 5-6 | -14 | -14 | 0 |
+| 6-7 | -9 | -10 | 1 |
+| 7-8 | -6 | -6 | 1 |
+| 8-9 | -3 | -3 | 2 |
+| 9-10 | -2 | -1 | 2 |
+| **Poorest tenth, EUR** | **-28,382** | **-30,800** | **-8,900** |
 
-Debt is raised much less against homes than in Austria, so fewer owners are pushed below zero.
+- Across our variants the traced method gives -40,000 to -21,800 for the poorest tenth; one factor on everything gives
+  -11,500 to -5,900.
+- The table has 2.5 adults in households with a mortgage and fewer in the others. That is **assumed**. It does not change the tenth's average,
+  only how it spreads across percentiles.
+- With a cap on debt like the Austrian central bank's, the depth disappears (-4,600 to -2,000).
+
+**Unknown:** whether WID's file does exactly this. The paper takes Portugal's housing from Menghini (2019), which we have not read.
 
 **How well the households fit.** Per household, the survey's figure in brackets:
 
@@ -50,11 +64,7 @@ Debt is raised much less against homes than in Austria, so fewer owners are push
 | Below zero, percent | 4.1 (3.4) | 4.0 (3.1) |
 
 The 2017 households also come close to debt ratios that were not used to build them: among the indebted a median debt of 27% of assets (survey
-31.5%), a 90th percentile of 89% (88.6%), and 13% above 75% (16%). The fit is rougher than Austria's.
-
-**Unknown:** the other two thirds. An earlier version of this file guessed it came from the larger mortgages of 2017. **That guess is not
-borne out.** Median loan-to-value was 46.8% in 2017 against 30.3% in 2024, but WID's totals raise non-mortgage assets more in that year too.
-Even stretching loan-to-value past what the survey published, which puts 5.6% of households below zero instead of 3.1%, gives -EUR 23,100.
+31.5%), a 90th percentile of 89% (88.6%), and 13% above 75% (16%).
 
 ## 3. The top
 
@@ -63,7 +73,8 @@ WID's richest tenth holds 60% against the survey's 50%. The survey has no list o
 ## To check
 
 1. The household records of 2017, to repeat WID's steps on households that exist.
-2. What WID's Portuguese aggregate for homes is made of (Menghini 2019, per the paper), and how WID splits households into adults.
+2. WID's own description of the file, or the file itself.
+3. Whether other countries with very deep bottoms on WID are also scaled to buildings without land.
 
 **Prices.** WID's euro figures appear to be in 2025 prices (its data page labels them 2025). Rows that use WID's totals are in those prices, as
 WID's own figures are; rows "as the survey records" are in the survey year's money. Direct comparisons between the two are off by the

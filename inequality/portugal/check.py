@@ -62,7 +62,16 @@ for name, item in (("owners", "main residence"), ("mortgaged", "home mortgage"),
         problems.append(f"2017: the simulation's {name} is not the table's")
 if old["survey_debt"] != round(1000 * fig("ECB tables 2017", "indebted", "mean debt", "thousand euro") * g17("households with debt", "percent") / 100, -2):
     problems.append("2017: the simulation's mean debt is not the table's")
-if len(read("wid_scaling.csv")) != 3 * sum(map(len, sim.VARIANTS.values())) + 2 * len(sim.YEARS):
+total = lambda item: fig("wid-data", "all", item, "euro, total", "2017")
+for name, item in (("wid_dwellings", "household dwellings"), ("wid_net_total", "household net wealth")):
+    if old[name] != total(item):
+        problems.append(f"2017: the simulation's {name} is not the figure in figures.csv")
+for i, value in enumerate(old["wid_percentiles"]):
+    if fig("wid-data", f"p{i}p{i + 1}", "average net wealth per adult", "euro", "2017") != value:
+        problems.append(f"2017: the simulation's WID percentile {i} is not the figure in figures.csv")
+if abs(sum(old["wid_percentiles"]) / 10 - old["wid_p0p10"]) > 1:
+    problems.append("WID's ten percentiles do not average its poorest tenth")
+if len(read("wid_scaling.csv")) != len(sim.VARIANTS[2024]) + 4 * len(sim.VARIANTS[2017]) + 2 * len(sim.YEARS):
     problems.append("wid_scaling.csv is not a full run")
 
 known = {s["id"] for s in sources}

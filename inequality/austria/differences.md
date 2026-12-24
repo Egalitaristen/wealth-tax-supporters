@@ -10,7 +10,7 @@ WID ranks adults with wealth split equally; the survey ranks households.
 | Bottom half, share | 3.8% | 3.1% |
 | Richest tenth, share | 51% | 62% |
 
-## 1. WID's poorest tenth is about ten times the survey's: its scaling creates the depth
+## 1. WID's poorest tenth is about ten times the survey's: its scaling creates most of the depth
 
 **Confirmed:** WID builds Austria from the household surveys of 2010, 2014 and 2017, split among household members and carried forward. For
 countries with only a survey it multiplies each component by one factor until the totals match the national accounts, and calls this an
@@ -24,7 +24,7 @@ substantial where much is missing (OeNB Report 2024/3, section 3.3).
 **Confirmed:** WID's own totals are 5.0 times the survey's financial assets and 3.1 times its debt, against 1.0 times everything else (2023,
 1.75 adults per household). So a home whose mortgage is more than a third of its value goes below zero on the home alone.
 
-**Likely:** this is what makes WID's bottom. We do not have the survey's records, so we drew households that match its published figures and
+**Likely:** this is what makes WID's bottom so deep. It matches the tenth's average, but not yet its shape (below). We do not have the survey's records, so we drew households that match its published figures and
 applied the factors (`wid_scaling.csv`, `../../scripts/wid_scaling_austria.py`). **The households are simulated.** We did this on the 2023
 survey and on the 2017 survey, the one WID carries forward.
 
@@ -46,6 +46,28 @@ and +95,800 per household against -4,800, +8,300, +18,000, +36,700 and +84,400),
 there. Mortgages come out at a median of EUR 60,000 (survey 68,600) and a mean of 121,000 (104,000). It puts 1.5% of mortgaged households
 below zero (survey 0.7%) and 1.8% of all households (survey 3.9%). Its second tenth after scaling is higher than WID's (12,800 against 4,600
 per adult). For 2017 renters' savings are set at 20%.
+
+**Percentile by percentile the match is weak.** An earlier version of this file compared only the tenth's average.
+
+| Percentile of adults, 2017, EUR thousand | WID | One factor on everything non-financial | Homes at 0.69, as Portugal |
+|---|---|---|---|
+| 0-1 | -328 | -368 | -535 |
+| 1-2 | -81 | -97 | -152 |
+| 2-3 | -39 | -43 | -71 |
+| 3-4 | -22 | -18 | -32 |
+| 4-5 | -13 | -5 | -13 |
+| 5-6 | -6 | 1 | -3 |
+| 6-7 | -2 | 2 | 1 |
+| 7-8 | 0 | 3 | 2 |
+| 8-9 | 0 | 4 | 3 |
+| 9-10 | 0 | 5 | 4 |
+| **Poorest tenth, EUR** | **-49,196** | **-51,500** | **-79,700** |
+
+Both runs of ours use WID's debt factor. "One factor" also puts 3 adults in households with a mortgage (assumed); the 0.69 run has equal
+household sizes. WID has more people a little below zero and a less extreme lowest percentile. Scaling homes to buildings without land, which
+reproduces Portugal (`../portugal/differences.md`), puts more people below zero as WID does, but makes the second to fourth percentiles and
+the average far too deep here. WID publishes no dwellings total for Austria, so **the factor on homes is unknown**. That debts are raised far
+more than homes is what both runs share.
 
 **Likely:** WID's figure is too deep. It rests on the missing debt belonging to the households that reported debt, each in proportion. The
 ECB's accounts, scaled to much the same totals, put 53% of all debt on the richest tenth, against about 26% in the survey. On Austrian data,

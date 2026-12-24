@@ -69,6 +69,10 @@ ECB17 = [(g, i, m, v) for i, g, m, v in [
     ("net wealth, mean", "0-20%", _E, -2.9), ("net wealth, mean", "20-40%", _E, 19.4)]]
 
 
+# WID data page 2017: the poorest tenth percentile by percentile, euros per adult
+WID_PERCENTILES = (-327930, -80851, -38790, -22499, -13276, -6279, -2347, -420, 23, 404)
+
+
 def row(table, year, group, item, measure, value):
     return dict(table=table, year=year, group=group, item=item, measure=measure, value=value)
 
@@ -185,6 +189,7 @@ def main():
     figures += [row("Kennickell et al 2021", 2017, g, i, "percent", v) for g, i, v in MOP]
     figures += [row("ECB tables 2017", 2017, g, i, m, v) for g, i, m, v in ECB17]
     figures += [row("asb report", 2025, "over-indebted", i, m, v) for i, m, v in ASB]
+    figures += [row("wid-data", 2017, f"p{i}p{i + 1}", "average net wealth per adult", "euro", v) for i, v in enumerate(WID_PERCENTILES)]
     for year, values in WID.items():
         for (group, _), value in zip(WID_GROUPS + (("p0p100", 1),), values):
             figures.append(row("wid-data", year, group, "average net wealth per adult", "euro", value))

@@ -798,6 +798,16 @@ asb report,2025,over-indebted,first consultations,count,21599
 asb report,2025,over-indebted,people supported,count,61221
 asb report,2025,over-indebted,private bankruptcies opened,count,8768
 asb report,2025,over-indebted,debt of first-time clients,"euro, mean",56432
+wid-data,2017,p0p1,average net wealth per adult,euro,-327930
+wid-data,2017,p1p2,average net wealth per adult,euro,-80851
+wid-data,2017,p2p3,average net wealth per adult,euro,-38790
+wid-data,2017,p3p4,average net wealth per adult,euro,-22499
+wid-data,2017,p4p5,average net wealth per adult,euro,-13276
+wid-data,2017,p5p6,average net wealth per adult,euro,-6279
+wid-data,2017,p6p7,average net wealth per adult,euro,-2347
+wid-data,2017,p7p8,average net wealth per adult,euro,-420
+wid-data,2017,p8p9,average net wealth per adult,euro,23
+wid-data,2017,p9p10,average net wealth per adult,euro,404
 wid-data,2010,p0p10,average net wealth per adult,euro,-87608
 wid-data,2010,p10p20,average net wealth per adult,euro,1872
 wid-data,2010,p0p50,average net wealth per adult,euro,5490
