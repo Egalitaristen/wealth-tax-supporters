@@ -15,43 +15,47 @@ WID ranks adults with wealth split equally; the survey ranks households.
 the household surveys of 2010, 2013 and 2017, multiplying each component by one factor until the totals match the national accounts (Blanchet
 and Martinez-Toledano, the section on calibration and appendix A.11).
 
-## 2. Traced: homes are scaled down while debts are doubled
+## 2. Traced: the paper's recipe gives WID's figure
 
 **Confirmed**
 
-- WID's public code does not compute this distribution. `add-wealth-distribution.do` loads a finished file from the team's own drive, so the
-  last step cannot be read ([the code](https://github.com/world-inequality-database/wid-world/blob/master/stata-do/add-wealth-distribution.do)).
-- The method behind it multiplies each part of the survey until it matches a national total (Blanchet and Martinez-Toledano).
-- WID publishes Portugal's household **dwellings**: EUR 339 billion for 2017. In national accounts a dwelling is the building; the land under
-  it is a separate item. The survey's home values include the land, and the ECB's accounts match them to buildings **and** land (OeNB Report
-  2024/3, table 1).
-- Against that total the 2017 survey's homes are multiplied by 0.67, and its debts by 1.99. A home then goes below zero once the mortgage
-  passes a third of its value. The median mortgage was 46.8% of the home's value.
+- WID's Portuguese series is still Blanchet and Martinez-Toledano's (Bajard et al. 2026, section A and table A1: Portugal 2010-2017).
+- The recipe: each part of the survey is multiplied to match a national total; housing, business and financial assets less debts are counted,
+  **cars and valuables are not**; wealth is split among household members (the paper; Technical Note 2021/16, section B.11).
+- WID then rescales every percentile to today's average (`homogenize-all-distributions.do`), so only shares can be compared.
+- WID's public code loads the distribution from a file on the team's own drive (`add-wealth-distribution.do`), so the computation itself
+  cannot be read ([the code](https://github.com/world-inequality-database/wid-world)).
+- For 2017, WID's totals make debts 1.6 times the survey's and financial assets 4.6 times.
 
-**Likely:** this is how WID gets its figure. We scaled simulated households this way (`wid_scaling.csv`,
-`../../scripts/wid_scaling_portugal.py`), and they follow WID percentile by percentile. **The households are simulated.**
+**Traced, in simulated households** (`wid_trace.csv`, `../../scripts/wid_trace.py`). The one number we do not have is the paper's national
+figure for homes (it takes Portugal's from Menghini 2019, which we have not read). With homes at 0.85 times the survey's values, the
+poorest tenth has WID's share:
 
-| Percentile of adults, 2017, EUR thousand | WID | Homes scaled to WID's dwellings | One factor on everything non-financial |
-|---|---|---|---|
-| 0-1 | -107 | -128 | -68 |
-| 1-2 | -55 | -59 | -18 |
-| 2-3 | -40 | -39 | -7 |
-| 3-4 | -28 | -27 | -2 |
-| 4-5 | -20 | -20 | 0 |
-| 5-6 | -14 | -14 | 0 |
-| 6-7 | -9 | -10 | 1 |
-| 7-8 | -6 | -6 | 1 |
-| 8-9 | -3 | -3 | 2 |
-| 9-10 | -2 | -1 | 2 |
-| **Poorest tenth, EUR** | **-28,382** | **-30,800** | **-8,900** |
+| Percentile of adults, as a multiple of the average adult | WID 2017 | Homes x0.85 (fitted) | Homes x0.70 | Homes x1.00 |
+|---|---|---|---|---|
+| 0-1 | -0.67 | -0.86 | -1.09 | -0.68 |
+| 1-2 | -0.34 | -0.36 | -0.50 | -0.25 |
+| 2-3 | -0.25 | -0.22 | -0.33 | -0.14 |
+| 3-4 | -0.17 | -0.14 | -0.23 | -0.08 |
+| 4-5 | -0.13 | -0.09 | -0.17 | -0.04 |
+| 5-6 | -0.09 | -0.06 | -0.13 | -0.02 |
+| 6-7 | -0.06 | -0.03 | -0.09 | -0.01 |
+| 7-8 | -0.04 | -0.01 | -0.06 | 0.00 |
+| 8-9 | -0.02 | 0.00 | -0.04 | 0.00 |
+| 9-10 | -0.01 | 0.00 | -0.02 | 0.00 |
+| **Poorest tenth** | **-0.178** | **-0.178** | **-0.266** | **-0.120** |
 
-- Across our variants the traced method gives -40,000 to -21,800 for the poorest tenth; one factor on everything gives
-  -11,500 to -5,900.
-- The table has 2.5 adults in households with a mortgage and fewer in the others. That is **assumed**. It does not change the tenth's average,
-  only how it spreads across percentiles.
-- With a cap on debt like the Austrian central bank's, the depth disappears (-4,600 to -2,000).
+- The shape follows closely; the lowest percentile comes out too deep and the fifth to ninth a little shallow.
+- The fitted value is 0.81 to 0.89 depending on how much prices rose from 2017 to WID's price year (assumed 23%).
+- So debts are raised about 1.9 times as much as home values, and that is where the depth comes from. Counting cars would make the
+  tenth shallower (-0.155).
+- Households with a mortgage are given 2.5 adults (assumed). That shapes the percentiles, not the tenth's average.
 
-**Unknown:** whether WID's file does exactly this. The paper takes Portugal's housing from Menghini (2019), which we have not read.
+**Likely:** this is how WID gets its figure. **Unknown:** the paper's figure for homes, and whether the file follows the paper exactly.
+
+**An earlier version of this file was wrong.** It explained the depth by scaling homes to WID's published dwellings total, which leaves out
+land, and it counted cars, which the paper leaves out. That total belongs to newer national figures: in this recipe it would put homes near
+0.55 times the survey's and give -0.392, more than twice WID's depth.
 
 **How well the households fit.** Per household, the survey's figure in brackets:
 
@@ -68,14 +72,15 @@ The 2017 households also come close to debt ratios that were not used to build t
 
 ## 3. The top
 
-WID's richest tenth holds 60% against the survey's 50%. The survey has no list of the very rich, and WID raises financial assets 4.2 times.
+WID's richest tenth holds 60% against the survey's 50%. The survey has no list of the very rich, and WID raises financial assets several times
+over. Where its billionaires fall short of Forbes', WID also adds the difference at the top and takes the same amount proportionally from
+everyone else (Bajard et al. 2026, B.3), which makes the bottom very slightly shallower.
 
 ## To check
 
 1. The household records of 2017, to repeat WID's steps on households that exist.
-2. WID's own description of the file, or the file itself.
-3. Whether other countries with very deep bottoms on WID are also scaled to buildings without land.
+2. Menghini (2019), for the paper's figure for Portuguese homes.
+3. Whether the same recipe gives WID's figures for the countries with the deepest bottoms.
 
-**Prices.** WID's euro figures appear to be in 2025 prices (its data page labels them 2025). Rows that use WID's totals are in those prices, as
-WID's own figures are; rows "as the survey records" are in the survey year's money. Direct comparisons between the two are off by the
-inflation since the survey year, most for 2017.
+**Prices.** WID's euro figures are in prices of a recent year, not of the survey year, so the euro comparisons in this file are off by the
+inflation in between. The trace compares shares, which prices do not move.

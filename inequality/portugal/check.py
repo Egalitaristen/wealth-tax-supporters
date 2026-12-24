@@ -42,9 +42,7 @@ for name, value in (("owners", survey("all", "main residence", "percent holding"
                     ("survey_net", survey("all", "net wealth, mean", "thousand euro") * 1000),
                     ("survey_debt", round(fig("ECB tables", "indebted", "mean debt", "thousand euro") * fig("ECB tables", "all", "households with debt", "percent"), -1) * 10),
                     ("survey_financial", round(fig("ECB tables", "all", "mean total assets", "thousand euro") * survey("all", "financial assets", "share of assets, percent") / 100, 1) * 1000),
-                    ("wid_debt", fig("wid-data", "p0p100", "average household debt per adult", "euro", "2024")),
-                    ("wid_financial", fig("wid-data", "p0p100", "average financial assets per adult", "euro", "2024")),
-                    ("wid_net", fig("wid-data", "p0p100", "average net wealth per adult", "euro", "2024"))):
+                    ):
     if abs(new[name] - value) > 0.002 * value:
         problems.append(f"the simulation's {name} is {new[name]}, figures.csv gives {value}")
 for name, group, item in (("financial", "all", "all financial assets"), ("home", "all", "main residence"), ("car", "all", "vehicles"),
@@ -62,21 +60,24 @@ for name, item in (("owners", "main residence"), ("mortgaged", "home mortgage"),
         problems.append(f"2017: the simulation's {name} is not the table's")
 if old["survey_debt"] != round(1000 * fig("ECB tables 2017", "indebted", "mean debt", "thousand euro") * g17("households with debt", "percent") / 100, -2):
     problems.append("2017: the simulation's mean debt is not the table's")
-total = lambda item: fig("wid-data", "all", item, "euro, total", "2017")
-for name, item in (("wid_dwellings", "household dwellings"), ("wid_net_total", "household net wealth")):
-    if old[name] != total(item):
+for name, item in (("wid_debt", "average household debt per adult"), ("wid_financial", "average financial assets per adult"),
+                   ("wid_net", "average net wealth per adult")):
+    if old[name] != fig("wid-data", "p0p100", item, "euro", "2017"):
         problems.append(f"2017: the simulation's {name} is not the figure in figures.csv")
 for i, value in enumerate(old["wid_percentiles"]):
     if fig("wid-data", f"p{i}p{i + 1}", "average net wealth per adult", "euro", "2017") != value:
         problems.append(f"2017: the simulation's WID percentile {i} is not the figure in figures.csv")
-if abs(sum(old["wid_percentiles"]) / 10 - old["wid_p0p10"]) > 1:
-    problems.append("WID's ten percentiles do not average its poorest tenth")
-if len(read("wid_scaling.csv")) != len(sim.VARIANTS[2024]) + 4 * len(sim.VARIANTS[2017]) + 2 * len(sim.YEARS):
+if len(read("wid_scaling.csv")) != len(sim.YEARS) * (len(sim.VARIANTS) + 1):
     problems.append("wid_scaling.csv is not a full run")
+
+# the trace gives WID's share at the fitted home value
+trace = {r["variant"]: r for r in read("wid_trace.csv")}
+if abs(float(trace["fitted to WID's share"]["poorest_tenth"]) - float(trace["WID 2017"]["poorest_tenth"])) > 0.002:
+    problems.append("wid_trace.csv: the fitted row does not give WID's share")
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
-problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv", "wid_scaling.csv", "split_check.csv")
+problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv", "wid_scaling.csv", "wid_trace.csv", "split_check.csv")
              if len({len(r) for r in csv.reader(open(HERE / name, encoding="utf-8", newline=""))}) != 1]
 
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(read('wid.csv'))} WID values")
