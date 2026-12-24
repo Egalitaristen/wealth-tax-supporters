@@ -1,0 +1,989 @@
+table,year,group,item,measure,value
+SHIW 2022,2022,tenth 1,net wealth (survey),"euro, mean",-1397.43
+SHIW 2022,2022,tenth 1,net wealth (survey),percent of all wealth,-0.05
+SHIW 2022,2022,tenth 2,net wealth (survey),"euro, mean",7840.56
+SHIW 2022,2022,tenth 2,net wealth (survey),percent of all wealth,0.27
+SHIW 2022,2022,tenth 3,net wealth (survey),"euro, mean",48273.74
+SHIW 2022,2022,tenth 3,net wealth (survey),percent of all wealth,1.64
+SHIW 2022,2022,tenth 4,net wealth (survey),"euro, mean",94974.67
+SHIW 2022,2022,tenth 4,net wealth (survey),percent of all wealth,3.22
+SHIW 2022,2022,tenth 5,net wealth (survey),"euro, mean",133131.39
+SHIW 2022,2022,tenth 5,net wealth (survey),percent of all wealth,4.52
+SHIW 2022,2022,tenth 6,net wealth (survey),"euro, mean",172418.97
+SHIW 2022,2022,tenth 6,net wealth (survey),percent of all wealth,5.85
+SHIW 2022,2022,tenth 7,net wealth (survey),"euro, mean",221234.75
+SHIW 2022,2022,tenth 7,net wealth (survey),percent of all wealth,7.51
+SHIW 2022,2022,tenth 8,net wealth (survey),"euro, mean",295387.48
+SHIW 2022,2022,tenth 8,net wealth (survey),percent of all wealth,10.03
+SHIW 2022,2022,tenth 9,net wealth (survey),"euro, mean",429699.31
+SHIW 2022,2022,tenth 9,net wealth (survey),percent of all wealth,14.59
+SHIW 2022,2022,tenth 10,net wealth (survey),"euro, mean",1544104.01
+SHIW 2022,2022,tenth 10,net wealth (survey),percent of all wealth,52.42
+SHIW 2022,2022,all,net wealth (survey),"euro, mean",294566.75
+SHIW 2022,2022,all,net wealth (survey),percent of households below zero,1.91
+SHIW 2022,2022,top 1%,net wealth (survey),percent of all wealth,24.86
+SHIW 2022,2022,top 5%,net wealth (survey),percent of all wealth,41.48
+SHIW 2022,2022,tenth 1,net wealth (standard),"euro, mean",-51.1
+SHIW 2022,2022,tenth 1,net wealth (standard),percent of all wealth,-0.0
+SHIW 2022,2022,tenth 2,net wealth (standard),"euro, mean",11505.81
+SHIW 2022,2022,tenth 2,net wealth (standard),percent of all wealth,0.38
+SHIW 2022,2022,tenth 3,net wealth (standard),"euro, mean",52322.7
+SHIW 2022,2022,tenth 3,net wealth (standard),percent of all wealth,1.74
+SHIW 2022,2022,tenth 4,net wealth (standard),"euro, mean",99732.46
+SHIW 2022,2022,tenth 4,net wealth (standard),percent of all wealth,3.32
+SHIW 2022,2022,tenth 5,net wealth (standard),"euro, mean",139292.56
+SHIW 2022,2022,tenth 5,net wealth (standard),percent of all wealth,4.64
+SHIW 2022,2022,tenth 6,net wealth (standard),"euro, mean",179623.68
+SHIW 2022,2022,tenth 6,net wealth (standard),percent of all wealth,5.98
+SHIW 2022,2022,tenth 7,net wealth (standard),"euro, mean",228158.99
+SHIW 2022,2022,tenth 7,net wealth (standard),percent of all wealth,7.59
+SHIW 2022,2022,tenth 8,net wealth (standard),"euro, mean",302853.93
+SHIW 2022,2022,tenth 8,net wealth (standard),percent of all wealth,10.08
+SHIW 2022,2022,tenth 9,net wealth (standard),"euro, mean",438913.82
+SHIW 2022,2022,tenth 9,net wealth (standard),percent of all wealth,14.61
+SHIW 2022,2022,tenth 10,net wealth (standard),"euro, mean",1552426.0
+SHIW 2022,2022,tenth 10,net wealth (standard),percent of all wealth,51.67
+SHIW 2022,2022,all,net wealth (standard),"euro, mean",300477.89
+SHIW 2022,2022,all,net wealth (standard),percent of households below zero,1.3
+SHIW 2022,2022,top 1%,net wealth (standard),percent of all wealth,24.4
+SHIW 2022,2022,top 5%,net wealth (standard),percent of all wealth,40.76
+SHIW 2022,2022,tenth 1,net wealth (no_cars),"euro, mean",-1921.17
+SHIW 2022,2022,tenth 1,net wealth (no_cars),percent of all wealth,-0.07
+SHIW 2022,2022,tenth 2,net wealth (no_cars),"euro, mean",6309.88
+SHIW 2022,2022,tenth 2,net wealth (no_cars),percent of all wealth,0.22
+SHIW 2022,2022,tenth 3,net wealth (no_cars),"euro, mean",46426.52
+SHIW 2022,2022,tenth 3,net wealth (no_cars),percent of all wealth,1.6
+SHIW 2022,2022,tenth 4,net wealth (no_cars),"euro, mean",93140.76
+SHIW 2022,2022,tenth 4,net wealth (no_cars),percent of all wealth,3.2
+SHIW 2022,2022,tenth 5,net wealth (no_cars),"euro, mean",131112.66
+SHIW 2022,2022,tenth 5,net wealth (no_cars),percent of all wealth,4.51
+SHIW 2022,2022,tenth 6,net wealth (no_cars),"euro, mean",169336.3
+SHIW 2022,2022,tenth 6,net wealth (no_cars),percent of all wealth,5.83
+SHIW 2022,2022,tenth 7,net wealth (no_cars),"euro, mean",217226.64
+SHIW 2022,2022,tenth 7,net wealth (no_cars),percent of all wealth,7.47
+SHIW 2022,2022,tenth 8,net wealth (no_cars),"euro, mean",291166.04
+SHIW 2022,2022,tenth 8,net wealth (no_cars),percent of all wealth,10.02
+SHIW 2022,2022,tenth 9,net wealth (no_cars),"euro, mean",424319.56
+SHIW 2022,2022,tenth 9,net wealth (no_cars),percent of all wealth,14.6
+SHIW 2022,2022,tenth 10,net wealth (no_cars),"euro, mean",1529424.48
+SHIW 2022,2022,tenth 10,net wealth (no_cars),percent of all wealth,52.62
+SHIW 2022,2022,all,net wealth (no_cars),"euro, mean",290654.17
+SHIW 2022,2022,all,net wealth (no_cars),percent of households below zero,2.06
+SHIW 2022,2022,top 1%,net wealth (no_cars),percent of all wealth,25.07
+SHIW 2022,2022,top 5%,net wealth (no_cars),percent of all wealth,41.67
+SHIW 2022,2022,tenth 1,dwellings and property,"euro, mean",578.91
+SHIW 2022,2022,tenth 1,dwellings and property,percent of households,1.31
+SHIW 2022,2022,tenth 2,dwellings and property,"euro, mean",3238.47
+SHIW 2022,2022,tenth 2,dwellings and property,percent of households,7.74
+SHIW 2022,2022,tenth 3,dwellings and property,"euro, mean",43733.67
+SHIW 2022,2022,tenth 3,dwellings and property,percent of households,69.81
+SHIW 2022,2022,tenth 4,dwellings and property,"euro, mean",95412.08
+SHIW 2022,2022,tenth 4,dwellings and property,percent of households,94.15
+SHIW 2022,2022,tenth 5,dwellings and property,"euro, mean",130330.2
+SHIW 2022,2022,tenth 5,dwellings and property,percent of households,98.36
+SHIW 2022,2022,tenth 6,dwellings and property,"euro, mean",155906.71
+SHIW 2022,2022,tenth 6,dwellings and property,percent of households,98.05
+SHIW 2022,2022,tenth 7,dwellings and property,"euro, mean",192304.15
+SHIW 2022,2022,tenth 7,dwellings and property,percent of households,98.95
+SHIW 2022,2022,tenth 8,dwellings and property,"euro, mean",252555.01
+SHIW 2022,2022,tenth 8,dwellings and property,percent of households,99.43
+SHIW 2022,2022,tenth 9,dwellings and property,"euro, mean",339567.78
+SHIW 2022,2022,tenth 9,dwellings and property,percent of households,99.31
+SHIW 2022,2022,tenth 10,dwellings and property,"euro, mean",920618.49
+SHIW 2022,2022,tenth 10,dwellings and property,percent of households,99.54
+SHIW 2022,2022,all,dwellings and property,"euro, mean",213424.55
+SHIW 2022,2022,tenth 1,business,"euro, mean",53.47
+SHIW 2022,2022,tenth 1,business,percent of households,0.21
+SHIW 2022,2022,tenth 2,business,"euro, mean",163.36
+SHIW 2022,2022,tenth 2,business,percent of households,2.32
+SHIW 2022,2022,tenth 3,business,"euro, mean",2152.36
+SHIW 2022,2022,tenth 3,business,percent of households,7.11
+SHIW 2022,2022,tenth 4,business,"euro, mean",3295.59
+SHIW 2022,2022,tenth 4,business,percent of households,6.86
+SHIW 2022,2022,tenth 5,business,"euro, mean",2511.26
+SHIW 2022,2022,tenth 5,business,percent of households,7.04
+SHIW 2022,2022,tenth 6,business,"euro, mean",9192.53
+SHIW 2022,2022,tenth 6,business,percent of households,16.36
+SHIW 2022,2022,tenth 7,business,"euro, mean",7351.42
+SHIW 2022,2022,tenth 7,business,percent of households,12.7
+SHIW 2022,2022,tenth 8,business,"euro, mean",11864.77
+SHIW 2022,2022,tenth 8,business,percent of households,15.76
+SHIW 2022,2022,tenth 9,business,"euro, mean",25371.69
+SHIW 2022,2022,tenth 9,business,percent of households,23.64
+SHIW 2022,2022,tenth 10,business,"euro, mean",290334.33
+SHIW 2022,2022,tenth 10,business,percent of households,39.37
+SHIW 2022,2022,all,business,"euro, mean",35229.08
+SHIW 2022,2022,tenth 1,valuables,"euro, mean",571.23
+SHIW 2022,2022,tenth 1,valuables,percent of households,56.65
+SHIW 2022,2022,tenth 2,valuables,"euro, mean",1475.14
+SHIW 2022,2022,tenth 2,valuables,percent of households,80.61
+SHIW 2022,2022,tenth 3,valuables,"euro, mean",1865.54
+SHIW 2022,2022,tenth 3,valuables,percent of households,80.78
+SHIW 2022,2022,tenth 4,valuables,"euro, mean",1882.46
+SHIW 2022,2022,tenth 4,valuables,percent of households,83.88
+SHIW 2022,2022,tenth 5,valuables,"euro, mean",2039.83
+SHIW 2022,2022,tenth 5,valuables,percent of households,86.62
+SHIW 2022,2022,tenth 6,valuables,"euro, mean",3289.75
+SHIW 2022,2022,tenth 6,valuables,percent of households,89.4
+SHIW 2022,2022,tenth 7,valuables,"euro, mean",3836.34
+SHIW 2022,2022,tenth 7,valuables,percent of households,86.54
+SHIW 2022,2022,tenth 8,valuables,"euro, mean",4235.59
+SHIW 2022,2022,tenth 8,valuables,percent of households,89.21
+SHIW 2022,2022,tenth 9,valuables,"euro, mean",5358.12
+SHIW 2022,2022,tenth 9,valuables,percent of households,92.12
+SHIW 2022,2022,tenth 10,valuables,"euro, mean",14571.79
+SHIW 2022,2022,tenth 10,valuables,percent of households,90.75
+SHIW 2022,2022,all,valuables,"euro, mean",3912.58
+SHIW 2022,2022,tenth 1,vehicles,"euro, mean",1085.41
+SHIW 2022,2022,tenth 1,vehicles,percent of households,51.2
+SHIW 2022,2022,tenth 2,vehicles,"euro, mean",5367.78
+SHIW 2022,2022,tenth 2,vehicles,percent of households,83.08
+SHIW 2022,2022,tenth 3,vehicles,"euro, mean",6088.06
+SHIW 2022,2022,tenth 3,vehicles,percent of households,78.5
+SHIW 2022,2022,tenth 4,vehicles,"euro, mean",6264.58
+SHIW 2022,2022,tenth 4,vehicles,percent of households,80.55
+SHIW 2022,2022,tenth 5,vehicles,"euro, mean",7849.89
+SHIW 2022,2022,tenth 5,vehicles,percent of households,81.24
+SHIW 2022,2022,tenth 6,vehicles,"euro, mean",10024.92
+SHIW 2022,2022,tenth 6,vehicles,percent of households,89.12
+SHIW 2022,2022,tenth 7,vehicles,"euro, mean",11599.39
+SHIW 2022,2022,tenth 7,vehicles,percent of households,89.67
+SHIW 2022,2022,tenth 8,vehicles,"euro, mean",11576.46
+SHIW 2022,2022,tenth 8,vehicles,percent of households,92.18
+SHIW 2022,2022,tenth 9,vehicles,"euro, mean",14754.76
+SHIW 2022,2022,tenth 9,vehicles,percent of households,92.48
+SHIW 2022,2022,tenth 10,vehicles,"euro, mean",23625.94
+SHIW 2022,2022,tenth 10,vehicles,percent of households,96.64
+SHIW 2022,2022,all,vehicles,"euro, mean",9823.72
+SHIW 2022,2022,tenth 1,furniture and appliances,"euro, mean",3044.76
+SHIW 2022,2022,tenth 1,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 2,furniture and appliances,"euro, mean",6239.29
+SHIW 2022,2022,tenth 2,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 3,furniture and appliances,"euro, mean",6944.4
+SHIW 2022,2022,tenth 3,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 4,furniture and appliances,"euro, mean",7539.06
+SHIW 2022,2022,tenth 4,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 5,furniture and appliances,"euro, mean",9246.53
+SHIW 2022,2022,tenth 5,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 6,furniture and appliances,"euro, mean",10463.44
+SHIW 2022,2022,tenth 6,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 7,furniture and appliances,"euro, mean",10912.71
+SHIW 2022,2022,tenth 7,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 8,furniture and appliances,"euro, mean",12568.93
+SHIW 2022,2022,tenth 8,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 9,furniture and appliances,"euro, mean",14228.33
+SHIW 2022,2022,tenth 9,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,tenth 10,furniture and appliances,"euro, mean",19011.84
+SHIW 2022,2022,tenth 10,furniture and appliances,percent of households,100.0
+SHIW 2022,2022,all,furniture and appliances,"euro, mean",10019.93
+SHIW 2022,2022,tenth 1,financial assets,"euro, mean",890.11
+SHIW 2022,2022,tenth 1,financial assets,percent of households,64.15
+SHIW 2022,2022,tenth 2,financial assets,"euro, mean",5712.77
+SHIW 2022,2022,tenth 2,financial assets,percent of households,92.68
+SHIW 2022,2022,tenth 3,financial assets,"euro, mean",12887.47
+SHIW 2022,2022,tenth 3,financial assets,percent of households,89.27
+SHIW 2022,2022,tenth 4,financial assets,"euro, mean",12712.04
+SHIW 2022,2022,tenth 4,financial assets,percent of households,92.21
+SHIW 2022,2022,tenth 5,financial assets,"euro, mean",13869.59
+SHIW 2022,2022,tenth 5,financial assets,percent of households,92.27
+SHIW 2022,2022,tenth 6,financial assets,"euro, mean",18882.39
+SHIW 2022,2022,tenth 6,financial assets,percent of households,97.42
+SHIW 2022,2022,tenth 7,financial assets,"euro, mean",29718.94
+SHIW 2022,2022,tenth 7,financial assets,percent of households,95.76
+SHIW 2022,2022,tenth 8,financial assets,"euro, mean",40507.44
+SHIW 2022,2022,tenth 8,financial assets,percent of households,98.25
+SHIW 2022,2022,tenth 9,financial assets,"euro, mean",70884.07
+SHIW 2022,2022,tenth 9,financial assets,percent of households,96.71
+SHIW 2022,2022,tenth 10,financial assets,"euro, mean",355896.83
+SHIW 2022,2022,tenth 10,financial assets,percent of households,99.12
+SHIW 2022,2022,all,financial assets,"euro, mean",56196.17
+SHIW 2022,2022,tenth 1,deposits,"euro, mean",874.08
+SHIW 2022,2022,tenth 1,deposits,percent of households,63.97
+SHIW 2022,2022,tenth 2,deposits,"euro, mean",5401.79
+SHIW 2022,2022,tenth 2,deposits,percent of households,92.68
+SHIW 2022,2022,tenth 3,deposits,"euro, mean",10527.04
+SHIW 2022,2022,tenth 3,deposits,percent of households,89.14
+SHIW 2022,2022,tenth 4,deposits,"euro, mean",10582.11
+SHIW 2022,2022,tenth 4,deposits,percent of households,92.06
+SHIW 2022,2022,tenth 5,deposits,"euro, mean",11429.41
+SHIW 2022,2022,tenth 5,deposits,percent of households,92.07
+SHIW 2022,2022,tenth 6,deposits,"euro, mean",13556.3
+SHIW 2022,2022,tenth 6,deposits,percent of households,97.1
+SHIW 2022,2022,tenth 7,deposits,"euro, mean",21421.44
+SHIW 2022,2022,tenth 7,deposits,percent of households,94.63
+SHIW 2022,2022,tenth 8,deposits,"euro, mean",25141.76
+SHIW 2022,2022,tenth 8,deposits,percent of households,98.24
+SHIW 2022,2022,tenth 9,deposits,"euro, mean",42285.13
+SHIW 2022,2022,tenth 9,deposits,percent of households,96.49
+SHIW 2022,2022,tenth 10,deposits,"euro, mean",87286.82
+SHIW 2022,2022,tenth 10,deposits,percent of households,99.05
+SHIW 2022,2022,all,deposits,"euro, mean",22850.59
+SHIW 2022,2022,tenth 1,debts,"euro, mean",2659.0
+SHIW 2022,2022,tenth 1,debts,percent of households,17.29
+SHIW 2022,2022,tenth 2,debts,"euro, mean",2976.56
+SHIW 2022,2022,tenth 2,debts,percent of households,14.28
+SHIW 2022,2022,tenth 3,debts,"euro, mean",12538.86
+SHIW 2022,2022,tenth 3,debts,percent of households,26.41
+SHIW 2022,2022,tenth 4,debts,"euro, mean",17951.83
+SHIW 2022,2022,tenth 4,debts,percent of households,30.37
+SHIW 2022,2022,tenth 5,debts,"euro, mean",15268.39
+SHIW 2022,2022,tenth 5,debts,percent of households,28.34
+SHIW 2022,2022,tenth 6,debts,"euro, mean",14382.88
+SHIW 2022,2022,tenth 6,debts,percent of households,29.15
+SHIW 2022,2022,tenth 7,debts,"euro, mean",12814.91
+SHIW 2022,2022,tenth 7,debts,percent of households,28.75
+SHIW 2022,2022,tenth 8,debts,"euro, mean",13649.75
+SHIW 2022,2022,tenth 8,debts,percent of households,26.61
+SHIW 2022,2022,tenth 9,debts,"euro, mean",11664.48
+SHIW 2022,2022,tenth 9,debts,percent of households,27.46
+SHIW 2022,2022,tenth 10,debts,"euro, mean",38049.58
+SHIW 2022,2022,tenth 10,debts,percent of households,30.84
+SHIW 2022,2022,all,debts,"euro, mean",14195.63
+SHIW 2022,2022,tenth 1,mortgages,"euro, mean",731.58
+SHIW 2022,2022,tenth 1,mortgages,percent of households,1.21
+SHIW 2022,2022,tenth 2,mortgages,"euro, mean",2168.03
+SHIW 2022,2022,tenth 2,mortgages,percent of households,2.96
+SHIW 2022,2022,tenth 3,mortgages,"euro, mean",10396.13
+SHIW 2022,2022,tenth 3,mortgages,percent of households,13.42
+SHIW 2022,2022,tenth 4,mortgages,"euro, mean",16792.06
+SHIW 2022,2022,tenth 4,mortgages,percent of households,22.61
+SHIW 2022,2022,tenth 5,mortgages,"euro, mean",14439.52
+SHIW 2022,2022,tenth 5,mortgages,percent of households,21.54
+SHIW 2022,2022,tenth 6,mortgages,"euro, mean",11979.94
+SHIW 2022,2022,tenth 6,mortgages,percent of households,16.93
+SHIW 2022,2022,tenth 7,mortgages,"euro, mean",10889.38
+SHIW 2022,2022,tenth 7,mortgages,percent of households,15.27
+SHIW 2022,2022,tenth 8,mortgages,"euro, mean",11519.03
+SHIW 2022,2022,tenth 8,mortgages,percent of households,14.62
+SHIW 2022,2022,tenth 9,mortgages,"euro, mean",9202.15
+SHIW 2022,2022,tenth 9,mortgages,percent of households,13.07
+SHIW 2022,2022,tenth 10,mortgages,"euro, mean",23138.06
+SHIW 2022,2022,tenth 10,mortgages,percent of households,17.48
+SHIW 2022,2022,all,mortgages,"euro, mean",11125.59
+SHIW 2022,2022,tenth 1,business loans,"euro, mean",227.23
+SHIW 2022,2022,tenth 1,business loans,percent of households,0.36
+SHIW 2022,2022,tenth 2,business loans,"euro, mean",15.4
+SHIW 2022,2022,tenth 2,business loans,percent of households,0.31
+SHIW 2022,2022,tenth 3,business loans,"euro, mean",575.44
+SHIW 2022,2022,tenth 3,business loans,percent of households,1.06
+SHIW 2022,2022,tenth 4,business loans,"euro, mean",291.25
+SHIW 2022,2022,tenth 4,business loans,percent of households,1.49
+SHIW 2022,2022,tenth 5,business loans,"euro, mean",162.06
+SHIW 2022,2022,tenth 5,business loans,percent of households,0.62
+SHIW 2022,2022,tenth 6,business loans,"euro, mean",948.05
+SHIW 2022,2022,tenth 6,business loans,percent of households,3.49
+SHIW 2022,2022,tenth 7,business loans,"euro, mean",833.31
+SHIW 2022,2022,tenth 7,business loans,percent of households,3.49
+SHIW 2022,2022,tenth 8,business loans,"euro, mean",1041.0
+SHIW 2022,2022,tenth 8,business loans,percent of households,3.58
+SHIW 2022,2022,tenth 9,business loans,"euro, mean",1232.67
+SHIW 2022,2022,tenth 9,business loans,percent of households,3.95
+SHIW 2022,2022,tenth 10,business loans,"euro, mean",13122.77
+SHIW 2022,2022,tenth 10,business loans,percent of households,6.42
+SHIW 2022,2022,all,business loans,"euro, mean",1844.92
+SHIW 2022,2022,tenth 1,other debts,"euro, mean",1700.19
+SHIW 2022,2022,tenth 1,other debts,percent of households,16.52
+SHIW 2022,2022,tenth 2,other debts,"euro, mean",793.13
+SHIW 2022,2022,tenth 2,other debts,percent of households,12.18
+SHIW 2022,2022,tenth 3,other debts,"euro, mean",1567.29
+SHIW 2022,2022,tenth 3,other debts,percent of households,17.4
+SHIW 2022,2022,tenth 4,other debts,"euro, mean",868.52
+SHIW 2022,2022,tenth 4,other debts,percent of households,12.74
+SHIW 2022,2022,tenth 5,other debts,"euro, mean",666.81
+SHIW 2022,2022,tenth 5,other debts,percent of households,9.43
+SHIW 2022,2022,tenth 6,other debts,"euro, mean",1454.88
+SHIW 2022,2022,tenth 6,other debts,percent of households,15.94
+SHIW 2022,2022,tenth 7,other debts,"euro, mean",1092.22
+SHIW 2022,2022,tenth 7,other debts,percent of households,18.31
+SHIW 2022,2022,tenth 8,other debts,"euro, mean",1089.72
+SHIW 2022,2022,tenth 8,other debts,percent of households,14.1
+SHIW 2022,2022,tenth 9,other debts,"euro, mean",1229.66
+SHIW 2022,2022,tenth 9,other debts,percent of households,15.73
+SHIW 2022,2022,tenth 10,other debts,"euro, mean",1788.76
+SHIW 2022,2022,tenth 10,other debts,percent of households,14.74
+SHIW 2022,2022,all,other debts,"euro, mean",1225.12
+SHIW 2022,2022,tenth 1,trade debt,"euro, mean",0.0
+SHIW 2022,2022,tenth 1,trade debt,percent of households,0.0
+SHIW 2022,2022,tenth 2,trade debt,"euro, mean",7.73
+SHIW 2022,2022,tenth 2,trade debt,percent of households,0.24
+SHIW 2022,2022,tenth 3,trade debt,"euro, mean",1.59
+SHIW 2022,2022,tenth 3,trade debt,percent of households,0.16
+SHIW 2022,2022,tenth 4,trade debt,"euro, mean",0.13
+SHIW 2022,2022,tenth 4,trade debt,percent of households,0.04
+SHIW 2022,2022,tenth 5,trade debt,"euro, mean",6.2
+SHIW 2022,2022,tenth 5,trade debt,percent of households,0.03
+SHIW 2022,2022,tenth 6,trade debt,"euro, mean",154.0
+SHIW 2022,2022,tenth 6,trade debt,percent of households,1.33
+SHIW 2022,2022,tenth 7,trade debt,"euro, mean",27.7
+SHIW 2022,2022,tenth 7,trade debt,percent of households,0.81
+SHIW 2022,2022,tenth 8,trade debt,"euro, mean",70.15
+SHIW 2022,2022,tenth 8,trade debt,percent of households,0.63
+SHIW 2022,2022,tenth 9,trade debt,"euro, mean",210.82
+SHIW 2022,2022,tenth 9,trade debt,percent of households,2.66
+SHIW 2022,2022,tenth 10,trade debt,"euro, mean",548.19
+SHIW 2022,2022,tenth 10,trade debt,percent of households,2.26
+SHIW 2022,2022,all,trade debt,"euro, mean",102.65
+SHIW 2022,2022,tenth 1,debt to other households,"euro, mean",361.99
+SHIW 2022,2022,tenth 1,debt to other households,percent of households,4.62
+SHIW 2022,2022,tenth 2,debt to other households,"euro, mean",47.28
+SHIW 2022,2022,tenth 2,debt to other households,percent of households,1.81
+SHIW 2022,2022,tenth 3,debt to other households,"euro, mean",391.8
+SHIW 2022,2022,tenth 3,debt to other households,percent of households,2.9
+SHIW 2022,2022,tenth 4,debt to other households,"euro, mean",36.37
+SHIW 2022,2022,tenth 4,debt to other households,percent of households,0.95
+SHIW 2022,2022,tenth 5,debt to other households,"euro, mean",90.46
+SHIW 2022,2022,tenth 5,debt to other households,percent of households,0.44
+SHIW 2022,2022,tenth 6,debt to other households,"euro, mean",241.65
+SHIW 2022,2022,tenth 6,debt to other households,percent of households,0.86
+SHIW 2022,2022,tenth 7,debt to other households,"euro, mean",51.8
+SHIW 2022,2022,tenth 7,debt to other households,percent of households,0.2
+SHIW 2022,2022,tenth 8,debt to other households,"euro, mean",64.77
+SHIW 2022,2022,tenth 8,debt to other households,percent of households,0.54
+SHIW 2022,2022,tenth 9,debt to other households,"euro, mean",233.67
+SHIW 2022,2022,tenth 9,debt to other households,percent of households,0.95
+SHIW 2022,2022,tenth 10,debt to other households,"euro, mean",251.82
+SHIW 2022,2022,tenth 10,debt to other households,percent of households,0.4
+SHIW 2022,2022,all,debt to other households,"euro, mean",177.16
+SHIW 2022,2022,tenth 1,any leasing contract,percent of households,0.12
+SHIW 2022,2022,tenth 2,any leasing contract,percent of households,0.0
+SHIW 2022,2022,tenth 3,any leasing contract,percent of households,0.27
+SHIW 2022,2022,tenth 4,any leasing contract,percent of households,0.09
+SHIW 2022,2022,tenth 5,any leasing contract,percent of households,0.15
+SHIW 2022,2022,tenth 6,any leasing contract,percent of households,1.22
+SHIW 2022,2022,tenth 7,any leasing contract,percent of households,0.42
+SHIW 2022,2022,tenth 8,any leasing contract,percent of households,0.75
+SHIW 2022,2022,tenth 9,any leasing contract,percent of households,1.47
+SHIW 2022,2022,tenth 10,any leasing contract,percent of households,2.79
+ECB DWA,2022-Q4,B50,F2M A,EUR,200848.91
+ECB DWA,2022-Q4,B50,F2M A,EUR_R_NH,16.03
+ECB DWA,2022-Q4,D10,F2M A,EUR,615287.41
+ECB DWA,2022-Q4,D10,F2M A,EUR_R_NH,245.42
+ECB DWA,2022-Q4,D6,F2M A,EUR,71396.17
+ECB DWA,2022-Q4,D6,F2M A,EUR_R_NH,28.45
+ECB DWA,2022-Q4,D7,F2M A,EUR,95910.76
+ECB DWA,2022-Q4,D7,F2M A,EUR_R_NH,38.31
+ECB DWA,2022-Q4,D8,F2M A,EUR,140759.3
+ECB DWA,2022-Q4,D8,F2M A,EUR_R_NH,56.23
+ECB DWA,2022-Q4,D9,F2M A,EUR,265511.45
+ECB DWA,2022-Q4,D9,F2M A,EUR_R_NH,106.01
+ECB DWA,2022-Q4,HSO,F2M A,EUR,1245451.48
+ECB DWA,2022-Q4,HSO,F2M A,EUR_R_NH,66.68
+ECB DWA,2022-Q4,HST,F2M A,EUR,144262.52
+ECB DWA,2022-Q4,HST,F2M A,EUR_R_NH,22.62
+ECB DWA,2022-Q4,Q1,F2M A,EUR,46429.16
+ECB DWA,2022-Q4,Q1,F2M A,EUR_R_NH,9.25
+ECB DWA,2022-Q4,Q2,F2M A,EUR,94910.08
+ECB DWA,2022-Q4,Q2,F2M A,EUR_R_NH,18.94
+ECB DWA,2022-Q4,Q3,F2M A,EUR,130905.85
+ECB DWA,2022-Q4,Q3,F2M A,EUR_R_NH,26.15
+ECB DWA,2022-Q4,Q4,F2M A,EUR,236670.06
+ECB DWA,2022-Q4,Q4,F2M A,EUR_R_NH,47.27
+ECB DWA,2022-Q4,Q5,F2M A,EUR,880798.85
+ECB DWA,2022-Q4,Q5,F2M A,EUR_R_NH,175.75
+ECB DWA,2022-Q4,WSE,F2M A,EUR,524979.98
+ECB DWA,2022-Q4,WSE,F2M A,EUR_R_NH,46.89
+ECB DWA,2022-Q4,WSR,F2M A,EUR,434936.09
+ECB DWA,2022-Q4,WSR,F2M A,EUR_R_NH,56.4
+ECB DWA,2022-Q4,WSS,F2M A,EUR,275142.39
+ECB DWA,2022-Q4,WSS,F2M A,EUR_R_NH,83.9
+ECB DWA,2022-Q4,WSU,F2M A,EUR,6828.48
+ECB DWA,2022-Q4,WSU,F2M A,EUR_R_NH,11.1
+ECB DWA,2022-Q4,WSX,F2M A,EUR,147827.07
+ECB DWA,2022-Q4,WSX,F2M A,EUR_R_NH,65.58
+ECB DWA,2022-Q4,_Z,F2M A,EUR,1389714.0
+ECB DWA,2022-Q4,_Z,F2M A,EUR_R_NH,55.46
+ECB DWA,2022-Q4,B50,F3 A,EUR,6994.66
+ECB DWA,2022-Q4,B50,F3 A,EUR_R_NH,0.56
+ECB DWA,2022-Q4,D10,F3 A,EUR,193202.23
+ECB DWA,2022-Q4,D10,F3 A,EUR_R_NH,77.06
+ECB DWA,2022-Q4,D6,F3 A,EUR,7871.54
+ECB DWA,2022-Q4,D6,F3 A,EUR_R_NH,3.14
+ECB DWA,2022-Q4,D7,F3 A,EUR,8999.79
+ECB DWA,2022-Q4,D7,F3 A,EUR_R_NH,3.59
+ECB DWA,2022-Q4,D8,F3 A,EUR,14312.37
+ECB DWA,2022-Q4,D8,F3 A,EUR_R_NH,5.72
+ECB DWA,2022-Q4,D9,F3 A,EUR,30749.42
+ECB DWA,2022-Q4,D9,F3 A,EUR_R_NH,12.28
+ECB DWA,2022-Q4,HSO,F3 A,EUR,250740.23
+ECB DWA,2022-Q4,HSO,F3 A,EUR_R_NH,13.42
+ECB DWA,2022-Q4,HST,F3 A,EUR,11389.77
+ECB DWA,2022-Q4,HST,F3 A,EUR_R_NH,1.79
+ECB DWA,2022-Q4,Q1,F3 A,EUR,63.47
+ECB DWA,2022-Q4,Q1,F3 A,EUR_R_NH,0.01
+ECB DWA,2022-Q4,Q2,F3 A,EUR,3512.47
+ECB DWA,2022-Q4,Q2,F3 A,EUR_R_NH,0.7
+ECB DWA,2022-Q4,Q3,F3 A,EUR,11290.26
+ECB DWA,2022-Q4,Q3,F3 A,EUR_R_NH,2.26
+ECB DWA,2022-Q4,Q4,F3 A,EUR,23312.15
+ECB DWA,2022-Q4,Q4,F3 A,EUR_R_NH,4.66
+ECB DWA,2022-Q4,Q5,F3 A,EUR,223951.64
+ECB DWA,2022-Q4,Q5,F3 A,EUR_R_NH,44.69
+ECB DWA,2022-Q4,WSE,F3 A,EUR,50412.79
+ECB DWA,2022-Q4,WSE,F3 A,EUR_R_NH,4.5
+ECB DWA,2022-Q4,WSR,F3 A,EUR,99502.46
+ECB DWA,2022-Q4,WSR,F3 A,EUR_R_NH,12.9
+ECB DWA,2022-Q4,WSS,F3 A,EUR,54059.26
+ECB DWA,2022-Q4,WSS,F3 A,EUR_R_NH,16.49
+ECB DWA,2022-Q4,WSU,F3 A,EUR,43.52
+ECB DWA,2022-Q4,WSU,F3 A,EUR_R_NH,0.07
+ECB DWA,2022-Q4,WSX,F3 A,EUR,58111.98
+ECB DWA,2022-Q4,WSX,F3 A,EUR_R_NH,25.78
+ECB DWA,2022-Q4,_Z,F3 A,EUR,262130.0
+ECB DWA,2022-Q4,_Z,F3 A,EUR_R_NH,10.46
+ECB DWA,2022-Q4,B50,F5 A,EUR,17048.28
+ECB DWA,2022-Q4,B50,F5 A,EUR_R_NH,1.36
+ECB DWA,2022-Q4,D10,F5 A,EUR,1989922.35
+ECB DWA,2022-Q4,D10,F5 A,EUR_R_NH,793.73
+ECB DWA,2022-Q4,D6,F5 A,EUR,11403.8
+ECB DWA,2022-Q4,D6,F5 A,EUR_R_NH,4.54
+ECB DWA,2022-Q4,D7,F5 A,EUR,15407.64
+ECB DWA,2022-Q4,D7,F5 A,EUR_R_NH,6.15
+ECB DWA,2022-Q4,D8,F5 A,EUR,40984.84
+ECB DWA,2022-Q4,D8,F5 A,EUR_R_NH,16.37
+ECB DWA,2022-Q4,D9,F5 A,EUR,88643.54
+ECB DWA,2022-Q4,D9,F5 A,EUR_R_NH,35.39
+ECB DWA,2022-Q4,HSO,F5 A,EUR,2087357.23
+ECB DWA,2022-Q4,HSO,F5 A,EUR_R_NH,111.75
+ECB DWA,2022-Q4,HST,F5 A,EUR,76053.22
+ECB DWA,2022-Q4,HST,F5 A,EUR_R_NH,11.92
+ECB DWA,2022-Q4,Q1,F5 A,EUR,412.02
+ECB DWA,2022-Q4,Q1,F5 A,EUR_R_NH,0.08
+ECB DWA,2022-Q4,Q2,F5 A,EUR,6590.24
+ECB DWA,2022-Q4,Q2,F5 A,EUR_R_NH,1.31
+ECB DWA,2022-Q4,Q3,F5 A,EUR,21449.83
+ECB DWA,2022-Q4,Q3,F5 A,EUR_R_NH,4.28
+ECB DWA,2022-Q4,Q4,F5 A,EUR,56392.48
+ECB DWA,2022-Q4,Q4,F5 A,EUR_R_NH,11.26
+ECB DWA,2022-Q4,Q5,F5 A,EUR,2078565.89
+ECB DWA,2022-Q4,Q5,F5 A,EUR_R_NH,414.75
+ECB DWA,2022-Q4,WSE,F5 A,EUR,474987.89
+ECB DWA,2022-Q4,WSE,F5 A,EUR_R_NH,42.42
+ECB DWA,2022-Q4,WSR,F5 A,EUR,304975.29
+ECB DWA,2022-Q4,WSR,F5 A,EUR_R_NH,39.55
+ECB DWA,2022-Q4,WSS,F5 A,EUR,967473.02
+ECB DWA,2022-Q4,WSS,F5 A,EUR_R_NH,295.03
+ECB DWA,2022-Q4,WSU,F5 A,EUR,402.64
+ECB DWA,2022-Q4,WSU,F5 A,EUR_R_NH,0.65
+ECB DWA,2022-Q4,WSX,F5 A,EUR,415571.61
+ECB DWA,2022-Q4,WSX,F5 A,EUR_R_NH,184.37
+ECB DWA,2022-Q4,_Z,F5 A,EUR,2163410.45
+ECB DWA,2022-Q4,_Z,F5 A,EUR_R_NH,86.34
+ECB DWA,2022-Q4,B50,F51 A,EUR,6052.91
+ECB DWA,2022-Q4,B50,F51 A,EUR_R_NH,0.48
+ECB DWA,2022-Q4,D10,F51 A,EUR,1415830.56
+ECB DWA,2022-Q4,D10,F51 A,EUR_R_NH,564.74
+ECB DWA,2022-Q4,D6,F51 A,EUR,1238.46
+ECB DWA,2022-Q4,D6,F51 A,EUR_R_NH,0.49
+ECB DWA,2022-Q4,D7,F51 A,EUR,5743.8
+ECB DWA,2022-Q4,D7,F51 A,EUR_R_NH,2.29
+ECB DWA,2022-Q4,D8,F51 A,EUR,10438.75
+ECB DWA,2022-Q4,D8,F51 A,EUR_R_NH,4.17
+ECB DWA,2022-Q4,D9,F51 A,EUR,24883.97
+ECB DWA,2022-Q4,D9,F51 A,EUR_R_NH,9.94
+ECB DWA,2022-Q4,HSO,F51 A,EUR,1416545.99
+ECB DWA,2022-Q4,HSO,F51 A,EUR_R_NH,75.84
+ECB DWA,2022-Q4,HST,F51 A,EUR,47642.46
+ECB DWA,2022-Q4,HST,F51 A,EUR_R_NH,7.47
+ECB DWA,2022-Q4,Q1,F51 A,EUR,303.07
+ECB DWA,2022-Q4,Q1,F51 A,EUR_R_NH,0.06
+ECB DWA,2022-Q4,Q2,F51 A,EUR,545.27
+ECB DWA,2022-Q4,Q2,F51 A,EUR_R_NH,0.11
+ECB DWA,2022-Q4,Q3,F51 A,EUR,6443.03
+ECB DWA,2022-Q4,Q3,F51 A,EUR_R_NH,1.29
+ECB DWA,2022-Q4,Q4,F51 A,EUR,16182.55
+ECB DWA,2022-Q4,Q4,F51 A,EUR_R_NH,3.23
+ECB DWA,2022-Q4,Q5,F51 A,EUR,1440714.53
+ECB DWA,2022-Q4,Q5,F51 A,EUR_R_NH,287.48
+ECB DWA,2022-Q4,WSE,F51 A,EUR,280677.19
+ECB DWA,2022-Q4,WSE,F51 A,EUR_R_NH,25.07
+ECB DWA,2022-Q4,WSR,F51 A,EUR,111143.35
+ECB DWA,2022-Q4,WSR,F51 A,EUR_R_NH,14.41
+ECB DWA,2022-Q4,WSS,F51 A,EUR,817132.94
+ECB DWA,2022-Q4,WSS,F51 A,EUR_R_NH,249.18
+ECB DWA,2022-Q4,WSU,F51 A,EUR,230.83
+ECB DWA,2022-Q4,WSU,F51 A,EUR_R_NH,0.38
+ECB DWA,2022-Q4,WSX,F51 A,EUR,255004.14
+ECB DWA,2022-Q4,WSX,F51 A,EUR_R_NH,113.13
+ECB DWA,2022-Q4,_Z,F51 A,EUR,1464188.45
+ECB DWA,2022-Q4,_Z,F51 A,EUR_R_NH,58.44
+ECB DWA,2022-Q4,B50,F511 A,EUR,658.58
+ECB DWA,2022-Q4,B50,F511 A,EUR_R_NH,0.05
+ECB DWA,2022-Q4,D10,F511 A,EUR,118294.81
+ECB DWA,2022-Q4,D10,F511 A,EUR_R_NH,47.18
+ECB DWA,2022-Q4,D6,F511 A,EUR,871.72
+ECB DWA,2022-Q4,D6,F511 A,EUR_R_NH,0.35
+ECB DWA,2022-Q4,D7,F511 A,EUR,768.05
+ECB DWA,2022-Q4,D7,F511 A,EUR_R_NH,0.31
+ECB DWA,2022-Q4,D8,F511 A,EUR,3610.68
+ECB DWA,2022-Q4,D8,F511 A,EUR_R_NH,1.44
+ECB DWA,2022-Q4,D9,F511 A,EUR,2822.14
+ECB DWA,2022-Q4,D9,F511 A,EUR_R_NH,1.13
+ECB DWA,2022-Q4,HSO,F511 A,EUR,122348.6
+ECB DWA,2022-Q4,HSO,F511 A,EUR_R_NH,6.55
+ECB DWA,2022-Q4,HST,F511 A,EUR,4677.4
+ECB DWA,2022-Q4,HST,F511 A,EUR_R_NH,0.73
+ECB DWA,2022-Q4,Q1,F511 A,EUR,13.18
+ECB DWA,2022-Q4,Q1,F511 A,EUR_R_NH,0.0
+ECB DWA,2022-Q4,Q2,F511 A,EUR,422.06
+ECB DWA,2022-Q4,Q2,F511 A,EUR_R_NH,0.08
+ECB DWA,2022-Q4,Q3,F511 A,EUR,1095.07
+ECB DWA,2022-Q4,Q3,F511 A,EUR_R_NH,0.22
+ECB DWA,2022-Q4,Q4,F511 A,EUR,4378.74
+ECB DWA,2022-Q4,Q4,F511 A,EUR_R_NH,0.87
+ECB DWA,2022-Q4,Q5,F511 A,EUR,121116.95
+ECB DWA,2022-Q4,Q5,F511 A,EUR_R_NH,24.17
+ECB DWA,2022-Q4,WSE,F511 A,EUR,21853.57
+ECB DWA,2022-Q4,WSE,F511 A,EUR_R_NH,1.95
+ECB DWA,2022-Q4,WSR,F511 A,EUR,91855.22
+ECB DWA,2022-Q4,WSR,F511 A,EUR_R_NH,11.91
+ECB DWA,2022-Q4,WSS,F511 A,EUR,12919.57
+ECB DWA,2022-Q4,WSS,F511 A,EUR_R_NH,3.94
+ECB DWA,2022-Q4,WSU,F511 A,EUR,230.83
+ECB DWA,2022-Q4,WSU,F511 A,EUR_R_NH,0.38
+ECB DWA,2022-Q4,WSX,F511 A,EUR,166.82
+ECB DWA,2022-Q4,WSX,F511 A,EUR_R_NH,0.07
+ECB DWA,2022-Q4,_Z,F511 A,EUR,127026.0
+ECB DWA,2022-Q4,_Z,F511 A,EUR_R_NH,5.07
+ECB DWA,2022-Q4,B50,F51M A,EUR,5394.33
+ECB DWA,2022-Q4,B50,F51M A,EUR_R_NH,0.43
+ECB DWA,2022-Q4,D10,F51M A,EUR,1297535.75
+ECB DWA,2022-Q4,D10,F51M A,EUR_R_NH,517.55
+ECB DWA,2022-Q4,D6,F51M A,EUR,366.74
+ECB DWA,2022-Q4,D6,F51M A,EUR_R_NH,0.15
+ECB DWA,2022-Q4,D7,F51M A,EUR,4975.74
+ECB DWA,2022-Q4,D7,F51M A,EUR_R_NH,1.99
+ECB DWA,2022-Q4,D8,F51M A,EUR,6828.07
+ECB DWA,2022-Q4,D8,F51M A,EUR_R_NH,2.73
+ECB DWA,2022-Q4,D9,F51M A,EUR,22061.83
+ECB DWA,2022-Q4,D9,F51M A,EUR_R_NH,8.81
+ECB DWA,2022-Q4,HSO,F51M A,EUR,1294197.39
+ECB DWA,2022-Q4,HSO,F51M A,EUR_R_NH,69.29
+ECB DWA,2022-Q4,HST,F51M A,EUR,42965.06
+ECB DWA,2022-Q4,HST,F51M A,EUR_R_NH,6.74
+ECB DWA,2022-Q4,Q1,F51M A,EUR,289.89
+ECB DWA,2022-Q4,Q1,F51M A,EUR_R_NH,0.06
+ECB DWA,2022-Q4,Q2,F51M A,EUR,123.21
+ECB DWA,2022-Q4,Q2,F51M A,EUR_R_NH,0.02
+ECB DWA,2022-Q4,Q3,F51M A,EUR,5347.96
+ECB DWA,2022-Q4,Q3,F51M A,EUR_R_NH,1.07
+ECB DWA,2022-Q4,Q4,F51M A,EUR,11803.81
+ECB DWA,2022-Q4,Q4,F51M A,EUR_R_NH,2.36
+ECB DWA,2022-Q4,Q5,F51M A,EUR,1319597.57
+ECB DWA,2022-Q4,Q5,F51M A,EUR_R_NH,263.31
+ECB DWA,2022-Q4,WSE,F51M A,EUR,258823.62
+ECB DWA,2022-Q4,WSE,F51M A,EUR_R_NH,23.12
+ECB DWA,2022-Q4,WSR,F51M A,EUR,19288.13
+ECB DWA,2022-Q4,WSR,F51M A,EUR_R_NH,2.5
+ECB DWA,2022-Q4,WSS,F51M A,EUR,804213.37
+ECB DWA,2022-Q4,WSS,F51M A,EUR_R_NH,245.24
+ECB DWA,2022-Q4,WSU,F51M A,EUR,0.0
+ECB DWA,2022-Q4,WSU,F51M A,EUR_R_NH,0.0
+ECB DWA,2022-Q4,WSX,F51M A,EUR,254837.32
+ECB DWA,2022-Q4,WSX,F51M A,EUR_R_NH,113.06
+ECB DWA,2022-Q4,_Z,F51M A,EUR,1337162.45
+ECB DWA,2022-Q4,_Z,F51M A,EUR_R_NH,53.37
+ECB DWA,2022-Q4,B50,F52 A,EUR,10995.37
+ECB DWA,2022-Q4,B50,F52 A,EUR_R_NH,0.88
+ECB DWA,2022-Q4,D10,F52 A,EUR,574091.79
+ECB DWA,2022-Q4,D10,F52 A,EUR_R_NH,228.99
+ECB DWA,2022-Q4,D6,F52 A,EUR,10165.34
+ECB DWA,2022-Q4,D6,F52 A,EUR_R_NH,4.05
+ECB DWA,2022-Q4,D7,F52 A,EUR,9663.84
+ECB DWA,2022-Q4,D7,F52 A,EUR_R_NH,3.86
+ECB DWA,2022-Q4,D8,F52 A,EUR,30546.09
+ECB DWA,2022-Q4,D8,F52 A,EUR_R_NH,12.2
+ECB DWA,2022-Q4,D9,F52 A,EUR,63759.57
+ECB DWA,2022-Q4,D9,F52 A,EUR_R_NH,25.46
+ECB DWA,2022-Q4,HSO,F52 A,EUR,670811.24
+ECB DWA,2022-Q4,HSO,F52 A,EUR_R_NH,35.91
+ECB DWA,2022-Q4,HST,F52 A,EUR,28410.76
+ECB DWA,2022-Q4,HST,F52 A,EUR_R_NH,4.45
+ECB DWA,2022-Q4,Q1,F52 A,EUR,108.95
+ECB DWA,2022-Q4,Q1,F52 A,EUR_R_NH,0.02
+ECB DWA,2022-Q4,Q2,F52 A,EUR,6044.97
+ECB DWA,2022-Q4,Q2,F52 A,EUR_R_NH,1.21
+ECB DWA,2022-Q4,Q3,F52 A,EUR,15006.8
+ECB DWA,2022-Q4,Q3,F52 A,EUR_R_NH,3.0
+ECB DWA,2022-Q4,Q4,F52 A,EUR,40209.93
+ECB DWA,2022-Q4,Q4,F52 A,EUR_R_NH,8.03
+ECB DWA,2022-Q4,Q5,F52 A,EUR,637851.36
+ECB DWA,2022-Q4,Q5,F52 A,EUR_R_NH,127.28
+ECB DWA,2022-Q4,WSE,F52 A,EUR,194310.7
+ECB DWA,2022-Q4,WSE,F52 A,EUR_R_NH,17.35
+ECB DWA,2022-Q4,WSR,F52 A,EUR,193831.94
+ECB DWA,2022-Q4,WSR,F52 A,EUR_R_NH,25.13
+ECB DWA,2022-Q4,WSS,F52 A,EUR,150340.08
+ECB DWA,2022-Q4,WSS,F52 A,EUR_R_NH,45.85
+ECB DWA,2022-Q4,WSU,F52 A,EUR,171.8
+ECB DWA,2022-Q4,WSU,F52 A,EUR_R_NH,0.28
+ECB DWA,2022-Q4,WSX,F52 A,EUR,160567.47
+ECB DWA,2022-Q4,WSX,F52 A,EUR_R_NH,71.24
+ECB DWA,2022-Q4,_Z,F52 A,EUR,699222.0
+ECB DWA,2022-Q4,_Z,F52 A,EUR_R_NH,27.91
+ECB DWA,2022-Q4,B50,F61 A,EUR,4736.14
+ECB DWA,2022-Q4,B50,F61 A,EUR_R_NH,0.38
+ECB DWA,2022-Q4,D10,F61 A,EUR,9585.44
+ECB DWA,2022-Q4,D10,F61 A,EUR_R_NH,3.82
+ECB DWA,2022-Q4,D6,F61 A,EUR,1508.7
+ECB DWA,2022-Q4,D6,F61 A,EUR_R_NH,0.6
+ECB DWA,2022-Q4,D7,F61 A,EUR,1709.67
+ECB DWA,2022-Q4,D7,F61 A,EUR_R_NH,0.68
+ECB DWA,2022-Q4,D8,F61 A,EUR,2163.91
+ECB DWA,2022-Q4,D8,F61 A,EUR_R_NH,0.86
+ECB DWA,2022-Q4,D9,F61 A,EUR,3054.14
+ECB DWA,2022-Q4,D9,F61 A,EUR_R_NH,1.22
+ECB DWA,2022-Q4,HSO,F61 A,EUR,20395.84
+ECB DWA,2022-Q4,HSO,F61 A,EUR_R_NH,1.09
+ECB DWA,2022-Q4,HST,F61 A,EUR,2362.16
+ECB DWA,2022-Q4,HST,F61 A,EUR_R_NH,0.37
+ECB DWA,2022-Q4,Q1,F61 A,EUR,1251.52
+ECB DWA,2022-Q4,Q1,F61 A,EUR_R_NH,0.25
+ECB DWA,2022-Q4,Q2,F61 A,EUR,2231.66
+ECB DWA,2022-Q4,Q2,F61 A,EUR_R_NH,0.45
+ECB DWA,2022-Q4,Q3,F61 A,EUR,2761.66
+ECB DWA,2022-Q4,Q3,F61 A,EUR_R_NH,0.55
+ECB DWA,2022-Q4,Q4,F61 A,EUR,3873.58
+ECB DWA,2022-Q4,Q4,F61 A,EUR_R_NH,0.77
+ECB DWA,2022-Q4,Q5,F61 A,EUR,12639.58
+ECB DWA,2022-Q4,Q5,F61 A,EUR_R_NH,2.52
+ECB DWA,2022-Q4,WSE,F61 A,EUR,8886.06
+ECB DWA,2022-Q4,WSE,F61 A,EUR_R_NH,0.79
+ECB DWA,2022-Q4,WSR,F61 A,EUR,4971.06
+ECB DWA,2022-Q4,WSR,F61 A,EUR_R_NH,0.64
+ECB DWA,2022-Q4,WSS,F61 A,EUR,6565.49
+ECB DWA,2022-Q4,WSS,F61 A,EUR_R_NH,2.0
+ECB DWA,2022-Q4,WSU,F61 A,EUR,112.97
+ECB DWA,2022-Q4,WSU,F61 A,EUR_R_NH,0.18
+ECB DWA,2022-Q4,WSX,F61 A,EUR,2222.43
+ECB DWA,2022-Q4,WSX,F61 A,EUR_R_NH,0.99
+ECB DWA,2022-Q4,_Z,F61 A,EUR,22758.0
+ECB DWA,2022-Q4,_Z,F61 A,EUR_R_NH,0.91
+ECB DWA,2022-Q4,B50,F62 A,EUR,23901.58
+ECB DWA,2022-Q4,B50,F62 A,EUR_R_NH,1.91
+ECB DWA,2022-Q4,D10,F62 A,EUR,548865.24
+ECB DWA,2022-Q4,D10,F62 A,EUR_R_NH,218.93
+ECB DWA,2022-Q4,D6,F62 A,EUR,9466.21
+ECB DWA,2022-Q4,D6,F62 A,EUR_R_NH,3.77
+ECB DWA,2022-Q4,D7,F62 A,EUR,13329.13
+ECB DWA,2022-Q4,D7,F62 A,EUR_R_NH,5.32
+ECB DWA,2022-Q4,D8,F62 A,EUR,34719.97
+ECB DWA,2022-Q4,D8,F62 A,EUR_R_NH,13.87
+ECB DWA,2022-Q4,D9,F62 A,EUR,90395.86
+ECB DWA,2022-Q4,D9,F62 A,EUR_R_NH,36.09
+ECB DWA,2022-Q4,HSO,F62 A,EUR,680668.06
+ECB DWA,2022-Q4,HSO,F62 A,EUR_R_NH,36.44
+ECB DWA,2022-Q4,HST,F62 A,EUR,40009.94
+ECB DWA,2022-Q4,HST,F62 A,EUR_R_NH,6.27
+ECB DWA,2022-Q4,Q1,F62 A,EUR,2225.45
+ECB DWA,2022-Q4,Q1,F62 A,EUR_R_NH,0.44
+ECB DWA,2022-Q4,Q2,F62 A,EUR,12054.64
+ECB DWA,2022-Q4,Q2,F62 A,EUR_R_NH,2.41
+ECB DWA,2022-Q4,Q3,F62 A,EUR,19087.7
+ECB DWA,2022-Q4,Q3,F62 A,EUR_R_NH,3.81
+ECB DWA,2022-Q4,Q4,F62 A,EUR,48049.1
+ECB DWA,2022-Q4,Q4,F62 A,EUR_R_NH,9.6
+ECB DWA,2022-Q4,Q5,F62 A,EUR,639261.1
+ECB DWA,2022-Q4,Q5,F62 A,EUR_R_NH,127.56
+ECB DWA,2022-Q4,WSE,F62 A,EUR,264363.45
+ECB DWA,2022-Q4,WSE,F62 A,EUR_R_NH,23.61
+ECB DWA,2022-Q4,WSR,F62 A,EUR,71234.25
+ECB DWA,2022-Q4,WSR,F62 A,EUR_R_NH,9.24
+ECB DWA,2022-Q4,WSS,F62 A,EUR,192204.41
+ECB DWA,2022-Q4,WSS,F62 A,EUR_R_NH,58.61
+ECB DWA,2022-Q4,WSU,F62 A,EUR,295.02
+ECB DWA,2022-Q4,WSU,F62 A,EUR_R_NH,0.48
+ECB DWA,2022-Q4,WSX,F62 A,EUR,192580.87
+ECB DWA,2022-Q4,WSX,F62 A,EUR_R_NH,85.44
+ECB DWA,2022-Q4,_Z,F62 A,EUR,720678.0
+ECB DWA,2022-Q4,_Z,F62 A,EUR_R_NH,28.76
+ECB DWA,2022-Q4,B50,F_NNA A,EUR,1080477.79
+ECB DWA,2022-Q4,B50,F_NNA A,EUR_R_NH,86.24
+ECB DWA,2022-Q4,D10,F_NNA A,EUR,6035338.91
+ECB DWA,2022-Q4,D10,F_NNA A,EUR_R_NH,2407.34
+ECB DWA,2022-Q4,D6,F_NNA A,EUR,527341.4
+ECB DWA,2022-Q4,D6,F_NNA A,EUR_R_NH,210.1
+ECB DWA,2022-Q4,D7,F_NNA A,EUR,684577.35
+ECB DWA,2022-Q4,D7,F_NNA A,EUR_R_NH,273.44
+ECB DWA,2022-Q4,D8,F_NNA A,EUR,955359.57
+ECB DWA,2022-Q4,D8,F_NNA A,EUR_R_NH,381.68
+ECB DWA,2022-Q4,D9,F_NNA A,EUR,1446452.61
+ECB DWA,2022-Q4,D9,F_NNA A,EUR_R_NH,577.53
+ECB DWA,2022-Q4,HSO,F_NNA A,EUR,10340672.75
+ECB DWA,2022-Q4,HSO,F_NNA A,EUR_R_NH,553.61
+ECB DWA,2022-Q4,HST,F_NNA A,EUR,388874.89
+ECB DWA,2022-Q4,HST,F_NNA A,EUR_R_NH,60.97
+ECB DWA,2022-Q4,Q1,F_NNA A,EUR,98045.4
+ECB DWA,2022-Q4,Q1,F_NNA A,EUR_R_NH,19.53
+ECB DWA,2022-Q4,Q2,F_NNA A,EUR,564041.68
+ECB DWA,2022-Q4,Q2,F_NNA A,EUR_R_NH,112.54
+ECB DWA,2022-Q4,Q3,F_NNA A,EUR,945732.12
+ECB DWA,2022-Q4,Q3,F_NNA A,EUR_R_NH,188.91
+ECB DWA,2022-Q4,Q4,F_NNA A,EUR,1639936.92
+ECB DWA,2022-Q4,Q4,F_NNA A,EUR_R_NH,327.55
+ECB DWA,2022-Q4,Q5,F_NNA A,EUR,7481791.52
+ECB DWA,2022-Q4,Q5,F_NNA A,EUR_R_NH,1492.89
+ECB DWA,2022-Q4,WSE,F_NNA A,EUR,3388776.98
+ECB DWA,2022-Q4,WSE,F_NNA A,EUR_R_NH,302.67
+ECB DWA,2022-Q4,WSR,F_NNA A,EUR,2703565.29
+ECB DWA,2022-Q4,WSR,F_NNA A,EUR_R_NH,350.57
+ECB DWA,2022-Q4,WSS,F_NNA A,EUR,3434984.79
+ECB DWA,2022-Q4,WSS,F_NNA A,EUR_R_NH,1047.48
+ECB DWA,2022-Q4,WSU,F_NNA A,EUR,46713.01
+ECB DWA,2022-Q4,WSU,F_NNA A,EUR_R_NH,75.97
+ECB DWA,2022-Q4,WSX,F_NNA A,EUR,1155507.58
+ECB DWA,2022-Q4,WSX,F_NNA A,EUR_R_NH,512.64
+ECB DWA,2022-Q4,_Z,F_NNA A,EUR,10729547.64
+ECB DWA,2022-Q4,_Z,F_NNA A,EUR_R_NH,428.21
+ECB DWA,2022-Q4,B50,NUB A,EUR,50995.66
+ECB DWA,2022-Q4,B50,NUB A,EUR_R_NH,4.07
+ECB DWA,2022-Q4,D10,NUB A,EUR,636883.94
+ECB DWA,2022-Q4,D10,NUB A,EUR_R_NH,254.04
+ECB DWA,2022-Q4,D6,NUB A,EUR,23122.63
+ECB DWA,2022-Q4,D6,NUB A,EUR_R_NH,9.21
+ECB DWA,2022-Q4,D7,NUB A,EUR,29770.35
+ECB DWA,2022-Q4,D7,NUB A,EUR_R_NH,11.89
+ECB DWA,2022-Q4,D8,NUB A,EUR,75403.96
+ECB DWA,2022-Q4,D8,NUB A,EUR_R_NH,30.12
+ECB DWA,2022-Q4,D9,NUB A,EUR,106374.92
+ECB DWA,2022-Q4,D9,NUB A,EUR_R_NH,42.47
+ECB DWA,2022-Q4,HSO,NUB A,EUR,872115.64
+ECB DWA,2022-Q4,HSO,NUB A,EUR_R_NH,46.69
+ECB DWA,2022-Q4,HST,NUB A,EUR,50435.82
+ECB DWA,2022-Q4,HST,NUB A,EUR_R_NH,7.91
+ECB DWA,2022-Q4,Q1,NUB A,EUR,8257.78
+ECB DWA,2022-Q4,Q1,NUB A,EUR_R_NH,1.64
+ECB DWA,2022-Q4,Q2,NUB A,EUR,22335.21
+ECB DWA,2022-Q4,Q2,NUB A,EUR_R_NH,4.46
+ECB DWA,2022-Q4,Q3,NUB A,EUR,43525.3
+ECB DWA,2022-Q4,Q3,NUB A,EUR_R_NH,8.69
+ECB DWA,2022-Q4,Q4,NUB A,EUR,105174.31
+ECB DWA,2022-Q4,Q4,NUB A,EUR_R_NH,21.01
+ECB DWA,2022-Q4,Q5,NUB A,EUR,743258.86
+ECB DWA,2022-Q4,Q5,NUB A,EUR_R_NH,148.31
+ECB DWA,2022-Q4,WSE,NUB A,EUR,81866.29
+ECB DWA,2022-Q4,WSE,NUB A,EUR_R_NH,7.31
+ECB DWA,2022-Q4,WSR,NUB A,EUR,91287.8
+ECB DWA,2022-Q4,WSR,NUB A,EUR_R_NH,11.84
+ECB DWA,2022-Q4,WSS,NUB A,EUR,715849.24
+ECB DWA,2022-Q4,WSS,NUB A,EUR_R_NH,218.29
+ECB DWA,2022-Q4,WSU,NUB A,EUR,907.44
+ECB DWA,2022-Q4,WSU,NUB A,EUR_R_NH,1.48
+ECB DWA,2022-Q4,WSX,NUB A,EUR,32640.7
+ECB DWA,2022-Q4,WSX,NUB A,EUR_R_NH,14.48
+ECB DWA,2022-Q4,_Z,NUB A,EUR,922551.46
+ECB DWA,2022-Q4,_Z,NUB A,EUR_R_NH,36.82
+ECB DWA,2022-Q4,B50,NUN A,EUR,775952.56
+ECB DWA,2022-Q4,B50,NUN A,EUR_R_NH,61.94
+ECB DWA,2022-Q4,D10,NUN A,EUR,2041592.31
+ECB DWA,2022-Q4,D10,NUN A,EUR_R_NH,814.34
+ECB DWA,2022-Q4,D6,NUN A,EUR,402572.34
+ECB DWA,2022-Q4,D6,NUN A,EUR_R_NH,160.39
+ECB DWA,2022-Q4,D7,NUN A,EUR,519450.01
+ECB DWA,2022-Q4,D7,NUN A,EUR_R_NH,207.48
+ECB DWA,2022-Q4,D8,NUN A,EUR,647015.23
+ECB DWA,2022-Q4,D8,NUN A,EUR_R_NH,258.49
+ECB DWA,2022-Q4,D9,NUN A,EUR,861723.28
+ECB DWA,2022-Q4,D9,NUN A,EUR_R_NH,344.06
+ECB DWA,2022-Q4,HSO,NUN A,EUR,5183944.28
+ECB DWA,2022-Q4,HSO,NUN A,EUR_R_NH,277.53
+ECB DWA,2022-Q4,HST,NUN A,EUR,64361.45
+ECB DWA,2022-Q4,HST,NUN A,EUR_R_NH,10.09
+ECB DWA,2022-Q4,Q1,NUN A,EUR,39406.0
+ECB DWA,2022-Q4,Q1,NUN A,EUR_R_NH,7.85
+ECB DWA,2022-Q4,Q2,NUN A,EUR,422407.38
+ECB DWA,2022-Q4,Q2,NUN A,EUR_R_NH,84.28
+ECB DWA,2022-Q4,Q3,NUN A,EUR,716711.53
+ECB DWA,2022-Q4,Q3,NUN A,EUR_R_NH,143.16
+ECB DWA,2022-Q4,Q4,NUN A,EUR,1166465.24
+ECB DWA,2022-Q4,Q4,NUN A,EUR_R_NH,232.98
+ECB DWA,2022-Q4,Q5,NUN A,EUR,2903315.59
+ECB DWA,2022-Q4,Q5,NUN A,EUR_R_NH,579.32
+ECB DWA,2022-Q4,WSE,NUN A,EUR,1983280.52
+ECB DWA,2022-Q4,WSE,NUN A,EUR_R_NH,177.14
+ECB DWA,2022-Q4,WSR,NUN A,EUR,1696658.34
+ECB DWA,2022-Q4,WSR,NUN A,EUR_R_NH,220.0
+ECB DWA,2022-Q4,WSS,NUN A,EUR,1223690.99
+ECB DWA,2022-Q4,WSS,NUN A,EUR_R_NH,373.16
+ECB DWA,2022-Q4,WSU,NUN A,EUR,38122.95
+ECB DWA,2022-Q4,WSU,NUN A,EUR_R_NH,62.0
+ECB DWA,2022-Q4,WSX,NUN A,EUR,306552.93
+ECB DWA,2022-Q4,WSX,NUN A,EUR_R_NH,136.0
+ECB DWA,2022-Q4,_Z,NUN A,EUR,5248305.73
+ECB DWA,2022-Q4,_Z,NUN A,EUR_R_NH,209.46
+ECB DWA,2022-Q4,B50,F4B L,EUR,-210438.6
+ECB DWA,2022-Q4,B50,F4B L,EUR_R_NH,-16.8
+ECB DWA,2022-Q4,D10,F4B L,EUR,-141318.08
+ECB DWA,2022-Q4,D10,F4B L,EUR_R_NH,-56.37
+ECB DWA,2022-Q4,D6,F4B L,EUR,-25082.25
+ECB DWA,2022-Q4,D6,F4B L,EUR_R_NH,-9.99
+ECB DWA,2022-Q4,D7,F4B L,EUR,-33704.52
+ECB DWA,2022-Q4,D7,F4B L,EUR_R_NH,-13.46
+ECB DWA,2022-Q4,D8,F4B L,EUR,-36107.94
+ECB DWA,2022-Q4,D8,F4B L,EUR_R_NH,-14.43
+ECB DWA,2022-Q4,D9,F4B L,EUR,-47779.96
+ECB DWA,2022-Q4,D9,F4B L,EUR_R_NH,-19.08
+ECB DWA,2022-Q4,HSO,F4B L,EUR,-485350.51
+ECB DWA,2022-Q4,HSO,F4B L,EUR_R_NH,-25.98
+ECB DWA,2022-Q4,HST,F4B L,EUR,-9080.84
+ECB DWA,2022-Q4,HST,F4B L,EUR_R_NH,-1.42
+ECB DWA,2022-Q4,Q1,F4B L,EUR,-30948.68
+ECB DWA,2022-Q4,Q1,F4B L,EUR_R_NH,-6.16
+ECB DWA,2022-Q4,Q2,F4B L,EUR,-139309.26
+ECB DWA,2022-Q4,Q2,F4B L,EUR_R_NH,-27.8
+ECB DWA,2022-Q4,Q3,F4B L,EUR,-65262.91
+ECB DWA,2022-Q4,Q3,F4B L,EUR_R_NH,-13.04
+ECB DWA,2022-Q4,Q4,F4B L,EUR,-69812.46
+ECB DWA,2022-Q4,Q4,F4B L,EUR_R_NH,-13.94
+ECB DWA,2022-Q4,Q5,F4B L,EUR,-189098.04
+ECB DWA,2022-Q4,Q5,F4B L,EUR_R_NH,-37.73
+ECB DWA,2022-Q4,WSE,F4B L,EUR,-362184.75
+ECB DWA,2022-Q4,WSE,F4B L,EUR_R_NH,-32.35
+ECB DWA,2022-Q4,WSR,F4B L,EUR,-21802.69
+ECB DWA,2022-Q4,WSR,F4B L,EUR_R_NH,-2.83
+ECB DWA,2022-Q4,WSS,F4B L,EUR,-83369.05
+ECB DWA,2022-Q4,WSS,F4B L,EUR_R_NH,-25.42
+ECB DWA,2022-Q4,WSU,F4B L,EUR,-2881.66
+ECB DWA,2022-Q4,WSU,F4B L,EUR_R_NH,-4.69
+ECB DWA,2022-Q4,WSX,F4B L,EUR,-24193.21
+ECB DWA,2022-Q4,WSX,F4B L,EUR_R_NH,-10.73
+ECB DWA,2022-Q4,_Z,F4B L,EUR,-494431.35
+ECB DWA,2022-Q4,_Z,F4B L,EUR_R_NH,-19.73
+ECB DWA,2022-Q4,B50,F4X L,EUR,-96994.09
+ECB DWA,2022-Q4,B50,F4X L,EUR_R_NH,-7.74
+ECB DWA,2022-Q4,D10,F4X L,EUR,-118919.0
+ECB DWA,2022-Q4,D10,F4X L,EUR_R_NH,-47.43
+ECB DWA,2022-Q4,D6,F4X L,EUR,-21468.25
+ECB DWA,2022-Q4,D6,F4X L,EUR_R_NH,-8.55
+ECB DWA,2022-Q4,D7,F4X L,EUR,-16473.66
+ECB DWA,2022-Q4,D7,F4X L,EUR_R_NH,-6.58
+ECB DWA,2022-Q4,D8,F4X L,EUR,-24128.35
+ECB DWA,2022-Q4,D8,F4X L,EUR_R_NH,-9.64
+ECB DWA,2022-Q4,D9,F4X L,EUR,-23946.31
+ECB DWA,2022-Q4,D9,F4X L,EUR_R_NH,-9.56
+ECB DWA,2022-Q4,HSO,F4X L,EUR,-273994.35
+ECB DWA,2022-Q4,HSO,F4X L,EUR_R_NH,-14.67
+ECB DWA,2022-Q4,HST,F4X L,EUR,-27935.3
+ECB DWA,2022-Q4,HST,F4X L,EUR_R_NH,-4.38
+ECB DWA,2022-Q4,Q1,F4X L,EUR,-29745.36
+ECB DWA,2022-Q4,Q1,F4X L,EUR_R_NH,-5.93
+ECB DWA,2022-Q4,Q2,F4X L,EUR,-47898.19
+ECB DWA,2022-Q4,Q2,F4X L,EUR_R_NH,-9.56
+ECB DWA,2022-Q4,Q3,F4X L,EUR,-40818.79
+ECB DWA,2022-Q4,Q3,F4X L,EUR_R_NH,-8.15
+ECB DWA,2022-Q4,Q4,F4X L,EUR,-40602.01
+ECB DWA,2022-Q4,Q4,F4X L,EUR_R_NH,-8.11
+ECB DWA,2022-Q4,Q5,F4X L,EUR,-142865.3
+ECB DWA,2022-Q4,Q5,F4X L,EUR_R_NH,-28.51
+ECB DWA,2022-Q4,WSE,F4X L,EUR,-110293.76
+ECB DWA,2022-Q4,WSE,F4X L,EUR_R_NH,-9.85
+ECB DWA,2022-Q4,WSR,F4X L,EUR,-24495.9
+ECB DWA,2022-Q4,WSR,F4X L,EUR_R_NH,-3.18
+ECB DWA,2022-Q4,WSS,F4X L,EUR,-103810.25
+ECB DWA,2022-Q4,WSS,F4X L,EUR_R_NH,-31.66
+ECB DWA,2022-Q4,WSU,F4X L,EUR,-658.93
+ECB DWA,2022-Q4,WSU,F4X L,EUR_R_NH,-1.07
+ECB DWA,2022-Q4,WSX,F4X L,EUR,-62670.8
+ECB DWA,2022-Q4,WSX,F4X L,EUR_R_NH,-27.8
+ECB DWA,2022-Q4,_Z,F4X L,EUR,-301929.65
+ECB DWA,2022-Q4,_Z,F4X L,EUR_R_NH,-12.05
+ECB DWA,2022-Q4,B50,F_NNA L,EUR,-307432.68
+ECB DWA,2022-Q4,B50,F_NNA L,EUR_R_NH,-24.54
+ECB DWA,2022-Q4,D10,F_NNA L,EUR,-260237.08
+ECB DWA,2022-Q4,D10,F_NNA L,EUR_R_NH,-103.8
+ECB DWA,2022-Q4,D6,F_NNA L,EUR,-46550.5
+ECB DWA,2022-Q4,D6,F_NNA L,EUR_R_NH,-18.55
+ECB DWA,2022-Q4,D7,F_NNA L,EUR,-50178.18
+ECB DWA,2022-Q4,D7,F_NNA L,EUR_R_NH,-20.04
+ECB DWA,2022-Q4,D8,F_NNA L,EUR,-60236.29
+ECB DWA,2022-Q4,D8,F_NNA L,EUR_R_NH,-24.07
+ECB DWA,2022-Q4,D9,F_NNA L,EUR,-71726.26
+ECB DWA,2022-Q4,D9,F_NNA L,EUR_R_NH,-28.64
+ECB DWA,2022-Q4,HSO,F_NNA L,EUR,-759344.85
+ECB DWA,2022-Q4,HSO,F_NNA L,EUR_R_NH,-40.65
+ECB DWA,2022-Q4,HST,F_NNA L,EUR,-37016.15
+ECB DWA,2022-Q4,HST,F_NNA L,EUR_R_NH,-5.8
+ECB DWA,2022-Q4,Q1,F_NNA L,EUR,-60694.04
+ECB DWA,2022-Q4,Q1,F_NNA L,EUR_R_NH,-12.09
+ECB DWA,2022-Q4,Q2,F_NNA L,EUR,-187207.45
+ECB DWA,2022-Q4,Q2,F_NNA L,EUR_R_NH,-37.35
+ECB DWA,2022-Q4,Q3,F_NNA L,EUR,-106081.7
+ECB DWA,2022-Q4,Q3,F_NNA L,EUR_R_NH,-21.19
+ECB DWA,2022-Q4,Q4,F_NNA L,EUR,-110414.47
+ECB DWA,2022-Q4,Q4,F_NNA L,EUR_R_NH,-22.05
+ECB DWA,2022-Q4,Q5,F_NNA L,EUR,-331963.34
+ECB DWA,2022-Q4,Q5,F_NNA L,EUR_R_NH,-66.24
+ECB DWA,2022-Q4,WSE,F_NNA L,EUR,-472478.51
+ECB DWA,2022-Q4,WSE,F_NNA L,EUR_R_NH,-42.2
+ECB DWA,2022-Q4,WSR,F_NNA L,EUR,-46298.59
+ECB DWA,2022-Q4,WSR,F_NNA L,EUR_R_NH,-6.0
+ECB DWA,2022-Q4,WSS,F_NNA L,EUR,-187179.3
+ECB DWA,2022-Q4,WSS,F_NNA L,EUR_R_NH,-57.08
+ECB DWA,2022-Q4,WSU,F_NNA L,EUR,-3540.59
+ECB DWA,2022-Q4,WSU,F_NNA L,EUR_R_NH,-5.76
+ECB DWA,2022-Q4,WSX,F_NNA L,EUR,-86864.01
+ECB DWA,2022-Q4,WSX,F_NNA L,EUR_R_NH,-38.54
+ECB DWA,2022-Q4,_Z,F_NNA L,EUR,-796361.0
+ECB DWA,2022-Q4,_Z,F_NNA L,EUR_R_NH,-31.78
+ECB DWA,2022-Q4,B50,NWA N,EUR,773045.11
+ECB DWA,2022-Q4,B50,NWA N,EUR_R_NH,61.7
+ECB DWA,2022-Q4,D10,NWA N,EUR,5775101.83
+ECB DWA,2022-Q4,D10,NWA N,EUR_R_NH,2303.54
+ECB DWA,2022-Q4,D10,NWA N,EUR_T,709.76
+ECB DWA,2022-Q4,D6,NWA N,EUR,480790.9
+ECB DWA,2022-Q4,D6,NWA N,EUR_R_NH,191.56
+ECB DWA,2022-Q4,D6,NWA N,EUR_T,168.22
+ECB DWA,2022-Q4,D7,NWA N,EUR,634399.17
+ECB DWA,2022-Q4,D7,NWA N,EUR_R_NH,253.39
+ECB DWA,2022-Q4,D7,NWA N,EUR_T,217.62
+ECB DWA,2022-Q4,D8,NWA N,EUR,895123.28
+ECB DWA,2022-Q4,D8,NWA N,EUR_R_NH,357.61
+ECB DWA,2022-Q4,D8,NWA N,EUR_T,298.75
+ECB DWA,2022-Q4,D9,NWA N,EUR,1374726.35
+ECB DWA,2022-Q4,D9,NWA N,EUR_R_NH,548.89
+ECB DWA,2022-Q4,D9,NWA N,EUR_T,429.65
+ECB DWA,2022-Q4,HSO,NWA N,EUR,9581327.9
+ECB DWA,2022-Q4,HSO,NWA N,EUR_R_NH,512.95
+ECB DWA,2022-Q4,HST,NWA N,EUR,351858.74
+ECB DWA,2022-Q4,HST,NWA N,EUR_R_NH,55.17
+ECB DWA,2022-Q4,Q1,NWA N,EUR,37351.36
+ECB DWA,2022-Q4,Q1,NWA N,EUR_R_NH,7.44
+ECB DWA,2022-Q4,Q2,NWA N,EUR,376834.23
+ECB DWA,2022-Q4,Q2,NWA N,EUR_R_NH,75.19
+ECB DWA,2022-Q4,Q2,NWA N,EUR_T,24.9
+ECB DWA,2022-Q4,Q3,NWA N,EUR,839650.42
+ECB DWA,2022-Q4,Q3,NWA N,EUR_R_NH,167.72
+ECB DWA,2022-Q4,Q3,NWA N,EUR_T,122.11
+ECB DWA,2022-Q4,Q4,NWA N,EUR,1529522.45
+ECB DWA,2022-Q4,Q4,NWA N,EUR_R_NH,305.5
+ECB DWA,2022-Q4,Q4,NWA N,EUR_T,217.62
+ECB DWA,2022-Q4,Q5,NWA N,EUR,7149828.17
+ECB DWA,2022-Q4,Q5,NWA N,EUR_R_NH,1426.66
+ECB DWA,2022-Q4,Q5,NWA N,EUR_T,429.65
+ECB DWA,2022-Q4,WSE,NWA N,EUR,2916298.47
+ECB DWA,2022-Q4,WSE,NWA N,EUR_R_NH,260.47
+ECB DWA,2022-Q4,WSR,NWA N,EUR,2657266.7
+ECB DWA,2022-Q4,WSR,NWA N,EUR_R_NH,344.56
+ECB DWA,2022-Q4,WSS,NWA N,EUR,3247805.49
+ECB DWA,2022-Q4,WSS,NWA N,EUR_R_NH,990.4
+ECB DWA,2022-Q4,WSU,NWA N,EUR,43172.42
+ECB DWA,2022-Q4,WSU,NWA N,EUR_R_NH,70.21
+ECB DWA,2022-Q4,WSX,NWA N,EUR,1068643.56
+ECB DWA,2022-Q4,WSX,NWA N,EUR_R_NH,474.1
+ECB DWA,2022-Q4,_Z,NWA N,EUR,9933186.64
+ECB DWA,2022-Q4,_Z,NWA N,EUR_R_NH,396.43
+ECB DWA,2022-Q4,D1,ADA _Z,PT,96.72
+ECB DWA,2022-Q4,D10,ADA _Z,PT,4.31
+ECB DWA,2022-Q4,D2,ADA _Z,PT,51.18
+ECB DWA,2022-Q4,D3,ADA _Z,PT,46.31
+ECB DWA,2022-Q4,D4,ADA _Z,PT,23.83
+ECB DWA,2022-Q4,D5,ADA _Z,PT,14.23
+ECB DWA,2022-Q4,D6,ADA _Z,PT,8.83
+ECB DWA,2022-Q4,D7,ADA _Z,PT,7.33
+ECB DWA,2022-Q4,D8,ADA _Z,PT,6.31
+ECB DWA,2022-Q4,D9,ADA _Z,PT,4.96
+ECB DWA,2022-Q4,_Z,ADA _Z,PT,7.42
+ECB DWA,2022-Q4,B50,NWA _Z,PT,7.78
+ECB DWA,2022-Q4,T10,NWA _Z,PT,58.13
+ECB DWA,2022-Q4,T5,NWA _Z,PT,47.46
+BdI debt,2020,all,consumer credit,percent of gross disposable income,12.904
+BdI debt,2020,all,other debt,percent of gross disposable income,17.144

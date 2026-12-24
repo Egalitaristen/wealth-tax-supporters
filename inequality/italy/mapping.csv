@@ -1,0 +1,12 @@
+component,standard,shiw_net_wealth,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business equity,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,"Recorded, but outside the survey's net wealth",We add them,None after adding
+Valuables,Left out,Inside the survey's net wealth,We take them out,None after removing
+Furniture and appliances,Left out,Outside,None,
+Deposits and securities,Counted,Answers from households,Under-reported,Likely low
+Pensions and life insurance,Left out,"Only premiums are asked, no values",None,
+Debts,"All, never netted or floored","Banks, finance companies, traders, other households",Under-reported against national accounts,Survey figure too high at the bottom
+Leased goods,Not an asset; commitments recorded apart,"Asked: any contract, and payments",Recorded in figures.csv,None on net wealth
+Unit,Household,Household,None,
+Groups,Tenths,"Household records, so any group",None,"Sample of 9,641 households"
