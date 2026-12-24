@@ -15,7 +15,14 @@ are counted, at the survey's market values. Leasing is recorded and not counted.
 - The survey's consumer debt (installment, card, credit line and other) is USD 3.47tn. Total consumer credit recorded by lenders was
   USD 5.06tn in July 2025 (Federal Reserve G.19), a gap of USD 1.58tn.
 - The poorest tenth holds 22% of the consumer debt the survey does record.
-- If the gap were spread the same way, the poorest tenth's average would move from USD -32,285 (none of the gap is real debt) through
-  USD -45,421 (half of it) to USD -58,556 (all of it).
+- If the gap were spread the same way, the poorest tenth's average would move from USD -33,100 (none of the gap is real debt) through
+  USD -46,200 (half of it) to USD -59,300 (all of it), on our standard basis.
 - Part of the gap is not missing debt: lenders' totals include card balances that are paid off each month, which the survey leaves out.
   So the last figure is the outer bound.
+
+## Unpaid federal tax
+
+The IRS had USD 212bn of assessed tax, penalties and interest unpaid in September 2025, businesses included. We take individuals to owe 38%
+of it, their share in Italy and Greece: at most USD 600 a household, and 300 in the central case, spread evenly because nothing published
+says who owes it (`../arrears.md`). With it the poorest tenth runs from USD -33,100 through **-46,500** to -59,900, and the central second
+tenth is USD +1,300.

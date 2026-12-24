@@ -9,6 +9,7 @@ figures, sources, estimate = read("figures.csv"), read("sources.csv"), read("est
 problems = []
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE.parent.parent / "scripts"))
+import arrears_step  # noqa: E402
 import wid_scaling_austria as sim  # noqa: E402
 
 
@@ -68,6 +69,8 @@ if len(runs) != 3 * (len(sim.VARIANTS) + len(sim.VARIANTS_2017)) + 2:
 trace = {r["variant"]: r for r in read("wid_trace.csv")}
 if abs(float(trace["fitted to WID's share"]["poorest_tenth"]) - float(trace["WID 2017"]["poorest_tenth"])) > 0.002:
     problems.append("wid_trace.csv: the fitted row does not give WID's share")
+
+problems += arrears_step.check("austria", estimate)  # unpaid tax, by the one rule for every country
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]

@@ -9,3 +9,4 @@
 | Wealth of households that file for debt relief | Their debts are published, their net wealth is not | Banque de France |
 | A top estimate with the richest families added | The survey's top is likely low | A rich list, with the overlap removed; not yet read |
 | Reuse terms for INSEE's tables | To state them | INSEE; not yet read |
+| Tax and social security arrears of individuals | Other European estimates count them; this one does not | No total found; tax administration |

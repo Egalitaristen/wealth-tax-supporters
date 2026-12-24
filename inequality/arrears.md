@@ -1,0 +1,44 @@
+# Unpaid tax and social security, country by country
+
+Debts to the state are debts. Household surveys do not ask about them, and the loans in the national accounts do not include them.
+
+## The rule, the same for every country
+
+**What individuals owe on record, less what the collector has written off, spread evenly over all households.** Deep: all of it. Shallow:
+nothing, or the small debts where they are published (Greece). Central: the middle. Where only a total for everyone is published, individuals
+are taken to owe 38% of it: their share is 36% in Italy and 40% in Greece. `scripts/arrears_step.py` applies it, from `arrears.csv`, and each
+country's `check.py` verifies it.
+
+Who owes these debts is not published anywhere we looked. Spreading them evenly is an assumption, and in Italy and Greece it is a large one.
+
+## What is on record
+
+| Country | What | Owed by | On record | Written off | Central, per household |
+|---|---|---|---|---|---|
+| Greece | Tax, and self-employed social security | Individuals | EUR 69bn (October 2026) | 15% of the tax | 7,200 |
+| Italy | Tax, social security, fines, local charges | Individuals (18.8 million people) | EUR 457bn (January 2025) | 42% | 5,300 |
+| Portugal | Tax | Everyone | EUR 28bn (end 2025, press) | 36% | 800 |
+| Spain | Tax | Everyone | EUR 49bn (end 2024, press) | Already left out | 500 |
+| Austria | Tax | Everyone | EUR 8.7bn (end 2022) | Already left out | 400 |
+| United States | Federal tax | Everyone | USD 212bn (September 2025) | Already left out | USD 300 |
+| Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
+| France, Belgium | | | No total found | | not counted |
+
+The Netherlands' registers already include tax debts.
+
+"Already left out" means we took the total as it stands, on the understanding that these collectors drop written-off debts from it. That has
+not been checked in their own rules.
+
+## Why written-off debts are left out
+
+- **Italy:** the collection agency expects nothing back from EUR 538bn of EUR 1,273bn: the dead, dissolved firms, people with nothing, debts too
+  old to pursue. The same 42% is taken off individuals' debts; no split by debtor is published.
+- **Greece:** EUR 8bn of EUR 53bn in overdue tax is owed by insolvent debtors. No such figure is published for social security.
+- **Portugal:** 36% of the tax debt is classed as uncollectable.
+
+## Not done
+
+- No total was found for France or Belgium, or for tax in Germany. Their figures are too high by comparison.
+- Social security arrears outside Greece, Italy and Germany were not found.
+- Spain's and Portugal's totals are from press reports of the official figures.
+- Austria's figure is for 2022; a later answer to parliament, not read, is reported to give EUR 9.0bn for 2024.

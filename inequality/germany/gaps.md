@@ -10,5 +10,6 @@
 | Bank consumer credit | A second check on the debt gap | Bundesbank banking statistics; not yet read |
 | A newer top estimate, per household | DIW's is from 2017 and per adult | DIW Berlin |
 | Billionaire households | For wealth above set sums | A rich list, with the overlap with the survey removed |
+| Tax arrears of individuals | Counted elsewhere in Europe; here only health contributions | Finance ministry; no total found |
 
 The next survey is planned for 2026.

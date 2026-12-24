@@ -8,4 +8,5 @@
 | Why the tax data put 30% of debt below zero | It drives WID's figure | Acciari, Alvaredo and Morelli |
 | A newer survey than 2022 | | Banca d'Italia |
 | A top estimate with the richest families added | The survey's top is likely low | A rich list, with the overlap removed; not yet read |
-| Arrears on bills and taxes | Debts the survey asks little about | Not searched |
+| Arrears on bills | Debts the survey asks little about | Not searched |
+| Who owes the unpaid tax, and how much of individuals' debt is written off | A large part of our range | Collection agency (AdER) |

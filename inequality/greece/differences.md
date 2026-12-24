@@ -4,8 +4,8 @@ WID ranks adults with wealth split equally; the survey ranks households.
 
 | | Survey 2025 | Our central estimate | WID 2025 |
 |---|---|---|---|
-| Poorest tenth, average | -EUR 1,400 per household, modelled | -EUR 12,300 per household | -EUR 120,900 per adult |
-| Second tenth, average | +EUR 11,200, modelled | +EUR 300 | +EUR 1,300 |
+| Poorest tenth, average | -EUR 1,400 per household, modelled | -EUR 11,600 per household | -EUR 120,900 per adult |
+| Second tenth, average | +EUR 11,200, modelled | +EUR 1,000 | +EUR 1,300 |
 | Richest tenth, share of all wealth | 42% | not estimated | 62% |
 
 ## 1. WID's figure needs most of all the debt in Greece

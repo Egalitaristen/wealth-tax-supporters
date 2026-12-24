@@ -33,6 +33,15 @@ How the missing amount falls inside the half is not published, so there are two 
 **Our judgement:** that the gap is consumer debt. The accounts' line also holds sole traders' business loans and other loans not for house
 purchase, so the step may be too large. Mortgages are not adjusted.
 
+## Step 4: unpaid health insurance contributions
+
+People who pay their own contributions owed the statutory health insurers EUR 14.5bn in June 2025, about EUR 350 per household. About half
+of it comes from people charged the maximum because they sent no income figures, so it is probably too high. **No figure for tax arrears was
+found**, so none are counted. Added: deep -EUR 400, central -200. The poorest fifth becomes about **-EUR 18,100** (-19,600 to -16,600).
+
+**The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
+over all households, since nothing published says who owes it. Deep: all of it. Shallow: nothing. Central: the middle.
+
 ## Not done
 
 - The fifths are not re-ranked after the steps.

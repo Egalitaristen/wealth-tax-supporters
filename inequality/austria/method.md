@@ -8,8 +8,8 @@ which our standard leaves out.
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -12,700 | **-9,700** | -6,700 |
-| Second tenth | +2,400 | **+3,800** | +5,200 |
+| Poorest tenth | -13,400 | **-10,100** | -6,700 |
+| Second tenth | +1,700 | **+3,400** | +5,200 |
 
 Euros per household, 2023.
 
@@ -46,10 +46,19 @@ simulated rich households are (OeNB Report 2024/3). Spreading the gap evenly ove
 gave the poorest half more debt than the accounts give it.
 
 **Cross-check.** The accounts publish their own poorest tenth only as debts of 239% of assets. Splitting the poorest half's assets with the
-survey's help gives it **-EUR 8,700 to -11,900** net (cars and valuables left out). Our central case falls inside.
+survey's help gives it **-EUR 8,700 to -11,900** net (cars and valuables left out). Our central case before unpaid tax, -EUR 9,700, falls inside.
 
 **Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 9,900 per household against 3,500 in the survey, but they
 raise house values too. The cross-check above includes both.
+
+## Unpaid tax
+
+The tax offices were owed EUR 8.7bn by all debtors at the end of 2022 (we take written-off debts to be no longer in the total). We take individuals
+to owe 38% of it, their share in Italy and Greece: EUR 700 per household. Added: deep -EUR 700, central -400. Social security arrears were
+not searched.
+
+**The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
+over all households, since nothing published says who owes it. Deep: all of it. Shallow: nothing. Central: the middle.
 
 ## Not done
 

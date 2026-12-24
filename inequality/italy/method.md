@@ -20,6 +20,20 @@ less. The accounts' line also holds sole traders' business loans, which matter i
 
 For each tenth the central figure is the middle of the three. **Our judgement:** the choice of cases.
 
+## Unpaid tax and social security
+
+Individuals owed the collection agency EUR 457bn in January 2025 (18.8 million people): tax, social security, fines and local charges. The
+agency expects nothing back from 42% of all it holds; we take the same share off what individuals owe, which leaves EUR 264bn, EUR 10,500 per
+household. Added: deep -EUR 10,500, central -5,300. The survey is of 2022, the debts of 2025.
+
+| | Deep | Central | Shallow |
+|---|---|---|---|
+| Poorest tenth | -16,900 | **-10,800** | -4,000 |
+| Second tenth | -5,400 | **+2,300** | +8,900 |
+
+**The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
+over all households, since nothing published says who owes it. Deep: all of it. Shallow: nothing. Central: the middle.
+
 ## Not done
 
 - The tenths are not re-ranked after the debt step.
