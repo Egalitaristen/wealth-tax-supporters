@@ -17,13 +17,18 @@ either, so the definition is unlikely to explain it. Splitting couples and inter
 ## 2. WID's poorest tenth stops moving after 2018
 
 It is -0.31% every year from 2018 to 2025, and WID gives most years its lowest quality grade. The Bundesbank's poorest fifth went from a
-mean of -EUR 6,800 (2017) to -EUR 3,100 (2021) to -EUR 10,700 (2023) (report table 2.3). **Confirmed** that the series is flat; that it is
-carried forward is likely.
+mean of -EUR 6,800 (2017) to -EUR 3,100 (2021) to -EUR 10,700 (2023) (report table 2.3). **Confirmed** that the series is flat; after 2018 it is
+carried forward (see below).
 
 ## 3. The top agrees
 
 WID's richest tenth (58.5%) is close to the Bundesbank's distributional accounts (60%).
 
+## Where WID's German series comes from
+
+**Confirmed** (Blanchet and Martinez-Toledano 2022, appendix A.4): Albers, Bartels and Schularick's series, which combines tax data, surveys,
+national accounts and rich lists, carried forward by holding each percentile's assets to 2018's mix.
+
 ## To check
 
-1. WID's metadata for Germany: which survey years and which method for the bottom.
+1. How Albers et al. treat debts and negative wealth.
