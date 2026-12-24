@@ -11,7 +11,13 @@ Germany publishes no tenths, so none are shown.
 The standard leaves out pensions of every kind. Subtracted: the share of the fifth holding them times the holders' average (annex table 9).
 Poorest fifth: 12% x EUR 7,700.
 
-## Step 2: debt the survey misses
+## Step 2: jewellery and other valuables out
+
+The survey lumps them with vehicles, at the household's own estimate. From the ECB's tables, valuables average about EUR 2,400 per German
+household. **Assumption:** each fifth holds the same multiple of that average as the matching quarter in Spain (12% and 29%): about EUR 300 in
+the poorest fifth, EUR 700 in the second.
+
+## Step 3: debt the survey misses
 
 The ECB's distributional wealth accounts scale the survey to the national accounts and publish the poorest half as one group.
 
@@ -29,8 +35,6 @@ purchase, so the step may be too large. Mortgages are not adjusted.
 
 ## Not done
 
-- Valuables are not removed: the survey gives no split. In the poorest fifth, vehicles and valuables together average EUR 2,200 across all
-  households (54% x EUR 4,100), which is the most this can move the figure.
 - The fifths are not re-ranked after the steps.
 - The estimate is not on the site's page yet, which draws tenths.
 
@@ -38,3 +42,9 @@ purchase, so the step may be too large. Mortgages are not adjusted.
 
 The survey's richest tenth holds 54%. The Bundesbank's distributional accounts, which add the families the survey misses, have 60%. DIW's
 survey with an extra sample of large shareholders (2017, individuals) has 64% for the top tenth and 29% for the top 1%.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 800 and a fifth less than +EUR 7,100. With the fifth's
+average, the poorest tenth averages between **-EUR 28,500 and -EUR 22,200** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. Both limits are below zero.

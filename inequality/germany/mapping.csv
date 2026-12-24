@@ -1,7 +1,7 @@
 component,standard,bundesbank_survey,deviation,effect
 Dwellings and other property,Counted at market value,Owner's own estimate of the sale price,Self-assessed,Unknown
 Business assets,Counted at market value,Owner's own estimate of the sale price,Self-assessed,Likely low at the top
-Vehicles,Counted,Counted together with collections and jewellery,"Valuables are household goods, which we leave out","Poorest fifth at most EUR 2,200 too high"
+Vehicles,Counted,Counted together with collections and jewellery,"Valuables are removed in our estimate with another country's pattern",Approximate
 Car loans,Subtracted,Inside unsecured debt,None,
 Leased cars,Not an asset; commitments recorded apart,Not recorded,No figure,None on net wealth
 "Deposits, securities",Counted,Counted,Answers from households,Likely low

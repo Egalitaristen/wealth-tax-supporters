@@ -33,3 +33,9 @@ For each tenth the central figure is the middle of the three. **Our judgement:**
 
 Banca d'Italia releases the records for research purposes. Cite: Banca d'Italia, Survey on Household Income and Wealth, 2022 annual archive.
 Only totals by group are kept here. The Bank asks authors to send it the reference; not yet done.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 5,200 and a fifth less than +EUR 26,400. With the fifth's
+average, the poorest tenth averages between **-EUR 12,800 and +EUR 5,200** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. Our own tabulation of the household records, above, gives the real tenth.

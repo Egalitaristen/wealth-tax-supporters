@@ -19,7 +19,7 @@ Acciari, Alvaredo and Morelli (2021), comparing countries, write that the French
 
 ## 2. The poorest fifth looks alike before our steps
 
-The survey's fifth (0.19%) and WID's (0.16%) nearly agree. Our estimate, which adds the missing debt, is about zero or below.
+The survey's fifth (0.19%) and WID's (0.16%) nearly agree. Our estimate, which adds the missing debt and takes out pensions, life insurance and valuables, is below zero.
 
 ## 3. WID's poorest tenth stops moving after 2013
 

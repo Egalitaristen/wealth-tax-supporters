@@ -4,7 +4,7 @@
 |---|---|---|
 | Tenths and percentiles of net wealth | The poorest tenth cannot be seen | Bundesbank (PHF files for researchers) |
 | Debt the survey misses, by wealth group | Our largest judgement | ECB and Bundesbank (the accounts publish only the poorest half together) |
-| Vehicles apart from valuables | Valuables should be left out | Bundesbank (PHF files) |
+| Vehicles apart from valuables | We borrow another country's pattern to remove them | Bundesbank (PHF files) |
 | Cars leased by households, and what they are committed to pay | To record leasing beside the headline | Not found; not yet searched in depth |
 | Over-indebtedness and arrears by wealth | A check on the debt step | Creditreform, Destatis; not yet read |
 | Bank consumer credit | A second check on the debt gap | Bundesbank banking statistics; not yet read |

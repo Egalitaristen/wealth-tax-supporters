@@ -31,6 +31,10 @@ SHEETS = {
 }
 USUAL = ["share holding", "mean among holders", "median among holders"]
 # DIW SOEPpaper 1114: individual adults, 2017, vehicles and student debt left out; SOEP with the top-shareholder sample added
+# Jewellery and other valuables are inside "vehicles and valuables". The ECB's tables (HFCS 2023: A2 mean total assets, D1 real assets' share, D2
+# valuables' share of real assets) give the national mean; each fifth's multiple of it is the Spanish survey's for the matching quarter
+VALUABLES = 356800 * 0.755 * 0.009
+VALUABLES_PATTERN = {"0-20%": 0.118, "20-40%": 0.294}
 DIW = {"Net wealth share, top 10%": (58.9, 64.1), "Net wealth share, top 5%": (43.9, 50.6), "Net wealth share, top 1%": (21.6, 29.0),
        "Net wealth share, top 0.1%": (7.3, 12.8), "Net wealth, 1st percentile (euro)": (-22260, -22260), "Net wealth, 5th percentile (euro)": (-3000, -3000)}
 
@@ -95,6 +99,7 @@ def estimate(figures):
         pensions = phf(9, group, "Private pensions and life insurance", "percent") / 100 * phf(9, group, "Private pensions and life insurance", "euro, mean among holders")
         steps = [("Published by the survey", published, published, published), ("Private pensions and life insurance removed", -pensions, -pensions, -pensions),
                  ("Debt the survey misses", -high, -(low + high) / 2, -low)]
+        steps.insert(2, ("Jewellery and other valuables removed", *(-VALUABLES * VALUABLES_PATTERN[group],) * 3))
         for item, deep, central, shallow in steps + [("Our estimate", *[sum(s[i] for s in steps) for i in (1, 2, 3)])]:
             yield dict(year=2023, fifth=group, step=item, deepest=round(deep, -2), central=round(central, -2), shallowest=round(shallow, -2))
     print(f"bottom half: {households / 1e6:.1f} million households, survey debt {survey_half:.0f}, accounts gap {gap:.0f} per household")

@@ -9,12 +9,19 @@ households have less than EUR 4,600.
 
 **Our estimate** (`estimate.csv`) for the two poorest fifths. **Grade C**.
 
-## Step 1: retirement savings out
+## Step 1: retirement savings and life insurance out
 
-The standard leaves out pensions. INSEE gives their share of gross wealth by gross tenth; in the two poorest tenths they average about
-EUR 50, and about EUR 500 in the next two. **Our judgement:** we apply the gross-tenth amounts to the net fifths. Life insurance stays.
+The standard leaves out pensions; savings-type life insurance goes with them, because most sources cannot keep the two apart. INSEE gives both
+as shares of gross wealth by gross tenth: about EUR 300 per household in the two poorest tenths and EUR 4,300 in the next two. **Our
+judgement:** we apply the gross-tenth amounts to the net fifths.
 
-## Step 2: debt the survey misses
+## Step 2: jewellery and other valuables out
+
+They count at the household's own estimate. From the ECB's tables, valuables average about EUR 13,500 per French household, far more than
+elsewhere. **Assumption:** each fifth holds the same multiple of that average as the matching quarter in Spain (12% and 29%): about EUR 1,600
+in the poorest fifth, EUR 4,000 in the second.
+
+## Step 3: debt the survey misses
 
 - Loans other than for house purchase, poorest half, from the ECB's distributional wealth accounts, average of the second quarter of 2023
   to the first of 2024: about EUR 6,000 per household.
@@ -29,12 +36,16 @@ too large), and that debt by gross tenth stands for debt by net fifth.
 
 ## What this gives
 
-The poorest fifth goes from +EUR 3,100 to about -EUR 300. The range, -EUR 1,100 to +EUR 400, crosses zero.
+The poorest fifth goes from +EUR 3,100 to about -EUR 2,200 (-2,900 to -1,500).
 
 The accounts point the same way: in the poorest tenth, debts are about 139% of assets.
 
 ## Not done
 
-- Household goods and valuables are not removed: the split is published by gross tenth only, and the ECB's fifths already leave out part of
-  them. Removing them would lower the poorest fifth further.
 - The fifths are not re-ranked. No top estimate is added beyond the sources' own: the survey's richest tenth holds 51%, the ECB accounts 54-55%.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 4,600 and a fifth less than +EUR 13,600. With the fifth's
+average, the poorest tenth averages between **-EUR 7,400 and +EUR 1,600** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. The limits cross zero.

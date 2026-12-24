@@ -1,0 +1,42 @@
+# Belgium: how our figures follow from the sources
+
+**Published fifths** are the household survey of 2023 as the European Central Bank tabulates it. **Grade C**: debt is under-reported, and it
+counts valuables and voluntary pensions, which our standard leaves out. Belgium's poorest fifth is +EUR 5,300, and 1.9% of households are below zero.
+
+**Our estimate** (`estimate.csv`) for the two poorest fifths. **Grade C**.
+
+## Pensions and valuables out
+
+Belgium's totals, per household: voluntary pensions and whole life insurance about EUR 13,100; jewellery, art and other valuables about
+EUR 2,800, at the households' own estimate of what they would sell for. Neither is published by wealth group.
+
+**Assumption:** each fifth holds the same multiple of the average as the matching group does elsewhere: for pensions 4% to 5% in the poorest
+fifth and 16% to 23% in the second (Germany, Spain); for valuables 12% and 29% (Spain). That takes out about EUR 600 and EUR 300 from the
+poorest fifth, EUR 2,500 and EUR 800 from the second.
+
+## Debt the survey misses
+
+- Non-mortgage debt in the survey, all households: 48.8% have debt, on average EUR 107,800, of which 5.9% is not mortgage: about EUR 3,100
+  per household.
+- Loans other than for house purchase in the ECB's distributional accounts, 2023: about EUR 6,200 per household, and EUR 4,600 in the poorest
+  half.
+
+The survey does not publish this debt by wealth group. Two cases and their midpoint: the whole national gap spread evenly (EUR 3,100), or the
+poorest half's accounts figure less the average the survey records (EUR 1,500). **Our judgement:** both cases, and applying them to fifths.
+
+## What this gives
+
+The poorest fifth: about +EUR 2,100 (+1,200 to +3,000). It stays above zero. The poorest tenth is probably much lower: the accounts put its
+debts at about 125% of its assets, on a definition that leaves cars out.
+
+## Not done
+
+- No tenths: they need the survey's household records, obtained from the ECB on application.
+- Mortgages are not adjusted. The fifths are not re-ranked. No rich list is added.
+- Leasing is not recorded here.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 4,600 and a fifth less than +EUR 24,700. With the fifth's
+average, the poorest tenth averages between **-EUR 14,100 and +EUR 4,600** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. The limits cross zero.
