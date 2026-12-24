@@ -71,6 +71,18 @@ SHIW 2022,2022,all,net wealth (no_cars),"euro, mean",290654.17
 SHIW 2022,2022,all,net wealth (no_cars),percent of households below zero,2.06
 SHIW 2022,2022,top 1%,net wealth (no_cars),percent of all wealth,25.07
 SHIW 2022,2022,top 5%,net wealth (no_cars),percent of all wealth,41.67
+SHIW 2022,2022,p0p1,"net wealth (debts x2.24, ECB accounts)",percent of all wealth,-0.79
+SHIW 2022,2022,p0p5,"net wealth (debts x2.24, ECB accounts)",percent of all wealth,-1.16
+SHIW 2022,2022,p0p10,"net wealth (debts x2.24, ECB accounts)",percent of all wealth,-1.15
+SHIW 2022,2022,p0p50,"net wealth (debts x2.24, ECB accounts)",percent of all wealth,7.36
+SHIW 2022,2022,tenth 1,"net wealth (debts x2.24, ECB accounts)","euro, mean",-32517.58
+SHIW 2022,2022,all,"net wealth (debts x2.24, ECB accounts)",percent of households below zero,4.85
+SHIW 2022,2022,p0p1,"net wealth (debts x3.33, 30% coverage)",percent of all wealth,-2.0
+SHIW 2022,2022,p0p5,"net wealth (debts x3.33, 30% coverage)",percent of all wealth,-3.8
+SHIW 2022,2022,p0p10,"net wealth (debts x3.33, 30% coverage)",percent of all wealth,-4.04
+SHIW 2022,2022,p0p50,"net wealth (debts x3.33, 30% coverage)",percent of all wealth,3.72
+SHIW 2022,2022,tenth 1,"net wealth (debts x3.33, 30% coverage)","euro, mean",-108140.53
+SHIW 2022,2022,all,"net wealth (debts x3.33, 30% coverage)",percent of households below zero,8.34
 SHIW 2022,2022,tenth 1,dwellings and property,"euro, mean",578.91
 SHIW 2022,2022,tenth 1,dwellings and property,percent of households,1.31
 SHIW 2022,2022,tenth 2,dwellings and property,"euro, mean",3238.47

@@ -22,6 +22,10 @@ BASES = {"survey": lambda h: h["W"], "standard": lambda h: h["AR1"] + h["AR2"] +
          "no_cars": lambda h: h["AR1"] + h["AR2"] + h["AF"] - h["PF"]}
 
 
+# national-accounts debt over survey debt: our accounts figure, and the 30% coverage Acciari, Alvaredo and Morelli report
+DEBT_FACTORS = {2.24: "ECB accounts", 3.33: "30% coverage"}
+
+
 def fetch(url):
     request = urllib.request.Request(url, headers={"User-Agent": "household-wealth-fetch/1.0"})
     with urllib.request.urlopen(request, timeout=180) as r:
@@ -72,6 +76,16 @@ def survey_figures(rows):
         for label, count, keep in (("top 1%", 100, 1), ("top 5%", 20, 1)):
             top = groups(rows, net, net, count)[-keep]
             yield add(label, f"net wealth ({base})", "percent of all wealth", 100 * top * total / count / sum(net(h) * h["weight"] for h in rows))
+    # every household's debts multiplied up and households ranked again: how inheritance-tax and accounts-based series fill the gap
+    for factor, why in DEBT_FACTORS.items():
+        net = lambda h: BASES["standard"](h) - (factor - 1) * h["PF"]
+        whole = sum(net(h) * h["weight"] for h in rows)
+        hundredths, means = groups(rows, net, net, 100), groups(rows, net, net)
+        label = f"net wealth (debts x{factor}, {why})"
+        for group, part in (("p0p1", hundredths[:1]), ("p0p5", hundredths[:5]), ("p0p10", hundredths[:10]), ("p0p50", hundredths[:50])):
+            yield add(group, label, "percent of all wealth", 100 * sum(part) * total / 100 / whole)
+        yield add("tenth 1", label, "euro, mean", means[0])
+        yield add("all", label, "percent of households below zero", 100 * sum(h["weight"] for h in rows if net(h) < 0) / total)
     standard = BASES["standard"]
     for item, key in (("dwellings and property", "AR1"), ("business", "AR2"), ("valuables", "AR3"), ("vehicles", "BD1"), ("furniture and appliances", "BD2"),
                       ("financial assets", "AF"), ("deposits", "AF1"), ("debts", "PF"), ("mortgages", "mortgage"), ("business loans", "business_debt"),
