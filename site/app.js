@@ -1991,7 +1991,7 @@ function msHtml(id, what, searchPh) {
 // estimate it leads, with the published figure beside it. Below zero is drawn leftwards from the zero line, never floored.
 async function inequalityPage(params) {
   setTitle('Wealth Inequality Database');
-  const [D, F, X] = await Promise.all([getJSON('/data/inequality.json'), getJSON('/data/inequality-fifths.json'), getJSON('/data/inequality-tops.json')]);
+  const [D, F, X, E] = await Promise.all(['', '-fifths', '-tops', '-europe'].map(k => getJSON(`/data/inequality${k}.json`)));
   let slug = D[params.get('c')] ? params.get('c') : 'netherlands';
   const money = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, maximumFractionDigits: 0}).format(Math.abs(v));
   const pct = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(v && Math.abs(v) < 0.1 ? 2 : 1) + '%';
@@ -2010,13 +2010,41 @@ async function inequalityPage(params) {
   const poorest = bars(Object.values(D).map(c => { const y = latest(c), n = c.narrow[y]; return poorRow(c, (n || c.years[y])[0], y, n ? ', adjusted' : ''); })
     .sort((a, b) => a[1] - b[1]), 'Share of all net wealth held by the poorest tenth');
   const fields = [...new Set(Object.values(D).flatMap(c => Object.keys(c.definitions)))];
+  // Countries where we have built our own figures for the bottom but not all ten tenths. Each figure is [low, central, high].
+  const europeSection = () => {
+    const eur = v => money(v, 'EUR'), num = v => `<b${v < 0 ? ' class="neg"' : ''}>${eur(v)}</b>`;
+    const cell = (e, note) => `<td>${num(e[1])}<span class="fine"><span class="nw">${eur(e[0])}</span> to <span class="nw">${eur(e[2])}</span></span>${note ? `<span class="fine">${note}</span>` : ''}</td>`;
+    const group = (c, key) => c.groups.find(g => g.key === key);
+    const rows = E.slice().sort((a, b) => (a.fifth ? a.fifth[1] : Infinity) - (b.fifth ? b.fifth[1] : Infinity));
+    const how = c => {
+      const same = c.groups.every(g => g.steps[0][0] === c.groups[0].steps[0][0]), modelled = c.groups.some(g => g.modelled);
+      const steps = c.groups[0].steps.map((s, i) => `<tr><th scope="row">${esc(i ? s[0] : same ? s[0] : 'Starting figure')}</th>${c.groups.map(g => {
+        const v = g.steps[i][2];
+        return `<td>${i && v > 0 ? '+' : ''}${eur(v)}${!i && g.modelled ? '<span class="fine">modelled</span>' : ''}</td>`; }).join('')}</tr>`).join('');
+      return `<details class="wi-how"><summary>${esc(c.name)}: from the survey to our figure</summary>
+        <p class="fine">${esc(c.survey)}. Euros per household, central case. Grade ${esc(c.grade)}${modelled ? '; the modelled tenths are grade D' : ''}.</p>
+        <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step</th>${c.groups.map(g => `<th scope="col">${esc(g.label)}</th>`).join('')}</tr></thead>
+        <tbody>${steps}<tr><th scope="row">Our estimate</th>${c.groups.map(g => cell(g.estimate)).join('')}</tr></tbody></table></div>
+        <p class="fine"><a href="https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/inequality/${c.slug}/method.md" rel="noopener">Method and sources for ${esc(c.name)}</a></p></details>`;
+    };
+    return `<section id="wi-europe"><h2>Our estimates for ${E.length} European countries</h2>
+      <p>We start from each country’s household survey, take out what our standard leaves out and add the debts the survey misses. Each figure is average net wealth per household, with our low-to-high range under it.</p>
+      <div class="calc-tw"><table class="calc-t wi-t wi-eu"><thead><tr><th scope="col">Country</th><th scope="col">Poorest tenth</th><th scope="col">Poorest fifth</th><th scope="col">Survey’s own fifth</th></tr></thead><tbody>${rows.map(c => {
+        const tenth = group(c, 'tenth1'), quarter = group(c, 'quarter1');
+        return `<tr><th scope="row">${esc(c.name)} <span class="fine">${c.year}</span></th>
+          ${tenth ? cell(tenth.estimate, tenth.modelled ? 'modelled' : '') : '<td><span class="fine">Not published</span></td>'}
+          ${c.fifth ? cell(c.fifth, c.fifth_from_tenths ? 'average of two tenths' : '') : `<td><span class="fine">Not published${quarter ? `; poorest quarter ${eur(quarter.estimate[1])}` : ''}</span></td>`}
+          <td>${eur(c.survey_fifth)}</td></tr>`; }).join('')}</tbody></table></div>
+      <p class="fine">Germany, France and Belgium publish no tenths. Portugal’s tenths are modelled from the survey’s limits and are the least certain figures here. Spain publishes quarters in place of fifths. The last column is the poorest fifth in the European Central Bank’s table, which for Spain is an earlier year. <a href="/data/wealth-inequality-europe.csv" download>Every step (CSV)</a></p>
+      <h3>How each figure is built</h3>${rows.map(how).join('')}</section>`;
+  };
   // The euro-area survey publishes fifths, not tenths, so it has its own section: nothing finer is drawn than is published.
   const fifthsSection = () => {
     const rows = F.slice().sort((a, b) => a.groups[0][1] - b.groups[0][1]), wave = rows[0].year;
     const bottom = k => { const t = D[k].years['2023']; return money((t[0][1] + t[1][1]) / 2, D[k].currency); };
     const find = n => rows.find(c => c.name === n);
     return `<section id="wi-fifths"><h2>${rows.length} European countries, by fifths</h2>
-      <p>The average net wealth of the poorest fifth of households in the European Central Bank's household finance survey, ${wave} wave. It counts voluntary pensions, life insurance, jewellery and other valuables, which our standard leaves out, so it puts the bottom higher than our figures would.</p>
+      <p>The average net wealth of the poorest fifth of households in the European Central Bank's household finance survey, ${wave} wave. It counts voluntary pensions, life insurance, jewellery and other valuables, which our standard leaves out, so it puts the bottom higher than our figures would. For ${E.length} of these countries <a href="#wi-europe">our own figures</a> are above.</p>
       ${bars(rows.map(c => [c.name, c.groups[0][1], money(c.groups[0][1], 'EUR'), `${c.name}: ${money(c.groups[0][1], 'EUR')}, ${c.below}% of households below zero`]), 'Average net wealth of the poorest fifth')}
       <p><b>A survey can put the bottom much higher than registers do,</b> partly from what it counts and partly from debts people do not report. Where we have both: in the Netherlands the survey has the poorest fifth at ${money(find('Netherlands').groups[0][1], 'EUR')}, the registers at ${bottom('netherlands')}. In Finland, where the survey draws on registers, they agree: ${money(find('Finland').groups[0][1], 'EUR')} and ${bottom('finland')}.</p>
       <p><b>A fifth hides how far down the bottom goes.</b> The survey does not publish tenths, but it gives the wealth below which a tenth and a fifth of households fall. Together with the fifth's average, that sets limits on the poorest tenth's average. In ${rows.filter(c => c.tenth[1] < 0).length} of these countries the tenth is below zero even at the upper limit.</p>
@@ -2046,7 +2074,8 @@ async function inequalityPage(params) {
       <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
     <section><h2>The poorest tenth</h2>
       <p>Its share of all net wealth. A negative share means the tenth owes more than it owns.</p>${poorest}
-      <p class="fine">The offices do not count the same things, so compare with care. <a href="#wi-counted">What each one counts</a>.</p></section>
+      <p class="fine">The offices do not count the same things, so compare with care. <a href="#wi-counted">What each one counts</a>. For ${E.length} more European countries we have <a href="#wi-europe">our own figures for the bottom</a>.</p></section>
+    ${europeSection()}
     <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>
       <div id="wi-country"></div></section>
     ${topSection()}
@@ -2059,7 +2088,7 @@ async function inequalityPage(params) {
       <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals. For the United States we work out the tenths ourselves from the Federal Reserve's public survey file.</p>
       <p><b>Our standard</b> counts savings, investments, businesses, homes, other property and cars, less all debts. Pensions, savings-type life insurance, jewellery, art and other household goods are left out. Where a source counts one of these and gives it by tenth, we take it out and mark the figure.</p>
       <p><b>Our estimate</b> takes the published total, subtracts debts the source does not record and adds assets it leaves out, such as cars. Each step is listed with its source. Where the sources do not give the figure outright, each step says how we got from what they do give to ours, with a low, a central and a high case. The tenths are not re-sorted after the debts are added.</p>
-      <p><b>This is a first version.</b> Tenths for six countries and fifths for the European survey countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
+      <p><b>This is a first version.</b> All ten tenths for six countries, our own figures for the bottom in ${E.length} more, and survey fifths for ${F.length} European countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
       <p>Download: <a href="/data/wealth-inequality-tenths.csv" download>every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>the adjustments behind our estimate (CSV)</a> · <a href="/data/wealth-inequality-standard.csv" download>what we take out to reach our standard (CSV)</a></p></section>
   </div>`;
   const draw = () => {
