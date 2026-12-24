@@ -2526,6 +2526,11 @@ ECB DWA,2023-Q4,T5,NWA _Z,PT,42.96
 HFCS tables,2023,all,households with debt,percent,48.8
 HFCS tables,2023,all,debt among the indebted,"euro, mean",107800
 HFCS tables,2023,all,non-mortgage share of all debt,percent,5.9
+HFCS tables,2023,all,mean total assets,euro,464200
+HFCS tables,2023,all,"real assets, share of total",percent,75.2
+HFCS tables,2023,all,"financial assets, share of total",percent,24.8
+HFCS tables,2023,all,"valuables, share of real assets",percent,0.8
+HFCS tables,2023,all,"voluntary pensions and whole life, share of financial assets",percent,11.4
 BNB credit register,2023,all,borrowers with a credit,count,6146895
 BNB credit register,2023,all,borrowers in default,count,273068
 BNB credit register,2023,all,amount in arrears,million euro,2130.33

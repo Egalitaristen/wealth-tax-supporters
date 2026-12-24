@@ -10,7 +10,7 @@ debts, car loans included.
 - **Cars** count at market value when the household owns them. A car loan counts as debt.
 - **Leased cars** are not an asset. Record how many households lease and what they are committed to pay, and keep both out of the headline:
   the commitment pays for future use of the car, much as a tenancy does.
-- Recorded separately and **left out of the headline**: pensions of every kind, household goods.
+- Recorded separately and **left out of the headline**: pensions of every kind, and household goods, which include jewellery, art and other valuables.
 - Assets at market value. Where a source uses tax value or face value, say so and say which way it pushes the figure.
 - Unit: household. Where a source uses families or adults, say so; do not convert without household-level data.
 - Year: the date the wealth is measured.

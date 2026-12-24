@@ -4,7 +4,7 @@
 |---|---|---|
 | Tenths and percentiles of net wealth | The poorest tenth cannot be seen | ECB (survey records, on application) |
 | Non-mortgage debt by wealth group | Our only step rests on national averages | National Bank of Belgium |
-| Valuables and voluntary pensions by wealth group | They should be left out | National Bank of Belgium |
+| Valuables and voluntary pensions by wealth group | We borrow other countries' pattern to remove them | National Bank of Belgium, ECB |
 | Wealth of the borrowers in default | 273,000 people, with no wealth attached | National Bank of Belgium (credit register) |
 | Why WID's bottom is zero | | World Inequality Lab |
 | Leasing | To record it beside the headline | Not searched |

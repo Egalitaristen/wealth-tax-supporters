@@ -16,6 +16,12 @@ DWA = "https://data-api.ecb.europa.eu/service/data/DWA/Q.BE........?startPeriod=
 FIELDS = ["table", "year", "group", "item", "measure", "value"]
 # HFCS statistical tables, wave 2023, Belgium, all households: debt participation, mean debt among the indebted (table A2), debt types (E3)
 HAS_DEBT, MEAN_DEBT, NON_MORTGAGE = 48.8, 107800, 5.9
+# The same tables: mean total assets (A2); shares of real and financial assets (D1); valuables in real assets (D2); voluntary pensions and
+# whole life insurance in financial assets (D3)
+TOTAL_ASSETS, REAL, FINANCIAL, VALUABLES, PENSIONS = 464200, 75.2, 24.8, 0.8, 11.4
+# No Belgian split by wealth group is published. Each group's mean as a multiple of the all-household mean, from the German survey's fifths
+# (table annex 9) and the Spanish survey's quarters: pensions and life insurance (lower, higher), valuables (Spain only)
+PATTERN = {"0-20%": ((0.037, 0.053), 0.118), "20-40%": ((0.157, 0.231), 0.294)}
 # National Bank of Belgium, Central Credit Register for individuals, situation in February 2023
 CCP = [("borrowers with a credit", "count", 6146895), ("borrowers in default", "count", 273068), ("amount in arrears", "million euro", 2130.33),
        ("collective debt settlements running", "count", 58715)]
@@ -40,7 +46,12 @@ def estimate(figures):
     deep, shallow = everyone - survey, max(half - survey, 0)
     published = {r["group"]: float(r["mean"]) for r in csv.DictReader(open(ROOT / "fifths.csv", encoding="utf-8")) if r["country"] == "BE"}
     for fifth, label in (("0-20%", "Bottom 20%"), ("20-40%", "20-40%")):
-        steps = [("Published by the survey", (published[label],) * 3), ("Debt the survey misses", (-deep, -(deep + shallow) / 2, -shallow))]
+        (less, more), valuables = PATTERN[fifth]
+        pensions, goods = TOTAL_ASSETS * FINANCIAL / 100 * PENSIONS / 100, TOTAL_ASSETS * REAL / 100 * VALUABLES / 100 * valuables
+        steps = [("Published by the survey", (published[label],) * 3),
+                 ("Voluntary pensions and life insurance removed", (-pensions * more, -pensions * (less + more) / 2, -pensions * less)),
+                 ("Jewellery and other valuables removed", (-goods,) * 3),
+                 ("Debt the survey misses", (-deep, -(deep + shallow) / 2, -shallow))]
         steps.append(("Our estimate", tuple(sum(v[i] for _, v in steps) for i in range(3))))
         for step, (d, c, s) in steps:
             yield dict(year=2023, fifth=fifth, step=step, deepest=round(d, -2) or 0, central=round(c, -2) or 0, shallowest=round(s, -2) or 0)
@@ -66,6 +77,9 @@ def main():
     for item, measure, value in (("households with debt", "percent", HAS_DEBT), ("debt among the indebted", "euro, mean", MEAN_DEBT),
                                  ("non-mortgage share of all debt", "percent", NON_MORTGAGE)):
         add("HFCS tables", 2023, "all", item, measure, value)
+    for item, value in (("mean total assets", TOTAL_ASSETS), ("real assets, share of total", REAL), ("financial assets, share of total", FINANCIAL),
+                        ("valuables, share of real assets", VALUABLES), ("voluntary pensions and whole life, share of financial assets", PENSIONS)):
+        add("HFCS tables", 2023, "all", item, "euro" if value > 1000 else "percent", value)
     for item, measure, value in CCP:
         add("BNB credit register", 2023, "all", item, measure, value)
     for group, value in WID_MEAN.items():

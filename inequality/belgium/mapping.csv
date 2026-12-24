@@ -2,8 +2,8 @@ component,standard,household_survey,deviation,effect
 Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
 Business assets,Counted at market value,Counted,Self-assessed,Likely low at the top
 Vehicles,Counted,Counted,None,
-Jewellery and valuables,Left out,Counted,Not removed: no split by group,Bottom slightly high
-Voluntary pensions and life insurance,Pensions left out,Counted,Not removed: no split by group,Bottom slightly high
+"Jewellery, art and valuables",Left out,Counted at the household's own estimate,Removed in our estimate with another country's pattern by group,Approximate
+Voluntary pensions and whole life insurance,Left out,Counted together,Removed in our estimate with other countries' pattern by group,Approximate; life insurance cannot be kept apart
 State and occupational pensions,Left out,Left out,None,
 Debts,"All, never netted or floored",As answered,About half of the non-mortgage debt in national accounts,Survey figure too high at the bottom
 Unit,Household,Household,None,
