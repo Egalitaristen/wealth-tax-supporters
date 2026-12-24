@@ -20,6 +20,10 @@ TABLE = "https://www.insee.fr/fr/statistiques/fichier/8736842/{}.xlsx"
 TABLES = ["hvp_mtmoymed_patbrut_patnet", "hvp_mtpatbrut_composante", "hvp_mtpatbrut_composante_det", "hvp_distrib_composante",
           "hvp_txdetention", "hvp_mtendett_composante_det", "hvp_partmenage_endett_motif"]
 DWA = "https://data-api.ecb.europa.eu/service/data/DWA/Q.FR........?startPeriod=2023-Q2&endPeriod=2024-Q1&format=csvdata"
+# Valuables, which the ECB's definition keeps: national mean from its 2023 tables (A2 total assets, D1 real share, D2 valuables share of real
+# assets); each fifth's multiple of it is the Spanish survey's for the matching quarter
+VALUABLES = 375900 * 0.783 * 0.046
+VALUABLES_PATTERN = {"0-20%": 0.118, "20-40%": 0.294}
 FIELDS = ["table", "year", "group", "item", "measure", "value"]
 TENTHS = ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G10"]  # tenths of GROSS wealth
 # Banque de France, over-indebtedness 2025 (households filing for debt relief)
@@ -94,7 +98,7 @@ def estimate(figures):
     consumer, retirement = {}, {}
     for g in TENTHS[:5]:
         consumer[g] = find(debt, g, "Montant moyen") * find(debt, g, "pour la consommation") / 100
-        retirement[g] = find(det, g, "Montant moyen") * find(det, g, "épargne retraite") / 100
+        retirement[g] = find(det, g, "Montant moyen") * (find(det, g, "épargne retraite") + find(det, g, "assurance-vie")) / 100
     survey_half = sum(consumer.values()) / 5
     dwa = {(r["year"], r["item"], r["measure"]): float(r["value"]) for r in figures if r["table"] == "ECB DWA" and r["group"] == "B50"}
     quarters = ["2023-Q2", "2023-Q3", "2023-Q4", "2024-Q1"]
@@ -106,7 +110,8 @@ def estimate(figures):
         low, high = sorted([gap, as_survey])
         pension = sum(retirement[g] for g in tenths) / 2
         base = published[label]
-        steps = [("Published by the survey", base, base, base), ("Retirement savings removed", -pension, -pension, -pension),
+        steps = [("Published by the survey", base, base, base), ("Retirement savings and life insurance removed", -pension, -pension, -pension),
+                 ("Jewellery and other valuables removed", *(-VALUABLES * VALUABLES_PATTERN[fifth],) * 3),
                  ("Debt the survey misses", -high, -(low + high) / 2, -low)]
         for item, deep, central, shallow in steps + [("Our estimate", *[sum(s[i] for s in steps) for i in (1, 2, 3)])]:
             yield dict(year=2024, fifth=fifth, step=item, deepest=round(deep, -2) or 0, central=round(central, -2) or 0, shallowest=round(shallow, -2) or 0)

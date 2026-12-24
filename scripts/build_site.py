@@ -482,6 +482,21 @@ def load_inequality():
     for r in read("tenths.csv"):
         year = countries[r["country"]]["narrow" if r["basis"] else "years"].setdefault(r["year"], [None] * 10)
         year[int(r["tenth"]) - 1] = [int(r["households"]), int(r["mean"]), float(r["share_pct"]), float(r["total_m"])]
+    # standard_basis.csv takes out what our standard leaves out and the source counts, tenth by tenth, keeping the published ranking
+    for r in read("standard_basis.csv"):
+        c, i = countries[r["country"]], int(r["tenth"]) - 1
+        start = c["narrow"].get(r["year"]) or c["years"].get(r["year"])
+        if not start:
+            continue
+        year = c["narrow"].setdefault(r["year"], [list(t) for t in start])
+        households, mean, _, total_m = year[i]
+        mean -= int(r["removed_per_household"])
+        year[i] = [households, mean, None, total_m - int(r["removed_per_household"]) * households / 1e6]
+    for c in countries.values():  # shares of the standard basis, from its own totals
+        for year in c["narrow"].values():
+            whole = sum(t[3] for t in year)
+            for t in year:
+                t[2] = round(100 * t[3] / whole, 2)
     for r in read("adjustments.csv"):
         c = countries[r["country"]]
         # where we have our own basis (the US without retirement accounts) the estimate starts from it
@@ -2122,6 +2137,7 @@ def main():
     json.dump(load_tops(), open(out / "data" / "inequality-tops.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     for name in ("tenths", "adjustments", "fifths", "tops", "lines"):  # the downloads
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
+    shutil.copy(ROOT / "inequality" / "standard_basis.csv", out / "data" / "wealth-inequality-standard.csv")
     json.dump(dict(people=index, places=places), open(out / "data" / "index.json", "w", encoding="utf-8"),
               separators=(",", ":"), ensure_ascii=False)
     # A hash of the data files goes into the page (meta data-version) and onto each data request.

@@ -18,7 +18,8 @@
    "Source type": "Registers"
   },
   "caveats": [
-   "Statistics Norway's table 10320 puts every household below zero in one group, \"less than 250,000 kroner\"."
+   "Statistics Norway's table 10320 puts every household below zero in one group, \"less than 250,000 kroner\".",
+   "Some household goods are inside the property figure at tax value and cannot be separated."
   ]
  },
  "netherlands": {
@@ -78,7 +79,7 @@
    "Bank deposits": "Counted",
    "Debt": "Housing, consumer, student and other loans",
    "Cars and household goods": "Vehicles counted",
-   "Pensions": "Job pensions left out; voluntary pension insurance counted",
+   "Pensions": "Job pensions left out; voluntary pensions and savings insurance counted by Statistics Finland, taken out of our figures",
    "Business shares": "Unlisted companies at tax value",
    "Cash": "Left out",
    "Source type": "Registers and interviews"
@@ -86,7 +87,8 @@
   "caveats": [
    "The method changed in 2009 and the years are not fully comparable.",
    "From its 2025 data Statistics Finland sets negative bank balances to zero."
-  ]
+  ],
+  "removed": "individual private pensions and savings insurance"
  },
  "united-states": {
   "name": "United States",
@@ -102,7 +104,7 @@
    "Bank deposits": "Counted",
    "Debt": "All debt, including student, car and credit card debt",
    "Cars and household goods": "Cars counted",
-   "Pensions": "401(k) and IRA-type savings counted; defined-benefit pensions left out",
+   "Pensions": "Account-type retirement savings and life insurance counted by the survey; taken out of our figures",
    "Business shares": "Counted",
    "Cash": "Not stated",
    "Source type": "Sample survey"
@@ -110,8 +112,9 @@
   "caveats": [
    "The survey leaves out the Forbes 400, so the richest tenth below is understated; see The very top, where they are added.",
    "It is a sample: 4,360 families in the public file, about 360 of them below zero.",
-   "Without retirement accounts: they are taken out of assets and families are ranked again. Cars and car loans stay."
-  ]
+   "Retirement accounts are taken out of assets and families are ranked again; life insurance and collectibles are then taken out without ranking again. Cars and car loans stay."
+  ],
+  "removed": "retirement accounts, the cash value of life insurance, and art, jewellery and other collectibles"
  },
  "canada": {
   "name": "Canada",
@@ -126,14 +129,15 @@
    "Bank deposits": "Counted",
    "Debt": "All mortgage and other debt",
    "Cars and household goods": "Counted among non-financial assets",
-   "Pensions": "Counted, including employer pension plans",
+   "Pensions": "Counted by Statistics Canada, employer plans included; taken out of our figures",
    "Business shares": "Counted (equity in business)",
    "Cash": "Not stated",
    "Source type": "Sample survey"
   },
   "caveats": [
-   "Counting employer pensions lifts the lower tenths compared with countries that leave them out.",
-   "A sample survey; Statistics Canada publishes confidence intervals with each figure."
-  ]
+   "A sample survey; Statistics Canada publishes confidence intervals with each figure.",
+   "Valuables sit among other non-financial assets and cannot be separated, so they are still counted."
+  ],
+  "removed": "private pensions"
  }
 }
