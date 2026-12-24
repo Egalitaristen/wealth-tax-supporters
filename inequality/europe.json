@@ -1,0 +1,10 @@
+[
+ {"folder": "germany", "code": "DE", "name": "Germany", "survey": "Bundesbank household survey (PHF) 2023", "grade": "C"},
+ {"folder": "france", "code": "FR", "name": "France", "survey": "INSEE wealth survey 2023-2024", "grade": "C"},
+ {"folder": "italy", "code": "IT", "name": "Italy", "survey": "Bank of Italy household survey (SHIW) 2022, records tabulated by us", "grade": "C"},
+ {"folder": "spain", "code": "ES", "name": "Spain", "survey": "Bank of Spain household survey (EFF) 2024", "grade": "C"},
+ {"folder": "belgium", "code": "BE", "name": "Belgium", "survey": "Household survey 2023, as the European Central Bank tabulates it", "grade": "C"},
+ {"folder": "austria", "code": "AT", "name": "Austria", "survey": "Austrian National Bank household survey 2023", "grade": "C"},
+ {"folder": "portugal", "code": "PT", "name": "Portugal", "survey": "Statistics Portugal and Banco de Portugal household survey 2024", "grade": "C",
+  "modelled": ["tenth1", "tenth2"]}
+]

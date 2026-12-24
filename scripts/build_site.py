@@ -525,6 +525,40 @@ def load_fifths():
     return list(out.values())
 
 
+# the name each country file gives a group -> (our key, label)
+EUROPE_GROUPS = {"0-10%": "tenth1", "10-20%": "tenth2", "0-20%": "fifth1", "20-40%": "fifth2", "poorest tenth": "tenth1",
+                 "poorest quarter": "quarter1", "1": "tenth1", "2": "tenth2", "3": "tenth3", "4": "tenth4", "5": "tenth5"}
+GROUP_LABELS = dict(tenth1="Poorest tenth", tenth2="Second tenth", tenth3="Third tenth", tenth4="Fourth tenth", tenth5="Fifth tenth",
+                    fifth1="Poorest fifth", fifth2="Second fifth", quarter1="Poorest quarter")
+
+
+def load_europe():
+    """Our estimates of the bottom groups in European countries, from each country file's estimate.csv (inequality/europe.json lists them).
+    Where a country has its two poorest tenths but no poorest fifth, the fifth is their average, range included."""
+    folder = ROOT / "inequality"
+    read = lambda path: list(csv.DictReader(open(path, encoding="utf-8", newline="")))
+    survey = {r["country"]: int(r["mean"]) for r in read(folder / "fifths.csv") if r["group"] == "Bottom 20%"}
+    out = []
+    for c in json.load(open(folder / "europe.json", encoding="utf-8")):
+        groups = {}
+        for r in read(folder / c["folder"] / "estimate.csv"):
+            key = EUROPE_GROUPS[next(r[k] for k in ("fifth", "tenth", "group") if k in r)]
+            g = groups.setdefault(key, dict(key=key, label=GROUP_LABELS[key], modelled=key in c.get("modelled", []), steps=[]))
+            values = [int(float(r[k])) for k in ("deepest", "central", "shallowest")]
+            if r["step"] == "Our estimate":
+                g["estimate"] = values
+            else:
+                g["steps"].append([r["step"], *values])
+            year = int(r["year"])
+        fifth = groups.get("fifth1", {}).get("estimate")
+        from_tenths = not fifth and "tenth1" in groups and "tenth2" in groups
+        if from_tenths:
+            fifth = [round((a + b) / 2) for a, b in zip(groups["tenth1"]["estimate"], groups["tenth2"]["estimate"])]
+        out.append(dict(slug=c["folder"], name=c["name"], year=year, survey=c["survey"], grade=c["grade"], groups=list(groups.values()),
+                        fifth=fifth, fifth_from_tenths=from_tenths, survey_fifth=survey[c["code"]]))
+    return out
+
+
 def load_tops():
     """The top of the distribution (inequality/tops.csv and lines.csv): shares of the richest groups, and households and wealth above set sums."""
     def read(name):
@@ -2137,6 +2171,15 @@ def main():
     json.dump(load_inequality(), open(out / "data" / "inequality.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(load_fifths(), open(out / "data" / "inequality-fifths.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     json.dump(load_tops(), open(out / "data" / "inequality-tops.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    europe = load_europe()
+    json.dump(europe, open(out / "data" / "inequality-europe.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    with open(out / "data" / "wealth-inequality-europe.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["country", "year", "group", "modelled", "step", "deepest", "central", "shallowest"])
+        for c in europe:
+            for g in c["groups"]:
+                for step in g["steps"] + [["Our estimate", *g["estimate"]]]:
+                    w.writerow([c["name"], c["year"], g["label"], "yes" if g["modelled"] else "", *step])
     for name in ("tenths", "adjustments", "fifths", "tops", "lines"):  # the downloads
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
     shutil.copy(ROOT / "inequality" / "tenth_limits.csv", out / "data" / "wealth-inequality-tenth-limits.csv")
