@@ -17,14 +17,16 @@ what people said they owed.
 average, -EUR 244,800 in 2025. In the survey, with registered debts, 5.5% of households are below zero and the tenth percentile is **above**
 zero (+EUR 2,440). Only 4.4% of the poorest tenth own their home.
 
-## 2. Traced: homes are valued without their land
+## 2. Traced: homes appear to be valued without their land
 
-**Very likely.**
+**Likely.**
 
 - WID's Irish series is Blanchet and Martinez-Toledano's: the household survey (2013 and 2018), each part multiplied to match a national
   total; housing, business and financial assets less debts; wealth split among household members.
-- Their paper takes Ireland's non-financial assets from the Central Statistics Office. The office's stock of dwellings **leaves land out**:
-  EUR 257bn in 2018. The survey's homes, which include the land they stand on, come to about EUR 537bn. **0.48 of the value.**
+- The official stock of Irish dwellings **leaves land out**: EUR 257bn in 2018 (Central Statistics Office). The survey's homes, which include
+  the land they stand on, come to about EUR 537bn. **0.48 of the value.**
+- Their paper takes Ireland's wealth totals from a working paper by Daly and Morgan (2021), **which we have not read**. (An earlier version
+  of this file said the totals came from the statistics office; that is the paper's source for investment flows, not for totals.)
 - Mortgages are counted in full. A household whose home is worth what it owes appears to own half a home and owe all of it.
 
 **Traced, in simulated households** (`wid_trace.csv`, `../../scripts/wid_trace.py`), with homes scaled to that published total, nothing
@@ -60,7 +62,10 @@ is the survey's own figure for 2018.
 From 2018 to 2025 its figure grew 57% deeper (-EUR 155,600 to -244,800) as average wealth rose, while household loans in the ECB's accounts
 fell (EUR 156bn at the end of 2018, 134bn at the end of 2023).
 
+## Other countries
+
+The same test across the other survey countries (`../wid_homes.md`) finds homes cut like this in Poland and perhaps Estonia, not elsewhere.
+
 ## To check
 
-- The other countries whose dwellings total the paper takes from a stock without land. In Austria, Portugal and Greece the same recipe needed
-  homes at 0.85 to 1.11 times the survey's, so it does not show there.
+- Daly and Morgan (2021): what their dwellings figure counts.
