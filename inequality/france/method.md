@@ -43,3 +43,9 @@ The accounts point the same way: in the poorest tenth, debts are about 139% of a
 ## Not done
 
 - The fifths are not re-ranked. No top estimate is added beyond the sources' own: the survey's richest tenth holds 51%, the ECB accounts 54-55%.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 4,600 and a fifth less than +EUR 13,600. With the fifth's
+average, the poorest tenth averages between **-EUR 7,400 and +EUR 1,600** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. The limits cross zero.

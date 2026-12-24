@@ -42,3 +42,9 @@ purchase, so the step may be too large. Mortgages are not adjusted.
 
 The survey's richest tenth holds 54%. The Bundesbank's distributional accounts, which add the families the survey misses, have 60%. DIW's
 survey with an extra sample of large shareholders (2017, individuals) has 64% for the top tenth and 29% for the top 1%.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 800 and a fifth less than +EUR 7,100. With the fifth's
+average, the poorest tenth averages between **-EUR 28,500 and -EUR 22,200** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. Both limits are below zero.

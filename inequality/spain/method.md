@@ -35,3 +35,9 @@ zero: in the European tables, 5.3% of households are (2022 survey).
 - Other tenths need the household records, which require a registration.
 - The estimate is not on the site's page.
 - No rich list is added. The survey's richest tenth holds 53%.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 1,900 and a fifth less than +EUR 23,000. With the fifth's
+average, the poorest tenth averages between **-EUR 19,600 and +EUR 1,500** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. The Bank of Spain's own share for the tenth, above, is the better figure.

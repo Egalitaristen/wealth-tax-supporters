@@ -520,6 +520,8 @@ def load_fifths():
     for r in csv.DictReader(open(ROOT / "inequality" / "fifths.csv", encoding="utf-8", newline="")):
         c = out.setdefault(r["country"], dict(name=HFCS_NAMES[r["country"]], year=int(r["year"]), below=float(r["below_zero_pct"]), groups=[]))
         c["groups"].append([r["group"], int(r["mean"]), float(r["share_pct"])])
+    for r in csv.DictReader(open(ROOT / "inequality" / "tenth_limits.csv", encoding="utf-8", newline="")):
+        out[r["country"]]["tenth"] = [int(r["lowest"]), int(r["highest"])]
     return list(out.values())
 
 
@@ -2137,6 +2139,7 @@ def main():
     json.dump(load_tops(), open(out / "data" / "inequality-tops.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     for name in ("tenths", "adjustments", "fifths", "tops", "lines"):  # the downloads
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
+    shutil.copy(ROOT / "inequality" / "tenth_limits.csv", out / "data" / "wealth-inequality-tenth-limits.csv")
     shutil.copy(ROOT / "inequality" / "standard_basis.csv", out / "data" / "wealth-inequality-standard.csv")
     json.dump(dict(people=index, places=places), open(out / "data" / "index.json", "w", encoding="utf-8"),
               separators=(",", ":"), ensure_ascii=False)

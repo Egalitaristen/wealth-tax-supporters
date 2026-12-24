@@ -34,3 +34,9 @@ debts at about 125% of its assets, on a definition that leaves cars out.
 - No tenths: they need the survey's household records, obtained from the ECB on application.
 - Mortgages are not adjusted. The fifths are not re-ranked. No rich list is added.
 - Leasing is not recorded here.
+
+## The poorest tenth, limits
+
+In the European tables (2023 wave) a tenth of households have less than +EUR 4,600 and a fifth less than +EUR 24,700. With the fifth's
+average, the poorest tenth averages between **-EUR 14,100 and +EUR 4,600** (`../tenth_limits.csv`). These are limits on the
+survey as published: pensions and valuables counted, missed debt not added. Sampling error is not in them. The limits cross zero.

@@ -1,9 +1,14 @@
 """Net wealth by fifth for the countries in the ECB household survey, from the ECB's statistical tables (PDF), into inequality/fifths.csv.
 
-Needs pymupdf. Run it when the ECB publishes a new wave, after checking the file name and table pages below. The survey's groups are the four
+Also writes inequality/tenth_limits.csv: what the poorest tenth can average, from the fifth's mean and the 10th and 20th percentiles.
+The second tenth's mean lies between those two cut-off points, so the poorest tenth's is twice the fifth's mean less something in that
+range, and never above the 10th percentile. These are limits on the published figures; sampling error is not in them.
+
+Needs pymupdf. A path to the saved PDF may be given instead of fetching it. Run it when the ECB publishes a new wave, after checking the file name and table pages below. The survey's groups are the four
 lower fifths and the two top tenths, ranked within each country; nothing finer is published, so nothing finer is shown.
 """
 import csv
+import sys
 import urllib.request
 from pathlib import Path
 
@@ -12,8 +17,9 @@ import pymupdf
 WAVE = 2023
 URL = "https://www.ecb.europa.eu/home/pdf/research/hfcn/HFCS_Statistical_Tables_Wave_2023_October_2026.pdf"
 OUT = Path(__file__).resolve().parent.parent / "inequality" / "fifths.csv"
+LIMITS = OUT.with_name("tenth_limits.csv")
 GROUPS = [("Bottom 20%", 0.2), ("20-40%", 0.2), ("40-60%", 0.2), ("60-80%", 0.2), ("80-90%", 0.1), ("90-100%", 0.1)]
-MEANS_PAGE, NEGATIVE_PAGE = 8, 38  # table A4 (net wealth means) and table F3 (households with negative net wealth)
+MEANS_PAGE, NEGATIVE_PAGE, PERCENTILE_PAGE = 8, 38, 59  # tables A4 (net wealth means), F3 (households below zero) and J3 (percentiles)
 
 
 def table(page):
@@ -45,9 +51,12 @@ def table(page):
 
 
 def main():
-    request = urllib.request.Request(URL, headers={"User-Agent": "household-wealth-fetch/1.0"})
-    with urllib.request.urlopen(request, timeout=120) as r:
-        document = pymupdf.open(stream=r.read(), filetype="pdf")
+    if len(sys.argv) > 1:
+        document = pymupdf.open(sys.argv[1])
+    else:
+        request = urllib.request.Request(URL, headers={"User-Agent": "household-wealth-fetch/1.0"})
+        with urllib.request.urlopen(request, timeout=120) as r:
+            document = pymupdf.open(stream=r.read(), filetype="pdf")
     means, negative = table(document[MEANS_PAGE - 1]), table(document[NEGATIVE_PAGE - 1])
     total = next(v for k, v in means if k.endswith("All"))
     below = next(v for k, v in negative if k.endswith("All"))
@@ -70,6 +79,20 @@ def main():
         w.writeheader()
         w.writerows(rows)
     print(f"{len(rows)} rows, {len(rows) // len(GROUPS)} countries, written to {OUT}")
+    percentiles = {label: cells for label, cells in table(document[PERCENTILE_PAGE - 1]) if label in ("p10", "p20")}
+    limits = []
+    for r in rows:
+        if r["group"] != "Bottom 20%":
+            continue
+        p10, p20 = (round(percentiles[p][r["country"]] * 1000) for p in ("p10", "p20"))
+        lowest, highest = 2 * r["mean"] - p20, min(2 * r["mean"] - p10, p10)
+        assert p10 < p20 and lowest <= highest, (r["country"], p10, p20, r["mean"])
+        limits.append(dict(country=r["country"], year=WAVE, p10=p10, p20=p20, lowest=lowest, highest=highest))
+    with open(LIMITS, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, list(limits[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(limits)
+    print(f"limits for {len(limits)} countries written to {LIMITS}")
 
 
 if __name__ == "__main__":
