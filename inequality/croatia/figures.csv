@@ -1,0 +1,151 @@
+table,year,group,item,measure,value
+HNB 2023,2023,all,real assets,"mean among holders, thousand euro",181.9
+HNB 2023,2023,all,financial assets,"mean among holders, thousand euro",13.8
+HNB 2023,2023,all,total debt,"mean among holders, thousand euro",22.1
+HNB 2023,2023,all,net wealth,"mean, thousand euro",183.3
+HNB 2023,2023,0-20%,real assets,"mean among holders, thousand euro",20.9
+HNB 2023,2023,0-20%,financial assets,"mean among holders, thousand euro",4.2
+HNB 2023,2023,0-20%,total debt,"mean among holders, thousand euro",16.4
+HNB 2023,2023,0-20%,net wealth,"mean, thousand euro",16.9
+HNB 2023,2023,20-40%,real assets,"mean among holders, thousand euro",69.0
+HNB 2023,2023,20-40%,financial assets,"mean among holders, thousand euro",4.6
+HNB 2023,2023,20-40%,total debt,"mean among holders, thousand euro",19.5
+HNB 2023,2023,20-40%,net wealth,"mean, thousand euro",65.8
+HNB 2023,2023,40-60%,real assets,"mean among holders, thousand euro",116.1
+HNB 2023,2023,40-60%,financial assets,"mean among holders, thousand euro",8.6
+HNB 2023,2023,40-60%,total debt,"mean among holders, thousand euro",20.9
+HNB 2023,2023,40-60%,net wealth,"mean, thousand euro",117.6
+HNB 2023,2023,all,real assets,percent holding,97.1
+HNB 2023,2023,all,main residence,percent holding,86.9
+HNB 2023,2023,0-20%,real assets,percent holding,86.8
+HNB 2023,2023,0-20%,main residence,percent holding,46.7
+HNB 2023,2023,20-40%,real assets,percent holding,99.5
+HNB 2023,2023,20-40%,main residence,percent holding,95.3
+HNB 2023,2023,40-60%,real assets,percent holding,99.8
+HNB 2023,2023,40-60%,main residence,percent holding,97.9
+HNB 2023,2023,all,financial assets,percent holding,97.0
+HNB 2023,2023,all,voluntary pensions and life insurance,percent holding,8.1
+HNB 2023,2023,0-20%,financial assets,percent holding,92.8
+HNB 2023,2023,0-20%,voluntary pensions and life insurance,percent holding,5.2
+HNB 2023,2023,20-40%,financial assets,percent holding,98.4
+HNB 2023,2023,20-40%,voluntary pensions and life insurance,percent holding,6.8
+HNB 2023,2023,40-60%,financial assets,percent holding,97.0
+HNB 2023,2023,40-60%,voluntary pensions and life insurance,percent holding,5.5
+HNB 2023,2023,all,total debt,percent holding,30.3
+HNB 2023,2023,all,mortgage debt,percent holding,9.2
+HNB 2023,2023,all,non-mortgage debt,percent holding,24.2
+HNB 2023,2023,0-20%,total debt,percent holding,31.8
+HNB 2023,2023,0-20%,mortgage debt,percent holding,5.3
+HNB 2023,2023,0-20%,non-mortgage debt,percent holding,29.0
+HNB 2023,2023,20-40%,total debt,percent holding,38.1
+HNB 2023,2023,20-40%,mortgage debt,percent holding,13.6
+HNB 2023,2023,20-40%,non-mortgage debt,percent holding,30.3
+HNB 2023,2023,40-60%,total debt,percent holding,31.2
+HNB 2023,2023,40-60%,mortgage debt,percent holding,6.8
+HNB 2023,2023,40-60%,non-mortgage debt,percent holding,26.1
+HNB 2023,2023,all,non-mortgage debt,"mean among holders, thousand euro",10.1
+HNB 2023,2023,0-20%,non-mortgage debt,"mean among holders, thousand euro",8.6
+HNB 2023,2023,20-40%,non-mortgage debt,"mean among holders, thousand euro",6.9
+HNB 2023,2023,40-60%,non-mortgage debt,"mean among holders, thousand euro",12.9
+HNB 2023,2023,all,non-mortgage debt,"share of debt, percent",36.4
+HNB 2023,2023,0-20%,non-mortgage debt,"share of debt, percent",47.7
+HNB 2023,2023,20-40%,non-mortgage debt,"share of debt, percent",27.9
+HNB 2023,2023,40-60%,non-mortgage debt,"share of debt, percent",52.0
+HNB 2023,2023,all,real assets,"share of assets, percent",93.0
+HNB 2023,2023,all,main residence,"share of real assets, percent",71.6
+HNB 2023,2023,all,other property,"share of real assets, percent",17.9
+HNB 2023,2023,all,vehicles,"share of real assets, percent",4.3
+HNB 2023,2023,0-20%,real assets,"share of assets, percent",82.2
+HNB 2023,2023,0-20%,main residence,"share of real assets, percent",72.2
+HNB 2023,2023,0-20%,other property,"share of real assets, percent",8.6
+HNB 2023,2023,0-20%,vehicles,"share of real assets, percent",18.2
+HNB 2023,2023,20-40%,real assets,"share of assets, percent",93.8
+HNB 2023,2023,20-40%,main residence,"share of real assets, percent",87.2
+HNB 2023,2023,20-40%,other property,"share of real assets, percent",5.1
+HNB 2023,2023,20-40%,vehicles,"share of real assets, percent",6.7
+HNB 2023,2023,40-60%,real assets,"share of assets, percent",93.3
+HNB 2023,2023,40-60%,main residence,"share of real assets, percent",88.5
+HNB 2023,2023,40-60%,other property,"share of real assets, percent",4.9
+HNB 2023,2023,40-60%,vehicles,"share of real assets, percent",5.8
+HNB 2023,2023,all,financial assets,"share of assets, percent",7.0
+HNB 2023,2023,all,deposits,"share of financial assets, percent",78.5
+HNB 2023,2023,all,voluntary pensions and life insurance,"share of financial assets, percent",5.4
+HNB 2023,2023,0-20%,financial assets,"share of assets, percent",17.8
+HNB 2023,2023,0-20%,deposits,"share of financial assets, percent",87.6
+HNB 2023,2023,20-40%,financial assets,"share of assets, percent",6.2
+HNB 2023,2023,20-40%,deposits,"share of financial assets, percent",83.7
+HNB 2023,2023,40-60%,financial assets,"share of assets, percent",6.7
+HNB 2023,2023,40-60%,deposits,"share of financial assets, percent",86.3
+ECB tables,2023,all,"net wealth, p10",thousand euro,15.1
+ECB tables,2023,all,"net wealth, p20",thousand euro,43.5
+ECB tables,2023,all,"net wealth, p30",thousand euro,65.5
+ECB tables,2023,all,"net wealth, p40",thousand euro,88.3
+ECB tables,2023,all,"net wealth, p50",thousand euro,117.0
+ECB tables,2023,all,"net wealth, p60",thousand euro,150.0
+ECB tables,2023,all,"net wealth, p70",thousand euro,192.1
+ECB tables,2023,all,"net wealth, p80",thousand euro,264.5
+ECB tables,2023,all,"net wealth, p90",thousand euro,398.3
+ECB tables,2023,all,households below zero,percent,0.9
+ECB tables,2023,all,valuables,"share of real assets, percent",0.3
+ECB DWA,2023,_Z,F4X,million euro,11695.66
+ECB DWA,2023,_Z,F4X,euro thousand per household,8.05
+ECB DWA,2023,B50,F4X,million euro,3326.54
+ECB DWA,2023,B50,F4X,euro thousand per household,4.58
+ECB DWA,2023,_Z,F4B,million euro,11697.46
+ECB DWA,2023,_Z,F4B,euro thousand per household,8.05
+ECB DWA,2023,B50,F4B,million euro,4524.49
+ECB DWA,2023,B50,F4B,euro thousand per household,6.23
+ECB DWA,2023,_Z,NWA,million euro,165112.07
+ECB DWA,2023,_Z,NWA,euro thousand per household,113.62
+ECB DWA,2023,B50,NWA,million euro,14005.65
+ECB DWA,2023,B50,NWA,euro thousand per household,19.28
+PU 2026,2026,citizens,tax and contribution debt on the list,million euro,980.347
+PU 2026,2026,citizens,debtors on the list,count,26210
+PU 2026,2026,sole traders,tax and contribution debt on the list,million euro,230.868
+PU 2026,2026,sole traders,debtors on the list,count,4017
+PU 2026,2026,companies,tax and contribution debt on the list,million euro,543.529
+PU 2026,2026,companies,debtors on the list,count,1472
+tportal 2026,2026,citizens,blocked,count,194584
+tportal 2026,2026,citizens,principal owed,million euro,2970
+tportal 2026,2026,citizens,interest owed,million euro,1180
+index 2026,2026,citizens,principal owed to banks,million euro,630
+Eurostat,2025,all,households,thousand,1466.5
+wid-data,2013,p0p10,average net wealth per adult,euro,-4819.7
+wid-data,2017,p0p10,average net wealth per adult,euro,-13773.4
+wid-data,2018,p0p10,average net wealth per adult,euro,-6139.6
+wid-data,2023,p0p10,average net wealth per adult,euro,-7729.5
+wid-data,2025,p0p10,average net wealth per adult,euro,-9325.2
+wid-data,2013,p10p20,average net wealth per adult,euro,1010.9
+wid-data,2017,p10p20,average net wealth per adult,euro,4601.3
+wid-data,2018,p10p20,average net wealth per adult,euro,1286.0
+wid-data,2023,p10p20,average net wealth per adult,euro,1610.0
+wid-data,2025,p10p20,average net wealth per adult,euro,1944.0
+wid-data,2013,p0p50,average net wealth per adult,euro,4484.4
+wid-data,2017,p0p50,average net wealth per adult,euro,10441.7
+wid-data,2018,p0p50,average net wealth per adult,euro,5696.8
+wid-data,2023,p0p50,average net wealth per adult,euro,7056.7
+wid-data,2025,p0p50,average net wealth per adult,euro,8537.7
+wid-data,2013,p0p100,average net wealth per adult,euro,52766.3
+wid-data,2017,p0p100,average net wealth per adult,euro,64633.8
+wid-data,2018,p0p100,average net wealth per adult,euro,67190.7
+wid-data,2023,p0p100,average net wealth per adult,euro,84571.3
+wid-data,2025,p0p100,average net wealth per adult,euro,102104.1
+wid-data,2017,p0p1,share of net wealth,percent,-1.36
+wid-data,2017,p1p2,share of net wealth,percent,-0.42
+wid-data,2017,p2p3,share of net wealth,percent,-0.21
+wid-data,2017,p3p4,share of net wealth,percent,-0.1
+wid-data,2017,p4p5,share of net wealth,percent,-0.03
+wid-data,2017,p5p6,share of net wealth,percent,-0.01
+wid-data,2017,p6p7,share of net wealth,percent,0.0
+wid-data,2017,p7p8,share of net wealth,percent,0.0
+wid-data,2017,p8p9,share of net wealth,percent,0.0
+wid-data,2017,p9p10,share of net wealth,percent,0.0
+wid-data,2025,p0p10,"share of net wealth, Bulgaria",percent,-0.9
+wid-data,2025,p0p50,"share of net wealth, Bulgaria",percent,4.03
+wid-data,2025,p90p100,"share of net wealth, Bulgaria",percent,60.43
+wid-data,2025,p0p10,"share of net wealth, Romania",percent,-0.91
+wid-data,2025,p0p50,"share of net wealth, Romania",percent,4.18
+wid-data,2025,p90p100,"share of net wealth, Romania",percent,59.0
+wid-data,2025,p0p10,"share of net wealth, Lithuania",percent,-0.91
+wid-data,2025,p0p50,"share of net wealth, Lithuania",percent,4.2
+wid-data,2025,p90p100,"share of net wealth, Lithuania",percent,58.82
