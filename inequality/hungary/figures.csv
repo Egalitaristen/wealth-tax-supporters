@@ -1,0 +1,61 @@
+table,year,group,item,measure,value
+MNB first results,2023,tenth 1,non-financial assets,billion forint,946
+MNB first results,2023,tenth 1,financial assets,billion forint,885
+MNB first results,2023,tenth 1,insurance and pension reserves,billion forint,13
+MNB first results,2023,tenth 1,other receivables,billion forint,366
+MNB first results,2023,tenth 1,liabilities,billion forint,2119
+MNB first results,2023,tenth 1,loans owed,billion forint,1962
+MNB first results,2023,tenth 1,other liabilities,billion forint,157
+MNB first results,2023,tenth 1,net wealth,billion forint,-287
+MNB first results,2023,tenth 2,non-financial assets,billion forint,1916
+MNB first results,2023,tenth 2,financial assets,billion forint,1312
+MNB first results,2023,tenth 2,insurance and pension reserves,billion forint,69
+MNB first results,2023,tenth 2,other receivables,billion forint,403
+MNB first results,2023,tenth 2,liabilities,billion forint,849
+MNB first results,2023,tenth 2,loans owed,billion forint,676
+MNB first results,2023,tenth 2,other liabilities,billion forint,173
+MNB first results,2023,tenth 2,net wealth,billion forint,2379
+MNB first results,2023,all,non-financial assets,billion forint,166386
+MNB first results,2023,all,financial assets,billion forint,98243
+MNB first results,2023,all,insurance and pension reserves,billion forint,5783
+MNB first results,2023,all,other receivables,billion forint,6000
+MNB first results,2023,all,liabilities,billion forint,15690
+MNB first results,2023,all,loans owed,billion forint,13117
+MNB first results,2023,all,other liabilities,billion forint,2572
+MNB first results,2023,all,net wealth,billion forint,248940
+MNB first results,2023,tenth 3,net wealth,billion forint,5266
+MNB first results,2023,tenth 4,net wealth,billion forint,8006
+MNB first results,2023,tenth 5,net wealth,billion forint,10814
+MNB first results,2023,tenth 6,net wealth,billion forint,14177
+MNB first results,2023,tenth 7,net wealth,billion forint,18523
+MNB first results,2023,tenth 8,net wealth,billion forint,24825
+MNB first results,2023,tenth 9,net wealth,billion forint,37922
+MNB first results,2023,tenth 10,net wealth,billion forint,127315
+MNB publication,2014,tenth 1,"share of net wealth, matched to the financial accounts",percent,-0.9
+MNB publication,2014,tenth 1,"share of net wealth, survey as collected",percent,-0.8
+MNB publication,2017,tenth 1,"share of net wealth, matched to the financial accounts",percent,-0.2
+MNB publication,2017,tenth 1,"share of net wealth, survey as collected",percent,-0.3
+MNB publication,2020,tenth 1,"share of net wealth, matched to the financial accounts",percent,-0.1
+MNB publication,2020,tenth 1,"share of net wealth, survey as collected",percent,0.0
+MNB publication,2020,tenth 10,"share of net wealth, matched to the financial accounts",percent,50.6
+ECB tables,2023,0-20%,"net wealth, mean",thousand euro,4.9
+ECB tables,2023,20-40%,"net wealth, mean",thousand euro,40.0
+ECB tables,2023,40-60%,"net wealth, mean",thousand euro,77.0
+ECB tables,2023,60-80%,"net wealth, mean",thousand euro,133.0
+ECB tables,2023,80-90%,"net wealth, mean",thousand euro,226.4
+ECB tables,2023,90-100%,"net wealth, mean",thousand euro,598.4
+ECB tables,2023,all,"net wealth, mean",thousand euro,133.4
+ECB tables,2023,all,"net wealth, p10",thousand euro,5.1
+ECB tables,2023,all,"net wealth, p20",thousand euro,21.7
+ECB tables,2023,all,"net wealth, p50",thousand euro,76.1
+ECB tables,2023,all,households below zero,percent,3.4
+ECB tables,2023,all,valuables,"share of real assets, percent",0.4
+ECB tables,2023,0-20%,main residence,percent holding,43.8
+Eurostat,2023,all,households,thousand,4041.7
+ECB rate,2023,all,"forint per euro, 29 December",rate,382.8
+NAV yearbook,2023,debtors,"living individuals, not affected by IEV",billion forint,176.8
+NAV yearbook,2023,debtors,individuals affected by IEV,billion forint,315.3
+NAV yearbook,2023,debtors,"operating businesses, not affected by IEV",billion forint,303.4
+NAV yearbook,2023,debtors,operating businesses affected by IEV,billion forint,100.1
+NAV yearbook,2023,debtors,non-operating,billion forint,1244.3
+wid-data,2017,p0p10,share of net wealth,percent,-1.72
