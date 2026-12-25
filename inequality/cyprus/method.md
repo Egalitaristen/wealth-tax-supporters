@@ -4,6 +4,9 @@
 Bank tabulates it). It publishes fifths: the poorest averages **-EUR 12,400**, and 3.5% of households are below zero. **Grade C**: the figures
 count pensions and valuables, which our standard leaves out.
 
+**Coverage: the government-controlled south only.** The survey, the ECB's accounts, the household count and the tax total all leave out the
+north of the island, under the self-declared Turkish Republic of Northern Cyprus. Nothing here says anything about households there.
+
 **Our estimate** (`estimate.csv`):
 
 | | Deep | Central | Shallow |

@@ -10,4 +10,5 @@
 | Household loans held by debt buyers (EUR 9.3 billion at 30 June 2026) | Mostly unpaid. Whether the survey and the accounts count them in full is not known | Central Bank of Cyprus |
 | Car leases held by households | The debt the survey misses may include them | Central Bank of Cyprus |
 | The file WID loads for the distribution, and its choice of population | Our trace is by simulation | World Inequality Lab |
+| Households in the north of the island | Every figure here covers the government-controlled south only | Authorities in the north; not searched |
 | Rich households | The survey's top is likely too low | A rich list; not searched |

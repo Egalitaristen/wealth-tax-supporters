@@ -20,6 +20,6 @@
   "modelled": ["tenth1", "tenth2"]},
  {"folder": "slovenia", "code": "SI", "name": "Slovenia", "survey": "Banka Slovenije household survey 2023, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},
- {"folder": "cyprus", "code": "CY", "name": "Cyprus", "survey": "Central Bank of Cyprus household survey 2023, as the European Central Bank tabulates it", "grade": "C",
+ {"folder": "cyprus", "code": "CY", "name": "Cyprus", "survey": "Central Bank of Cyprus household survey 2023 of the government-controlled south only, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"]}
 ]
