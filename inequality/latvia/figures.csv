@@ -1,0 +1,170 @@
+table,year,group,item,measure,value
+LB table 15,2023,all,net wealth,"mean, thousand euro",108.1
+LB table 15,2023,all,total assets,"mean, thousand euro",115.5
+LB table 15,2023,all,total debt,"mean among the indebted, thousand euro",20.3
+LB table 15,2023,0-20%,net wealth,"mean, thousand euro",2.3
+LB table 15,2023,0-20%,total assets,"mean, thousand euro",4.9
+LB table 15,2023,0-20%,total debt,"mean among the indebted, thousand euro",8.0
+LB table 15,2023,20-40%,net wealth,"mean, thousand euro",22.0
+LB table 15,2023,20-40%,total assets,"mean, thousand euro",25.6
+LB table 15,2023,20-40%,total debt,"mean among the indebted, thousand euro",9.9
+LB table 15,2023,40-60%,net wealth,"mean, thousand euro",48.8
+LB table 15,2023,40-60%,total assets,"mean, thousand euro",52.2
+LB table 15,2023,40-60%,total debt,"mean among the indebted, thousand euro",11.1
+LB table 15,2023,60-80%,net wealth,"mean, thousand euro",86.1
+LB table 15,2023,60-80%,total assets,"mean, thousand euro",93.7
+LB table 15,2023,60-80%,total debt,"mean among the indebted, thousand euro",23.7
+LB table 15,2023,80-100%,net wealth,"mean, thousand euro",382.0
+LB table 15,2023,80-100%,total assets,"mean, thousand euro",402.0
+LB table 15,2023,80-100%,total debt,"mean among the indebted, thousand euro",38.7
+LB table 8,2023,all,main residence,"share of assets, percent",47.0
+LB table 8,2023,all,other property,"share of assets, percent",27.2
+LB table 8,2023,all,other real assets,"share of assets, percent",16.9
+LB table 8,2023,all,deposits,"share of assets, percent",7.7
+LB table 8,2023,all,voluntary pensions and life insurance,"share of assets, percent",0.8
+LB table 8,2023,all,other financial assets,"share of assets, percent",0.4
+LB table 8,2023,0-20%,main residence,"share of assets, percent",34.7
+LB table 8,2023,0-20%,other property,"share of assets, percent",10.6
+LB table 8,2023,0-20%,other real assets,"share of assets, percent",28.1
+LB table 8,2023,0-20%,deposits,"share of assets, percent",21.5
+LB table 8,2023,0-20%,voluntary pensions and life insurance,"share of assets, percent",3.9
+LB table 8,2023,0-20%,other financial assets,"share of assets, percent",1.2
+LB table 8,2023,20-40%,main residence,"share of assets, percent",63.9
+LB table 8,2023,20-40%,other property,"share of assets, percent",12.5
+LB table 8,2023,20-40%,other real assets,"share of assets, percent",13.0
+LB table 8,2023,20-40%,deposits,"share of assets, percent",9.2
+LB table 8,2023,20-40%,voluntary pensions and life insurance,"share of assets, percent",1.1
+LB table 8,2023,20-40%,other financial assets,"share of assets, percent",0.3
+LB table 8,2023,40-60%,main residence,"share of assets, percent",60.1
+LB table 8,2023,40-60%,other property,"share of assets, percent",15.5
+LB table 8,2023,40-60%,other real assets,"share of assets, percent",12.8
+LB table 8,2023,40-60%,deposits,"share of assets, percent",10.5
+LB table 8,2023,40-60%,voluntary pensions and life insurance,"share of assets, percent",0.9
+LB table 8,2023,40-60%,other financial assets,"share of assets, percent",0.2
+LB table 8,2023,60-80%,main residence,"share of assets, percent",52.0
+LB table 8,2023,60-80%,other property,"share of assets, percent",23.8
+LB table 8,2023,60-80%,other real assets,"share of assets, percent",10.9
+LB table 8,2023,60-80%,deposits,"share of assets, percent",11.6
+LB table 8,2023,60-80%,voluntary pensions and life insurance,"share of assets, percent",1.1
+LB table 8,2023,60-80%,other financial assets,"share of assets, percent",0.6
+LB table 8,2023,80-100%,main residence,"share of assets, percent",43.3
+LB table 8,2023,80-100%,other property,"share of assets, percent",30.7
+LB table 8,2023,80-100%,other real assets,"share of assets, percent",18.9
+LB table 8,2023,80-100%,deposits,"share of assets, percent",6.1
+LB table 8,2023,80-100%,voluntary pensions and life insurance,"share of assets, percent",0.6
+LB table 8,2023,80-100%,other financial assets,"share of assets, percent",0.4
+LB table 4,2023,all,vehicles,"share of real assets, percent",6.3
+LB table 4,2023,all,business,"share of real assets, percent",12.0
+LB table 4,2023,0-20%,vehicles,"share of real assets, percent",31.8
+LB table 4,2023,0-20%,business,"share of real assets, percent",3.3
+LB table 4,2023,20-40%,vehicles,"share of real assets, percent",11.8
+LB table 4,2023,40-60%,vehicles,"share of real assets, percent",11.8
+LB table 4,2023,40-60%,business,"share of real assets, percent",2.4
+LB table 4,2023,60-80%,vehicles,"share of real assets, percent",10.7
+LB table 4,2023,60-80%,business,"share of real assets, percent",1.5
+LB table 4,2023,80-100%,vehicles,"share of real assets, percent",4.1
+LB table 4,2023,80-100%,business,"share of real assets, percent",16.1
+LB table 7,2023,all,voluntary pensions and life insurance,"share of financial assets, percent",8.56
+LB table 7,2023,0-20%,voluntary pensions and life insurance,"share of financial assets, percent",14.8
+LB table 7,2023,20-40%,voluntary pensions and life insurance,"share of financial assets, percent",10.1
+LB table 7,2023,40-60%,voluntary pensions and life insurance,"share of financial assets, percent",8.1
+LB table 7,2023,60-80%,voluntary pensions and life insurance,"share of financial assets, percent",8.2
+LB table 7,2023,80-100%,voluntary pensions and life insurance,"share of financial assets, percent",8.4
+LB table 9,2023,all,total debt,percent holding,36.34
+LB table 9,2023,all,mortgage debt,percent holding,13.55
+LB table 9,2023,all,non-mortgage debt,percent holding,29.96
+LB table 9,2023,0-20%,total debt,percent holding,32.5
+LB table 9,2023,0-20%,mortgage debt,percent holding,2.4
+LB table 9,2023,0-20%,non-mortgage debt,percent holding,32.5
+LB table 9,2023,20-40%,total debt,percent holding,35.5
+LB table 9,2023,20-40%,mortgage debt,percent holding,9.4
+LB table 9,2023,20-40%,non-mortgage debt,percent holding,30.4
+LB table 9,2023,40-60%,total debt,percent holding,30.1
+LB table 9,2023,40-60%,mortgage debt,percent holding,9.7
+LB table 9,2023,40-60%,non-mortgage debt,percent holding,25.0
+LB table 9,2023,60-80%,total debt,percent holding,32.1
+LB table 9,2023,60-80%,mortgage debt,percent holding,15.5
+LB table 9,2023,60-80%,non-mortgage debt,percent holding,23.1
+LB table 9,2023,80-100%,total debt,percent holding,51.6
+LB table 9,2023,80-100%,mortgage debt,percent holding,30.9
+LB table 9,2023,80-100%,non-mortgage debt,percent holding,38.8
+LB table 10A,2023,all,mortgage debt,"mean among the indebted, thousand euro",39.92
+LB table 10A,2023,all,non-mortgage debt,"mean among the indebted, thousand euro",6.62
+LB table 10A,2023,0-20%,mortgage debt,"mean among the indebted, thousand euro",32.4
+LB table 10A,2023,0-20%,non-mortgage debt,"mean among the indebted, thousand euro",5.6
+LB table 10A,2023,20-40%,mortgage debt,"mean among the indebted, thousand euro",25.2
+LB table 10A,2023,20-40%,non-mortgage debt,"mean among the indebted, thousand euro",3.8
+LB table 10A,2023,40-60%,mortgage debt,"mean among the indebted, thousand euro",23.6
+LB table 10A,2023,40-60%,non-mortgage debt,"mean among the indebted, thousand euro",4.2
+LB table 10A,2023,60-80%,mortgage debt,"mean among the indebted, thousand euro",40.1
+LB table 10A,2023,60-80%,non-mortgage debt,"mean among the indebted, thousand euro",6.1
+LB table 10A,2023,80-100%,mortgage debt,"mean among the indebted, thousand euro",50.2
+LB table 10A,2023,80-100%,non-mortgage debt,"mean among the indebted, thousand euro",11.6
+LB table 11,2023,all,mortgage debt,"share of debt, percent",73.17
+LB table 11,2023,all,non-mortgage debt,"share of debt, percent",26.83
+LB table 11,2023,0-20%,mortgage debt,"share of debt, percent",29.9
+LB table 11,2023,0-20%,non-mortgage debt,"share of debt, percent",70.1
+LB table 11,2023,20-40%,mortgage debt,"share of debt, percent",67.2
+LB table 11,2023,20-40%,non-mortgage debt,"share of debt, percent",32.8
+LB table 11,2023,40-60%,mortgage debt,"share of debt, percent",67.8
+LB table 11,2023,40-60%,non-mortgage debt,"share of debt, percent",32.2
+LB table 11,2023,60-80%,mortgage debt,"share of debt, percent",81.4
+LB table 11,2023,60-80%,non-mortgage debt,"share of debt, percent",18.6
+LB table 11,2023,80-100%,mortgage debt,"share of debt, percent",77.5
+LB table 11,2023,80-100%,non-mortgage debt,"share of debt, percent",22.5
+ECB tables,2023,all,"net wealth, p10",thousand euro,1.5
+ECB tables,2023,all,"net wealth, p20",thousand euro,11.3
+ECB tables,2023,all,"net wealth, p30",thousand euro,21.9
+ECB tables,2023,all,"net wealth, p40",thousand euro,33.6
+ECB tables,2023,all,"net wealth, p50",thousand euro,49.2
+ECB tables,2023,all,"net wealth, p60",thousand euro,65.1
+ECB tables,2023,all,"net wealth, p70",thousand euro,84.4
+ECB tables,2023,all,"net wealth, p80",thousand euro,115.5
+ECB tables,2023,all,"net wealth, p90",thousand euro,175.0
+ECB tables,2023,all,households below zero,percent,2.0
+ECB tables,2023,all,valuables,"share of real assets, percent",0.2
+ECB DWA,2023,_Z,F4X,million euro,1192.16
+ECB DWA,2023,_Z,F4X,euro thousand per household,1.41
+ECB DWA,2023,B50,F4X,million euro,416.95
+ECB DWA,2023,B50,F4X,euro thousand per household,0.98
+ECB DWA,2023,_Z,F4B,million euro,5820.44
+ECB DWA,2023,_Z,F4B,euro thousand per household,6.87
+ECB DWA,2023,B50,F4B,million euro,1046.95
+ECB DWA,2023,B50,F4B,euro thousand per household,2.47
+ECB DWA,2023,_Z,NWA,million euro,102868.31
+ECB DWA,2023,_Z,NWA,euro thousand per household,121.48
+ECB DWA,2023,B50,NWA,million euro,7328.49
+ECB DWA,2023,B50,NWA,euro thousand per household,17.29
+VID 2026,2026,all debtors,total,million euro,813.11607
+VID 2026,2026,all debtors,realistically uncollectable,million euro,312.76629
+VID 2026,2026,all debtors,"suspended, debtor insolvent",million euro,197.31178
+VID 2026,2026,all debtors,social insurance contributions,million euro,175.89181
+tv3.lv 2026,2026,individuals,tax debt,million euro,256.31
+tv3.lv 2026,2026,companies,tax debt,million euro,578.15
+Eurostat,2025,all,households,thousand,888.0
+wid-data,2014,p0p10,average net wealth per adult,euro,-8354.2
+wid-data,2017,p0p10,average net wealth per adult,euro,-3413.4
+wid-data,2023,p0p10,average net wealth per adult,euro,-4245.5
+wid-data,2025,p0p10,average net wealth per adult,euro,-4987.0
+wid-data,2014,p10p20,average net wealth per adult,euro,794.2
+wid-data,2017,p10p20,average net wealth per adult,euro,892.7
+wid-data,2023,p10p20,average net wealth per adult,euro,1109.6
+wid-data,2025,p10p20,average net wealth per adult,euro,1309.9
+wid-data,2014,p0p50,average net wealth per adult,euro,2205.0
+wid-data,2017,p0p50,average net wealth per adult,euro,6090.6
+wid-data,2023,p0p50,average net wealth per adult,euro,7567.9
+wid-data,2025,p0p50,average net wealth per adult,euro,8954.3
+wid-data,2014,p0p100,average net wealth per adult,euro,39031.6
+wid-data,2017,p0p100,average net wealth per adult,euro,51751.9
+wid-data,2023,p0p100,average net wealth per adult,euro,64375.0
+wid-data,2025,p0p100,average net wealth per adult,euro,75620.0
+wid-data,2017,p0p1,share of net wealth,percent,-0.52
+wid-data,2017,p1p2,share of net wealth,percent,-0.07
+wid-data,2017,p2p3,share of net wealth,percent,-0.04
+wid-data,2017,p3p4,share of net wealth,percent,-0.02
+wid-data,2017,p4p5,share of net wealth,percent,-0.01
+wid-data,2017,p5p6,share of net wealth,percent,0.0
+wid-data,2017,p6p7,share of net wealth,percent,0.0
+wid-data,2017,p7p8,share of net wealth,percent,0.0
+wid-data,2017,p8p9,share of net wealth,percent,0.0
+wid-data,2017,p9p10,share of net wealth,percent,0.0
