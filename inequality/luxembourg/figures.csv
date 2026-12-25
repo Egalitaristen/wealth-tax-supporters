@@ -47,3 +47,5 @@ ECB tables 2017,2017,all,"net wealth, p20",thousand euro,46.8
 ECB tables 2017,2017,all,"poorest fifth, net wealth, mean",thousand euro,9.2
 ECB tables 2017,2017,all,households,thousand,246.1
 wid-data,2017,p0p10,share of net wealth,percent,-1.48
+wid-data,2023,p0p10,share of net wealth,percent,-1.53
+wid-data,2023,p90p100,share of net wealth,percent,59.11

@@ -20,8 +20,9 @@ simulation is not the records. The records would settle it.
 
 ## 2. The top
 
-The central bank's richest tenth holds 51% of net wealth at the end of 2023, with a rich list. WID's figure for the same year was not read.
+The central bank's richest tenth holds 51% of net wealth at the end of 2023, with a rich list. WID's has 67% for 2023, but that is 2017's carried
+forward: WID marks 2014 to 2017 as data, so its poorest tenth for 2023 (-1.72%) is 2017's too.
 
 ## To check
 
-1. WID's 2023 figures and its ten percentiles for 2017, when its site answers.
+1. WID's ten bottom percentiles for 2017.

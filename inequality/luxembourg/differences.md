@@ -16,7 +16,12 @@ WID ranks adults with wealth split equally; the survey ranks households.
 **Unknown:** why. WID publishes no debt or financial-asset series for Luxembourg, so its steps cannot be repeated as for other countries
 (`../wid_homes.md`).
 
+## 2. Old data carried forward
+
+**Confirmed** (wid.world, read 25 December 2026): WID marks 2010 to 2018 as data. Its figure for 2023 (-1.53%) is 2018's carried forward.
+Its richest tenth then holds 59% against the survey's 47%.
+
 ## To check
 
-1. WID's later years and its ten bottom percentiles.
+1. WID's ten bottom percentiles.
 2. The household records of 2017.

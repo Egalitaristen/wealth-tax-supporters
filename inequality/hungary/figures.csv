@@ -59,3 +59,5 @@ NAV yearbook,2023,debtors,"operating businesses, not affected by IEV",billion fo
 NAV yearbook,2023,debtors,operating businesses affected by IEV,billion forint,100.1
 NAV yearbook,2023,debtors,non-operating,billion forint,1244.3
 wid-data,2017,p0p10,share of net wealth,percent,-1.72
+wid-data,2023,p0p10,share of net wealth,percent,-1.72
+wid-data,2023,p90p100,share of net wealth,percent,66.9

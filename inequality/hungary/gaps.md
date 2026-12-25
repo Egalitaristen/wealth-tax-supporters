@@ -7,4 +7,4 @@
 | Whether "other liabilities" include tax arrears | The unpaid-tax step may count a little twice | Magyar Nemzeti Bank |
 | Which of individuals' arrears can be collected | All outstanding arrears are taken | Tax and Customs Administration |
 | Household loans sold to debt collectors | Whether they are in "loans" is not checked | Magyar Nemzeti Bank |
-| WID's 2023 figures and percentiles | The comparison stops at 2017 | World Inequality Database |
+| WID's ten bottom percentiles | The recipe test rests on the whole tenth alone | World Inequality Database |
