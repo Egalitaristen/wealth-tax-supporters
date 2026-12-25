@@ -75,7 +75,7 @@ assets almost seven times over.
 
 ## To check
 
-1. The same single-year gap for Croatia, when its file is built.
+1. Croatia shows the same single-year gap (`../croatia/differences.md`).
 2. The household records of the survey WID used, to repeat its steps on households that exist.
 
 **Prices.** WID's euro figures are in 2025 prices. The trace compares shares, which prices do not move.
