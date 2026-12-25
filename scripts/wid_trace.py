@@ -30,6 +30,15 @@ IRISH_GRID = (0.40, 0.55, 0.70, 1.00, 1.25)
 
 def inputs(country):
     """Households as the last survey WID uses records them, and what else the recipe needs."""
+    if country == "estonia":
+        import wid_homes  # imported here: wid_homes imports this module
+        with open(ROOT / "wid_homes_inputs.csv", encoding="utf-8", newline="") as f:
+            r = next(r for r in csv.DictReader(f) if r["country"] == "EE")
+        x, ratios = wid_homes.recipe(r, wid_homes.calibrate(r)[-1])  # totals already per adult in the survey year's euros
+        # WID's ten percentiles for 2017 (wid.world), each as a multiple of the average adult
+        wid = [-1.35, -0.70, -0.47, -0.36, -0.27, -0.20, -0.15, -0.10, -0.07, -0.05]
+        return dict(x, wid=wid, wid_net=1.0, year=2017, grid=IRISH_GRID, price_variants=False,
+                    dwellings_without_land=ratios["without_land"], dwellings_with_land=ratios["with_land"])
     if country == "greece":
         y = greece.YEARS[2018]
         greece.N = N
@@ -90,7 +99,7 @@ def solve(x, target, **kwargs):
 
 
 def main():
-    for country in ("austria", "portugal", "greece", "ireland"):
+    for country in ("austria", "portugal", "greece", "ireland", "estonia"):
         x = inputs(country)
         target = sum(x["wid"]) / 10 / x["wid_net"]
         rows = []
@@ -104,6 +113,8 @@ def main():
             add("homes at a set value", homes)
         if x.get("dwellings_without_land"):  # not fitted: a published total
             add("homes scaled to dwellings without land", x["dwellings_without_land"])
+        if x.get("dwellings_with_land"):
+            add("homes scaled to dwellings with land", x["dwellings_with_land"])
         if x.get("as_published"):
             for name, homes in (("without land", x["dwellings_without_land"]), ("at market value", 1.0)):
                 tenth, shares, financial, debt = build(dict(x, households=x["as_published"]), homes)

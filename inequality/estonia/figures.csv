@@ -1,0 +1,289 @@
+table,year,group,item,measure,value
+ECB tables,2024,0-20%,"net wealth, mean",thousand euro,6.1
+ECB tables,2024,20-40%,"net wealth, mean",thousand euro,47.2
+ECB tables,2024,40-60%,"net wealth, mean",thousand euro,103.9
+ECB tables,2024,60-80%,"net wealth, mean",thousand euro,188.3
+ECB tables,2024,80-90%,"net wealth, mean",thousand euro,324.6
+ECB tables,2024,90-100%,"net wealth, mean",thousand euro,1085.9
+ECB tables,2024,all,"net wealth, mean",thousand euro,209.9
+ECB tables,2024,all,"net wealth, p10",thousand euro,6.0
+ECB tables,2024,all,"net wealth, p20",thousand euro,23.1
+ECB tables,2024,all,"net wealth, p30",thousand euro,46.6
+ECB tables,2024,all,"net wealth, p40",thousand euro,74.6
+ECB tables,2024,all,"net wealth, p50",thousand euro,103.3
+ECB tables,2024,all,"net wealth, p60",thousand euro,137.9
+ECB tables,2024,all,"net wealth, p70",thousand euro,180.4
+ECB tables,2024,all,"net wealth, p80",thousand euro,262.8
+ECB tables,2024,all,"net wealth, p90",thousand euro,405.1
+ECB tables,2024,all,"total assets, mean",thousand euro,227.1
+ECB tables,2024,indebted,"total debt, mean",thousand euro,32.9
+ECB tables,2024,all,households with debt,percent,52.1
+ECB tables,2024,all,mortgage debt,"share of debt, percent",86.9
+ECB tables,2024,all,non-mortgage debt,"share of debt, percent",13.1
+ECB tables,2024,all,real assets,"share of assets, percent",80.6
+ECB tables,2024,all,financial assets,"share of assets, percent",19.4
+ECB tables,2024,all,main residence,"share of real assets, percent",55.5
+ECB tables,2024,all,other property,"share of real assets, percent",22.4
+ECB tables,2024,all,vehicles,"share of real assets, percent",3.4
+ECB tables,2024,all,valuables,"share of real assets, percent",0.6
+ECB tables,2024,all,business,"share of real assets, percent",18.1
+ECB tables,2024,all,deposits,"share of financial assets, percent",43.2
+ECB tables,2024,all,mutual funds,"share of financial assets, percent",4.1
+ECB tables,2024,all,shares,"share of financial assets, percent",8.5
+ECB tables,2024,all,money owed,"share of financial assets, percent",0.7
+ECB tables,2024,all,voluntary pensions and life insurance,"share of financial assets, percent",28.0
+ECB tables,2024,all,other financial assets,"share of financial assets, percent",15.0
+ECB tables,2024,all,voluntary pensions and life insurance,percent holding,56.2
+ECB tables,2024,all,main residence,percent holding,78.2
+ECB tables,2024,all,vehicles,percent holding,58.2
+ECB tables,2024,all,non-mortgage debt,percent holding,40.7
+ECB tables,2024,all,home mortgage,percent holding,24.1
+ECB tables,2024,0-20%,main residence,percent holding,28.2
+ECB tables,2024,all,households below zero,percent,2.6
+ECB tables,2024,renters,households below zero,percent,9.8
+ECB tables,2024,outright owners,households below zero,percent,0.5
+ECB tables,2024,owners with mortgage,households below zero,percent,0.8
+EP database,2017,0-20%,net wealth,"thousand euro, median among holders",0.4
+EP database,2017,0-20%,net wealth,"share of the total, percent",0.1
+EP database,2017,20-40%,net wealth,"thousand euro, median among holders",17.5
+EP database,2017,20-40%,net wealth,"share of the total, percent",3.2
+EP database,2017,40-60%,net wealth,"thousand euro, median among holders",47.7
+EP database,2017,40-60%,net wealth,"share of the total, percent",8.5
+EP database,2017,60-80%,net wealth,"thousand euro, median among holders",85.4
+EP database,2017,60-80%,net wealth,"share of the total, percent",15.7
+EP database,2017,80-100%,net wealth,"thousand euro, median among holders",222.8
+EP database,2017,80-100%,net wealth,"share of the total, percent",72.5
+EP database,2017,all,net wealth,"thousand euro, median among holders",47.7
+EP database,2021,0-20%,net wealth,"thousand euro, median among holders",2.6
+EP database,2021,0-20%,net wealth,"share of the total, percent",0.4
+EP database,2021,20-40%,net wealth,"thousand euro, median among holders",27.2
+EP database,2021,20-40%,net wealth,"share of the total, percent",3.5
+EP database,2021,40-60%,net wealth,"thousand euro, median among holders",66.4
+EP database,2021,40-60%,net wealth,"share of the total, percent",8.4
+EP database,2021,60-80%,net wealth,"thousand euro, median among holders",118.5
+EP database,2021,60-80%,net wealth,"share of the total, percent",15.2
+EP database,2021,80-100%,net wealth,"thousand euro, median among holders",284.0
+EP database,2021,80-100%,net wealth,"share of the total, percent",72.5
+EP database,2021,all,net wealth,"thousand euro, median among holders",66.2
+EP database,2024,0-20%,net wealth,"thousand euro, median among holders",6.0
+EP database,2024,0-20%,net wealth,"share of the total, percent",0.6
+EP database,2024,20-40%,net wealth,"thousand euro, median among holders",46.7
+EP database,2024,20-40%,net wealth,"share of the total, percent",4.5
+EP database,2024,40-60%,net wealth,"thousand euro, median among holders",103.3
+EP database,2024,40-60%,net wealth,"share of the total, percent",9.9
+EP database,2024,60-80%,net wealth,"thousand euro, median among holders",180.5
+EP database,2024,60-80%,net wealth,"share of the total, percent",18.0
+EP database,2024,80-100%,net wealth,"thousand euro, median among holders",405.4
+EP database,2024,80-100%,net wealth,"share of the total, percent",67.1
+EP database,2024,all,net wealth,"thousand euro, median among holders",103.3
+EP database,2017,0-20%,total assets,"thousand euro, median among holders",1.4
+EP database,2017,0-20%,total assets,"share of the total, percent",0.7
+EP database,2017,20-40%,total assets,"thousand euro, median among holders",20.3
+EP database,2017,20-40%,total assets,"share of the total, percent",4.0
+EP database,2017,40-60%,total assets,"thousand euro, median among holders",53.7
+EP database,2017,40-60%,total assets,"share of the total, percent",9.7
+EP database,2017,60-80%,total assets,"thousand euro, median among holders",92.1
+EP database,2017,60-80%,total assets,"share of the total, percent",16.0
+EP database,2017,80-100%,total assets,"thousand euro, median among holders",245.2
+EP database,2017,80-100%,total assets,"share of the total, percent",69.6
+EP database,2017,all,total assets,"thousand euro, median among holders",57.3
+EP database,2021,0-20%,total assets,"thousand euro, median among holders",4.6
+EP database,2021,0-20%,total assets,"share of the total, percent",0.9
+EP database,2021,20-40%,total assets,"thousand euro, median among holders",31.6
+EP database,2021,20-40%,total assets,"share of the total, percent",4.7
+EP database,2021,40-60%,total assets,"thousand euro, median among holders",73.6
+EP database,2021,40-60%,total assets,"share of the total, percent",9.4
+EP database,2021,60-80%,total assets,"thousand euro, median among holders",128.8
+EP database,2021,60-80%,total assets,"share of the total, percent",15.8
+EP database,2021,80-100%,total assets,"thousand euro, median among holders",315.1
+EP database,2021,80-100%,total assets,"share of the total, percent",69.3
+EP database,2021,all,total assets,"thousand euro, median among holders",78.6
+EP database,2024,0-20%,total assets,"thousand euro, median among holders",7.4
+EP database,2024,0-20%,total assets,"share of the total, percent",1.1
+EP database,2024,20-40%,total assets,"thousand euro, median among holders",50.7
+EP database,2024,20-40%,total assets,"share of the total, percent",4.8
+EP database,2024,40-60%,total assets,"thousand euro, median among holders",111.6
+EP database,2024,40-60%,total assets,"share of the total, percent",10.6
+EP database,2024,60-80%,total assets,"thousand euro, median among holders",197.1
+EP database,2024,60-80%,total assets,"share of the total, percent",18.4
+EP database,2024,80-100%,total assets,"thousand euro, median among holders",440.9
+EP database,2024,80-100%,total assets,"share of the total, percent",65.0
+EP database,2024,all,total assets,"thousand euro, median among holders",115.5
+EP database,2017,0-20%,financial assets,"thousand euro, median among holders",0.1
+EP database,2017,0-20%,financial assets,"share of the total, percent",1.4
+EP database,2017,20-40%,financial assets,"thousand euro, median among holders",1.7
+EP database,2017,20-40%,financial assets,"share of the total, percent",6.2
+EP database,2017,40-60%,financial assets,"thousand euro, median among holders",2.7
+EP database,2017,40-60%,financial assets,"share of the total, percent",9.7
+EP database,2017,60-80%,financial assets,"thousand euro, median among holders",7.2
+EP database,2017,60-80%,financial assets,"share of the total, percent",17.7
+EP database,2017,80-100%,financial assets,"thousand euro, median among holders",15.4
+EP database,2017,80-100%,financial assets,"share of the total, percent",65.0
+EP database,2017,all,financial assets,"thousand euro, median among holders",2.8
+EP database,2021,0-20%,financial assets,"thousand euro, median among holders",0.6
+EP database,2021,0-20%,financial assets,"share of the total, percent",1.5
+EP database,2021,20-40%,financial assets,"thousand euro, median among holders",2.9
+EP database,2021,20-40%,financial assets,"share of the total, percent",4.9
+EP database,2021,40-60%,financial assets,"thousand euro, median among holders",5.6
+EP database,2021,40-60%,financial assets,"share of the total, percent",8.4
+EP database,2021,60-80%,financial assets,"thousand euro, median among holders",12.9
+EP database,2021,60-80%,financial assets,"share of the total, percent",17.4
+EP database,2021,80-100%,financial assets,"thousand euro, median among holders",30.1
+EP database,2021,80-100%,financial assets,"share of the total, percent",67.8
+EP database,2021,all,financial assets,"thousand euro, median among holders",5.1
+EP database,2024,0-20%,financial assets,"thousand euro, median among holders",1.5
+EP database,2024,0-20%,financial assets,"share of the total, percent",1.8
+EP database,2024,20-40%,financial assets,"thousand euro, median among holders",6.0
+EP database,2024,20-40%,financial assets,"share of the total, percent",5.0
+EP database,2024,40-60%,financial assets,"thousand euro, median among holders",17.8
+EP database,2024,40-60%,financial assets,"share of the total, percent",10.5
+EP database,2024,60-80%,financial assets,"thousand euro, median among holders",33.5
+EP database,2024,60-80%,financial assets,"share of the total, percent",19.7
+EP database,2024,80-100%,financial assets,"thousand euro, median among holders",60.9
+EP database,2024,80-100%,financial assets,"share of the total, percent",63.1
+EP database,2024,all,financial assets,"thousand euro, median among holders",13.9
+EP database,2017,0-20%,deposits,"thousand euro, median among holders",0.1
+EP database,2017,0-20%,deposits,"share of the total, percent",1.4
+EP database,2017,20-40%,deposits,"thousand euro, median among holders",1.3
+EP database,2017,20-40%,deposits,"share of the total, percent",7.7
+EP database,2017,40-60%,deposits,"thousand euro, median among holders",1.6
+EP database,2017,40-60%,deposits,"share of the total, percent",11.6
+EP database,2017,60-80%,deposits,"thousand euro, median among holders",4.8
+EP database,2017,60-80%,deposits,"share of the total, percent",21.6
+EP database,2017,80-100%,deposits,"thousand euro, median among holders",11.0
+EP database,2017,80-100%,deposits,"share of the total, percent",57.7
+EP database,2017,all,deposits,"thousand euro, median among holders",1.9
+EP database,2021,0-20%,deposits,"thousand euro, median among holders",0.5
+EP database,2021,0-20%,deposits,"share of the total, percent",1.8
+EP database,2021,20-40%,deposits,"thousand euro, median among holders",2.4
+EP database,2021,20-40%,deposits,"share of the total, percent",6.3
+EP database,2021,40-60%,deposits,"thousand euro, median among holders",4.8
+EP database,2021,40-60%,deposits,"share of the total, percent",11.0
+EP database,2021,60-80%,deposits,"thousand euro, median among holders",8.8
+EP database,2021,60-80%,deposits,"share of the total, percent",20.3
+EP database,2021,80-100%,deposits,"thousand euro, median among holders",20.3
+EP database,2021,80-100%,deposits,"share of the total, percent",60.6
+EP database,2021,all,deposits,"thousand euro, median among holders",4.3
+EP database,2024,0-20%,deposits,"thousand euro, median among holders",0.3
+EP database,2024,0-20%,deposits,"share of the total, percent",1.9
+EP database,2024,20-40%,deposits,"thousand euro, median among holders",2.4
+EP database,2024,20-40%,deposits,"share of the total, percent",6.9
+EP database,2024,40-60%,deposits,"thousand euro, median among holders",6.6
+EP database,2024,40-60%,deposits,"share of the total, percent",13.8
+EP database,2024,60-80%,deposits,"thousand euro, median among holders",12.1
+EP database,2024,60-80%,deposits,"share of the total, percent",25.7
+EP database,2024,80-100%,deposits,"thousand euro, median among holders",16.8
+EP database,2024,80-100%,deposits,"share of the total, percent",51.7
+EP database,2024,all,deposits,"thousand euro, median among holders",4.5
+EP database,2017,0-20%,total debt,"thousand euro, median among holders",1.3
+EP database,2017,0-20%,total debt,"share of the total, percent",6.8
+EP database,2017,20-40%,total debt,"thousand euro, median among holders",3.4
+EP database,2017,20-40%,total debt,"share of the total, percent",12.4
+EP database,2017,40-60%,total debt,"thousand euro, median among holders",7.4
+EP database,2017,40-60%,total debt,"share of the total, percent",21.8
+EP database,2017,60-80%,total debt,"thousand euro, median among holders",6.2
+EP database,2017,60-80%,total debt,"share of the total, percent",19.8
+EP database,2017,80-100%,total debt,"thousand euro, median among holders",12.8
+EP database,2017,80-100%,total debt,"share of the total, percent",39.2
+EP database,2017,all,total debt,"thousand euro, median among holders",4.9
+EP database,2021,0-20%,total debt,"thousand euro, median among holders",4.4
+EP database,2021,0-20%,total debt,"share of the total, percent",6.0
+EP database,2021,20-40%,total debt,"thousand euro, median among holders",10.8
+EP database,2021,20-40%,total debt,"share of the total, percent",16.3
+EP database,2021,40-60%,total debt,"thousand euro, median among holders",11.3
+EP database,2021,40-60%,total debt,"share of the total, percent",19.4
+EP database,2021,60-80%,total debt,"thousand euro, median among holders",15.9
+EP database,2021,60-80%,total debt,"share of the total, percent",21.4
+EP database,2021,80-100%,total debt,"thousand euro, median among holders",30.3
+EP database,2021,80-100%,total debt,"share of the total, percent",36.9
+EP database,2021,all,total debt,"thousand euro, median among holders",11.4
+EP database,2024,0-20%,total debt,"thousand euro, median among holders",3.3
+EP database,2024,0-20%,total debt,"share of the total, percent",7.7
+EP database,2024,20-40%,total debt,"thousand euro, median among holders",3.7
+EP database,2024,20-40%,total debt,"share of the total, percent",9.2
+EP database,2024,40-60%,total debt,"thousand euro, median among holders",14.0
+EP database,2024,40-60%,total debt,"share of the total, percent",19.6
+EP database,2024,60-80%,total debt,"thousand euro, median among holders",17.8
+EP database,2024,60-80%,total debt,"share of the total, percent",23.8
+EP database,2024,80-100%,total debt,"thousand euro, median among holders",30.8
+EP database,2024,80-100%,total debt,"share of the total, percent",39.7
+EP database,2024,all,total debt,"thousand euro, median among holders",10.8
+EP database,2017,0-20%,non-mortgage debt,"thousand euro, median among holders",1.3
+EP database,2017,0-20%,non-mortgage debt,"share of the total, percent",25.5
+EP database,2017,20-40%,non-mortgage debt,"thousand euro, median among holders",1.3
+EP database,2017,20-40%,non-mortgage debt,"share of the total, percent",16.9
+EP database,2017,40-60%,non-mortgage debt,"thousand euro, median among holders",1.4
+EP database,2017,40-60%,non-mortgage debt,"share of the total, percent",21.4
+EP database,2017,60-80%,non-mortgage debt,"thousand euro, median among holders",1.3
+EP database,2017,60-80%,non-mortgage debt,"share of the total, percent",17.1
+EP database,2017,80-100%,non-mortgage debt,"thousand euro, median among holders",1.0
+EP database,2017,80-100%,non-mortgage debt,"share of the total, percent",19.0
+EP database,2017,all,non-mortgage debt,"thousand euro, median among holders",1.3
+EP database,2021,0-20%,non-mortgage debt,"thousand euro, median among holders",3.0
+EP database,2021,0-20%,non-mortgage debt,"share of the total, percent",27.7
+EP database,2021,20-40%,non-mortgage debt,"thousand euro, median among holders",2.2
+EP database,2021,20-40%,non-mortgage debt,"share of the total, percent",21.6
+EP database,2021,40-60%,non-mortgage debt,"thousand euro, median among holders",1.7
+EP database,2021,40-60%,non-mortgage debt,"share of the total, percent",21.2
+EP database,2021,60-80%,non-mortgage debt,"thousand euro, median among holders",1.9
+EP database,2021,60-80%,non-mortgage debt,"share of the total, percent",17.1
+EP database,2021,80-100%,non-mortgage debt,"thousand euro, median among holders",1.0
+EP database,2021,80-100%,non-mortgage debt,"share of the total, percent",12.4
+EP database,2021,all,non-mortgage debt,"thousand euro, median among holders",1.8
+EP database,2024,0-20%,non-mortgage debt,"thousand euro, median among holders",2.3
+EP database,2024,0-20%,non-mortgage debt,"share of the total, percent",23.7
+EP database,2024,20-40%,non-mortgage debt,"thousand euro, median among holders",1.5
+EP database,2024,20-40%,non-mortgage debt,"share of the total, percent",16.0
+EP database,2024,40-60%,non-mortgage debt,"thousand euro, median among holders",2.3
+EP database,2024,40-60%,non-mortgage debt,"share of the total, percent",16.2
+EP database,2024,60-80%,non-mortgage debt,"thousand euro, median among holders",2.3
+EP database,2024,60-80%,non-mortgage debt,"share of the total, percent",21.3
+EP database,2024,80-100%,non-mortgage debt,"thousand euro, median among holders",1.9
+EP database,2024,80-100%,non-mortgage debt,"share of the total, percent",22.8
+EP database,2024,all,non-mortgage debt,"thousand euro, median among holders",2.0
+ECB DWA,2024,_Z,F4X,million euro,2501.33
+ECB DWA,2024,B50,F4X,million euro,1086.07
+ECB DWA,2024,_Z,F4B,million euro,11387.0
+ECB DWA,2024,B50,F4B,million euro,3216.41
+ECB DWA,2024,_Z,F52,million euro,6261.41
+ECB DWA,2024,B50,F52,million euro,979.36
+ECB DWA,2024,_Z,F62,million euro,1124.32
+ECB DWA,2024,B50,F62,million euro,187.32
+ECB DWA,2024,_Z,NWA,million euro,130573.46
+ECB DWA,2024,B50,NWA,million euro,10429.72
+ECB DWA,2024,_Z,NWA,euro thousand per household,209.42
+ECB DWA,2024,D1,ADA,debt as percent of assets,153.5
+ECB DWA,2024,D2,ADA,debt as percent of assets,48.39
+FI 2024,2024,private persons,private leases,billion euro,1.0
+FI 2024,2024,private persons,consumer and credit card loans,billion euro,1.4
+FI 2024,2024,private persons,housing loans,billion euro,11.9
+FI 2024,2024,private persons,private leases,"growth in the year, percent",9
+EMTA 2025,2025,individuals,tax arrears,million euro,25
+EMTA 2025,2025,individuals,lapsed and due to be written off,million euro,1.348
+EMTA 2025,2025,individuals,people owing,count,54400
+Eurostat,2024,all,households,thousand,735.0
+wid-data,2013,p0p10,average net wealth per adult,euro,-28801.4
+wid-data,2017,p0p10,average net wealth per adult,euro,-28942.8
+wid-data,2023,p0p10,average net wealth per adult,euro,-33378.7
+wid-data,2024,p0p10,average net wealth per adult,euro,-33892.5
+wid-data,2025,p0p10,average net wealth per adult,euro,-38548.3
+wid-data,2013,p10p20,average net wealth per adult,euro,174.2
+wid-data,2017,p10p20,average net wealth per adult,euro,-59.1
+wid-data,2023,p10p20,average net wealth per adult,euro,-71.6
+wid-data,2024,p10p20,average net wealth per adult,euro,-67.5
+wid-data,2025,p10p20,average net wealth per adult,euro,-77.3
+wid-data,2013,p0p100,average net wealth per adult,euro,59661.3
+wid-data,2017,p0p100,average net wealth per adult,euro,78275.2
+wid-data,2023,p0p100,average net wealth per adult,euro,91440.2
+wid-data,2024,p0p100,average net wealth per adult,euro,93614.0
+wid-data,2025,p0p100,average net wealth per adult,euro,107333.7
+wid-data,2017,p0p1,share of net wealth,percent,-1.35
+wid-data,2017,p1p2,share of net wealth,percent,-0.7
+wid-data,2017,p2p3,share of net wealth,percent,-0.47
+wid-data,2017,p3p4,share of net wealth,percent,-0.36
+wid-data,2017,p4p5,share of net wealth,percent,-0.27
+wid-data,2017,p5p6,share of net wealth,percent,-0.2
+wid-data,2017,p6p7,share of net wealth,percent,-0.15
+wid-data,2017,p7p8,share of net wealth,percent,-0.1
+wid-data,2017,p8p9,share of net wealth,percent,-0.07
+wid-data,2017,p9p10,share of net wealth,percent,-0.05
