@@ -17,5 +17,7 @@
  {"folder": "latvia", "code": "LV", "name": "Latvia", "survey": "Latvijas Banka household survey 2023", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},
  {"folder": "croatia", "code": "HR", "name": "Croatia", "survey": "Croatian National Bank household survey 2023", "grade": "C",
+  "modelled": ["tenth1", "tenth2"]},
+ {"folder": "slovenia", "code": "SI", "name": "Slovenia", "survey": "Banka Slovenije household survey 2023, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"]}
 ]
