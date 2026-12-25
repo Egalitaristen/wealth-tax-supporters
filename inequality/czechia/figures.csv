@@ -1,0 +1,71 @@
+table,year,group,item,measure,value
+ECB tables,2023,0-20%,"net wealth, mean",thousand euro,4.7
+ECB tables,2023,20-40%,"net wealth, mean",thousand euro,64.1
+ECB tables,2023,40-60%,"net wealth, mean",thousand euro,140.2
+ECB tables,2023,60-80%,"net wealth, mean",thousand euro,219.1
+ECB tables,2023,80-90%,"net wealth, mean",thousand euro,325.3
+ECB tables,2023,90-100%,"net wealth, mean",thousand euro,655.7
+ECB tables,2023,all,"net wealth, mean",thousand euro,183.6
+ECB tables,2023,all,"net wealth, p10",thousand euro,3.6
+ECB tables,2023,all,"net wealth, p20",thousand euro,18.3
+ECB tables,2023,all,"net wealth, p30",thousand euro,65.9
+ECB tables,2023,all,"net wealth, p40",thousand euro,105.6
+ECB tables,2023,all,"net wealth, p50",thousand euro,138.7
+ECB tables,2023,all,"net wealth, p60",thousand euro,174.6
+ECB tables,2023,all,"net wealth, p70",thousand euro,215.6
+ECB tables,2023,all,"net wealth, p80",thousand euro,277.8
+ECB tables,2023,all,"net wealth, p90",thousand euro,388.2
+ECB tables,2023,all,"total assets, mean",thousand euro,191.3
+ECB tables,2023,indebted,"total debt, mean",thousand euro,35.0
+ECB tables,2023,all,households with debt,percent,22.0
+ECB tables,2023,all,mortgage debt,"share of debt, percent",85.4
+ECB tables,2023,all,non-mortgage debt,"share of debt, percent",14.6
+ECB tables,2023,all,households below zero,percent,1.9
+ECB tables,2023,all,valuables,"share of real assets, percent",0.7
+ECB tables,2023,all,voluntary pensions and life insurance,percent holding,64.0
+ECB tables,2023,all,voluntary pensions and life insurance,"share of financial assets, percent",23.5
+ECB tables,2023,all,voluntary pensions and life insurance,"thousand euro, median among holders",5.0
+ECB tables,2023,all,richest tenth,"share of net wealth, percent",35.7
+ECB tables,2023,all,main residence,percent holding,73.3
+ECB tables,2023,0-20%,main residence,percent holding,2.3
+ECB tables,2023,0-20%,financial assets,"share of assets, percent",54.4
+ECB tables,2023,0-20%,financial assets,"thousand euro, median among holders",2.9
+CZSO,2023,0-20%,"net wealth, mean",thousand koruna,111.6
+CZSO,2023,all,"net wealth, mean",thousand koruna,4407.9
+CZSO,2023,all,"total debt, mean of all households",thousand koruna,185.0
+CZSO,2023,indebted,"non-mortgage debt, mean among those with any",thousand koruna,226.4
+CZSO,2023,all,households with non-mortgage debt,percent,11.9
+CZSO,2023,all,net wealth,survey as a percent of the national accounts,66
+CZSO,2023,all,financial assets,survey as a percent of the national accounts,21
+CZSO,2023,all,financial liabilities,survey as a percent of the national accounts,31
+CZSO,2023,all,"koruna per euro, as the two publications convert",rate,24.0
+ECB BSI,2023,all,consumer credit,million euro,13352.2
+ECB BSI,2023,all,other loans,million euro,7290.7
+ECB BSI,2023,all,loans for house purchase,million euro,72383.3
+ECB DWA,2023,B50,"consumer debt per household over the average, median of 13 countries",ratio,0.74
+Eurostat,2023,all,households,thousand,4513.3
+MF closing account,2023,self-employed,social insurance arrears,million koruna,27857.5
+MF closing account,2023,employers,social insurance arrears,million koruna,33658.9
+MF closing account,2023,all debtors,"tax arrears, Financial Administration",million koruna,39370
+MF closing account,2023,all debtors,"tax arrears, Customs Administration",million koruna,9510
+MF closing account,2023,all debtors,personal income tax arrears,million koruna,3770
+MF health,2023,all payers,premiums past due,million koruna,20900
+wid-data,2017,p0p10,average net wealth per adult,koruna,-197124.0
+wid-data,2023,p0p10,average net wealth per adult,koruna,-260169.0
+wid-data,2025,p0p10,average net wealth per adult,koruna,-297920.0
+wid-data,2017,p10p20,average net wealth per adult,koruna,41565.0
+wid-data,2023,p10p20,average net wealth per adult,koruna,54910.0
+wid-data,2025,p10p20,average net wealth per adult,koruna,62869.0
+wid-data,2017,p0p50,average net wealth per adult,koruna,184999.0
+wid-data,2023,p0p50,average net wealth per adult,koruna,244483.0
+wid-data,2025,p0p50,average net wealth per adult,koruna,279905.0
+wid-data,2017,p0p100,average net wealth per adult,koruna,2252782.0
+wid-data,2023,p0p100,average net wealth per adult,koruna,3029717.0
+wid-data,2025,p0p100,average net wealth per adult,koruna,3457796.0
+wid-data,2023,all,adults,thousand,8550.4
+wid-data,2023,p0p10,share of net wealth,percent,-0.86
+wid-data,2023,p90p100,share of net wealth,percent,60.04
+wid-data,2023,p99p100,share of net wealth,percent,27.23
+wid-data,2023,p0p10,"share of net wealth, Bulgaria",percent,-0.9
+wid-data,2023,p90p100,"share of net wealth, Bulgaria",percent,60.62
+wid-data,2023,p99p100,"share of net wealth, Bulgaria",percent,26.42
