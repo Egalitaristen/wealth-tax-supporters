@@ -23,5 +23,6 @@
  {"folder": "cyprus", "code": "CY", "name": "Cyprus", "survey": "Central Bank of Cyprus household survey 2023 of the government-controlled south only, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},
  {"folder": "czechia", "code": "CZ", "name": "Czechia", "survey": "Czech Statistical Office and Czech National Bank household survey 2023, as the European Central Bank tabulates it", "grade": "C",
-  "modelled": ["tenth1", "tenth2"]}
+  "modelled": ["tenth1", "tenth2"]},
+ {"folder": "hungary", "code": "HU", "name": "Hungary", "survey": "Magyar Nemzeti Bank household survey 2023, matched to the national accounts", "grade": "B"}
 ]

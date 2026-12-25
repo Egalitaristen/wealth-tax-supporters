@@ -29,6 +29,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Slovenia | Tax and contributions | Individuals and sole traders | EUR 409m (end 2024) | 47% only conditionally collectible | 100 |
 | Cyprus | Tax | Everyone | EUR 3.1bn (end 2023, press) | 45% at risk | 900 |
 | Czechia | Social insurance of the self-employed, tax, health premiums | Self-employed (insurance); everyone (the rest) | CZK 98bn (end 2023) | Already left out | 300 |
+| Hungary | Tax and contributions | Living individuals | HUF 492bn (end 2023) | Outstanding only | 200 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | France, Belgium | | | No total found | | not counted |
 

@@ -1,0 +1,13 @@
+component,standard,central_bank_tenths,deviation,effect
+Dwellings and other property,Counted at market value,Counted; in total close to the national accounts,Self-assessed,Unknown
+Business assets,Counted at market value,"Counted, matched to the accounts, with a rich list added",Partly modelled,Unknown
+Vehicles,Counted,Counted,None,None
+"Jewellery, art and valuables",Left out,Counted,Removed by the survey's share,Very small
+Pensions and life insurance,Left out,Counted as insurance reserves,Removed,About EUR 100 on the poorest tenth
+State pensions,Left out,Left out,None,
+Receivables on paper,Not in the standard,Shared out by income,Removed in deep and central,"About EUR 2,400 on the poorest tenth"
+Debts,"All, never netted or floored","Loans matched to the accounts, leasing added",None,Included
+Unpaid tax and social contributions,Counted,"Partly in other liabilities, if at all",Added from the tax office,About EUR 200 a household
+Very rich households,Counted,Added from a rich list,None,Included
+Unit,Household,Household,None,
+Groups,Tenths,Tenths,None,No modelling
