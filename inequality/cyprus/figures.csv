@@ -1,0 +1,96 @@
+table,year,group,item,measure,value
+ECB tables,2023,0-20%,"net wealth, mean",thousand euro,-12.4
+ECB tables,2023,20-40%,"net wealth, mean",thousand euro,104.8
+ECB tables,2023,40-60%,"net wealth, mean",thousand euro,239.9
+ECB tables,2023,60-80%,"net wealth, mean",thousand euro,423.9
+ECB tables,2023,80-90%,"net wealth, mean",thousand euro,730.0
+ECB tables,2023,90-100%,"net wealth, mean",thousand euro,1671.4
+ECB tables,2023,all,"net wealth, mean",thousand euro,390.3
+ECB tables,2023,all,"net wealth, p10",thousand euro,2.9
+ECB tables,2023,all,"net wealth, p20",thousand euro,24.1
+ECB tables,2023,all,"net wealth, p30",thousand euro,105.6
+ECB tables,2023,all,"net wealth, p40",thousand euro,171.5
+ECB tables,2023,all,"net wealth, p50",thousand euro,240.6
+ECB tables,2023,all,"net wealth, p60",thousand euro,313.3
+ECB tables,2023,all,"net wealth, p70",thousand euro,404.8
+ECB tables,2023,all,"net wealth, p80",thousand euro,593.2
+ECB tables,2023,all,"net wealth, p90",thousand euro,901.0
+ECB tables,2023,all,"total assets, mean",thousand euro,433.5
+ECB tables,2023,indebted,"total debt, mean",thousand euro,98.1
+ECB tables,2023,all,households with debt,percent,44.0
+ECB tables,2023,all,mortgage debt,"share of debt, percent",88.7
+ECB tables,2023,all,non-mortgage debt,"share of debt, percent",11.3
+ECB tables,2023,all,households below zero,percent,3.5
+ECB tables,2023,all,valuables,"share of real assets, percent",0.3
+ECB tables,2023,all,voluntary pensions and life insurance,percent holding,13.8
+ECB tables,2023,all,voluntary pensions and life insurance,"share of financial assets, percent",10.8
+ECB tables,2023,all,voluntary pensions and life insurance,"thousand euro, median among holders",7.7
+ECB tables,2023,all,richest tenth,"share of net wealth, percent",42.7
+ECB tables,2023,all,main residence,percent holding,73.5
+ECB tables,2023,0-20%,main residence,percent holding,10.5
+ECB tables,2023,0-20%,financial assets,"share of assets, percent",8.3
+ECB tables,2023,0-20%,financial assets,"thousand euro, median among holders",1.3
+ECB DWA,2023,_Z,F4X,million euro,5153.8
+ECB DWA,2023,_Z,F4X,euro thousand per household,13.86
+ECB DWA,2023,B50,F4X,million euro,2664.43
+ECB DWA,2023,B50,F4X,euro thousand per household,14.31
+ECB DWA,2023,_Z,F4B,million euro,15142.3
+ECB DWA,2023,_Z,F4B,euro thousand per household,40.71
+ECB DWA,2023,B50,F4B,million euro,7884.65
+ECB DWA,2023,B50,F4B,euro thousand per household,42.34
+ECB DWA,2023,_Z,all liabilities,million euro,20296.1
+ECB DWA,2023,_Z,all liabilities,euro thousand per household,54.56
+ECB DWA,2023,B50,all liabilities,million euro,10549.07
+ECB DWA,2023,B50,all liabilities,euro thousand per household,56.65
+ECB DWA,2023,_Z,NWA,million euro,112392.32
+ECB DWA,2023,_Z,NWA,euro thousand per household,302.15
+ECB DWA,2023,B50,NWA,million euro,10888.79
+ECB DWA,2023,B50,NWA,euro thousand per household,58.47
+ECB DWA,2025,_Z,all liabilities,million euro,19888.8
+ECB DWA,2025,B50,all liabilities,million euro,9645.09
+Eurostat,2023,all,households,thousand,377.9
+Audit Office,2023,all debtors,tax debt,million euro,3100
+Audit Office,2023,all debtors,at risk of not being collected,million euro,1400
+CYSTAT,2023,all,population,thousand,966.4
+CBC debt buyers,2026,households,loans held,million euro,9345
+CBC debt buyers,2026,households,borrowing households,number,53494
+wid-data,2010,p0p10,average net wealth per adult,euro,-3872.0
+wid-data,2014,p0p10,average net wealth per adult,euro,-12705.0
+wid-data,2017,p0p10,average net wealth per adult,euro,-5330.0
+wid-data,2023,p0p10,average net wealth per adult,euro,-7254.0
+wid-data,2025,p0p10,average net wealth per adult,euro,-8220.0
+wid-data,2010,p10p20,average net wealth per adult,euro,5246.0
+wid-data,2014,p10p20,average net wealth per adult,euro,2498.0
+wid-data,2017,p10p20,average net wealth per adult,euro,880.0
+wid-data,2023,p10p20,average net wealth per adult,euro,1198.0
+wid-data,2025,p10p20,average net wealth per adult,euro,1355.0
+wid-data,2010,p0p50,average net wealth per adult,euro,14390.0
+wid-data,2014,p0p50,average net wealth per adult,euro,8338.0
+wid-data,2017,p0p50,average net wealth per adult,euro,5446.0
+wid-data,2023,p0p50,average net wealth per adult,euro,7414.0
+wid-data,2025,p0p50,average net wealth per adult,euro,8381.0
+wid-data,2010,p0p100,average net wealth per adult,euro,88126.0
+wid-data,2014,p0p100,average net wealth per adult,euro,66007.0
+wid-data,2017,p0p100,average net wealth per adult,euro,67434.0
+wid-data,2023,p0p100,average net wealth per adult,euro,92157.0
+wid-data,2025,p0p100,average net wealth per adult,euro,103539.0
+wid-data,2017,all,adults,thousand,985.8
+wid-data,2023,all,adults,thousand,1062.6
+wid-data,2023,all,population,thousand,1345.0
+wid-data,2023,all,national income,million euro,28229
+wid-data,2023,all,national income per adult,euro,26565
+wid-data,2017,p0p1,share of net wealth,percent,-0.52
+wid-data,2017,p1p2,share of net wealth,percent,-0.11
+wid-data,2017,p2p3,share of net wealth,percent,-0.07
+wid-data,2017,p3p4,share of net wealth,percent,-0.05
+wid-data,2017,p4p5,share of net wealth,percent,-0.03
+wid-data,2017,p5p6,share of net wealth,percent,-0.01
+wid-data,2017,p6p7,share of net wealth,percent,0.0
+wid-data,2017,p7p8,share of net wealth,percent,0.0
+wid-data,2017,p8p9,share of net wealth,percent,0.0
+wid-data,2017,p9p10,share of net wealth,percent,0.0
+wid-data,2017,p90p100,share of net wealth,percent,66.98
+wid-data,2023,p90p100,share of net wealth,percent,67.1
+wid-data,2013,p99p100,share of net wealth,percent,20.99
+wid-data,2017,p99p100,share of net wealth,percent,33.36
+wid-data,2023,p99p100,share of net wealth,percent,33.61
