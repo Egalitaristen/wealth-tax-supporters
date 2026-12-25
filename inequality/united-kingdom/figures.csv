@@ -1,0 +1,150 @@
+table,year,group,item,measure,value
+ONS total wealth 2.2,2020-22,1,total wealth,million pounds,13897
+ONS total wealth 2.2,2020-22,2,total wealth,million pounds,78424
+ONS total wealth 2.2,2020-22,3,total wealth,million pounds,195622
+ONS total wealth 2.2,2020-22,4,total wealth,million pounds,392482
+ONS total wealth 2.2,2020-22,5,total wealth,million pounds,651950
+ONS total wealth 2.2,2020-22,6,total wealth,million pounds,955204
+ONS total wealth 2.2,2020-22,7,total wealth,million pounds,1322966
+ONS total wealth 2.2,2020-22,8,total wealth,million pounds,1805596
+ONS total wealth 2.2,2020-22,9,total wealth,million pounds,2628545
+ONS total wealth 2.2,2020-22,10,total wealth,million pounds,5523204
+ONS total wealth 2.2,2020-22,1,"property wealth, net",million pounds,-656
+ONS total wealth 2.2,2020-22,2,"property wealth, net",million pounds,687
+ONS total wealth 2.2,2020-22,3,"property wealth, net",million pounds,23424
+ONS total wealth 2.2,2020-22,4,"property wealth, net",million pounds,133869
+ONS total wealth 2.2,2020-22,5,"property wealth, net",million pounds,257335
+ONS total wealth 2.2,2020-22,6,"property wealth, net",million pounds,429085
+ONS total wealth 2.2,2020-22,7,"property wealth, net",million pounds,608763
+ONS total wealth 2.2,2020-22,8,"property wealth, net",million pounds,800565
+ONS total wealth 2.2,2020-22,9,"property wealth, net",million pounds,1093601
+ONS total wealth 2.2,2020-22,10,"property wealth, net",million pounds,2114152
+ONS total wealth 2.2,2020-22,1,"financial wealth, net",million pounds,-14581
+ONS total wealth 2.2,2020-22,2,"financial wealth, net",million pounds,3305
+ONS total wealth 2.2,2020-22,3,"financial wealth, net",million pounds,11285
+ONS total wealth 2.2,2020-22,4,"financial wealth, net",million pounds,22298
+ONS total wealth 2.2,2020-22,5,"financial wealth, net",million pounds,46184
+ONS total wealth 2.2,2020-22,6,"financial wealth, net",million pounds,80146
+ONS total wealth 2.2,2020-22,7,"financial wealth, net",million pounds,132778
+ONS total wealth 2.2,2020-22,8,"financial wealth, net",million pounds,211840
+ONS total wealth 2.2,2020-22,9,"financial wealth, net",million pounds,354387
+ONS total wealth 2.2,2020-22,10,"financial wealth, net",million pounds,1067140
+ONS total wealth 2.2,2020-22,1,physical wealth,million pounds,23550
+ONS total wealth 2.2,2020-22,2,physical wealth,million pounds,52963
+ONS total wealth 2.2,2020-22,3,physical wealth,million pounds,77760
+ONS total wealth 2.2,2020-22,4,physical wealth,million pounds,94466
+ONS total wealth 2.2,2020-22,5,physical wealth,million pounds,110828
+ONS total wealth 2.2,2020-22,6,physical wealth,million pounds,133240
+ONS total wealth 2.2,2020-22,7,physical wealth,million pounds,154405
+ONS total wealth 2.2,2020-22,8,physical wealth,million pounds,184613
+ONS total wealth 2.2,2020-22,9,physical wealth,million pounds,221072
+ONS total wealth 2.2,2020-22,10,physical wealth,million pounds,331683
+ONS total wealth 2.2,2020-22,1,private pension wealth,million pounds,5584
+ONS total wealth 2.2,2020-22,2,private pension wealth,million pounds,21469
+ONS total wealth 2.2,2020-22,3,private pension wealth,million pounds,83155
+ONS total wealth 2.2,2020-22,4,private pension wealth,million pounds,141849
+ONS total wealth 2.2,2020-22,5,private pension wealth,million pounds,237604
+ONS total wealth 2.2,2020-22,6,private pension wealth,million pounds,312733
+ONS total wealth 2.2,2020-22,7,private pension wealth,million pounds,427018
+ONS total wealth 2.2,2020-22,8,private pension wealth,million pounds,608578
+ONS total wealth 2.2,2020-22,9,private pension wealth,million pounds,959485
+ONS total wealth 2.2,2020-22,10,private pension wealth,million pounds,2010229
+ONS total wealth 2.2,2020-22,1,households,households,2703000
+ONS total wealth 2.2,2020-22,2,households,households,2695000
+ONS total wealth 2.2,2020-22,3,households,households,2699000
+ONS total wealth 2.2,2020-22,4,households,households,2700000
+ONS total wealth 2.2,2020-22,5,households,households,2698000
+ONS total wealth 2.2,2020-22,6,households,households,2701000
+ONS total wealth 2.2,2020-22,7,households,households,2698000
+ONS total wealth 2.2,2020-22,8,households,households,2699000
+ONS total wealth 2.2,2020-22,9,households,households,2699000
+ONS total wealth 2.2,2020-22,10,households,households,2698000
+ONS physical wealth 4.9,2020-22,all,Household contents (main residence),billion pounds,998
+ONS physical wealth 4.9,2020-22,all,Household contents (other property excluding overseas),billion pounds,31
+ONS physical wealth 4.9,2020-22,all,Household contents (overseas),billion pounds,7
+ONS physical wealth 4.9,2020-22,all,Collectibles and valuables,billion pounds,74
+ONS physical wealth 4.9,2020-22,all,Vehicles (including number plates),billion pounds,275
+ONS physical wealth 4.9,2020-22,all,Total household gross physical wealth,billion pounds,1385
+ONS household debt 7.3,2020-22,1,financial debt,percent of households holding,56
+ONS household debt 7.3,2020-22,2,financial debt,percent of households holding,55
+ONS household debt 7.3,2020-22,3,financial debt,percent of households holding,60
+ONS household debt 7.3,2020-22,4,financial debt,percent of households holding,59
+ONS household debt 7.3,2020-22,5,financial debt,percent of households holding,54
+ONS household debt 7.3,2020-22,6,financial debt,percent of households holding,50
+ONS household debt 7.3,2020-22,7,financial debt,percent of households holding,44
+ONS household debt 7.3,2020-22,8,financial debt,percent of households holding,43
+ONS household debt 7.3,2020-22,9,financial debt,percent of households holding,40
+ONS household debt 7.3,2020-22,10,financial debt,percent of households holding,36
+ONS household debt 7.3,2020-22,1,financial debt,billion pounds,20
+ONS household debt 7.3,2020-22,2,financial debt,billion pounds,13
+ONS household debt 7.3,2020-22,3,financial debt,billion pounds,13
+ONS household debt 7.3,2020-22,4,financial debt,billion pounds,18
+ONS household debt 7.3,2020-22,5,financial debt,billion pounds,17
+ONS household debt 7.3,2020-22,6,financial debt,billion pounds,13
+ONS household debt 7.3,2020-22,7,financial debt,billion pounds,11
+ONS household debt 7.3,2020-22,8,financial debt,billion pounds,13
+ONS household debt 7.3,2020-22,9,financial debt,billion pounds,13
+ONS household debt 7.3,2020-22,10,financial debt,billion pounds,13
+ONS household debt 7.2,2020-22,all,"Credit, store and charge cards (excl. full bill payment, purchases since)2",billion pounds,20
+ONS household debt 7.2,2020-22,all,"Credit, store and charge cards2",billion pounds,23
+ONS household debt 7.2,2020-22,all,"Full payment of latest bill, purchases made since",billion pounds,2
+ONS household debt 7.2,2020-22,all,"Part payment of latest bill, leaving outstanding balance",billion pounds,20
+ONS household debt 7.2,2020-22,all,Mail order,billion pounds,2
+ONS household debt 7.2,2020-22,all,Hire purchase,billion pounds,28
+ONS household debt 7.2,2020-22,all,All loans (excl student loans),billion pounds,41
+ONS household debt 7.2,2020-22,all,Overdrawn current accounts,billion pounds,2
+ONS household debt 7.2,2020-22,all,Student loans from Student Loan Company,billion pounds,48
+ONS financial wealth 5.12,2020-22,all,financial liabilities,billion pounds,146
+BoE database,2020-04,UK,consumer credit excluding student loans (LPMBI2O),million pounds,212619
+BoE database,2020-04,UK,consumer credit including student loans (LPMVZRI),million pounds,371382
+BoE database,2020-05,UK,consumer credit excluding student loans (LPMBI2O),million pounds,207888
+BoE database,2020-05,UK,consumer credit including student loans (LPMVZRI),million pounds,368540
+BoE database,2020-06,UK,consumer credit excluding student loans (LPMBI2O),million pounds,206698
+BoE database,2020-06,UK,consumer credit including student loans (LPMVZRI),million pounds,369139
+BoE database,2020-07,UK,consumer credit excluding student loans (LPMBI2O),million pounds,207595
+BoE database,2020-07,UK,consumer credit including student loans (LPMVZRI),million pounds,371809
+BoE database,2020-08,UK,consumer credit excluding student loans (LPMBI2O),million pounds,207569
+BoE database,2020-08,UK,consumer credit including student loans (LPMVZRI),million pounds,373477
+BoE database,2020-09,UK,consumer credit excluding student loans (LPMBI2O),million pounds,206576
+BoE database,2020-09,UK,consumer credit including student loans (LPMVZRI),million pounds,373923
+BoE database,2020-10,UK,consumer credit excluding student loans (LPMBI2O),million pounds,205633
+BoE database,2020-10,UK,consumer credit including student loans (LPMVZRI),million pounds,377002
+BoE database,2020-11,UK,consumer credit excluding student loans (LPMBI2O),million pounds,203285
+BoE database,2020-11,UK,consumer credit including student loans (LPMVZRI),million pounds,376570
+BoE database,2020-12,UK,consumer credit excluding student loans (LPMBI2O),million pounds,202187
+BoE database,2020-12,UK,consumer credit including student loans (LPMVZRI),million pounds,377106
+BoE database,2021-01,UK,consumer credit excluding student loans (LPMBI2O),million pounds,200051
+BoE database,2021-01,UK,consumer credit including student loans (LPMVZRI),million pounds,377498
+BoE database,2021-02,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198600
+BoE database,2021-02,UK,consumer credit including student loans (LPMVZRI),million pounds,375914
+BoE database,2021-03,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198255
+BoE database,2021-03,UK,consumer credit including student loans (LPMVZRI),million pounds,377274
+BoE database,2021-04,UK,consumer credit excluding student loans (LPMBI2O),million pounds,196732
+BoE database,2021-04,UK,consumer credit including student loans (LPMVZRI),million pounds,377790
+BoE database,2021-05,UK,consumer credit excluding student loans (LPMBI2O),million pounds,197385
+BoE database,2021-05,UK,consumer credit including student loans (LPMVZRI),million pounds,380499
+BoE database,2021-06,UK,consumer credit excluding student loans (LPMBI2O),million pounds,197332
+BoE database,2021-06,UK,consumer credit including student loans (LPMVZRI),million pounds,382230
+BoE database,2021-07,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198051
+BoE database,2021-07,UK,consumer credit including student loans (LPMVZRI),million pounds,384756
+BoE database,2021-08,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198545
+BoE database,2021-08,UK,consumer credit including student loans (LPMVZRI),million pounds,386822
+BoE database,2021-09,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198687
+BoE database,2021-09,UK,consumer credit including student loans (LPMVZRI),million pounds,388744
+BoE database,2021-10,UK,consumer credit excluding student loans (LPMBI2O),million pounds,197373
+BoE database,2021-10,UK,consumer credit including student loans (LPMVZRI),million pounds,389496
+BoE database,2021-11,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198215
+BoE database,2021-11,UK,consumer credit including student loans (LPMVZRI),million pounds,391954
+BoE database,2021-12,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198462
+BoE database,2021-12,UK,consumer credit including student loans (LPMVZRI),million pounds,393921
+BoE database,2022-01,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198519
+BoE database,2022-01,UK,consumer credit including student loans (LPMVZRI),million pounds,396186
+BoE database,2022-02,UK,consumer credit excluding student loans (LPMBI2O),million pounds,199492
+BoE database,2022-02,UK,consumer credit including student loans (LPMVZRI),million pounds,399344
+BoE database,2022-03,UK,consumer credit excluding student loans (LPMBI2O),million pounds,200395
+BoE database,2022-03,UK,consumer credit including student loans (LPMVZRI),million pounds,402161
+ONS households 2021,2021,UK,households,million,28.1
+HMRC annual report,2021-03,UK,tax debt balance,billion pounds,57.5
+LocalGov,2021-03,England,council tax outstanding,billion pounds,4.4
+Welsh Government,2021-03,Wales,council tax outstanding,million pounds,157
+DfE forecasts,2020-21,England,Plan 2 lending not expected to be repaid,percent,53

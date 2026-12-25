@@ -1,4 +1,4 @@
-"""Net wealth by tenth, from four statistics offices and the US Survey of Consumer Finances, into inequality/tenths.csv.
+"""Net wealth by tenth, from statistics offices and the US Survey of Consumer Finances, into inequality/tenths.csv.
 
 Run it when an office publishes a new year: `python scripts/fetch_inequality.py`. Nothing here is estimated: each row is a published
 figure, or a mean or share worked out from published totals; for the US it is our own tabulation of the survey's public records. Tenth 1 is the poorest tenth, ranked by net wealth. Negative values are kept.
@@ -165,8 +165,19 @@ def canada():
             yield row("canada", year, d - 1, c[(d, 3)], c[(d, 6)], 100 * c[(d, 1)] / c[(1, 1)], c[(d, 1)] / 1e6)
 
 
+def united_kingdom():
+    """Great Britain, April 2020 to March 2022, from the figures taken off the ONS tables (inequality/united-kingdom/figures.csv).
+    The tenths are ranked by the ONS total, which counts private pensions and household goods; standard_basis.py takes those out."""
+    with open(OUT.parent / "united-kingdom" / "figures.csv", encoding="utf-8", newline="") as f:
+        table = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ONS total wealth 2.2"}
+    whole = sum(table[(str(t), "total wealth")] for t in range(1, 11))
+    for t in map(str, range(1, 11)):
+        total, households = table[(t, "total wealth")], table[(t, "households")]
+        yield row("united-kingdom", 2021, int(t), households, total * 1e6 / households, 100 * total / whole, total)
+
+
 def main():
-    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada) for r in source()]
+    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada, united_kingdom) for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, FIELDS, lineterminator="\n")
