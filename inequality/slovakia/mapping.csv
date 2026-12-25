@@ -1,0 +1,12 @@
+component,standard,household_survey,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business assets,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,Owned cars counted,None,None
+"Jewellery, art and valuables",Left out,Counted,Removed in our estimate,Very small
+Voluntary pensions and life insurance,Left out,Counted; held by 12% of households,Removed in our estimate,"About EUR 500 on the poorest fifth, an assumption"
+State pensions,Left out,Left out,None,
+Debts,"All, never netted or floored",Asked in interviews,The accounts hold more debt than the survey,Consumer debt added as a range; mortgages not adjusted
+Unpaid tax and social contributions,Counted,Not collected,Added from the collectors' and insurers' records,About EUR 200 a household
+Very rich households,Counted,Survey only; no list added,Missed,Top shares likely too low
+Unit,Household,Household,None,
+Groups,Tenths,Fifths and two top tenths,The two poorest tenths are modelled from limits,Many thousand euros either way
