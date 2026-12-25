@@ -26,6 +26,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Lithuania | Health insurance contributions only | People paying their own | EUR 288m (March 2026, press) | None published | 100 |
 | Latvia | Tax and social contributions | Individuals | EUR 256m (2026, press) | 63% uncollectable or insolvent | 100 |
 | Croatia | Tax and contributions above a threshold | Citizens and sole traders | EUR 1.2bn (September 2026) | None published | 400 |
+| Slovenia | Tax and contributions | Individuals and sole traders | EUR 409m (end 2024) | 47% only conditionally collectible | 100 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | France, Belgium | | | No total found | | not counted |
 
