@@ -1,0 +1,56 @@
+# Slovakia: how our figures follow from the sources
+
+**Published figures** are the household survey with interviews from October 2023 to February 2024 (National Bank of Slovakia, 2,128
+households), as the European Central Bank tabulates it. It publishes fifths: the poorest averages **+EUR 24,100**, and 0.9% of households are
+below zero. **Grade C**: the figures count pensions and valuables, which our standard leaves out.
+
+**Our estimate** (`estimate.csv`):
+
+| | Deep | Central | Shallow |
+|---|---|---|---|
+| Poorest fifth | 12,700 | **16,300** | 19,800 |
+| Poorest tenth, modelled | -22,600 | **-1,900** | 18,700 |
+| Second tenth, modelled | 13,800 | **34,500** | 55,100 |
+
+Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**: the percentiles (P10
+EUR 23,000, P20 EUR 59,400) and the fifth's average put the poorest tenth between -EUR 11,200 and +EUR 23,000, and we take the middle.
+
+## Pensions and valuables out
+
+6% of the poorest fifth's households hold a voluntary pension or whole life insurance (median EUR 3,000 among them), and it is 8.5% of the
+fifth's financial assets. Valuables are 0.5% of all households' real assets. No table gives the fifth's average amount, so this is an
+assumption: EUR 800 taken out in the deep case, EUR 500 central, EUR 300 shallow.
+
+## Debt the survey misses
+
+| Loans other than mortgages, per household | EUR |
+|---|---|
+| National accounts as the ECB shares them out, poorest half, fourth quarter of 2023 | 5,400 |
+| The survey, all households | 1,400 |
+| Left unexplained | 4,000 |
+
+**Shallow:** the rest spread evenly over the poorest half (EUR 4,000). **Deep:** all of it on the poorest fifth (EUR 10,100). **Central:** the
+middle (EUR 7,100). **This is the largest step here, and may be too large:** the accounts count loans to sole traders as household debt, while
+the survey takes a business's debts off the value of the business. **Mortgages are not adjusted:** the accounts put the average household's at
+EUR 22,500, the survey at EUR 16,300.
+
+## Unpaid tax and social contributions
+
+| On record | Owed by | EUR | Counted as individuals' |
+|---|---|---|---|
+| Tax arrears, end of 2020 (Supreme Audit Office) | Individuals | 199m | 199m |
+| Social insurance, end of 2023, less hospitals (416m) and claims on other EU states (48m) | All payers | 511m | 38%: 194m |
+| Health premiums at Dovera, May 2023 (press) | Self-payers and self-employed | 222m | 222m |
+| Health premiums at VsZP and Union, overdue, end of 2023 | All payers | 444m | 38%: 169m |
+
+EUR 784m over 1.72 million households is EUR 500 a household, rounded. Deep: EUR 500. Central: EUR 200. Shallow: nothing. All four are what
+the collectors still carry, so written-off debts are already out.
+
+**The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
+over all households.
+
+## Not done
+
+- The Financial Administration's annual report for 2023 was not read (its site did not load), so the tax figure is from 2020.
+- Tax and social debts passed to the state collection agency (Slovenska konsolidacna) are not counted.
+- No records: the tenths stay modelled. No rich list is added.

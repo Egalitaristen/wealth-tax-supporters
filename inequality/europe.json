@@ -28,5 +28,7 @@
  {"folder": "luxembourg", "code": "LU", "name": "Luxembourg", "survey": "Banque centrale du Luxembourg household survey 2023, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},
  {"folder": "malta", "code": "MT", "name": "Malta", "survey": "Central Bank of Malta household survey 2023, as the European Central Bank tabulates it", "grade": "C",
+  "modelled": ["tenth1", "tenth2"]},
+ {"folder": "slovakia", "code": "SK", "name": "Slovakia", "survey": "National Bank of Slovakia household survey 2023, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"]}
 ]

@@ -30,7 +30,7 @@ IRISH_GRID = (0.40, 0.55, 0.70, 1.00, 1.25)
 
 def inputs(country):
     """Households as the last survey WID uses records them, and what else the recipe needs."""
-    if country in ("estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus", "malta"):
+    if country in ("estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus", "malta", "slovakia"):
         import wid_homes  # imported here: wid_homes imports this module
         # WID's ten percentiles (wid.world) for the one year it marks as data for the survey used, each as a multiple of the average adult
         code, year, grid, wid = {
@@ -40,7 +40,8 @@ def inputs(country):
             "croatia": ("HR", 2017, GRID, [-1.36, -0.42, -0.21, -0.10, -0.03, -0.01, 0.00, 0.00, 0.00, 0.00]),
             "slovenia": ("SI", 2017, GRID, [-1.55, -0.47, -0.27, -0.18, -0.11, -0.06, -0.01, 0.00, 0.00, 0.00]),
             "cyprus": ("CY", 2017, GREEK_GRID, [-0.52, -0.11, -0.07, -0.05, -0.03, -0.01, 0.00, 0.00, 0.00, 0.00]),
-            "malta": ("MT", 2017, GRID, [-0.24, -0.09, -0.04, 0.00, 0.00, 0.00, 0.00, 0.01, 0.01, 0.02])}[country]
+            "malta": ("MT", 2017, GRID, [-0.24, -0.09, -0.04, 0.00, 0.00, 0.00, 0.00, 0.01, 0.01, 0.02]),
+            "slovakia": ("SK", 2017, GRID, [-1.57, -0.83, -0.62, -0.39, -0.27, -0.19, -0.12, -0.06, -0.02, 0.00])}[country]
         with open(ROOT / "wid_homes_inputs.csv", encoding="utf-8", newline="") as f:
             r = next(r for r in csv.DictReader(f) if r["country"] == code)
         x, ratios = wid_homes.recipe(r, wid_homes.calibrate(r)[-1])  # totals already per adult in the survey year's euros
@@ -106,7 +107,7 @@ def solve(x, target, **kwargs):
 
 
 def main():
-    for country in ("austria", "portugal", "greece", "ireland", "estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus", "malta"):
+    for country in ("austria", "portugal", "greece", "ireland", "estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus", "malta", "slovakia"):
         x = inputs(country)
         target = sum(x["wid"]) / 10 / x["wid_net"]
         rows = []

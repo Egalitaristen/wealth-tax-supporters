@@ -1,0 +1,68 @@
+table,year,group,item,measure,value
+ECB tables,2023,0-20%,"net wealth, mean",thousand euro,24.1
+ECB tables,2023,20-40%,"net wealth, mean",thousand euro,81.6
+ECB tables,2023,40-60%,"net wealth, mean",thousand euro,126.3
+ECB tables,2023,60-80%,"net wealth, mean",thousand euro,182.5
+ECB tables,2023,80-90%,"net wealth, mean",thousand euro,253.3
+ECB tables,2023,90-100%,"net wealth, mean",thousand euro,604.0
+ECB tables,2023,all,"net wealth, mean",thousand euro,168.3
+ECB tables,2023,all,"net wealth, p10",thousand euro,23.0
+ECB tables,2023,all,"net wealth, p20",thousand euro,59.4
+ECB tables,2023,all,"net wealth, p50",thousand euro,125.4
+ECB tables,2023,indebted,"total debt, mean",thousand euro,43.9
+ECB tables,2023,all,households below zero,percent,0.9
+ECB tables,2023,all,voluntary pensions and life insurance,percent holding,12.4
+ECB tables,2023,all,voluntary pensions and life insurance,"share of financial assets, percent",12.3
+ECB tables,2023,all,valuables,"share of real assets, percent",0.5
+ECB tables,2023,0-20%,main residence,percent holding,58.5
+NBS tables,2023,all,households with debt,percent,40.269
+NBS tables,2023,all,non-mortgage debt,"share of debt, percent",7.638
+NBS tables,2023,0-20%,households with debt,percent,39.353
+NBS tables,2023,0-20%,households with non-mortgage debt,percent,24.577
+NBS tables,2023,0-20%,non-mortgage debt,"thousand euro, median among holders",4.681
+NBS tables,2023,0-20%,non-mortgage debt,"share of debt, percent",15.066
+NBS tables,2023,0-20%,voluntary pensions and life insurance,percent holding,6.334
+NBS tables,2023,0-20%,voluntary pensions and life insurance,"thousand euro, median among holders",3.004
+NBS tables,2023,0-20%,voluntary pensions and life insurance,"share of financial assets, percent",8.523
+NBS report,2023,all,households interviewed,number,2128
+ECB tables 2017,2017,all,"net wealth, mean",thousand euro,103.5
+ECB tables 2017,2017,all,"net wealth, p10",thousand euro,7.7
+ECB tables 2017,2017,all,"net wealth, p20",thousand euro,24.6
+ECB tables 2017,2017,all,"poorest fifth, net wealth, mean",thousand euro,8.7
+ECB tables 2017,2017,all,households below zero,percent,2.4
+ECB DWA,2023,_Z,F4X,euro thousand per household,7.7
+ECB DWA,2023,B50,F4X,euro thousand per household,5.4
+ECB DWA,2023,_Z,F4B,euro thousand per household,22.53
+ECB DWA,2023,B50,F4B,euro thousand per household,23.04
+ECB DWA,2023,_Z,NWA,euro thousand per household,174.28
+ECB DWA,2023,B50,NWA,euro thousand per household,55.5
+Eurostat,2023,all,households,thousand,1720.5
+NKU audit,2020,individuals not in the commercial register,tax arrears,million euro,189.416
+NKU audit,2020,individuals in the commercial register,tax arrears,million euro,9.977
+NKU audit,2020,all,tax arrears,million euro,3123.833
+Social Insurance,2023,all,receivables,million euro,974.72
+Social Insurance,2023,healthcare facilities,receivables not enforced,million euro,415.526
+Social Insurance,2023,EU states,unemployment claims,million euro,48.355
+Social Insurance,2023,all,written off in the year,million euro,42.425
+UDZS report,2023,VsZP,"receivables, gross",million euro,781.242
+UDZS report,2023,VsZP,overdue,percent of receivables,36
+UDZS report,2023,Dovera,"receivables, gross",million euro,346.78
+UDZS report,2023,Dovera,overdue,percent of receivables,35
+UDZS report,2023,Union,"receivables, gross",million euro,267.39
+UDZS report,2023,Union,overdue,percent of receivables,61
+Zdravotnicky dennik,2023,"Dovera, all debtors",health premium debt,million euro,247
+Zdravotnicky dennik,2023,"Dovera, self-payers and self-employed",health premium debt,million euro,222
+wid-data,2017,p0p10,share of net wealth,percent,-4.07
+wid-data,2023,p0p10,share of net wealth,percent,-4.05
+wid-data,2017,p0p10,average net wealth per adult,euro,-27960
+wid-data,2023,p90p100,share of net wealth,percent,49.43
+wid-data,2017,p0p1,share of net wealth,percent,-1.57
+wid-data,2017,p1p2,share of net wealth,percent,-0.83
+wid-data,2017,p2p3,share of net wealth,percent,-0.62
+wid-data,2017,p3p4,share of net wealth,percent,-0.39
+wid-data,2017,p4p5,share of net wealth,percent,-0.27
+wid-data,2017,p5p6,share of net wealth,percent,-0.19
+wid-data,2017,p6p7,share of net wealth,percent,-0.12
+wid-data,2017,p7p8,share of net wealth,percent,-0.06
+wid-data,2017,p8p9,share of net wealth,percent,-0.02
+wid-data,2017,p9p10,share of net wealth,percent,0.0

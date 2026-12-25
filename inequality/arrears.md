@@ -32,6 +32,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Hungary | Tax and contributions | Living individuals | HUF 492bn (end 2023) | Outstanding only | 200 |
 | Luxembourg | Income tax, social contributions | Individuals (tax); mostly companies (contributions, press) | EUR 276m and EUR 210m (2023) | Companies in bankruptcy taken off | 600 |
 | Malta | Tax | Self-employed | EUR 772m (press, year not stated) | 80% uncollectable | 300 |
+| Slovakia | Tax; social insurance; health premiums | Individuals (tax, one insurer); everyone (the rest) | EUR 199m (end 2020), EUR 511m and EUR 666m (2023) | Already left out | 200 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | France, Belgium | | | No total found | | not counted |
 
@@ -54,4 +55,6 @@ not been checked in their own rules.
 - Social security arrears outside Greece, Italy and Germany were not found, apart from Lithuania's health contributions and Czechia's debts.
 - No total of individuals' unpaid tax was found for Lithuania.
 - Spain's, Portugal's and Cyprus's totals are from press reports of the official figures.
+- Slovakia's tax figure is for the end of 2020, and debts passed to the state collection agency are not in it. One health insurer's figure
+  is from a press report.
 - Austria's figure is for 2022; a later answer to parliament, not read, is reported to give EUR 9.0bn for 2024.
