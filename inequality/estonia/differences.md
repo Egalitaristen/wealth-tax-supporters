@@ -63,6 +63,7 @@ WID's richest tenth holds 67% against the survey's 52%. The survey has no list o
 ## To check
 
 1. The household records of 2017, to repeat WID's steps on households that exist.
-2. The paper names "dwellings" and farm land for Poland and Hungary too. In `../wid_homes.md` that fits Poland roughly and Hungary not.
+2. The paper names "dwellings" for Poland, Hungary and Lithuania too. In `../wid_homes.md` that fits Poland roughly, and Hungary and Lithuania
+   not. So the wording is weak support, and the case for Estonia rests on the simulation.
 
 **Prices.** WID's euro figures are in 2025 prices. The trace compares shares, which prices do not move.

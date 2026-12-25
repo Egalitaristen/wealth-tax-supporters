@@ -1,6 +1,6 @@
 # Does WID cut home values in other countries, as it seems to in Ireland?
 
-**Mostly not. Clearly in Ireland, very probably in Poland and Estonia.**
+**Mostly not. Clearly in Ireland, very probably in Poland, probably in Estonia.**
 
 For the countries whose WID figure is built from the household survey, the source paper multiplies each part of the survey to a national
 total. National accounts often give **dwellings without the land under them**, far below what homes are worth. If that total were used, homes
@@ -25,7 +25,7 @@ values. **The households are simulated.**
 | Austria | -0.19 | 0.97 | 0.68 | 1.29 | Not cut |
 | Croatia | -0.21 | 1.04 | 0.41 | 0.55 | Not cut |
 | Greece | -0.97 | 1.10 | 0.73 | not given | Not cut: debts x3.9 explain it |
-| Lithuania | -0.09 | 1.27 | 0.30 | 0.49 | Not cut |
+| Lithuania | -0.12 | 1.31 | 0.30 | 0.49 | Not cut |
 | Cyprus | -0.08 | 1.60 | 0.27 | 0.58 | Not cut |
 | Latvia | -0.07 | 2.04 | 0.52 | not given | Not cut |
 
@@ -46,6 +46,8 @@ Belgium (another study's series) and Luxembourg (WID gives no debt series) are n
 - The factors are good to about 0.15. Against the traces built by hand for single countries: Austria 0.97 here, 1.11 there; Portugal 0.76 and
   0.85; Greece 1.10 and 1.07; Ireland 0.53 and 0.50.
 - A country is read as cut only where the needed factor is far below 0.7.
+- The paper's wording is weak evidence by itself: it names "dwellings" for Lithuania too, where no cut shows.
+- Lithuania is tested against 2018, the only year WID marks as data there; its other years are a fill-in (`lithuania/differences.md`).
 - WID's file is not public. This shows what reproduces its figures, not what its authors typed.
 
 ## Sources

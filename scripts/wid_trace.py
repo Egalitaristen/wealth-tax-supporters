@@ -30,14 +30,16 @@ IRISH_GRID = (0.40, 0.55, 0.70, 1.00, 1.25)
 
 def inputs(country):
     """Households as the last survey WID uses records them, and what else the recipe needs."""
-    if country == "estonia":
+    if country in ("estonia", "lithuania"):
         import wid_homes  # imported here: wid_homes imports this module
+        # WID's ten percentiles (wid.world) for the one year it marks as data for the survey used, each as a multiple of the average adult
+        code, year, grid, wid = {
+            "estonia": ("EE", 2017, IRISH_GRID, [-1.35, -0.70, -0.47, -0.36, -0.27, -0.20, -0.15, -0.10, -0.07, -0.05]),
+            "lithuania": ("LT", 2018, GREEK_GRID, [-0.96, -0.25, -0.10, -0.04, -0.01, 0.00, 0.01, 0.03, 0.05, 0.07])}[country]
         with open(ROOT / "wid_homes_inputs.csv", encoding="utf-8", newline="") as f:
-            r = next(r for r in csv.DictReader(f) if r["country"] == "EE")
+            r = next(r for r in csv.DictReader(f) if r["country"] == code)
         x, ratios = wid_homes.recipe(r, wid_homes.calibrate(r)[-1])  # totals already per adult in the survey year's euros
-        # WID's ten percentiles for 2017 (wid.world), each as a multiple of the average adult
-        wid = [-1.35, -0.70, -0.47, -0.36, -0.27, -0.20, -0.15, -0.10, -0.07, -0.05]
-        return dict(x, wid=wid, wid_net=1.0, year=2017, grid=IRISH_GRID, price_variants=False,
+        return dict(x, wid=wid, wid_net=1.0, year=year, grid=grid, price_variants=False,
                     dwellings_without_land=ratios["without_land"], dwellings_with_land=ratios["with_land"])
     if country == "greece":
         y = greece.YEARS[2018]
@@ -99,7 +101,7 @@ def solve(x, target, **kwargs):
 
 
 def main():
-    for country in ("austria", "portugal", "greece", "ireland", "estonia"):
+    for country in ("austria", "portugal", "greece", "ireland", "estonia", "lithuania"):
         x = inputs(country)
         target = sum(x["wid"]) / 10 / x["wid_net"]
         rows = []

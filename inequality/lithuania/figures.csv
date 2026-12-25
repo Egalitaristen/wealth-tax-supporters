@@ -1,0 +1,114 @@
+table,year,group,item,measure,value
+ECB tables,2024,0-20%,"net wealth, mean",thousand euro,14.9
+ECB tables,2024,20-40%,"net wealth, mean",thousand euro,45.2
+ECB tables,2024,40-60%,"net wealth, mean",thousand euro,72.6
+ECB tables,2024,60-80%,"net wealth, mean",thousand euro,110.4
+ECB tables,2024,80-90%,"net wealth, mean",thousand euro,171.3
+ECB tables,2024,90-100%,"net wealth, mean",thousand euro,602.7
+ECB tables,2024,all,"net wealth, mean",thousand euro,125.7
+ECB tables,2024,all,"net wealth, p10",thousand euro,14.8
+ECB tables,2024,all,"net wealth, p20",thousand euro,31.2
+ECB tables,2024,all,"net wealth, p30",thousand euro,43.7
+ECB tables,2024,all,"net wealth, p40",thousand euro,60.0
+ECB tables,2024,all,"net wealth, p50",thousand euro,72.1
+ECB tables,2024,all,"net wealth, p60",thousand euro,86.3
+ECB tables,2024,all,"net wealth, p70",thousand euro,107.4
+ECB tables,2024,all,"net wealth, p80",thousand euro,145.3
+ECB tables,2024,all,"net wealth, p90",thousand euro,201.3
+ECB tables,2024,all,"total assets, mean",thousand euro,132.1
+ECB tables,2024,indebted,"total debt, mean",thousand euro,38.6
+ECB tables,2024,all,households with debt,percent,16.5
+ECB tables,2024,all,mortgage debt,"share of debt, percent",92.7
+ECB tables,2024,all,non-mortgage debt,"share of debt, percent",7.3
+ECB tables,2024,all,real assets,"share of assets, percent",93.1
+ECB tables,2024,all,financial assets,"share of assets, percent",6.9
+ECB tables,2024,all,main residence,"share of real assets, percent",68.9
+ECB tables,2024,all,other property,"share of real assets, percent",13.3
+ECB tables,2024,all,vehicles,"share of real assets, percent",3.9
+ECB tables,2024,all,valuables,"share of real assets, percent",0.3
+ECB tables,2024,all,business,"share of real assets, percent",13.7
+ECB tables,2024,all,deposits,"share of financial assets, percent",65.8
+ECB tables,2024,all,mutual funds,"share of financial assets, percent",7.8
+ECB tables,2024,all,shares,"share of financial assets, percent",2.2
+ECB tables,2024,all,money owed,"share of financial assets, percent",3.6
+ECB tables,2024,all,voluntary pensions and life insurance,"share of financial assets, percent",12.4
+ECB tables,2024,all,other financial assets,"share of financial assets, percent",7.6
+ECB tables,2024,all,voluntary pensions and life insurance,percent holding,12.9
+ECB tables,2024,all,main residence,percent holding,91.6
+ECB tables,2024,all,vehicles,percent holding,59.9
+ECB tables,2024,all,non-mortgage debt,percent holding,7.0
+ECB tables,2024,all,home mortgage,percent holding,10.6
+ECB tables,2024,0-20%,main residence,percent holding,64.1
+ECB tables,2024,0-20%,financial assets,"share of assets, percent",8.9
+ECB tables,2024,0-20%,financial assets,"thousand euro, median among holders",0.7
+ECB tables,2024,all,households below zero,percent,0.4
+ECB DWA,2024,_Z,F4X,million euro,2948.53
+ECB DWA,2024,_Z,F4X,euro thousand per household,1.76
+ECB DWA,2024,B50,F4X,million euro,888.46
+ECB DWA,2024,B50,F4X,euro thousand per household,1.06
+ECB DWA,2024,_Z,F4B,million euro,14276.01
+ECB DWA,2024,_Z,F4B,euro thousand per household,8.51
+ECB DWA,2024,B50,F4B,million euro,9078.41
+ECB DWA,2024,B50,F4B,euro thousand per household,10.82
+ECB DWA,2024,_Z,NWA,million euro,137600.12
+ECB DWA,2024,_Z,NWA,euro thousand per household,82.02
+ECB DWA,2024,B50,NWA,million euro,13872.18
+ECB DWA,2024,B50,NWA,euro thousand per household,16.53
+tv3.lt 2026,2026,individuals,unpaid health contributions,million euro,288.4
+tv3.lt 2026,2026,individuals,people owing,count,217017
+Eurostat,2024,all,households,thousand,1665.9
+wid-data,2013,p0p10,average net wealth per adult,euro,-4090.9
+wid-data,2017,p0p10,average net wealth per adult,euro,-5392.9
+wid-data,2018,p0p10,average net wealth per adult,euro,-7463.3
+wid-data,2023,p0p10,average net wealth per adult,euro,-7291.8
+wid-data,2024,p0p10,average net wealth per adult,euro,-7191.4
+wid-data,2025,p0p10,average net wealth per adult,euro,-7986.2
+wid-data,2013,p10p20,average net wealth per adult,euro,852.8
+wid-data,2017,p10p20,average net wealth per adult,euro,1123.9
+wid-data,2018,p10p20,average net wealth per adult,euro,8510.7
+wid-data,2023,p10p20,average net wealth per adult,euro,1522.2
+wid-data,2024,p10p20,average net wealth per adult,euro,1500.6
+wid-data,2025,p10p20,average net wealth per adult,euro,1666.5
+wid-data,2013,p0p50,average net wealth per adult,euro,3745.2
+wid-data,2017,p0p50,average net wealth per adult,euro,4932.1
+wid-data,2018,p0p50,average net wealth per adult,euro,12814.6
+wid-data,2023,p0p50,average net wealth per adult,euro,6707.2
+wid-data,2024,p0p50,average net wealth per adult,euro,6606.1
+wid-data,2025,p0p50,average net wealth per adult,euro,7336.2
+wid-data,2013,p0p100,average net wealth per adult,euro,44759.4
+wid-data,2017,p0p100,average net wealth per adult,euro,59005.3
+wid-data,2018,p0p100,average net wealth per adult,euro,62958.1
+wid-data,2023,p0p100,average net wealth per adult,euro,79778.0
+wid-data,2024,p0p100,average net wealth per adult,euro,78680.5
+wid-data,2025,p0p100,average net wealth per adult,euro,87376.1
+wid-data,2018,p0p1,share of net wealth,percent,-0.96
+wid-data,2018,p1p2,share of net wealth,percent,-0.25
+wid-data,2018,p2p3,share of net wealth,percent,-0.1
+wid-data,2018,p3p4,share of net wealth,percent,-0.04
+wid-data,2018,p4p5,share of net wealth,percent,-0.01
+wid-data,2018,p5p6,share of net wealth,percent,0.0
+wid-data,2018,p6p7,share of net wealth,percent,0.01
+wid-data,2018,p7p8,share of net wealth,percent,0.03
+wid-data,2018,p8p9,share of net wealth,percent,0.05
+wid-data,2018,p9p10,share of net wealth,percent,0.07
+wid-data,2018,p0p10,"share of net wealth, Bulgaria",percent,-0.91
+wid-data,2018,p0p50,"share of net wealth, Bulgaria",percent,4.16
+wid-data,2018,p90p100,"share of net wealth, Bulgaria",percent,59.2
+wid-data,2025,p0p10,"share of net wealth, Bulgaria",percent,-0.9
+wid-data,2025,p0p50,"share of net wealth, Bulgaria",percent,4.03
+wid-data,2025,p90p100,"share of net wealth, Bulgaria",percent,60.43
+wid-data,2018,p0p10,"share of net wealth, Romania",percent,-0.91
+wid-data,2018,p0p50,"share of net wealth, Romania",percent,4.16
+wid-data,2018,p90p100,"share of net wealth, Romania",percent,59.25
+wid-data,2025,p0p10,"share of net wealth, Romania",percent,-0.91
+wid-data,2025,p0p50,"share of net wealth, Romania",percent,4.18
+wid-data,2025,p90p100,"share of net wealth, Romania",percent,59.0
+wid-data,2017,p0p10,"share of net wealth, Croatia",percent,-2.13
+wid-data,2017,p0p50,"share of net wealth, Croatia",percent,8.08
+wid-data,2017,p90p100,"share of net wealth, Croatia",percent,51.17
+wid-data,2018,p0p10,"share of net wealth, Croatia",percent,-0.91
+wid-data,2018,p0p50,"share of net wealth, Croatia",percent,4.24
+wid-data,2018,p90p100,"share of net wealth, Croatia",percent,58.31
+wid-data,2025,p0p10,"share of net wealth, Croatia",percent,-0.91
+wid-data,2025,p0p50,"share of net wealth, Croatia",percent,4.18
+wid-data,2025,p90p100,"share of net wealth, Croatia",percent,59.01
