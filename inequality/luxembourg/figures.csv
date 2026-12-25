@@ -1,0 +1,49 @@
+table,year,group,item,measure,value
+ECB tables,2023,0-20%,"net wealth, mean",thousand euro,5.1
+ECB tables,2023,20-40%,"net wealth, mean",thousand euro,227.0
+ECB tables,2023,40-60%,"net wealth, mean",thousand euro,681.3
+ECB tables,2023,60-80%,"net wealth, mean",thousand euro,1203.1
+ECB tables,2023,80-90%,"net wealth, mean",thousand euro,1947.5
+ECB tables,2023,90-100%,"net wealth, mean",thousand euro,5403.0
+ECB tables,2023,all,"net wealth, mean",thousand euro,1156.8
+ECB tables,2023,all,"net wealth, p10",thousand euro,16.2
+ECB tables,2023,all,"net wealth, p20",thousand euro,76.8
+ECB tables,2023,all,"net wealth, p50",thousand euro,676.0
+ECB tables,2023,all,households below zero,percent,3.2
+ECB tables,2023,all,voluntary pensions and life insurance,percent holding,60.2
+ECB tables,2023,all,voluntary pensions and life insurance,"share of financial assets, percent",20.1
+ECB tables,2023,all,valuables,"share of real assets, percent",1.0
+BCL paper,2023,0-20%,non-mortgage debt,percent holding,41.1
+BCL paper,2023,20-40%,non-mortgage debt,percent holding,29.8
+BCL paper,2023,40-60%,non-mortgage debt,percent holding,28.9
+BCL paper,2023,0-20%,non-mortgage debt,"thousand euro, mean among holders",71.8
+BCL paper,2023,20-40%,non-mortgage debt,"thousand euro, mean among holders",50.7
+BCL paper,2023,40-60%,non-mortgage debt,"thousand euro, mean among holders",49.7
+BCL paper,2023,0-20%,total debt,percent holding,45.2
+BCL paper,2023,0-20%,total debt,"thousand euro, mean among holders",169.0
+BCL paper,2023,0-20%,mortgage debt,percent holding,8.2
+BCL paper,2023,0-20%,mortgage debt,"thousand euro, mean among holders",567.0
+BCL paper,2023,0-20%,financial assets,percent holding,95.3
+BCL paper,2023,0-20%,financial assets,"thousand euro, mean among holders",24.0
+BCL paper,2023,0-20%,main residence,percent holding,7.7
+BCL paper,2023,0-20%,net wealth,"thousand euro, mean",5.1
+ECB DWA,2023,_Z,F4X,euro thousand per household,21.79
+ECB DWA,2023,B50,F4X,euro thousand per household,29.53
+ECB DWA,2023,_Z,F4B,euro thousand per household,179.28
+ECB DWA,2023,B50,F4B,euro thousand per household,170.18
+ECB DWA,2023,_Z,NWA,euro thousand per household,1272.7
+ECB DWA,2023,B50,NWA,euro thousand per household,182.33
+ECB DWA,2023,_Z,NWA,million euro,332811.73
+Eurostat,2023,all,households,thousand,279.5
+Tax balances,2023,individuals,not yet due,million euro,68.619
+Tax balances,2023,individuals,payment delay granted,million euro,42.953
+Tax balances,2023,individuals,"overdue, normal",million euro,46.111
+Tax balances,2023,individuals,under forced collection,million euro,187.097
+Paperjam,2023,debtors,contributions unpaid,million euro,210
+Paperjam,2023,debtors,of which owed by companies in bankruptcy,million euro,80
+ECB tables 2017,2017,all,"net wealth, mean",thousand euro,897.9
+ECB tables 2017,2017,all,"net wealth, p10",thousand euro,7.1
+ECB tables 2017,2017,all,"net wealth, p20",thousand euro,46.8
+ECB tables 2017,2017,all,"poorest fifth, net wealth, mean",thousand euro,9.2
+ECB tables 2017,2017,all,households,thousand,246.1
+wid-data,2017,p0p10,share of net wealth,percent,-1.48

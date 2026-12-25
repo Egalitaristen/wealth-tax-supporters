@@ -24,5 +24,7 @@
   "modelled": ["tenth1", "tenth2"]},
  {"folder": "czechia", "code": "CZ", "name": "Czechia", "survey": "Czech Statistical Office and Czech National Bank household survey 2023, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},
- {"folder": "hungary", "code": "HU", "name": "Hungary", "survey": "Magyar Nemzeti Bank household survey 2023, matched to the national accounts", "grade": "B"}
+ {"folder": "hungary", "code": "HU", "name": "Hungary", "survey": "Magyar Nemzeti Bank household survey 2023, matched to the national accounts", "grade": "B"},
+ {"folder": "luxembourg", "code": "LU", "name": "Luxembourg", "survey": "Banque centrale du Luxembourg household survey 2023, as the European Central Bank tabulates it", "grade": "C",
+  "modelled": ["tenth1", "tenth2"]}
 ]
