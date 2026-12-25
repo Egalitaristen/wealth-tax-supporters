@@ -24,6 +24,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | United States | Federal tax | Everyone | USD 212bn (September 2025) | Already left out | USD 300 |
 | Estonia | Tax | Individuals | EUR 25m (end 2025) | Under EUR 2m lapsed | 0 |
 | Lithuania | Health insurance contributions only | People paying their own | EUR 288m (March 2026, press) | None published | 100 |
+| Latvia | Tax and social contributions | Individuals | EUR 256m (2026, press) | 63% uncollectable or insolvent | 100 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | France, Belgium | | | No total found | | not counted |
 
@@ -38,6 +39,7 @@ not been checked in their own rules.
   old to pursue. The same 42% is taken off individuals' debts; no split by debtor is published.
 - **Greece:** EUR 8bn of EUR 53bn in overdue tax is owed by insolvent debtors. No such figure is published for social security.
 - **Portugal:** 36% of the tax debt is classed as uncollectable.
+- **Latvia:** 38% of all debtors' tax debt is classed as realistically uncollectable and 24% is owed by the insolvent.
 
 ## Not done
 
