@@ -8,5 +8,5 @@
 | Unpaid VAT of the self-employed | Not counted | Registration duties and VAT administration |
 | How much of individuals' tax is owed by non-residents | It is divided among resident households | Direct tax administration |
 | Cross-border workers' wealth | Nearly half of those employed live abroad and are in no figure here | Their own countries' surveys |
-| WID's later years, and why its 2017 tenth is so deep | The comparison stops at 2017 | World Inequality Database |
+| Why WID's tenth is so deep | It publishes no debt series for Luxembourg | World Inequality Database |
 | Rich households | The survey's top is likely too low | A rich list; not searched |

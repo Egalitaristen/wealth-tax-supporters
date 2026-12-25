@@ -199,7 +199,7 @@ def inequality_body(countries):
         rows.append(f'{h(c["name"])}, {year}: the poorest tenth of {c["unit"]} averages {mean:,} {c["currency"]} net of debts, {share}% of all net wealth ({h(c["source"])})')
     return _page("wealth-inequality", _head("Preliminary", "Wealth Inequality Database",
                  "What each tenth of households owns after what it owes, with nothing below zero netted away or set to zero. "
-                 "Also our own estimates of the bottom in eighteen more European countries, and the survey's poorest fifth in 22.") + _list(rows))
+                 "Also our own estimates of the bottom in nineteen more European countries, and the survey's poorest fifth in 22.") + _list(rows))
 
 
 def changelog_body(days):

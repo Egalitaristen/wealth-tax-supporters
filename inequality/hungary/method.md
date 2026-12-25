@@ -44,5 +44,4 @@ over all households.
 
 ## Not done
 
-- WID's newer figures were not read: its site returned a server error.
 - No records: the bank's tenths cannot be rebuilt from below.

@@ -54,4 +54,4 @@ over all households.
 ## Not done
 
 - No records: the tenths stay modelled until the survey's household records are obtained from the ECB on application.
-- WID's newer figures were not read. No rich list is added.
+- No rich list is added.

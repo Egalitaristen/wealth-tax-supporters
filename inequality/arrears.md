@@ -31,6 +31,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Czechia | Social insurance of the self-employed, tax, health premiums | Self-employed (insurance); everyone (the rest) | CZK 98bn (end 2023) | Already left out | 300 |
 | Hungary | Tax and contributions | Living individuals | HUF 492bn (end 2023) | Outstanding only | 200 |
 | Luxembourg | Income tax, social contributions | Individuals (tax); mostly companies (contributions, press) | EUR 276m and EUR 210m (2023) | Companies in bankruptcy taken off | 600 |
+| Malta | Tax | Self-employed | EUR 772m (press, year not stated) | 80% uncollectable | 300 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | France, Belgium | | | No total found | | not counted |
 
