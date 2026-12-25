@@ -23,7 +23,7 @@ Euros per household, 2023. The fifth is the survey's own group, **grade C**. The
 **EUR 79,000** more than they own. The poorest tenth cannot average more than -EUR 27,700, and the rest of that tenth is not below zero.
 
 Few of the poorest fifth own their home: 11%, against 74% of all households. Financial assets are 8% of what they own, and the median holding
-is EUR 1,300.
+is EUR 600.
 
 ## The tenths
 

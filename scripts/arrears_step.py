@@ -16,7 +16,7 @@ STEP = "Unpaid tax and social security of individuals"
 INDIVIDUALS_SHARE = 0.38
 CASES = ("deepest", "central", "shallowest")
 # countries whose estimate is an estimate.csv file; the US is in adjustments.csv and the Netherlands' registers already hold tax debts
-EUROPE = ("germany", "italy", "spain", "austria", "portugal", "greece", "ireland", "estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus")
+EUROPE = ("germany", "italy", "spain", "austria", "portugal", "greece", "ireland", "estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus", "czechia")
 
 
 def rows():

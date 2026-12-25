@@ -28,6 +28,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Croatia | Tax and contributions above a threshold | Citizens and sole traders | EUR 1.2bn (September 2026) | None published | 400 |
 | Slovenia | Tax and contributions | Individuals and sole traders | EUR 409m (end 2024) | 47% only conditionally collectible | 100 |
 | Cyprus | Tax | Everyone | EUR 3.1bn (end 2023, press) | 45% at risk | 900 |
+| Czechia | Social insurance of the self-employed, tax, health premiums | Self-employed (insurance); everyone (the rest) | CZK 98bn (end 2023) | Already left out | 300 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | France, Belgium | | | No total found | | not counted |
 
@@ -47,7 +48,7 @@ not been checked in their own rules.
 ## Not done
 
 - No total was found for France or Belgium, or for tax in Germany. Their figures are too high by comparison.
-- Social security arrears outside Greece, Italy and Germany were not found, apart from Lithuania's health contributions.
+- Social security arrears outside Greece, Italy and Germany were not found, apart from Lithuania's health contributions and Czechia's debts.
 - No total of individuals' unpaid tax was found for Lithuania.
 - Spain's, Portugal's and Cyprus's totals are from press reports of the official figures.
 - Austria's figure is for 2022; a later answer to parliament, not read, is reported to give EUR 9.0bn for 2024.
