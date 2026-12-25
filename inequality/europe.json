@@ -11,5 +11,7 @@
  {"folder": "portugal", "code": "PT", "name": "Portugal", "survey": "Statistics Portugal and Banco de Portugal household survey 2024", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},
  {"folder": "estonia", "code": "EE", "name": "Estonia", "survey": "Statistics Estonia and Eesti Pank household survey 2024", "grade": "C",
+  "modelled": ["tenth1", "tenth2"]},
+ {"folder": "lithuania", "code": "LT", "name": "Lithuania", "survey": "Lietuvos bankas household survey 2024-2025", "grade": "C",
   "modelled": ["tenth1", "tenth2"]}
 ]
