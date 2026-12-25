@@ -1,6 +1,6 @@
 # Does WID cut home values in other countries, as it seems to in Ireland?
 
-**Mostly not. Clearly in Ireland, very probably in Poland, perhaps in Estonia.**
+**Mostly not. Clearly in Ireland, very probably in Poland and Estonia.**
 
 For the countries whose WID figure is built from the household survey, the source paper multiplies each part of the survey to a national
 total. National accounts often give **dwellings without the land under them**, far below what homes are worth. If that total were used, homes
@@ -35,9 +35,11 @@ Belgium (another study's series) and Luxembourg (WID gives no debt series) are n
 
 - **Ireland.** The figure needs homes at about half. The official stock of dwellings without land is 0.48. See `ireland/differences.md`.
 - **Poland.** WID's poorest tenth is -0.96 of the average; with homes as the survey records them the recipe gives -0.10. Even the national
-  accounts' homes **with** land are only 0.37 of the survey's, so the fault would be the national housing total itself. WID's own total net
+  accounts' homes **with** land are only 0.37 of the survey's, so the fault would be the national housing total itself. The paper's source
+  list for Poland names dwellings, business assets and farm land, and no land under homes. WID's own total net
   wealth for Poland implies homes at 1.03: its total and its distribution do not use the same houses.
-- **Estonia.** Needs homes at 0.51, between the two national figures and nearer the one without land.
+- **Estonia.** Needs homes at 0.51, near the figure without land (0.46). The paper's source list for Estonia names dwellings and farm land
+  only, and at 0.51 the simulation also follows WID's ten lowest percentiles closely. See `estonia/differences.md`.
 
 ## How sure
 

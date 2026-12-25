@@ -22,6 +22,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Spain | Tax | Everyone | EUR 49bn (end 2024, press) | Already left out | 500 |
 | Austria | Tax | Everyone | EUR 8.7bn (end 2022) | Already left out | 400 |
 | United States | Federal tax | Everyone | USD 212bn (September 2025) | Already left out | USD 300 |
+| Estonia | Tax | Individuals | EUR 25m (end 2025) | Under EUR 2m lapsed | 0 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | France, Belgium | | | No total found | | not counted |
 
