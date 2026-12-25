@@ -8,9 +8,9 @@ below zero. **Grade C**: the figures count pensions and valuables, which our sta
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest fifth | 12,700 | **16,300** | 19,800 |
-| Poorest tenth, modelled | -22,600 | **-1,900** | 18,700 |
-| Second tenth, modelled | 13,800 | **34,500** | 55,100 |
+| Poorest fifth | 12,700 | **16,300** | 20,000 |
+| Poorest tenth, modelled | -22,600 | **-1,900** | 18,900 |
+| Second tenth, modelled | 13,800 | **34,500** | 55,300 |
 
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**: the percentiles (P10
 EUR 23,000, P20 EUR 59,400) and the fifth's average put the poorest tenth between -EUR 11,200 and +EUR 23,000, and we take the middle.
@@ -30,9 +30,10 @@ assumption: EUR 800 taken out in the deep case, EUR 500 central, EUR 300 shallow
 | Left unexplained | 4,000 |
 
 **Shallow:** the rest spread evenly over the poorest half (EUR 4,000). **Deep:** all of it on the poorest fifth (EUR 10,100). **Central:** the
-middle (EUR 7,100). **This is the largest step here, and may be too large:** the accounts count loans to sole traders as household debt, while
-the survey takes a business's debts off the value of the business. **Mortgages are not adjusted:** the accounts put the average household's at
+middle (EUR 7,100). **This is the largest step here, and may be too large.** **Mortgages are not adjusted:** the accounts put the average household's at
 EUR 22,500, the survey at EUR 16,300.
+
+**Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 3% of banks' consumer and other loans to households here. The shallow case takes that share of the accounts' EUR 5,400 back out, EUR 200 a household, which puts the shallow end of the poorest fifth at EUR 20,000. Deep and central are unchanged.
 
 ## Unpaid tax and social contributions
 

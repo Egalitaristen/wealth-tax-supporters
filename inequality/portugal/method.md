@@ -8,9 +8,9 @@ figures count voluntary pension plans and valuables, which our standard leaves o
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest fifth | -7,600 | **-4,400** | -1,100 |
-| Poorest tenth, modelled | -21,400 | **-11,800** | -2,000 |
-| Second tenth, modelled | -6,700 | **+2,900** | +12,700 |
+| Poorest fifth | -7,600 | **-4,400** | -800 |
+| Poorest tenth, modelled | -21,400 | **-11,800** | -1,700 |
+| Second tenth, modelled | -6,700 | **+2,900** | +13,000 |
 
 Euros per household, 2024. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 
@@ -47,6 +47,8 @@ little above. Our central cases agree in sign. No amounts are published for sing
 
 **Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 22,900 per household; the survey publishes no average to
 set against it.
+
+**Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 6% of banks' consumer and other loans to households here. The shallow case takes that share of the accounts' EUR 5,700 back out, EUR 300 a household, which puts the shallow end of the poorest fifth at -EUR 800. Deep and central are unchanged.
 
 ## Unpaid tax
 

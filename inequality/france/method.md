@@ -33,6 +33,7 @@ poorest fifth and more in the second).
 
 **Our judgements:** that the gap is consumer debt (the accounts' line also holds sole traders' and other non-housing loans, so the step may be
 too large), and that debt by gross tenth stands for debt by net fifth.
+Nothing is taken back out for sole traders here (`../sole_traders.md`).
 
 ## What this gives
 

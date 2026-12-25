@@ -2019,8 +2019,10 @@ async function inequalityPage(params) {
     const how = c => {
       const same = c.groups.every(g => g.steps[0][0] === c.groups[0].steps[0][0]), modelled = c.groups.some(g => g.modelled);
       const steps = c.groups[0].steps.map((s, i) => `<tr><th scope="row">${esc(i ? s[0] : same ? s[0] : 'Starting figure')}</th>${c.groups.map(g => {
-        const v = g.steps[i][2];
-        return `<td>${i && v > 0 ? '+' : ''}${eur(v)}${!i && g.modelled ? '<span class="fine">modelled</span>' : ''}</td>`; }).join('')}</tr>`).join('');
+        const [, , v, high] = g.steps[i];
+        // a step that moves only the shallow end of the range would otherwise read as nothing
+        const range = i && !v && high ? `<span class="fine">shallow end <span class="nw">${high > 0 ? '+' : ''}${eur(high)}</span></span>` : '';
+        return `<td>${i && v > 0 ? '+' : ''}${eur(v)}${!i && g.modelled ? '<span class="fine">modelled</span>' : ''}${range}</td>`; }).join('')}</tr>`).join('');
       return `<details class="wi-how"><summary>${esc(c.name)}: from the survey to our figure</summary>
         <p class="fine">${esc(c.survey)}. Euros per household, central case. Grade ${esc(c.grade)}${modelled ? '; the modelled tenths are grade D' : ''}.</p>
         <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step</th>${c.groups.map(g => `<th scope="col">${esc(g.label)}</th>`).join('')}</tr></thead>

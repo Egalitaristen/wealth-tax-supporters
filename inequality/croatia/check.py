@@ -7,6 +7,7 @@ HERE = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE.parent.parent / "scripts"))
 import arrears_step  # noqa: E402
+import sole_trader_step  # noqa: E402
 
 read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
 figures, sources, estimate, shares = read("figures.csv"), read("sources.csv"), read("estimate.csv"), read("wid.csv")
@@ -63,6 +64,7 @@ for group, values in start.items():
     mine = {s: r for (g, s), r in rows.items() if g == group}
     for i, case in enumerate(cases):
         want = values[i] - pension[i] - missed[i] - arrears_step.per_household("croatia")[i]
+        want += sole_trader_step.removed("croatia", estimate)[group] if case == "shallowest" else 0
         if abs(float(mine["Our estimate"][case]) - want) > 150:  # steps are rounded to the hundred
             problems.append(f"{group} {case}: figures.csv gives {want:,.0f}, estimate.csv {mine['Our estimate'][case]}")
         added = sum(float(r[case]) for s, r in mine.items() if s != "Our estimate")
@@ -95,6 +97,7 @@ for group in ("p0p10", "p0p50"):
             problems.append(f"{group}: Croatia 2025 is not within 0.2 of {country}")
 
 problems += arrears_step.check("croatia", estimate)  # unpaid tax, by the one rule for every country
+problems += sole_trader_step.check("croatia", estimate)  # sole traders\' loans, shallow end only
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
