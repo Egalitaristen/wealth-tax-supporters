@@ -8,8 +8,8 @@ which our standard leaves out.
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -13,400 | **-10,100** | -6,700 |
-| Second tenth | +1,700 | **+3,400** | +5,200 |
+| Poorest tenth | -13,400 | **-10,100** | -5,200 |
+| Second tenth | +1,700 | **+3,400** | +6,700 |
 
 Euros per household, 2023.
 
@@ -50,6 +50,8 @@ survey's help gives it **-EUR 8,700 to -11,900** net (cars and valuables left ou
 
 **Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 9,900 per household against 3,500 in the survey, but they
 raise house values too. The cross-check above includes both.
+
+**Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 48% of banks' consumer and other loans to households here. That share of the accounts' EUR 3,700 is more than the whole step of EUR 1,500, so the shallow case adds no missed debt, which puts the shallow end of the poorest tenth at -EUR 5,200. Deep and central are unchanged.
 
 ## Unpaid tax
 

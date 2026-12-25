@@ -8,9 +8,9 @@ which our standard leaves out.
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest fifth | 10,400 | **12,500** | 14,500 |
-| Poorest tenth, modelled | -16,200 | **-1,700** | 12,700 |
-| Second tenth, modelled | 12,200 | **26,700** | 41,100 |
+| Poorest fifth | 10,400 | **12,500** | 14,800 |
+| Poorest tenth, modelled | -16,200 | **-1,700** | 13,000 |
+| Second tenth, modelled | 12,200 | **26,700** | 41,400 |
 
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 
@@ -56,6 +56,8 @@ middle (EUR 3,600). The accounts may include car leases, which our standard leav
 
 **Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 6,200 a household, the survey at about EUR 3,900. The
 accounts give the poorest half EUR 19,300 a household net, the survey about EUR 57,000. Our figures are therefore probably on the high side.
+
+**Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 6% of banks' consumer and other loans to households here. The shallow case takes that share of the accounts' EUR 4,600 back out, EUR 300 a household, which puts the shallow end of the poorest fifth at EUR 14,800. Deep and central are unchanged.
 
 ## Unpaid tax and social contributions
 

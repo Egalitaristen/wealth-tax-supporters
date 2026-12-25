@@ -11,9 +11,9 @@ north of the island, under the self-declared Turkish Republic of Northern Cyprus
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest fifth | -38,200 | **-30,100** | -21,900 |
-| Poorest tenth, modelled | -74,700 | **-56,000** | -37,200 |
-| Second tenth, modelled | -22,900 | **-4,200** | 14,600 |
+| Poorest fifth | -38,200 | **-30,100** | -19,900 |
+| Poorest tenth, modelled | -74,700 | **-56,000** | -35,200 |
+| Second tenth, modelled | -22,900 | **-4,200** | 16,600 |
 
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 
@@ -49,6 +49,8 @@ middle (EUR 16,500). The survey publishes no figure for its own poorest half. Th
 The accounts may include car leases, which our standard leaves out; no figure was looked for.
 
 **Mortgages are not adjusted.** The accounts put the average household's mortgages at EUR 40,700; the survey at EUR 38,300.
+
+**Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 14% of banks' consumer and other loans to households here. The shallow case takes that share of the accounts' EUR 14,300 back out, EUR 2,000 a household, which puts the shallow end of the poorest fifth at -EUR 19,900. Deep and central are unchanged.
 
 ## Unpaid tax
 

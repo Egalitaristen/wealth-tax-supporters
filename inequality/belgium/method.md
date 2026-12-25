@@ -24,9 +24,11 @@ poorest fifth, EUR 2,500 and EUR 800 from the second.
 The survey does not publish this debt by wealth group. Two cases and their midpoint: the whole national gap spread evenly (EUR 3,100), or the
 poorest half's accounts figure less the average the survey records (EUR 1,500). **Our judgement:** both cases, and applying them to fifths.
 
+**Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 28% of banks' consumer and other loans to households here. The shallow case takes that share of the accounts' EUR 4,600 back out, EUR 1,300 a household, which puts the shallow end of the poorest fifth at +EUR 4,300. Deep and central are unchanged.
+
 ## What this gives
 
-The poorest fifth: about +EUR 2,100 (+1,200 to +3,000). It stays above zero. The poorest tenth is probably much lower: the accounts put its
+The poorest fifth: about +EUR 2,100 (+1,200 to +4,300). It stays above zero. The poorest tenth is probably much lower: the accounts put its
 debts at about 125% of its assets, on a definition that leaves cars out.
 
 ## Not done

@@ -7,6 +7,7 @@ HERE = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE.parent.parent / "scripts"))
 import arrears_step  # noqa: E402
+import sole_trader_step  # noqa: E402
 
 read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
 figures, sources, estimate, shares = read("figures.csv"), read("sources.csv"), read("estimate.csv"), read("wid.csv")
@@ -50,6 +51,7 @@ for group, values in start.items():
         if not 0 <= pension <= 600:
             problems.append(f"{group} {case}: the pension step is {pension:.0f}")
         want = values[i] - pension - missed[i] - arrears_step.per_household("cyprus")[i]
+        want += sole_trader_step.removed("cyprus", estimate)[group] if case == "shallowest" else 0
         if abs(float(mine["Our estimate"][case]) - want) > 150:  # steps are rounded to the hundred
             problems.append(f"{group} {case}: figures.csv gives {want:,.0f}, estimate.csv {mine['Our estimate'][case]}")
         added = sum(float(r[case]) for s, r in mine.items() if s != "Our estimate")
@@ -92,6 +94,7 @@ if {y for (g, y), (_, q) in quality.items() if q != "0"} != set(range(2010, 2018
     problems.append("wid.csv: the data years are not 2010 to 2017")
 
 problems += arrears_step.check("cyprus", estimate)  # unpaid tax, by the one rule for every country
+problems += sole_trader_step.check("cyprus", estimate)  # sole traders\' loans, shallow end only
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]

@@ -45,6 +45,7 @@ ECB's wealth accounts, which share those out by wealth for other countries, so w
 **Shallow:** the rest spread evenly over the poorest half (EUR 2,300). **Deep:** all of it on the poorest fifth (EUR 5,700). **Central:** the
 middle (EUR 4,000). The share of 0.74 is borrowed: across the 13 countries it runs from 0.26 to 1.02. Loans from lenders that are not banks
 are not counted. "Other loans" include some to sole traders, which the survey would count inside their businesses.
+No sole-trader series was found for Czechia, so nothing is taken back out (`../sole_traders.md`).
 
 **Mortgages are not adjusted.** Banks' house loans come to EUR 16,000 a household; the survey's households report EUR 6,600. Our figures are
 therefore probably on the high side.

@@ -8,9 +8,9 @@ of the debt that exists, and no unpaid tax or social security at all.
 
 | | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest fifth | -12,900 | **-5,300** | +2,500 |
-| Poorest tenth, modelled | -24,800 | **-11,600** | +1,900 |
-| Second tenth, modelled | -12,300 | **+1,000** | +14,400 |
+| Poorest fifth | -12,900 | **-5,300** | +3,200 |
+| Poorest tenth, modelled | -24,800 | **-11,600** | +2,600 |
+| Second tenth, modelled | -12,300 | **+1,000** | +15,100 |
 
 Euros per household, 2025. The range is wide because nobody publishes which households owe Greece's unpaid tax. The fifth is **grade C**,
 the tenths **grade D**.
@@ -41,6 +41,8 @@ The gap is EUR 1,630 per household of the poorest half. **Shallow:** evenly over
 
 **Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 7,200 per household; the survey's all-household average
 is EUR 4,500, and nothing is published for the poorest half. This probably leaves our figures too high.
+
+**Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 30% of banks' consumer and other loans to households here. The shallow case takes that share of the accounts' EUR 2,250 back out, EUR 700 a household, which puts the shallow end of the poorest fifth at +EUR 3,200. Deep and central are unchanged.
 
 ## Unpaid tax and social security
 

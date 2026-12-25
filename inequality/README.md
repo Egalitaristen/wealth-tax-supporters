@@ -12,6 +12,7 @@ Net wealth by tenth of households, with negative wealth left in. Page: `/wealth-
 | `countries.json` | What each source is and counts. |
 | `wid_homes.md`, `wid_homes.csv`, `wid_homes_inputs.csv` | Whether WID's recipe needs home values cut, country by country (`scripts/wid_homes.py`). |
 | `arrears.csv`, `arrears.md` | Unpaid tax and social security by country, and what counting it would do. Every European estimate and the US one count it by one rule (`scripts/arrears_step.py`). |
+| `sole_traders.csv`, `sole_traders.md` | Sole traders' business loans inside the debt the survey misses, taken out at the shallow end of each range (`scripts/sole_trader_step.py`). |
 | `europe.json` | The European countries whose estimate of the bottom groups is shown from their own file (`<country>/estimate.csv`). |
 | `adjustments.csv` | Debts a source does not record, by tenth: a low, central and high total and share. `basis` says whether it is sourced or an assumption. |
 

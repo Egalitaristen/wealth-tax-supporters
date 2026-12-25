@@ -1,8 +1,13 @@
 """Checks that the Belgian files hang together. Run: python inequality/belgium/check.py"""
 import csv
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(HERE.parent.parent / "scripts"))
+import sole_trader_step  # noqa: E402
+
 read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
 figures, sources, estimate = read("figures.csv"), read("sources.csv"), read("estimate.csv")
 problems = []
@@ -20,6 +25,8 @@ for fifth in {r["fifth"] for r in estimate}:
         total = sum(float(r[case]) for s, r in rows.items() if s != "Our estimate")
         if abs(total - float(rows["Our estimate"][case])) > 150:  # steps are rounded to the hundred
             problems.append(f"{fifth} {case}: the steps add to {total:.0f}")
+
+problems += sole_trader_step.check("belgium", estimate)  # sole traders' loans, shallow end only
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
