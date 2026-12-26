@@ -1,0 +1,11 @@
+component,standard,household_survey,deviation,effect
+Homes and other property,Counted at market value,Counted as the household reports,None,
+Vehicles,Counted,Counted,None,
+Businesses and other investments,Counted,Counted,None,
+Deposits and securities,Counted,Counted,None,
+Jewellery and art,Left out,Counted,We take it out,"Negligible in the poorest fifth"
+Household equipment,Left out,Counted,"We take out an amount partly assumed","About USD 600 a household"
+Pensions,Left out,Individual pension accounts not listed among assets,None,
+Debts,Deducted in full,As households report them,Lenders show more consumer credit,We add part of the gap
+Unpaid tax,Deducted,Debts to public bodies are counted,Tax office arrears not read,Partly added
+Unit,Household,Household,None,

@@ -1,0 +1,50 @@
+table,year,group,item,measure,value
+EFHU2-report,2014,all,"net worth, mean",US dollars,89658
+EFHU2-report,2014,all,"net worth, p10",US dollars,68
+EFHU2-report,2014,all,"net worth, p25",US dollars,2487
+EFHU2-report,2014,all,"net worth, p50",US dollars,35702
+EFHU2-report,2014,all,debt as a share of assets,percent,5
+EFHU2-report,2014,0-20%,"net worth, mean",US dollars,-3697
+EFHU2-report,2014,0-20%,"net worth, median",US dollars,73
+EFHU2-report,2014,20-40%,"net worth, mean",US dollars,8024
+EFHU2-report,2014,40-60%,"net worth, mean",US dollars,35938
+EFHU2-report,2014,60-80%,"net worth, mean",US dollars,76504
+EFHU2-report,2014,80-100%,"net worth, mean",US dollars,331781
+EFHU2-report,2014,0-20%,household equipment,"percent of assets",21.0
+EFHU2-report,2014,0-20%,household equipment,"percent of households",98.7
+EFHU2-report,2014,0-20%,household equipment,"median, US dollars",500
+EFHU2-report,2014,all,"home loan, main home",percent of households,8.0
+EFHU2-report,2014,all,"home loan, main home","median, US dollars",13608
+EFHU2-report,2014,all,"home loan, other property",percent of households,1.2
+EFHU2-report,2014,all,"home loan, other property","median, US dollars",15692
+EFHU2-report,2014,all,consumer credit,percent of households,34.6
+EFHU2-report,2014,all,consumer credit,"median, US dollars",2000
+EFHU2-report,2014,all,card debt,percent of households,9.0
+EFHU2-report,2014,all,card debt,"median, US dollars",195
+EFHU2-report,2014,all,vehicle loans,percent of households,5.0
+EFHU2-report,2014,all,vehicle loans,"median, US dollars",2040
+EFHU2-report,2014,0-20%,consumer credit,percent of households,50.2
+EFHU2-report,2014,0-20%,consumer credit,"median, US dollars",2205
+EFHU2-report,2014,0-20%,card debt,percent of households,10.1
+EFHU2-report,2014,0-20%,card debt,"median, US dollars",203
+EFHU2-report,2014,0-20%,vehicle loans,percent of households,4.9
+EFHU2-report,2014,0-20%,vehicle loans,"median, US dollars",1441
+EFHU2-report,2014,all,"home loan, main home",percent of debt,50.7
+EFHU2-report,2014,all,"home loan, other property",percent of debt,9.0
+EFHU2-report,2014,all,consumer credit,percent of debt,32.3
+EFHU2-report,2014,all,card debt,percent of debt,0.7
+EFHU2-report,2014,all,debts to public bodies,percent of debt,4.2
+EFHU2-report,2014,all,vehicle loans,percent of debt,3.1
+IMF-2016,2013,all,household consumer credit,percent of GDP,8.7
+IMF-2016,2014,all,household consumer credit,percent of GDP,9.1
+IMF-2016,2013,all,credit to the private sector,billion pesos,306.7
+IMF-2016,2014,all,credit to the private sector,billion pesos,360.3
+IMF-2016,2013,all,households' part of private credit,percent,42.6
+IMF-2016,2014,all,households' part of private credit,percent,40.7
+IMF-2016,2013,all,mortgages' part of household credit,percent,35.9
+IMF-2016,2014,all,mortgages' part of household credit,percent,36.9
+IMF-2016,2013,all,GDP,billion pesos,1178
+IMF-2016,2014,all,GDP,billion pesos,1336
+IMF-2016,2013,all,GDP,billion US dollars,57.5
+IMF-2016,2014,all,GDP,billion US dollars,57.5
+EFHU1-weights,2012,all,households,number,1134207
