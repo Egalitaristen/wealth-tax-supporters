@@ -1,0 +1,54 @@
+table,year,group,item,measure,value
+SN-csv,2024,0-20%,owner-occupied dwellings,"total, NZD thousand",11832606
+SN-csv,2024,0-20%,owner-occupied dwellings,"households holding, thousand",26
+SN-csv,2024,0-20%,other real estate,"total, NZD thousand",4615549
+SN-csv,2024,0-20%,other real estate,"households holding, thousand",10
+SN-csv,2024,0-20%,"consumer durables, valuables and other non-financial assets","total, NZD thousand",9570320
+SN-csv,2024,0-20%,"consumer durables, valuables and other non-financial assets","households holding, thousand",364
+SN-csv,2024,0-20%,non-financial assets,"total, NZD thousand",26018474
+SN-csv,2024,0-20%,non-financial assets,"households holding, thousand",365
+SN-csv,2024,0-20%,currency and deposits,"total, NZD thousand",2997654
+SN-csv,2024,0-20%,currency and deposits,"households holding, thousand",360
+SN-csv,2024,0-20%,pension funds,"total, NZD thousand",4678347
+SN-csv,2024,0-20%,pension funds,"households holding, thousand",215
+SN-csv,2024,0-20%,other financial assets,"total, NZD thousand",1278491
+SN-csv,2024,0-20%,other financial assets,"households holding, thousand",68
+SN-csv,2024,0-20%,financial assets,"total, NZD thousand",8954492
+SN-csv,2024,0-20%,financial assets,"households holding, thousand",372
+SN-csv,2024,0-20%,total assets,"total, NZD thousand",34972966
+SN-csv,2024,0-20%,total assets,"households holding, thousand",390
+SN-csv,2024,0-20%,owner-occupied residence loans,"total, NZD thousand",21936633
+SN-csv,2024,0-20%,owner-occupied residence loans,"households holding, thousand",38
+SN-csv,2024,0-20%,other real estate loans,"total, NZD thousand",6540663
+SN-csv,2024,0-20%,other real estate loans,"households holding, thousand",8
+SN-csv,2024,0-20%,education loans,"total, NZD thousand",5852104
+SN-csv,2024,0-20%,education loans,"households holding, thousand",127
+SN-csv,2024,0-20%,other loans and liabilities,"total, NZD thousand",4190125
+SN-csv,2024,0-20%,other loans and liabilities,"households holding, thousand",231
+SN-csv,2024,0-20%,total liabilities,"total, NZD thousand",38519526
+SN-csv,2024,0-20%,total liabilities,"households holding, thousand",289
+SN-csv,2024,0-20%,net worth,"total, NZD thousand",-3546560
+SN-csv,2024,0-20%,net worth,"households holding, thousand",390
+SN-csv,2024,0-20%,net worth,"total, lower limit of the sampling interval, NZD thousand",-7303541
+SN-csv,2024,0-20%,net worth,"total, upper limit of the sampling interval, NZD thousand",210421
+SN-csv,2024,all,"net worth below -100,000",thousand households,24
+SN-csv,2024,all,"net worth -100,000 to 0",thousand households,85
+SN-csv,2024,all,"net worth 1 to 100,000",thousand households,433
+SN-csv,2024,all,all households,thousand households,1994
+SN-csv,2024,all,net worth,"mean over all households, NZD thousand",1037
+SN-csv,2024,all,pension funds,"mean over all households, NZD thousand",68
+SN-csv,2024,all,consumer durables,"mean over all households, NZD thousand",112
+SN-csv,2024,all,valuables,"mean over all households, NZD thousand",10
+SN-csv,2024,all,consumer durable loans,"total, NZD thousand",924023
+SN-csv,2024,all,education loans,"total, NZD thousand",13719538
+SN-csv,2024,all,other loans and liabilities,"total, NZD thousand",20941815
+SN-csv,2024,all,top 50 percent of households,"share of net worth, percent",93.3
+SN-csv,2024,all,top 10 percent of households,"share of net worth, percent",48.5
+SN-csv,2024,all,top 1 percent of households,"share of net worth, percent",14.1
+SN-workbook,2024,0-20%,upper limit of the fifth,"net worth, NZD",52577
+IR-loans,2024,all borrowers,student loans,"nominal balance at 30 June, NZD million",15867.554
+IR-loans-split,2025,New Zealand-based borrowers,student loans,"nominal balance at 30 September, NZD billion",11.8
+IR-loans-split,2025,all borrowers,student loans,"nominal balance at 30 September, NZD billion",16.2
+NZH-RBNZ,2024,all,"consumer debt, banks and other lenders, May",NZD billion,14.6
+IR-debt,2024,individuals,overdue income tax at 30 June,NZD billion,2.04
+IR-debt,2024,all,overdue Working for Families tax credits at 30 June,NZD billion,0.2735

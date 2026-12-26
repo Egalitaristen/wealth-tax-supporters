@@ -1,4 +1,4 @@
-"""One rule for unpaid tax and social security, applied to every European estimate from inequality/arrears.csv.
+"""One rule for unpaid tax and social security, applied to every estimate.csv from inequality/arrears.csv.
 
 The rule: what individuals owe on record, less what the collector has written off, spread evenly over all households.
 - high: all of it;
@@ -15,8 +15,8 @@ ROOT = Path(__file__).resolve().parent.parent / "inequality"
 STEP = "Unpaid tax and social security of individuals"
 INDIVIDUALS_SHARE = 0.38
 CASES = ("deepest", "central", "shallowest")
-# countries whose estimate is an estimate.csv file; the US is in adjustments.csv and the Netherlands' registers already hold tax debts
-EUROPE = ("germany", "italy", "spain", "austria", "portugal", "greece", "ireland", "estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus", "czechia", "hungary", "luxembourg", "malta", "slovakia")
+# countries whose estimate is an estimate.csv file (all European but New Zealand); the US is in adjustments.csv and the Netherlands' registers already hold tax debts
+EUROPE = ("germany", "italy", "spain", "austria", "portugal", "greece", "ireland", "estonia", "lithuania", "latvia", "croatia", "slovenia", "cyprus", "czechia", "hungary", "luxembourg", "malta", "slovakia", "new-zealand")
 
 
 def rows():
