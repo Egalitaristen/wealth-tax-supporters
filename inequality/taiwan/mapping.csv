@@ -1,0 +1,11 @@
+component,standard,household_survey,deviation,effect
+Homes and land,Counted at market value,"Urban land at market value, buildings at construction value, other land at its assessed value",Partly below market,Not changed
+Vehicles,Counted,"Counted, inside household equipment",None,
+Household goods,Left out,"Counted, inside household equipment",We take out about half of the line,About NT$180000 in the poorest fifth
+Businesses and other investments,Counted,"Listed shares at market price, the rest at face value",Unlisted shares at face value,Not changed
+Deposits and securities,Counted,"Counted, spread by interest income",None,
+Foreign financial assets,Counted,Left out of the distribution,Not added,"About 7% of household net worth"
+Life insurance and pensions,Left out,"Counted, inside other financial assets",We take out 83% of the line,About NT$1.2 million in the poorest fifth
+Debts,Deducted in full,Loan records scaled to the national balance sheet,None,
+Unpaid tax,Deducted,Not counted,Not read,
+Unit,Household,Economic household,None,

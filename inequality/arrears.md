@@ -63,6 +63,7 @@ not been checked in their own rules.
   and has not been read at its source.
 - Chile: nothing is added. No total of individuals' unpaid tax has been read.
 - Uruguay: nothing is added. The survey counts debts to public bodies as households report them; tax office arrears have not been read.
+- Taiwan: nothing is added. No total of individuals' unpaid tax has been read; the office's debts are loan records.
 - Poland: nothing is added. No total of unpaid tax for 2016 could be read at its source.
 - Sweden: nothing is added. Its figures are for 2007 and no total of individuals' unpaid tax for that year was found.
 - Denmark: nothing is added. The registers already hold debt to the state, debt under collection included.
