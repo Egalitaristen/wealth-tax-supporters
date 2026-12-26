@@ -1,0 +1,177 @@
+table,year,group,item,measure,value
+EFH-2024,2024,all,households,number,6693423
+EFH-2024,2024,all,household records,number,4649
+EFH-2024,2024,all,"net worth, mean",peso,87936878
+EFH-2024,2024,all,households below zero,percent,11.31
+EFH-2024,2024,all,net worth,million peso,588598719.2
+EFH-2024,2024,all,home loans,million peso,79345034.0
+EFH-2024,2024,all,other debts,million peso,20036769.3
+EFH-2024,2024,all,"net worth, p10",peso,-147814
+EFH-2024,2024,all,"net worth, p50",peso,31053072
+EFH-2024,2024,all,"net worth, p75",peso,90362963
+EFH-2024,2024,tenth 1,households,number,669342
+EFH-2024,2024,tenth 1,household records,number,427
+EFH-2024,2024,tenth 1,net worth,peso,-12593378
+EFH-2024,2024,tenth 1,"net worth, all households of the tenth",million peso,-8429280.8
+EFH-2024,2024,tenth 1,households with debt,percent,100.0
+EFH-2024,2024,tenth 1,main home,peso,4157382
+EFH-2024,2024,tenth 1,other property,peso,2358371
+EFH-2024,2024,tenth 1,vehicles,peso,2283086
+EFH-2024,2024,tenth 1,other real assets,peso,6426
+EFH-2024,2024,tenth 1,shares and funds,peso,89934
+EFH-2024,2024,tenth 1,fixed-income savings,peso,437438
+EFH-2024,2024,tenth 1,money in current accounts,peso,63788
+EFH-2024,2024,tenth 1,home loans,peso,12185708
+EFH-2024,2024,tenth 1,other debts,peso,9804095
+EFH-2024,2024,tenth 1,share of all home loans,percent,10.28
+EFH-2024,2024,tenth 1,share of all other debts,percent,32.74
+EFH-2024,2024,tenth 2,households,number,669342
+EFH-2024,2024,tenth 2,household records,number,411
+EFH-2024,2024,tenth 2,net worth,peso,-10304
+EFH-2024,2024,tenth 2,"net worth, all households of the tenth",million peso,-6896.7
+EFH-2024,2024,tenth 2,households with debt,percent,13.13
+EFH-2024,2024,tenth 2,main home,peso,5370
+EFH-2024,2024,tenth 2,other property,peso,12406
+EFH-2024,2024,tenth 2,vehicles,peso,8070
+EFH-2024,2024,tenth 2,other real assets,peso,0
+EFH-2024,2024,tenth 2,shares and funds,peso,11
+EFH-2024,2024,tenth 2,fixed-income savings,peso,5598
+EFH-2024,2024,tenth 2,money in current accounts,peso,223
+EFH-2024,2024,tenth 2,home loans,peso,13427
+EFH-2024,2024,tenth 2,other debts,peso,28553
+EFH-2024,2024,tenth 2,share of all home loans,percent,0.01
+EFH-2024,2024,tenth 2,share of all other debts,percent,0.1
+EFH-2024,2024,tenth 3,households,number,669342
+EFH-2024,2024,tenth 3,household records,number,387
+EFH-2024,2024,tenth 3,net worth,peso,474551
+EFH-2024,2024,tenth 3,"net worth, all households of the tenth",million peso,317637.1
+EFH-2024,2024,tenth 3,households with debt,percent,22.96
+EFH-2024,2024,tenth 3,main home,peso,986403
+EFH-2024,2024,tenth 3,other property,peso,203765
+EFH-2024,2024,tenth 3,vehicles,peso,945603
+EFH-2024,2024,tenth 3,other real assets,peso,7384
+EFH-2024,2024,tenth 3,shares and funds,peso,9124
+EFH-2024,2024,tenth 3,fixed-income savings,peso,158441
+EFH-2024,2024,tenth 3,money in current accounts,peso,59439
+EFH-2024,2024,tenth 3,home loans,peso,1295153
+EFH-2024,2024,tenth 3,other debts,peso,600454
+EFH-2024,2024,tenth 3,share of all home loans,percent,1.09
+EFH-2024,2024,tenth 3,share of all other debts,percent,2.01
+EFH-2024,2024,tenth 4,households,number,669342
+EFH-2024,2024,tenth 4,household records,number,442
+EFH-2024,2024,tenth 4,net worth,peso,4545364
+EFH-2024,2024,tenth 4,"net worth, all households of the tenth",million peso,3042404.7
+EFH-2024,2024,tenth 4,households with debt,percent,42.81
+EFH-2024,2024,tenth 4,main home,peso,1814851
+EFH-2024,2024,tenth 4,other property,peso,382204
+EFH-2024,2024,tenth 4,vehicles,peso,4302392
+EFH-2024,2024,tenth 4,other real assets,peso,1246
+EFH-2024,2024,tenth 4,shares and funds,peso,89356
+EFH-2024,2024,tenth 4,fixed-income savings,peso,542849
+EFH-2024,2024,tenth 4,money in current accounts,peso,111036
+EFH-2024,2024,tenth 4,home loans,peso,1389099
+EFH-2024,2024,tenth 4,other debts,peso,1309471
+EFH-2024,2024,tenth 4,share of all home loans,percent,1.17
+EFH-2024,2024,tenth 4,share of all other debts,percent,4.38
+EFH-2024,2024,tenth 5,households,number,669342
+EFH-2024,2024,tenth 5,household records,number,468
+EFH-2024,2024,tenth 5,net worth,peso,18405115
+EFH-2024,2024,tenth 5,"net worth, all households of the tenth",million peso,12319321.9
+EFH-2024,2024,tenth 5,households with debt,percent,45.56
+EFH-2024,2024,tenth 5,main home,peso,17330196
+EFH-2024,2024,tenth 5,other property,peso,2932343
+EFH-2024,2024,tenth 5,vehicles,peso,7402258
+EFH-2024,2024,tenth 5,other real assets,peso,45206
+EFH-2024,2024,tenth 5,shares and funds,peso,456069
+EFH-2024,2024,tenth 5,fixed-income savings,peso,1298826
+EFH-2024,2024,tenth 5,money in current accounts,peso,587188
+EFH-2024,2024,tenth 5,home loans,peso,8954654
+EFH-2024,2024,tenth 5,other debts,peso,2692316
+EFH-2024,2024,tenth 5,share of all home loans,percent,7.55
+EFH-2024,2024,tenth 5,share of all other debts,percent,9.0
+EFH-2024,2024,tenth 6,households,number,669342
+EFH-2024,2024,tenth 6,household records,number,410
+EFH-2024,2024,tenth 6,net worth,peso,42110917
+EFH-2024,2024,tenth 6,"net worth, all households of the tenth",million peso,28186617.9
+EFH-2024,2024,tenth 6,households with debt,percent,49.44
+EFH-2024,2024,tenth 6,main home,peso,41727186
+EFH-2024,2024,tenth 6,other property,peso,4192710
+EFH-2024,2024,tenth 6,vehicles,peso,4468599
+EFH-2024,2024,tenth 6,other real assets,peso,77083
+EFH-2024,2024,tenth 6,shares and funds,peso,660791
+EFH-2024,2024,tenth 6,fixed-income savings,peso,1192573
+EFH-2024,2024,tenth 6,money in current accounts,peso,254358
+EFH-2024,2024,tenth 6,home loans,peso,8356417
+EFH-2024,2024,tenth 6,other debts,peso,2105966
+EFH-2024,2024,tenth 6,share of all home loans,percent,7.05
+EFH-2024,2024,tenth 6,share of all other debts,percent,7.04
+EFH-2024,2024,tenth 7,households,number,669342
+EFH-2024,2024,tenth 7,household records,number,442
+EFH-2024,2024,tenth 7,net worth,peso,64211530
+EFH-2024,2024,tenth 7,"net worth, all households of the tenth",million peso,42979493.3
+EFH-2024,2024,tenth 7,households with debt,percent,47.02
+EFH-2024,2024,tenth 7,main home,peso,65036120
+EFH-2024,2024,tenth 7,other property,peso,6703618
+EFH-2024,2024,tenth 7,vehicles,peso,5215922
+EFH-2024,2024,tenth 7,other real assets,peso,5858
+EFH-2024,2024,tenth 7,shares and funds,peso,402557
+EFH-2024,2024,tenth 7,fixed-income savings,peso,1138392
+EFH-2024,2024,tenth 7,money in current accounts,peso,326329
+EFH-2024,2024,tenth 7,home loans,peso,12312638
+EFH-2024,2024,tenth 7,other debts,peso,2304628
+EFH-2024,2024,tenth 7,share of all home loans,percent,10.39
+EFH-2024,2024,tenth 7,share of all other debts,percent,7.7
+EFH-2024,2024,tenth 8,households,number,669342
+EFH-2024,2024,tenth 8,household records,number,453
+EFH-2024,2024,tenth 8,net worth,peso,90562556
+EFH-2024,2024,tenth 8,"net worth, all households of the tenth",million peso,60617349.6
+EFH-2024,2024,tenth 8,households with debt,percent,48.57
+EFH-2024,2024,tenth 8,main home,peso,80988866
+EFH-2024,2024,tenth 8,other property,peso,11128244
+EFH-2024,2024,tenth 8,vehicles,peso,6875099
+EFH-2024,2024,tenth 8,other real assets,peso,227662
+EFH-2024,2024,tenth 8,shares and funds,peso,445503
+EFH-2024,2024,tenth 8,fixed-income savings,peso,1863380
+EFH-2024,2024,tenth 8,money in current accounts,peso,169902
+EFH-2024,2024,tenth 8,home loans,peso,8556343
+EFH-2024,2024,tenth 8,other debts,peso,2579756
+EFH-2024,2024,tenth 8,share of all home loans,percent,7.22
+EFH-2024,2024,tenth 8,share of all other debts,percent,8.62
+EFH-2024,2024,tenth 9,households,number,669342
+EFH-2024,2024,tenth 9,household records,number,589
+EFH-2024,2024,tenth 9,net worth,peso,148739157
+EFH-2024,2024,tenth 9,"net worth, all households of the tenth",million peso,99557409.5
+EFH-2024,2024,tenth 9,households with debt,percent,60.77
+EFH-2024,2024,tenth 9,main home,peso,118373610
+EFH-2024,2024,tenth 9,other property,peso,35319226
+EFH-2024,2024,tenth 9,vehicles,peso,10112945
+EFH-2024,2024,tenth 9,other real assets,peso,104115
+EFH-2024,2024,tenth 9,shares and funds,peso,2993788
+EFH-2024,2024,tenth 9,fixed-income savings,peso,3362577
+EFH-2024,2024,tenth 9,money in current accounts,peso,755509
+EFH-2024,2024,tenth 9,home loans,peso,18427852
+EFH-2024,2024,tenth 9,other debts,peso,3854760
+EFH-2024,2024,tenth 9,share of all home loans,percent,15.55
+EFH-2024,2024,tenth 9,share of all other debts,percent,12.88
+EFH-2024,2024,tenth 10,households,number,669342
+EFH-2024,2024,tenth 10,household records,number,629
+EFH-2024,2024,tenth 10,net worth,peso,522923268
+EFH-2024,2024,tenth 10,"net worth, all households of the tenth",million peso,350014662.7
+EFH-2024,2024,tenth 10,households with debt,percent,63.77
+EFH-2024,2024,tenth 10,main home,peso,273098724
+EFH-2024,2024,tenth 10,other property,peso,215965540
+EFH-2024,2024,tenth 10,vehicles,peso,19977710
+EFH-2024,2024,tenth 10,other real assets,peso,5112177
+EFH-2024,2024,tenth 10,shares and funds,peso,39662648
+EFH-2024,2024,tenth 10,fixed-income savings,peso,19446689
+EFH-2024,2024,tenth 10,money in current accounts,peso,1365289
+EFH-2024,2024,tenth 10,home loans,peso,47050498
+EFH-2024,2024,tenth 10,other debts,peso,4655012
+EFH-2024,2024,tenth 10,share of all home loans,percent,39.69
+EFH-2024,2024,tenth 10,share of all other debts,percent,15.55
+EFH-report,2024,all,"net worth, mean",peso,87936880
+EFH-report,2024,all,"net worth, p50",peso,31053072
+EFH-report,2024,all,"net worth, p75",peso,90362960
+BIS-TC,2024,all,"credit to households and NPISHs, 30 September",million peso,136761659
+BCCh-loans,2024,all,"bank home loans, September",million peso,83844000
+BCCh-loans,2024,all,"bank consumer loans, September",million peso,21749000
