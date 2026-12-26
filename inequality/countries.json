@@ -90,6 +90,32 @@
   ],
   "removed": "individual private pensions and savings insurance"
  },
+ "denmark": {
+  "name": "Denmark",
+  "currency": "DKK",
+  "unit": "adults",
+  "kind": "Registers, everyone aged 18 and over, 31 December",
+  "source": "Ministry of Economic Affairs, from Statistics Denmark's registers",
+  "url": "https://www.ft.dk/samling/20251/almdel/sau/spm/229/svar/2203595/3137648/index.htm",
+  "licence": "Terms not checked",
+  "removed": "pension savings",
+  "definitions": {
+   "Homes": "Counted at estimated market value",
+   "Bank deposits": "Counted",
+   "Debt": "Debt reported by lenders, student debt and arrears owed to the state; mortgages at market value; private loans are missing",
+   "Cars and household goods": "Cars counted, household goods left out",
+   "Pensions": "Counted net of tax by the source; we take them out",
+   "Business shares": "Counted; unlisted shares estimated",
+   "Cash": "Left out",
+   "Source type": "Registers"
+  },
+  "caveats": [
+   "Each adult counts with what they themselves own and owe. The other countries here are households or families, where debts and savings under one roof are netted, so this is not like for like.",
+   "The tenths are ranked with pensions counted, as the source ranks them. A poorest tenth picked without pensions would be at least this far below zero.",
+   "2022 is the latest year with a split that lets pensions be taken out. With pensions counted the poorest tenth was DKK 400,000 below zero per adult in 2023 and 405,000 in 2024, against 436,000 in 2022.",
+   "Mortgages are counted at the market value of the bonds behind them, not at the amount borrowed. When rates rise, as in 2022, that makes the debt smaller."
+  ]
+ },
  "united-states": {
   "name": "United States",
   "currency": "USD",

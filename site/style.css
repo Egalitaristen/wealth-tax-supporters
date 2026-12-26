@@ -1549,4 +1549,6 @@ body:not(.ready) .foot { visibility: hidden; }
 .wi .calc-t td, .wi .calc-t th { white-space: normal; }
 .wi .calc-t td:not(:last-child) { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .wi-eu td b, .wi .nw { white-space: nowrap; }
+/* what each source counts is prose, not numbers: let it wrap */
+.wi #wi-counted td { white-space: normal; min-width: 12em; }
 @media (max-width: 560px) { .wi .calc-t.wi-eu td, .wi .calc-t.wi-eu th { white-space: normal; padding-left: 3px; padding-right: 3px; font-size: 13px; } }

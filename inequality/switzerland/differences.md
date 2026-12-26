@@ -10,13 +10,14 @@ method.md). WID ranks adults with a couple's wealth split; our figure is for hou
 | Bottom half | 3.70% |
 | Richest tenth | 62.9% |
 
-## 1. WID's poorest tenth is exactly zero in all 46 years, 1980-2025. Confirmed cause: debts beyond assets are entered as zero
+## 1. WID's poorest tenth is exactly zero in all 46 years, 1980-2025. Likely cause: debts beyond assets are entered as zero
 
 The tax statistic says so itself: "Minus values in net wealth (liabilities exceed assets) enter the analyses with the value 0." The paper WID
 names for Switzerland (Blanchet and Martinez-Toledano, appendix A.9) says the data are bottom coded at zero, "so that in principle some
 people can have negative wealth". The federal government's own report of 2022 says the same: many households at zero own assets and owe
-more than they are worth, and the statistic cannot tell them from those who own nothing. WID's later steps split couples and add pensions and missing housing wealth by rank. None restores what was
-floored.
+more than they are worth, and the statistic cannot tell them from those who own nothing. The paper's overview of its four steps says the last one imputes "private pension wealth and negative wealth"; the step as written
+spreads pensions only, and WID's published figure is still exactly zero. (An earlier version of this file said no step restores what was
+floored, which left that sentence of the overview out.)
 
 ## 2. People below zero exist
 
