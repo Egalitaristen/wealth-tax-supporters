@@ -58,6 +58,8 @@ not been checked in their own rules.
 
 ## Not done
 
+- Switzerland: the rule is not applied. Nothing else there shows a bottom below zero, so its certificates of loss are placed on the poorest tenth
+  instead (switzerland/method.md).
 - No total was found for France or Belgium, or for tax in Germany. Their figures are too high by comparison.
 - Social security arrears outside Greece, Italy and Germany were not found, apart from Lithuania's health contributions and Czechia's debts.
 - No total of individuals' unpaid tax was found for Lithuania.

@@ -23,9 +23,22 @@ for what, values in classes.items():
         problems.append("the share of residents at zero is not 21.7%")
 if any(float(r["share_pct"]) for r in wid if r["group"] == "p0p10"):
     problems.append("WID's poorest tenth is no longer zero in every year")
+value = {(r["table"], r["labels"]): float(r["value"]) for r in figures}
+volume = value["BBL-2025-356", "Certificates of loss | estimated volume, CHF billion"] * 1e9
+never = value["BBL-2025-356", "Certificates of loss | never repaid, % (collection firms' association)"] / 100
+households = value["BFS-HH", "Private households, million (about)"] * 1e6
+rule = [-round(volume / (households / 10), -2), -round(volume * never / (households / 10), -2), -round(volume / households, -2)]
+estimate = read("estimate.csv")
+ends = lambda r: [float(r[c]) for c in ("deepest", "central", "shallowest")]
+steps = [ends(r) for r in estimate if r["step"] != "Our estimate"]
+ours = next(ends(r) for r in estimate if r["step"] == "Our estimate")
+if ours != [sum(x) for x in zip(*steps)]:
+    problems.append("the steps do not add to the estimate")
+if ours != rule:
+    problems.append(f"the estimate is {ours}, the figures give {rule}")
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
-problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "figures.csv", "wid.csv")
+problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "figures.csv", "wid.csv", "estimate.csv")
              if len({len(r) for r in csv.reader(open(HERE / name, encoding="utf-8", newline=""))}) != 1]
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(wid)} WID values")
 raise SystemExit(1 if problems else 0)

@@ -1,6 +1,7 @@
 # Switzerland: our figures and WID's
 
-We have no estimate of our own to set against WID's yet. WID ranks adults with a couple's wealth split.
+Our poorest tenth is CHF 29,300 below zero per household (48,800 to 4,900), 2023; WID's is exactly nothing. Ours is rough, grade D (see
+method.md). WID ranks adults with a couple's wealth split; our figure is for households.
 
 | Share of net wealth, 2017 | WID |
 |---|---|
