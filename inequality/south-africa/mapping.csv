@@ -1,0 +1,12 @@
+component,standard,household_survey,deviation,effect
+Homes and other property,Counted at market value,Counted as the household reports,None,
+Cars and motorcycles,Counted,Counted,None,"ZAR 11,600 a household in the poorest tenth"
+"Business assets and livestock",Counted,Counted,None,
+"Bank balances, shares and unit trusts",Counted,Counted,"Far less found than in the accounts, mostly at the top","Understates the richest tenth"
+Pensions and retirement annuities,Left out,Counted,"Taken out, household by household","ZAR 34,100 a household in the poorest tenth"
+Household goods,Left out,"Counted as possessions","Taken out, household by household","ZAR 41,600 a household in the poorest tenth"
+Life insurance,Left out,"Asked only as yes or no, not valued",None,
+Debts,Deducted in full,"As households report them",Lenders show twice as much,We add part of the gap
+Unpaid tax,Deducted,"Asked, and counted as reported","The tax service's total not read","Only ZAR 0.5bn is in the figures"
+Ranking,By net wealth,We rank the records on our standard,None,
+Unit,Household,Household,None,

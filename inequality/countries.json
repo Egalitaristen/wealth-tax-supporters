@@ -165,7 +165,8 @@
    "It is a sample: 4,360 families in the public file, about 360 of them below zero.",
    "Retirement accounts are taken out of assets and families are ranked again; life insurance and collectibles are then taken out without ranking again. Cars and car loans stay."
   ],
-  "removed": "retirement accounts, the cash value of life insurance, and art, jewellery and other collectibles"
+  "removed": "retirement accounts, the cash value of life insurance, and art, jewellery and other collectibles",
+  "ranking": "Families are ranked again without retirement accounts; the smaller items are taken out without ranking again."
  },
  "canada": {
   "name": "Canada",
@@ -271,5 +272,34 @@
    "Local tax arrears are not added, and student loans from the public lender are left out of the missed debts."
   ],
   "removed": "life insurance and other insurance savings"
+ },
+ "south-africa": {
+  "name": "South Africa",
+  "currency": "ZAR",
+  "unit": "households",
+  "kind": "A household panel survey, interviewed in 2017",
+  "computed": true,
+  "source": "SALDRU, National Income Dynamics Study, wave 5 (our tabulation of the public file)",
+  "url": "https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/712",
+  "licence": "DataFirst public use file; only totals and averages are published here",
+  "definitions": {
+   "Homes": "Counted, at the value the household reports",
+   "Bank deposits": "Counted",
+   "Debt": "Home, vehicle, personal, study, card, hire purchase, family and money-lender debts the household reports, unpaid bills and tax included",
+   "Cars and household goods": "Both counted by the survey; we keep cars and take out goods",
+   "Pensions": "Pension funds and retirement annuities counted by the survey; taken out of our figures",
+   "Business shares": "Business assets, shares and unit trusts counted",
+   "Cash": "Bank balances counted",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "The survey finds only about 4% of the bonds and shares in the accounts, which are held at the top, so the richest tenth is understated.",
+   "475 of 10,839 households gave no itemised assets or debts; their net worth comes from a single question, and nothing can be taken out of it.",
+   "Lenders' totals and survey answers are not counted the same way, so the deepest case for missed loans is an outer bound.",
+   "Unpaid tax is only what households report: the tax service's own total has not been read.",
+   "The interviews were in 2017; no later household wealth survey was found."
+  ],
+  "removed": "pensions, retirement annuities and household goods",
+  "ranking": "Households are ranked again without them."
  }
 }

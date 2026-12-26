@@ -2154,7 +2154,7 @@ async function inequalityPage(params) {
     const years = Object.keys(c.years).sort(), shares = years.map(y => (c.narrow[y] || c.years[y])[0][2]), depth = Math.min(...shares, -0.1);
     $('#wi-country').innerHTML = `<h2>${esc(c.name)}, ${year}</h2><p class="fine">${esc(c.kind)}. ${esc(c.unit[0].toUpperCase() + c.unit.slice(1))}, ranked by net wealth. <a href="${esc(c.url)}" rel="noopener">${esc(c.source)}</a>.${year < latest(c) ? ` Shown for ${year}, the year our estimate covers; ${latest(c)} is published.` : ''}</p>
       <div class="wi-lead">${lead}</div>
-      ${narrow ? `<p class="fine">These figures leave out ${esc(c.removed)}, as our standard does. The tenths keep the source's ranking.</p>` : ''}
+      ${narrow ? `<p class="fine">These figures leave out ${esc(c.removed)}, as our standard does. ${esc(c.ranking || 'The tenths keep the source’s ranking.')}</p>` : ''}
       <h3>The bottom half, on its own scale</h3>${bars(rows(0, 5), 'Average net wealth, bottom five tenths')}
       <h3>All ten tenths</h3>${bars(rows(0, 10), 'Average net wealth by tenth')}
       ${Object.keys(c.estimates[year] || {}).length ? `<p class="fine">* Our estimate. The other tenths are ${narrow ? 'the source’s figures to our standard' : 'as published'}.</p>` : ''}

@@ -1,0 +1,225 @@
+table,year,group,item,measure,value
+NIDS-W5,2017,all,households,number,18665867
+NIDS-W5,2017,all,household records,number,10839
+NIDS-W5,2017,all,household records with no itemised assets or debts,number,475
+NIDS-W5,2017,all,"net worth as the survey counts it, p10",rand,5700
+NIDS-W5,2017,all,"net worth as the survey counts it, p25",rand,20579
+NIDS-W5,2017,all,"net worth as the survey counts it, p50",rand,91000
+NIDS-W5,2017,all,"net worth as the survey counts it, p75",rand,380633
+NIDS-W5,2017,all,"households below zero, as the survey counts it",percent,2.5
+NIDS-W5,2017,all,"net worth, as the survey counts it",million rand,13855797.2
+NIDS-W5,2017,all,"households below zero, to our standard",percent,8.9
+NIDS-W5,2017,all,"net worth, to our standard",million rand,9787575.3
+NIDS-W5,2017,all,home loans,million rand,653253.3
+NIDS-W5,2017,all,other debts,million rand,366947.6
+NIDS-W5,2017,all,unpaid tax households report,million rand,537.7
+NIDS-W5,2017,survey 1,households,number,1866587
+NIDS-W5,2017,survey 1,household records,number,952
+NIDS-W5,2017,survey 1,net worth,rand,-15987
+NIDS-W5,2017,survey 1,"net worth, all households of the tenth",million rand,-29840.6
+NIDS-W5,2017,survey 2,households,number,1866587
+NIDS-W5,2017,survey 2,household records,number,990
+NIDS-W5,2017,survey 2,net worth,rand,10079
+NIDS-W5,2017,survey 2,"net worth, all households of the tenth",million rand,18813.9
+NIDS-W5,2017,survey 3,households,number,1866587
+NIDS-W5,2017,survey 3,household records,number,1147
+NIDS-W5,2017,survey 3,net worth,rand,21437
+NIDS-W5,2017,survey 3,"net worth, all households of the tenth",million rand,40014.8
+NIDS-W5,2017,survey 4,households,number,1866587
+NIDS-W5,2017,survey 4,household records,number,1205
+NIDS-W5,2017,survey 4,net worth,rand,42432
+NIDS-W5,2017,survey 4,"net worth, all households of the tenth",million rand,79203.4
+NIDS-W5,2017,survey 5,households,number,1866587
+NIDS-W5,2017,survey 5,household records,number,1327
+NIDS-W5,2017,survey 5,net worth,rand,71588
+NIDS-W5,2017,survey 5,"net worth, all households of the tenth",million rand,133625.9
+NIDS-W5,2017,survey 6,households,number,1866587
+NIDS-W5,2017,survey 6,household records,number,1249
+NIDS-W5,2017,survey 6,net worth,rand,116527
+NIDS-W5,2017,survey 6,"net worth, all households of the tenth",million rand,217507.8
+NIDS-W5,2017,survey 7,households,number,1866587
+NIDS-W5,2017,survey 7,household records,number,1163
+NIDS-W5,2017,survey 7,net worth,rand,197094
+NIDS-W5,2017,survey 7,"net worth, all households of the tenth",million rand,367892.2
+NIDS-W5,2017,survey 8,households,number,1866587
+NIDS-W5,2017,survey 8,household records,number,969
+NIDS-W5,2017,survey 8,net worth,rand,384773
+NIDS-W5,2017,survey 8,"net worth, all households of the tenth",million rand,718212.8
+NIDS-W5,2017,survey 9,households,number,1866587
+NIDS-W5,2017,survey 9,household records,number,946
+NIDS-W5,2017,survey 9,net worth,rand,815481
+NIDS-W5,2017,survey 9,"net worth, all households of the tenth",million rand,1522166.2
+NIDS-W5,2017,survey 10,households,number,1866587
+NIDS-W5,2017,survey 10,household records,number,900
+NIDS-W5,2017,survey 10,net worth,rand,5779641
+NIDS-W5,2017,survey 10,"net worth, all households of the tenth",million rand,10788200.8
+NIDS-W5,2017,standard 1,households,number,1866587
+NIDS-W5,2017,standard 1,household records,number,926
+NIDS-W5,2017,standard 1,net worth,rand,-36440
+NIDS-W5,2017,standard 1,"net worth, all households of the tenth",million rand,-68018.7
+NIDS-W5,2017,standard 1,real estate,rand,43762
+NIDS-W5,2017,standard 1,business assets,rand,127
+NIDS-W5,2017,standard 1,vehicles,rand,11640
+NIDS-W5,2017,standard 1,financial assets,rand,2013
+NIDS-W5,2017,standard 1,livestock,rand,41
+NIDS-W5,2017,standard 1,retirement annuities and pensions,rand,34123
+NIDS-W5,2017,standard 1,household goods,rand,41624
+NIDS-W5,2017,standard 1,home loans,rand,47069
+NIDS-W5,2017,standard 1,share of all home loans,percent,13.45
+NIDS-W5,2017,standard 1,other debts,rand,45741
+NIDS-W5,2017,standard 1,share of all other debts,percent,23.27
+NIDS-W5,2017,standard 1,households with debt,percent,87.8
+NIDS-W5,2017,standard 2,households,number,1866587
+NIDS-W5,2017,standard 2,household records,number,1043
+NIDS-W5,2017,standard 2,net worth,rand,114
+NIDS-W5,2017,standard 2,"net worth, all households of the tenth",million rand,212.9
+NIDS-W5,2017,standard 2,real estate,rand,343
+NIDS-W5,2017,standard 2,business assets,rand,0
+NIDS-W5,2017,standard 2,vehicles,rand,18
+NIDS-W5,2017,standard 2,financial assets,rand,123
+NIDS-W5,2017,standard 2,livestock,rand,0
+NIDS-W5,2017,standard 2,retirement annuities and pensions,rand,428
+NIDS-W5,2017,standard 2,household goods,rand,14947
+NIDS-W5,2017,standard 2,home loans,rand,0
+NIDS-W5,2017,standard 2,share of all home loans,percent,0.0
+NIDS-W5,2017,standard 2,other debts,rand,372
+NIDS-W5,2017,standard 2,share of all other debts,percent,0.19
+NIDS-W5,2017,standard 2,households with debt,percent,8.0
+NIDS-W5,2017,standard 3,households,number,1866587
+NIDS-W5,2017,standard 3,household records,number,940
+NIDS-W5,2017,standard 3,net worth,rand,3442
+NIDS-W5,2017,standard 3,"net worth, all households of the tenth",million rand,6425.1
+NIDS-W5,2017,standard 3,real estate,rand,4448
+NIDS-W5,2017,standard 3,business assets,rand,104
+NIDS-W5,2017,standard 3,vehicles,rand,1135
+NIDS-W5,2017,standard 3,financial assets,rand,953
+NIDS-W5,2017,standard 3,livestock,rand,14
+NIDS-W5,2017,standard 3,retirement annuities and pensions,rand,15058
+NIDS-W5,2017,standard 3,household goods,rand,16836
+NIDS-W5,2017,standard 3,home loans,rand,23
+NIDS-W5,2017,standard 3,share of all home loans,percent,0.01
+NIDS-W5,2017,standard 3,other debts,rand,3314
+NIDS-W5,2017,standard 3,share of all other debts,percent,1.69
+NIDS-W5,2017,standard 3,households with debt,percent,30.2
+NIDS-W5,2017,standard 4,households,number,1866587
+NIDS-W5,2017,standard 4,household records,number,1248
+NIDS-W5,2017,standard 4,net worth,rand,15517
+NIDS-W5,2017,standard 4,"net worth, all households of the tenth",million rand,28963.7
+NIDS-W5,2017,standard 4,real estate,rand,14752
+NIDS-W5,2017,standard 4,business assets,rand,383
+NIDS-W5,2017,standard 4,vehicles,rand,4103
+NIDS-W5,2017,standard 4,financial assets,rand,1018
+NIDS-W5,2017,standard 4,livestock,rand,191
+NIDS-W5,2017,standard 4,retirement annuities and pensions,rand,8845
+NIDS-W5,2017,standard 4,household goods,rand,21807
+NIDS-W5,2017,standard 4,home loans,rand,328
+NIDS-W5,2017,standard 4,share of all home loans,percent,0.09
+NIDS-W5,2017,standard 4,other debts,rand,5580
+NIDS-W5,2017,standard 4,share of all other debts,percent,2.84
+NIDS-W5,2017,standard 4,households with debt,percent,39.5
+NIDS-W5,2017,standard 5,households,number,1866587
+NIDS-W5,2017,standard 5,household records,number,1311
+NIDS-W5,2017,standard 5,net worth,rand,38075
+NIDS-W5,2017,standard 5,"net worth, all households of the tenth",million rand,71070.5
+NIDS-W5,2017,standard 5,real estate,rand,36491
+NIDS-W5,2017,standard 5,business assets,rand,402
+NIDS-W5,2017,standard 5,vehicles,rand,5005
+NIDS-W5,2017,standard 5,financial assets,rand,1610
+NIDS-W5,2017,standard 5,livestock,rand,349
+NIDS-W5,2017,standard 5,retirement annuities and pensions,rand,6399
+NIDS-W5,2017,standard 5,household goods,rand,39476
+NIDS-W5,2017,standard 5,home loans,rand,2114
+NIDS-W5,2017,standard 5,share of all home loans,percent,0.6
+NIDS-W5,2017,standard 5,other debts,rand,4554
+NIDS-W5,2017,standard 5,share of all other debts,percent,2.32
+NIDS-W5,2017,standard 5,households with debt,percent,40.6
+NIDS-W5,2017,standard 6,households,number,1866587
+NIDS-W5,2017,standard 6,household records,number,1365
+NIDS-W5,2017,standard 6,net worth,rand,65440
+NIDS-W5,2017,standard 6,"net worth, all households of the tenth",million rand,122150.0
+NIDS-W5,2017,standard 6,real estate,rand,58271
+NIDS-W5,2017,standard 6,business assets,rand,562
+NIDS-W5,2017,standard 6,vehicles,rand,9280
+NIDS-W5,2017,standard 6,financial assets,rand,2033
+NIDS-W5,2017,standard 6,livestock,rand,1000
+NIDS-W5,2017,standard 6,retirement annuities and pensions,rand,8589
+NIDS-W5,2017,standard 6,household goods,rand,48062
+NIDS-W5,2017,standard 6,home loans,rand,1923
+NIDS-W5,2017,standard 6,share of all home loans,percent,0.55
+NIDS-W5,2017,standard 6,other debts,rand,5819
+NIDS-W5,2017,standard 6,share of all other debts,percent,2.96
+NIDS-W5,2017,standard 6,households with debt,percent,47.5
+NIDS-W5,2017,standard 7,households,number,1866587
+NIDS-W5,2017,standard 7,household records,number,1228
+NIDS-W5,2017,standard 7,net worth,rand,116147
+NIDS-W5,2017,standard 7,"net worth, all households of the tenth",million rand,216798.5
+NIDS-W5,2017,standard 7,real estate,rand,111860
+NIDS-W5,2017,standard 7,business assets,rand,1428
+NIDS-W5,2017,standard 7,vehicles,rand,13653
+NIDS-W5,2017,standard 7,financial assets,rand,2411
+NIDS-W5,2017,standard 7,livestock,rand,3121
+NIDS-W5,2017,standard 7,retirement annuities and pensions,rand,15759
+NIDS-W5,2017,standard 7,household goods,rand,69100
+NIDS-W5,2017,standard 7,home loans,rand,12614
+NIDS-W5,2017,standard 7,share of all home loans,percent,3.6
+NIDS-W5,2017,standard 7,other debts,rand,8990
+NIDS-W5,2017,standard 7,share of all other debts,percent,4.57
+NIDS-W5,2017,standard 7,households with debt,percent,48.1
+NIDS-W5,2017,standard 8,households,number,1866587
+NIDS-W5,2017,standard 8,household records,number,971
+NIDS-W5,2017,standard 8,net worth,rand,246599
+NIDS-W5,2017,standard 8,"net worth, all households of the tenth",million rand,460298.7
+NIDS-W5,2017,standard 8,real estate,rand,241878
+NIDS-W5,2017,standard 8,business assets,rand,2428
+NIDS-W5,2017,standard 8,vehicles,rand,32649
+NIDS-W5,2017,standard 8,financial assets,rand,5540
+NIDS-W5,2017,standard 8,livestock,rand,4342
+NIDS-W5,2017,standard 8,retirement annuities and pensions,rand,53800
+NIDS-W5,2017,standard 8,household goods,rand,99344
+NIDS-W5,2017,standard 8,home loans,rand,23435
+NIDS-W5,2017,standard 8,share of all home loans,percent,6.7
+NIDS-W5,2017,standard 8,other debts,rand,27007
+NIDS-W5,2017,standard 8,share of all other debts,percent,13.74
+NIDS-W5,2017,standard 8,households with debt,percent,55.7
+NIDS-W5,2017,standard 9,households,number,1866587
+NIDS-W5,2017,standard 9,household records,number,905
+NIDS-W5,2017,standard 9,net worth,rand,576191
+NIDS-W5,2017,standard 9,"net worth, all households of the tenth",million rand,1075510.8
+NIDS-W5,2017,standard 9,real estate,rand,534426
+NIDS-W5,2017,standard 9,business assets,rand,7828
+NIDS-W5,2017,standard 9,vehicles,rand,72306
+NIDS-W5,2017,standard 9,financial assets,rand,10574
+NIDS-W5,2017,standard 9,livestock,rand,4486
+NIDS-W5,2017,standard 9,retirement annuities and pensions,rand,196640
+NIDS-W5,2017,standard 9,household goods,rand,171068
+NIDS-W5,2017,standard 9,home loans,rand,52045
+NIDS-W5,2017,standard 9,share of all home loans,percent,14.87
+NIDS-W5,2017,standard 9,other debts,rand,41952
+NIDS-W5,2017,standard 9,share of all other debts,percent,21.34
+NIDS-W5,2017,standard 9,households with debt,percent,62.6
+NIDS-W5,2017,standard 10,households,number,1866587
+NIDS-W5,2017,standard 10,household records,number,911
+NIDS-W5,2017,standard 10,net worth,rand,4218483
+NIDS-W5,2017,standard 10,"net worth, all households of the tenth",million rand,7874163.8
+NIDS-W5,2017,standard 10,real estate,rand,3430995
+NIDS-W5,2017,standard 10,business assets,rand,83807
+NIDS-W5,2017,standard 10,vehicles,rand,135900
+NIDS-W5,2017,standard 10,financial assets,rand,269780
+NIDS-W5,2017,standard 10,livestock,rand,1817
+NIDS-W5,2017,standard 10,retirement annuities and pensions,rand,453098
+NIDS-W5,2017,standard 10,household goods,rand,864497
+NIDS-W5,2017,standard 10,home loans,rand,210421
+NIDS-W5,2017,standard 10,share of all home loans,percent,60.13
+NIDS-W5,2017,standard 10,other debts,rand,53258
+NIDS-W5,2017,standard 10,share of all other debts,percent,27.09
+NIDS-W5,2017,standard 10,households with debt,percent,52.8
+DK-2019,2017,all,"home loans, central bank",million rand,983000
+DK-2019,2017,all,"other debts, central bank",million rand,1054000
+DK-2019,2017,all,"net worth as the survey counts it, p10",rand,5608
+DK-2019,2017,all,"net worth as the survey counts it, p25",rand,20516
+DK-2019,2017,all,"net worth as the survey counts it, p50",rand,90850
+DK-2019,2017,all,"net worth as the survey counts it, p75",rand,377394
+CCG-2022,2017,all,"poorest half's share, survey as reported",percent,-0.5
+CCG-2022,2017,all,"poorest half's share, study's method on the survey alone",percent,-3.3
+CCG-2022,2017,all,"poorest half's share, study's result",percent,-2.5
+CCG-2022,2017,all,"adults below zero, study's result",percent,10

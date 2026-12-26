@@ -199,8 +199,22 @@ def japan():
         yield row("japan", 2024, int(t), households, mean, 100 * table[(t, "net worth")] / whole, mean * households / 1e6)
 
 
+def south_africa():
+    """South Africa's 2017 household panel: tenths of net worth as the survey counts it and to our standard, each ranked from the household
+    records by scripts/nids_tenths.py (inequality/south-africa/figures.csv). The records themselves are not in the repository."""
+    with open(OUT.parent / "south-africa" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "NIDS-W5"}
+    for basis, label in (("", "survey"), ("narrow", "standard")):
+        totals = [value[(f"{label} {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
+        for t in range(1, 11):
+            group = f"{label} {t}"
+            yield row("south-africa", 2017, t, value[(group, "households")], value[(group, "net worth")], 100 * totals[t - 1] / sum(totals),
+                      totals[t - 1], basis)
+
+
 def main():
-    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan) for r in source()]
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa)
+    rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, FIELDS, lineterminator="\n")
