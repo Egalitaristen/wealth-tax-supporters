@@ -7,4 +7,4 @@
 | Lenders' household debt by type, direct from the central bank | We take it from an IMF report | Banco Central del Uruguay |
 | Total debt the survey records | We work it out from a rounded share of assets | The survey records |
 | Tax office arrears of individuals | A debt left out | Dirección General Impositiva |
-| Why WID's bottom is so much shallower | The largest difference | De Rosa (2025), not read |
+| How WID places debt within the poorest half | Probably the largest difference | De Rosa; the 2025 article was not read |
