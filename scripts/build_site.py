@@ -2182,6 +2182,10 @@ def main():
             for g in c["groups"]:
                 for step in g["steps"] + [["Our estimate", *g["estimate"]]]:
                     w.writerow([c["name"], c["year"], g["label"], "yes" if g["modelled"] else "", *step, c["currency"]])
+    # where WID's poorest tenth comes from, country by country (inequality/wid_bottom.csv)
+    wid = list(csv.DictReader(open(ROOT / "inequality" / "wid_bottom.csv", encoding="utf-8", newline="")))
+    json.dump(wid, open(out / "data" / "inequality-wid.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    shutil.copy(ROOT / "inequality" / "wid_bottom.csv", out / "data" / "wealth-inequality-wid.csv")
     for name in ("tenths", "adjustments", "fifths", "tops", "lines"):  # the downloads
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
     shutil.copy(ROOT / "inequality" / "tenth_limits.csv", out / "data" / "wealth-inequality-tenth-limits.csv")

@@ -1991,7 +1991,7 @@ function msHtml(id, what, searchPh) {
 // estimate it leads, with the published figure beside it. Below zero is drawn leftwards from the zero line, never floored.
 async function inequalityPage(params) {
   setTitle('Wealth Inequality Database');
-  const [D, F, X, E] = await Promise.all(['', '-fifths', '-tops', '-europe'].map(k => getJSON(`/data/inequality${k}.json`)));
+  const [D, F, X, E, W] = await Promise.all(['', '-fifths', '-tops', '-europe', '-wid'].map(k => getJSON(`/data/inequality${k}.json`)));
   let slug = D[params.get('c')] ? params.get('c') : 'netherlands';
   const money = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, maximumFractionDigits: 0}).format(Math.abs(v));
   const pct = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(v && Math.abs(v) < 0.1 ? 2 : 1) + '%';
@@ -2047,6 +2047,32 @@ async function inequalityPage(params) {
       <p class="fine">Germany, France and Belgium publish no tenths. The tenths for Greece, Portugal, Estonia, Lithuania, Latvia, Croatia, Slovenia, Cyprus, Czechia, Luxembourg, Malta, Slovakia and New Zealand are modelled from the survey’s limits and are the least certain figures here. Cyprus’s figures cover the government-controlled south only, not the north of the island. Unpaid tax and social security is counted as debt, less what the collector has written off, and spread evenly over households because nothing published says who owes it. It is very large in Italy and Greece. No total was found for France or Belgium, and for Germany and Lithuania only unpaid health contributions. Spain publishes quarters in place of fifths. The last column is the poorest fifth in the European Central Bank’s table, which for Spain is an earlier year; New Zealand’s is from Stats NZ, whose margin of error on it is wide (−NZ$18,000 to +NZ$500). <a href="/data/wealth-inequality-europe.csv" download>Every step (CSV)</a></p>
       <h3>How each figure is built</h3>${[...euro, ...other].map(how).join('')}</section>`;
   };
+  // Where the World Inequality Database's poorest tenth comes from: what its technical note says it takes from data, against our own figure.
+  const widSection = () => {
+    const ours = slug => {
+      const c = D[slug];
+      if (c) {
+        const y = Object.keys(c.estimates).sort().pop() || latest(c), e = estimate(c, y, '1');
+        return {value: e ? e.mean[1] : (c.narrow[y] || c.years[y])[0][1], cur: c.currency, note: e ? '' : c.narrow[y] ? 'to our standard' : 'as published'};
+      }
+      const x = E.find(v => v.slug === slug), g = x.groups.find(v => v.key === 'tenth1');
+      if (g) return {value: g.estimate[1], cur: x.currency, note: g.modelled ? 'modelled' : ''};
+      return {value: x.fifth[1], cur: x.currency, note: 'poorest fifth; no tenths published'};
+    };
+    const all = W.filter(r => r.from_data === 'all'), gaps = W.filter(r => r.from_data !== 'all');
+    const old = all.filter(r => +r.last_year <= 2019);
+    const rows = [...gaps.sort((a, b) => (a.from_data === 'none') - (b.from_data === 'none') || a.name.localeCompare(b.name)),
+      ...all.sort((a, b) => a.last_year - b.last_year || a.name.localeCompare(b.name))];
+    const from = r => r.from_data === 'none' ? 'WID takes <b>nothing</b> from data' : r.from_data === 'top' ? `WID takes <b>the top ${esc(r.top_share)} only</b>, up to ${esc(r.last_year)}` : `WID takes all of it, up to ${esc(r.last_year)}`;
+    return `<section id="wi-wid"><h2>Where WID’s poorest tenth comes from</h2>
+      <p>The World Inequality Database (WID) is the usual source for who owns what. Its own technical note says, country by country, how much of each distribution is taken from data; the rest is filled in. For ${gaps.length} of these ${W.length} countries the poorest tenth is not among what is taken from data. For ${old.length} of the other ${all.length} the data stop in 2019 or earlier.</p>
+      <div class="calc-tw"><table class="calc-t wi-t wi-eu wi-wid"><thead><tr><th scope="col">Country, and what WID takes from data</th><th scope="col">WID: share of all wealth, 2025</th><th scope="col">Ours: average after debts</th></tr></thead><tbody>${rows.map(r => {
+        const o = ours(r.country), share = +r.wid_poorest_tenth_share_pct_2025;
+        return `<tr><th scope="row"><a href="https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/inequality/${esc(r.country)}/differences.md" rel="noopener">${esc(r.name)}</a><span class="fine">${from(r)}</span></th>
+          <td><b${share < 0 ? ' class="neg"' : ''}>${pct(share)}</b></td>
+          <td><b${o.value < 0 ? ' class="neg"' : ''}>${money(o.value, o.cur)}</b>${o.note ? `<span class="fine">${o.note}</span>` : ''}</td></tr>`; }).join('')}</tbody></table></div>
+      <p class="fine">From WID’s technical note 2026/14, <a href="https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations/" rel="noopener">Global wealth inequality on WID.world: estimates and imputations</a>, table A1 and section C.1, and wid.world, read 26 December 2026. WID ranks adults with a couple’s wealth split; our figures are for households. “All of it” says the source covers the whole distribution, not how well it records debts. Each country’s name opens what we found. <a href="/data/wealth-inequality-wid.csv" download>Download (CSV)</a></p></section>`;
+  };
   // The euro-area survey publishes fifths, not tenths, so it has its own section: nothing finer is drawn than is published.
   const fifthsSection = () => {
     const rows = F.slice().sort((a, b) => a.groups[0][1] - b.groups[0][1]), wave = rows[0].year;
@@ -2089,6 +2115,7 @@ async function inequalityPage(params) {
       <div id="wi-country"></div></section>
     ${topSection()}
     ${fifthsSection()}
+    ${widSection()}
     <section id="wi-counted"><h2>What each source counts</h2>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col"></th>${Object.values(D).map(c => `<th scope="col">${esc(c.name)}</th>`).join('')}</tr></thead>
       <tbody><tr><th scope="row">Unit</th>${Object.values(D).map(c => `<td>${esc(c.unit)}</td>`).join('')}</tr>
