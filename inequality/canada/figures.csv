@@ -3539,3 +3539,8 @@ table,year,item,tenth,statistic,value
 11-10-0075,2016,Net worth (total assets less total debt),Eighth net worth decile,Average value for those holding asset or debt,1037600.0
 11-10-0075,2019,Net worth (total assets less total debt),Eighth net worth decile,Average value for those holding asset or debt,1059900.0
 11-10-0075,2023,Net worth (total assets less total debt),Eighth net worth decile,Average value for those holding asset or debt,1288100.0
+CRA-debt,2023,Collectible tax debt,all,CAD,68900000000.0
+CRA-ratio,2023,Collectible tax debt to total net receipts,all,per cent,20.8
+36-10-0580,2023,"Household consumer credit, second quarter",all,CAD,606995000000.0
+36-10-0580,2023,"Household consumer credit, third quarter",all,CAD,613418000000.0
+36-10-0580,2023,"Household other non-mortgage loans, second quarter",all,CAD,131641000000.0
