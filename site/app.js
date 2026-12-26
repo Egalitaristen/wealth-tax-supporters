@@ -2009,7 +2009,15 @@ async function inequalityPage(params) {
       <span class="wi-val${v < 0 ? ' neg' : ''}" role="cell">${esc(text)}</span></div>`).join('')}</div>`;
   };
   const poorRow = (c, t, y, extra) => [`${c.name} ${y}${extra}`, t[2], pct(t[2]), `${c.name} ${y}${extra}: ${money(t[1], c.currency)} on average, ${pct(t[2])} of all net wealth`];
-  const poorest = bars(Object.values(D).map(c => { const y = latest(c), n = c.narrow[y]; return poorRow(c, (n || c.years[y])[0], y, n ? ', adjusted' : ''); })
+  // Our own estimate where we have one: its share is the tenth's total over all net wealth with our adjustments in. Else the source's figure.
+  const ourRow = (c, y) => {
+    const e = c.estimates[y]['1'], mine = e.start_total_m - e.missing_bn[1] * 1000;
+    const whole = (c.narrow[y] || c.years[y]).reduce((s, t) => s + t[3], 0) - Object.values(c.estimates[y]).reduce((s, x) => s + x.missing_bn[1] * 1000, 0);
+    const share = 100 * mine / whole, name = `${c.name} ${y}`;
+    return [name, share, pct(share), `${name}: ${money(e.mean[1], c.currency)} on average, ${pct(share)} of all net wealth, our estimate`];
+  };
+  const poorest = bars(Object.values(D).map(c => { const est = Object.keys(c.estimates).sort().pop(), y = latest(c), n = c.narrow[y];
+    return est ? ourRow(c, est) : poorRow(c, (n || c.years[y])[0], y, ', as published'); })
     .sort((a, b) => a[1] - b[1]), 'Share of all net wealth held by the poorest tenth');
   const fields = [...new Set(Object.values(D).flatMap(c => Object.keys(c.definitions)))];
   // Countries where we have built our own figures for the bottom but not all ten tenths. Each figure is [low, central, high], in the
@@ -2108,7 +2116,7 @@ async function inequalityPage(params) {
     <div class="page-head"><div class="kicker">Preliminary</div><h1>Wealth Inequality <em>Database</em></h1>
       <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
     <section><h2>The poorest tenth</h2>
-      <p>Its share of all net wealth. A negative share means the tenth owes more than it owns.</p>${poorest}
+      <p>Its share of all net wealth, by our estimate where we have one. A negative share means the tenth owes more than it owns.</p>${poorest}
       <p class="fine">The offices do not count the same things, so compare with care. <a href="#wi-counted">What each one counts</a>. For ${E.length} more countries we have <a href="#wi-europe">our own figures for the bottom</a>.</p></section>
     ${europeSection()}
     <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>

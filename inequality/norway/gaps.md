@@ -8,3 +8,4 @@
 | How many households lease, and what they owe on leases | To record leasing beside the headline | Not yet searched |
 | Valuation of unlisted shares | Could raise the top's share | Statistics Norway |
 | Which DP 1028 series WID uses | Settles difference 2 | WID, or the paper's authors |
+| Unpaid tax of individuals, by year | A press figure of 2026 stands in | Tax Administration |

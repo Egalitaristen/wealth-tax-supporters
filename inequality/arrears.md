@@ -38,7 +38,10 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | New Zealand | Income tax; overpaid Working for Families tax credits | Individuals | NZD 2.3bn (June 2024) | Already left out | NZD 600 |
 | South Korea | National tax being collected; local tax | Everyone | KRW 22.5tn and KRW 11.1tn (end 2025, press) | Suspended national tax left out; not stated (local) | KRW 282,000 |
 | Japan | National tax only | Everyone | JPY 971bn (March 2025, secondary report) | Outstanding only | JPY 3,500 |
-| France, Belgium | | | No total found | | not counted |
+| Norway | Claims of the Tax Administration | Everyone (press) | NOK 40bn (August 2026) | Not stated | NOK 2,900 |
+| Finland | Income tax | Individuals | EUR 1.3bn (end 2023) | Outstanding only | EUR 200 |
+| Canada | Tax | Everyone | CAD 68.9bn (2022-23, secondary report) | Collectible only | CAD 800 |
+| France, Belgium, Iceland | | | No total found | | not counted |
 
 The Netherlands' registers already include tax debts.
 

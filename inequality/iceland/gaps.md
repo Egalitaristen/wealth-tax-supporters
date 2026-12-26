@@ -7,3 +7,4 @@
 | Reuse terms | We publish their figures | Statistics Iceland |
 | Pension rights by wealth | To test difference 1 | Pension funds, central bank |
 | Percentiles rather than thresholds | Finer bottom | Statistics Iceland |
+| Unpaid tax of individuals | Without it there is nothing to add, so Iceland has no estimate of our own | Iceland Revenue and Customs, State Accounting Office |
