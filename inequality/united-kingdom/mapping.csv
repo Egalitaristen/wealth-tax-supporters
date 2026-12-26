@@ -1,0 +1,11 @@
+component,standard,household_survey,deviation,effect
+Homes and other property,Counted at market value,"The household's own valuation, mortgages netted",Self-reported values,Small at the bottom
+Deposits and securities,Counted,"Counted, informal savings included",None,None
+Business equity,Counted,No separate item listed in total wealth,Private businesses appear to be left out,Matters mostly at the top
+Cars and other vehicles,Counted,Inside physical wealth with household goods,Split by the all-household share,"About GBP 1,700 either way in the poorest tenth"
+Household goods and valuables,Left out,Counted in physical wealth,Taken out with the same split,"Lowers the poorest tenth by about GBP 7,000"
+Pensions,Left out,"Private pensions counted, state pension not",Taken out by tenth,"Lowers the poorest tenth by about GBP 2,100"
+Debts,"All, never netted or floored",Reported by households; student loans included,Far below lenders' totals,Survey figure too high at the bottom
+Unpaid tax and council tax,Counted,Not asked as a debt in these totals,Added from the collectors' figures,About GBP 500 a household
+Ranking,Ranked on our standard,Ranked by a total with pensions and goods,Cannot be ranked again from the tables,Our poorest tenth is too high
+Area,The whole country,Great Britain,Northern Ireland missing,Small

@@ -43,9 +43,21 @@ def united_states():
         yield "united-states", year, tenth, total * 1e9 / families[(year, tenth)], "life insurance, art, jewellery and other collectibles"
 
 
+def united_kingdom():
+    # pensions are given by tenth; household goods are part of "physical wealth", which is not split by tenth: we take vehicles to be the
+    # same part of it as among all households, and take out the rest
+    figures = read("united-kingdom/figures.csv")
+    value = {(r["group"], r["item"]): float(r["value"]) for r in figures if r["table"].startswith(("ONS total wealth", "ONS physical"))}
+    vehicles = value[("all", "Vehicles (including number plates)")] / value[("all", "Total household gross physical wealth")]
+    for t in map(str, range(1, 11)):
+        total = value[(t, "private pension wealth")] + value[(t, "physical wealth")] * (1 - vehicles)
+        yield ("united-kingdom", "2021", t, total * 1e6 / value[(t, "households")],
+               "private pensions, and household contents and valuables (physical wealth less an assumed share for vehicles)")
+
+
 def main():
     rows = [dict(country=c, year=y, tenth=t, removed_per_household=round(v), what=w)
-            for source in (canada, finland, united_states) for c, y, t, v, w in source()]
+            for source in (canada, finland, united_states, united_kingdom) for c, y, t, v, w in source()]
     with open(ROOT / "standard_basis.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()

@@ -139,5 +139,32 @@
    "Valuables sit among other non-financial assets and cannot be separated, so they are still counted."
   ],
   "removed": "private pensions"
+ },
+ "united-kingdom": {
+  "name": "United Kingdom",
+  "currency": "GBP",
+  "unit": "households",
+  "kind": "A sample survey of households in Great Britain, April 2020 to March 2022",
+  "computed": false,
+  "source": "Office for National Statistics, Wealth and Assets Survey",
+  "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/totalwealthwealthingreatbritain",
+  "licence": "Open Government Licence v3.0",
+  "definitions": {
+   "Homes": "Counted, at the value the household reports",
+   "Bank deposits": "Counted",
+   "Debt": "Debts the household reports, student loans included",
+   "Cars and household goods": "Both counted by the source; we take out the goods",
+   "Pensions": "Private pensions counted by the source; taken out of our figures. State pension rights are not counted",
+   "Business shares": "No separate business item is listed",
+   "Cash": "Informal savings are counted",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "Great Britain only: Northern Ireland is not surveyed.",
+   "The statistics office ranks households by a total that counts pensions and household goods, and we cannot rank them again from its tables. The tenth that is poorest on our standard would be lower.",
+   "The survey lost its accredited status from this round over response rates and the quality of estimates for small groups.",
+   "How much of each tenth's physical wealth is vehicles is not published. We take a fifth, the share for all households."
+  ],
+  "removed": "private pensions, and household contents and valuables (all physical wealth but an assumed fifth for vehicles)"
  }
 }

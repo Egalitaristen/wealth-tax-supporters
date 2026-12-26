@@ -34,6 +34,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Malta | Tax | Self-employed | EUR 772m (press, year not stated) | 80% uncollectable | 300 |
 | Slovakia | Tax; social insurance; health premiums | Individuals (tax, one insurer); everyone (the rest) | EUR 199m (end 2020), EUR 511m and EUR 666m (2023) | Already left out | 200 |
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
+| United Kingdom | Tax; council tax in England and Wales | Everyone (tax); households (council tax) | GBP 57.5bn and GBP 4.6bn (March 2021) | Already left out (tax); none (council tax) | GBP 500 |
 | France, Belgium | | | No total found | | not counted |
 
 The Netherlands' registers already include tax debts.
