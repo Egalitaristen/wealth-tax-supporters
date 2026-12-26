@@ -1,0 +1,12 @@
+component,standard,source,deviation,effect
+Homes and property,Counted at market value,Estimated market value,Tenant-owned flats very uncertain,
+Cars,Counted at market value,Not in the registers,Missing,Bottom looks poorer than it was
+Bank deposits,Counted,"From 2006 accounts over SEK 10,000; before, accounts earning over SEK 100 interest",Small accounts missing,A small amount at the bottom
+Cash,Counted,Not registered,Missing,Small
+"Listed shares, funds, bonds",Counted,Counted,None known,
+Unlisted business shares,Counted at market value,Not listed among the assets,Missing,Mostly the top
+Debts,Deducted in full,"Loans, student debt included",Whether unpaid tax is counted is not checked,
+Pension savings,Left out,Not counted,None,
+Savings-type insurance,Left out,Counted where taxable,Not split by household tenth,96% of it sits with its largest tenth of holders
+Household goods and jewellery,Left out,Not counted,None,
+Unit,Household,Household as the survey defines it,None,
