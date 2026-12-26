@@ -1,0 +1,5 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+IFLS5,RAND,Indonesian Family Life Survey,https://www.rand.org/health/surveys/FLS/IFLS/access.html,2014-2015,household,Would give the tenths,not read,"Needs registration and acceptance of RAND's conditions; not taken up",Registered users only,2026-12-27
+WID-note,World Inequality Lab,"Martinez-Toledano, Sodano and Song: Wealth inequality in Indonesia (technical note 2023/12)",https://wid.world/document/wealth-inequality-in-indonesia-wid-world-technical-note-2023-12,2000-2014,"adult, equal split",How WID's series is built,used,,Terms not checked,2026-12-27
+Soseco-2021,Jurnal Ekonomi Indonesia,"Soseco: household size, education and household wealth in Indonesia (volume 10, number 3)",http://jurnal.isei.or.id/index.php/isei/article/download/72/53/789,1993-2014,household,A second analysis of the survey,not used,"Net wealth by tenth only as a chart, without numbers",Terms not checked,2026-12-27
+wid-data,World Inequality Database,"Net personal wealth, Indonesia",https://wid.world/data/,1980-2025,"adult, equal split",WID's figures,used,,Terms not checked,2026-12-27
