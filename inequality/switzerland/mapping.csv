@@ -1,0 +1,10 @@
+component,standard,source,deviation,effect
+Dwellings and land,Counted at market value,Cantonal tax value,"Below market value: about two thirds in the study the Lucerne authors use, 80% in WID's source",Owners' wealth understated
+Debts,"Deducted in full, never floored","Deducted, then each taxpayer's result floored at zero",Anyone who owes more than they own counts as zero,All wealth below zero is removed
+Deposits and securities,Counted,Counted; the statistic has no split by kind of asset,None known,
+Business assets,Counted at market value,Included at tax value; no split,Not checked,
+Cars,Counted at market value,Not stated in what we read,Unknown,
+Pension rights (pillars 2 and 3a),Left out,Left out,None,
+Life insurance with a surrender value,Left out,Listed as not or only partly covered,Unclear,
+Household goods and jewellery,Left out,Household goods left out; jewellery not stated,Unclear,
+Unit,Household,Taxpayer; a jointly taxed couple counts once. Totals count a person once per canton where they are taxed,Not households,Use the resident rows
