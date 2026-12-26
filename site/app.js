@@ -2148,7 +2148,7 @@ async function inequalityPage(params) {
         <span class="fine">${e ? `Range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. ${c.computed ? 'On the survey’s own definition' : 'Published'}: ${money(T[i][1], cur)}` : narrow ? `${pct(narrow[i][2])} of all net wealth. As the source counts it: ${money(T[i][1], cur)}` : `${pct(T[i][2])} of all net wealth. We have no estimate of our own yet`}</span></div>`; }).join('');
     const bridge = est ? `<h3>From the published figure to ours, poorest tenth</h3>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step, combined for the tenth</th><th scope="col">Shallowest</th><th scope="col">Central</th><th scope="col">Deepest</th><th scope="col">Basis</th></tr></thead><tbody>
-      <tr><th scope="row">${narrow ? 'Source figure, to our standard' : 'Published net wealth'}</th>${[0, 1, 2].map(() => `<td>${bn(est.start_total_m * 1e6, cur)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
+      <tr><th scope="row">${narrow ? 'Source figure, to our standard' : c.computed ? 'On the survey’s own definition' : 'Published net wealth'}</th>${[0, 1, 2].map(() => `<td>${bn(est.start_total_m * 1e6, cur)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
       ${est.items.map(it => `<tr><th scope="row">${esc(it.label)}</th>${it.missing_bn.map(m => `<td>${m < 0 ? '+' : ''}${bn(-m * 1e9, cur)}</td>`).join('')}<td>${it.basis === 'assumption' ? '<b>Assumption.</b> ' : ''}${esc(it.note)}${it.url ? it.url.split('|').map((u, k) => ` <a href="${esc(u)}" rel="noopener">Source ${k + 1}</a>`).join('') : ''}</td></tr>`).join('')}
       <tr><th scope="row">Our estimate</th>${est.missing_bn.map(m => `<td><b>${bn(est.start_total_m * 1e6 - m * 1e9, cur)}</b></td>`).join('')}<td></td></tr></tbody></table></div>` : '';
     const years = Object.keys(c.years).sort(), shares = years.map(y => (c.narrow[y] || c.years[y])[0][2]), depth = Math.min(...shares, -0.1);
@@ -2157,7 +2157,7 @@ async function inequalityPage(params) {
       ${narrow ? `<p class="fine">These figures leave out ${esc(c.removed)}, as our standard does. ${esc(c.ranking || 'The tenths keep the source’s ranking.')}</p>` : ''}
       <h3>The bottom half, on its own scale</h3>${bars(rows(0, 5), 'Average net wealth, bottom five tenths')}
       <h3>All ten tenths</h3>${bars(rows(0, 10), 'Average net wealth by tenth')}
-      ${Object.keys(c.estimates[year] || {}).length ? `<p class="fine">* Our estimate. The other tenths are ${narrow ? 'the source’s figures to our standard' : 'as published'}.</p>` : ''}
+      ${Object.keys(c.estimates[year] || {}).length ? `<p class="fine">* Our estimate. The other tenths are ${narrow ? 'the source’s figures to our standard' : c.computed ? 'on the survey’s own definition' : 'as published'}.</p>` : ''}
       ${bridge}
       ${years.length < 2 ? '' : `<h3>The poorest tenth over time</h3><p class="fine">Its share of all net wealth, ${narrow ? 'to our standard' : 'as published'}, ${years[0]} to ${years[years.length - 1]}. Longer bars go further below zero.</p>
       <div class="wi-years" role="img" aria-label="Poorest tenth's share of net wealth: ${years.map((y, i) => `${y} ${pct(shares[i])}`).join(', ')}">${years.map((y, i) => `<span title="${y}: ${pct(shares[i])}"><i style="height:${Math.max(0, shares[i] / depth) * 100}%"></i></span>`).join('')}</div>

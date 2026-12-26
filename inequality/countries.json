@@ -301,5 +301,31 @@
   ],
   "removed": "pensions, retirement annuities and household goods",
   "ranking": "Households are ranked again without them."
+ },
+ "chile": {
+  "name": "Chile",
+  "currency": "CLP",
+  "unit": "households",
+  "kind": "A sample survey of urban households, interviewed from July 2024 to January 2025",
+  "computed": true,
+  "source": "Banco Central de Chile, Encuesta Financiera de Hogares 2024 (our tabulation of the public records)",
+  "url": "https://www.bcentral.cl/areas/encuestas-economicas/encuesta-financiera-de-hogares",
+  "licence": "The bank allows the records for research only; only totals and averages are published here",
+  "definitions": {
+   "Homes": "Counted, at the value the household reports",
+   "Bank deposits": "Counted",
+   "Debt": "Home loans, cards, consumer, car, student and other debts the household reports",
+   "Cars and household goods": "Vehicles counted; household goods not asked",
+   "Pensions": "Compulsory pension accounts not counted; voluntary pension savings counted by the source, taken out of our figures by assumption",
+   "Business shares": "Shares, funds and holdings in firms counted; farm and industrial equipment counted",
+   "Cash": "Money kept in current accounts counted",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "Urban households only.",
+   "Voluntary pension savings are not published apart from other fixed-income savings. How much of them to take out is our assumption.",
+   "Lenders' totals and survey answers are not counted the same way, so the deepest case for missed loans is an outer bound.",
+   "Unpaid tax is not counted: no total has been read."
+  ]
  }
 }
