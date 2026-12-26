@@ -533,7 +533,8 @@ GROUP_LABELS = dict(tenth1="Poorest tenth", tenth2="Second tenth", tenth3="Third
 
 
 def load_europe():
-    """Our estimates of the bottom groups in European countries, from each country file's estimate.csv (inequality/europe.json lists them).
+    """Our estimates of the bottom groups in countries without all ten tenths, from each country file's estimate.csv (inequality/europe.json
+    lists them). Money is in euros unless the entry says otherwise; such an entry also gives its own published fifth.
     Where a country has its two poorest tenths but no poorest fifth, the fifth is their average, range included."""
     folder = ROOT / "inequality"
     read = lambda path: list(csv.DictReader(open(path, encoding="utf-8", newline="")))
@@ -555,7 +556,8 @@ def load_europe():
         if from_tenths:
             fifth = [round((a + b) / 2) for a, b in zip(groups["tenth1"]["estimate"], groups["tenth2"]["estimate"])]
         out.append(dict(slug=c["folder"], name=c["name"], year=year, survey=c["survey"], grade=c["grade"], groups=list(groups.values()),
-                        fifth=fifth, fifth_from_tenths=from_tenths, survey_fifth=survey[c["code"]]))
+                        currency=c.get("currency", "EUR"), fifth=fifth, fifth_from_tenths=from_tenths,
+                        survey_fifth=c["survey_fifth"] if "survey_fifth" in c else survey[c["code"]]))
     return out
 
 
@@ -2175,11 +2177,11 @@ def main():
     json.dump(europe, open(out / "data" / "inequality-europe.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
     with open(out / "data" / "wealth-inequality-europe.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["country", "year", "group", "modelled", "step", "deepest", "central", "shallowest"])
+        w.writerow(["country", "year", "group", "modelled", "step", "deepest", "central", "shallowest", "currency"])
         for c in europe:
             for g in c["groups"]:
                 for step in g["steps"] + [["Our estimate", *g["estimate"]]]:
-                    w.writerow([c["name"], c["year"], g["label"], "yes" if g["modelled"] else "", *step])
+                    w.writerow([c["name"], c["year"], g["label"], "yes" if g["modelled"] else "", *step, c["currency"]])
     for name in ("tenths", "adjustments", "fifths", "tops", "lines"):  # the downloads
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
     shutil.copy(ROOT / "inequality" / "tenth_limits.csv", out / "data" / "wealth-inequality-tenth-limits.csv")
