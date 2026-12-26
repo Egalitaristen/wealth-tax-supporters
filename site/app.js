@@ -2032,9 +2032,9 @@ async function inequalityPage(params) {
     const row = c => {
       const tenth = group(c, 'tenth1'), quarter = group(c, 'quarter1');
       return `<tr><th scope="row">${esc(c.name)} <span class="fine">${c.year}</span></th>
-          ${tenth ? cell(c, tenth.estimate, tenth.modelled ? 'modelled' : '') : '<td><span class="fine">Not published</span></td>'}
+          ${tenth ? cell(c, tenth.estimate, tenth.modelled ? 'modelled' : c.note) : '<td><span class="fine">Not published</span></td>'}
           ${c.fifth ? cell(c, c.fifth, c.fifth_from_tenths ? 'average of two tenths' : '') : `<td><span class="fine">Not published${quarter ? `; poorest quarter ${money(quarter.estimate[1], c.currency)}` : ''}</span></td>`}
-          <td>${money(c.survey_fifth, c.currency)}</td></tr>`; };
+          <td>${money(c.survey_fifth, c.currency)}${c.source_word !== 'survey' ? `<span class="fine">${esc(c.source_word)}</span>` : ''}</td></tr>`; };
     const how = c => {
       const m = v => money(v, c.currency);
       const same = c.groups.every(g => g.steps[0][0] === c.groups[0].steps[0][0]), modelled = c.groups.some(g => g.modelled);
@@ -2043,16 +2043,16 @@ async function inequalityPage(params) {
         // a step that moves only the shallow end of the range would otherwise read as nothing
         const range = i && !v && high ? `<span class="fine">shallow end <span class="nw">${high > 0 ? '+' : ''}${m(high)}</span></span>` : '';
         return `<td>${i && v > 0 ? '+' : ''}${m(v)}${!i && g.modelled ? '<span class="fine">modelled</span>' : ''}${range}</td>`; }).join('')}</tr>`).join('');
-      return `<details class="wi-how"><summary>${esc(c.name)}: from the survey to our figure</summary>
-        <p class="fine">${esc(c.survey)}. ${{EUR: 'Euros', NZD: 'New Zealand dollars'}[c.currency] || esc(c.currency)} per household, central case. Grade ${esc(c.grade)}${modelled ? '; the modelled tenths are grade D' : ''}.</p>
+      return `<details class="wi-how"><summary>${esc(c.name)}: from the ${esc(c.source_word)} to our figure</summary>
+        <p class="fine">${esc(c.survey)}. ${{EUR: 'Euros', NZD: 'New Zealand dollars', CHF: 'Swiss francs'}[c.currency] || esc(c.currency)} per household, central case. Grade ${esc(c.grade)}${modelled ? '; the modelled tenths are grade D' : ''}.</p>
         <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step</th>${c.groups.map(g => `<th scope="col">${esc(g.label)}</th>`).join('')}</tr></thead>
         <tbody>${steps}<tr><th scope="row">Our estimate</th>${c.groups.map(g => cell(c, g.estimate)).join('')}</tr></tbody></table></div>
         <p class="fine"><a href="https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/inequality/${c.slug}/method.md" rel="noopener">Method and sources for ${esc(c.name)}</a></p></details>`;
     };
     return `<section id="wi-europe"><h2>Our estimates for ${E.length} more countries</h2>
       <p>We start from each country’s household survey, take out what our standard leaves out and add the debts the survey misses. Each figure is average net wealth per household, with our low-to-high range under it.</p>
-      <div class="calc-tw"><table class="calc-t wi-t wi-eu"><thead><tr><th scope="col">Country</th><th scope="col">Poorest tenth</th><th scope="col">Poorest fifth</th><th scope="col">Survey’s own fifth</th></tr></thead><tbody>${euro.map(row).join('')}${other.length ? `<tr><th scope="colgroup" colspan="4">Outside Europe, in local currency</th></tr>${other.map(row).join('')}` : ''}</tbody></table></div>
-      <p class="fine">Germany, France and Belgium publish no tenths. The tenths for Greece, Portugal, Estonia, Lithuania, Latvia, Croatia, Slovenia, Cyprus, Czechia, Luxembourg, Malta, Slovakia and New Zealand are modelled from the survey’s limits and are the least certain figures here. Cyprus’s figures cover the government-controlled south only, not the north of the island. Unpaid tax and social security is counted as debt, less what the collector has written off, and spread evenly over households because nothing published says who owes it. It is very large in Italy and Greece. No total was found for France or Belgium, and for Germany and Lithuania only unpaid health contributions. Spain publishes quarters in place of fifths. The last column is the poorest fifth in the European Central Bank’s table, which for Spain is an earlier year; New Zealand’s is from Stats NZ, whose margin of error on it is wide (−NZ$18,000 to +NZ$500). <a href="/data/wealth-inequality-europe.csv" download>Every step (CSV)</a></p>
+      <div class="calc-tw"><table class="calc-t wi-t wi-eu"><thead><tr><th scope="col">Country</th><th scope="col">Poorest tenth</th><th scope="col">Poorest fifth</th><th scope="col">Survey’s own fifth</th></tr></thead><tbody>${euro.map(row).join('')}${other.length ? `<tr><th scope="colgroup" colspan="4">In other currencies, not ranked</th></tr>${other.map(row).join('')}` : ''}</tbody></table></div>
+      <p class="fine">Germany, France and Belgium publish no tenths. The tenths for Greece, Portugal, Estonia, Lithuania, Latvia, Croatia, Slovenia, Cyprus, Czechia, Luxembourg, Malta, Slovakia and New Zealand are modelled from the survey’s limits and are the least certain figures here. Cyprus’s figures cover the government-controlled south only, not the north of the island. Unpaid tax and social security is counted as debt, less what the collector has written off, and spread evenly over households because nothing published says who owes it. It is very large in Italy and Greece. No total was found for France or Belgium, and for Germany and Lithuania only unpaid health contributions. Switzerland is the exception: its tax statistic enters debts beyond assets as zero and no survey read shows them, so about CHF 20 billion in certificates of loss, debts left unpaid when there was too little to seize, is put on the poorest tenth: all of it at the deep end, the 60% never repaid in the middle, an even share at the shallow end. Spain publishes quarters in place of fifths. The last column is the poorest fifth in the European Central Bank’s table, which for Spain is an earlier year; New Zealand’s is from Stats NZ, whose margin of error on it is wide (−NZ$18,000 to +NZ$500). Switzerland’s is from its tax statistic, in which the whole poorest fifth is at zero. <a href="/data/wealth-inequality-europe.csv" download>Every step (CSV)</a></p>
       <h3>How each figure is built</h3>${[...euro, ...other].map(how).join('')}</section>`;
   };
   // Where the World Inequality Database's poorest tenth comes from: what its technical note says it takes from data, against our own figure.
@@ -2064,7 +2064,7 @@ async function inequalityPage(params) {
         return {value: e ? e.mean[1] : (c.narrow[y] || c.years[y])[0][1], cur: c.currency, note: e ? '' : c.narrow[y] ? 'to our standard' : 'as published'};
       }
       const x = E.find(v => v.slug === slug), g = x.groups.find(v => v.key === 'tenth1');
-      if (g) return {value: g.estimate[1], cur: x.currency, note: g.modelled ? 'modelled' : ''};
+      if (g) return {value: g.estimate[1], cur: x.currency, note: g.modelled ? 'modelled' : x.note};
       return {value: x.fifth[1], cur: x.currency, note: 'poorest fifth; no tenths published'};
     };
     const all = W.filter(r => r.from_data === 'all'), gaps = W.filter(r => r.from_data !== 'all');
