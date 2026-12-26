@@ -12,7 +12,9 @@ WID ranks adults with wealth split equally; the survey ranks households.
 **Confirmed:** WID marks no year from 2010 to 2025 as data for Czechia. A household survey exists: Czechia has taken part in the ECB's since
 2021.
 
-**Likely:** the figures are filled in from other countries. They are close to those for Bulgaria, which has no such survey:
+**Confirmed** (WID's technical note 2026/14 (Bajard and others, December 2026), section C.1): Czechia is among the countries with no wealth data at all. WID imputes its whole
+distribution as a weighted average of other countries' distributions, with more weight the closer their income concentration (section B.2).
+The figures come out close to those for Bulgaria, which is imputed too:
 
 | Share of net wealth, 2023 | Czechia | Bulgaria |
 |---|---|---|
@@ -29,9 +31,5 @@ survey's in 2023's; prices do not close a gap of this size.
 ## 3. The top
 
 WID's richest tenth holds 60% against the survey's 36%. With no Czech data behind it, **we would not use** WID's Czech top shares either.
-
-## To check
-
-1. Which other survey countries WID still fills in, among those that joined the survey in 2021 or later.
 
 There is no trace of WID's recipe here: with no data year, there is nothing to rebuild.

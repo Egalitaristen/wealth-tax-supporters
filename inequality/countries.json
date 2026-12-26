@@ -193,5 +193,32 @@
    "Lenders' totals and survey answers are not counted the same way, so the deepest case for missed loans is an outer bound."
   ],
   "removed": "savings-type insurance and pensions (an assumed quarter of savings) and valuables (an assumed tenth of other physical assets)"
+ },
+ "japan": {
+  "name": "Japan",
+  "currency": "JPY",
+  "unit": "households",
+  "kind": "A sample survey of households, assets and debts at the end of October 2024",
+  "computed": false,
+  "source": "Statistics Bureau of Japan, National Survey of Family Income, Consumption and Wealth",
+  "url": "https://www.e-stat.go.jp/dbview?sid=0004056061",
+  "licence": "Government of Japan Standard Terms of Use 2.0 (compatible with CC BY 4.0)",
+  "definitions": {
+   "Homes": "Homes and land, at values the statistics office estimates",
+   "Bank deposits": "Counted",
+   "Debt": "Loans and instalment debt the household reports",
+   "Cars and household goods": "Neither is in net worth; we add cars by assumption",
+   "Pensions": "Public pensions not counted; insurance savings counted by the source and taken out of our figures",
+   "Business shares": "Shares counted; equipment of household businesses not",
+   "Cash": "Not stated",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "Homes and land are the statistics office's estimates from location, size and age, not the owners' own values.",
+   "The statistics office ranks households by a total that counts insurance savings and leaves out cars, and we cannot rank them again from its tables. The tenth that is poorest on our standard would be lower.",
+   "How many of each tenth own a car, and what the cars are worth, is our own assumption.",
+   "Local tax arrears are not added, and student loans from the public lender are left out of the missed debts."
+  ],
+  "removed": "life insurance and other insurance savings"
  }
 }

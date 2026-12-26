@@ -9,14 +9,18 @@ Compared for 2019, a survey year. WID ranks adults; Statistics Canada ranks fami
 | Bottom half | 6.09% | 6.13% | 3.41% |
 | Richest tenth | 48.1% | 51.7% | 59.9% |
 
-## 1. WID has no debt in the poorest tenth. Cause unknown
+## 1. WID has no debt in the poorest tenth. Confirmed: its bottom is imputed
 
-The survey has the tenth owing more than it owns in every year read; WID has +0.02%, the same from 2012 to 2025.
+WID's technical note 2026/14 (Bajard and others, December 2026) takes the **top 60%** of Canada from Davies and Di Matteo (2021) for selected years of 1970-2016 (table A1). "The
+rest of the distribution is imputed". The note does not say how for a partly observed country.
 
-## 2. WID's series barely moves and carries its lowest quality grades. Confirmed
+So the bottom 40%, poorest tenth included, is not Canadian data. The survey has the tenth owing more than it owns in every year
+read; WID has +0.02%.
 
-Grade 1 to 2016 and 0 after. That suggests the distribution is carried forward or borrowed, **likely, not confirmed**: we have not read what
-WID uses for Canada.
+## 2. After 2016 no source covers Canada
+
+**Confirmed** (the note): its source ends in 2016, and years no source covers are imputed. **Likely:** that is why the series barely moves and
+carries WID's lowest quality grades.
 
 ## 3. WID's top is much richer: 60% against 48% to 52%. Likely partly the survey
 
@@ -24,4 +28,4 @@ Statistics Canada says its sample understates very high wealth. How much of the 
 
 ## What this says about WID
 
-Its Canadian figures look like an estimate and not a measurement. We have not shown where they are wrong.
+Its Canadian bottom is not a measurement. Canada's survey measures it, and shows debt.

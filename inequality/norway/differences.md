@@ -10,13 +10,16 @@ figures carry its lowest quality grade, so they are not used here. WID's figures
 | Richest tenth | 53.5% | 75.0% | 51.7% | 74.2% |
 | Top 1% | 23.1% | 39.4% | 22.3% | 39.1% |
 
-## 1. No debt at the bottom. Confirmed cause, one detail unknown
+## 1. No debt at the bottom. Confirmed: WID does not observe Norway's bottom
 
-WID's December 2026 note says its Norway series is based on Aaberge and others (2025). Statistics Norway's Discussion Paper 1028, page 15:
-"Negative wealth is set equal to zero in years with modern micro-data (after 1994)." Statistics Norway's own tables for the same years show
-15.5% of households below zero in 2022, owing NOK 260bn more than they own.
+WID's technical note 2026/14 (Bajard and others, December 2026) takes only the **top 10%** from Aaberge and others (2025) for 1912-2023 (table A1). "The rest of the
+distribution is imputed". The note does not say how for a country observed only at the top.
 
-**Unknown:** how WID arrives at exactly +0.01% rather than zero.
+So WID's Norwegian bottom half, poorest tenth included, is not Norwegian data. Statistics Norway's own tables show 15.5% of households below
+zero in 2022, owing NOK 260bn more than they own. WID's data-quality flag on these bottom figures is 5, its highest.
+
+**Correction (26 December 2026):** an earlier version of this file said it was confirmed that WID's zero came from Statistics Norway's Discussion
+Paper 1028, which sets negative wealth to zero. That was wrong: WID does not take Norway's bottom from that paper.
 
 ## 2. A far richer top. Likely cause: tax values instead of market values
 

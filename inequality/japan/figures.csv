@@ -1,0 +1,165 @@
+table,year,group,item,measure,value
+ESTAT-4-21-2,2024,all,net financial assets,"mean per household, thousand yen",10530
+ESTAT-4-21-2,2024,1,net financial assets,"mean per household, thousand yen",-12219
+ESTAT-4-21-2,2024,2,net financial assets,"mean per household, thousand yen",-891
+ESTAT-4-21-2,2024,3,net financial assets,"mean per household, thousand yen",-700
+ESTAT-4-21-2,2024,4,net financial assets,"mean per household, thousand yen",129
+ESTAT-4-21-2,2024,5,net financial assets,"mean per household, thousand yen",2530
+ESTAT-4-21-2,2024,6,net financial assets,"mean per household, thousand yen",5263
+ESTAT-4-21-2,2024,7,net financial assets,"mean per household, thousand yen",9686
+ESTAT-4-21-2,2024,8,net financial assets,"mean per household, thousand yen",15251
+ESTAT-4-21-2,2024,9,net financial assets,"mean per household, thousand yen",25108
+ESTAT-4-21-2,2024,10,net financial assets,"mean per household, thousand yen",61142
+ESTAT-4-21-2,2024,all,financial assets,"mean per household, thousand yen",15272
+ESTAT-4-21-2,2024,1,financial assets,"mean per household, thousand yen",1672
+ESTAT-4-21-2,2024,2,financial assets,"mean per household, thousand yen",974
+ESTAT-4-21-2,2024,3,financial assets,"mean per household, thousand yen",3199
+ESTAT-4-21-2,2024,4,financial assets,"mean per household, thousand yen",5002
+ESTAT-4-21-2,2024,5,financial assets,"mean per household, thousand yen",6732
+ESTAT-4-21-2,2024,6,financial assets,"mean per household, thousand yen",9426
+ESTAT-4-21-2,2024,7,financial assets,"mean per household, thousand yen",13229
+ESTAT-4-21-2,2024,8,financial assets,"mean per household, thousand yen",18640
+ESTAT-4-21-2,2024,9,financial assets,"mean per household, thousand yen",28552
+ESTAT-4-21-2,2024,10,financial assets,"mean per household, thousand yen",65293
+ESTAT-4-21-2,2024,all,deposits,"mean per household, thousand yen",9188
+ESTAT-4-21-2,2024,1,deposits,"mean per household, thousand yen",962
+ESTAT-4-21-2,2024,2,deposits,"mean per household, thousand yen",708
+ESTAT-4-21-2,2024,3,deposits,"mean per household, thousand yen",2228
+ESTAT-4-21-2,2024,4,deposits,"mean per household, thousand yen",3385
+ESTAT-4-21-2,2024,5,deposits,"mean per household, thousand yen",4533
+ESTAT-4-21-2,2024,6,deposits,"mean per household, thousand yen",6548
+ESTAT-4-21-2,2024,7,deposits,"mean per household, thousand yen",8872
+ESTAT-4-21-2,2024,8,deposits,"mean per household, thousand yen",12365
+ESTAT-4-21-2,2024,9,deposits,"mean per household, thousand yen",18080
+ESTAT-4-21-2,2024,10,deposits,"mean per household, thousand yen",34203
+ESTAT-4-21-2,2024,all,life and other insurance,"mean per household, thousand yen",2441
+ESTAT-4-21-2,2024,1,life and other insurance,"mean per household, thousand yen",420
+ESTAT-4-21-2,2024,2,life and other insurance,"mean per household, thousand yen",187
+ESTAT-4-21-2,2024,3,life and other insurance,"mean per household, thousand yen",594
+ESTAT-4-21-2,2024,4,life and other insurance,"mean per household, thousand yen",916
+ESTAT-4-21-2,2024,5,life and other insurance,"mean per household, thousand yen",1276
+ESTAT-4-21-2,2024,6,life and other insurance,"mean per household, thousand yen",1745
+ESTAT-4-21-2,2024,7,life and other insurance,"mean per household, thousand yen",2334
+ESTAT-4-21-2,2024,8,life and other insurance,"mean per household, thousand yen",3150
+ESTAT-4-21-2,2024,9,life and other insurance,"mean per household, thousand yen",4565
+ESTAT-4-21-2,2024,10,life and other insurance,"mean per household, thousand yen",9220
+ESTAT-4-21-2,2024,all,securities,"mean per household, thousand yen",3478
+ESTAT-4-21-2,2024,1,securities,"mean per household, thousand yen",267
+ESTAT-4-21-2,2024,2,securities,"mean per household, thousand yen",73
+ESTAT-4-21-2,2024,3,securities,"mean per household, thousand yen",334
+ESTAT-4-21-2,2024,4,securities,"mean per household, thousand yen",653
+ESTAT-4-21-2,2024,5,securities,"mean per household, thousand yen",770
+ESTAT-4-21-2,2024,6,securities,"mean per household, thousand yen",1047
+ESTAT-4-21-2,2024,7,securities,"mean per household, thousand yen",1838
+ESTAT-4-21-2,2024,8,securities,"mean per household, thousand yen",2892
+ESTAT-4-21-2,2024,9,securities,"mean per household, thousand yen",5551
+ESTAT-4-21-2,2024,10,securities,"mean per household, thousand yen",21353
+ESTAT-4-21-2,2024,all,other financial assets,"mean per household, thousand yen",165
+ESTAT-4-21-2,2024,1,other financial assets,"mean per household, thousand yen",23
+ESTAT-4-21-2,2024,2,other financial assets,"mean per household, thousand yen",7
+ESTAT-4-21-2,2024,3,other financial assets,"mean per household, thousand yen",44
+ESTAT-4-21-2,2024,4,other financial assets,"mean per household, thousand yen",49
+ESTAT-4-21-2,2024,5,other financial assets,"mean per household, thousand yen",153
+ESTAT-4-21-2,2024,6,other financial assets,"mean per household, thousand yen",86
+ESTAT-4-21-2,2024,7,other financial assets,"mean per household, thousand yen",185
+ESTAT-4-21-2,2024,8,other financial assets,"mean per household, thousand yen",234
+ESTAT-4-21-2,2024,9,other financial assets,"mean per household, thousand yen",355
+ESTAT-4-21-2,2024,10,other financial assets,"mean per household, thousand yen",517
+ESTAT-4-21-2,2024,all,"annuity savings, listed again","mean per household, thousand yen",526
+ESTAT-4-21-2,2024,1,"annuity savings, listed again","mean per household, thousand yen",71
+ESTAT-4-21-2,2024,2,"annuity savings, listed again","mean per household, thousand yen",31
+ESTAT-4-21-2,2024,3,"annuity savings, listed again","mean per household, thousand yen",98
+ESTAT-4-21-2,2024,4,"annuity savings, listed again","mean per household, thousand yen",201
+ESTAT-4-21-2,2024,5,"annuity savings, listed again","mean per household, thousand yen",242
+ESTAT-4-21-2,2024,6,"annuity savings, listed again","mean per household, thousand yen",326
+ESTAT-4-21-2,2024,7,"annuity savings, listed again","mean per household, thousand yen",482
+ESTAT-4-21-2,2024,8,"annuity savings, listed again","mean per household, thousand yen",604
+ESTAT-4-21-2,2024,9,"annuity savings, listed again","mean per household, thousand yen",1082
+ESTAT-4-21-2,2024,10,"annuity savings, listed again","mean per household, thousand yen",2122
+ESTAT-4-21-2,2024,all,debt,"mean per household, thousand yen",4742
+ESTAT-4-21-2,2024,1,debt,"mean per household, thousand yen",13891
+ESTAT-4-21-2,2024,2,debt,"mean per household, thousand yen",1865
+ESTAT-4-21-2,2024,3,debt,"mean per household, thousand yen",3899
+ESTAT-4-21-2,2024,4,debt,"mean per household, thousand yen",4873
+ESTAT-4-21-2,2024,5,debt,"mean per household, thousand yen",4202
+ESTAT-4-21-2,2024,6,debt,"mean per household, thousand yen",4163
+ESTAT-4-21-2,2024,7,debt,"mean per household, thousand yen",3544
+ESTAT-4-21-2,2024,8,debt,"mean per household, thousand yen",3389
+ESTAT-4-21-2,2024,9,debt,"mean per household, thousand yen",3443
+ESTAT-4-21-2,2024,10,debt,"mean per household, thousand yen",4152
+ESTAT-4-21-2,2024,all,debt for homes and land,"mean per household, thousand yen",4146
+ESTAT-4-21-2,2024,1,debt for homes and land,"mean per household, thousand yen",11474
+ESTAT-4-21-2,2024,2,debt for homes and land,"mean per household, thousand yen",1632
+ESTAT-4-21-2,2024,3,debt for homes and land,"mean per household, thousand yen",3480
+ESTAT-4-21-2,2024,4,debt for homes and land,"mean per household, thousand yen",4495
+ESTAT-4-21-2,2024,5,debt for homes and land,"mean per household, thousand yen",3880
+ESTAT-4-21-2,2024,6,debt for homes and land,"mean per household, thousand yen",3824
+ESTAT-4-21-2,2024,7,debt for homes and land,"mean per household, thousand yen",3221
+ESTAT-4-21-2,2024,8,debt for homes and land,"mean per household, thousand yen",3134
+ESTAT-4-21-2,2024,9,debt for homes and land,"mean per household, thousand yen",3024
+ESTAT-4-21-2,2024,10,debt for homes and land,"mean per household, thousand yen",3299
+ESTAT-4-21-2,2024,all,other debt,"mean per household, thousand yen",374
+ESTAT-4-21-2,2024,1,other debt,"mean per household, thousand yen",1525
+ESTAT-4-21-2,2024,2,other debt,"mean per household, thousand yen",117
+ESTAT-4-21-2,2024,3,other debt,"mean per household, thousand yen",212
+ESTAT-4-21-2,2024,4,other debt,"mean per household, thousand yen",161
+ESTAT-4-21-2,2024,5,other debt,"mean per household, thousand yen",150
+ESTAT-4-21-2,2024,6,other debt,"mean per household, thousand yen",175
+ESTAT-4-21-2,2024,7,other debt,"mean per household, thousand yen",189
+ESTAT-4-21-2,2024,8,other debt,"mean per household, thousand yen",141
+ESTAT-4-21-2,2024,9,other debt,"mean per household, thousand yen",330
+ESTAT-4-21-2,2024,10,other debt,"mean per household, thousand yen",736
+ESTAT-4-21-2,2024,all,instalment debt,"mean per household, thousand yen",222
+ESTAT-4-21-2,2024,1,instalment debt,"mean per household, thousand yen",892
+ESTAT-4-21-2,2024,2,instalment debt,"mean per household, thousand yen",116
+ESTAT-4-21-2,2024,3,instalment debt,"mean per household, thousand yen",207
+ESTAT-4-21-2,2024,4,instalment debt,"mean per household, thousand yen",217
+ESTAT-4-21-2,2024,5,instalment debt,"mean per household, thousand yen",172
+ESTAT-4-21-2,2024,6,instalment debt,"mean per household, thousand yen",164
+ESTAT-4-21-2,2024,7,instalment debt,"mean per household, thousand yen",133
+ESTAT-4-21-2,2024,8,instalment debt,"mean per household, thousand yen",115
+ESTAT-4-21-2,2024,9,instalment debt,"mean per household, thousand yen",90
+ESTAT-4-21-2,2024,10,instalment debt,"mean per household, thousand yen",116
+ESTAT-4-21-2,2024,all,homes and land,"mean per household, thousand yen",21035
+ESTAT-4-21-2,2024,1,homes and land,"mean per household, thousand yen",7291
+ESTAT-4-21-2,2024,2,homes and land,"mean per household, thousand yen",1555
+ESTAT-4-21-2,2024,3,homes and land,"mean per household, thousand yen",4211
+ESTAT-4-21-2,2024,4,homes and land,"mean per household, thousand yen",7749
+ESTAT-4-21-2,2024,5,homes and land,"mean per household, thousand yen",10642
+ESTAT-4-21-2,2024,6,homes and land,"mean per household, thousand yen",14659
+ESTAT-4-21-2,2024,7,homes and land,"mean per household, thousand yen",18777
+ESTAT-4-21-2,2024,8,homes and land,"mean per household, thousand yen",25265
+ESTAT-4-21-2,2024,9,homes and land,"mean per household, thousand yen",36010
+ESTAT-4-21-2,2024,10,homes and land,"mean per household, thousand yen",84193
+ESTAT-4-21-2,2024,all,net worth,"mean per household, thousand yen",31565
+ESTAT-4-21-2,2024,1,net worth,"mean per household, thousand yen",-4928
+ESTAT-4-21-2,2024,2,net worth,"mean per household, thousand yen",664
+ESTAT-4-21-2,2024,3,net worth,"mean per household, thousand yen",3511
+ESTAT-4-21-2,2024,4,net worth,"mean per household, thousand yen",7877
+ESTAT-4-21-2,2024,5,net worth,"mean per household, thousand yen",13172
+ESTAT-4-21-2,2024,6,net worth,"mean per household, thousand yen",19922
+ESTAT-4-21-2,2024,7,net worth,"mean per household, thousand yen",28462
+ESTAT-4-21-2,2024,8,net worth,"mean per household, thousand yen",40516
+ESTAT-4-21-2,2024,9,net worth,"mean per household, thousand yen",61119
+ESTAT-4-21-2,2024,10,net worth,"mean per household, thousand yen",145334
+ESTAT-4-21-2,2024,all,households,households,52370582
+ESTAT-4-21-2,2024,1,households,households,5237058
+ESTAT-4-21-2,2024,2,households,households,5237058
+ESTAT-4-21-2,2024,3,households,households,5237058
+ESTAT-4-21-2,2024,4,households,households,5237058
+ESTAT-4-21-2,2024,5,households,households,5237058
+ESTAT-4-21-2,2024,6,households,households,5237058
+ESTAT-4-21-2,2024,7,households,households,5237058
+ESTAT-4-21-2,2024,8,households,households,5237058
+ESTAT-4-21-2,2024,9,households,households,5237058
+ESTAT-4-21-2,2024,10,households,households,5237058
+BOJ-FF,2024,all,"housing loans, private lenders",100 million yen,2127119
+BOJ-FF,2024,all,"consumer credit, private lenders",100 million yen,543613
+BOJ-FF,2024,all,instalment credit outside consumer credit,100 million yen,66360
+BOJ-FF,2024,all,"loans for business, private lenders",100 million yen,587278
+BOJ-FF,2024,all,loans by public lenders,100 million yen,359591
+BOJ-FF,2024,all,of which housing loans by public lenders,100 million yen,211428
+BOJ-FF,2024,all,all loans,100 million yen,3737479
+NTA-arrears,2025,all,national tax arrears at 31 March,billion yen,971.4
+Cars,2026,all,"households with a passenger car, Cabinet Office",percent,76.2
+Cars,2026,all,"households with a passenger car, carmakers' association",percent,71.9
