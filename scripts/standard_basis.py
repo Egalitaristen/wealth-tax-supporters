@@ -55,9 +55,22 @@ def united_kingdom():
                "private pensions, and household contents and valuables (physical wealth less an assumed share for vehicles)")
 
 
+def south_korea():
+    # savings-type insurance and pensions sit inside savings, and valuables inside other physical assets, neither split: an assumed share of
+    # each, from the fifth the tenth is in (what each net worth group owns is published by fifth only)
+    figures = read("south-korea/figures.csv")
+    value = {(r["group"], r["item"]): float(r["value"]) for r in figures if r["table"] in ("MODS-appendix", "BOK-funds")}
+    insurance = value[("all", "insurance and pension reserves, share of financial assets")] / 100
+    for t in range(1, 11):
+        fifth = f"fifth {(t + 1) // 2}"
+        total = value[(fifth, "savings")] * insurance + value[(fifth, "other physical assets")] * 0.1
+        yield ("south-korea", "2026", str(t), total * 1e4,
+               "savings-type insurance and pensions (an assumed share of savings) and valuables (an assumed tenth of other physical assets)")
+
+
 def main():
     rows = [dict(country=c, year=y, tenth=t, removed_per_household=round(v), what=w)
-            for source in (canada, finland, united_states, united_kingdom) for c, y, t, v, w in source()]
+            for source in (canada, finland, united_states, united_kingdom, south_korea) for c, y, t, v, w in source()]
     with open(ROOT / "standard_basis.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()
