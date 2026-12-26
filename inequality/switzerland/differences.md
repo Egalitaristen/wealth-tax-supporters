@@ -13,7 +13,8 @@ We have no estimate of our own to set against WID's yet. WID ranks adults with a
 
 The tax statistic says so itself: "Minus values in net wealth (liabilities exceed assets) enter the analyses with the value 0." The paper WID
 names for Switzerland (Blanchet and Martinez-Toledano, appendix A.9) says the data are bottom coded at zero, "so that in principle some
-people can have negative wealth". Its later steps split couples and add pensions and missing housing wealth by rank. None restores what was
+people can have negative wealth". The federal government's own report of 2022 says the same: many households at zero own assets and owe
+more than they are worth, and the statistic cannot tell them from those who own nothing. WID's later steps split couples and add pensions and missing housing wealth by rank. None restores what was
 floored.
 
 ## 2. People below zero exist

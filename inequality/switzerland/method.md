@@ -9,7 +9,8 @@ values in net wealth (liabilities exceed assets) enter the analyses with the val
 of taxable net wealth.
 
 **How many are below zero.** The Lucerne study rebuilds net wealth from the canton's gross wealth and debt, 2005-2015: 5.7% of individuals
-below zero and 8.6% at zero. It does not give the amounts.
+below zero and 8.6% at zero. It does not give the amounts. Bern's records keep values below zero, but the one study read that uses them
+cuts them off at zero. The federal report of 2022 says that many households recorded at zero own assets and owe more than them.
 
 **Unpaid debts.** The Federal Council puts certificates of loss, the claims left unpaid when enforcement finds nothing to seize, at about
 CHF 20 billion, held against 6% of private persons; taxes and health insurance premiums are the most common. Our rule for unpaid tax in other
