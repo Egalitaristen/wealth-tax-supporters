@@ -2061,7 +2061,7 @@ async function inequalityPage(params) {
       const c = D[slug];
       if (c) {
         const y = Object.keys(c.estimates).sort().pop() || latest(c), e = estimate(c, y, '1');
-        return {value: e ? e.mean[1] : (c.narrow[y] || c.years[y])[0][1], cur: c.currency, note: e ? '' : c.narrow[y] ? 'to our standard' : 'as published'};
+        return {value: e ? e.mean[1] : (c.narrow[y] || c.years[y])[0][1], cur: c.currency, note: e ? '' : `${c.narrow[y] ? 'to our standard' : 'as published'}, ${y}`};
       }
       const x = E.find(v => v.slug === slug), g = x.groups.find(v => v.key === 'tenth1');
       if (g) return {value: g.estimate[1], cur: x.currency, note: g.modelled ? 'modelled' : x.note};
@@ -2117,7 +2117,7 @@ async function inequalityPage(params) {
       <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
     <section><h2>The poorest tenth</h2>
       <p>Its share of all net wealth, by our estimate where we have one. A negative share means the tenth owes more than it owns.</p>${poorest}
-      <p class="fine">The offices do not count the same things, so compare with care. Denmark is counted adult by adult and the others by household or family, so its figure is not like for like. <a href="#wi-counted">What each one counts</a>. For ${E.length} more countries we have <a href="#wi-europe">our own figures for the bottom</a>.</p></section>
+      <p class="fine">The offices do not count the same things, so compare with care. Denmark is counted adult by adult and the others by household or family, so its figure is not like for like. Sweden’s is from 2007, the last year its wealth was measured. <a href="#wi-counted">What each one counts</a>. For ${E.length} more countries we have <a href="#wi-europe">our own figures for the bottom</a>.</p></section>
     ${europeSection()}
     <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>
       <div id="wi-country"></div></section>
