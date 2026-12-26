@@ -1,0 +1,31 @@
+country,name,from_data,top_share,first_year,last_year,wid_poorest_tenth_share_pct_2025
+norway,Norway,top,10%,1912,2023,0.00
+netherlands,Netherlands,all,,1894,2019,0.58
+iceland,Iceland,all,,1997,2019,-0.89
+finland,Finland,all,,1995,2017,-2.27
+united-states,United States,all,,1913,2025,-0.64
+canada,Canada,top,60%,1970,2016,0.02
+united-kingdom,United Kingdom,all,,1995,2018,-0.25
+south-korea,South Korea,all,,2000,2013,0.00
+japan,Japan,top,2% to 11%,1970,2017,0.01
+germany,Germany,all,,1993,2018,-0.31
+france,France,all,,1970,2014,0.02
+italy,Italy,all,,1995,2016,-2.64
+spain,Spain,all,,1984,2015,-0.01
+belgium,Belgium,all,,1995,2025,0.00
+austria,Austria,all,,2010,2017,-1.91
+greece,Greece,all,,2009,2018,-9.44
+ireland,Ireland,all,,2013,2018,-6.19
+portugal,Portugal,all,,2010,2017,-1.79
+estonia,Estonia,all,,2013,2017,-3.59
+lithuania,Lithuania,all,,2018,2018,-0.91
+latvia,Latvia,all,,2014,2017,-0.66
+croatia,Croatia,all,,2017,2017,-0.91
+slovenia,Slovenia,all,,2010,2017,-2.65
+cyprus,Cyprus,all,,2010,2017,-0.79
+czechia,Czechia,none,,,,-0.86
+hungary,Hungary,all,,2014,2017,-1.73
+luxembourg,Luxembourg,all,,2010,2018,-1.53
+malta,Malta,all,,2010,2017,-0.33
+slovakia,Slovakia,all,,2010,2017,-4.05
+new-zealand,New Zealand,none,,,,-0.91
