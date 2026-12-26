@@ -1,0 +1,10 @@
+component,standard,household_survey,deviation,effect
+Homes and land,Counted at market value,Estimated by the statistics office from location size and age,Not owners' answers,Unknown
+Business assets,Counted at market value,Land and buildings counted; equipment and stock not,Left out by the source,Likely low
+Vehicles,Counted,Not in net worth,Added by assumption,"JPY 320,000 a household in the two poorest tenths, central"
+Household goods and valuables,Left out,Not in net worth,None,None
+Life and other insurance savings,Left out,Counted,Removed by tenth,"JPY 420,000 a household in the poorest tenth"
+Public pensions,Left out,Not counted,None,None
+Loans and instalment debt,Counted as debt,Counted,Survey records less than lenders lent,"JPY 1.15m a household in the poorest tenth, central"
+Homes debt,Counted as debt,Counted,Close to lenders' total (217 against 234 trillion),Not added
+Unpaid tax,Counted as debt,Not asked,Added,"National tax only; JPY 3,500 a household, central"

@@ -68,9 +68,16 @@ def south_korea():
                "savings-type insurance and pensions (an assumed share of savings) and valuables (an assumed tenth of other physical assets)")
 
 
+def japan():
+    # life and other insurance savings are published by tenth; household goods are not in the survey's net worth at all
+    for r in read("japan/figures.csv"):
+        if r["table"] == "ESTAT-4-21-2" and r["item"] == "life and other insurance" and r["group"] != "all":
+            yield ("japan", "2024", r["group"], float(r["value"]) * 1000, "life insurance and other insurance savings")
+
+
 def main():
     rows = [dict(country=c, year=y, tenth=t, removed_per_household=round(v), what=w)
-            for source in (canada, finland, united_states, united_kingdom, south_korea) for c, y, t, v, w in source()]
+            for source in (canada, finland, united_states, united_kingdom, south_korea, japan) for c, y, t, v, w in source()]
     with open(ROOT / "standard_basis.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()

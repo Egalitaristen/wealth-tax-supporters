@@ -188,8 +188,19 @@ def south_korea():
         yield row("south-korea", 2026, t, households / 10, mean, 100 * mean / sum(means), mean * households / 10 / 1e6)
 
 
+def japan():
+    """Japan's 2024 survey: net worth by tenth of households, from the figures taken off e-Stat table 4-21-2 (inequality/japan/figures.csv).
+    Cars are not in the survey's net worth and insurance savings are; standard_basis.py and adjustments.csv deal with both."""
+    with open(OUT.parent / "japan" / "figures.csv", encoding="utf-8", newline="") as f:
+        table = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ESTAT-4-21-2"}
+    whole = sum(table[(str(t), "net worth")] for t in range(1, 11))
+    for t in map(str, range(1, 11)):
+        mean, households = table[(t, "net worth")] * 1000, table[(t, "households")]
+        yield row("japan", 2024, int(t), households, mean, 100 * table[(t, "net worth")] / whole, mean * households / 1e6)
+
+
 def main():
-    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea) for r in source()]
+    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan) for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, FIELDS, lineterminator="\n")
