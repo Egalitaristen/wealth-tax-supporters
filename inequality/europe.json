@@ -38,5 +38,7 @@
  {"folder": "poland", "code": "PL", "name": "Poland", "survey": "National Bank of Poland and Statistics Poland household survey 2016, as the European Central Bank tabulates it", "grade": "C",
   "modelled": ["tenth1", "tenth2"], "survey_fifth": 3800},
  {"folder": "india", "code": "IN", "name": "India", "survey": "All India Debt and Investment Survey 2019, assets and debts at June 2018", "grade": "D",
-  "currency": "INR", "survey_fifth": null, "modelled": ["tenth1", "tenth2"]}
+  "currency": "INR", "survey_fifth": null, "modelled": ["tenth1", "tenth2"]},
+ {"folder": "uruguay", "code": "UY", "name": "Uruguay", "survey": "University of the Republic household finance survey 2013-2014", "grade": "C",
+  "currency": "USD", "survey_fifth": -3697, "modelled": ["tenth1", "tenth2"]}
 ]
