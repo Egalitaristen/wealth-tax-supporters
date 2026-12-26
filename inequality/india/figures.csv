@@ -1,0 +1,629 @@
+table,year,group,item,measure,value
+A11R,2018,rural 1,land,rupees per household,10872
+A11R,2018,rural 1,building,rupees per household,16482
+A11R,2018,rural 1,livestock,rupees per household,2712
+A11R,2018,rural 1,farm equipment,rupees per household,361
+A11R,2018,rural 1,non-farm equipment,rupees per household,306
+A11R,2018,rural 1,transport,rupees per household,4148
+A11R,2018,rural 1,"deposits, savings, provident fund and insurance",rupees per household,5756
+A11R,2018,rural 1,shares,rupees per household,1
+A11R,2018,rural 1,total assets,rupees per household,40639
+A11R,2018,rural 1,cash loan outstanding,rupees per household,15900
+A11R,2018,rural 1,households,hundreds,172453
+A38R,2018,rural 1,loan size class 1,households per 1000,14
+A38R,2018,rural 1,loan size class 2,households per 1000,14
+A38R,2018,rural 1,loan size class 3,households per 1000,9
+A38R,2018,rural 1,loan size class 4,households per 1000,46
+A38R,2018,rural 1,loan size class 5,households per 1000,63
+A38R,2018,rural 1,loan size class 6,households per 1000,48
+A38R,2018,rural 1,loan size class 7,households per 1000,32
+A38R,2018,rural 1,loan size class 8,households per 1000,23
+A38R,2018,rural 1,loan size class 9,households per 1000,7
+A38R,2018,rural 1,loan size class 10,households per 1000,4
+A39R,2018,rural 1,loan size class 1,debt per 1000,2
+A39R,2018,rural 1,loan size class 2,debt per 1000,5
+A39R,2018,rural 1,loan size class 3,debt per 1000,5
+A39R,2018,rural 1,loan size class 4,debt per 1000,44
+A39R,2018,rural 1,loan size class 5,debt per 1000,124
+A39R,2018,rural 1,loan size class 6,debt per 1000,149
+A39R,2018,rural 1,loan size class 7,debt per 1000,160
+A39R,2018,rural 1,loan size class 8,debt per 1000,197
+A39R,2018,rural 1,loan size class 9,debt per 1000,120
+A39R,2018,rural 1,loan size class 10,debt per 1000,195
+A11R,2018,rural 2,land,rupees per household,67322
+A11R,2018,rural 2,building,rupees per household,83528
+A11R,2018,rural 2,livestock,rupees per household,6218
+A11R,2018,rural 2,farm equipment,rupees per household,664
+A11R,2018,rural 2,non-farm equipment,rupees per household,476
+A11R,2018,rural 2,transport,rupees per household,5507
+A11R,2018,rural 2,"deposits, savings, provident fund and insurance",rupees per household,9947
+A11R,2018,rural 2,shares,rupees per household,1
+A11R,2018,rural 2,total assets,rupees per household,173664
+A11R,2018,rural 2,cash loan outstanding,rupees per household,16356
+A11R,2018,rural 2,households,hundreds,172401
+A38R,2018,rural 2,loan size class 1,households per 1000,9
+A38R,2018,rural 2,loan size class 2,households per 1000,13
+A38R,2018,rural 2,loan size class 3,households per 1000,9
+A38R,2018,rural 2,loan size class 4,households per 1000,51
+A38R,2018,rural 2,loan size class 5,households per 1000,78
+A38R,2018,rural 2,loan size class 6,households per 1000,68
+A38R,2018,rural 2,loan size class 7,households per 1000,36
+A38R,2018,rural 2,loan size class 8,households per 1000,28
+A38R,2018,rural 2,loan size class 9,households per 1000,7
+A38R,2018,rural 2,loan size class 10,households per 1000,1
+A39R,2018,rural 2,loan size class 1,debt per 1000,1
+A39R,2018,rural 2,loan size class 2,debt per 1000,4
+A39R,2018,rural 2,loan size class 3,debt per 1000,5
+A39R,2018,rural 2,loan size class 4,debt per 1000,48
+A39R,2018,rural 2,loan size class 5,debt per 1000,143
+A39R,2018,rural 2,loan size class 6,debt per 1000,204
+A39R,2018,rural 2,loan size class 7,debt per 1000,173
+A39R,2018,rural 2,loan size class 8,debt per 1000,229
+A39R,2018,rural 2,loan size class 9,debt per 1000,126
+A39R,2018,rural 2,loan size class 10,debt per 1000,65
+A11R,2018,rural 3,land,rupees per household,120899
+A11R,2018,rural 3,building,rupees per household,139798
+A11R,2018,rural 3,livestock,rupees per household,9635
+A11R,2018,rural 3,farm equipment,rupees per household,1119
+A11R,2018,rural 3,non-farm equipment,rupees per household,764
+A11R,2018,rural 3,transport,rupees per household,7415
+A11R,2018,rural 3,"deposits, savings, provident fund and insurance",rupees per household,14971
+A11R,2018,rural 3,shares,rupees per household,5
+A11R,2018,rural 3,total assets,rupees per household,294606
+A11R,2018,rural 3,cash loan outstanding,rupees per household,20167
+A11R,2018,rural 3,households,hundreds,172436
+A38R,2018,rural 3,loan size class 1,households per 1000,9
+A38R,2018,rural 3,loan size class 2,households per 1000,17
+A38R,2018,rural 3,loan size class 3,households per 1000,16
+A38R,2018,rural 3,loan size class 4,households per 1000,62
+A38R,2018,rural 3,loan size class 5,households per 1000,89
+A38R,2018,rural 3,loan size class 6,households per 1000,84
+A38R,2018,rural 3,loan size class 7,households per 1000,33
+A38R,2018,rural 3,loan size class 8,households per 1000,30
+A38R,2018,rural 3,loan size class 9,households per 1000,12
+A38R,2018,rural 3,loan size class 10,households per 1000,3
+A39R,2018,rural 3,loan size class 1,debt per 1000,1
+A39R,2018,rural 3,loan size class 2,debt per 1000,5
+A39R,2018,rural 3,loan size class 3,debt per 1000,7
+A39R,2018,rural 3,loan size class 4,debt per 1000,48
+A39R,2018,rural 3,loan size class 5,debt per 1000,134
+A39R,2018,rural 3,loan size class 6,debt per 1000,216
+A39R,2018,rural 3,loan size class 7,debt per 1000,131
+A39R,2018,rural 3,loan size class 8,debt per 1000,206
+A39R,2018,rural 3,loan size class 9,debt per 1000,155
+A39R,2018,rural 3,loan size class 10,debt per 1000,97
+A11R,2018,rural 4,land,rupees per household,196945
+A11R,2018,rural 4,building,rupees per household,187413
+A11R,2018,rural 4,livestock,rupees per household,13188
+A11R,2018,rural 4,farm equipment,rupees per household,1718
+A11R,2018,rural 4,non-farm equipment,rupees per household,1431
+A11R,2018,rural 4,transport,rupees per household,10460
+A11R,2018,rural 4,"deposits, savings, provident fund and insurance",rupees per household,26580
+A11R,2018,rural 4,shares,rupees per household,2
+A11R,2018,rural 4,total assets,rupees per household,437738
+A11R,2018,rural 4,cash loan outstanding,rupees per household,26864
+A11R,2018,rural 4,households,hundreds,172437
+A38R,2018,rural 4,loan size class 1,households per 1000,8
+A38R,2018,rural 4,loan size class 2,households per 1000,20
+A38R,2018,rural 4,loan size class 3,households per 1000,9
+A38R,2018,rural 4,loan size class 4,households per 1000,64
+A38R,2018,rural 4,loan size class 5,households per 1000,88
+A38R,2018,rural 4,loan size class 6,households per 1000,82
+A38R,2018,rural 4,loan size class 7,households per 1000,50
+A38R,2018,rural 4,loan size class 8,households per 1000,35
+A38R,2018,rural 4,loan size class 9,households per 1000,16
+A38R,2018,rural 4,loan size class 10,households per 1000,8
+A39R,2018,rural 4,loan size class 1,debt per 1000,1
+A39R,2018,rural 4,loan size class 2,debt per 1000,4
+A39R,2018,rural 4,loan size class 3,debt per 1000,3
+A39R,2018,rural 4,loan size class 4,debt per 1000,34
+A39R,2018,rural 4,loan size class 5,debt per 1000,95
+A39R,2018,rural 4,loan size class 6,debt per 1000,157
+A39R,2018,rural 4,loan size class 7,debt per 1000,148
+A39R,2018,rural 4,loan size class 8,debt per 1000,181
+A39R,2018,rural 4,loan size class 9,debt per 1000,166
+A39R,2018,rural 4,loan size class 10,debt per 1000,212
+A11R,2018,rural 5,land,rupees per household,294586
+A11R,2018,rural 5,building,rupees per household,244528
+A11R,2018,rural 5,livestock,rupees per household,15507
+A11R,2018,rural 5,farm equipment,rupees per household,2275
+A11R,2018,rural 5,non-farm equipment,rupees per household,2270
+A11R,2018,rural 5,transport,rupees per household,15841
+A11R,2018,rural 5,"deposits, savings, provident fund and insurance",rupees per household,36990
+A11R,2018,rural 5,shares,rupees per household,77
+A11R,2018,rural 5,total assets,rupees per household,612074
+A11R,2018,rural 5,cash loan outstanding,rupees per household,35440
+A11R,2018,rural 5,households,hundreds,172470
+A38R,2018,rural 5,loan size class 1,households per 1000,10
+A38R,2018,rural 5,loan size class 2,households per 1000,19
+A38R,2018,rural 5,loan size class 3,households per 1000,12
+A38R,2018,rural 5,loan size class 4,households per 1000,59
+A38R,2018,rural 5,loan size class 5,households per 1000,95
+A38R,2018,rural 5,loan size class 6,households per 1000,89
+A38R,2018,rural 5,loan size class 7,households per 1000,59
+A38R,2018,rural 5,loan size class 8,households per 1000,45
+A38R,2018,rural 5,loan size class 9,households per 1000,28
+A38R,2018,rural 5,loan size class 10,households per 1000,9
+A39R,2018,rural 5,loan size class 1,debt per 1000,1
+A39R,2018,rural 5,loan size class 2,debt per 1000,3
+A39R,2018,rural 5,loan size class 3,debt per 1000,3
+A39R,2018,rural 5,loan size class 4,debt per 1000,25
+A39R,2018,rural 5,loan size class 5,debt per 1000,77
+A39R,2018,rural 5,loan size class 6,debt per 1000,126
+A39R,2018,rural 5,loan size class 7,debt per 1000,146
+A39R,2018,rural 5,loan size class 8,debt per 1000,185
+A39R,2018,rural 5,loan size class 9,debt per 1000,227
+A39R,2018,rural 5,loan size class 10,debt per 1000,207
+A11R,2018,rural 6,land,rupees per household,427252
+A11R,2018,rural 6,building,rupees per household,311771
+A11R,2018,rural 6,livestock,rupees per household,18044
+A11R,2018,rural 6,farm equipment,rupees per household,2894
+A11R,2018,rural 6,non-farm equipment,rupees per household,1766
+A11R,2018,rural 6,transport,rupees per household,19606
+A11R,2018,rural 6,"deposits, savings, provident fund and insurance",rupees per household,51429
+A11R,2018,rural 6,shares,rupees per household,40
+A11R,2018,rural 6,total assets,rupees per household,832801
+A11R,2018,rural 6,cash loan outstanding,rupees per household,44731
+A11R,2018,rural 6,households,hundreds,172413
+A38R,2018,rural 6,loan size class 1,households per 1000,8
+A38R,2018,rural 6,loan size class 2,households per 1000,17
+A38R,2018,rural 6,loan size class 3,households per 1000,10
+A38R,2018,rural 6,loan size class 4,households per 1000,59
+A38R,2018,rural 6,loan size class 5,households per 1000,106
+A38R,2018,rural 6,loan size class 6,households per 1000,119
+A38R,2018,rural 6,loan size class 7,households per 1000,63
+A38R,2018,rural 6,loan size class 8,households per 1000,61
+A38R,2018,rural 6,loan size class 9,households per 1000,40
+A38R,2018,rural 6,loan size class 10,households per 1000,14
+A39R,2018,rural 6,loan size class 1,debt per 1000,0
+A39R,2018,rural 6,loan size class 2,debt per 1000,2
+A39R,2018,rural 6,loan size class 3,debt per 1000,2
+A39R,2018,rural 6,loan size class 4,debt per 1000,20
+A39R,2018,rural 6,loan size class 5,debt per 1000,71
+A39R,2018,rural 6,loan size class 6,debt per 1000,136
+A39R,2018,rural 6,loan size class 7,debt per 1000,116
+A39R,2018,rural 6,loan size class 8,debt per 1000,192
+A39R,2018,rural 6,loan size class 9,debt per 1000,243
+A39R,2018,rural 6,loan size class 10,debt per 1000,218
+A11R,2018,rural 7,land,rupees per household,646050
+A11R,2018,rural 7,building,rupees per household,372730
+A11R,2018,rural 7,livestock,rupees per household,24040
+A11R,2018,rural 7,farm equipment,rupees per household,4504
+A11R,2018,rural 7,non-farm equipment,rupees per household,2155
+A11R,2018,rural 7,transport,rupees per household,27573
+A11R,2018,rural 7,"deposits, savings, provident fund and insurance",rupees per household,77673
+A11R,2018,rural 7,shares,rupees per household,18
+A11R,2018,rural 7,total assets,rupees per household,1154743
+A11R,2018,rural 7,cash loan outstanding,rupees per household,53419
+A11R,2018,rural 7,households,hundreds,172397
+A38R,2018,rural 7,loan size class 1,households per 1000,6
+A38R,2018,rural 7,loan size class 2,households per 1000,17
+A38R,2018,rural 7,loan size class 3,households per 1000,7
+A38R,2018,rural 7,loan size class 4,households per 1000,68
+A38R,2018,rural 7,loan size class 5,households per 1000,109
+A38R,2018,rural 7,loan size class 6,households per 1000,120
+A38R,2018,rural 7,loan size class 7,households per 1000,83
+A38R,2018,rural 7,loan size class 8,households per 1000,70
+A38R,2018,rural 7,loan size class 9,households per 1000,36
+A38R,2018,rural 7,loan size class 10,households per 1000,20
+A39R,2018,rural 7,loan size class 1,debt per 1000,0
+A39R,2018,rural 7,loan size class 2,debt per 1000,2
+A39R,2018,rural 7,loan size class 3,debt per 1000,1
+A39R,2018,rural 7,loan size class 4,debt per 1000,20
+A39R,2018,rural 7,loan size class 5,debt per 1000,62
+A39R,2018,rural 7,loan size class 6,debt per 1000,117
+A39R,2018,rural 7,loan size class 7,debt per 1000,125
+A39R,2018,rural 7,loan size class 8,debt per 1000,204
+A39R,2018,rural 7,loan size class 9,debt per 1000,201
+A39R,2018,rural 7,loan size class 10,debt per 1000,269
+A11R,2018,rural 8,land,rupees per household,965900
+A11R,2018,rural 8,building,rupees per household,505945
+A11R,2018,rural 8,livestock,rupees per household,26968
+A11R,2018,rural 8,farm equipment,rupees per household,6563
+A11R,2018,rural 8,non-farm equipment,rupees per household,3188
+A11R,2018,rural 8,transport,rupees per household,37198
+A11R,2018,rural 8,"deposits, savings, provident fund and insurance",rupees per household,102979
+A11R,2018,rural 8,shares,rupees per household,90
+A11R,2018,rural 8,total assets,rupees per household,1648832
+A11R,2018,rural 8,cash loan outstanding,rupees per household,74338
+A11R,2018,rural 8,households,hundreds,172433
+A38R,2018,rural 8,loan size class 1,households per 1000,3
+A38R,2018,rural 8,loan size class 2,households per 1000,8
+A38R,2018,rural 8,loan size class 3,households per 1000,8
+A38R,2018,rural 8,loan size class 4,households per 1000,41
+A38R,2018,rural 8,loan size class 5,households per 1000,89
+A38R,2018,rural 8,loan size class 6,households per 1000,119
+A38R,2018,rural 8,loan size class 7,households per 1000,87
+A38R,2018,rural 8,loan size class 8,households per 1000,99
+A38R,2018,rural 8,loan size class 9,households per 1000,53
+A38R,2018,rural 8,loan size class 10,households per 1000,33
+A39R,2018,rural 8,loan size class 1,debt per 1000,0
+A39R,2018,rural 8,loan size class 2,debt per 1000,1
+A39R,2018,rural 8,loan size class 3,debt per 1000,1
+A39R,2018,rural 8,loan size class 4,debt per 1000,8
+A39R,2018,rural 8,loan size class 5,debt per 1000,37
+A39R,2018,rural 8,loan size class 6,debt per 1000,90
+A39R,2018,rural 8,loan size class 7,debt per 1000,95
+A39R,2018,rural 8,loan size class 8,debt per 1000,189
+A39R,2018,rural 8,loan size class 9,debt per 1000,223
+A39R,2018,rural 8,loan size class 10,debt per 1000,357
+A11R,2018,rural 9,land,rupees per household,1737028
+A11R,2018,rural 9,building,rupees per household,630183
+A11R,2018,rural 9,livestock,rupees per household,32245
+A11R,2018,rural 9,farm equipment,rupees per household,10489
+A11R,2018,rural 9,non-farm equipment,rupees per household,3928
+A11R,2018,rural 9,transport,rupees per household,58059
+A11R,2018,rural 9,"deposits, savings, provident fund and insurance",rupees per household,139805
+A11R,2018,rural 9,shares,rupees per household,118
+A11R,2018,rural 9,total assets,rupees per household,2611855
+A11R,2018,rural 9,cash loan outstanding,rupees per household,100445
+A11R,2018,rural 9,households,hundreds,172427
+A38R,2018,rural 9,loan size class 1,households per 1000,3
+A38R,2018,rural 9,loan size class 2,households per 1000,6
+A38R,2018,rural 9,loan size class 3,households per 1000,4
+A38R,2018,rural 9,loan size class 4,households per 1000,41
+A38R,2018,rural 9,loan size class 5,households per 1000,94
+A38R,2018,rural 9,loan size class 6,households per 1000,127
+A38R,2018,rural 9,loan size class 7,households per 1000,101
+A38R,2018,rural 9,loan size class 8,households per 1000,123
+A38R,2018,rural 9,loan size class 9,households per 1000,79
+A38R,2018,rural 9,loan size class 10,households per 1000,47
+A39R,2018,rural 9,loan size class 1,debt per 1000,0
+A39R,2018,rural 9,loan size class 2,debt per 1000,0
+A39R,2018,rural 9,loan size class 3,debt per 1000,0
+A39R,2018,rural 9,loan size class 4,debt per 1000,6
+A39R,2018,rural 9,loan size class 5,debt per 1000,28
+A39R,2018,rural 9,loan size class 6,debt per 1000,67
+A39R,2018,rural 9,loan size class 7,debt per 1000,87
+A39R,2018,rural 9,loan size class 8,debt per 1000,180
+A39R,2018,rural 9,loan size class 9,debt per 1000,242
+A39R,2018,rural 9,loan size class 10,debt per 1000,390
+A11R,2018,rural 10,land,rupees per household,6556601
+A11R,2018,rural 10,building,rupees per household,1056512
+A11R,2018,rural 10,livestock,rupees per household,51262
+A11R,2018,rural 10,farm equipment,rupees per household,27978
+A11R,2018,rural 10,non-farm equipment,rupees per household,8913
+A11R,2018,rural 10,transport,rupees per household,156130
+A11R,2018,rural 10,"deposits, savings, provident fund and insurance",rupees per household,258119
+A11R,2018,rural 10,shares,rupees per household,1491
+A11R,2018,rural 10,total assets,rupees per household,8117006
+A11R,2018,rural 10,cash loan outstanding,rupees per household,209828
+A11R,2018,rural 10,households,hundreds,172430
+A38R,2018,rural 10,loan size class 1,households per 1000,1
+A38R,2018,rural 10,loan size class 2,households per 1000,4
+A38R,2018,rural 10,loan size class 3,households per 1000,4
+A38R,2018,rural 10,loan size class 4,households per 1000,30
+A38R,2018,rural 10,loan size class 5,households per 1000,56
+A38R,2018,rural 10,loan size class 6,households per 1000,91
+A38R,2018,rural 10,loan size class 7,households per 1000,80
+A38R,2018,rural 10,loan size class 8,households per 1000,161
+A38R,2018,rural 10,loan size class 9,households per 1000,153
+A38R,2018,rural 10,loan size class 10,households per 1000,106
+A39R,2018,rural 10,loan size class 1,debt per 1000,0
+A39R,2018,rural 10,loan size class 2,debt per 1000,0
+A39R,2018,rural 10,loan size class 3,debt per 1000,0
+A39R,2018,rural 10,loan size class 4,debt per 1000,2
+A39R,2018,rural 10,loan size class 5,debt per 1000,8
+A39R,2018,rural 10,loan size class 6,debt per 1000,23
+A39R,2018,rural 10,loan size class 7,debt per 1000,33
+A39R,2018,rural 10,loan size class 8,debt per 1000,117
+A39R,2018,rural 10,loan size class 9,debt per 1000,236
+A39R,2018,rural 10,loan size class 10,debt per 1000,581
+A11U,2018,urban 1,land,rupees per household,0
+A11U,2018,urban 1,building,rupees per household,2
+A11U,2018,urban 1,livestock,rupees per household,3
+A11U,2018,urban 1,farm equipment,rupees per household,11
+A11U,2018,urban 1,non-farm equipment,rupees per household,49
+A11U,2018,urban 1,transport,rupees per household,228
+A11U,2018,urban 1,"deposits, savings, provident fund and insurance",rupees per household,1513
+A11U,2018,urban 1,shares,rupees per household,0
+A11U,2018,urban 1,total assets,rupees per household,1807
+A11U,2018,urban 1,cash loan outstanding,rupees per household,9935
+A11U,2018,urban 1,households,hundreds,87630
+A38U,2018,urban 1,loan size class 1,households per 1000,4
+A38U,2018,urban 1,loan size class 2,households per 1000,5
+A38U,2018,urban 1,loan size class 3,households per 1000,1
+A38U,2018,urban 1,loan size class 4,households per 1000,12
+A38U,2018,urban 1,loan size class 5,households per 1000,28
+A38U,2018,urban 1,loan size class 6,households per 1000,22
+A38U,2018,urban 1,loan size class 7,households per 1000,13
+A38U,2018,urban 1,loan size class 8,households per 1000,12
+A38U,2018,urban 1,loan size class 9,households per 1000,3
+A38U,2018,urban 1,loan size class 10,households per 1000,4
+A39U,2018,urban 1,loan size class 1,debt per 1000,1
+A39U,2018,urban 1,loan size class 2,debt per 1000,3
+A39U,2018,urban 1,loan size class 3,debt per 1000,1
+A39U,2018,urban 1,loan size class 4,debt per 1000,20
+A39U,2018,urban 1,loan size class 5,debt per 1000,88
+A39U,2018,urban 1,loan size class 6,debt per 1000,106
+A39U,2018,urban 1,loan size class 7,debt per 1000,116
+A39U,2018,urban 1,loan size class 8,debt per 1000,202
+A39U,2018,urban 1,loan size class 9,debt per 1000,93
+A39U,2018,urban 1,loan size class 10,debt per 1000,370
+A11U,2018,urban 2,land,rupees per household,201
+A11U,2018,urban 2,building,rupees per household,534
+A11U,2018,urban 2,livestock,rupees per household,134
+A11U,2018,urban 2,farm equipment,rupees per household,26
+A11U,2018,urban 2,non-farm equipment,rupees per household,843
+A11U,2018,urban 2,transport,rupees per household,9064
+A11U,2018,urban 2,"deposits, savings, provident fund and insurance",rupees per household,11992
+A11U,2018,urban 2,shares,rupees per household,3
+A11U,2018,urban 2,total assets,rupees per household,22797
+A11U,2018,urban 2,cash loan outstanding,rupees per household,17178
+A11U,2018,urban 2,households,hundreds,87706
+A38U,2018,urban 2,loan size class 1,households per 1000,2
+A38U,2018,urban 2,loan size class 2,households per 1000,2
+A38U,2018,urban 2,loan size class 3,households per 1000,2
+A38U,2018,urban 2,loan size class 4,households per 1000,20
+A38U,2018,urban 2,loan size class 5,households per 1000,32
+A38U,2018,urban 2,loan size class 6,households per 1000,39
+A38U,2018,urban 2,loan size class 7,households per 1000,24
+A38U,2018,urban 2,loan size class 8,households per 1000,25
+A38U,2018,urban 2,loan size class 9,households per 1000,12
+A38U,2018,urban 2,loan size class 10,households per 1000,6
+A39U,2018,urban 2,loan size class 1,debt per 1000,0
+A39U,2018,urban 2,loan size class 2,debt per 1000,1
+A39U,2018,urban 2,loan size class 3,debt per 1000,1
+A39U,2018,urban 2,loan size class 4,debt per 1000,17
+A39U,2018,urban 2,loan size class 5,debt per 1000,57
+A39U,2018,urban 2,loan size class 6,debt per 1000,109
+A39U,2018,urban 2,loan size class 7,debt per 1000,108
+A39U,2018,urban 2,loan size class 8,debt per 1000,215
+A39U,2018,urban 2,loan size class 9,debt per 1000,193
+A39U,2018,urban 2,loan size class 10,debt per 1000,298
+A11U,2018,urban 3,land,rupees per household,17564
+A11U,2018,urban 3,building,rupees per household,20258
+A11U,2018,urban 3,livestock,rupees per household,706
+A11U,2018,urban 3,farm equipment,rupees per household,49
+A11U,2018,urban 3,non-farm equipment,rupees per household,2390
+A11U,2018,urban 3,transport,rupees per household,27656
+A11U,2018,urban 3,"deposits, savings, provident fund and insurance",rupees per household,55434
+A11U,2018,urban 3,shares,rupees per household,34
+A11U,2018,urban 3,total assets,rupees per household,124091
+A11U,2018,urban 3,cash loan outstanding,rupees per household,29941
+A11U,2018,urban 3,households,hundreds,87545
+A38U,2018,urban 3,loan size class 1,households per 1000,4
+A38U,2018,urban 3,loan size class 2,households per 1000,9
+A38U,2018,urban 3,loan size class 3,households per 1000,5
+A38U,2018,urban 3,loan size class 4,households per 1000,34
+A38U,2018,urban 3,loan size class 5,households per 1000,39
+A38U,2018,urban 3,loan size class 6,households per 1000,49
+A38U,2018,urban 3,loan size class 7,households per 1000,32
+A38U,2018,urban 3,loan size class 8,households per 1000,39
+A38U,2018,urban 3,loan size class 9,households per 1000,21
+A38U,2018,urban 3,loan size class 10,households per 1000,10
+A39U,2018,urban 3,loan size class 1,debt per 1000,1
+A39U,2018,urban 3,loan size class 2,debt per 1000,2
+A39U,2018,urban 3,loan size class 3,debt per 1000,1
+A39U,2018,urban 3,loan size class 4,debt per 1000,18
+A39U,2018,urban 3,loan size class 5,debt per 1000,41
+A39U,2018,urban 3,loan size class 6,debt per 1000,87
+A39U,2018,urban 3,loan size class 7,debt per 1000,92
+A39U,2018,urban 3,loan size class 8,debt per 1000,203
+A39U,2018,urban 3,loan size class 9,debt per 1000,207
+A39U,2018,urban 3,loan size class 10,debt per 1000,349
+A11U,2018,urban 4,land,rupees per household,127924
+A11U,2018,urban 4,building,rupees per household,116114
+A11U,2018,urban 4,livestock,rupees per household,2110
+A11U,2018,urban 4,farm equipment,rupees per household,148
+A11U,2018,urban 4,non-farm equipment,rupees per household,3812
+A11U,2018,urban 4,transport,rupees per household,33641
+A11U,2018,urban 4,"deposits, savings, provident fund and insurance",rupees per household,109155
+A11U,2018,urban 4,shares,rupees per household,487
+A11U,2018,urban 4,total assets,rupees per household,393391
+A11U,2018,urban 4,cash loan outstanding,rupees per household,40878
+A11U,2018,urban 4,households,hundreds,87634
+A38U,2018,urban 4,loan size class 1,households per 1000,4
+A38U,2018,urban 4,loan size class 2,households per 1000,6
+A38U,2018,urban 4,loan size class 3,households per 1000,5
+A38U,2018,urban 4,loan size class 4,households per 1000,32
+A38U,2018,urban 4,loan size class 5,households per 1000,60
+A38U,2018,urban 4,loan size class 6,households per 1000,63
+A38U,2018,urban 4,loan size class 7,households per 1000,44
+A38U,2018,urban 4,loan size class 8,households per 1000,42
+A38U,2018,urban 4,loan size class 9,households per 1000,36
+A38U,2018,urban 4,loan size class 10,households per 1000,18
+A39U,2018,urban 4,loan size class 1,debt per 1000,0
+A39U,2018,urban 4,loan size class 2,debt per 1000,1
+A39U,2018,urban 4,loan size class 3,debt per 1000,1
+A39U,2018,urban 4,loan size class 4,debt per 1000,12
+A39U,2018,urban 4,loan size class 5,debt per 1000,43
+A39U,2018,urban 4,loan size class 6,debt per 1000,77
+A39U,2018,urban 4,loan size class 7,debt per 1000,85
+A39U,2018,urban 4,loan size class 8,debt per 1000,157
+A39U,2018,urban 4,loan size class 9,debt per 1000,249
+A39U,2018,urban 4,loan size class 10,debt per 1000,374
+A11U,2018,urban 5,land,rupees per household,305315
+A11U,2018,urban 5,building,rupees per household,289604
+A11U,2018,urban 5,livestock,rupees per household,2288
+A11U,2018,urban 5,farm equipment,rupees per household,280
+A11U,2018,urban 5,non-farm equipment,rupees per household,4722
+A11U,2018,urban 5,transport,rupees per household,47197
+A11U,2018,urban 5,"deposits, savings, provident fund and insurance",rupees per household,117224
+A11U,2018,urban 5,shares,rupees per household,380
+A11U,2018,urban 5,total assets,rupees per household,767010
+A11U,2018,urban 5,cash loan outstanding,rupees per household,55556
+A11U,2018,urban 5,households,hundreds,87619
+A38U,2018,urban 5,loan size class 1,households per 1000,2
+A38U,2018,urban 5,loan size class 2,households per 1000,7
+A38U,2018,urban 5,loan size class 3,households per 1000,9
+A38U,2018,urban 5,loan size class 4,households per 1000,31
+A38U,2018,urban 5,loan size class 5,households per 1000,58
+A38U,2018,urban 5,loan size class 6,households per 1000,67
+A38U,2018,urban 5,loan size class 7,households per 1000,44
+A38U,2018,urban 5,loan size class 8,households per 1000,52
+A38U,2018,urban 5,loan size class 9,households per 1000,38
+A38U,2018,urban 5,loan size class 10,households per 1000,33
+A39U,2018,urban 5,loan size class 1,debt per 1000,0
+A39U,2018,urban 5,loan size class 2,debt per 1000,1
+A39U,2018,urban 5,loan size class 3,debt per 1000,1
+A39U,2018,urban 5,loan size class 4,debt per 1000,8
+A39U,2018,urban 5,loan size class 5,debt per 1000,32
+A39U,2018,urban 5,loan size class 6,debt per 1000,65
+A39U,2018,urban 5,loan size class 7,debt per 1000,66
+A39U,2018,urban 5,loan size class 8,debt per 1000,142
+A39U,2018,urban 5,loan size class 9,debt per 1000,207
+A39U,2018,urban 5,loan size class 10,debt per 1000,477
+A11U,2018,urban 6,land,rupees per household,547129
+A11U,2018,urban 6,building,rupees per household,502136
+A11U,2018,urban 6,livestock,rupees per household,2914
+A11U,2018,urban 6,farm equipment,rupees per household,373
+A11U,2018,urban 6,non-farm equipment,rupees per household,7642
+A11U,2018,urban 6,transport,rupees per household,46878
+A11U,2018,urban 6,"deposits, savings, provident fund and insurance",rupees per household,144230
+A11U,2018,urban 6,shares,rupees per household,234
+A11U,2018,urban 6,total assets,rupees per household,1251537
+A11U,2018,urban 6,cash loan outstanding,rupees per household,78907
+A11U,2018,urban 6,households,hundreds,87622
+A38U,2018,urban 6,loan size class 1,households per 1000,1
+A38U,2018,urban 6,loan size class 2,households per 1000,6
+A38U,2018,urban 6,loan size class 3,households per 1000,3
+A38U,2018,urban 6,loan size class 4,households per 1000,26
+A38U,2018,urban 6,loan size class 5,households per 1000,48
+A38U,2018,urban 6,loan size class 6,households per 1000,63
+A38U,2018,urban 6,loan size class 7,households per 1000,39
+A38U,2018,urban 6,loan size class 8,households per 1000,52
+A38U,2018,urban 6,loan size class 9,households per 1000,53
+A38U,2018,urban 6,loan size class 10,households per 1000,47
+A39U,2018,urban 6,loan size class 1,debt per 1000,0
+A39U,2018,urban 6,loan size class 2,debt per 1000,0
+A39U,2018,urban 6,loan size class 3,debt per 1000,0
+A39U,2018,urban 6,loan size class 4,debt per 1000,6
+A39U,2018,urban 6,loan size class 5,debt per 1000,18
+A39U,2018,urban 6,loan size class 6,debt per 1000,42
+A39U,2018,urban 6,loan size class 7,debt per 1000,43
+A39U,2018,urban 6,loan size class 8,debt per 1000,101
+A39U,2018,urban 6,loan size class 9,debt per 1000,214
+A39U,2018,urban 6,loan size class 10,debt per 1000,576
+A11U,2018,urban 7,land,rupees per household,850438
+A11U,2018,urban 7,building,rupees per household,821177
+A11U,2018,urban 7,livestock,rupees per household,4083
+A11U,2018,urban 7,farm equipment,rupees per household,590
+A11U,2018,urban 7,non-farm equipment,rupees per household,8154
+A11U,2018,urban 7,transport,rupees per household,61636
+A11U,2018,urban 7,"deposits, savings, provident fund and insurance",rupees per household,164156
+A11U,2018,urban 7,shares,rupees per household,629
+A11U,2018,urban 7,total assets,rupees per household,1910863
+A11U,2018,urban 7,cash loan outstanding,rupees per household,106911
+A11U,2018,urban 7,households,hundreds,87625
+A38U,2018,urban 7,loan size class 1,households per 1000,1
+A38U,2018,urban 7,loan size class 2,households per 1000,3
+A38U,2018,urban 7,loan size class 3,households per 1000,5
+A38U,2018,urban 7,loan size class 4,households per 1000,26
+A38U,2018,urban 7,loan size class 5,households per 1000,47
+A38U,2018,urban 7,loan size class 6,households per 1000,53
+A38U,2018,urban 7,loan size class 7,households per 1000,43
+A38U,2018,urban 7,loan size class 8,households per 1000,57
+A38U,2018,urban 7,loan size class 9,households per 1000,50
+A38U,2018,urban 7,loan size class 10,households per 1000,75
+A39U,2018,urban 7,loan size class 1,debt per 1000,0
+A39U,2018,urban 7,loan size class 2,debt per 1000,0
+A39U,2018,urban 7,loan size class 3,debt per 1000,0
+A39U,2018,urban 7,loan size class 4,debt per 1000,4
+A39U,2018,urban 7,loan size class 5,debt per 1000,13
+A39U,2018,urban 7,loan size class 6,debt per 1000,28
+A39U,2018,urban 7,loan size class 7,debt per 1000,35
+A39U,2018,urban 7,loan size class 8,debt per 1000,85
+A39U,2018,urban 7,loan size class 9,debt per 1000,154
+A39U,2018,urban 7,loan size class 10,debt per 1000,679
+A11U,2018,urban 8,land,rupees per household,1333091
+A11U,2018,urban 8,building,rupees per household,1236464
+A11U,2018,urban 8,livestock,rupees per household,4487
+A11U,2018,urban 8,farm equipment,rupees per household,2980
+A11U,2018,urban 8,non-farm equipment,rupees per household,15587
+A11U,2018,urban 8,transport,rupees per household,85287
+A11U,2018,urban 8,"deposits, savings, provident fund and insurance",rupees per household,244887
+A11U,2018,urban 8,shares,rupees per household,1482
+A11U,2018,urban 8,total assets,rupees per household,2924265
+A11U,2018,urban 8,cash loan outstanding,rupees per household,142251
+A11U,2018,urban 8,households,hundreds,87693
+A38U,2018,urban 8,loan size class 1,households per 1000,1
+A38U,2018,urban 8,loan size class 2,households per 1000,2
+A38U,2018,urban 8,loan size class 3,households per 1000,1
+A38U,2018,urban 8,loan size class 4,households per 1000,17
+A38U,2018,urban 8,loan size class 5,households per 1000,29
+A38U,2018,urban 8,loan size class 6,households per 1000,46
+A38U,2018,urban 8,loan size class 7,households per 1000,43
+A38U,2018,urban 8,loan size class 8,households per 1000,52
+A38U,2018,urban 8,loan size class 9,households per 1000,52
+A38U,2018,urban 8,loan size class 10,households per 1000,91
+A39U,2018,urban 8,loan size class 1,debt per 1000,0
+A39U,2018,urban 8,loan size class 2,debt per 1000,0
+A39U,2018,urban 8,loan size class 3,debt per 1000,0
+A39U,2018,urban 8,loan size class 4,debt per 1000,2
+A39U,2018,urban 8,loan size class 5,debt per 1000,6
+A39U,2018,urban 8,loan size class 6,debt per 1000,19
+A39U,2018,urban 8,loan size class 7,debt per 1000,26
+A39U,2018,urban 8,loan size class 8,debt per 1000,54
+A39U,2018,urban 8,loan size class 9,debt per 1000,113
+A39U,2018,urban 8,loan size class 10,debt per 1000,780
+A11U,2018,urban 9,land,rupees per household,2217153
+A11U,2018,urban 9,building,rupees per household,1951463
+A11U,2018,urban 9,livestock,rupees per household,3841
+A11U,2018,urban 9,farm equipment,rupees per household,2219
+A11U,2018,urban 9,non-farm equipment,rupees per household,20863
+A11U,2018,urban 9,transport,rupees per household,143899
+A11U,2018,urban 9,"deposits, savings, provident fund and insurance",rupees per household,399536
+A11U,2018,urban 9,shares,rupees per household,1910
+A11U,2018,urban 9,total assets,rupees per household,4740884
+A11U,2018,urban 9,cash loan outstanding,rupees per household,243423
+A11U,2018,urban 9,households,hundreds,87555
+A38U,2018,urban 9,loan size class 1,households per 1000,1
+A38U,2018,urban 9,loan size class 2,households per 1000,2
+A38U,2018,urban 9,loan size class 3,households per 1000,1
+A38U,2018,urban 9,loan size class 4,households per 1000,11
+A38U,2018,urban 9,loan size class 5,households per 1000,21
+A38U,2018,urban 9,loan size class 6,households per 1000,29
+A38U,2018,urban 9,loan size class 7,households per 1000,28
+A38U,2018,urban 9,loan size class 8,households per 1000,49
+A38U,2018,urban 9,loan size class 9,households per 1000,69
+A38U,2018,urban 9,loan size class 10,households per 1000,125
+A39U,2018,urban 9,loan size class 1,debt per 1000,0
+A39U,2018,urban 9,loan size class 2,debt per 1000,0
+A39U,2018,urban 9,loan size class 3,debt per 1000,0
+A39U,2018,urban 9,loan size class 4,debt per 1000,1
+A39U,2018,urban 9,loan size class 5,debt per 1000,2
+A39U,2018,urban 9,loan size class 6,debt per 1000,7
+A39U,2018,urban 9,loan size class 7,debt per 1000,10
+A39U,2018,urban 9,loan size class 8,debt per 1000,30
+A39U,2018,urban 9,loan size class 9,debt per 1000,91
+A39U,2018,urban 9,loan size class 10,debt per 1000,860
+A11U,2018,urban 10,land,rupees per household,8017783
+A11U,2018,urban 10,building,rupees per household,5253475
+A11U,2018,urban 10,livestock,rupees per household,7722
+A11U,2018,urban 10,farm equipment,rupees per household,4664
+A11U,2018,urban 10,non-farm equipment,rupees per household,112029
+A11U,2018,urban 10,transport,rupees per household,374454
+A11U,2018,urban 10,"deposits, savings, provident fund and insurance",rupees per household,1232134
+A11U,2018,urban 10,shares,rupees per household,32724
+A11U,2018,urban 10,total assets,rupees per household,15034985
+A11U,2018,urban 10,cash loan outstanding,rupees per household,478458
+A11U,2018,urban 10,households,hundreds,87632
+A38U,2018,urban 10,loan size class 1,households per 1000,0
+A38U,2018,urban 10,loan size class 2,households per 1000,2
+A38U,2018,urban 10,loan size class 3,households per 1000,1
+A38U,2018,urban 10,loan size class 4,households per 1000,6
+A38U,2018,urban 10,loan size class 5,households per 1000,12
+A38U,2018,urban 10,loan size class 6,households per 1000,27
+A38U,2018,urban 10,loan size class 7,households per 1000,20
+A38U,2018,urban 10,loan size class 8,households per 1000,51
+A38U,2018,urban 10,loan size class 9,households per 1000,71
+A38U,2018,urban 10,loan size class 10,households per 1000,181
+A39U,2018,urban 10,loan size class 1,debt per 1000,0
+A39U,2018,urban 10,loan size class 2,debt per 1000,0
+A39U,2018,urban 10,loan size class 3,debt per 1000,0
+A39U,2018,urban 10,loan size class 4,debt per 1000,0
+A39U,2018,urban 10,loan size class 5,debt per 1000,1
+A39U,2018,urban 10,loan size class 6,debt per 1000,3
+A39U,2018,urban 10,loan size class 7,debt per 1000,3
+A39U,2018,urban 10,loan size class 8,debt per 1000,17
+A39U,2018,urban 10,loan size class 9,debt per 1000,51
+A39U,2018,urban 10,loan size class 10,debt per 1000,925
+BIS-TC,2018,all,"credit to households and NPISHs, 30 June",billion rupees,58869.563
+Dvara-T1,2018,all,"net worth, p1",rupees,-41261
+Dvara-T1,2018,all,"net worth, p5",rupees,10115
+Dvara-T1,2018,all,"net worth, p10",rupees,56200
+Dvara-T1,2018,all,"net worth, p25",rupees,260400
+Dvara-T1,2018,all,"net worth, p50",rupees,767500
+Dvara-T1,2018,all,"net worth, mean",rupees,1954316
+BCPS-2024,2018,all,"top 1% wealth share, 2022",percent,40.1

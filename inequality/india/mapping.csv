@@ -1,0 +1,12 @@
+component,standard,household_survey,deviation,effect
+Land and buildings,Counted at market value,Counted,Land is at official guideline values,"Assets understated, mostly above the bottom"
+Cars and other vehicles,Counted,Counted,None,
+"Livestock, farm and business equipment",Counted,Counted,None,
+"Deposits and shares",Counted,Counted,None,
+Provident funds and insurance,Left out,Counted inside deposits and not published apart,We take out an assumed quarter of deposits,"Small: INR 2,600 in the poorest tenth"
+"Gold and ornaments",Left out,"Recorded apart, not in assets",None,
+Household goods,Left out,Not in assets,None,
+Debts,Deducted in full,"Cash loans only; loans in kind and unpaid bills not in the report",Lenders report 2.8 times the survey's debt,We add part of the gap
+Unpaid tax,Deducted,Not asked,No total of collectible arrears read,Not added
+Ranking,By net wealth,The report ranks by assets,We rebuild net worth tenths from its tables,"Modelled, grade D"
+Unit,Household,Household,None,
