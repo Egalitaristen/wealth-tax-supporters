@@ -12,8 +12,11 @@ WID ranks adults with wealth split equally; the survey ranks households.
 
 ## WID's figure is close to ours
 
-**Confirmed** (Blanchet and Martinez-Toledano, appendix A.10): WID takes the bottom of the British distribution from earlier waves of this survey,
+**Likely** (Blanchet and Martinez-Toledano, appendix A.10): WID takes the bottom of the British distribution from earlier waves of this survey,
 scales each part of wealth to the national accounts, takes the top from estate tax records and adds pension wealth.
+
+WID's technical note 2026/14 (Bajard and others, December 2026) credits Alvaredo, Atkinson and Morelli (2018) for its British series of 1995-2018 and says the whole
+distribution is taken from it (table A1). We have not confirmed that it is the version this appendix describes.
 
 **Likely:** that is why it lands near our figure. Scaling debts to the national accounts does roughly what our missed-debt step does. With pensions
 in, as WID has them, our share is -0.18% against WID's -0.25%.

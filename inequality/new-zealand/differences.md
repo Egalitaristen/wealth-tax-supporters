@@ -19,10 +19,9 @@ tenth stays at -0.91% from 1995 to 2025.
 **Confirmed:** the figures sit within 0.3 of a point of those WID gives Romania and, outside its one survey year, Croatia, and within
 1.2 of Bulgaria's.
 
-**Likely:** the series is filled in from other countries and tells a reader nothing about New Zealand. It is not Australia's: WID has Australian
-data for 2002, 2006 and 2010, and gives Australia's poorest tenth +0.01%.
-
-**Unknown:** how the fill-in is made.
+**Confirmed** (WID's technical note 2026/14 (Bajard and others, December 2026), section C.1): New Zealand is among the countries with no wealth data at all. WID imputes its whole
+distribution as a weighted average of other countries' distributions, with more weight the closer their income concentration (section B.2).
+The figures tell a reader nothing about wealth in New Zealand.
 
 ## 2. The closeness at the bottom means nothing
 
