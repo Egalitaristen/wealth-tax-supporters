@@ -176,8 +176,20 @@ def united_kingdom():
         yield row("united-kingdom", 2021, int(t), households, total * 1e6 / households, 100 * total / whole, total)
 
 
+def south_korea():
+    """Korea's 2026 survey: net worth by tenth, from the figures taken off the statistics portal (inequality/south-korea/figures.csv).
+    The number of households is the official projection; the tenths are the survey's own ranking, savings-type insurance and valuables in."""
+    with open(OUT.parent / "south-korea" / "figures.csv", encoding="utf-8", newline="") as f:
+        table = {(r["table"], r["group"], r["item"], r["measure"]): float(r["value"]) for r in csv.DictReader(f)}
+    households = table[("Households", "all", "projected households", "households")] / (
+        1 + table[("Households", "all", "growth from 2026", "percent")] / 100)
+    means = [table[("KOSIS-tenths", str(t), "net worth", "mean per household, 10,000 won")] * 1e4 for t in range(1, 11)]
+    for t, mean in enumerate(means, 1):
+        yield row("south-korea", 2026, t, households / 10, mean, 100 * mean / sum(means), mean * households / 10 / 1e6)
+
+
 def main():
-    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada, united_kingdom) for r in source()]
+    rows = [r for source in (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea) for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, FIELDS, lineterminator="\n")

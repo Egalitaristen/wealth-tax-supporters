@@ -166,5 +166,32 @@
    "How much of each tenth's physical wealth is vehicles is not published. We take a fifth, the share for all households."
   ],
   "removed": "private pensions, and household contents and valuables (all physical wealth but an assumed fifth for vehicles)"
+ },
+ "south-korea": {
+  "name": "South Korea",
+  "currency": "KRW",
+  "unit": "households",
+  "kind": "A sample survey of households, wealth counted at 31 March 2026",
+  "computed": false,
+  "source": "Ministry of Data and Statistics, Survey of Household Finances and Living Conditions",
+  "url": "https://mods.go.kr/board.es?mid=a10301040100&bid=215&act=view&list_no=448199",
+  "licence": "KOGL Type 0 (free use)",
+  "definitions": {
+   "Homes": "Counted, at the value the household reports",
+   "Bank deposits": "Counted, with the deposits tenants pay landlords",
+   "Debt": "Loans and card debt the household reports, and the deposits landlords owe tenants",
+   "Cars and household goods": "Cars, valuables and goods over KRW 3m counted; other household goods not",
+   "Pensions": "Public pensions not counted; savings-type insurance counted by the source, taken out of our figures by an assumed share",
+   "Business shares": "Business equipment and stock counted under other physical assets",
+   "Cash": "Counted with savings",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "The survey ranks households by a total that counts savings-type insurance and valuables, and we cannot rank them again from its tables. The tenth that is poorest on our standard would be lower.",
+   "What each tenth owns is published for fifths only, so both tenths of a fifth have the same amounts taken out.",
+   "How much of savings is insurance, and how much of other physical assets is valuables, is not published. Both are assumptions.",
+   "Lenders' totals and survey answers are not counted the same way, so the deepest case for missed loans is an outer bound."
+  ],
+  "removed": "savings-type insurance and pensions (an assumed quarter of savings) and valuables (an assumed tenth of other physical assets)"
  }
 }

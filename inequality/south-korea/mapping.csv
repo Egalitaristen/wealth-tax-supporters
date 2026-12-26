@@ -1,0 +1,11 @@
+component,standard,household_survey,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business assets,Counted at market value,"Equipment and stock, inside other physical assets",No separate item for firms,Likely low at the top
+Vehicles,Counted,"Cars, inside other physical assets",Not split out,None on the headline
+"Valuables and goods over KRW 3m",Left out,Counted inside other physical assets,"An assumed tenth removed","KRW 475,000 a household in the poorest fifth"
+Household goods under KRW 3m,Left out,Not counted,None,None
+Savings-type insurance and private pensions,Left out,Counted inside savings,"An assumed quarter of savings removed","KRW 2.7m a household in the poorest fifth"
+Public pensions,Left out,Not counted,None,None
+Rent deposits,"Counted, as the tenant's asset and the landlord's debt",Counted,None,None
+Loans and card debt,Counted as debt,"Counted, one-time card purchases left out",Survey records less than lenders lent,"KRW 2.1m a tenth household, central"
+Unpaid tax,Counted as debt,Not asked,Added,"KRW 282,000 a household, central"

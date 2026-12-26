@@ -1529,7 +1529,8 @@ body:not(.ready) .foot { visibility: hidden; }
 .wi-track i { position: absolute; top: 0; bottom: 0; background: var(--ink-3); border-radius: 0 4px 4px 0; }
 .wi-track i.neg { background: var(--signal); border-radius: 4px 0 0 4px; }
 .wi-track b { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--ink); }
-.wi-val { text-align: right; font-variant-numeric: tabular-nums; }
+.wi-val { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wi-wide .wi-row { grid-template-columns: 9.5em 1fr 10.5em; }
 .wi .neg b, .wi-val.neg, .wi-lead b.neg, .wi-t b.neg { color: var(--signal-2); }
 .wi-lead { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 16px 0; }
 .wi-lead > div { border: 1px solid var(--rule); background: var(--card); padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
@@ -1544,7 +1545,7 @@ body:not(.ready) .foot { visibility: hidden; }
 .wi-t th .fine { display: block; margin: 0; font-weight: normal; }
 .wi-how { border-top: 1px solid var(--rule); }
 .wi-how summary { cursor: pointer; padding: 10px 0; }
-@media (max-width: 560px) { .wi-row { grid-template-columns: 6.5em 1fr 6.8em; gap: 8px; font-size: 13px; } }
+@media (max-width: 560px) { .wi-row { grid-template-columns: 6.5em 1fr 6.8em; gap: 8px; font-size: 13px; } .wi-wide .wi-row { grid-template-columns: 6.5em 1fr 8.8em; } }
 .wi .calc-t td, .wi .calc-t th { white-space: normal; }
 .wi .calc-t td:not(:last-child) { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .wi-eu td b, .wi .nw { white-space: nowrap; }

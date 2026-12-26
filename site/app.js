@@ -1997,11 +1997,13 @@ async function inequalityPage(params) {
   const pct = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(v && Math.abs(v) < 0.1 ? 2 : 1) + '%';
   const latest = c => Object.keys(c.years).sort().pop();
   const estimate = (c, year, tenth) => c.estimates[year] && c.estimates[year][tenth];
-  const bn = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, minimumFractionDigits: 2, maximumFractionDigits: 2}).format(Math.abs(v) / 1e9) + 'bn';
+  const bn = (v, cur) => { const tn = Math.abs(v) >= 1e12;  // won totals run to trillions
+    return (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, minimumFractionDigits: 2, maximumFractionDigits: 2}).format(Math.abs(v) / (tn ? 1e12 : 1e9)) + (tn ? 'tn' : 'bn'); };
   // rows of [label, value, text, title]; one zero line, the scale set by the rows shown
   const bars = (rows, label) => {
     const lo = Math.min(0, ...rows.map(r => r[1])), hi = Math.max(0, ...rows.map(r => r[1])), span = hi - lo || 1, zero = -lo / span * 100;
-    return `<div class="wi-bars" role="table" aria-label="${esc(label)}">${rows.map(([name, v, text, title]) => `<div class="wi-row" role="row" title="${esc(title || name + ': ' + text)}">
+    const wide = rows.some(r => r[2].length > 12) ? ' wi-wide' : '';  // won and krónur need more room for the figure
+    return `<div class="wi-bars${wide}" role="table" aria-label="${esc(label)}">${rows.map(([name, v, text, title]) => `<div class="wi-row" role="row" title="${esc(title || name + ': ' + text)}">
       <span role="rowheader">${esc(name)}</span>
       <span class="wi-track" role="cell" aria-hidden="true"><i class="${v < 0 ? 'neg' : 'pos'}" style="left:${v < 0 ? zero + v / span * 100 : zero}%;width:${Math.max(Math.abs(v) / span * 100, v ? .4 : 0)}%"></i><b style="left:${zero}%"></b></span>
       <span class="wi-val${v < 0 ? ' neg' : ''}" role="cell">${esc(text)}</span></div>`).join('')}</div>`;
@@ -2095,7 +2097,7 @@ async function inequalityPage(params) {
       <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals. For the United States we work out the tenths ourselves from the Federal Reserve's public survey file.</p>
       <p><b>Our standard</b> counts savings, investments, businesses, homes, other property and cars, less all debts. Pensions, savings-type life insurance, jewellery, art and other household goods are left out. Where a source counts one of these and gives it by tenth, we take it out and mark the figure.</p>
       <p><b>Our estimate</b> takes the published total, subtracts debts the source does not record and adds assets it leaves out, such as cars. Each step is listed with its source. Where the sources do not give the figure outright, each step says how we got from what they do give to ours, with a low, a central and a high case. The tenths are not re-sorted after the debts are added.</p>
-      <p><b>This is a first version.</b> All ten tenths for seven countries, our own figures for the bottom in ${E.length} more, and survey fifths for ${F.length} European countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
+      <p><b>This is a first version.</b> All ten tenths for eight countries, our own figures for the bottom in ${E.length} more, and survey fifths for ${F.length} European countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
       <p>Download: <a href="/data/wealth-inequality-tenths.csv" download>every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>the adjustments behind our estimate (CSV)</a> · <a href="/data/wealth-inequality-standard.csv" download>what we take out to reach our standard (CSV)</a></p></section>
   </div>`;
   const draw = () => {
