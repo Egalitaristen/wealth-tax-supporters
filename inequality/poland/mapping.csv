@@ -1,0 +1,8 @@
+component,standard,household_survey,deviation,effect
+Voluntary pensions and life insurance,Left out,Counted,We take out an assumed amount,"Small: median holding EUR 1,400"
+Valuables,Left out,Counted,Inside the same step,Negligible
+Cars,Counted,Counted,None,
+Debts,Deducted in full,As households report them,Bank loans show more consumer debt,We add the missed part
+Mortgages,Deducted in full,As households report them,Survey finds about five sixths of bank house loans,Not adjusted
+Unpaid tax,Deducted,Not asked,No total confirmed,Not added
+Unit,Household,Household,None,

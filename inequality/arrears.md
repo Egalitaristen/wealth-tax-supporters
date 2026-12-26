@@ -58,6 +58,7 @@ not been checked in their own rules.
 
 ## Not done
 
+- Poland: nothing is added. No total of unpaid tax for 2016 could be read at its source.
 - Sweden: nothing is added. Its figures are for 2007 and no total of individuals' unpaid tax for that year was found.
 - Denmark: nothing is added. The registers already hold debt to the state, debt under collection included.
 - Switzerland: the rule is not applied. Nothing else there shows a bottom below zero, so its certificates of loss are placed on the poorest tenth
