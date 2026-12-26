@@ -40,5 +40,7 @@
  {"folder": "india", "code": "IN", "name": "India", "survey": "All India Debt and Investment Survey 2019, assets and debts at June 2018", "grade": "D",
   "currency": "INR", "survey_fifth": null, "modelled": ["tenth1", "tenth2"]},
  {"folder": "uruguay", "code": "UY", "name": "Uruguay", "survey": "University of the Republic household finance survey 2013-2014", "grade": "C",
-  "currency": "USD", "survey_fifth": -3697, "modelled": ["tenth1", "tenth2"]}
+  "currency": "USD", "survey_fifth": -3697, "modelled": ["tenth1", "tenth2"]},
+{"folder": "taiwan", "code": "TW", "name": "Taiwan", "survey": "Statistics office distribution of household wealth, end of 2021", "grade": "C",
+  "currency": "TWD", "survey_fifth": 767000, "modelled": ["tenth1"], "source_word": "statistics office"}
 ]
