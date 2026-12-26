@@ -2017,7 +2017,7 @@ async function inequalityPage(params) {
     return [name, share, pct(share), `${name}: ${money(e.mean[1], c.currency)} on average, ${pct(share)} of all net wealth, our estimate`];
   };
   const poorest = bars(Object.values(D).map(c => { const est = Object.keys(c.estimates).sort().pop(), y = latest(c), n = c.narrow[y];
-    return est ? ourRow(c, est) : poorRow(c, (n || c.years[y])[0], y, ', as published'); })
+    return est ? ourRow(c, est) : poorRow(c, (n || c.years[y])[0], y, n ? ', to our standard' : ', as published'); })
     .sort((a, b) => a[1] - b[1]), 'Share of all net wealth held by the poorest tenth');
   const fields = [...new Set(Object.values(D).flatMap(c => Object.keys(c.definitions)))];
   // Countries where we have built our own figures for the bottom but not all ten tenths. Each figure is [low, central, high], in the
@@ -2117,7 +2117,7 @@ async function inequalityPage(params) {
       <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
     <section><h2>The poorest tenth</h2>
       <p>Its share of all net wealth, by our estimate where we have one. A negative share means the tenth owes more than it owns.</p>${poorest}
-      <p class="fine">The offices do not count the same things, so compare with care. <a href="#wi-counted">What each one counts</a>. For ${E.length} more countries we have <a href="#wi-europe">our own figures for the bottom</a>.</p></section>
+      <p class="fine">The offices do not count the same things, so compare with care. Denmark is counted adult by adult and the others by household or family, so its figure is not like for like. <a href="#wi-counted">What each one counts</a>. For ${E.length} more countries we have <a href="#wi-europe">our own figures for the bottom</a>.</p></section>
     ${europeSection()}
     <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>
       <div id="wi-country"></div></section>
@@ -2132,7 +2132,7 @@ async function inequalityPage(params) {
       <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals. For the United States we work out the tenths ourselves from the Federal Reserve's public survey file.</p>
       <p><b>Our standard</b> counts savings, investments, businesses, homes, other property and cars, less all debts. Pensions, savings-type life insurance, jewellery, art and other household goods are left out. Where a source counts one of these and gives it by tenth, we take it out and mark the figure.</p>
       <p><b>Our estimate</b> takes the published total, subtracts debts the source does not record and adds assets it leaves out, such as cars. Each step is listed with its source. Where the sources do not give the figure outright, each step says how we got from what they do give to ours, with a low, a central and a high case. The tenths are not re-sorted after the debts are added.</p>
-      <p><b>This is a first version.</b> All ten tenths for nine countries, our own figures for the bottom in ${E.length} more, and survey fifths for ${F.length} European countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
+      <p><b>This is a first version.</b> All ten tenths for ${Object.keys(D).length} countries, our own figures for the bottom in ${E.length} more, and survey fifths for ${F.length} European countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
       <p>Download: <a href="/data/wealth-inequality-tenths.csv" download>every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>the adjustments behind our estimate (CSV)</a> · <a href="/data/wealth-inequality-standard.csv" download>what we take out to reach our standard (CSV)</a></p></section>
   </div>`;
   const draw = () => {

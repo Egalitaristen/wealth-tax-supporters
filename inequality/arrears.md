@@ -58,6 +58,7 @@ not been checked in their own rules.
 
 ## Not done
 
+- Denmark: nothing is added. The registers already hold debt to the state, debt under collection included.
 - Switzerland: the rule is not applied. Nothing else there shows a bottom below zero, so its certificates of loss are placed on the poorest tenth
   instead (switzerland/method.md).
 - No total was found for France or Belgium, or for tax in Germany. Their figures are too high by comparison.
