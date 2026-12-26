@@ -59,6 +59,8 @@ not been checked in their own rules.
 ## Not done
 
 - India: nothing is added. The Union Budget publishes tax raised but not realised; it has not been read.
+- South Africa: nothing is added beyond the unpaid tax households report to the survey (ZAR 0.5bn). The tax service's debt book is far larger
+  and has not been read at its source.
 - Poland: nothing is added. No total of unpaid tax for 2016 could be read at its source.
 - Sweden: nothing is added. Its figures are for 2007 and no total of individuals' unpaid tax for that year was found.
 - Denmark: nothing is added. The registers already hold debt to the state, debt under collection included.
