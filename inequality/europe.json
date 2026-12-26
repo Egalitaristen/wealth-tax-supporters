@@ -36,5 +36,7 @@
  {"folder": "switzerland", "code": "CH", "name": "Switzerland", "survey": "Federal wealth tax statistic 2023, which enters debts beyond assets as zero; the debts counted are certificates of loss", "grade": "D",
   "currency": "CHF", "survey_fifth": 0, "source_word": "tax statistic", "note": "rough: from unpaid debts"},
  {"folder": "poland", "code": "PL", "name": "Poland", "survey": "National Bank of Poland and Statistics Poland household survey 2016, as the European Central Bank tabulates it", "grade": "C",
-  "modelled": ["tenth1", "tenth2"], "survey_fifth": 3800}
+  "modelled": ["tenth1", "tenth2"], "survey_fifth": 3800},
+ {"folder": "india", "code": "IN", "name": "India", "survey": "All India Debt and Investment Survey 2019, assets and debts at June 2018", "grade": "D",
+  "currency": "INR", "survey_fifth": null, "modelled": ["tenth1", "tenth2"]}
 ]
