@@ -21,6 +21,12 @@ for y in map(str, range(1999, 2008)):
     mean = sum(net(y, f"tenth {i}") for i in range(1, 11)) / 10
     if abs(mean - net(y, "all")) > 0.005 * net(y, "all"):
         problems.append(f"{y}: the tenths average {mean:.1f}, all households {net(y, 'all')}")
+study = lambda i: float(value["SWEDINA-AGG", "2020", f"Adults, tenth {i} | mean net wealth, SEK, pensions counted"])
+adults = sum(study(i) for i in range(1, 11))
+share = 100 * study(1) / adults
+theirs = next(float(r["share_pct"]) for r in wid if r["group"] == "p0p10" and r["year"] == "2020")
+if abs(share - theirs) > 0.3:
+    problems.append(f"2020: the study's poorest tenth is {share:.2f}% of all wealth, WID's {theirs}")
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
 problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "figures.csv", "wid.csv")
