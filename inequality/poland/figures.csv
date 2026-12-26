@@ -1,0 +1,36 @@
+table,year,group,item,measure,value
+ECB tables,2016,0-20%,"net wealth, mean",thousand euro,3.8
+ECB tables,2016,20-40%,"net wealth, mean",thousand euro,32.3
+ECB tables,2016,40-60%,"net wealth, mean",thousand euro,61.1
+ECB tables,2016,60-80%,"net wealth, mean",thousand euro,103.4
+ECB tables,2016,80-90%,"net wealth, mean",thousand euro,159.5
+ECB tables,2016,90-100%,"net wealth, mean",thousand euro,395.2
+ECB tables,2016,all,"net wealth, mean",thousand euro,95.5
+ECB tables,2016,all,"net wealth, p10",thousand euro,1.8
+ECB tables,2016,all,"net wealth, p20",thousand euro,17.3
+ECB tables,2016,all,"net wealth, p30",thousand euro,32.6
+ECB tables,2016,all,"net wealth, p40",thousand euro,46.0
+ECB tables,2016,all,"net wealth, p50",thousand euro,60.5
+ECB tables,2016,all,"net wealth, p60",thousand euro,79.4
+ECB tables,2016,all,"net wealth, p70",thousand euro,102.4
+ECB tables,2016,all,"net wealth, p80",thousand euro,133.5
+ECB tables,2016,all,"net wealth, p90",thousand euro,194.2
+ECB tables,2016,all,households below zero,percent,2.6
+ECB tables,2016,all,households with debt,percent,40.5
+ECB tables,2016,all,non-mortgage debt,"share of debt, percent",11.0
+ECB tables,2016,all,voluntary pension or whole life insurance,percent of households,38.6
+ECB tables,2016,all,voluntary pension or whole life insurance,"median of holders, thousand euro",1.4
+ECB tables,2016,all,voluntary pension or whole life insurance,"share of financial assets, percent",8.9
+ECB tables,2016,all,valuables,"share of real assets, percent",0.4
+ECB tables,2016,all,vehicles,"share of real assets, percent",3.8
+ECB tables,2016,indebted,"total debt, mean",thousand euro,14.7
+ECB BSI,2016,all,consumer credit,million euro,35807.5
+ECB BSI,2016,all,other loans,million euro,26991.4
+ECB BSI,2016,all,loans for house purchase,million euro,89464.2
+ECB DWA,2023,B50,"consumer debt per household over the average, median of 13 countries",ratio,0.74
+Eurostat,2016,all,households,thousand,14049.2
+wid-data,2016,p0p10,share of net wealth,percent,-9.58
+wid-data,2016,p10p20,share of net wealth,percent,0.42
+wid-data,2016,p0p50,share of net wealth,percent,-0.74
+wid-data,2016,p90p100,share of net wealth,percent,61.61
+wid-data,2016,p99p100,share of net wealth,percent,29.87
