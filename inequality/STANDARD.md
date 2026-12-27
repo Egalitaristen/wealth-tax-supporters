@@ -36,7 +36,7 @@ Never netted away, never set to zero. Debts a source does not record are estimat
 | A | Computed to the standard from registers or household-level files |
 | B | A published register or survey table within the standard, or adjusted to it, with every deviation listed |
 | C | A published figure with known deviations we cannot remove |
-| D | A block wider than a tenth, or another database's summary |
+| D | A block wider than a tenth, another database's summary, or our own model where no source measures wealth |
 
 A country page shows the grade beside each figure.
 

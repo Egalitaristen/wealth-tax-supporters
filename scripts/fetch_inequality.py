@@ -247,8 +247,19 @@ def mexico():
                       100 * totals[t - 1] / sum(totals), totals[t - 1])
 
 
+def brazil():
+    """Brazil has no survey of household wealth: tenths of net worth that scripts/pof_tenths.py models from IBGE's household budget survey
+    (POF 2024-2025) and the central bank's loan tables (inequality/brazil/figures.csv). The records themselves are not in the repository."""
+    with open(OUT.parent / "brazil" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "POF-2025"}
+    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
+    for t in range(1, 11):
+        yield row("brazil", 2025, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
+                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+
+
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
