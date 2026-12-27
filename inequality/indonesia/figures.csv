@@ -1,0 +1,560 @@
+table,year,group,item,measure,value
+IFLS-model,2014,all,households,number,64153806
+IFLS-model,2014,all,lenders' household credit per household,rupiah,33678127
+IFLS-model,2014,all,debt the survey misses per household,rupiah,23278127
+IFLS-model,2014,all,"the fit as rebuilt, mean",rupiah mn,105.9
+IFLS-model,2014,all,"the fit as rebuilt, median",rupiah mn,50.0
+IFLS-model,2014,tenth 1,"share of net wealth in the fit, before any change",percent,0.08
+IFLS-model,2014,tenth 2,"share of net wealth in the fit, before any change",percent,0.72
+IFLS-model,2014,tenth 3,"share of net wealth in the fit, before any change",percent,1.57
+IFLS-model,2014,tenth 4,"share of net wealth in the fit, before any change",percent,2.64
+IFLS-model,2014,tenth 5,"share of net wealth in the fit, before any change",percent,3.96
+IFLS-model,2014,tenth 6,"share of net wealth in the fit, before any change",percent,5.61
+IFLS-model,2014,tenth 7,"share of net wealth in the fit, before any change",percent,7.8
+IFLS-model,2014,tenth 8,"share of net wealth in the fit, before any change",percent,10.98
+IFLS-model,2014,tenth 9,"share of net wealth in the fit, before any change",percent,16.7
+IFLS-model,2014,tenth 10,"share of net wealth in the fit, before any change",percent,49.94
+IFLS-model,2014,tenth 1,households,number,6415381
+IFLS-model,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-27796219
+IFLS-model,2014,tenth 1,net worth,rupiah,-4332747
+IFLS-model,2014,tenth 1,households below zero,percent,100.0
+IFLS-model,2014,tenth 1,household goods taken out,rupiah,589487
+IFLS-model,2014,tenth 1,debt,rupiah,7652441
+IFLS-model,2014,tenth 1,missing debt,rupiah,5289323
+IFLS-model,2014,tenth 2,households,number,6415381
+IFLS-model,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,25579334
+IFLS-model,2014,tenth 2,net worth,rupiah,3987189
+IFLS-model,2014,tenth 2,households below zero,percent,7.03
+IFLS-model,2014,tenth 2,household goods taken out,rupiah,1335481
+IFLS-model,2014,tenth 2,debt,rupiah,10362362
+IFLS-model,2014,tenth 2,missing debt,rupiah,7162405
+IFLS-model,2014,tenth 3,households,number,6415381
+IFLS-model,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,92103390
+IFLS-model,2014,tenth 3,net worth,rupiah,14356652
+IFLS-model,2014,tenth 3,households below zero,percent,0.0
+IFLS-model,2014,tenth 3,household goods taken out,rupiah,2196664
+IFLS-model,2014,tenth 3,debt,rupiah,14320306
+IFLS-model,2014,tenth 3,missing debt,rupiah,9898113
+IFLS-model,2014,tenth 4,households,number,6415381
+IFLS-model,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,191132243
+IFLS-model,2014,tenth 4,net worth,rupiah,29792814
+IFLS-model,2014,tenth 4,households below zero,percent,0.0
+IFLS-model,2014,tenth 4,household goods taken out,rupiah,3247227
+IFLS-model,2014,tenth 4,debt,rupiah,17079374
+IFLS-model,2014,tenth 4,missing debt,rupiah,11805165
+IFLS-model,2014,tenth 5,households,number,6415381
+IFLS-model,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,322088550
+IFLS-model,2014,tenth 5,net worth,rupiah,50205681
+IFLS-model,2014,tenth 5,households below zero,percent,0.0
+IFLS-model,2014,tenth 5,household goods taken out,rupiah,4957894
+IFLS-model,2014,tenth 5,debt,rupiah,18012935
+IFLS-model,2014,tenth 5,missing debt,rupiah,12450437
+IFLS-model,2014,tenth 6,households,number,6415381
+IFLS-model,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,468331771
+IFLS-model,2014,tenth 6,net worth,rupiah,73001401
+IFLS-model,2014,tenth 6,households below zero,percent,0.0
+IFLS-model,2014,tenth 6,household goods taken out,rupiah,6421491
+IFLS-model,2014,tenth 6,debt,rupiah,22743495
+IFLS-model,2014,tenth 6,missing debt,rupiah,15720172
+IFLS-model,2014,tenth 7,households,number,6415381
+IFLS-model,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,683788843
+IFLS-model,2014,tenth 7,net worth,rupiah,106585857
+IFLS-model,2014,tenth 7,households below zero,percent,0.0
+IFLS-model,2014,tenth 7,household goods taken out,rupiah,9801854
+IFLS-model,2014,tenth 7,debt,rupiah,26679644
+IFLS-model,2014,tenth 7,missing debt,rupiah,18440816
+IFLS-model,2014,tenth 8,households,number,6415381
+IFLS-model,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,914725970
+IFLS-model,2014,tenth 8,net worth,rupiah,142583274
+IFLS-model,2014,tenth 8,households below zero,percent,0.0
+IFLS-model,2014,tenth 8,household goods taken out,rupiah,12595680
+IFLS-model,2014,tenth 8,debt,rupiah,43259353
+IFLS-model,2014,tenth 8,missing debt,rupiah,29900615
+IFLS-model,2014,tenth 9,households,number,6415381
+IFLS-model,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1382961637
+IFLS-model,2014,tenth 9,net worth,rupiah,215569694
+IFLS-model,2014,tenth 9,households below zero,percent,0.0
+IFLS-model,2014,tenth 9,household goods taken out,rupiah,27045737
+IFLS-model,2014,tenth 9,debt,rupiah,68787218
+IFLS-model,2014,tenth 9,missing debt,rupiah,47545328
+IFLS-model,2014,tenth 10,households,number,6415381
+IFLS-model,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,4561438397
+IFLS-model,2014,tenth 10,net worth,rupiah,711016021
+IFLS-model,2014,tenth 10,households below zero,percent,0.0
+IFLS-model,2014,tenth 10,household goods taken out,rupiah,56261383
+IFLS-model,2014,tenth 10,debt,rupiah,107884137
+IFLS-model,2014,tenth 10,missing debt,rupiah,74568892
+IFLS-model,2014,all,households below zero,percent,10.7
+IFLS-model,2014,all,"net worth, mean",rupiah,134276584
+IFLS-model,2014,all,"net worth, median",rupiah,60491350
+IFLS-model,2014,tenth 1,share of net worth,percent,-0.32
+IFLS-model,2014,tenth 2,share of net worth,percent,0.3
+IFLS-model,2014,bottom half,share of net worth,percent,7.0
+IFLS-model,2014,top tenth,share of net worth,percent,52.95
+IFLS-model,2014,top 1%,share of net worth,percent,21.1
+IFLS-model households worth less on average,2014,tenth 1,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-28979585
+IFLS-model households worth less on average,2014,tenth 1,net worth,rupiah,-4517204
+IFLS-model households worth less on average,2014,tenth 2,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,16137625
+IFLS-model households worth less on average,2014,tenth 2,net worth,rupiah,2515459
+IFLS-model households worth less on average,2014,tenth 3,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,72165161
+IFLS-model households worth less on average,2014,tenth 3,net worth,rupiah,11248773
+IFLS-model households worth less on average,2014,tenth 4,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,157291211
+IFLS-model households worth less on average,2014,tenth 4,net worth,rupiah,24517830
+IFLS-model households worth less on average,2014,tenth 5,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,271028529
+IFLS-model households worth less on average,2014,tenth 5,net worth,rupiah,42246680
+IFLS-model households worth less on average,2014,tenth 6,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,396553306
+IFLS-model households worth less on average,2014,tenth 6,net worth,rupiah,61812904
+IFLS-model households worth less on average,2014,tenth 7,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,581799125
+IFLS-model households worth less on average,2014,tenth 7,net worth,rupiah,90688170
+IFLS-model households worth less on average,2014,tenth 8,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,775191958
+IFLS-model households worth less on average,2014,tenth 8,net worth,rupiah,120833354
+IFLS-model households worth less on average,2014,tenth 9,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1163346863
+IFLS-model households worth less on average,2014,tenth 9,net worth,rupiah,181337154
+IFLS-model households worth less on average,2014,tenth 10,households,number,6415381
+IFLS-model households worth less on average,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,3926743600
+IFLS-model households worth less on average,2014,tenth 10,net worth,rupiah,612082718
+IFLS-model households worth less on average,2014,all,households below zero,percent,12.42
+IFLS-model households worth less on average,2014,all,"net worth, mean",rupiah,114276584
+IFLS-model households worth less on average,2014,all,"net worth, median",rupiah,51055056
+IFLS-model households worth less on average,2014,tenth 1,share of net worth,percent,-0.4
+IFLS-model households worth less on average,2014,tenth 2,share of net worth,percent,0.22
+IFLS-model households worth less on average,2014,bottom half,share of net worth,percent,6.65
+IFLS-model households worth less on average,2014,top tenth,share of net worth,percent,53.56
+IFLS-model households worth less on average,2014,top 1%,share of net worth,percent,21.72
+IFLS-model households worth more on average,2014,tenth 1,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-26073607
+IFLS-model households worth more on average,2014,tenth 1,net worth,rupiah,-4064234
+IFLS-model households worth more on average,2014,tenth 2,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,39683070
+IFLS-model households worth more on average,2014,tenth 2,net worth,rupiah,6185614
+IFLS-model households worth more on average,2014,tenth 3,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,122092982
+IFLS-model households worth more on average,2014,tenth 3,net worth,rupiah,19031292
+IFLS-model households worth more on average,2014,tenth 4,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,241912747
+IFLS-model households worth more on average,2014,tenth 4,net worth,rupiah,37708246
+IFLS-model households worth more on average,2014,tenth 5,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,398588070
+IFLS-model households worth more on average,2014,tenth 5,net worth,rupiah,62130074
+IFLS-model households worth more on average,2014,tenth 6,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,576098139
+IFLS-model households worth more on average,2014,tenth 6,net worth,rupiah,89799526
+IFLS-model households worth more on average,2014,tenth 7,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,836046511
+IFLS-model households worth more on average,2014,tenth 7,net worth,rupiah,130319082
+IFLS-model households worth more on average,2014,tenth 8,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,1124521993
+IFLS-model households worth more on average,2014,tenth 8,net worth,rupiah,175285312
+IFLS-model households worth more on average,2014,tenth 9,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1710413570
+IFLS-model households worth more on average,2014,tenth 9,net worth,rupiah,266611394
+IFLS-model households worth more on average,2014,tenth 10,households,number,6415381
+IFLS-model households worth more on average,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,5515684625
+IFLS-model households worth more on average,2014,tenth 10,net worth,rupiah,859759531
+IFLS-model households worth more on average,2014,all,households below zero,percent,8.69
+IFLS-model households worth more on average,2014,all,"net worth, mean",rupiah,164276584
+IFLS-model households worth more on average,2014,all,"net worth, median",rupiah,74647957
+IFLS-model households worth more on average,2014,tenth 1,share of net worth,percent,-0.25
+IFLS-model households worth more on average,2014,tenth 2,share of net worth,percent,0.38
+IFLS-model households worth more on average,2014,bottom half,share of net worth,percent,7.37
+IFLS-model households worth more on average,2014,top tenth,share of net worth,percent,52.34
+IFLS-model households worth more on average,2014,top 1%,share of net worth,percent,20.44
+"IFLS-model household goods counted, as the survey does",2014,tenth 1,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-24112995
+"IFLS-model household goods counted, as the survey does",2014,tenth 1,net worth,rupiah,-3758623
+"IFLS-model household goods counted, as the survey does",2014,tenth 2,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 2,"net worth, all households of the tenth",rupiah mn,34134071
+"IFLS-model household goods counted, as the survey does",2014,tenth 2,net worth,rupiah,5320662
+"IFLS-model household goods counted, as the survey does",2014,tenth 3,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 3,"net worth, all households of the tenth",rupiah mn,106223421
+"IFLS-model household goods counted, as the survey does",2014,tenth 3,net worth,rupiah,16557618
+"IFLS-model household goods counted, as the survey does",2014,tenth 4,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 4,"net worth, all households of the tenth",rupiah mn,211869821
+"IFLS-model household goods counted, as the survey does",2014,tenth 4,net worth,rupiah,33025293
+"IFLS-model household goods counted, as the survey does",2014,tenth 5,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 5,"net worth, all households of the tenth",rupiah mn,353898929
+"IFLS-model household goods counted, as the survey does",2014,tenth 5,net worth,rupiah,55164136
+"IFLS-model household goods counted, as the survey does",2014,tenth 6,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 6,"net worth, all households of the tenth",rupiah mn,509535611
+"IFLS-model household goods counted, as the survey does",2014,tenth 6,net worth,rupiah,79424066
+"IFLS-model household goods counted, as the survey does",2014,tenth 7,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 7,"net worth, all households of the tenth",rupiah mn,746456223
+"IFLS-model household goods counted, as the survey does",2014,tenth 7,net worth,rupiah,116354160
+"IFLS-model household goods counted, as the survey does",2014,tenth 8,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 8,"net worth, all households of the tenth",rupiah mn,994864598
+"IFLS-model household goods counted, as the survey does",2014,tenth 8,net worth,rupiah,155074914
+"IFLS-model household goods counted, as the survey does",2014,tenth 9,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1545386198
+"IFLS-model household goods counted, as the survey does",2014,tenth 9,net worth,rupiah,240887687
+"IFLS-model household goods counted, as the survey does",2014,tenth 10,households,number,6415381
+"IFLS-model household goods counted, as the survey does",2014,tenth 10,"net worth, all households of the tenth",rupiah mn,4934510746
+"IFLS-model household goods counted, as the survey does",2014,tenth 10,net worth,rupiah,769168822
+"IFLS-model household goods counted, as the survey does",2014,all,households below zero,percent,8.99
+"IFLS-model household goods counted, as the survey does",2014,all,"net worth, mean",rupiah,146721873
+"IFLS-model household goods counted, as the survey does",2014,all,"net worth, median",rupiah,66175391
+"IFLS-model household goods counted, as the survey does",2014,tenth 1,share of net worth,percent,-0.26
+"IFLS-model household goods counted, as the survey does",2014,tenth 2,share of net worth,percent,0.36
+"IFLS-model household goods counted, as the survey does",2014,bottom half,share of net worth,percent,7.25
+"IFLS-model household goods counted, as the survey does",2014,top tenth,share of net worth,percent,52.42
+"IFLS-model household goods counted, as the survey does",2014,top 1%,share of net worth,percent,19.74
+IFLS-model household goods as large for the poorest as for others,2014,tenth 1,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-59930296
+IFLS-model household goods as large for the poorest as for others,2014,tenth 1,net worth,rupiah,-9341659
+IFLS-model household goods as large for the poorest as for others,2014,tenth 2,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,-37279222
+IFLS-model household goods as large for the poorest as for others,2014,tenth 2,net worth,rupiah,-5810914
+IFLS-model household goods as large for the poorest as for others,2014,tenth 3,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,26387217
+IFLS-model household goods as large for the poorest as for others,2014,tenth 3,net worth,rupiah,4113118
+IFLS-model household goods as large for the poorest as for others,2014,tenth 4,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,132033617
+IFLS-model household goods as large for the poorest as for others,2014,tenth 4,net worth,rupiah,20580793
+IFLS-model household goods as large for the poorest as for others,2014,tenth 5,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,274062725
+IFLS-model household goods as large for the poorest as for others,2014,tenth 5,net worth,rupiah,42719636
+IFLS-model household goods as large for the poorest as for others,2014,tenth 6,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,429699407
+IFLS-model household goods as large for the poorest as for others,2014,tenth 6,net worth,rupiah,66979566
+IFLS-model household goods as large for the poorest as for others,2014,tenth 7,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,666620019
+IFLS-model household goods as large for the poorest as for others,2014,tenth 7,net worth,rupiah,103909660
+IFLS-model household goods as large for the poorest as for others,2014,tenth 8,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,915028394
+IFLS-model household goods as large for the poorest as for others,2014,tenth 8,net worth,rupiah,142630414
+IFLS-model household goods as large for the poorest as for others,2014,tenth 9,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1465549994
+IFLS-model household goods as large for the poorest as for others,2014,tenth 9,net worth,rupiah,228443187
+IFLS-model household goods as large for the poorest as for others,2014,tenth 10,households,number,6415381
+IFLS-model household goods as large for the poorest as for others,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,4854674542
+IFLS-model household goods as large for the poorest as for others,2014,tenth 10,net worth,rupiah,756724322
+IFLS-model household goods as large for the poorest as for others,2014,all,households below zero,percent,22.61
+IFLS-model household goods as large for the poorest as for others,2014,all,"net worth, mean",rupiah,135094812
+IFLS-model household goods as large for the poorest as for others,2014,all,"net worth, median",rupiah,53730891
+IFLS-model household goods as large for the poorest as for others,2014,tenth 1,share of net worth,percent,-0.69
+IFLS-model household goods as large for the poorest as for others,2014,tenth 2,share of net worth,percent,-0.43
+IFLS-model household goods as large for the poorest as for others,2014,bottom half,share of net worth,percent,3.87
+IFLS-model household goods as large for the poorest as for others,2014,top tenth,share of net worth,percent,56.01
+IFLS-model household goods as large for the poorest as for others,2014,top 1%,share of net worth,percent,21.35
+IFLS-model survey debts only,2014,tenth 1,households,number,6415381
+IFLS-model survey debts only,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,5633226
+IFLS-model survey debts only,2014,tenth 1,net worth,rupiah,878081
+IFLS-model survey debts only,2014,tenth 2,households,number,6415381
+IFLS-model survey debts only,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,70693996
+IFLS-model survey debts only,2014,tenth 2,net worth,rupiah,11019455
+IFLS-model survey debts only,2014,tenth 3,households,number,6415381
+IFLS-model survey debts only,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,156718554
+IFLS-model survey debts only,2014,tenth 3,net worth,rupiah,24428567
+IFLS-model survey debts only,2014,tenth 4,households,number,6415381
+IFLS-model survey debts only,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,267089639
+IFLS-model survey debts only,2014,tenth 4,net worth,rupiah,41632704
+IFLS-model survey debts only,2014,tenth 5,households,number,6415381
+IFLS-model survey debts only,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,400961849
+IFLS-model survey debts only,2014,tenth 5,net worth,rupiah,62500087
+IFLS-model survey debts only,2014,tenth 6,households,number,6415381
+IFLS-model survey debts only,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,570073050
+IFLS-model survey debts only,2014,tenth 6,net worth,rupiah,88860363
+IFLS-model survey debts only,2014,tenth 7,households,number,6415381
+IFLS-model survey debts only,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,791932943
+IFLS-model survey debts only,2014,tenth 7,net worth,rupiah,123442862
+IFLS-model survey debts only,2014,tenth 8,households,number,6415381
+IFLS-model survey debts only,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,1115526619
+IFLS-model survey debts only,2014,tenth 8,net worth,rupiah,173883155
+IFLS-model survey debts only,2014,tenth 9,households,number,6415381
+IFLS-model survey debts only,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1679009414
+IFLS-model survey debts only,2014,tenth 9,net worth,rupiah,261716259
+IFLS-model survey debts only,2014,tenth 10,households,number,6415381
+IFLS-model survey debts only,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,5050095044
+IFLS-model survey debts only,2014,tenth 10,net worth,rupiah,787185570
+IFLS-model survey debts only,2014,all,households below zero,percent,2.36
+IFLS-model survey debts only,2014,all,"net worth, mean",rupiah,157554710
+IFLS-model survey debts only,2014,all,"net worth, median",rupiah,74553566
+IFLS-model survey debts only,2014,tenth 1,share of net worth,percent,0.06
+IFLS-model survey debts only,2014,tenth 2,share of net worth,percent,0.7
+IFLS-model survey debts only,2014,bottom half,share of net worth,percent,8.91
+IFLS-model survey debts only,2014,top tenth,share of net worth,percent,49.96
+IFLS-model survey debts only,2014,top 1%,share of net worth,percent,18.5
+IFLS-model only borrowers owe the missing debt,2014,tenth 1,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-56744447
+IFLS-model only borrowers owe the missing debt,2014,tenth 1,net worth,rupiah,-8845063
+IFLS-model only borrowers owe the missing debt,2014,tenth 2,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,17508024
+IFLS-model only borrowers owe the missing debt,2014,tenth 2,net worth,rupiah,2729070
+IFLS-model only borrowers owe the missing debt,2014,tenth 3,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,90471375
+IFLS-model only borrowers owe the missing debt,2014,tenth 3,net worth,rupiah,14102261
+IFLS-model only borrowers owe the missing debt,2014,tenth 4,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,194435666
+IFLS-model only borrowers owe the missing debt,2014,tenth 4,net worth,rupiah,30307737
+IFLS-model only borrowers owe the missing debt,2014,tenth 5,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,311643188
+IFLS-model only borrowers owe the missing debt,2014,tenth 5,net worth,rupiah,48577506
+IFLS-model only borrowers owe the missing debt,2014,tenth 6,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,465440058
+IFLS-model only borrowers owe the missing debt,2014,tenth 6,net worth,rupiah,72550654
+IFLS-model only borrowers owe the missing debt,2014,tenth 7,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,639849397
+IFLS-model only borrowers owe the missing debt,2014,tenth 7,net worth,rupiah,99736779
+IFLS-model only borrowers owe the missing debt,2014,tenth 8,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,889429388
+IFLS-model only borrowers owe the missing debt,2014,tenth 8,net worth,rupiah,138640159
+IFLS-model only borrowers owe the missing debt,2014,tenth 9,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1379267010
+IFLS-model only borrowers owe the missing debt,2014,tenth 9,net worth,rupiah,214993793
+IFLS-model only borrowers owe the missing debt,2014,tenth 10,households,number,6415381
+IFLS-model only borrowers owe the missing debt,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,4683054257
+IFLS-model only borrowers owe the missing debt,2014,tenth 10,net worth,rupiah,729972942
+IFLS-model only borrowers owe the missing debt,2014,all,households below zero,percent,11.65
+IFLS-model only borrowers owe the missing debt,2014,all,"net worth, mean",rupiah,134276584
+IFLS-model only borrowers owe the missing debt,2014,all,"net worth, median",rupiah,60293593
+IFLS-model only borrowers owe the missing debt,2014,tenth 1,share of net worth,percent,-0.66
+IFLS-model only borrowers owe the missing debt,2014,tenth 2,share of net worth,percent,0.2
+IFLS-model only borrowers owe the missing debt,2014,bottom half,share of net worth,percent,6.47
+IFLS-model only borrowers owe the missing debt,2014,top tenth,share of net worth,percent,54.36
+IFLS-model only borrowers owe the missing debt,2014,top 1%,share of net worth,percent,21.14
+IFLS-model borrowers' debts vary between households,2014,tenth 1,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-87788495
+IFLS-model borrowers' debts vary between households,2014,tenth 1,net worth,rupiah,-13684067
+IFLS-model borrowers' debts vary between households,2014,tenth 2,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,17480169
+IFLS-model borrowers' debts vary between households,2014,tenth 2,net worth,rupiah,2724728
+IFLS-model borrowers' debts vary between households,2014,tenth 3,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,87619288
+IFLS-model borrowers' debts vary between households,2014,tenth 3,net worth,rupiah,13657691
+IFLS-model borrowers' debts vary between households,2014,tenth 4,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,186369452
+IFLS-model borrowers' debts vary between households,2014,tenth 4,net worth,rupiah,29050412
+IFLS-model borrowers' debts vary between households,2014,tenth 5,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,306573562
+IFLS-model borrowers' debts vary between households,2014,tenth 5,net worth,rupiah,47787276
+IFLS-model borrowers' debts vary between households,2014,tenth 6,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,457289357
+IFLS-model borrowers' debts vary between households,2014,tenth 6,net worth,rupiah,71280160
+IFLS-model borrowers' debts vary between households,2014,tenth 7,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,645473004
+IFLS-model borrowers' debts vary between households,2014,tenth 7,net worth,rupiah,100613361
+IFLS-model borrowers' debts vary between households,2014,tenth 8,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,919788382
+IFLS-model borrowers' debts vary between households,2014,tenth 8,net worth,rupiah,143372379
+IFLS-model borrowers' debts vary between households,2014,tenth 9,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1429094633
+IFLS-model borrowers' debts vary between households,2014,tenth 9,net worth,rupiah,222760693
+IFLS-model borrowers' debts vary between households,2014,tenth 10,households,number,6415381
+IFLS-model borrowers' debts vary between households,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,4652454564
+IFLS-model borrowers' debts vary between households,2014,tenth 10,net worth,rupiah,725203202
+IFLS-model borrowers' debts vary between households,2014,all,households below zero,percent,11.61
+IFLS-model borrowers' debts vary between households,2014,all,"net worth, mean",rupiah,134276584
+IFLS-model borrowers' debts vary between households,2014,all,"net worth, median",rupiah,58288287
+IFLS-model borrowers' debts vary between households,2014,tenth 1,share of net worth,percent,-1.02
+IFLS-model borrowers' debts vary between households,2014,tenth 2,share of net worth,percent,0.2
+IFLS-model borrowers' debts vary between households,2014,bottom half,share of net worth,percent,5.92
+IFLS-model borrowers' debts vary between households,2014,top tenth,share of net worth,percent,54.01
+IFLS-model borrowers' debts vary between households,2014,top 1%,share of net worth,percent,20.71
+IFLS-model missing debt follows what households own,2014,tenth 1,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,1717942
+IFLS-model missing debt follows what households own,2014,tenth 1,net worth,rupiah,267785
+IFLS-model missing debt follows what households own,2014,tenth 2,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,57957087
+IFLS-model missing debt follows what households own,2014,tenth 2,net worth,rupiah,9034084
+IFLS-model missing debt follows what households own,2014,tenth 3,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,130847734
+IFLS-model missing debt follows what households own,2014,tenth 3,net worth,rupiah,20395942
+IFLS-model missing debt follows what households own,2014,tenth 4,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,225538089
+IFLS-model missing debt follows what households own,2014,tenth 4,net worth,rupiah,35155839
+IFLS-model missing debt follows what households own,2014,tenth 5,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,340758517
+IFLS-model missing debt follows what households own,2014,tenth 5,net worth,rupiah,53115869
+IFLS-model missing debt follows what households own,2014,tenth 6,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,485187224
+IFLS-model missing debt follows what households own,2014,tenth 6,net worth,rupiah,75628751
+IFLS-model missing debt follows what households own,2014,tenth 7,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,676529938
+IFLS-model missing debt follows what households own,2014,tenth 7,net worth,rupiah,105454373
+IFLS-model missing debt follows what households own,2014,tenth 8,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,948980823
+IFLS-model missing debt follows what households own,2014,tenth 8,net worth,rupiah,147922763
+IFLS-model missing debt follows what households own,2014,tenth 9,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1425741618
+IFLS-model missing debt follows what households own,2014,tenth 9,net worth,rupiah,222238041
+IFLS-model missing debt follows what households own,2014,tenth 10,households,number,6415381
+IFLS-model missing debt follows what households own,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,4321094946
+IFLS-model missing debt follows what households own,2014,tenth 10,net worth,rupiah,673552390
+IFLS-model missing debt follows what households own,2014,all,households below zero,percent,3.17
+IFLS-model missing debt follows what households own,2014,all,"net worth, mean",rupiah,134276584
+IFLS-model missing debt follows what households own,2014,all,"net worth, median",rupiah,63393465
+IFLS-model missing debt follows what households own,2014,tenth 1,share of net worth,percent,0.02
+IFLS-model missing debt follows what households own,2014,tenth 2,share of net worth,percent,0.67
+IFLS-model missing debt follows what households own,2014,bottom half,share of net worth,percent,8.79
+IFLS-model missing debt follows what households own,2014,top tenth,share of net worth,percent,50.16
+IFLS-model missing debt follows what households own,2014,top 1%,share of net worth,percent,18.81
+IFLS-model missing debt follows the square root of what they own,2014,tenth 1,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-23685552
+IFLS-model missing debt follows the square root of what they own,2014,tenth 1,net worth,rupiah,-3691995
+IFLS-model missing debt follows the square root of what they own,2014,tenth 2,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,17078112
+IFLS-model missing debt follows the square root of what they own,2014,tenth 2,net worth,rupiah,2662057
+IFLS-model missing debt follows the square root of what they own,2014,tenth 3,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,79904392
+IFLS-model missing debt follows the square root of what they own,2014,tenth 3,net worth,rupiah,12455129
+IFLS-model missing debt follows the square root of what they own,2014,tenth 4,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,169579342
+IFLS-model missing debt follows the square root of what they own,2014,tenth 4,net worth,rupiah,26433247
+IFLS-model missing debt follows the square root of what they own,2014,tenth 5,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,283535017
+IFLS-model missing debt follows the square root of what they own,2014,tenth 5,net worth,rupiah,44196133
+IFLS-model missing debt follows the square root of what they own,2014,tenth 6,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,430598582
+IFLS-model missing debt follows the square root of what they own,2014,tenth 6,net worth,rupiah,67119725
+IFLS-model missing debt follows the square root of what they own,2014,tenth 7,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,629345772
+IFLS-model missing debt follows the square root of what they own,2014,tenth 7,net worth,rupiah,98099522
+IFLS-model missing debt follows the square root of what they own,2014,tenth 8,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,920216477
+IFLS-model missing debt follows the square root of what they own,2014,tenth 8,net worth,rupiah,143439109
+IFLS-model missing debt follows the square root of what they own,2014,tenth 9,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1438701584
+IFLS-model missing debt follows the square root of what they own,2014,tenth 9,net worth,rupiah,224258181
+IFLS-model missing debt follows the square root of what they own,2014,tenth 10,households,number,6415381
+IFLS-model missing debt follows the square root of what they own,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,4669080192
+IFLS-model missing debt follows the square root of what they own,2014,tenth 10,net worth,rupiah,727794729
+IFLS-model missing debt follows the square root of what they own,2014,all,households below zero,percent,12.04
+IFLS-model missing debt follows the square root of what they own,2014,all,"net worth, mean",rupiah,134276584
+IFLS-model missing debt follows the square root of what they own,2014,all,"net worth, median",rupiah,54568485
+IFLS-model missing debt follows the square root of what they own,2014,tenth 1,share of net worth,percent,-0.27
+IFLS-model missing debt follows the square root of what they own,2014,tenth 2,share of net worth,percent,0.2
+IFLS-model missing debt follows the square root of what they own,2014,bottom half,share of net worth,percent,6.11
+IFLS-model missing debt follows the square root of what they own,2014,top tenth,share of net worth,percent,54.2
+IFLS-model missing debt follows the square root of what they own,2014,top 1%,share of net worth,percent,20.88
+IFLS-model the survey's tenths as WID reads them,2014,tenth 1,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 1,"net worth, all households of the tenth",rupiah mn,-135579914
+IFLS-model the survey's tenths as WID reads them,2014,tenth 1,net worth,rupiah,-21133573
+IFLS-model the survey's tenths as WID reads them,2014,tenth 2,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 2,"net worth, all households of the tenth",rupiah mn,-42939412
+IFLS-model the survey's tenths as WID reads them,2014,tenth 2,net worth,rupiah,-6693198
+IFLS-model the survey's tenths as WID reads them,2014,tenth 3,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 3,"net worth, all households of the tenth",rupiah mn,-39951312
+IFLS-model the survey's tenths as WID reads them,2014,tenth 3,net worth,rupiah,-6227427
+IFLS-model the survey's tenths as WID reads them,2014,tenth 4,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 4,"net worth, all households of the tenth",rupiah mn,37786188
+IFLS-model the survey's tenths as WID reads them,2014,tenth 4,net worth,rupiah,5889937
+IFLS-model the survey's tenths as WID reads them,2014,tenth 5,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 5,"net worth, all households of the tenth",rupiah mn,161484101
+IFLS-model the survey's tenths as WID reads them,2014,tenth 5,net worth,rupiah,25171398
+IFLS-model the survey's tenths as WID reads them,2014,tenth 6,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 6,"net worth, all households of the tenth",rupiah mn,301500340
+IFLS-model the survey's tenths as WID reads them,2014,tenth 6,net worth,rupiah,46996485
+IFLS-model the survey's tenths as WID reads them,2014,tenth 7,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 7,"net worth, all households of the tenth",rupiah mn,567425807
+IFLS-model the survey's tenths as WID reads them,2014,tenth 7,net worth,rupiah,88447723
+IFLS-model the survey's tenths as WID reads them,2014,tenth 8,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 8,"net worth, all households of the tenth",rupiah mn,841778184
+IFLS-model the survey's tenths as WID reads them,2014,tenth 8,net worth,rupiah,131212509
+IFLS-model the survey's tenths as WID reads them,2014,tenth 9,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 9,"net worth, all households of the tenth",rupiah mn,1565341336
+IFLS-model the survey's tenths as WID reads them,2014,tenth 9,net worth,rupiah,243998202
+IFLS-model the survey's tenths as WID reads them,2014,tenth 10,households,number,6415381
+IFLS-model the survey's tenths as WID reads them,2014,tenth 10,"net worth, all households of the tenth",rupiah mn,5357508599
+IFLS-model the survey's tenths as WID reads them,2014,tenth 10,net worth,rupiah,835103780
+IFLS-model the survey's tenths as WID reads them,2014,tenth 1,share of net worth,percent,-1.57
+IFLS-model the survey's tenths as WID reads them,2014,tenth 2,share of net worth,percent,-0.5
+IFLS-model the survey's tenths as WID reads them,2014,bottom half,share of net worth,percent,-0.22
+IFLS-model the survey's tenths as WID reads them,2014,top tenth,share of net worth,percent,62.19
+Soseco-2026,2014,all households,"net wealth fit, shape a",number,1.865
+Soseco-2026,2014,all households,"net wealth fit, scale b",rupiah mn,127
+Soseco-2026,2014,all households,"net wealth fit, shape p",number,0.369
+Soseco-2026,2014,all households,households below zero,percent,0.6
+Soseco-2026,2014,all households,households at zero,percent,0.2
+Soseco-2026,2014,all households,"net wealth of those below zero, mean",rupiah mn,-10.723
+Soseco-2026,2014,all households,"net wealth, mean",rupiah mn,105.9
+Soseco-2026,2014,all households,"net wealth, median",rupiah mn,49.9
+Soseco-2026,2014,all households,Gini of net wealth,number,0.644
+Soseco-2018,2014,all households,"total wealth, mean",rupiah mn,147
+Soseco-2018,2014,all households,"net wealth, mean",rupiah mn,137
+Soseco-2018,2014,all households,"debt, mean",rupiah mn,10.4
+Soseco-2018,2014,all households,"debt, standard deviation",rupiah mn,53.3
+Soseco-2018,2014,all households,"appliances, mean among owners",rupiah mn,4.419
+Soseco-2018,2014,all households,"furniture, mean among owners",rupiah mn,4.547
+Soseco-2018,2014,all households,"jewellery, mean among owners",rupiah mn,6.957
+Soseco-2018,2014,all households,"households below zero, household assets only (Figure 7)",percent,6.9
+Soseco-2018,2014,tenth 1 by total wealth,share of debt,percent,2.175
+Soseco-2018,2014,tenth 1 by total wealth,share of net wealth,percent,-0.056
+Soseco-2018,2014,tenth 1 of its owners,share of appliances,percent,0.45
+Soseco-2018,2014,tenth 1 of its owners,share of furniture,percent,0.44
+Soseco-2018,2014,tenth 1 of its owners,share of jewellery,percent,0.26
+Soseco-2018,2014,tenth 1 by net wealth,"share of net wealth, household assets only",percent,-3.78
+wid-data,2014,tenth 1 by net wealth,share of net wealth,percent,-1.02
+Soseco-2018,2014,tenth 2 by total wealth,share of debt,percent,2.943
+Soseco-2018,2014,tenth 2 by total wealth,share of net wealth,percent,0.279
+Soseco-2018,2014,tenth 2 of its owners,share of appliances,percent,1.21
+Soseco-2018,2014,tenth 2 of its owners,share of furniture,percent,1.15
+Soseco-2018,2014,tenth 2 of its owners,share of jewellery,percent,0.64
+Soseco-2018,2014,tenth 2 by net wealth,"share of net wealth, household assets only",percent,0.29
+wid-data,2014,tenth 2 by net wealth,share of net wealth,percent,0.01
+Soseco-2018,2014,tenth 3 by total wealth,share of debt,percent,4.435
+Soseco-2018,2014,tenth 3 by total wealth,share of net wealth,percent,0.727
+Soseco-2018,2014,tenth 3 of its owners,share of appliances,percent,2.11
+Soseco-2018,2014,tenth 3 of its owners,share of furniture,percent,2.03
+Soseco-2018,2014,tenth 3 of its owners,share of jewellery,percent,1.23
+Soseco-2018,2014,tenth 3 by net wealth,"share of net wealth, household assets only",percent,0.86
+wid-data,2014,tenth 3 by net wealth,share of net wealth,percent,0.26
+Soseco-2018,2014,tenth 4 by total wealth,share of debt,percent,5.118
+Soseco-2018,2014,tenth 4 by total wealth,share of net wealth,percent,1.569
+Soseco-2018,2014,tenth 4 of its owners,share of appliances,percent,3.14
+Soseco-2018,2014,tenth 4 of its owners,share of furniture,percent,2.78
+Soseco-2018,2014,tenth 4 of its owners,share of jewellery,percent,1.74
+Soseco-2018,2014,tenth 4 by net wealth,"share of net wealth, household assets only",percent,1.68
+wid-data,2014,tenth 4 by net wealth,share of net wealth,percent,1.13
+Soseco-2018,2014,tenth 5 by total wealth,share of debt,percent,5.16
+Soseco-2018,2014,tenth 5 by total wealth,share of net wealth,percent,2.962
+Soseco-2018,2014,tenth 5 of its owners,share of appliances,percent,4.44
+Soseco-2018,2014,tenth 5 of its owners,share of furniture,percent,4.17
+Soseco-2018,2014,tenth 5 of its owners,share of jewellery,percent,2.8
+Soseco-2018,2014,tenth 5 by net wealth,"share of net wealth, household assets only",percent,3.03
+wid-data,2014,tenth 5 by net wealth,share of net wealth,percent,2.36
+Soseco-2018,2014,tenth 6 by total wealth,share of debt,percent,6.952
+Soseco-2018,2014,tenth 6 by total wealth,share of net wealth,percent,4.587
+Soseco-2018,2014,tenth 6 of its owners,share of appliances,percent,6.13
+Soseco-2018,2014,tenth 6 of its owners,share of furniture,percent,5.51
+Soseco-2018,2014,tenth 6 of its owners,share of jewellery,percent,3.91
+Soseco-2018,2014,tenth 6 by net wealth,"share of net wealth, household assets only",percent,4.75
+wid-data,2014,tenth 6 by net wealth,share of net wealth,percent,4.01
+Soseco-2018,2014,tenth 7 by total wealth,share of debt,percent,6.269
+Soseco-2018,2014,tenth 7 by total wealth,share of net wealth,percent,7.322
+Soseco-2018,2014,tenth 7 of its owners,share of appliances,percent,8.15
+Soseco-2018,2014,tenth 7 of its owners,share of furniture,percent,7.49
+Soseco-2018,2014,tenth 7 of its owners,share of jewellery,percent,6.0
+Soseco-2018,2014,tenth 7 by net wealth,"share of net wealth, household assets only",percent,7.45
+wid-data,2014,tenth 7 by net wealth,share of net wealth,percent,6.54
+Soseco-2018,2014,tenth 8 by total wealth,share of debt,percent,14.159
+Soseco-2018,2014,tenth 8 by total wealth,share of net wealth,percent,11.015
+Soseco-2018,2014,tenth 8 of its owners,share of appliances,percent,11.41
+Soseco-2018,2014,tenth 8 of its owners,share of furniture,percent,10.65
+Soseco-2018,2014,tenth 8 of its owners,share of jewellery,percent,7.93
+Soseco-2018,2014,tenth 8 by net wealth,"share of net wealth, household assets only",percent,11.64
+wid-data,2014,tenth 8 by net wealth,share of net wealth,percent,10.42
+Soseco-2018,2014,tenth 9 by total wealth,share of debt,percent,17.824
+Soseco-2018,2014,tenth 9 by total wealth,share of net wealth,percent,18.948
+Soseco-2018,2014,tenth 9 of its owners,share of appliances,percent,17.92
+Soseco-2018,2014,tenth 9 of its owners,share of furniture,percent,16.59
+Soseco-2018,2014,tenth 9 of its owners,share of jewellery,percent,13.98
+Soseco-2018,2014,tenth 9 by net wealth,"share of net wealth, household assets only",percent,19.8
+wid-data,2014,tenth 9 by net wealth,share of net wealth,percent,18.12
+Soseco-2018,2014,tenth 10 by total wealth,share of debt,percent,34.965
+Soseco-2018,2014,tenth 10 by total wealth,share of net wealth,percent,52.535
+Soseco-2018,2014,tenth 10 of its owners,share of appliances,percent,45.05
+Soseco-2018,2014,tenth 10 of its owners,share of furniture,percent,49.19
+Soseco-2018,2014,tenth 10 of its owners,share of jewellery,percent,61.52
+Soseco-2018,2014,tenth 10 by net wealth,"share of net wealth, household assets only",percent,54.28
+wid-data,2014,tenth 10 by net wealth,share of net wealth,percent,58.17
+BIS-2014,2014,"households, end of 2014",credit from all lenders,rupiah bn,2160580
+Kemenkes-2014,2014,all people,population,number,252124458
+Susenas-2012,2012,all households,people per household,number,3.93

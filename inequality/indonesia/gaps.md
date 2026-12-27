@@ -1,16 +1,13 @@
-# Indonesia: left out for now
-
-We have no figure of our own for Indonesia. Nothing about it is shown on the page.
+# Indonesia: what is missing
 
 | Missing | Why it matters | Who holds it |
 |---|---|---|
-| Household records of the Indonesian Family Life Survey, wave 5 (2014-15) | Neither document read gives net wealth by tenth in numbers | RAND (free registration, with conditions: no passing on, cite the survey, send RAND what is published from it). Not taken up, 27 December 2026 |
-| Anything after 2015 | No later wave is announced on RAND's pages | |
-| Lenders' household debt | To estimate the debt the survey misses | Bank Indonesia |
-
-## What WID shows, and where it comes from
-
-WID's poorest tenth holds -1.02% of all net wealth in 2014, down from -0.06% in 2000, and the 2014 figure is carried to 2025. **Confirmed**
-(WID technical note 2023/12): the series is built from the survey's 2000, 2007 and 2014 waves, net of debts, for adults with each household's
-wealth split equally among them; years between waves are straight lines. The note's list of assets does not mention vehicles, which our
-standard counts.
+| Household records of the survey, wave 5 (2014-15) | Would replace the model with our own count: assets, businesses and debts of each household | RAND (free registration; no passing on, cite the survey, send RAND what is published from it) |
+| Anything after 2015 | The picture is over ten years old. No later round is announced | |
+| 17% of the population | The survey covers 13 of 34 provinces | |
+| What each wealth tenth holds, by kind of asset | No page can show what the poorest own | The records, or Soseco's thesis at the University of Waikato |
+| The fitted curve's unit of money | We assume the average household's wealth | The study's authors |
+| Who holds the debt lenders record | The biggest source of the range | Bank Indonesia's household balance sheet survey |
+| How many households own jewellery, appliances and furniture | The amount taken out at the bottom | The records |
+| Unpaid tax and social contributions of individuals | A debt we count elsewhere; not searched for | Directorate General of Taxes |
+| Number of households in 2014 | We divide the population by the 2012 average household size | Statistics Indonesia, whose site refused our automated reading |
