@@ -269,8 +269,19 @@ def argentina():
                   100 * totals[t - 1] / sum(totals), totals[t - 1])
 
 
+def colombia():
+    """Colombia has no survey of household wealth: tenths of net worth that scripts/colombia_tenths.py models from DANE's quality-of-life survey
+    (ECV 2025) and national totals for debt and deposits (inequality/colombia/figures.csv). The records themselves are not in the repository."""
+    with open(OUT.parent / "colombia" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ECV-2025"}
+    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
+    for t in range(1, 11):
+        yield row("colombia", 2025, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
+                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+
+
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

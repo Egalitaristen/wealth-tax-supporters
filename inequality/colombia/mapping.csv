@@ -1,0 +1,14 @@
+component,standard,household_survey,deviation,effect
+Homes,Counted at market value,The lowest price the owner says they would sell for; worked out from rent where unknown,"Reported, not appraised",COP 2 million a household in the poorest tenth
+Second homes,Counted at market value,Whether the household has one; valued at 0.6 of its own or a typical home,Value assumed,COP 0 million a household in the poorest tenth
+"Homes let or lent to others, farms, lots",Counted at market value,"Value worked out from rents tenants pay, held by those who report rent and others drawn",Mostly shared out by assumption,COP 0 million a household in the poorest tenth
+Cars and motorcycles,Counted,Whether the household has them; a set value,Value assumed,COP 3 million a household in the poorest tenth
+Bank deposits,Counted,Individuals' totals shared by income and drawn,Not asked,COP 3 million a household in the poorest tenth
+Shares and funds,Counted,Not measured,Left out,The top is understated
+"Businesses of one's own, land farmed by its owner",Counted,Not measured,Left out,The top and the countryside are understated
+Home loans,Debt,"National total shared by monthly payment, the rest to other owners","Shared out, not asked",COP 1 million a household in the poorest tenth
+Other household debt,Debt,"National total to adults drawn as borrowers, sizes very uneven","Shared out, not asked",COP 29 million a household in the poorest tenth
+"Debts to family and moneylenders, unpaid bills",Debt,Not measured,Left out,The bottom would be deeper
+Unpaid tax,"Debt, on record less write-offs",No total for individuals found,Left out,The bottom would be a little deeper
+Pensions,Left out,Left out,None,
+Household goods,Left out,Left out,None,
