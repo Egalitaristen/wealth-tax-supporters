@@ -1,0 +1,13 @@
+component,standard,household_survey,deviation,effect
+Homes and land,Counted at market value,Homes at the owner's estimate; contracted farmland valued from farm income,Farmland cannot be sold,Not changed
+Vehicles,Counted,"Counted, inside durable goods",May be partly taken out with the goods,At most half the average goods line
+Household goods,Left out,"Counted, inside durable goods",No figure by tenth; we assume,About CNY 10000 in each bottom tenth
+Businesses and other investments,Counted,Counted,None,
+Deposits and securities,Counted,Counted,None,
+Life insurance and pensions,Left out,Pension insurance counted inside financial assets,No figure by tenth; small at the bottom,Not changed
+Housing provident fund,Counted as savings,Counted,None,
+Debts,Deducted in full,Reported by households; under half of lenders' total,We add part of what is missed,About CNY 31000 in the poorest tenth
+Unpaid tax,Deducted,Not counted,Not read,
+The very rich,Counted,Not added,Surveys miss them,Top shares too low
+Coverage,All households,"25 provinces; not Xinjiang, Qinghai, Inner Mongolia, Ningxia or Hainan",Five provinces missing,Not changed
+Unit,Household,Tenths are of people ranked by their household's wealth per person,Share applied to the average household,Not measured

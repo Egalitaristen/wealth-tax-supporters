@@ -42,5 +42,7 @@
  {"folder": "uruguay", "code": "UY", "name": "Uruguay", "survey": "University of the Republic household finance survey 2013-2014", "grade": "C",
   "currency": "USD", "survey_fifth": -3697, "modelled": ["tenth1", "tenth2"]},
 {"folder": "taiwan", "code": "TW", "name": "Taiwan", "survey": "Statistics office distribution of household wealth, end of 2021", "grade": "C",
-  "currency": "TWD", "survey_fifth": 767000, "modelled": ["tenth1"], "source_word": "statistics office"}
+  "currency": "TWD", "survey_fifth": 767000, "modelled": ["tenth1"], "source_word": "statistics office"},
+{"folder": "china", "code": "CN", "name": "China", "survey": "China Family Panel Studies: researchers' shares by tenth for 2020, on the 2018 average household wealth", "grade": "C",
+  "currency": "CNY", "survey_fifth": 8500, "modelled": [], "source_word": "published study"}
 ]
