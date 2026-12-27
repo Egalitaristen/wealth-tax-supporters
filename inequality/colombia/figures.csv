@@ -1,0 +1,699 @@
+table,year,group,item,measure,value
+ECV-2025,2025,all,households,number,18952290
+ECV-2025,2025,all,household records,number,87060
+ECV-2025,2025,all,adults,number,39107133
+ECV-2025,2025,all,households that own their home,percent,38.1
+ECV-2025,2025,all,households that rent,percent,40.8
+ECV-2025,2025,all,households paying a home loan,percent,3.3
+ECV-2025,2025,all,owners whose price is worked out from rent,percent,16.7
+ECV-2025,2025,all,median price owners would sell for,pesos,145000000
+ECV-2025,2025,all,value of homes rented or lent,pesos bn,1493079.9
+ECV-2025,2025,all,households that received rent,percent,4.5
+ECV-2025,2025,all,rent received a year,pesos bn,15111.8
+ECV-2025,2025,all,households with a car,percent,14.6
+ECV-2025,2025,all,households with a motorcycle,percent,32.5
+ECV-2025,2025,all,households with a second home,percent,7.8
+ECV-2025,2025,all,"household income, mean a month",pesos,3676730
+ECV-2025,2025,all,adults drawn as borrowers,number,20174284
+ECV-2025,2025,all,borrowers' median debt other than home loans,pesos,3678743
+ECV-2025,2025,tenth 1,households,number,1895282
+ECV-2025,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-43962066.8
+ECV-2025,2025,tenth 1,net worth,pesos,-23195525
+ECV-2025,2025,tenth 1,household records,number,6617
+ECV-2025,2025,tenth 1,households below zero,percent,100.0
+ECV-2025,2025,tenth 1,households that own their home,percent,2.6
+ECV-2025,2025,tenth 1,households in the countryside,percent,11.1
+ECV-2025,2025,tenth 1,home,pesos,2172653
+ECV-2025,2025,tenth 1,second home,pesos,25607
+ECV-2025,2025,tenth 1,property let,pesos,182382
+ECV-2025,2025,tenth 1,vehicles,pesos,2550429
+ECV-2025,2025,tenth 1,savings,pesos,2706334
+ECV-2025,2025,tenth 1,other debt,pesos,29399638
+ECV-2025,2025,tenth 1,home loans,pesos,1433292
+ECV-2025,2025,tenth 1,yearly income,pesos,36771223
+ECV-2025,2025,tenth 2,households,number,1895294
+ECV-2025,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-8535788.9
+ECV-2025,2025,tenth 2,net worth,pesos,-4503676
+ECV-2025,2025,tenth 2,household records,number,7668
+ECV-2025,2025,tenth 2,households below zero,percent,100.0
+ECV-2025,2025,tenth 2,households that own their home,percent,2.7
+ECV-2025,2025,tenth 2,households in the countryside,percent,15.5
+ECV-2025,2025,tenth 2,home,pesos,1625249
+ECV-2025,2025,tenth 2,second home,pesos,19102
+ECV-2025,2025,tenth 2,property let,pesos,45593
+ECV-2025,2025,tenth 2,vehicles,pesos,1555357
+ECV-2025,2025,tenth 2,savings,pesos,1775690
+ECV-2025,2025,tenth 2,other debt,pesos,8627505
+ECV-2025,2025,tenth 2,home loans,pesos,897162
+ECV-2025,2025,tenth 2,yearly income,pesos,25983582
+ECV-2025,2025,tenth 3,households,number,1895114
+ECV-2025,2025,tenth 3,"net worth, all households of the tenth",pesos mn,482490.1
+ECV-2025,2025,tenth 3,net worth,pesos,254597
+ECV-2025,2025,tenth 3,household records,number,9437
+ECV-2025,2025,tenth 3,households below zero,percent,26.95
+ECV-2025,2025,tenth 3,households that own their home,percent,1.0
+ECV-2025,2025,tenth 3,households in the countryside,percent,26.1
+ECV-2025,2025,tenth 3,home,pesos,584584
+ECV-2025,2025,tenth 3,second home,pesos,6504
+ECV-2025,2025,tenth 3,property let,pesos,21336
+ECV-2025,2025,tenth 3,vehicles,pesos,663171
+ECV-2025,2025,tenth 3,savings,pesos,1091170
+ECV-2025,2025,tenth 3,other debt,pesos,1801548
+ECV-2025,2025,tenth 3,home loans,pesos,310621
+ECV-2025,2025,tenth 3,yearly income,pesos,18833035
+ECV-2025,2025,tenth 4,households,number,1895271
+ECV-2025,2025,tenth 4,"net worth, all households of the tenth",pesos mn,6347074.4
+ECV-2025,2025,tenth 4,net worth,pesos,3348900
+ECV-2025,2025,tenth 4,household records,number,10224
+ECV-2025,2025,tenth 4,households below zero,percent,0.0
+ECV-2025,2025,tenth 4,households that own their home,percent,3.0
+ECV-2025,2025,tenth 4,households in the countryside,percent,30.4
+ECV-2025,2025,tenth 4,home,pesos,1408794
+ECV-2025,2025,tenth 4,second home,pesos,19742
+ECV-2025,2025,tenth 4,property let,pesos,26555
+ECV-2025,2025,tenth 4,vehicles,pesos,2459068
+ECV-2025,2025,tenth 4,savings,pesos,2549218
+ECV-2025,2025,tenth 4,other debt,pesos,2472564
+ECV-2025,2025,tenth 4,home loans,pesos,641913
+ECV-2025,2025,tenth 4,yearly income,pesos,22151080
+ECV-2025,2025,tenth 5,households,number,1895136
+ECV-2025,2025,tenth 5,"net worth, all households of the tenth",pesos mn,19082471.7
+ECV-2025,2025,tenth 5,net worth,pesos,10069181
+ECV-2025,2025,tenth 5,household records,number,11130
+ECV-2025,2025,tenth 5,households below zero,percent,0.0
+ECV-2025,2025,tenth 5,households that own their home,percent,16.2
+ECV-2025,2025,tenth 5,households in the countryside,percent,37.7
+ECV-2025,2025,tenth 5,home,pesos,6889135
+ECV-2025,2025,tenth 5,second home,pesos,115992
+ECV-2025,2025,tenth 5,property let,pesos,150783
+ECV-2025,2025,tenth 5,vehicles,pesos,4198822
+ECV-2025,2025,tenth 5,savings,pesos,5580535
+ECV-2025,2025,tenth 5,other debt,pesos,4489079
+ECV-2025,2025,tenth 5,home loans,pesos,2377007
+ECV-2025,2025,tenth 5,yearly income,pesos,26119048
+ECV-2025,2025,tenth 6,households,number,1895215
+ECV-2025,2025,tenth 6,"net worth, all households of the tenth",pesos mn,59189588.5
+ECV-2025,2025,tenth 6,net worth,pesos,31231069
+ECV-2025,2025,tenth 6,household records,number,11486
+ECV-2025,2025,tenth 6,households below zero,percent,0.0
+ECV-2025,2025,tenth 6,households that own their home,percent,47.7
+ECV-2025,2025,tenth 6,households in the countryside,percent,39.0
+ECV-2025,2025,tenth 6,home,pesos,30895669
+ECV-2025,2025,tenth 6,second home,pesos,831233
+ECV-2025,2025,tenth 6,property let,pesos,943881
+ECV-2025,2025,tenth 6,vehicles,pesos,8960510
+ECV-2025,2025,tenth 6,savings,pesos,7917507
+ECV-2025,2025,tenth 6,other debt,pesos,8878692
+ECV-2025,2025,tenth 6,home loans,pesos,9439039
+ECV-2025,2025,tenth 6,yearly income,pesos,28081422
+ECV-2025,2025,tenth 7,households,number,1895291
+ECV-2025,2025,tenth 7,"net worth, all households of the tenth",pesos mn,129980607.6
+ECV-2025,2025,tenth 7,net worth,pesos,68580806
+ECV-2025,2025,tenth 7,household records,number,10771
+ECV-2025,2025,tenth 7,households below zero,percent,0.0
+ECV-2025,2025,tenth 7,households that own their home,percent,69.3
+ECV-2025,2025,tenth 7,households in the countryside,percent,29.1
+ECV-2025,2025,tenth 7,home,pesos,60445621
+ECV-2025,2025,tenth 7,second home,pesos,3194655
+ECV-2025,2025,tenth 7,property let,pesos,4179620
+ECV-2025,2025,tenth 7,vehicles,pesos,13238893
+ECV-2025,2025,tenth 7,savings,pesos,9404064
+ECV-2025,2025,tenth 7,other debt,pesos,11226908
+ECV-2025,2025,tenth 7,home loans,pesos,10655137
+ECV-2025,2025,tenth 7,yearly income,pesos,35290067
+ECV-2025,2025,tenth 8,households,number,1895229
+ECV-2025,2025,tenth 8,"net worth, all households of the tenth",pesos mn,269425022.4
+ECV-2025,2025,tenth 8,net worth,pesos,142159604
+ECV-2025,2025,tenth 8,household records,number,8428
+ECV-2025,2025,tenth 8,households below zero,percent,0.0
+ECV-2025,2025,tenth 8,households that own their home,percent,80.1
+ECV-2025,2025,tenth 8,households in the countryside,percent,16.5
+ECV-2025,2025,tenth 8,home,pesos,113227343
+ECV-2025,2025,tenth 8,second home,pesos,11137625
+ECV-2025,2025,tenth 8,property let,pesos,21803469
+ECV-2025,2025,tenth 8,vehicles,pesos,12247588
+ECV-2025,2025,tenth 8,savings,pesos,12652097
+ECV-2025,2025,tenth 8,other debt,pesos,17459139
+ECV-2025,2025,tenth 8,home loans,pesos,11449379
+ECV-2025,2025,tenth 8,yearly income,pesos,43435080
+ECV-2025,2025,tenth 9,households,number,1895281
+ECV-2025,2025,tenth 9,"net worth, all households of the tenth",pesos mn,565918300.3
+ECV-2025,2025,tenth 9,net worth,pesos,298593352
+ECV-2025,2025,tenth 9,household records,number,6245
+ECV-2025,2025,tenth 9,households below zero,percent,0.0
+ECV-2025,2025,tenth 9,households that own their home,percent,80.0
+ECV-2025,2025,tenth 9,households in the countryside,percent,9.4
+ECV-2025,2025,tenth 9,home,pesos,185103221
+ECV-2025,2025,tenth 9,second home,pesos,25657125
+ECV-2025,2025,tenth 9,property let,pesos,83993563
+ECV-2025,2025,tenth 9,vehicles,pesos,21414558
+ECV-2025,2025,tenth 9,savings,pesos,19809467
+ECV-2025,2025,tenth 9,other debt,pesos,25848759
+ECV-2025,2025,tenth 9,home loans,pesos,11535822
+ECV-2025,2025,tenth 9,yearly income,pesos,62746744
+ECV-2025,2025,tenth 10,households,number,1895176
+ECV-2025,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2130381741.3
+ECV-2025,2025,tenth 10,net worth,pesos,1124107775
+ECV-2025,2025,tenth 10,household records,number,5053
+ECV-2025,2025,tenth 10,households below zero,percent,0.0
+ECV-2025,2025,tenth 10,households that own their home,percent,78.8
+ECV-2025,2025,tenth 10,households in the countryside,percent,7.1
+ECV-2025,2025,tenth 10,home,pesos,360478546
+ECV-2025,2025,tenth 10,second home,pesos,63583351
+ECV-2025,2025,tenth 10,property let,pesos,676479143
+ECV-2025,2025,tenth 10,vehicles,pesos,40743801
+ECV-2025,2025,tenth 10,savings,pesos,66314750
+ECV-2025,2025,tenth 10,other debt,pesos,53981788
+ECV-2025,2025,tenth 10,home loans,pesos,29510028
+ECV-2025,2025,tenth 10,yearly income,pesos,141797673
+ECV-2025,2025,all,households below zero,percent,22.7
+ECV-2025,2025,all,"net worth, mean",pesos,165062342
+ECV-2025,2025,all,"net worth, median",pesos,17694566
+ECV-2025,2025,tenth 1,share of net worth,percent,-1.41
+ECV-2025,2025,tenth 2,share of net worth,percent,-0.27
+ECV-2025,2025,bottom half,share of net worth,percent,-0.85
+ECV-2025,2025,top tenth,share of net worth,percent,68.1
+ECV-2025,2025,top 1%,share of net worth,percent,20.41
+ECV-2025 homes worth more,2025,tenth 1,households,number,1895267
+ECV-2025 homes worth more,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-43484454.4
+ECV-2025 homes worth more,2025,tenth 1,net worth,pesos,-22943713
+ECV-2025 homes worth more,2025,tenth 2,households,number,1895236
+ECV-2025 homes worth more,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-8167301.9
+ECV-2025 homes worth more,2025,tenth 2,net worth,pesos,-4309386
+ECV-2025 homes worth more,2025,tenth 3,households,number,1895314
+ECV-2025 homes worth more,2025,tenth 3,"net worth, all households of the tenth",pesos mn,624797.8
+ECV-2025 homes worth more,2025,tenth 3,net worth,pesos,329654
+ECV-2025 homes worth more,2025,tenth 4,households,number,1895001
+ECV-2025 homes worth more,2025,tenth 4,"net worth, all households of the tenth",pesos mn,6699068.2
+ECV-2025 homes worth more,2025,tenth 4,net worth,pesos,3535126
+ECV-2025 homes worth more,2025,tenth 5,households,number,1895339
+ECV-2025 homes worth more,2025,tenth 5,"net worth, all households of the tenth",pesos mn,21391752.1
+ECV-2025 homes worth more,2025,tenth 5,net worth,pesos,11286507
+ECV-2025 homes worth more,2025,tenth 6,households,number,1895171
+ECV-2025 homes worth more,2025,tenth 6,"net worth, all households of the tenth",pesos mn,70403070.1
+ECV-2025 homes worth more,2025,tenth 6,net worth,pesos,37148659
+ECV-2025 homes worth more,2025,tenth 7,households,number,1895289
+ECV-2025 homes worth more,2025,tenth 7,"net worth, all households of the tenth",pesos mn,156503184.3
+ECV-2025 homes worth more,2025,tenth 7,net worth,pesos,82574857
+ECV-2025 homes worth more,2025,tenth 8,households,number,1895152
+ECV-2025 homes worth more,2025,tenth 8,"net worth, all households of the tenth",pesos mn,325386822.6
+ECV-2025 homes worth more,2025,tenth 8,net worth,pesos,171694294
+ECV-2025 homes worth more,2025,tenth 9,households,number,1895222
+ECV-2025 homes worth more,2025,tenth 9,"net worth, all households of the tenth",pesos mn,677951033.3
+ECV-2025 homes worth more,2025,tenth 9,net worth,pesos,357715828
+ECV-2025 homes worth more,2025,tenth 10,households,number,1895299
+ECV-2025 homes worth more,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2548408302.5
+ECV-2025 homes worth more,2025,tenth 10,net worth,pesos,1344594243
+ECV-2025 homes worth more,2025,all,households below zero,percent,22.37
+ECV-2025 homes worth more,2025,all,"net worth, mean",pesos,198166881
+ECV-2025 homes worth more,2025,all,"net worth, median",pesos,20830464
+ECV-2025 homes worth more,2025,tenth 1,share of net worth,percent,-1.16
+ECV-2025 homes worth more,2025,tenth 2,share of net worth,percent,-0.22
+ECV-2025 homes worth more,2025,bottom half,share of net worth,percent,-0.61
+ECV-2025 homes worth more,2025,top tenth,share of net worth,percent,67.85
+ECV-2025 homes worth more,2025,top 1%,share of net worth,percent,20.34
+ECV-2025 homes worth less,2025,tenth 1,households,number,1895221
+ECV-2025 homes worth less,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-46291596.6
+ECV-2025 homes worth less,2025,tenth 1,net worth,pesos,-24425435
+ECV-2025 homes worth less,2025,tenth 2,households,number,1895237
+ECV-2025 homes worth less,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-9742246.4
+ECV-2025 homes worth less,2025,tenth 2,net worth,pesos,-5140384
+ECV-2025 homes worth less,2025,tenth 3,households,number,1895275
+ECV-2025 homes worth less,2025,tenth 3,"net worth, all households of the tenth",pesos mn,50398.5
+ECV-2025 homes worth less,2025,tenth 3,net worth,pesos,26592
+ECV-2025 homes worth less,2025,tenth 4,households,number,1895190
+ECV-2025 homes worth less,2025,tenth 4,"net worth, all households of the tenth",pesos mn,5374672.0
+ECV-2025 homes worth less,2025,tenth 4,net worth,pesos,2835954
+ECV-2025 homes worth less,2025,tenth 5,households,number,1895231
+ECV-2025 homes worth less,2025,tenth 5,"net worth, all households of the tenth",pesos mn,15629366.8
+ECV-2025 homes worth less,2025,tenth 5,net worth,pesos,8246682
+ECV-2025 homes worth less,2025,tenth 6,households,number,1895214
+ECV-2025 homes worth less,2025,tenth 6,"net worth, all households of the tenth",pesos mn,46824936.2
+ECV-2025 homes worth less,2025,tenth 6,net worth,pesos,24706941
+ECV-2025 homes worth less,2025,tenth 7,households,number,1895220
+ECV-2025 homes worth less,2025,tenth 7,"net worth, all households of the tenth",pesos mn,105095028.0
+ECV-2025 homes worth less,2025,tenth 7,net worth,pesos,55452666
+ECV-2025 homes worth less,2025,tenth 8,households,number,1895257
+ECV-2025 homes worth less,2025,tenth 8,"net worth, all households of the tenth",pesos mn,214906255.3
+ECV-2025 homes worth less,2025,tenth 8,net worth,pesos,113391623
+ECV-2025 homes worth less,2025,tenth 9,households,number,1895129
+ECV-2025 homes worth less,2025,tenth 9,"net worth, all households of the tenth",pesos mn,454652657.8
+ECV-2025 homes worth less,2025,tenth 9,net worth,pesos,239905899
+ECV-2025 homes worth less,2025,tenth 10,households,number,1895316
+ECV-2025 homes worth less,2025,tenth 10,"net worth, all households of the tenth",pesos mn,1714403134.9
+ECV-2025 homes worth less,2025,tenth 10,net worth,pesos,904547341
+ECV-2025 homes worth less,2025,all,households below zero,percent,23.65
+ECV-2025 homes worth less,2025,all,"net worth, mean",pesos,131957803
+ECV-2025 homes worth less,2025,all,"net worth, median",pesos,13676606
+ECV-2025 homes worth less,2025,tenth 1,share of net worth,percent,-1.85
+ECV-2025 homes worth less,2025,tenth 2,share of net worth,percent,-0.39
+ECV-2025 homes worth less,2025,bottom half,share of net worth,percent,-1.4
+ECV-2025 homes worth less,2025,top tenth,share of net worth,percent,68.55
+ECV-2025 homes worth less,2025,top 1%,share of net worth,percent,20.54
+ECV-2025 vehicles worth more,2025,tenth 1,households,number,1895195
+ECV-2025 vehicles worth more,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-41959214.3
+ECV-2025 vehicles worth more,2025,tenth 1,net worth,pesos,-22139788
+ECV-2025 vehicles worth more,2025,tenth 2,households,number,1895212
+ECV-2025 vehicles worth more,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-7363055.3
+ECV-2025 vehicles worth more,2025,tenth 2,net worth,pesos,-3885084
+ECV-2025 vehicles worth more,2025,tenth 3,households,number,1895172
+ECV-2025 vehicles worth more,2025,tenth 3,"net worth, all households of the tenth",pesos mn,970562.2
+ECV-2025 vehicles worth more,2025,tenth 3,net worth,pesos,512124
+ECV-2025 vehicles worth more,2025,tenth 4,households,number,1895422
+ECV-2025 vehicles worth more,2025,tenth 4,"net worth, all households of the tenth",pesos mn,8602464.3
+ECV-2025 vehicles worth more,2025,tenth 4,net worth,pesos,4538548
+ECV-2025 vehicles worth more,2025,tenth 5,households,number,1895116
+ECV-2025 vehicles worth more,2025,tenth 5,"net worth, all households of the tenth",pesos mn,22801309.0
+ECV-2025 vehicles worth more,2025,tenth 5,net worth,pesos,12031617
+ECV-2025 vehicles worth more,2025,tenth 6,households,number,1895204
+ECV-2025 vehicles worth more,2025,tenth 6,"net worth, all households of the tenth",pesos mn,66223787.3
+ECV-2025 vehicles worth more,2025,tenth 6,net worth,pesos,34942832
+ECV-2025 vehicles worth more,2025,tenth 7,households,number,1895240
+ECV-2025 vehicles worth more,2025,tenth 7,"net worth, all households of the tenth",pesos mn,143643347.1
+ECV-2025 vehicles worth more,2025,tenth 7,net worth,pesos,75791650
+ECV-2025 vehicles worth more,2025,tenth 8,households,number,1895349
+ECV-2025 vehicles worth more,2025,tenth 8,"net worth, all households of the tenth",pesos mn,281448691.7
+ECV-2025 vehicles worth more,2025,tenth 8,net worth,pesos,148494415
+ECV-2025 vehicles worth more,2025,tenth 9,households,number,1895161
+ECV-2025 vehicles worth more,2025,tenth 9,"net worth, all households of the tenth",pesos mn,586709448.4
+ECV-2025 vehicles worth more,2025,tenth 9,net worth,pesos,309582981
+ECV-2025 vehicles worth more,2025,tenth 10,households,number,1895222
+ECV-2025 vehicles worth more,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2169604735.2
+ECV-2025 vehicles worth more,2025,tenth 10,net worth,pesos,1144776317
+ECV-2025 vehicles worth more,2025,all,households below zero,percent,21.62
+ECV-2025 vehicles worth more,2025,all,"net worth, mean",pesos,170463939
+ECV-2025 vehicles worth more,2025,all,"net worth, median",pesos,19885122
+ECV-2025 vehicles worth more,2025,tenth 1,share of net worth,percent,-1.3
+ECV-2025 vehicles worth more,2025,tenth 2,share of net worth,percent,-0.23
+ECV-2025 vehicles worth more,2025,bottom half,share of net worth,percent,-0.52
+ECV-2025 vehicles worth more,2025,top tenth,share of net worth,percent,67.16
+ECV-2025 vehicles worth more,2025,top 1%,share of net worth,percent,19.94
+ECV-2025 vehicles worth less,2025,tenth 1,households,number,1895240
+ECV-2025 vehicles worth less,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-46045830.1
+ECV-2025 vehicles worth less,2025,tenth 1,net worth,pesos,-24295517
+ECV-2025 vehicles worth less,2025,tenth 2,households,number,1895262
+ECV-2025 vehicles worth less,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-9765028.4
+ECV-2025 vehicles worth less,2025,tenth 2,net worth,pesos,-5152338
+ECV-2025 vehicles worth less,2025,tenth 3,households,number,1895162
+ECV-2025 vehicles worth less,2025,tenth 3,"net worth, all households of the tenth",pesos mn,-32251.3
+ECV-2025 vehicles worth less,2025,tenth 3,net worth,pesos,-17018
+ECV-2025 vehicles worth less,2025,tenth 4,households,number,1895288
+ECV-2025 vehicles worth less,2025,tenth 4,"net worth, all households of the tenth",pesos mn,4678853.0
+ECV-2025 vehicles worth less,2025,tenth 4,net worth,pesos,2468677
+ECV-2025 vehicles worth less,2025,tenth 5,households,number,1895228
+ECV-2025 vehicles worth less,2025,tenth 5,"net worth, all households of the tenth",pesos mn,16158967.4
+ECV-2025 vehicles worth less,2025,tenth 5,net worth,pesos,8526132
+ECV-2025 vehicles worth less,2025,tenth 6,households,number,1895171
+ECV-2025 vehicles worth less,2025,tenth 6,"net worth, all households of the tenth",pesos mn,52303851.4
+ECV-2025 vehicles worth less,2025,tenth 6,net worth,pesos,27598492
+ECV-2025 vehicles worth less,2025,tenth 7,households,number,1895229
+ECV-2025 vehicles worth less,2025,tenth 7,"net worth, all households of the tenth",pesos mn,122187323.4
+ECV-2025 vehicles worth less,2025,tenth 7,net worth,pesos,64471017
+ECV-2025 vehicles worth less,2025,tenth 8,households,number,1895271
+ECV-2025 vehicles worth less,2025,tenth 8,"net worth, all households of the tenth",pesos mn,261570953.5
+ECV-2025 vehicles worth less,2025,tenth 8,net worth,pesos,138012433
+ECV-2025 vehicles worth less,2025,tenth 9,households,number,1895316
+ECV-2025 vehicles worth less,2025,tenth 9,"net worth, all households of the tenth",pesos mn,551960394.0
+ECV-2025 vehicles worth less,2025,tenth 9,net worth,pesos,291223436
+ECV-2025 vehicles worth less,2025,tenth 10,households,number,1895124
+ECV-2025 vehicles worth less,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2103631363.0
+ECV-2025 vehicles worth less,2025,tenth 10,net worth,pesos,1110022910
+ECV-2025 vehicles worth less,2025,all,households below zero,percent,23.85
+ECV-2025 vehicles worth less,2025,all,"net worth, mean",pesos,161281224
+ECV-2025 vehicles worth less,2025,all,"net worth, median",pesos,15751229
+ECV-2025 vehicles worth less,2025,tenth 1,share of net worth,percent,-1.51
+ECV-2025 vehicles worth less,2025,tenth 2,share of net worth,percent,-0.32
+ECV-2025 vehicles worth less,2025,bottom half,share of net worth,percent,-1.15
+ECV-2025 vehicles worth less,2025,top tenth,share of net worth,percent,68.82
+ECV-2025 vehicles worth less,2025,top 1%,share of net worth,percent,20.77
+ECV-2025 credit reaches all alike,2025,tenth 1,households,number,1895248
+ECV-2025 credit reaches all alike,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-46947542.8
+ECV-2025 credit reaches all alike,2025,tenth 1,net worth,pesos,-24771187
+ECV-2025 credit reaches all alike,2025,tenth 2,households,number,1895233
+ECV-2025 credit reaches all alike,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-13370970.6
+ECV-2025 credit reaches all alike,2025,tenth 2,net worth,pesos,-7055055
+ECV-2025 credit reaches all alike,2025,tenth 3,households,number,1895270
+ECV-2025 credit reaches all alike,2025,tenth 3,"net worth, all households of the tenth",pesos mn,-1088506.7
+ECV-2025 credit reaches all alike,2025,tenth 3,net worth,pesos,-574328
+ECV-2025 credit reaches all alike,2025,tenth 4,households,number,1895197
+ECV-2025 credit reaches all alike,2025,tenth 4,"net worth, all households of the tenth",pesos mn,4748323.3
+ECV-2025 credit reaches all alike,2025,tenth 4,net worth,pesos,2505451
+ECV-2025 credit reaches all alike,2025,tenth 5,households,number,1895146
+ECV-2025 credit reaches all alike,2025,tenth 5,"net worth, all households of the tenth",pesos mn,16884029.8
+ECV-2025 credit reaches all alike,2025,tenth 5,net worth,pesos,8909091
+ECV-2025 credit reaches all alike,2025,tenth 6,households,number,1895299
+ECV-2025 credit reaches all alike,2025,tenth 6,"net worth, all households of the tenth",pesos mn,55629947.9
+ECV-2025 credit reaches all alike,2025,tenth 6,net worth,pesos,29351542
+ECV-2025 credit reaches all alike,2025,tenth 7,households,number,1895175
+ECV-2025 credit reaches all alike,2025,tenth 7,"net worth, all households of the tenth",pesos mn,127718100.3
+ECV-2025 credit reaches all alike,2025,tenth 7,net worth,pesos,67391191
+ECV-2025 credit reaches all alike,2025,tenth 8,households,number,1895260
+ECV-2025 credit reaches all alike,2025,tenth 8,"net worth, all households of the tenth",pesos mn,269034619.3
+ECV-2025 credit reaches all alike,2025,tenth 8,net worth,pesos,141951281
+ECV-2025 credit reaches all alike,2025,tenth 9,households,number,1895167
+ECV-2025 credit reaches all alike,2025,tenth 9,"net worth, all households of the tenth",pesos mn,569284914.9
+ECV-2025 credit reaches all alike,2025,tenth 9,net worth,pesos,300387701
+ECV-2025 credit reaches all alike,2025,tenth 10,households,number,1895295
+ECV-2025 credit reaches all alike,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2146416525.0
+ECV-2025 credit reaches all alike,2025,tenth 10,net worth,pesos,1132497202
+ECV-2025 credit reaches all alike,2025,all,households below zero,percent,25.75
+ECV-2025 credit reaches all alike,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 credit reaches all alike,2025,all,"net worth, median",pesos,15788679
+ECV-2025 credit reaches all alike,2025,tenth 1,share of net worth,percent,-1.5
+ECV-2025 credit reaches all alike,2025,tenth 2,share of net worth,percent,-0.43
+ECV-2025 credit reaches all alike,2025,bottom half,share of net worth,percent,-1.27
+ECV-2025 credit reaches all alike,2025,top tenth,share of net worth,percent,68.61
+ECV-2025 credit reaches all alike,2025,top 1%,share of net worth,percent,20.53
+ECV-2025 debt sizes more even,2025,tenth 1,households,number,1895218
+ECV-2025 debt sizes more even,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-37818181.8
+ECV-2025 debt sizes more even,2025,tenth 1,net worth,pesos,-19954529
+ECV-2025 debt sizes more even,2025,tenth 2,households,number,1895238
+ECV-2025 debt sizes more even,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-9214555.0
+ECV-2025 debt sizes more even,2025,tenth 2,net worth,pesos,-4861951
+ECV-2025 debt sizes more even,2025,tenth 3,households,number,1895286
+ECV-2025 debt sizes more even,2025,tenth 3,"net worth, all households of the tenth",pesos mn,-266345.1
+ECV-2025 debt sizes more even,2025,tenth 3,net worth,pesos,-140530
+ECV-2025 debt sizes more even,2025,tenth 4,households,number,1895117
+ECV-2025 debt sizes more even,2025,tenth 4,"net worth, all households of the tenth",pesos mn,5668105.6
+ECV-2025 debt sizes more even,2025,tenth 4,net worth,pesos,2990900
+ECV-2025 debt sizes more even,2025,tenth 5,households,number,1895329
+ECV-2025 debt sizes more even,2025,tenth 5,"net worth, all households of the tenth",pesos mn,18931022.3
+ECV-2025 debt sizes more even,2025,tenth 5,net worth,pesos,9988250
+ECV-2025 debt sizes more even,2025,tenth 6,households,number,1895220
+ECV-2025 debt sizes more even,2025,tenth 6,"net worth, all households of the tenth",pesos mn,59032642.3
+ECV-2025 debt sizes more even,2025,tenth 6,net worth,pesos,31148181
+ECV-2025 debt sizes more even,2025,tenth 7,households,number,1895207
+ECV-2025 debt sizes more even,2025,tenth 7,"net worth, all households of the tenth",pesos mn,129320425.5
+ECV-2025 debt sizes more even,2025,tenth 7,net worth,pesos,68235509
+ECV-2025 debt sizes more even,2025,tenth 8,households,number,1895123
+ECV-2025 debt sizes more even,2025,tenth 8,"net worth, all households of the tenth",pesos mn,268606003.3
+ECV-2025 debt sizes more even,2025,tenth 8,net worth,pesos,141735368
+ECV-2025 debt sizes more even,2025,tenth 9,households,number,1895387
+ECV-2025 debt sizes more even,2025,tenth 9,"net worth, all households of the tenth",pesos mn,564851787.3
+ECV-2025 debt sizes more even,2025,tenth 9,net worth,pesos,298013911
+ECV-2025 debt sizes more even,2025,tenth 10,households,number,1895164
+ECV-2025 debt sizes more even,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2129198536.1
+ECV-2025 debt sizes more even,2025,tenth 10,net worth,pesos,1123490458
+ECV-2025 debt sizes more even,2025,all,households below zero,percent,24.12
+ECV-2025 debt sizes more even,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 debt sizes more even,2025,all,"net worth, median",pesos,17769065
+ECV-2025 debt sizes more even,2025,tenth 1,share of net worth,percent,-1.21
+ECV-2025 debt sizes more even,2025,tenth 2,share of net worth,percent,-0.29
+ECV-2025 debt sizes more even,2025,bottom half,share of net worth,percent,-0.73
+ECV-2025 debt sizes more even,2025,top tenth,share of net worth,percent,68.06
+ECV-2025 debt sizes more even,2025,top 1%,share of net worth,percent,20.42
+ECV-2025 debt sizes more uneven,2025,tenth 1,households,number,1895210
+ECV-2025 debt sizes more uneven,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-47993574.2
+ECV-2025 debt sizes more uneven,2025,tenth 1,net worth,pesos,-25323618
+ECV-2025 debt sizes more uneven,2025,tenth 2,households,number,1895168
+ECV-2025 debt sizes more uneven,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-8052980.3
+ECV-2025 debt sizes more uneven,2025,tenth 2,net worth,pesos,-4249216
+ECV-2025 debt sizes more uneven,2025,tenth 3,households,number,1895269
+ECV-2025 debt sizes more uneven,2025,tenth 3,"net worth, all households of the tenth",pesos mn,898137.3
+ECV-2025 debt sizes more uneven,2025,tenth 3,net worth,pesos,473884
+ECV-2025 debt sizes more uneven,2025,tenth 4,households,number,1895335
+ECV-2025 debt sizes more uneven,2025,tenth 4,"net worth, all households of the tenth",pesos mn,6830002.4
+ECV-2025 debt sizes more uneven,2025,tenth 4,net worth,pesos,3603586
+ECV-2025 debt sizes more uneven,2025,tenth 5,households,number,1895171
+ECV-2025 debt sizes more uneven,2025,tenth 5,"net worth, all households of the tenth",pesos mn,19237113.2
+ECV-2025 debt sizes more uneven,2025,tenth 5,net worth,pesos,10150597
+ECV-2025 debt sizes more uneven,2025,tenth 6,households,number,1895155
+ECV-2025 debt sizes more uneven,2025,tenth 6,"net worth, all households of the tenth",pesos mn,59325794.1
+ECV-2025 debt sizes more uneven,2025,tenth 6,net worth,pesos,31303929
+ECV-2025 debt sizes more uneven,2025,tenth 7,households,number,1895265
+ECV-2025 debt sizes more uneven,2025,tenth 7,"net worth, all households of the tenth",pesos mn,130419269.0
+ECV-2025 debt sizes more uneven,2025,tenth 7,net worth,pesos,68813209
+ECV-2025 debt sizes more uneven,2025,tenth 8,households,number,1895221
+ECV-2025 debt sizes more uneven,2025,tenth 8,"net worth, all households of the tenth",pesos mn,269979682.8
+ECV-2025 debt sizes more uneven,2025,tenth 8,net worth,pesos,142452895
+ECV-2025 debt sizes more uneven,2025,tenth 9,households,number,1895266
+ECV-2025 debt sizes more uneven,2025,tenth 9,"net worth, all households of the tenth",pesos mn,566572110.4
+ECV-2025 debt sizes more uneven,2025,tenth 9,net worth,pesos,298940729
+ECV-2025 debt sizes more uneven,2025,tenth 10,households,number,1895231
+ECV-2025 debt sizes more uneven,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2131093885.7
+ECV-2025 debt sizes more uneven,2025,tenth 10,net worth,pesos,1124450927
+ECV-2025 debt sizes more uneven,2025,all,households below zero,percent,21.44
+ECV-2025 debt sizes more uneven,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 debt sizes more uneven,2025,all,"net worth, median",pesos,17658655
+ECV-2025 debt sizes more uneven,2025,tenth 1,share of net worth,percent,-1.53
+ECV-2025 debt sizes more uneven,2025,tenth 2,share of net worth,percent,-0.26
+ECV-2025 debt sizes more uneven,2025,bottom half,share of net worth,percent,-0.93
+ECV-2025 debt sizes more uneven,2025,top tenth,share of net worth,percent,68.12
+ECV-2025 debt sizes more uneven,2025,top 1%,share of net worth,percent,20.42
+ECV-2025 debts follow income alone,2025,tenth 1,households,number,1895157
+ECV-2025 debts follow income alone,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-54809707.0
+ECV-2025 debts follow income alone,2025,tenth 1,net worth,pesos,-28920930
+ECV-2025 debts follow income alone,2025,tenth 2,households,number,1895323
+ECV-2025 debts follow income alone,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-16715590.9
+ECV-2025 debts follow income alone,2025,tenth 2,net worth,pesos,-8819391
+ECV-2025 debts follow income alone,2025,tenth 3,households,number,1895175
+ECV-2025 debts follow income alone,2025,tenth 3,"net worth, all households of the tenth",pesos mn,-1380883.8
+ECV-2025 debts follow income alone,2025,tenth 3,net worth,pesos,-728631
+ECV-2025 debts follow income alone,2025,tenth 4,households,number,1895285
+ECV-2025 debts follow income alone,2025,tenth 4,"net worth, all households of the tenth",pesos mn,4839102.6
+ECV-2025 debts follow income alone,2025,tenth 4,net worth,pesos,2553232
+ECV-2025 debts follow income alone,2025,tenth 5,households,number,1895277
+ECV-2025 debts follow income alone,2025,tenth 5,"net worth, all households of the tenth",pesos mn,17345403.6
+ECV-2025 debts follow income alone,2025,tenth 5,net worth,pesos,9151911
+ECV-2025 debts follow income alone,2025,tenth 6,households,number,1895137
+ECV-2025 debts follow income alone,2025,tenth 6,"net worth, all households of the tenth",pesos mn,56773389.8
+ECV-2025 debts follow income alone,2025,tenth 6,net worth,pesos,29957407
+ECV-2025 debts follow income alone,2025,tenth 7,households,number,1895178
+ECV-2025 debts follow income alone,2025,tenth 7,"net worth, all households of the tenth",pesos mn,128528422.7
+ECV-2025 debts follow income alone,2025,tenth 7,net worth,pesos,67818647
+ECV-2025 debts follow income alone,2025,tenth 8,households,number,1895312
+ECV-2025 debts follow income alone,2025,tenth 8,"net worth, all households of the tenth",pesos mn,269739758.1
+ECV-2025 debts follow income alone,2025,tenth 8,net worth,pesos,142319424
+ECV-2025 debts follow income alone,2025,tenth 9,households,number,1895220
+ECV-2025 debts follow income alone,2025,tenth 9,"net worth, all households of the tenth",pesos mn,569925547.2
+ECV-2025 debts follow income alone,2025,tenth 9,net worth,pesos,300717403
+ECV-2025 debts follow income alone,2025,tenth 10,households,number,1895227
+ECV-2025 debts follow income alone,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2154063998.2
+ECV-2025 debts follow income alone,2025,tenth 10,net worth,pesos,1136573368
+ECV-2025 debts follow income alone,2025,all,households below zero,percent,25.57
+ECV-2025 debts follow income alone,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 debts follow income alone,2025,all,"net worth, median",pesos,16384965
+ECV-2025 debts follow income alone,2025,tenth 1,share of net worth,percent,-1.75
+ECV-2025 debts follow income alone,2025,tenth 2,share of net worth,percent,-0.53
+ECV-2025 debts follow income alone,2025,bottom half,share of net worth,percent,-1.62
+ECV-2025 debts follow income alone,2025,top tenth,share of net worth,percent,68.86
+ECV-2025 debts follow income alone,2025,top 1%,share of net worth,percent,20.6
+ECV-2025 supervised lenders only,2025,tenth 1,households,number,1895320
+ECV-2025 supervised lenders only,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-35755821.5
+ECV-2025 supervised lenders only,2025,tenth 1,net worth,pesos,-18865318
+ECV-2025 supervised lenders only,2025,tenth 2,households,number,1895097
+ECV-2025 supervised lenders only,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-4673601.0
+ECV-2025 supervised lenders only,2025,tenth 2,net worth,pesos,-2466154
+ECV-2025 supervised lenders only,2025,tenth 3,households,number,1895223
+ECV-2025 supervised lenders only,2025,tenth 3,"net worth, all households of the tenth",pesos mn,1284425.9
+ECV-2025 supervised lenders only,2025,tenth 3,net worth,pesos,677717
+ECV-2025 supervised lenders only,2025,tenth 4,households,number,1895240
+ECV-2025 supervised lenders only,2025,tenth 4,"net worth, all households of the tenth",pesos mn,7523073.3
+ECV-2025 supervised lenders only,2025,tenth 4,net worth,pesos,3969457
+ECV-2025 supervised lenders only,2025,tenth 5,households,number,1895217
+ECV-2025 supervised lenders only,2025,tenth 5,"net worth, all households of the tenth",pesos mn,21289799.0
+ECV-2025 supervised lenders only,2025,tenth 5,net worth,pesos,11233437
+ECV-2025 supervised lenders only,2025,tenth 6,households,number,1895300
+ECV-2025 supervised lenders only,2025,tenth 6,"net worth, all households of the tenth",pesos mn,64875329.4
+ECV-2025 supervised lenders only,2025,tenth 6,net worth,pesos,34229589
+ECV-2025 supervised lenders only,2025,tenth 7,households,number,1895224
+ECV-2025 supervised lenders only,2025,tenth 7,"net worth, all households of the tenth",pesos mn,137335992.0
+ECV-2025 supervised lenders only,2025,tenth 7,net worth,pesos,72464268
+ECV-2025 supervised lenders only,2025,tenth 8,households,number,1895185
+ECV-2025 supervised lenders only,2025,tenth 8,"net worth, all households of the tenth",pesos mn,278944272.1
+ECV-2025 supervised lenders only,2025,tenth 8,net worth,pesos,147185750
+ECV-2025 supervised lenders only,2025,tenth 9,households,number,1895284
+ECV-2025 supervised lenders only,2025,tenth 9,"net worth, all households of the tenth",pesos mn,577939020.8
+ECV-2025 supervised lenders only,2025,tenth 9,net worth,pesos,304935333
+ECV-2025 supervised lenders only,2025,tenth 10,households,number,1895200
+ECV-2025 supervised lenders only,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2157656850.6
+ECV-2025 supervised lenders only,2025,tenth 10,net worth,pesos,1138485038
+ECV-2025 supervised lenders only,2025,all,households below zero,percent,20.5
+ECV-2025 supervised lenders only,2025,all,"net worth, mean",pesos,169183739
+ECV-2025 supervised lenders only,2025,all,"net worth, median",pesos,19821387
+ECV-2025 supervised lenders only,2025,tenth 1,share of net worth,percent,-1.12
+ECV-2025 supervised lenders only,2025,tenth 2,share of net worth,percent,-0.15
+ECV-2025 supervised lenders only,2025,bottom half,share of net worth,percent,-0.32
+ECV-2025 supervised lenders only,2025,top tenth,share of net worth,percent,67.29
+ECV-2025 supervised lenders only,2025,top 1%,share of net worth,percent,20.08
+ECV-2025 savings spread more evenly,2025,tenth 1,households,number,1895243
+ECV-2025 savings spread more evenly,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-41999440.8
+ECV-2025 savings spread more evenly,2025,tenth 1,net worth,pesos,-22160448
+ECV-2025 savings spread more evenly,2025,tenth 2,households,number,1895197
+ECV-2025 savings spread more evenly,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-6349099.8
+ECV-2025 savings spread more evenly,2025,tenth 2,net worth,pesos,-3350101
+ECV-2025 savings spread more evenly,2025,tenth 3,households,number,1895245
+ECV-2025 savings spread more evenly,2025,tenth 3,"net worth, all households of the tenth",pesos mn,3156660.6
+ECV-2025 savings spread more evenly,2025,tenth 3,net worth,pesos,1665569
+ECV-2025 savings spread more evenly,2025,tenth 4,households,number,1895292
+ECV-2025 savings spread more evenly,2025,tenth 4,"net worth, all households of the tenth",pesos mn,10426413.7
+ECV-2025 savings spread more evenly,2025,tenth 4,net worth,pesos,5501218
+ECV-2025 savings spread more evenly,2025,tenth 5,households,number,1895224
+ECV-2025 savings spread more evenly,2025,tenth 5,"net worth, all households of the tenth",pesos mn,23818356.6
+ECV-2025 savings spread more evenly,2025,tenth 5,net worth,pesos,12567566
+ECV-2025 savings spread more evenly,2025,tenth 6,households,number,1895196
+ECV-2025 savings spread more evenly,2025,tenth 6,"net worth, all households of the tenth",pesos mn,61533101.7
+ECV-2025 savings spread more evenly,2025,tenth 6,net worth,pesos,32467933
+ECV-2025 savings spread more evenly,2025,tenth 7,households,number,1895253
+ECV-2025 savings spread more evenly,2025,tenth 7,"net worth, all households of the tenth",pesos mn,131087795.1
+ECV-2025 savings spread more evenly,2025,tenth 7,net worth,pesos,69166372
+ECV-2025 savings spread more evenly,2025,tenth 8,households,number,1895228
+ECV-2025 savings spread more evenly,2025,tenth 8,"net worth, all households of the tenth",pesos mn,269194598.0
+ECV-2025 savings spread more evenly,2025,tenth 8,net worth,pesos,142038077
+ECV-2025 savings spread more evenly,2025,tenth 9,households,number,1895152
+ECV-2025 savings spread more evenly,2025,tenth 9,"net worth, all households of the tenth",pesos mn,563314004.5
+ECV-2025 savings spread more evenly,2025,tenth 9,net worth,pesos,297239430
+ECV-2025 savings spread more evenly,2025,tenth 10,households,number,1895259
+ECV-2025 savings spread more evenly,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2114127050.9
+ECV-2025 savings spread more evenly,2025,tenth 10,net worth,pesos,1115481877
+ECV-2025 savings spread more evenly,2025,all,households below zero,percent,19.81
+ECV-2025 savings spread more evenly,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 savings spread more evenly,2025,all,"net worth, median",pesos,19614369
+ECV-2025 savings spread more evenly,2025,tenth 1,share of net worth,percent,-1.34
+ECV-2025 savings spread more evenly,2025,tenth 2,share of net worth,percent,-0.2
+ECV-2025 savings spread more evenly,2025,bottom half,share of net worth,percent,-0.35
+ECV-2025 savings spread more evenly,2025,top tenth,share of net worth,percent,67.58
+ECV-2025 savings spread more evenly,2025,top 1%,share of net worth,percent,20.27
+ECV-2025 savings more concentrated,2025,tenth 1,households,number,1895219
+ECV-2025 savings more concentrated,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-46487506.6
+ECV-2025 savings more concentrated,2025,tenth 1,net worth,pesos,-24528832
+ECV-2025 savings more concentrated,2025,tenth 2,households,number,1895185
+ECV-2025 savings more concentrated,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-10602643.7
+ECV-2025 savings more concentrated,2025,tenth 2,net worth,pesos,-5594516
+ECV-2025 savings more concentrated,2025,tenth 3,households,number,1895323
+ECV-2025 savings more concentrated,2025,tenth 3,"net worth, all households of the tenth",pesos mn,-928849.6
+ECV-2025 savings more concentrated,2025,tenth 3,net worth,pesos,-490074
+ECV-2025 savings more concentrated,2025,tenth 4,households,number,1895197
+ECV-2025 savings more concentrated,2025,tenth 4,"net worth, all households of the tenth",pesos mn,2705230.8
+ECV-2025 savings more concentrated,2025,tenth 4,net worth,pesos,1427414
+ECV-2025 savings more concentrated,2025,tenth 5,households,number,1895201
+ECV-2025 savings more concentrated,2025,tenth 5,"net worth, all households of the tenth",pesos mn,13813417.0
+ECV-2025 savings more concentrated,2025,tenth 5,net worth,pesos,7288629
+ECV-2025 savings more concentrated,2025,tenth 6,households,number,1895210
+ECV-2025 savings more concentrated,2025,tenth 6,"net worth, all households of the tenth",pesos mn,54563341.5
+ECV-2025 savings more concentrated,2025,tenth 6,net worth,pesos,28790128
+ECV-2025 savings more concentrated,2025,tenth 7,households,number,1895323
+ECV-2025 savings more concentrated,2025,tenth 7,"net worth, all households of the tenth",pesos mn,126232998.8
+ECV-2025 savings more concentrated,2025,tenth 7,net worth,pesos,66602363
+ECV-2025 savings more concentrated,2025,tenth 8,households,number,1895175
+ECV-2025 savings more concentrated,2025,tenth 8,"net worth, all households of the tenth",pesos mn,266598666.4
+ECV-2025 savings more concentrated,2025,tenth 8,net worth,pesos,140672353
+ECV-2025 savings more concentrated,2025,tenth 9,households,number,1895149
+ECV-2025 savings more concentrated,2025,tenth 9,"net worth, all households of the tenth",pesos mn,564611199.4
+ECV-2025 savings more concentrated,2025,tenth 9,net worth,pesos,297924360
+ECV-2025 savings more concentrated,2025,tenth 10,households,number,1895308
+ECV-2025 savings more concentrated,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2157803586.5
+ECV-2025 savings more concentrated,2025,tenth 10,net worth,pesos,1138497814
+ECV-2025 savings more concentrated,2025,all,households below zero,percent,25.49
+ECV-2025 savings more concentrated,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 savings more concentrated,2025,all,"net worth, median",pesos,14597952
+ECV-2025 savings more concentrated,2025,tenth 1,share of net worth,percent,-1.49
+ECV-2025 savings more concentrated,2025,tenth 2,share of net worth,percent,-0.34
+ECV-2025 savings more concentrated,2025,bottom half,share of net worth,percent,-1.33
+ECV-2025 savings more concentrated,2025,top tenth,share of net worth,percent,68.98
+ECV-2025 savings more concentrated,2025,top 1%,share of net worth,percent,20.98
+ECV-2025 rented homes all with those who report rent,2025,tenth 1,households,number,1895296
+ECV-2025 rented homes all with those who report rent,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-50991418.5
+ECV-2025 rented homes all with those who report rent,2025,tenth 1,net worth,pesos,-26904202
+ECV-2025 rented homes all with those who report rent,2025,tenth 2,households,number,1895185
+ECV-2025 rented homes all with those who report rent,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-10884420.7
+ECV-2025 rented homes all with those who report rent,2025,tenth 2,net worth,pesos,-5743196
+ECV-2025 rented homes all with those who report rent,2025,tenth 3,households,number,1895222
+ECV-2025 rented homes all with those who report rent,2025,tenth 3,"net worth, all households of the tenth",pesos mn,-340159.9
+ECV-2025 rented homes all with those who report rent,2025,tenth 3,net worth,pesos,-179483
+ECV-2025 rented homes all with those who report rent,2025,tenth 4,households,number,1895219
+ECV-2025 rented homes all with those who report rent,2025,tenth 4,"net worth, all households of the tenth",pesos mn,4658386.2
+ECV-2025 rented homes all with those who report rent,2025,tenth 4,net worth,pesos,2457967
+ECV-2025 rented homes all with those who report rent,2025,tenth 5,households,number,1895233
+ECV-2025 rented homes all with those who report rent,2025,tenth 5,"net worth, all households of the tenth",pesos mn,14131850.0
+ECV-2025 rented homes all with those who report rent,2025,tenth 5,net worth,pesos,7456525
+ECV-2025 rented homes all with those who report rent,2025,tenth 6,households,number,1895190
+ECV-2025 rented homes all with those who report rent,2025,tenth 6,"net worth, all households of the tenth",pesos mn,43272558.5
+ECV-2025 rented homes all with those who report rent,2025,tenth 6,net worth,pesos,22832832
+ECV-2025 rented homes all with those who report rent,2025,tenth 7,households,number,1895234
+ECV-2025 rented homes all with those who report rent,2025,tenth 7,"net worth, all households of the tenth",pesos mn,99154519.1
+ECV-2025 rented homes all with those who report rent,2025,tenth 7,net worth,pesos,52317822
+ECV-2025 rented homes all with those who report rent,2025,tenth 8,households,number,1895304
+ECV-2025 rented homes all with those who report rent,2025,tenth 8,"net worth, all households of the tenth",pesos mn,199337309.0
+ECV-2025 rented homes all with those who report rent,2025,tenth 8,net worth,pesos,105174342
+ECV-2025 rented homes all with those who report rent,2025,tenth 9,households,number,1895193
+ECV-2025 rented homes all with those who report rent,2025,tenth 9,"net worth, all households of the tenth",pesos mn,429797747.8
+ECV-2025 rented homes all with those who report rent,2025,tenth 9,net worth,pesos,226783146
+ECV-2025 rented homes all with those who report rent,2025,tenth 10,households,number,1895215
+ECV-2025 rented homes all with those who report rent,2025,tenth 10,"net worth, all households of the tenth",pesos mn,2400173069.1
+ECV-2025 rented homes all with those who report rent,2025,tenth 10,net worth,pesos,1266438649
+ECV-2025 rented homes all with those who report rent,2025,all,households below zero,percent,24.48
+ECV-2025 rented homes all with those who report rent,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 rented homes all with those who report rent,2025,all,"net worth, median",pesos,12261205
+ECV-2025 rented homes all with those who report rent,2025,tenth 1,share of net worth,percent,-1.63
+ECV-2025 rented homes all with those who report rent,2025,tenth 2,share of net worth,percent,-0.35
+ECV-2025 rented homes all with those who report rent,2025,bottom half,share of net worth,percent,-1.39
+ECV-2025 rented homes all with those who report rent,2025,top tenth,share of net worth,percent,76.72
+ECV-2025 rented homes all with those who report rent,2025,top 1%,share of net worth,percent,31.02
+ECV-2025 rented homes spread wider,2025,tenth 1,households,number,1895139
+ECV-2025 rented homes spread wider,2025,tenth 1,"net worth, all households of the tenth",pesos mn,-37995803.8
+ECV-2025 rented homes spread wider,2025,tenth 1,net worth,pesos,-20049085
+ECV-2025 rented homes spread wider,2025,tenth 2,households,number,1895359
+ECV-2025 rented homes spread wider,2025,tenth 2,"net worth, all households of the tenth",pesos mn,-4482954.6
+ECV-2025 rented homes spread wider,2025,tenth 2,net worth,pesos,-2365227
+ECV-2025 rented homes spread wider,2025,tenth 3,households,number,1895110
+ECV-2025 rented homes spread wider,2025,tenth 3,"net worth, all households of the tenth",pesos mn,2767149.6
+ECV-2025 rented homes spread wider,2025,tenth 3,net worth,pesos,1460153
+ECV-2025 rented homes spread wider,2025,tenth 4,households,number,1895348
+ECV-2025 rented homes spread wider,2025,tenth 4,"net worth, all households of the tenth",pesos mn,13234838.8
+ECV-2025 rented homes spread wider,2025,tenth 4,net worth,pesos,6982803
+ECV-2025 rented homes spread wider,2025,tenth 5,households,number,1895163
+ECV-2025 rented homes spread wider,2025,tenth 5,"net worth, all households of the tenth",pesos mn,46887436.5
+ECV-2025 rented homes spread wider,2025,tenth 5,net worth,pesos,24740586
+ECV-2025 rented homes spread wider,2025,tenth 6,households,number,1895241
+ECV-2025 rented homes spread wider,2025,tenth 6,"net worth, all households of the tenth",pesos mn,107307235.7
+ECV-2025 rented homes spread wider,2025,tenth 6,net worth,pesos,56619324
+ECV-2025 rented homes spread wider,2025,tenth 7,households,number,1895236
+ECV-2025 rented homes spread wider,2025,tenth 7,"net worth, all households of the tenth",pesos mn,200805476.7
+ECV-2025 rented homes spread wider,2025,tenth 7,net worth,pesos,105952764
+ECV-2025 rented homes spread wider,2025,tenth 8,households,number,1895201
+ECV-2025 rented homes spread wider,2025,tenth 8,"net worth, all households of the tenth",pesos mn,355569226.0
+ECV-2025 rented homes spread wider,2025,tenth 8,net worth,pesos,187615572
+ECV-2025 rented homes spread wider,2025,tenth 9,households,number,1895171
+ECV-2025 rented homes spread wider,2025,tenth 9,"net worth, all households of the tenth",pesos mn,638985040.0
+ECV-2025 rented homes spread wider,2025,tenth 9,net worth,pesos,337164921
+ECV-2025 rented homes spread wider,2025,tenth 10,households,number,1895324
+ECV-2025 rented homes spread wider,2025,tenth 10,"net worth, all households of the tenth",pesos mn,1805231795.6
+ECV-2025 rented homes spread wider,2025,tenth 10,net worth,pesos,952465937
+ECV-2025 rented homes spread wider,2025,all,households below zero,percent,18.87
+ECV-2025 rented homes spread wider,2025,all,"net worth, mean",pesos,165062342
+ECV-2025 rented homes spread wider,2025,all,"net worth, median",pesos,38941114
+ECV-2025 rented homes spread wider,2025,tenth 1,share of net worth,percent,-1.21
+ECV-2025 rented homes spread wider,2025,tenth 2,share of net worth,percent,-0.14
+ECV-2025 rented homes spread wider,2025,bottom half,share of net worth,percent,0.65
+ECV-2025 rented homes spread wider,2025,top tenth,share of net worth,percent,57.71
+ECV-2025 rented homes spread wider,2025,top 1%,share of net worth,percent,14.72
+ECV-2025,2025,all,"home, total",pesos bn,1445732.4
+ECV-2025,2025,all,"second home, total",pesos bn,198221.9
+ECV-2025,2025,all,"property let, total",pesos bn,1493079.9
+ECV-2025,2025,all,"vehicles, total",pesos bn,204745.3
+ECV-2025,2025,all,"savings, total",pesos bn,246000.0
+ECV-2025,2025,all,"other debt, total",pesos bn,311170.0
+ECV-2025,2025,all,"home loans, total",pesos bn,148300.0
+ECV-2025,2025,all,"net worth, total",pesos bn,3128309.4
+BIS-TC,2025,all,"household credit, 30 September 2025",pesos bn,459468.9
+DANE-CHV,2025,all,"housing loans outstanding, third quarter 2025",pesos bn,148300
+Banrep-box,2026,all,"household credit counted by a credit bureau, March 2026",pesos bn,424200
+Banrep-box,2026,all,share of it with lenders under the financial supervisor,percent,83
+RIF-2025,2025,all,adults with at least one formal credit,percent,51.6
+RIF-2025,2025,all,adults with at least one formal credit,million,20.3
+RIF-2025,2025,"adults, financial lenders",share with a credit card,percent,24.2
+RIF-2025,2025,"adults, financial lenders",share with a consumer loan,percent,19.3
+RIF-2025,2025,"adults, financial lenders",share with a microcredit,percent,5.8
+RIF-2025,2025,"adults, financial lenders",share with a home loan,percent,3.2
+RIF-2025,2025,cities,adults with credit from a financial lender,percent,45.7
+RIF-2025,2025,towns,adults with credit from a financial lender,percent,22.0
+RIF-2025,2025,rural,adults with credit from a financial lender,percent,16.8
+RIF-2025,2025,remote rural,adults with credit from a financial lender,percent,12.0
+Deposits-2025,2025,all,"individuals' term deposits, September 2025",pesos bn,135000
+Deposits-2025,2025,all,"individuals' savings accounts, September 2025",pesos bn,111000
+Deposits-2025,2025,all,people with a term deposit,million,2.2
+DIAN-2021,2021,top 5% of adults,least declared net wealth,pesos mn,162
+DIAN-2021,2021,top 1% of adults,least declared net wealth,pesos mn,649
+DIAN-2021,2021,top 0.1% of adults,least declared net wealth,pesos mn,2784
+DIAN-2021,2021,top 0.01% of adults,least declared net wealth,pesos mn,9579
