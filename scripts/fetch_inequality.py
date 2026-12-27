@@ -235,8 +235,20 @@ def russia():
                       100 * totals[t - 1] / sum(totals), totals[t - 1])
 
 
+def mexico():
+    """Mexico's household finance survey (ENFIH), 2019 and 2023: tenths of net worth on our standard, ranked from INEGI's public records by
+    scripts/enfih_tenths.py (inequality/mexico/figures.csv). The records themselves are not in the repository."""
+    with open(OUT.parent / "mexico" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(int(r["year"]), r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"].startswith("ENFIH-")}
+    for year in (2019, 2023):
+        totals = [value[(year, f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
+        for t in range(1, 11):
+            yield row("mexico", year, t, round(value[(year, f"tenth {t}", "households")]), value[(year, f"tenth {t}", "net worth")],
+                      100 * totals[t - 1] / sum(totals), totals[t - 1])
+
+
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
