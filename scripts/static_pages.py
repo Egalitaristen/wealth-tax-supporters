@@ -191,15 +191,40 @@ def calculator_body(presets):
                  "and the share of GDP. It is arithmetic on sourced wealth data, not a forecast, and the method is on the page. At the top you can pick things such as more teachers or nurses, priced at official national costs, and see whether the tax covers them or how high it would need to be. It is an illustration of scale, not a spending plan. Start from a scheme that a country had or proposed:") + _list(rows))
 
 
-def inequality_body(countries):
+def _money(value, currency):
+    return "not published" if value is None else f"{'−' if value < 0 else ''}{currency} {abs(value):,}"
+
+
+def inequality_body(index):
     rows = []
-    for c in countries.values():
-        year = max(c["years"])
-        n, mean, share, _ = c["years"][year][0]
-        rows.append(f'{h(c["name"])}, {year}: the poorest tenth of {c["unit"]} averages {mean:,} {c["currency"]} net of debts, {share}% of all net wealth ({h(c["source"])})')
+    for c in index:
+        low, group = (c["poorest_mean"], "tenth") if c["poorest_mean"] is not None else (c["fifth_mean"], "fifth")
+        share = "" if c["poorest"] is None else f", {c['poorest']:.1f}% of all net wealth"
+        rows.append(f'{_link("/wealth-inequality/" + c["slug"], c["name"])}, {c["year"]}: the poorest {group} of households averages '
+                    f'{h(_money(low, c["currency"]))} after debts{share}')
     return _page("wealth-inequality", _head("Preliminary", "Wealth Inequality Database",
-                 "What each tenth of households owns after what it owes, with nothing below zero netted away or set to zero. "
-                 "Also our own estimates of the bottom in twenty-one more countries, and the survey's poorest fifth in 22 European countries.") + _list(rows))
+                 "What households own after what they owe, country by country, with every figure traceable to its source. "
+                 + _link("/wealth-inequality/method", "How we measure") + ".") + _list(rows))
+
+
+def inequality_country_body(d):
+    low, group = (d["poorest_mean"], "tenth") if d["poorest_mean"] is not None else (d["fifth_mean"], "fifth")
+    lede = f"The poorest {group} of households averages {h(_money(low, d['currency']))} after debts, {h(d['year'])}."
+    inner = _head("Wealth Inequality Database", d["name"], lede) + f"<p>{h(d['about'])}</p>"
+    if d["means"]:
+        inner += "<h2>Net wealth per household, tenth by tenth</h2>" + _list(
+            f"Tenth {i + 1}: {h(_money(m, d['currency']))}" for i, m in enumerate(d["means"]))
+    used = [r for r in d["sources"] if r["status"] == "used"]
+    if used:
+        inner += "<h2>Sources</h2>" + _list(_link(r["url"], f"{r['publisher']}: {r['title']}") for r in used)
+    return _page("wealth-inequality-country", inner, _link("/wealth-inequality", "Wealth Inequality Database"))
+
+
+def inequality_method_body():
+    return _page("wealth-inequality-method", _head("Wealth Inequality Database", "How we measure",
+                 "Savings, investments, businesses, homes, other property and cars, less all debts, household by household. Pensions, "
+                 "jewellery and household goods are left out.") + _list([_link("/wealth-inequality", "Every country"),
+                 _link("/data/wealth-inequality-tenths.csv", "Download every country, year and tenth (CSV)")]))
 
 
 def changelog_body(days):
