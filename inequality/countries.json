@@ -406,5 +406,32 @@
    "Farm and other business loans are left out, as the farms and firms behind them are.",
    "The survey records just 7.5% of households paying a home loan, and 31.5% buying by card."
   ]
+ },
+ "argentina": {
+  "name": "Argentina",
+  "currency": "ARS",
+  "unit": "households",
+  "kind": "No Argentine survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2026 permanent household survey, the central bank's debt figures and the national accounts' dollar holdings",
+  "computed": true,
+  "modelled": true,
+  "source": "INDEC, Permanent Household Survey (EPH), 2nd quarter 2026, and Banco Central de la República Argentina (our model)",
+  "url": "https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos",
+  "licence": "Source: INDEC (Creative Commons) and BCRA. The model is ours, not theirs",
+  "definitions": {
+   "Homes": "Modelled from the number of rooms and local asking prices",
+   "Bank deposits": "Modelled: the national total shared by income",
+   "Debt": "Bank and non-bank household loans shared out from central bank figures",
+   "Cars and household goods": "Vehicles drawn from a similar household in the 2017–18 spending survey; household goods left out",
+   "Pensions": "Not counted",
+   "Business shares": "Listed shares and funds counted; a business of one's own not counted",
+   "Cash": "Dollars in cash and abroad counted, from the national accounts, among the richer half",
+   "Source type": "Model built on household surveys"
+  },
+  "caveats": [
+   "This is a model, not a measurement, and our lowest grade. No survey asks what a home or a car is worth, or how much is saved or owed.",
+   "About a quarter of the total is dollars and securities held outside local banks. It is estimated, and who holds it is our assumption.",
+   "The household survey covers 31 urban areas; rural households are not in it.",
+   "Debts to family and friends, unpaid bills and unpaid tax are not counted, and businesses of one's own are left out."
+  ]
  }
 }
