@@ -1,0 +1,609 @@
+table,year,group,item,measure,value
+EPH-2026T2,2026,all,households,number,15932302
+EPH-2026T2,2026,all,household records,number,11913
+EPH-2026T2,2026,all,adults,number,34030824
+EPH-2026T2,2026,all,households that own their home,percent,68.6
+EPH-2026T2,2026,all,households that rent,percent,21.0
+EPH-2026T2,2026,all,households borrowing from banks or lenders,percent,16.1
+EPH-2026T2,2026,all,households buying on instalments or credit,percent,49.3
+EPH-2026T2,2026,all,"household income, mean a month",pesos,2021250
+EPH-2026T2,2026,all,adults drawn as borrowers,number,18460439
+EPH-2026T2,2026,all,borrowers' median debt on loans and cards,pesos,981982
+EPH-2026T2,2026,all,share owed by the most indebted 14.5% of borrowers,percent,70.1
+EPH-2026T2,2026,tenth 1,households,number,1593155
+EPH-2026T2,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-6210293.0
+EPH-2026T2,2026,tenth 1,net worth,pesos,-3898110
+EPH-2026T2,2026,tenth 1,household records,number,1076
+EPH-2026T2,2026,tenth 1,households below zero,percent,74.21
+EPH-2026T2,2026,tenth 1,households that own their home,percent,0.1
+EPH-2026T2,2026,tenth 1,home,pesos,13174
+EPH-2026T2,2026,tenth 1,other property,pesos,7498
+EPH-2026T2,2026,tenth 1,vehicles,pesos,827292
+EPH-2026T2,2026,tenth 1,savings,pesos,1888462
+EPH-2026T2,2026,tenth 1,abroad,pesos,0
+EPH-2026T2,2026,tenth 1,loans and cards,pesos,6607196
+EPH-2026T2,2026,tenth 1,home loans,pesos,4253
+EPH-2026T2,2026,tenth 1,vehicle loans,pesos,23089
+EPH-2026T2,2026,tenth 1,yearly income,pesos,16080925
+EPH-2026T2,2026,tenth 2,households,number,1593658
+EPH-2026T2,2026,tenth 2,"net worth, all households of the tenth",pesos mn,4043480.3
+EPH-2026T2,2026,tenth 2,net worth,pesos,2537233
+EPH-2026T2,2026,tenth 2,household records,number,1199
+EPH-2026T2,2026,tenth 2,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 2,households that own their home,percent,0.7
+EPH-2026T2,2026,tenth 2,home,pesos,60903
+EPH-2026T2,2026,tenth 2,other property,pesos,4071
+EPH-2026T2,2026,tenth 2,vehicles,pesos,1513717
+EPH-2026T2,2026,tenth 2,savings,pesos,2472073
+EPH-2026T2,2026,tenth 2,abroad,pesos,0
+EPH-2026T2,2026,tenth 2,loans and cards,pesos,1479795
+EPH-2026T2,2026,tenth 2,home loans,pesos,3968
+EPH-2026T2,2026,tenth 2,vehicle loans,pesos,29768
+EPH-2026T2,2026,tenth 2,yearly income,pesos,18150124
+EPH-2026T2,2026,tenth 3,households,number,1593157
+EPH-2026T2,2026,tenth 3,"net worth, all households of the tenth",pesos mn,28366916.4
+EPH-2026T2,2026,tenth 3,net worth,pesos,17805475
+EPH-2026T2,2026,tenth 3,household records,number,1224
+EPH-2026T2,2026,tenth 3,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 3,households that own their home,percent,14.6
+EPH-2026T2,2026,tenth 3,home,pesos,3323671
+EPH-2026T2,2026,tenth 3,other property,pesos,58080
+EPH-2026T2,2026,tenth 3,vehicles,pesos,12225862
+EPH-2026T2,2026,tenth 3,savings,pesos,5406801
+EPH-2026T2,2026,tenth 3,abroad,pesos,0
+EPH-2026T2,2026,tenth 3,loans and cards,pesos,2836331
+EPH-2026T2,2026,tenth 3,home loans,pesos,147265
+EPH-2026T2,2026,tenth 3,vehicle loans,pesos,225343
+EPH-2026T2,2026,tenth 3,yearly income,pesos,24299124
+EPH-2026T2,2026,tenth 4,households,number,1593178
+EPH-2026T2,2026,tenth 4,"net worth, all households of the tenth",pesos mn,78606588.1
+EPH-2026T2,2026,tenth 4,net worth,pesos,49339479
+EPH-2026T2,2026,tenth 4,household records,number,1549
+EPH-2026T2,2026,tenth 4,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 4,households that own their home,percent,80.0
+EPH-2026T2,2026,tenth 4,home,pesos,40045474
+EPH-2026T2,2026,tenth 4,other property,pesos,462514
+EPH-2026T2,2026,tenth 4,vehicles,pesos,8425641
+EPH-2026T2,2026,tenth 4,savings,pesos,4546408
+EPH-2026T2,2026,tenth 4,abroad,pesos,0
+EPH-2026T2,2026,tenth 4,loans and cards,pesos,3169056
+EPH-2026T2,2026,tenth 4,home loans,pesos,859942
+EPH-2026T2,2026,tenth 4,vehicle loans,pesos,111560
+EPH-2026T2,2026,tenth 4,yearly income,pesos,18296418
+EPH-2026T2,2026,tenth 5,households,number,1593141
+EPH-2026T2,2026,tenth 5,"net worth, all households of the tenth",pesos mn,119403985.5
+EPH-2026T2,2026,tenth 5,net worth,pesos,74948784
+EPH-2026T2,2026,tenth 5,household records,number,1501
+EPH-2026T2,2026,tenth 5,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 5,households that own their home,percent,95.6
+EPH-2026T2,2026,tenth 5,home,pesos,68941288
+EPH-2026T2,2026,tenth 5,other property,pesos,579916
+EPH-2026T2,2026,tenth 5,vehicles,pesos,5783607
+EPH-2026T2,2026,tenth 5,savings,pesos,3774222
+EPH-2026T2,2026,tenth 5,abroad,pesos,0
+EPH-2026T2,2026,tenth 5,loans and cards,pesos,3122738
+EPH-2026T2,2026,tenth 5,home loans,pesos,897726
+EPH-2026T2,2026,tenth 5,vehicle loans,pesos,109785
+EPH-2026T2,2026,tenth 5,yearly income,pesos,16908301
+EPH-2026T2,2026,tenth 6,households,number,1593168
+EPH-2026T2,2026,tenth 6,"net worth, all households of the tenth",pesos mn,158754198.3
+EPH-2026T2,2026,tenth 6,net worth,pesos,99646870
+EPH-2026T2,2026,tenth 6,household records,number,1386
+EPH-2026T2,2026,tenth 6,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 6,households that own their home,percent,98.2
+EPH-2026T2,2026,tenth 6,home,pesos,87651069
+EPH-2026T2,2026,tenth 6,other property,pesos,381275
+EPH-2026T2,2026,tenth 6,vehicles,pesos,8011959
+EPH-2026T2,2026,tenth 6,savings,pesos,3513149
+EPH-2026T2,2026,tenth 6,abroad,pesos,4521282
+EPH-2026T2,2026,tenth 6,loans and cards,pesos,3535966
+EPH-2026T2,2026,tenth 6,home loans,pesos,764453
+EPH-2026T2,2026,tenth 6,vehicle loans,pesos,131444
+EPH-2026T2,2026,tenth 6,yearly income,pesos,18309183
+EPH-2026T2,2026,tenth 7,households,number,1593050
+EPH-2026T2,2026,tenth 7,"net worth, all households of the tenth",pesos mn,193060505.3
+EPH-2026T2,2026,tenth 7,net worth,pesos,121189268
+EPH-2026T2,2026,tenth 7,household records,number,1168
+EPH-2026T2,2026,tenth 7,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 7,households that own their home,percent,98.6
+EPH-2026T2,2026,tenth 7,home,pesos,105517969
+EPH-2026T2,2026,tenth 7,other property,pesos,1409324
+EPH-2026T2,2026,tenth 7,vehicles,pesos,9922904
+EPH-2026T2,2026,tenth 7,savings,pesos,3589430
+EPH-2026T2,2026,tenth 7,abroad,pesos,5498705
+EPH-2026T2,2026,tenth 7,loans and cards,pesos,3671791
+EPH-2026T2,2026,tenth 7,home loans,pesos,908404
+EPH-2026T2,2026,tenth 7,vehicle loans,pesos,168868
+EPH-2026T2,2026,tenth 7,yearly income,pesos,20120303
+EPH-2026T2,2026,tenth 8,households,number,1593499
+EPH-2026T2,2026,tenth 8,"net worth, all households of the tenth",pesos mn,236096635.2
+EPH-2026T2,2026,tenth 8,net worth,pesos,148162412
+EPH-2026T2,2026,tenth 8,household records,number,1159
+EPH-2026T2,2026,tenth 8,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 8,households that own their home,percent,99.3
+EPH-2026T2,2026,tenth 8,home,pesos,126250841
+EPH-2026T2,2026,tenth 8,other property,pesos,1640485
+EPH-2026T2,2026,tenth 8,vehicles,pesos,14067576
+EPH-2026T2,2026,tenth 8,savings,pesos,5415071
+EPH-2026T2,2026,tenth 8,abroad,pesos,6722553
+EPH-2026T2,2026,tenth 8,loans and cards,pesos,4366651
+EPH-2026T2,2026,tenth 8,home loans,pesos,1300895
+EPH-2026T2,2026,tenth 8,vehicle loans,pesos,266568
+EPH-2026T2,2026,tenth 8,yearly income,pesos,25011854
+EPH-2026T2,2026,tenth 9,households,number,1593264
+EPH-2026T2,2026,tenth 9,"net worth, all households of the tenth",pesos mn,309036132.5
+EPH-2026T2,2026,tenth 9,net worth,pesos,193964171
+EPH-2026T2,2026,tenth 9,household records,number,972
+EPH-2026T2,2026,tenth 9,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 9,households that own their home,percent,99.2
+EPH-2026T2,2026,tenth 9,home,pesos,162056396
+EPH-2026T2,2026,tenth 9,other property,pesos,2962651
+EPH-2026T2,2026,tenth 9,vehicles,pesos,17545044
+EPH-2026T2,2026,tenth 9,savings,pesos,9891456
+EPH-2026T2,2026,tenth 9,abroad,pesos,8800706
+EPH-2026T2,2026,tenth 9,loans and cards,pesos,5056947
+EPH-2026T2,2026,tenth 9,home loans,pesos,1845247
+EPH-2026T2,2026,tenth 9,vehicle loans,pesos,389888
+EPH-2026T2,2026,tenth 9,yearly income,pesos,32966134
+EPH-2026T2,2026,tenth 10,households,number,1593033
+EPH-2026T2,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1086985099.0
+EPH-2026T2,2026,tenth 10,net worth,pesos,682336821
+EPH-2026T2,2026,tenth 10,household records,number,679
+EPH-2026T2,2026,tenth 10,households below zero,percent,0.0
+EPH-2026T2,2026,tenth 10,households that own their home,percent,99.5
+EPH-2026T2,2026,tenth 10,home,pesos,250478177
+EPH-2026T2,2026,tenth 10,other property,pesos,51437787
+EPH-2026T2,2026,tenth 10,vehicles,pesos,19749162
+EPH-2026T2,2026,tenth 10,savings,pesos,32050794
+EPH-2026T2,2026,tenth 10,abroad,pesos,339409169
+EPH-2026T2,2026,tenth 10,loans and cards,pesos,6240910
+EPH-2026T2,2026,tenth 10,home loans,pesos,3828462
+EPH-2026T2,2026,tenth 10,vehicle loans,pesos,718896
+EPH-2026T2,2026,tenth 10,yearly income,pesos,52410748
+EPH-2026T2,2026,all,households below zero,percent,7.42
+EPH-2026T2,2026,all,"net worth, mean",pesos,138595367
+EPH-2026T2,2026,all,"net worth, median",pesos,88916402
+EPH-2026T2,2026,tenth 1,share of net worth,percent,-0.28
+EPH-2026T2,2026,tenth 2,share of net worth,percent,0.18
+EPH-2026T2,2026,bottom half,share of net worth,percent,10.15
+EPH-2026T2,2026,top tenth,share of net worth,percent,49.23
+EPH-2026T2,2026,top 1%,share of net worth,percent,24.82
+EPH-2026T2 homes and vehicles worth more,2026,tenth 1,households,number,1593511
+EPH-2026T2 homes and vehicles worth more,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-5926813.1
+EPH-2026T2 homes and vehicles worth more,2026,tenth 1,net worth,pesos,-3719343
+EPH-2026T2 homes and vehicles worth more,2026,tenth 2,households,number,1592749
+EPH-2026T2 homes and vehicles worth more,2026,tenth 2,"net worth, all households of the tenth",pesos mn,4644659.4
+EPH-2026T2 homes and vehicles worth more,2026,tenth 2,net worth,pesos,2916127
+EPH-2026T2 homes and vehicles worth more,2026,tenth 3,households,number,1593878
+EPH-2026T2 homes and vehicles worth more,2026,tenth 3,"net worth, all households of the tenth",pesos mn,34531986.2
+EPH-2026T2 homes and vehicles worth more,2026,tenth 3,net worth,pesos,21665388
+EPH-2026T2 homes and vehicles worth more,2026,tenth 4,households,number,1593148
+EPH-2026T2 homes and vehicles worth more,2026,tenth 4,"net worth, all households of the tenth",pesos mn,97621851.9
+EPH-2026T2 homes and vehicles worth more,2026,tenth 4,net worth,pesos,61276066
+EPH-2026T2 homes and vehicles worth more,2026,tenth 5,households,number,1593217
+EPH-2026T2 homes and vehicles worth more,2026,tenth 5,"net worth, all households of the tenth",pesos mn,149118055.6
+EPH-2026T2 homes and vehicles worth more,2026,tenth 5,net worth,pesos,93595548
+EPH-2026T2 homes and vehicles worth more,2026,tenth 6,households,number,1592888
+EPH-2026T2 homes and vehicles worth more,2026,tenth 6,"net worth, all households of the tenth",pesos mn,196745531.0
+EPH-2026T2 homes and vehicles worth more,2026,tenth 6,net worth,pesos,123515012
+EPH-2026T2 homes and vehicles worth more,2026,tenth 7,households,number,1592929
+EPH-2026T2 homes and vehicles worth more,2026,tenth 7,"net worth, all households of the tenth",pesos mn,239172455.7
+EPH-2026T2 homes and vehicles worth more,2026,tenth 7,net worth,pesos,150146322
+EPH-2026T2 homes and vehicles worth more,2026,tenth 8,households,number,1593656
+EPH-2026T2 homes and vehicles worth more,2026,tenth 8,"net worth, all households of the tenth",pesos mn,291920625.8
+EPH-2026T2 homes and vehicles worth more,2026,tenth 8,net worth,pesos,183176659
+EPH-2026T2 homes and vehicles worth more,2026,tenth 9,households,number,1592991
+EPH-2026T2 homes and vehicles worth more,2026,tenth 9,"net worth, all households of the tenth",pesos mn,380470810.9
+EPH-2026T2 homes and vehicles worth more,2026,tenth 9,net worth,pesos,238840468
+EPH-2026T2 homes and vehicles worth more,2026,tenth 10,households,number,1593334
+EPH-2026T2 homes and vehicles worth more,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1195202282.3
+EPH-2026T2 homes and vehicles worth more,2026,tenth 10,net worth,pesos,750126552
+EPH-2026T2 homes and vehicles worth more,2026,all,households below zero,percent,7.2
+EPH-2026T2 homes and vehicles worth more,2026,all,"net worth, mean",pesos,162154938
+EPH-2026T2 homes and vehicles worth more,2026,all,"net worth, median",pesos,110327180
+EPH-2026T2 homes and vehicles worth more,2026,tenth 1,share of net worth,percent,-0.23
+EPH-2026T2 homes and vehicles worth more,2026,tenth 2,share of net worth,percent,0.18
+EPH-2026T2 homes and vehicles worth more,2026,bottom half,share of net worth,percent,10.84
+EPH-2026T2 homes and vehicles worth more,2026,top tenth,share of net worth,percent,46.26
+EPH-2026T2 homes and vehicles worth more,2026,top 1%,share of net worth,percent,21.75
+EPH-2026T2 homes and vehicles worth less,2026,tenth 1,households,number,1593376
+EPH-2026T2 homes and vehicles worth less,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-6630253.4
+EPH-2026T2 homes and vehicles worth less,2026,tenth 1,net worth,pesos,-4161136
+EPH-2026T2 homes and vehicles worth less,2026,tenth 2,households,number,1592755
+EPH-2026T2 homes and vehicles worth less,2026,tenth 2,"net worth, all households of the tenth",pesos mn,3370854.0
+EPH-2026T2 homes and vehicles worth less,2026,tenth 2,net worth,pesos,2116366
+EPH-2026T2 homes and vehicles worth less,2026,tenth 3,households,number,1593361
+EPH-2026T2 homes and vehicles worth less,2026,tenth 3,"net worth, all households of the tenth",pesos mn,22058155.3
+EPH-2026T2 homes and vehicles worth less,2026,tenth 3,net worth,pesos,13843792
+EPH-2026T2 homes and vehicles worth less,2026,tenth 4,households,number,1593038
+EPH-2026T2 homes and vehicles worth less,2026,tenth 4,"net worth, all households of the tenth",pesos mn,58841301.4
+EPH-2026T2 homes and vehicles worth less,2026,tenth 4,net worth,pesos,36936539
+EPH-2026T2 homes and vehicles worth less,2026,tenth 5,households,number,1593974
+EPH-2026T2 homes and vehicles worth less,2026,tenth 5,"net worth, all households of the tenth",pesos mn,89501308.4
+EPH-2026T2 homes and vehicles worth less,2026,tenth 5,net worth,pesos,56149785
+EPH-2026T2 homes and vehicles worth less,2026,tenth 6,households,number,1592964
+EPH-2026T2 homes and vehicles worth less,2026,tenth 6,"net worth, all households of the tenth",pesos mn,120704228.6
+EPH-2026T2 homes and vehicles worth less,2026,tenth 6,net worth,pesos,75773350
+EPH-2026T2 homes and vehicles worth less,2026,tenth 7,households,number,1593395
+EPH-2026T2 homes and vehicles worth less,2026,tenth 7,"net worth, all households of the tenth",pesos mn,146953683.8
+EPH-2026T2 homes and vehicles worth less,2026,tenth 7,net worth,pesos,92226750
+EPH-2026T2 homes and vehicles worth less,2026,tenth 8,households,number,1593199
+EPH-2026T2 homes and vehicles worth less,2026,tenth 8,"net worth, all households of the tenth",pesos mn,180432032.2
+EPH-2026T2 homes and vehicles worth less,2026,tenth 8,net worth,pesos,113251391
+EPH-2026T2 homes and vehicles worth less,2026,tenth 9,households,number,1593244
+EPH-2026T2 homes and vehicles worth less,2026,tenth 9,"net worth, all households of the tenth",pesos mn,237421978.8
+EPH-2026T2 homes and vehicles worth less,2026,tenth 9,net worth,pesos,149017968
+EPH-2026T2 homes and vehicles worth less,2026,tenth 10,households,number,1592995
+EPH-2026T2 homes and vehicles worth less,2026,tenth 10,"net worth, all households of the tenth",pesos mn,980131760.7
+EPH-2026T2 homes and vehicles worth less,2026,tenth 10,net worth,pesos,615276031
+EPH-2026T2 homes and vehicles worth less,2026,all,households below zero,percent,7.75
+EPH-2026T2 homes and vehicles worth less,2026,all,"net worth, mean",pesos,115035796
+EPH-2026T2 homes and vehicles worth less,2026,all,"net worth, median",pesos,67655849
+EPH-2026T2 homes and vehicles worth less,2026,tenth 1,share of net worth,percent,-0.36
+EPH-2026T2 homes and vehicles worth less,2026,tenth 2,share of net worth,percent,0.18
+EPH-2026T2 homes and vehicles worth less,2026,bottom half,share of net worth,percent,9.12
+EPH-2026T2 homes and vehicles worth less,2026,top tenth,share of net worth,percent,53.48
+EPH-2026T2 homes and vehicles worth less,2026,top 1%,share of net worth,percent,29.2
+EPH-2026T2 borrowing answers ignored,2026,tenth 1,households,number,1593015
+EPH-2026T2 borrowing answers ignored,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-6161272.8
+EPH-2026T2 borrowing answers ignored,2026,tenth 1,net worth,pesos,-3867680
+EPH-2026T2 borrowing answers ignored,2026,tenth 2,households,number,1593405
+EPH-2026T2 borrowing answers ignored,2026,tenth 2,"net worth, all households of the tenth",pesos mn,3992798.9
+EPH-2026T2 borrowing answers ignored,2026,tenth 2,net worth,pesos,2505829
+EPH-2026T2 borrowing answers ignored,2026,tenth 3,households,number,1593475
+EPH-2026T2 borrowing answers ignored,2026,tenth 3,"net worth, all households of the tenth",pesos mn,28369460.9
+EPH-2026T2 borrowing answers ignored,2026,tenth 3,net worth,pesos,17803521
+EPH-2026T2 borrowing answers ignored,2026,tenth 4,households,number,1593277
+EPH-2026T2 borrowing answers ignored,2026,tenth 4,"net worth, all households of the tenth",pesos mn,78544126.4
+EPH-2026T2 borrowing answers ignored,2026,tenth 4,net worth,pesos,49297221
+EPH-2026T2 borrowing answers ignored,2026,tenth 5,households,number,1593143
+EPH-2026T2 borrowing answers ignored,2026,tenth 5,"net worth, all households of the tenth",pesos mn,119362052.9
+EPH-2026T2 borrowing answers ignored,2026,tenth 5,net worth,pesos,74922381
+EPH-2026T2 borrowing answers ignored,2026,tenth 6,households,number,1593376
+EPH-2026T2 borrowing answers ignored,2026,tenth 6,"net worth, all households of the tenth",pesos mn,158726655.5
+EPH-2026T2 borrowing answers ignored,2026,tenth 6,net worth,pesos,99616595
+EPH-2026T2 borrowing answers ignored,2026,tenth 7,households,number,1592776
+EPH-2026T2 borrowing answers ignored,2026,tenth 7,"net worth, all households of the tenth",pesos mn,193043272.3
+EPH-2026T2 borrowing answers ignored,2026,tenth 7,net worth,pesos,121199277
+EPH-2026T2 borrowing answers ignored,2026,tenth 8,households,number,1593443
+EPH-2026T2 borrowing answers ignored,2026,tenth 8,"net worth, all households of the tenth",pesos mn,236098865.3
+EPH-2026T2 borrowing answers ignored,2026,tenth 8,net worth,pesos,148168993
+EPH-2026T2 borrowing answers ignored,2026,tenth 9,households,number,1593307
+EPH-2026T2 borrowing answers ignored,2026,tenth 9,"net worth, all households of the tenth",pesos mn,309048696.7
+EPH-2026T2 borrowing answers ignored,2026,tenth 9,net worth,pesos,193966793
+EPH-2026T2 borrowing answers ignored,2026,tenth 10,households,number,1593086
+EPH-2026T2 borrowing answers ignored,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1087118591.5
+EPH-2026T2 borrowing answers ignored,2026,tenth 10,net worth,pesos,682397964
+EPH-2026T2 borrowing answers ignored,2026,all,households below zero,percent,7.6
+EPH-2026T2 borrowing answers ignored,2026,all,"net worth, mean",pesos,138595367
+EPH-2026T2 borrowing answers ignored,2026,all,"net worth, median",pesos,88883407
+EPH-2026T2 borrowing answers ignored,2026,tenth 1,share of net worth,percent,-0.28
+EPH-2026T2 borrowing answers ignored,2026,tenth 2,share of net worth,percent,0.18
+EPH-2026T2 borrowing answers ignored,2026,bottom half,share of net worth,percent,10.15
+EPH-2026T2 borrowing answers ignored,2026,top tenth,share of net worth,percent,49.23
+EPH-2026T2 borrowing answers ignored,2026,top 1%,share of net worth,percent,24.82
+EPH-2026T2 debt sizes more even,2026,tenth 1,households,number,1593627
+EPH-2026T2 debt sizes more even,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-5405870.2
+EPH-2026T2 debt sizes more even,2026,tenth 1,net worth,pesos,-3392180
+EPH-2026T2 debt sizes more even,2026,tenth 2,households,number,1592735
+EPH-2026T2 debt sizes more even,2026,tenth 2,"net worth, all households of the tenth",pesos mn,3662614.9
+EPH-2026T2 debt sizes more even,2026,tenth 2,net worth,pesos,2299576
+EPH-2026T2 debt sizes more even,2026,tenth 3,households,number,1593407
+EPH-2026T2 debt sizes more even,2026,tenth 3,"net worth, all households of the tenth",pesos mn,27981073.6
+EPH-2026T2 debt sizes more even,2026,tenth 3,net worth,pesos,17560535
+EPH-2026T2 debt sizes more even,2026,tenth 4,households,number,1592534
+EPH-2026T2 debt sizes more even,2026,tenth 4,"net worth, all households of the tenth",pesos mn,78493673.5
+EPH-2026T2 debt sizes more even,2026,tenth 4,net worth,pesos,49288537
+EPH-2026T2 debt sizes more even,2026,tenth 5,households,number,1593431
+EPH-2026T2 debt sizes more even,2026,tenth 5,"net worth, all households of the tenth",pesos mn,119399034.2
+EPH-2026T2 debt sizes more even,2026,tenth 5,net worth,pesos,74932061
+EPH-2026T2 debt sizes more even,2026,tenth 6,households,number,1593240
+EPH-2026T2 debt sizes more even,2026,tenth 6,"net worth, all households of the tenth",pesos mn,158767557.3
+EPH-2026T2 debt sizes more even,2026,tenth 6,net worth,pesos,99650723
+EPH-2026T2 debt sizes more even,2026,tenth 7,households,number,1593783
+EPH-2026T2 debt sizes more even,2026,tenth 7,"net worth, all households of the tenth",pesos mn,193102120.5
+EPH-2026T2 debt sizes more even,2026,tenth 7,net worth,pesos,121159595
+EPH-2026T2 debt sizes more even,2026,tenth 8,households,number,1592906
+EPH-2026T2 debt sizes more even,2026,tenth 8,"net worth, all households of the tenth",pesos mn,235983345.8
+EPH-2026T2 debt sizes more even,2026,tenth 8,net worth,pesos,148146441
+EPH-2026T2 debt sizes more even,2026,tenth 9,households,number,1593445
+EPH-2026T2 debt sizes more even,2026,tenth 9,"net worth, all households of the tenth",pesos mn,308955352.7
+EPH-2026T2 debt sizes more even,2026,tenth 9,net worth,pesos,193891491
+EPH-2026T2 debt sizes more even,2026,tenth 10,households,number,1593194
+EPH-2026T2 debt sizes more even,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1087204345.3
+EPH-2026T2 debt sizes more even,2026,tenth 10,net worth,pesos,682405322
+EPH-2026T2 debt sizes more even,2026,all,households below zero,percent,8.38
+EPH-2026T2 debt sizes more even,2026,all,"net worth, mean",pesos,138595367
+EPH-2026T2 debt sizes more even,2026,all,"net worth, median",pesos,88950475
+EPH-2026T2 debt sizes more even,2026,tenth 1,share of net worth,percent,-0.24
+EPH-2026T2 debt sizes more even,2026,tenth 2,share of net worth,percent,0.17
+EPH-2026T2 debt sizes more even,2026,bottom half,share of net worth,percent,10.15
+EPH-2026T2 debt sizes more even,2026,top tenth,share of net worth,percent,49.24
+EPH-2026T2 debt sizes more even,2026,top 1%,share of net worth,percent,24.83
+EPH-2026T2 debt sizes more uneven,2026,tenth 1,households,number,1593223
+EPH-2026T2 debt sizes more uneven,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-6715021.3
+EPH-2026T2 debt sizes more uneven,2026,tenth 1,net worth,pesos,-4214740
+EPH-2026T2 debt sizes more uneven,2026,tenth 2,households,number,1592947
+EPH-2026T2 debt sizes more uneven,2026,tenth 2,"net worth, all households of the tenth",pesos mn,4323414.0
+EPH-2026T2 debt sizes more uneven,2026,tenth 2,net worth,pesos,2714097
+EPH-2026T2 debt sizes more uneven,2026,tenth 3,households,number,1593284
+EPH-2026T2 debt sizes more uneven,2026,tenth 3,"net worth, all households of the tenth",pesos mn,28667911.0
+EPH-2026T2 debt sizes more uneven,2026,tenth 3,net worth,pesos,17992965
+EPH-2026T2 debt sizes more uneven,2026,tenth 4,households,number,1593552
+EPH-2026T2 debt sizes more uneven,2026,tenth 4,"net worth, all households of the tenth",pesos mn,78669557.1
+EPH-2026T2 debt sizes more uneven,2026,tenth 4,net worth,pesos,49367409
+EPH-2026T2 debt sizes more uneven,2026,tenth 5,households,number,1593579
+EPH-2026T2 debt sizes more uneven,2026,tenth 5,"net worth, all households of the tenth",pesos mn,119460305.0
+EPH-2026T2 debt sizes more uneven,2026,tenth 5,net worth,pesos,74963512
+EPH-2026T2 debt sizes more uneven,2026,tenth 6,households,number,1593060
+EPH-2026T2 debt sizes more uneven,2026,tenth 6,"net worth, all households of the tenth",pesos mn,158751739.5
+EPH-2026T2 debt sizes more uneven,2026,tenth 6,net worth,pesos,99652055
+EPH-2026T2 debt sizes more uneven,2026,tenth 7,households,number,1592876
+EPH-2026T2 debt sizes more uneven,2026,tenth 7,"net worth, all households of the tenth",pesos mn,193096375.1
+EPH-2026T2 debt sizes more uneven,2026,tenth 7,net worth,pesos,121225012
+EPH-2026T2 debt sizes more uneven,2026,tenth 8,households,number,1593310
+EPH-2026T2 debt sizes more uneven,2026,tenth 8,"net worth, all households of the tenth",pesos mn,236092567.7
+EPH-2026T2 debt sizes more uneven,2026,tenth 8,net worth,pesos,148177404
+EPH-2026T2 debt sizes more uneven,2026,tenth 9,households,number,1593303
+EPH-2026T2 debt sizes more uneven,2026,tenth 9,"net worth, all households of the tenth",pesos mn,309054748.1
+EPH-2026T2 debt sizes more uneven,2026,tenth 9,net worth,pesos,193971106
+EPH-2026T2 debt sizes more uneven,2026,tenth 10,households,number,1593166
+EPH-2026T2 debt sizes more uneven,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1086741651.2
+EPH-2026T2 debt sizes more uneven,2026,tenth 10,net worth,pesos,682127104
+EPH-2026T2 debt sizes more uneven,2026,all,households below zero,percent,6.65
+EPH-2026T2 debt sizes more uneven,2026,all,"net worth, mean",pesos,138595367
+EPH-2026T2 debt sizes more uneven,2026,all,"net worth, median",pesos,88955469
+EPH-2026T2 debt sizes more uneven,2026,tenth 1,share of net worth,percent,-0.3
+EPH-2026T2 debt sizes more uneven,2026,tenth 2,share of net worth,percent,0.2
+EPH-2026T2 debt sizes more uneven,2026,bottom half,share of net worth,percent,10.16
+EPH-2026T2 debt sizes more uneven,2026,top tenth,share of net worth,percent,49.22
+EPH-2026T2 debt sizes more uneven,2026,top 1%,share of net worth,percent,24.81
+EPH-2026T2 banks' loans only,2026,tenth 1,households,number,1593204
+EPH-2026T2 banks' loans only,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-4360875.2
+EPH-2026T2 banks' loans only,2026,tenth 1,net worth,pesos,-2737174
+EPH-2026T2 banks' loans only,2026,tenth 2,households,number,1593855
+EPH-2026T2 banks' loans only,2026,tenth 2,"net worth, all households of the tenth",pesos mn,4676199.1
+EPH-2026T2 banks' loans only,2026,tenth 2,net worth,pesos,2933892
+EPH-2026T2 banks' loans only,2026,tenth 3,households,number,1593308
+EPH-2026T2 banks' loans only,2026,tenth 3,"net worth, all households of the tenth",pesos mn,29487890.2
+EPH-2026T2 banks' loans only,2026,tenth 3,net worth,pesos,18507336
+EPH-2026T2 banks' loans only,2026,tenth 4,households,number,1592571
+EPH-2026T2 banks' loans only,2026,tenth 4,"net worth, all households of the tenth",pesos mn,79608285.1
+EPH-2026T2 banks' loans only,2026,tenth 4,net worth,pesos,49987275
+EPH-2026T2 banks' loans only,2026,tenth 5,households,number,1593314
+EPH-2026T2 banks' loans only,2026,tenth 5,"net worth, all households of the tenth",pesos mn,120406910.5
+EPH-2026T2 banks' loans only,2026,tenth 5,net worth,pesos,75570128
+EPH-2026T2 banks' loans only,2026,tenth 6,households,number,1593229
+EPH-2026T2 banks' loans only,2026,tenth 6,"net worth, all households of the tenth",pesos mn,159933477.6
+EPH-2026T2 banks' loans only,2026,tenth 6,net worth,pesos,100383230
+EPH-2026T2 banks' loans only,2026,tenth 7,households,number,1593211
+EPH-2026T2 banks' loans only,2026,tenth 7,"net worth, all households of the tenth",pesos mn,194343643.2
+EPH-2026T2 banks' loans only,2026,tenth 7,net worth,pesos,121982330
+EPH-2026T2 banks' loans only,2026,tenth 8,households,number,1593116
+EPH-2026T2 banks' loans only,2026,tenth 8,"net worth, all households of the tenth",pesos mn,237598439.0
+EPH-2026T2 banks' loans only,2026,tenth 8,net worth,pesos,149140748
+EPH-2026T2 banks' loans only,2026,tenth 9,households,number,1593296
+EPH-2026T2 banks' loans only,2026,tenth 9,"net worth, all households of the tenth",pesos mn,310927415.4
+EPH-2026T2 banks' loans only,2026,tenth 9,net worth,pesos,195147264
+EPH-2026T2 banks' loans only,2026,tenth 10,households,number,1593198
+EPH-2026T2 banks' loans only,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1089421863.0
+EPH-2026T2 banks' loans only,2026,tenth 10,net worth,pesos,683795676
+EPH-2026T2 banks' loans only,2026,all,households below zero,percent,6.35
+EPH-2026T2 banks' loans only,2026,all,"net worth, mean",pesos,139467809
+EPH-2026T2 banks' loans only,2026,all,"net worth, median",pesos,89622681
+EPH-2026T2 banks' loans only,2026,tenth 1,share of net worth,percent,-0.2
+EPH-2026T2 banks' loans only,2026,tenth 2,share of net worth,percent,0.21
+EPH-2026T2 banks' loans only,2026,bottom half,share of net worth,percent,10.34
+EPH-2026T2 banks' loans only,2026,top tenth,share of net worth,percent,49.03
+EPH-2026T2 banks' loans only,2026,top 1%,share of net worth,percent,24.67
+EPH-2026T2 savings spread more evenly,2026,tenth 1,households,number,1592976
+EPH-2026T2 savings spread more evenly,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-4444864.9
+EPH-2026T2 savings spread more evenly,2026,tenth 1,net worth,pesos,-2790289
+EPH-2026T2 savings spread more evenly,2026,tenth 2,households,number,1593739
+EPH-2026T2 savings spread more evenly,2026,tenth 2,"net worth, all households of the tenth",pesos mn,6392273.9
+EPH-2026T2 savings spread more evenly,2026,tenth 2,net worth,pesos,4010866
+EPH-2026T2 savings spread more evenly,2026,tenth 3,households,number,1592546
+EPH-2026T2 savings spread more evenly,2026,tenth 3,"net worth, all households of the tenth",pesos mn,30226650.2
+EPH-2026T2 savings spread more evenly,2026,tenth 3,net worth,pesos,18980077
+EPH-2026T2 savings spread more evenly,2026,tenth 4,households,number,1593753
+EPH-2026T2 savings spread more evenly,2026,tenth 4,"net worth, all households of the tenth",pesos mn,78967048.8
+EPH-2026T2 savings spread more evenly,2026,tenth 4,net worth,pesos,49547846
+EPH-2026T2 savings spread more evenly,2026,tenth 5,households,number,1593072
+EPH-2026T2 savings spread more evenly,2026,tenth 5,"net worth, all households of the tenth",pesos mn,120294698.4
+EPH-2026T2 savings spread more evenly,2026,tenth 5,net worth,pesos,75511159
+EPH-2026T2 savings spread more evenly,2026,tenth 6,households,number,1592962
+EPH-2026T2 savings spread more evenly,2026,tenth 6,"net worth, all households of the tenth",pesos mn,160352212.7
+EPH-2026T2 savings spread more evenly,2026,tenth 6,net worth,pesos,100662934
+EPH-2026T2 savings spread more evenly,2026,tenth 7,households,number,1593108
+EPH-2026T2 savings spread more evenly,2026,tenth 7,"net worth, all households of the tenth",pesos mn,194960210.0
+EPH-2026T2 savings spread more evenly,2026,tenth 7,net worth,pesos,122377293
+EPH-2026T2 savings spread more evenly,2026,tenth 8,households,number,1593713
+EPH-2026T2 savings spread more evenly,2026,tenth 8,"net worth, all households of the tenth",pesos mn,237932695.2
+EPH-2026T2 savings spread more evenly,2026,tenth 8,net worth,pesos,149294536
+EPH-2026T2 savings spread more evenly,2026,tenth 9,households,number,1593051
+EPH-2026T2 savings spread more evenly,2026,tenth 9,"net worth, all households of the tenth",pesos mn,309660550.4
+EPH-2026T2 savings spread more evenly,2026,tenth 9,net worth,pesos,194382009
+EPH-2026T2 savings spread more evenly,2026,tenth 10,households,number,1593381
+EPH-2026T2 savings spread more evenly,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1073801772.9
+EPH-2026T2 savings spread more evenly,2026,tenth 10,net worth,pesos,673914125
+EPH-2026T2 savings spread more evenly,2026,all,households below zero,percent,5.25
+EPH-2026T2 savings spread more evenly,2026,all,"net worth, mean",pesos,138595367
+EPH-2026T2 savings spread more evenly,2026,all,"net worth, median",pesos,89792627
+EPH-2026T2 savings spread more evenly,2026,tenth 1,share of net worth,percent,-0.2
+EPH-2026T2 savings spread more evenly,2026,tenth 2,share of net worth,percent,0.29
+EPH-2026T2 savings spread more evenly,2026,bottom half,share of net worth,percent,10.48
+EPH-2026T2 savings spread more evenly,2026,top tenth,share of net worth,percent,48.63
+EPH-2026T2 savings spread more evenly,2026,top 1%,share of net worth,percent,24.57
+EPH-2026T2 savings more concentrated,2026,tenth 1,households,number,1593515
+EPH-2026T2 savings more concentrated,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-8520504.5
+EPH-2026T2 savings more concentrated,2026,tenth 1,net worth,pesos,-5346989
+EPH-2026T2 savings more concentrated,2026,tenth 2,households,number,1593295
+EPH-2026T2 savings more concentrated,2026,tenth 2,"net worth, all households of the tenth",pesos mn,1401350.6
+EPH-2026T2 savings more concentrated,2026,tenth 2,net worth,pesos,879530
+EPH-2026T2 savings more concentrated,2026,tenth 3,households,number,1592857
+EPH-2026T2 savings more concentrated,2026,tenth 3,"net worth, all households of the tenth",pesos mn,23902855.3
+EPH-2026T2 savings more concentrated,2026,tenth 3,net worth,pesos,15006277
+EPH-2026T2 savings more concentrated,2026,tenth 4,households,number,1593167
+EPH-2026T2 savings more concentrated,2026,tenth 4,"net worth, all households of the tenth",pesos mn,76285538.3
+EPH-2026T2 savings more concentrated,2026,tenth 4,net worth,pesos,47882963
+EPH-2026T2 savings more concentrated,2026,tenth 5,households,number,1593214
+EPH-2026T2 savings more concentrated,2026,tenth 5,"net worth, all households of the tenth",pesos mn,117575097.2
+EPH-2026T2 savings more concentrated,2026,tenth 5,net worth,pesos,73797447
+EPH-2026T2 savings more concentrated,2026,tenth 6,households,number,1593399
+EPH-2026T2 savings more concentrated,2026,tenth 6,"net worth, all households of the tenth",pesos mn,156609017.3
+EPH-2026T2 savings more concentrated,2026,tenth 6,net worth,pesos,98286138
+EPH-2026T2 savings more concentrated,2026,tenth 7,households,number,1593142
+EPH-2026T2 savings more concentrated,2026,tenth 7,"net worth, all households of the tenth",pesos mn,190212674.8
+EPH-2026T2 savings more concentrated,2026,tenth 7,net worth,pesos,119394704
+EPH-2026T2 savings more concentrated,2026,tenth 8,households,number,1593256
+EPH-2026T2 savings more concentrated,2026,tenth 8,"net worth, all households of the tenth",pesos mn,231923927.7
+EPH-2026T2 savings more concentrated,2026,tenth 8,net worth,pesos,145566031
+EPH-2026T2 savings more concentrated,2026,tenth 9,households,number,1593854
+EPH-2026T2 savings more concentrated,2026,tenth 9,"net worth, all households of the tenth",pesos mn,303805061.2
+EPH-2026T2 savings more concentrated,2026,tenth 9,net worth,pesos,190610361
+EPH-2026T2 savings more concentrated,2026,tenth 10,households,number,1592605
+EPH-2026T2 savings more concentrated,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1114948229.7
+EPH-2026T2 savings more concentrated,2026,tenth 10,net worth,pesos,700078481
+EPH-2026T2 savings more concentrated,2026,all,households below zero,percent,10.86
+EPH-2026T2 savings more concentrated,2026,all,"net worth, mean",pesos,138595367
+EPH-2026T2 savings more concentrated,2026,all,"net worth, median",pesos,87809610
+EPH-2026T2 savings more concentrated,2026,tenth 1,share of net worth,percent,-0.39
+EPH-2026T2 savings more concentrated,2026,tenth 2,share of net worth,percent,0.06
+EPH-2026T2 savings more concentrated,2026,bottom half,share of net worth,percent,9.54
+EPH-2026T2 savings more concentrated,2026,top tenth,share of net worth,percent,50.49
+EPH-2026T2 savings more concentrated,2026,top 1%,share of net worth,percent,26.0
+EPH-2026T2 half the holdings abroad,2026,tenth 1,households,number,1593155
+EPH-2026T2 half the holdings abroad,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-6210293.0
+EPH-2026T2 half the holdings abroad,2026,tenth 1,net worth,pesos,-3898110
+EPH-2026T2 half the holdings abroad,2026,tenth 2,households,number,1593658
+EPH-2026T2 half the holdings abroad,2026,tenth 2,"net worth, all households of the tenth",pesos mn,4043480.3
+EPH-2026T2 half the holdings abroad,2026,tenth 2,net worth,pesos,2537233
+EPH-2026T2 half the holdings abroad,2026,tenth 3,households,number,1593157
+EPH-2026T2 half the holdings abroad,2026,tenth 3,"net worth, all households of the tenth",pesos mn,28366916.4
+EPH-2026T2 half the holdings abroad,2026,tenth 3,net worth,pesos,17805475
+EPH-2026T2 half the holdings abroad,2026,tenth 4,households,number,1593178
+EPH-2026T2 half the holdings abroad,2026,tenth 4,"net worth, all households of the tenth",pesos mn,78606588.1
+EPH-2026T2 half the holdings abroad,2026,tenth 4,net worth,pesos,49339479
+EPH-2026T2 half the holdings abroad,2026,tenth 5,households,number,1593141
+EPH-2026T2 half the holdings abroad,2026,tenth 5,"net worth, all households of the tenth",pesos mn,119403985.5
+EPH-2026T2 half the holdings abroad,2026,tenth 5,net worth,pesos,74948784
+EPH-2026T2 half the holdings abroad,2026,tenth 6,households,number,1593168
+EPH-2026T2 half the holdings abroad,2026,tenth 6,"net worth, all households of the tenth",pesos mn,155152617.9
+EPH-2026T2 half the holdings abroad,2026,tenth 6,net worth,pesos,97386230
+EPH-2026T2 half the holdings abroad,2026,tenth 7,households,number,1593050
+EPH-2026T2 half the holdings abroad,2026,tenth 7,"net worth, all households of the tenth",pesos mn,188680651.0
+EPH-2026T2 half the holdings abroad,2026,tenth 7,net worth,pesos,118439916
+EPH-2026T2 half the holdings abroad,2026,tenth 8,households,number,1593499
+EPH-2026T2 half the holdings abroad,2026,tenth 8,"net worth, all households of the tenth",pesos mn,230740444.9
+EPH-2026T2 half the holdings abroad,2026,tenth 8,net worth,pesos,144801136
+EPH-2026T2 half the holdings abroad,2026,tenth 9,households,number,1593264
+EPH-2026T2 half the holdings abroad,2026,tenth 9,"net worth, all households of the tenth",pesos mn,302025208.4
+EPH-2026T2 half the holdings abroad,2026,tenth 9,net worth,pesos,189563818
+EPH-2026T2 half the holdings abroad,2026,tenth 10,households,number,1593033
+EPH-2026T2 half the holdings abroad,2026,tenth 10,"net worth, all households of the tenth",pesos mn,816640089.2
+EPH-2026T2 half the holdings abroad,2026,tenth 10,net worth,pesos,512632237
+EPH-2026T2 half the holdings abroad,2026,all,households below zero,percent,7.42
+EPH-2026T2 half the holdings abroad,2026,all,"net worth, mean",pesos,120349821
+EPH-2026T2 half the holdings abroad,2026,all,"net worth, median",pesos,86899193
+EPH-2026T2 half the holdings abroad,2026,tenth 1,share of net worth,percent,-0.32
+EPH-2026T2 half the holdings abroad,2026,tenth 2,share of net worth,percent,0.21
+EPH-2026T2 half the holdings abroad,2026,bottom half,share of net worth,percent,11.69
+EPH-2026T2 half the holdings abroad,2026,top tenth,share of net worth,percent,42.59
+EPH-2026T2 half the holdings abroad,2026,top 1%,share of net worth,percent,17.21
+EPH-2026T2 holdings abroad spread wider,2026,tenth 1,households,number,1593155
+EPH-2026T2 holdings abroad spread wider,2026,tenth 1,"net worth, all households of the tenth",pesos mn,-6210293.0
+EPH-2026T2 holdings abroad spread wider,2026,tenth 1,net worth,pesos,-3898110
+EPH-2026T2 holdings abroad spread wider,2026,tenth 2,households,number,1593658
+EPH-2026T2 holdings abroad spread wider,2026,tenth 2,"net worth, all households of the tenth",pesos mn,4043480.3
+EPH-2026T2 holdings abroad spread wider,2026,tenth 2,net worth,pesos,2537233
+EPH-2026T2 holdings abroad spread wider,2026,tenth 3,households,number,1593157
+EPH-2026T2 holdings abroad spread wider,2026,tenth 3,"net worth, all households of the tenth",pesos mn,28366916.4
+EPH-2026T2 holdings abroad spread wider,2026,tenth 3,net worth,pesos,17805475
+EPH-2026T2 holdings abroad spread wider,2026,tenth 4,households,number,1593178
+EPH-2026T2 holdings abroad spread wider,2026,tenth 4,"net worth, all households of the tenth",pesos mn,78606588.1
+EPH-2026T2 holdings abroad spread wider,2026,tenth 4,net worth,pesos,49339479
+EPH-2026T2 holdings abroad spread wider,2026,tenth 5,households,number,1593141
+EPH-2026T2 holdings abroad spread wider,2026,tenth 5,"net worth, all households of the tenth",pesos mn,119403985.5
+EPH-2026T2 holdings abroad spread wider,2026,tenth 5,net worth,pesos,74948784
+EPH-2026T2 holdings abroad spread wider,2026,tenth 6,households,number,1593168
+EPH-2026T2 holdings abroad spread wider,2026,tenth 6,"net worth, all households of the tenth",pesos mn,172131496.9
+EPH-2026T2 holdings abroad spread wider,2026,tenth 6,net worth,pesos,108043536
+EPH-2026T2 holdings abroad spread wider,2026,tenth 7,households,number,1593050
+EPH-2026T2 holdings abroad spread wider,2026,tenth 7,"net worth, all households of the tenth",pesos mn,209328535.7
+EPH-2026T2 holdings abroad spread wider,2026,tenth 7,net worth,pesos,131401148
+EPH-2026T2 holdings abroad spread wider,2026,tenth 8,households,number,1593499
+EPH-2026T2 holdings abroad spread wider,2026,tenth 8,"net worth, all households of the tenth",pesos mn,255991056.5
+EPH-2026T2 holdings abroad spread wider,2026,tenth 8,net worth,pesos,160647154
+EPH-2026T2 holdings abroad spread wider,2026,tenth 9,households,number,1593264
+EPH-2026T2 holdings abroad spread wider,2026,tenth 9,"net worth, all households of the tenth",pesos mn,335076707.6
+EPH-2026T2 holdings abroad spread wider,2026,tenth 9,net worth,pesos,210308339
+EPH-2026T2 holdings abroad spread wider,2026,tenth 10,households,number,1593033
+EPH-2026T2 holdings abroad spread wider,2026,tenth 10,"net worth, all households of the tenth",pesos mn,1011404773.7
+EPH-2026T2 holdings abroad spread wider,2026,tenth 10,net worth,pesos,634892529
+EPH-2026T2 holdings abroad spread wider,2026,all,households below zero,percent,7.42
+EPH-2026T2 holdings abroad spread wider,2026,all,"net worth, mean",pesos,138595367
+EPH-2026T2 holdings abroad spread wider,2026,all,"net worth, median",pesos,96408893
+EPH-2026T2 holdings abroad spread wider,2026,tenth 1,share of net worth,percent,-0.28
+EPH-2026T2 holdings abroad spread wider,2026,tenth 2,share of net worth,percent,0.18
+EPH-2026T2 holdings abroad spread wider,2026,bottom half,share of net worth,percent,10.15
+EPH-2026T2 holdings abroad spread wider,2026,top tenth,share of net worth,percent,45.8
+EPH-2026T2 holdings abroad spread wider,2026,top 1%,share of net worth,percent,18.24
+EPH-2026T2,2026,all,"home, total",pesos bn,1345183.4
+EPH-2026T2,2026,all,"other property, total",pesos bn,93900.8
+EPH-2026T2,2026,all,"vehicles, total",pesos bn,156249.4
+EPH-2026T2,2026,all,"savings, total",pesos bn,115580.0
+EPH-2026T2,2026,all,"abroad, total",pesos bn,581387.1
+EPH-2026T2,2026,all,"loans and cards, total",pesos bn,63867.1
+EPH-2026T2,2026,all,"home loans, total",pesos bn,16824.8
+EPH-2026T2,2026,all,"vehicle loans, total",pesos bn,3465.5
+EPH-2026T2,2026,all,"net worth, total",pesos bn,2208143.2
+BCRA-bancos,2026,all,"banks' household personal loans, June 2026",pesos bn,21861.7
+BCRA-bancos,2026,all,"banks' household home loans, June 2026",pesos bn,16824.8
+BCRA-bancos,2026,all,"banks' household vehicle loans, June 2026",pesos bn,3465.5
+BCRA-bancos,2026,all,"banks' household credit cards, June 2026",pesos bn,23275.9
+BCRA-bancos,2026,all,"banks' household other loans, June 2026",pesos bn,4829.5
+BCRA-bancos,2026,all,"banks' household loans classed as in default, June 2026",percent,12.77
+BCRA-PNFC,2026,all,"loans by lenders other than banks, February 2026",pesos bn,13900
+BCRA-IIF,2026,all,"individuals' savings and investments, June 2026",pesos bn,115580
+BCRA-IIF,2026,all,"people with credit, June 2026",million,20.54
+BCRA-IIF,2026,employees,adults with credit,million,8.03
+BCRA-IIF,2026,employees,adults without credit,million,1.54
+BCRA-IIF,2026,employees,owed,pesos bn,54533.7
+BCRA-IIF,2026,retired,adults with credit,million,2.25
+BCRA-IIF,2026,retired,adults without credit,million,4.14
+BCRA-IIF,2026,retired,owed,pesos bn,5130.51
+BCRA-IIF,2026,self-employed,adults with credit,million,2.5
+BCRA-IIF,2026,self-employed,adults without credit,million,1.32
+BCRA-IIF,2026,self-employed,owed,pesos bn,19763.0
+BCRA-IIF,2026,no registered income,adults with credit,million,7.42
+BCRA-IIF,2026,no registered income,adults without credit,million,13.38
+BCRA-IIF,2026,no registered income,owed,pesos bn,15129.9
+INDEC-PII,2026,all,"currency and deposits of those other than banks and government, abroad or in cash, 30 September 2026",USD bn,262.645
+INDEC-PII,2026,all,"foreign securities of the same holders, 30 September 2026",USD bn,129.654
+Rate-2026,2026,all,"pesos to the US dollar, wholesale, 30 June 2026",pesos,1482
+Censo-2022,2022,all,households,number,15932302
+BIS-TC,2026,all,"household credit, 30 June 2026",pesos bn,53866.7
+Debtors-2026,2026,adults in default,"median debt, June 2026",pesos,643000
+Debtors-2026,2026,adults in default,share owed by the most indebted 14.5%,percent,73
+Debtors-2026,2026,adults in default,number,million,5.86
+TuLugar-2026,2026,city of Buenos Aires,"median asking price a square metre, homes",USD,2375
+TuLugar-2026,2026,Buenos Aires province,"median asking price a square metre, homes",USD,1557
+TuLugar-2026,2026,Santa Fe,"median asking price a square metre, homes",USD,1745
+TuLugar-2026,2026,Salta,"median asking price a square metre, homes",USD,1488
+TuLugar-2026,2026,Santiago del Estero,"median asking price a square metre, homes",USD,1211
+TuLugar-2026,2026,Tucumán,"median asking price a square metre, homes",USD,1036
+TuLugar-2026,2026,Chaco,"median asking price a square metre, homes",USD,986
+TuLugar-2026,2026,Mendoza,"median asking price a square metre, homes",USD,1061
+TuLugar-2026,2026,San Juan,"median asking price a square metre, homes",USD,1181
+TuLugar-2026,2026,Neuquén,"median asking price a square metre, homes",USD,2551
+TuLugar-2026,2026,Río Negro,"median asking price a square metre, homes",USD,2600
+TuLugar-2026,2026,Santa Cruz,"median asking price a square metre, homes",USD,1141
+Zonaprop-2026,2026,Greater Buenos Aires north,"asking price a square metre, June 2026",USD,2404
+Zonaprop-2026,2026,Greater Buenos Aires west,"asking price a square metre, June 2026",USD,1577
+Zonaprop-2026,2026,Greater Buenos Aires south,"asking price a square metre, June 2026",USD,1665
+ARCA-2024,2023,wealth tax returns,returns,number,789169
+ARCA-2024,2023,wealth tax returns,"assets declared, end-2023 pesos",pesos bn,55598.4
+ARCA-2024,2023,wealth tax returns,"of which abroad, end-2023 pesos",pesos bn,14717.4
+Amnesty-2016,2016,all,assets disclosed in the amnesty,USD bn,116.8
+ENGHo-2018,2018,all,households with a car or pickup,percent,49.2
+ENGHo-2018,2018,all,households with a motorcycle,percent,17.4
