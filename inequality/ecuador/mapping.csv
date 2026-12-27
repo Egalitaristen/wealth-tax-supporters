@@ -1,0 +1,15 @@
+component,standard,household_survey,deviation,effect
+Homes,Counted at market value,"A year of the rent the owner says it would pay, times 17.4, the ratio the survey's buyers paid",Estimated from rent,"USD 3,930 a household in the poorest tenth"
+"Further homes and premises, homes let or lent",Counted at market value,"Those reported at the typical value nearby, the rest drawn among richer households",Partly shared out by assumption,"USD 1,122 a household in the poorest tenth"
+"Land, farmed or not",Counted at market value,Each plot at the middle price paid for a plot,One price for all plots,USD 563 a household in the poorest tenth
+"Cars, motorcycles and business vehicles",Counted,"The middle price paid for the kind, less a tenth a year","Typical price, not market value","USD 1,598 a household in the poorest tenth"
+Bank and cooperative deposits,Counted,People's totals shared among adults with an account,Amounts not asked,"USD 2,826 a household in the poorest tenth"
+"Severance funds, pensions",Left out,Left out,None,
+"Shares, bonds and funds",Counted,Not measured,Left out,The top is understated
+"Businesses of one's own, livestock and farm equipment",Counted,Not measured,Left out,The top and the countryside are understated
+Consumer and social security personal loans,Debt,National totals shared by the repayments and loans households report,"Shared out, not asked","USD 16,916 a household in the poorest tenth"
+Home loans,Debt,"Banks, cooperatives and the social security bank, to those paying off a home and further owners","Shared out, partly drawn","USD 2,090 a household in the poorest tenth"
+Microcredit and business loans,Debt,Left out with the businesses they fund; counted in one end of the range,Left out,The bottom would be deeper
+"Debts to family and moneylenders, unpaid bills",Debt,Not measured,Left out,The bottom would be deeper
+Unpaid tax,"Debt, on record less write-offs",No total for individuals found,Left out,The bottom would be a little deeper
+Household goods,Left out,Left out,None,
