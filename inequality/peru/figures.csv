@@ -1,0 +1,708 @@
+table,year,group,item,measure,value
+ENAHO-2025,2025,all,households,number,10712450
+ENAHO-2025,2025,all,household records,number,33702
+ENAHO-2025,2025,all,adults,number,25197133
+ENAHO-2025,2025,all,households that own their home,percent,74.0
+ENAHO-2025,2025,all,households that rent,percent,10.3
+ENAHO-2025,2025,all,households paying instalments on their home,percent,0.6
+ENAHO-2025,2025,all,median home value of owners,soles,43737
+ENAHO-2025,2025,all,value of homes rented or lent,soles mn,231588.2
+ENAHO-2025,2025,all,rent received a year,soles mn,6588.8
+ENAHO-2025,2025,all,households that receive rent,percent,5.5
+ENAHO-2025,2025,all,households with a car,percent,11.9
+ENAHO-2025,2025,all,households with a motorcycle,percent,11.7
+ENAHO-2025,2025,all,households with a tricycle,percent,0.8
+ENAHO-2025,2025,all,households with a mototaxi,percent,7.1
+ENAHO-2025,2025,all,households with a truck,percent,0.4
+ENAHO-2025,2025,all,households with animals,percent,22.5
+ENAHO-2025,2025,all,adults with a savings account,percent,56.3
+ENAHO-2025,2025,all,adults with a term deposit,percent,0.7
+ENAHO-2025,2025,all,adults with a current account,percent,4.3
+ENAHO-2025,2025,all,adults with a credit card,percent,6.8
+ENAHO-2025,2025,all,adults with a loan,percent,9.1
+ENAHO-2025,2025,all,"household income, mean a year",soles,41276
+ENAHO-2025,2025,all,adults drawn as borrowers,number,4979331
+ENAHO-2025,2025,all,households with a home loan as modelled,number,300472
+ENAHO-2025,2025,all,value added to mortgaged homes,soles mn,37290.4
+ENAHO-2025,2025,all,adults with a term deposit as modelled,number,947558
+ENAHO-2025,2025,all,"adults with over 118,300 soles in deposits as modelled",number,276303
+ENAHO-2025,2025,all,share of deposits held by them as modelled,percent,55.6
+ENAHO-2025,2025,tenth 1,households,number,1071247
+ENAHO-2025,2025,tenth 1,"net worth, all households of the tenth",soles mn,-7927.319
+ENAHO-2025,2025,tenth 1,net worth,soles,-7400
+ENAHO-2025,2025,tenth 1,household records,number,3214
+ENAHO-2025,2025,tenth 1,households below zero,percent,54.14
+ENAHO-2025,2025,tenth 1,households that own their home,percent,13.5
+ENAHO-2025,2025,tenth 1,households in the countryside,percent,11.5
+ENAHO-2025,2025,tenth 1,home,soles,5619
+ENAHO-2025,2025,tenth 1,property let,soles,501
+ENAHO-2025,2025,tenth 1,vehicles,soles,848
+ENAHO-2025,2025,tenth 1,animals,soles,177
+ENAHO-2025,2025,tenth 1,savings,soles,2167
+ENAHO-2025,2025,tenth 1,other debt,soles,14241
+ENAHO-2025,2025,tenth 1,home loans,soles,2472
+ENAHO-2025,2025,tenth 1,yearly income,soles,33919
+ENAHO-2025,2025,tenth 2,households,number,1071291
+ENAHO-2025,2025,tenth 2,"net worth, all households of the tenth",soles mn,2630.493
+ENAHO-2025,2025,tenth 2,net worth,soles,2455
+ENAHO-2025,2025,tenth 2,household records,number,3417
+ENAHO-2025,2025,tenth 2,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 2,households that own their home,percent,22.7
+ENAHO-2025,2025,tenth 2,households in the countryside,percent,26.8
+ENAHO-2025,2025,tenth 2,home,soles,2174
+ENAHO-2025,2025,tenth 2,property let,soles,109
+ENAHO-2025,2025,tenth 2,vehicles,soles,571
+ENAHO-2025,2025,tenth 2,animals,soles,355
+ENAHO-2025,2025,tenth 2,savings,soles,1723
+ENAHO-2025,2025,tenth 2,other debt,soles,2080
+ENAHO-2025,2025,tenth 2,home loans,soles,398
+ENAHO-2025,2025,tenth 2,yearly income,soles,27020
+ENAHO-2025,2025,tenth 3,households,number,1071194
+ENAHO-2025,2025,tenth 3,"net worth, all households of the tenth",soles mn,10154.479
+ENAHO-2025,2025,tenth 3,net worth,soles,9480
+ENAHO-2025,2025,tenth 3,household records,number,3953
+ENAHO-2025,2025,tenth 3,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 3,households that own their home,percent,71.9
+ENAHO-2025,2025,tenth 3,households in the countryside,percent,50.4
+ENAHO-2025,2025,tenth 3,home,soles,7570
+ENAHO-2025,2025,tenth 3,property let,soles,298
+ENAHO-2025,2025,tenth 3,vehicles,soles,1096
+ENAHO-2025,2025,tenth 3,animals,soles,1320
+ENAHO-2025,2025,tenth 3,savings,soles,2723
+ENAHO-2025,2025,tenth 3,other debt,soles,2729
+ENAHO-2025,2025,tenth 3,home loans,soles,799
+ENAHO-2025,2025,tenth 3,yearly income,soles,22795
+ENAHO-2025,2025,tenth 4,households,number,1071261
+ENAHO-2025,2025,tenth 4,"net worth, all households of the tenth",soles mn,18980.767
+ENAHO-2025,2025,tenth 4,net worth,soles,17718
+ENAHO-2025,2025,tenth 4,household records,number,3912
+ENAHO-2025,2025,tenth 4,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 4,households that own their home,percent,83.7
+ENAHO-2025,2025,tenth 4,households in the countryside,percent,42.6
+ENAHO-2025,2025,tenth 4,home,soles,14108
+ENAHO-2025,2025,tenth 4,property let,soles,583
+ENAHO-2025,2025,tenth 4,vehicles,soles,1635
+ENAHO-2025,2025,tenth 4,animals,soles,1993
+ENAHO-2025,2025,tenth 4,savings,soles,3480
+ENAHO-2025,2025,tenth 4,other debt,soles,3037
+ENAHO-2025,2025,tenth 4,home loans,soles,1043
+ENAHO-2025,2025,tenth 4,yearly income,soles,24581
+ENAHO-2025,2025,tenth 5,households,number,1071191
+ENAHO-2025,2025,tenth 5,"net worth, all households of the tenth",soles mn,30965.21
+ENAHO-2025,2025,tenth 5,net worth,soles,28907
+ENAHO-2025,2025,tenth 5,household records,number,3741
+ENAHO-2025,2025,tenth 5,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 5,households that own their home,percent,87.7
+ENAHO-2025,2025,tenth 5,households in the countryside,percent,31.1
+ENAHO-2025,2025,tenth 5,home,soles,25273
+ENAHO-2025,2025,tenth 5,property let,soles,1325
+ENAHO-2025,2025,tenth 5,vehicles,soles,2171
+ENAHO-2025,2025,tenth 5,animals,soles,2148
+ENAHO-2025,2025,tenth 5,savings,soles,5147
+ENAHO-2025,2025,tenth 5,other debt,soles,4120
+ENAHO-2025,2025,tenth 5,home loans,soles,3038
+ENAHO-2025,2025,tenth 5,yearly income,soles,29419
+ENAHO-2025,2025,tenth 6,households,number,1071256
+ENAHO-2025,2025,tenth 6,"net worth, all households of the tenth",soles mn,47495.991
+ENAHO-2025,2025,tenth 6,net worth,soles,44337
+ENAHO-2025,2025,tenth 6,household records,number,3405
+ENAHO-2025,2025,tenth 6,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 6,households that own their home,percent,91.2
+ENAHO-2025,2025,tenth 6,households in the countryside,percent,18.8
+ENAHO-2025,2025,tenth 6,home,soles,41796
+ENAHO-2025,2025,tenth 6,property let,soles,2682
+ENAHO-2025,2025,tenth 6,vehicles,soles,2787
+ENAHO-2025,2025,tenth 6,animals,soles,1782
+ENAHO-2025,2025,tenth 6,savings,soles,6806
+ENAHO-2025,2025,tenth 6,other debt,soles,5229
+ENAHO-2025,2025,tenth 6,home loans,soles,6287
+ENAHO-2025,2025,tenth 6,yearly income,soles,34373
+ENAHO-2025,2025,tenth 7,households,number,1071264
+ENAHO-2025,2025,tenth 7,"net worth, all households of the tenth",soles mn,71947.029
+ENAHO-2025,2025,tenth 7,net worth,soles,67161
+ENAHO-2025,2025,tenth 7,household records,number,3106
+ENAHO-2025,2025,tenth 7,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 7,households that own their home,percent,91.6
+ENAHO-2025,2025,tenth 7,households in the countryside,percent,10.3
+ENAHO-2025,2025,tenth 7,home,soles,61733
+ENAHO-2025,2025,tenth 7,property let,soles,6113
+ENAHO-2025,2025,tenth 7,vehicles,soles,3679
+ENAHO-2025,2025,tenth 7,animals,soles,1294
+ENAHO-2025,2025,tenth 7,savings,soles,9970
+ENAHO-2025,2025,tenth 7,other debt,soles,7039
+ENAHO-2025,2025,tenth 7,home loans,soles,8588
+ENAHO-2025,2025,tenth 7,yearly income,soles,40572
+ENAHO-2025,2025,tenth 8,households,number,1071304
+ENAHO-2025,2025,tenth 8,"net worth, all households of the tenth",soles mn,107362.992
+ENAHO-2025,2025,tenth 8,net worth,soles,100217
+ENAHO-2025,2025,tenth 8,household records,number,2979
+ENAHO-2025,2025,tenth 8,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 8,households that own their home,percent,92.8
+ENAHO-2025,2025,tenth 8,households in the countryside,percent,5.6
+ENAHO-2025,2025,tenth 8,home,soles,85483
+ENAHO-2025,2025,tenth 8,property let,soles,11545
+ENAHO-2025,2025,tenth 8,vehicles,soles,4294
+ENAHO-2025,2025,tenth 8,animals,soles,769
+ENAHO-2025,2025,tenth 8,savings,soles,13828
+ENAHO-2025,2025,tenth 8,other debt,soles,8065
+ENAHO-2025,2025,tenth 8,home loans,soles,7637
+ENAHO-2025,2025,tenth 8,yearly income,soles,46262
+ENAHO-2025,2025,tenth 9,households,number,1071215
+ENAHO-2025,2025,tenth 9,"net worth, all households of the tenth",soles mn,179843.01
+ENAHO-2025,2025,tenth 9,net worth,soles,167887
+ENAHO-2025,2025,tenth 9,household records,number,3020
+ENAHO-2025,2025,tenth 9,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 9,households that own their home,percent,92.4
+ENAHO-2025,2025,tenth 9,households in the countryside,percent,3.9
+ENAHO-2025,2025,tenth 9,home,soles,129249
+ENAHO-2025,2025,tenth 9,property let,soles,30722
+ENAHO-2025,2025,tenth 9,vehicles,soles,5829
+ENAHO-2025,2025,tenth 9,animals,soles,753
+ENAHO-2025,2025,tenth 9,savings,soles,25685
+ENAHO-2025,2025,tenth 9,other debt,soles,12677
+ENAHO-2025,2025,tenth 9,home loans,soles,11674
+ENAHO-2025,2025,tenth 9,yearly income,soles,59640
+ENAHO-2025,2025,tenth 10,households,number,1071227
+ENAHO-2025,2025,tenth 10,"net worth, all households of the tenth",soles mn,536346.962
+ENAHO-2025,2025,tenth 10,net worth,soles,500685
+ENAHO-2025,2025,tenth 10,household records,number,2956
+ENAHO-2025,2025,tenth 10,households below zero,percent,0.0
+ENAHO-2025,2025,tenth 10,households that own their home,percent,92.7
+ENAHO-2025,2025,tenth 10,households in the countryside,percent,2.4
+ENAHO-2025,2025,tenth 10,home,soles,258359
+ENAHO-2025,2025,tenth 10,property let,soles,162310
+ENAHO-2025,2025,tenth 10,vehicles,soles,9088
+ENAHO-2025,2025,tenth 10,animals,soles,632
+ENAHO-2025,2025,tenth 10,savings,soles,121470
+ENAHO-2025,2025,tenth 10,other debt,soles,25797
+ENAHO-2025,2025,tenth 10,home loans,soles,25378
+ENAHO-2025,2025,tenth 10,yearly income,soles,94178
+ENAHO-2025,2025,all,households below zero,percent,5.41
+ENAHO-2025,2025,all,"net worth, mean",soles,93144
+ENAHO-2025,2025,all,"net worth, median",soles,35898
+ENAHO-2025,2025,tenth 1,share of net worth,percent,-0.79
+ENAHO-2025,2025,tenth 2,share of net worth,percent,0.26
+ENAHO-2025,2025,bottom half,share of net worth,percent,5.49
+ENAHO-2025,2025,top tenth,share of net worth,percent,53.75
+ENAHO-2025,2025,top 1%,share of net worth,percent,15.67
+ENAHO-2025 homes worth more,2025,tenth 1,households,number,1071233
+ENAHO-2025 homes worth more,2025,tenth 1,"net worth, all households of the tenth",soles mn,-7247.892
+ENAHO-2025 homes worth more,2025,tenth 1,net worth,soles,-6766
+ENAHO-2025 homes worth more,2025,tenth 2,households,number,1071258
+ENAHO-2025 homes worth more,2025,tenth 2,"net worth, all households of the tenth",soles mn,3072.25
+ENAHO-2025 homes worth more,2025,tenth 2,net worth,soles,2868
+ENAHO-2025 homes worth more,2025,tenth 3,households,number,1071266
+ENAHO-2025 homes worth more,2025,tenth 3,"net worth, all households of the tenth",soles mn,11945.948
+ENAHO-2025 homes worth more,2025,tenth 3,net worth,soles,11151
+ENAHO-2025 homes worth more,2025,tenth 4,households,number,1071203
+ENAHO-2025 homes worth more,2025,tenth 4,"net worth, all households of the tenth",soles mn,22506.47
+ENAHO-2025 homes worth more,2025,tenth 4,net worth,soles,21010
+ENAHO-2025 homes worth more,2025,tenth 5,households,number,1071225
+ENAHO-2025 homes worth more,2025,tenth 5,"net worth, all households of the tenth",soles mn,37005.656
+ENAHO-2025 homes worth more,2025,tenth 5,net worth,soles,34545
+ENAHO-2025 homes worth more,2025,tenth 6,households,number,1071293
+ENAHO-2025 homes worth more,2025,tenth 6,"net worth, all households of the tenth",soles mn,57354.285
+ENAHO-2025 homes worth more,2025,tenth 6,net worth,soles,53537
+ENAHO-2025 homes worth more,2025,tenth 7,households,number,1071288
+ENAHO-2025 homes worth more,2025,tenth 7,"net worth, all households of the tenth",soles mn,87532.164
+ENAHO-2025 homes worth more,2025,tenth 7,net worth,soles,81707
+ENAHO-2025 homes worth more,2025,tenth 8,households,number,1071187
+ENAHO-2025 homes worth more,2025,tenth 8,"net worth, all households of the tenth",soles mn,131253.187
+ENAHO-2025 homes worth more,2025,tenth 8,net worth,soles,122531
+ENAHO-2025 homes worth more,2025,tenth 9,households,number,1071364
+ENAHO-2025 homes worth more,2025,tenth 9,"net worth, all households of the tenth",soles mn,219841.733
+ENAHO-2025 homes worth more,2025,tenth 9,net worth,soles,205198
+ENAHO-2025 homes worth more,2025,tenth 10,households,number,1071135
+ENAHO-2025 homes worth more,2025,tenth 10,"net worth, all households of the tenth",soles mn,645331.176
+ENAHO-2025 homes worth more,2025,tenth 10,net worth,soles,602474
+ENAHO-2025 homes worth more,2025,all,households below zero,percent,5.02
+ENAHO-2025 homes worth more,2025,all,"net worth, mean",soles,112822
+ENAHO-2025 homes worth more,2025,all,"net worth, median",soles,43158
+ENAHO-2025 homes worth more,2025,tenth 1,share of net worth,percent,-0.6
+ENAHO-2025 homes worth more,2025,tenth 2,share of net worth,percent,0.25
+ENAHO-2025 homes worth more,2025,bottom half,share of net worth,percent,5.57
+ENAHO-2025 homes worth more,2025,top tenth,share of net worth,percent,53.4
+ENAHO-2025 homes worth more,2025,top 1%,share of net worth,percent,15.04
+ENAHO-2025 homes worth less,2025,tenth 1,households,number,1071230
+ENAHO-2025 homes worth less,2025,tenth 1,"net worth, all households of the tenth",soles mn,-9095.197
+ENAHO-2025 homes worth less,2025,tenth 1,net worth,soles,-8490
+ENAHO-2025 homes worth less,2025,tenth 2,households,number,1071240
+ENAHO-2025 homes worth less,2025,tenth 2,"net worth, all households of the tenth",soles mn,2086.51
+ENAHO-2025 homes worth less,2025,tenth 2,net worth,soles,1948
+ENAHO-2025 homes worth less,2025,tenth 3,households,number,1071289
+ENAHO-2025 homes worth less,2025,tenth 3,"net worth, all households of the tenth",soles mn,8192.533
+ENAHO-2025 homes worth less,2025,tenth 3,net worth,soles,7647
+ENAHO-2025 homes worth less,2025,tenth 4,households,number,1071190
+ENAHO-2025 homes worth less,2025,tenth 4,"net worth, all households of the tenth",soles mn,15266.083
+ENAHO-2025 homes worth less,2025,tenth 4,net worth,soles,14252
+ENAHO-2025 homes worth less,2025,tenth 5,households,number,1071346
+ENAHO-2025 homes worth less,2025,tenth 5,"net worth, all households of the tenth",soles mn,24671.228
+ENAHO-2025 homes worth less,2025,tenth 5,net worth,soles,23028
+ENAHO-2025 homes worth less,2025,tenth 6,households,number,1071153
+ENAHO-2025 homes worth less,2025,tenth 6,"net worth, all households of the tenth",soles mn,37482.186
+ENAHO-2025 homes worth less,2025,tenth 6,net worth,soles,34992
+ENAHO-2025 homes worth less,2025,tenth 7,households,number,1071290
+ENAHO-2025 homes worth less,2025,tenth 7,"net worth, all households of the tenth",soles mn,56464.526
+ENAHO-2025 homes worth less,2025,tenth 7,net worth,soles,52707
+ENAHO-2025 homes worth less,2025,tenth 8,households,number,1071208
+ENAHO-2025 homes worth less,2025,tenth 8,"net worth, all households of the tenth",soles mn,83639.063
+ENAHO-2025 homes worth less,2025,tenth 8,net worth,soles,78079
+ENAHO-2025 homes worth less,2025,tenth 9,households,number,1071225
+ENAHO-2025 homes worth less,2025,tenth 9,"net worth, all households of the tenth",soles mn,140348.856
+ENAHO-2025 homes worth less,2025,tenth 9,net worth,soles,131017
+ENAHO-2025 homes worth less,2025,tenth 10,households,number,1071279
+ENAHO-2025 homes worth less,2025,tenth 10,"net worth, all households of the tenth",soles mn,430524.392
+ENAHO-2025 homes worth less,2025,tenth 10,net worth,soles,401879
+ENAHO-2025 homes worth less,2025,all,households below zero,percent,6.03
+ENAHO-2025 homes worth less,2025,all,"net worth, mean",soles,73707
+ENAHO-2025 homes worth less,2025,all,"net worth, median",soles,28250
+ENAHO-2025 homes worth less,2025,tenth 1,share of net worth,percent,-1.15
+ENAHO-2025 homes worth less,2025,tenth 2,share of net worth,percent,0.26
+ENAHO-2025 homes worth less,2025,bottom half,share of net worth,percent,5.21
+ENAHO-2025 homes worth less,2025,top tenth,share of net worth,percent,54.53
+ENAHO-2025 homes worth less,2025,top 1%,share of net worth,percent,16.82
+ENAHO-2025 vehicles and animals worth more,2025,tenth 1,households,number,1071318
+ENAHO-2025 vehicles and animals worth more,2025,tenth 1,"net worth, all households of the tenth",soles mn,-7548.088
+ENAHO-2025 vehicles and animals worth more,2025,tenth 1,net worth,soles,-7046
+ENAHO-2025 vehicles and animals worth more,2025,tenth 2,households,number,1071190
+ENAHO-2025 vehicles and animals worth more,2025,tenth 2,"net worth, all households of the tenth",soles mn,2994.416
+ENAHO-2025 vehicles and animals worth more,2025,tenth 2,net worth,soles,2795
+ENAHO-2025 vehicles and animals worth more,2025,tenth 3,households,number,1071253
+ENAHO-2025 vehicles and animals worth more,2025,tenth 3,"net worth, all households of the tenth",soles mn,11095.83
+ENAHO-2025 vehicles and animals worth more,2025,tenth 3,net worth,soles,10358
+ENAHO-2025 vehicles and animals worth more,2025,tenth 4,households,number,1071227
+ENAHO-2025 vehicles and animals worth more,2025,tenth 4,"net worth, all households of the tenth",soles mn,20440.069
+ENAHO-2025 vehicles and animals worth more,2025,tenth 4,net worth,soles,19081
+ENAHO-2025 vehicles and animals worth more,2025,tenth 5,households,number,1071236
+ENAHO-2025 vehicles and animals worth more,2025,tenth 5,"net worth, all households of the tenth",soles mn,32780.31
+ENAHO-2025 vehicles and animals worth more,2025,tenth 5,net worth,soles,30600
+ENAHO-2025 vehicles and animals worth more,2025,tenth 6,households,number,1071162
+ENAHO-2025 vehicles and animals worth more,2025,tenth 6,"net worth, all households of the tenth",soles mn,49422.836
+ENAHO-2025 vehicles and animals worth more,2025,tenth 6,net worth,soles,46139
+ENAHO-2025 vehicles and animals worth more,2025,tenth 7,households,number,1071301
+ENAHO-2025 vehicles and animals worth more,2025,tenth 7,"net worth, all households of the tenth",soles mn,74098.577
+ENAHO-2025 vehicles and animals worth more,2025,tenth 7,net worth,soles,69167
+ENAHO-2025 vehicles and animals worth more,2025,tenth 8,households,number,1071326
+ENAHO-2025 vehicles and animals worth more,2025,tenth 8,"net worth, all households of the tenth",soles mn,109587.652
+ENAHO-2025 vehicles and animals worth more,2025,tenth 8,net worth,soles,102292
+ENAHO-2025 vehicles and animals worth more,2025,tenth 9,households,number,1071233
+ENAHO-2025 vehicles and animals worth more,2025,tenth 9,"net worth, all households of the tenth",soles mn,182759.649
+ENAHO-2025 vehicles and animals worth more,2025,tenth 9,net worth,soles,170607
+ENAHO-2025 vehicles and animals worth more,2025,tenth 10,households,number,1071205
+ENAHO-2025 vehicles and animals worth more,2025,tenth 10,"net worth, all households of the tenth",soles mn,540688.456
+ENAHO-2025 vehicles and animals worth more,2025,tenth 10,net worth,soles,504748
+ENAHO-2025 vehicles and animals worth more,2025,all,households below zero,percent,5.19
+ENAHO-2025 vehicles and animals worth more,2025,all,"net worth, mean",soles,94873
+ENAHO-2025 vehicles and animals worth more,2025,all,"net worth, median",soles,37413
+ENAHO-2025 vehicles and animals worth more,2025,tenth 1,share of net worth,percent,-0.74
+ENAHO-2025 vehicles and animals worth more,2025,tenth 2,share of net worth,percent,0.29
+ENAHO-2025 vehicles and animals worth more,2025,bottom half,share of net worth,percent,5.88
+ENAHO-2025 vehicles and animals worth more,2025,top tenth,share of net worth,percent,53.2
+ENAHO-2025 vehicles and animals worth more,2025,top 1%,share of net worth,percent,15.44
+ENAHO-2025 vehicles and animals worth less,2025,tenth 1,households,number,1071204
+ENAHO-2025 vehicles and animals worth less,2025,tenth 1,"net worth, all households of the tenth",soles mn,-8298.665
+ENAHO-2025 vehicles and animals worth less,2025,tenth 1,net worth,soles,-7747
+ENAHO-2025 vehicles and animals worth less,2025,tenth 2,households,number,1071285
+ENAHO-2025 vehicles and animals worth less,2025,tenth 2,"net worth, all households of the tenth",soles mn,2305.665
+ENAHO-2025 vehicles and animals worth less,2025,tenth 2,net worth,soles,2152
+ENAHO-2025 vehicles and animals worth less,2025,tenth 3,households,number,1071264
+ENAHO-2025 vehicles and animals worth less,2025,tenth 3,"net worth, all households of the tenth",soles mn,9314.605
+ENAHO-2025 vehicles and animals worth less,2025,tenth 3,net worth,soles,8695
+ENAHO-2025 vehicles and animals worth less,2025,tenth 4,households,number,1071193
+ENAHO-2025 vehicles and animals worth less,2025,tenth 4,"net worth, all households of the tenth",soles mn,17766.425
+ENAHO-2025 vehicles and animals worth less,2025,tenth 4,net worth,soles,16586
+ENAHO-2025 vehicles and animals worth less,2025,tenth 5,households,number,1071286
+ENAHO-2025 vehicles and animals worth less,2025,tenth 5,"net worth, all households of the tenth",soles mn,29522.368
+ENAHO-2025 vehicles and animals worth less,2025,tenth 5,net worth,soles,27558
+ENAHO-2025 vehicles and animals worth less,2025,tenth 6,households,number,1071202
+ENAHO-2025 vehicles and animals worth less,2025,tenth 6,"net worth, all households of the tenth",soles mn,46053.176
+ENAHO-2025 vehicles and animals worth less,2025,tenth 6,net worth,soles,42992
+ENAHO-2025 vehicles and animals worth less,2025,tenth 7,households,number,1071282
+ENAHO-2025 vehicles and animals worth less,2025,tenth 7,"net worth, all households of the tenth",soles mn,70363.081
+ENAHO-2025 vehicles and animals worth less,2025,tenth 7,net worth,soles,65681
+ENAHO-2025 vehicles and animals worth less,2025,tenth 8,households,number,1071304
+ENAHO-2025 vehicles and animals worth less,2025,tenth 8,"net worth, all households of the tenth",soles mn,105791.335
+ENAHO-2025 vehicles and animals worth less,2025,tenth 8,net worth,soles,98750
+ENAHO-2025 vehicles and animals worth less,2025,tenth 9,households,number,1071170
+ENAHO-2025 vehicles and animals worth less,2025,tenth 9,"net worth, all households of the tenth",soles mn,177770.229
+ENAHO-2025 vehicles and animals worth less,2025,tenth 9,net worth,soles,165959
+ENAHO-2025 vehicles and animals worth less,2025,tenth 10,households,number,1071261
+ENAHO-2025 vehicles and animals worth less,2025,tenth 10,"net worth, all households of the tenth",soles mn,533321.327
+ENAHO-2025 vehicles and animals worth less,2025,tenth 10,net worth,soles,497844
+ENAHO-2025 vehicles and animals worth less,2025,all,households below zero,percent,5.64
+ENAHO-2025 vehicles and animals worth less,2025,all,"net worth, mean",soles,91847
+ENAHO-2025 vehicles and animals worth less,2025,all,"net worth, median",soles,34568
+ENAHO-2025 vehicles and animals worth less,2025,tenth 1,share of net worth,percent,-0.84
+ENAHO-2025 vehicles and animals worth less,2025,tenth 2,share of net worth,percent,0.23
+ENAHO-2025 vehicles and animals worth less,2025,bottom half,share of net worth,percent,5.14
+ENAHO-2025 vehicles and animals worth less,2025,top tenth,share of net worth,percent,54.2
+ENAHO-2025 vehicles and animals worth less,2025,top 1%,share of net worth,percent,15.84
+ENAHO-2025 debts follow income alone,2025,tenth 1,households,number,1071220
+ENAHO-2025 debts follow income alone,2025,tenth 1,"net worth, all households of the tenth",soles mn,-11522.407
+ENAHO-2025 debts follow income alone,2025,tenth 1,net worth,soles,-10756
+ENAHO-2025 debts follow income alone,2025,tenth 2,households,number,1071272
+ENAHO-2025 debts follow income alone,2025,tenth 2,"net worth, all households of the tenth",soles mn,2096.073
+ENAHO-2025 debts follow income alone,2025,tenth 2,net worth,soles,1957
+ENAHO-2025 debts follow income alone,2025,tenth 3,households,number,1071230
+ENAHO-2025 debts follow income alone,2025,tenth 3,"net worth, all households of the tenth",soles mn,9509.38
+ENAHO-2025 debts follow income alone,2025,tenth 3,net worth,soles,8877
+ENAHO-2025 debts follow income alone,2025,tenth 4,households,number,1071263
+ENAHO-2025 debts follow income alone,2025,tenth 4,"net worth, all households of the tenth",soles mn,18399.949
+ENAHO-2025 debts follow income alone,2025,tenth 4,net worth,soles,17176
+ENAHO-2025 debts follow income alone,2025,tenth 5,households,number,1071213
+ENAHO-2025 debts follow income alone,2025,tenth 5,"net worth, all households of the tenth",soles mn,30329.739
+ENAHO-2025 debts follow income alone,2025,tenth 5,net worth,soles,28313
+ENAHO-2025 debts follow income alone,2025,tenth 6,households,number,1071301
+ENAHO-2025 debts follow income alone,2025,tenth 6,"net worth, all households of the tenth",soles mn,46949.321
+ENAHO-2025 debts follow income alone,2025,tenth 6,net worth,soles,43825
+ENAHO-2025 debts follow income alone,2025,tenth 7,households,number,1071242
+ENAHO-2025 debts follow income alone,2025,tenth 7,"net worth, all households of the tenth",soles mn,71573.563
+ENAHO-2025 debts follow income alone,2025,tenth 7,net worth,soles,66814
+ENAHO-2025 debts follow income alone,2025,tenth 8,households,number,1071279
+ENAHO-2025 debts follow income alone,2025,tenth 8,"net worth, all households of the tenth",soles mn,107368.576
+ENAHO-2025 debts follow income alone,2025,tenth 8,net worth,soles,100225
+ENAHO-2025 debts follow income alone,2025,tenth 9,households,number,1071183
+ENAHO-2025 debts follow income alone,2025,tenth 9,"net worth, all households of the tenth",soles mn,180783.884
+ENAHO-2025 debts follow income alone,2025,tenth 9,net worth,soles,168770
+ENAHO-2025 debts follow income alone,2025,tenth 10,households,number,1071246
+ENAHO-2025 debts follow income alone,2025,tenth 10,"net worth, all households of the tenth",soles mn,542311.539
+ENAHO-2025 debts follow income alone,2025,tenth 10,net worth,soles,506244
+ENAHO-2025 debts follow income alone,2025,all,households below zero,percent,6.5
+ENAHO-2025 debts follow income alone,2025,all,"net worth, mean",soles,93144
+ENAHO-2025 debts follow income alone,2025,all,"net worth, median",soles,35341
+ENAHO-2025 debts follow income alone,2025,tenth 1,share of net worth,percent,-1.15
+ENAHO-2025 debts follow income alone,2025,tenth 2,share of net worth,percent,0.21
+ENAHO-2025 debts follow income alone,2025,bottom half,share of net worth,percent,4.89
+ENAHO-2025 debts follow income alone,2025,top tenth,share of net worth,percent,54.35
+ENAHO-2025 debts follow income alone,2025,top 1%,share of net worth,percent,15.82
+ENAHO-2025 debt sizes more even,2025,tenth 1,households,number,1071303
+ENAHO-2025 debt sizes more even,2025,tenth 1,"net worth, all households of the tenth",soles mn,-6551.479
+ENAHO-2025 debt sizes more even,2025,tenth 1,net worth,soles,-6115
+ENAHO-2025 debt sizes more even,2025,tenth 2,households,number,1071246
+ENAHO-2025 debt sizes more even,2025,tenth 2,"net worth, all households of the tenth",soles mn,2637.093
+ENAHO-2025 debt sizes more even,2025,tenth 2,net worth,soles,2462
+ENAHO-2025 debt sizes more even,2025,tenth 3,households,number,1071224
+ENAHO-2025 debt sizes more even,2025,tenth 3,"net worth, all households of the tenth",soles mn,10179.706
+ENAHO-2025 debt sizes more even,2025,tenth 3,net worth,soles,9503
+ENAHO-2025 debt sizes more even,2025,tenth 4,households,number,1071187
+ENAHO-2025 debt sizes more even,2025,tenth 4,"net worth, all households of the tenth",soles mn,18982.867
+ENAHO-2025 debt sizes more even,2025,tenth 4,net worth,soles,17721
+ENAHO-2025 debt sizes more even,2025,tenth 5,households,number,1071270
+ENAHO-2025 debt sizes more even,2025,tenth 5,"net worth, all households of the tenth",soles mn,30932.828
+ENAHO-2025 debt sizes more even,2025,tenth 5,net worth,soles,28875
+ENAHO-2025 debt sizes more even,2025,tenth 6,households,number,1071273
+ENAHO-2025 debt sizes more even,2025,tenth 6,"net worth, all households of the tenth",soles mn,47409.532
+ENAHO-2025 debt sizes more even,2025,tenth 6,net worth,soles,44255
+ENAHO-2025 debt sizes more even,2025,tenth 7,households,number,1071181
+ENAHO-2025 debt sizes more even,2025,tenth 7,"net worth, all households of the tenth",soles mn,71814.62
+ENAHO-2025 debt sizes more even,2025,tenth 7,net worth,soles,67042
+ENAHO-2025 debt sizes more even,2025,tenth 8,households,number,1071263
+ENAHO-2025 debt sizes more even,2025,tenth 8,"net worth, all households of the tenth",soles mn,107117.79
+ENAHO-2025 debt sizes more even,2025,tenth 8,net worth,soles,99992
+ENAHO-2025 debt sizes more even,2025,tenth 9,households,number,1071241
+ENAHO-2025 debt sizes more even,2025,tenth 9,"net worth, all households of the tenth",soles mn,179484.909
+ENAHO-2025 debt sizes more even,2025,tenth 9,net worth,soles,167549
+ENAHO-2025 debt sizes more even,2025,tenth 10,households,number,1071263
+ENAHO-2025 debt sizes more even,2025,tenth 10,"net worth, all households of the tenth",soles mn,535791.749
+ENAHO-2025 debt sizes more even,2025,tenth 10,net worth,soles,500150
+ENAHO-2025 debt sizes more even,2025,all,households below zero,percent,5.5
+ENAHO-2025 debt sizes more even,2025,all,"net worth, mean",soles,93144
+ENAHO-2025 debt sizes more even,2025,all,"net worth, median",soles,35818
+ENAHO-2025 debt sizes more even,2025,tenth 1,share of net worth,percent,-0.66
+ENAHO-2025 debt sizes more even,2025,tenth 2,share of net worth,percent,0.26
+ENAHO-2025 debt sizes more even,2025,bottom half,share of net worth,percent,5.63
+ENAHO-2025 debt sizes more even,2025,top tenth,share of net worth,percent,53.7
+ENAHO-2025 debt sizes more even,2025,top 1%,share of net worth,percent,15.67
+ENAHO-2025 debt sizes more uneven,2025,tenth 1,households,number,1071251
+ENAHO-2025 debt sizes more uneven,2025,tenth 1,"net worth, all households of the tenth",soles mn,-8915.877
+ENAHO-2025 debt sizes more uneven,2025,tenth 1,net worth,soles,-8323
+ENAHO-2025 debt sizes more uneven,2025,tenth 2,households,number,1071230
+ENAHO-2025 debt sizes more uneven,2025,tenth 2,"net worth, all households of the tenth",soles mn,2635.055
+ENAHO-2025 debt sizes more uneven,2025,tenth 2,net worth,soles,2460
+ENAHO-2025 debt sizes more uneven,2025,tenth 3,households,number,1071250
+ENAHO-2025 debt sizes more uneven,2025,tenth 3,"net worth, all households of the tenth",soles mn,10146.474
+ENAHO-2025 debt sizes more uneven,2025,tenth 3,net worth,soles,9472
+ENAHO-2025 debt sizes more uneven,2025,tenth 4,households,number,1071254
+ENAHO-2025 debt sizes more uneven,2025,tenth 4,"net worth, all households of the tenth",soles mn,18980.013
+ENAHO-2025 debt sizes more uneven,2025,tenth 4,net worth,soles,17718
+ENAHO-2025 debt sizes more uneven,2025,tenth 5,households,number,1071216
+ENAHO-2025 debt sizes more uneven,2025,tenth 5,"net worth, all households of the tenth",soles mn,30987.559
+ENAHO-2025 debt sizes more uneven,2025,tenth 5,net worth,soles,28927
+ENAHO-2025 debt sizes more uneven,2025,tenth 6,households,number,1071282
+ENAHO-2025 debt sizes more uneven,2025,tenth 6,"net worth, all households of the tenth",soles mn,47559.133
+ENAHO-2025 debt sizes more uneven,2025,tenth 6,net worth,soles,44395
+ENAHO-2025 debt sizes more uneven,2025,tenth 7,households,number,1071221
+ENAHO-2025 debt sizes more uneven,2025,tenth 7,"net worth, all households of the tenth",soles mn,72036.765
+ENAHO-2025 debt sizes more uneven,2025,tenth 7,net worth,soles,67247
+ENAHO-2025 debt sizes more uneven,2025,tenth 8,households,number,1071338
+ENAHO-2025 debt sizes more uneven,2025,tenth 8,"net worth, all households of the tenth",soles mn,107545.832
+ENAHO-2025 debt sizes more uneven,2025,tenth 8,net worth,soles,100385
+ENAHO-2025 debt sizes more uneven,2025,tenth 9,households,number,1071086
+ENAHO-2025 debt sizes more uneven,2025,tenth 9,"net worth, all households of the tenth",soles mn,180077.263
+ENAHO-2025 debt sizes more uneven,2025,tenth 9,net worth,soles,168126
+ENAHO-2025 debt sizes more uneven,2025,tenth 10,households,number,1071322
+ENAHO-2025 debt sizes more uneven,2025,tenth 10,"net worth, all households of the tenth",soles mn,536747.397
+ENAHO-2025 debt sizes more uneven,2025,tenth 10,net worth,soles,501014
+ENAHO-2025 debt sizes more uneven,2025,all,households below zero,percent,5.3
+ENAHO-2025 debt sizes more uneven,2025,all,"net worth, mean",soles,93144
+ENAHO-2025 debt sizes more uneven,2025,all,"net worth, median",soles,35958
+ENAHO-2025 debt sizes more uneven,2025,tenth 1,share of net worth,percent,-0.89
+ENAHO-2025 debt sizes more uneven,2025,tenth 2,share of net worth,percent,0.26
+ENAHO-2025 debt sizes more uneven,2025,bottom half,share of net worth,percent,5.4
+ENAHO-2025 debt sizes more uneven,2025,top tenth,share of net worth,percent,53.79
+ENAHO-2025 debt sizes more uneven,2025,top 1%,share of net worth,percent,15.67
+ENAHO-2025 only those who say they borrow,2025,tenth 1,households,number,1071293
+ENAHO-2025 only those who say they borrow,2025,tenth 1,"net worth, all households of the tenth",soles mn,-8573.941
+ENAHO-2025 only those who say they borrow,2025,tenth 1,net worth,soles,-8003
+ENAHO-2025 only those who say they borrow,2025,tenth 2,households,number,1071243
+ENAHO-2025 only those who say they borrow,2025,tenth 2,"net worth, all households of the tenth",soles mn,2879.466
+ENAHO-2025 only those who say they borrow,2025,tenth 2,net worth,soles,2688
+ENAHO-2025 only those who say they borrow,2025,tenth 3,households,number,1071200
+ENAHO-2025 only those who say they borrow,2025,tenth 3,"net worth, all households of the tenth",soles mn,10387.317
+ENAHO-2025 only those who say they borrow,2025,tenth 3,net worth,soles,9697
+ENAHO-2025 only those who say they borrow,2025,tenth 4,households,number,1071221
+ENAHO-2025 only those who say they borrow,2025,tenth 4,"net worth, all households of the tenth",soles mn,19185.206
+ENAHO-2025 only those who say they borrow,2025,tenth 4,net worth,soles,17910
+ENAHO-2025 only those who say they borrow,2025,tenth 5,households,number,1071251
+ENAHO-2025 only those who say they borrow,2025,tenth 5,"net worth, all households of the tenth",soles mn,31146.183
+ENAHO-2025 only those who say they borrow,2025,tenth 5,net worth,soles,29075
+ENAHO-2025 only those who say they borrow,2025,tenth 6,households,number,1071322
+ENAHO-2025 only those who say they borrow,2025,tenth 6,"net worth, all households of the tenth",soles mn,47725.654
+ENAHO-2025 only those who say they borrow,2025,tenth 6,net worth,soles,44548
+ENAHO-2025 only those who say they borrow,2025,tenth 7,households,number,1071216
+ENAHO-2025 only those who say they borrow,2025,tenth 7,"net worth, all households of the tenth",soles mn,72229.972
+ENAHO-2025 only those who say they borrow,2025,tenth 7,net worth,soles,67428
+ENAHO-2025 only those who say they borrow,2025,tenth 8,households,number,1071184
+ENAHO-2025 only those who say they borrow,2025,tenth 8,"net worth, all households of the tenth",soles mn,107735.888
+ENAHO-2025 only those who say they borrow,2025,tenth 8,net worth,soles,100576
+ENAHO-2025 only those who say they borrow,2025,tenth 9,households,number,1071265
+ENAHO-2025 only those who say they borrow,2025,tenth 9,"net worth, all households of the tenth",soles mn,180179.385
+ENAHO-2025 only those who say they borrow,2025,tenth 9,net worth,soles,168193
+ENAHO-2025 only those who say they borrow,2025,tenth 10,households,number,1071255
+ENAHO-2025 only those who say they borrow,2025,tenth 10,"net worth, all households of the tenth",soles mn,535163.839
+ENAHO-2025 only those who say they borrow,2025,tenth 10,net worth,soles,499567
+ENAHO-2025 only those who say they borrow,2025,all,households below zero,percent,4.59
+ENAHO-2025 only those who say they borrow,2025,all,"net worth, mean",soles,93168
+ENAHO-2025 only those who say they borrow,2025,all,"net worth, median",soles,36080
+ENAHO-2025 only those who say they borrow,2025,tenth 1,share of net worth,percent,-0.86
+ENAHO-2025 only those who say they borrow,2025,tenth 2,share of net worth,percent,0.29
+ENAHO-2025 only those who say they borrow,2025,bottom half,share of net worth,percent,5.51
+ENAHO-2025 only those who say they borrow,2025,top tenth,share of net worth,percent,53.62
+ENAHO-2025 only those who say they borrow,2025,top 1%,share of net worth,percent,15.62
+ENAHO-2025 savings spread more evenly,2025,tenth 1,households,number,1071198
+ENAHO-2025 savings spread more evenly,2025,tenth 1,"net worth, all households of the tenth",soles mn,-6348.521
+ENAHO-2025 savings spread more evenly,2025,tenth 1,net worth,soles,-5927
+ENAHO-2025 savings spread more evenly,2025,tenth 2,households,number,1071318
+ENAHO-2025 savings spread more evenly,2025,tenth 2,"net worth, all households of the tenth",soles mn,4214.523
+ENAHO-2025 savings spread more evenly,2025,tenth 2,net worth,soles,3934
+ENAHO-2025 savings spread more evenly,2025,tenth 3,households,number,1071235
+ENAHO-2025 savings spread more evenly,2025,tenth 3,"net worth, all households of the tenth",soles mn,11948.138
+ENAHO-2025 savings spread more evenly,2025,tenth 3,net worth,soles,11154
+ENAHO-2025 savings spread more evenly,2025,tenth 4,households,number,1071204
+ENAHO-2025 savings spread more evenly,2025,tenth 4,"net worth, all households of the tenth",soles mn,20890.152
+ENAHO-2025 savings spread more evenly,2025,tenth 4,net worth,soles,19502
+ENAHO-2025 savings spread more evenly,2025,tenth 5,households,number,1071322
+ENAHO-2025 savings spread more evenly,2025,tenth 5,"net worth, all households of the tenth",soles mn,33222.726
+ENAHO-2025 savings spread more evenly,2025,tenth 5,net worth,soles,31011
+ENAHO-2025 savings spread more evenly,2025,tenth 6,households,number,1071179
+ENAHO-2025 savings spread more evenly,2025,tenth 6,"net worth, all households of the tenth",soles mn,50012.05
+ENAHO-2025 savings spread more evenly,2025,tenth 6,net worth,soles,46689
+ENAHO-2025 savings spread more evenly,2025,tenth 7,households,number,1071205
+ENAHO-2025 savings spread more evenly,2025,tenth 7,"net worth, all households of the tenth",soles mn,74908.735
+ENAHO-2025 savings spread more evenly,2025,tenth 7,net worth,soles,69929
+ENAHO-2025 savings spread more evenly,2025,tenth 8,households,number,1071327
+ENAHO-2025 savings spread more evenly,2025,tenth 8,"net worth, all households of the tenth",soles mn,110555.708
+ENAHO-2025 savings spread more evenly,2025,tenth 8,net worth,soles,103195
+ENAHO-2025 savings spread more evenly,2025,tenth 9,households,number,1071193
+ENAHO-2025 savings spread more evenly,2025,tenth 9,"net worth, all households of the tenth",soles mn,183280.899
+ENAHO-2025 savings spread more evenly,2025,tenth 9,net worth,soles,171100
+ENAHO-2025 savings spread more evenly,2025,tenth 10,households,number,1071267
+ENAHO-2025 savings spread more evenly,2025,tenth 10,"net worth, all households of the tenth",soles mn,515115.205
+ENAHO-2025 savings spread more evenly,2025,tenth 10,net worth,soles,480847
+ENAHO-2025 savings spread more evenly,2025,all,households below zero,percent,4.47
+ENAHO-2025 savings spread more evenly,2025,all,"net worth, mean",soles,93144
+ENAHO-2025 savings spread more evenly,2025,all,"net worth, median",soles,37904
+ENAHO-2025 savings spread more evenly,2025,tenth 1,share of net worth,percent,-0.64
+ENAHO-2025 savings spread more evenly,2025,tenth 2,share of net worth,percent,0.42
+ENAHO-2025 savings spread more evenly,2025,bottom half,share of net worth,percent,6.41
+ENAHO-2025 savings spread more evenly,2025,top tenth,share of net worth,percent,51.63
+ENAHO-2025 savings spread more evenly,2025,top 1%,share of net worth,percent,13.72
+ENAHO-2025 savings more concentrated,2025,tenth 1,households,number,1071224
+ENAHO-2025 savings more concentrated,2025,tenth 1,"net worth, all households of the tenth",soles mn,-9355.972
+ENAHO-2025 savings more concentrated,2025,tenth 1,net worth,soles,-8734
+ENAHO-2025 savings more concentrated,2025,tenth 2,households,number,1071265
+ENAHO-2025 savings more concentrated,2025,tenth 2,"net worth, all households of the tenth",soles mn,1512.566
+ENAHO-2025 savings more concentrated,2025,tenth 2,net worth,soles,1412
+ENAHO-2025 savings more concentrated,2025,tenth 3,households,number,1071278
+ENAHO-2025 savings more concentrated,2025,tenth 3,"net worth, all households of the tenth",soles mn,8617.421
+ENAHO-2025 savings more concentrated,2025,tenth 3,net worth,soles,8044
+ENAHO-2025 savings more concentrated,2025,tenth 4,households,number,1071243
+ENAHO-2025 savings more concentrated,2025,tenth 4,"net worth, all households of the tenth",soles mn,17321.995
+ENAHO-2025 savings more concentrated,2025,tenth 4,net worth,soles,16170
+ENAHO-2025 savings more concentrated,2025,tenth 5,households,number,1071196
+ENAHO-2025 savings more concentrated,2025,tenth 5,"net worth, all households of the tenth",soles mn,28762.369
+ENAHO-2025 savings more concentrated,2025,tenth 5,net worth,soles,26851
+ENAHO-2025 savings more concentrated,2025,tenth 6,households,number,1071303
+ENAHO-2025 savings more concentrated,2025,tenth 6,"net worth, all households of the tenth",soles mn,44875.395
+ENAHO-2025 savings more concentrated,2025,tenth 6,net worth,soles,41889
+ENAHO-2025 savings more concentrated,2025,tenth 7,households,number,1071144
+ENAHO-2025 savings more concentrated,2025,tenth 7,"net worth, all households of the tenth",soles mn,68487.584
+ENAHO-2025 savings more concentrated,2025,tenth 7,net worth,soles,63939
+ENAHO-2025 savings more concentrated,2025,tenth 8,households,number,1071286
+ENAHO-2025 savings more concentrated,2025,tenth 8,"net worth, all households of the tenth",soles mn,103195.562
+ENAHO-2025 savings more concentrated,2025,tenth 8,net worth,soles,96329
+ENAHO-2025 savings more concentrated,2025,tenth 9,households,number,1071240
+ENAHO-2025 savings more concentrated,2025,tenth 9,"net worth, all households of the tenth",soles mn,173942.308
+ENAHO-2025 savings more concentrated,2025,tenth 9,net worth,soles,162375
+ENAHO-2025 savings more concentrated,2025,tenth 10,households,number,1071271
+ENAHO-2025 savings more concentrated,2025,tenth 10,"net worth, all households of the tenth",soles mn,560440.388
+ENAHO-2025 savings more concentrated,2025,tenth 10,net worth,soles,523154
+ENAHO-2025 savings more concentrated,2025,all,households below zero,percent,6.29
+ENAHO-2025 savings more concentrated,2025,all,"net worth, mean",soles,93144
+ENAHO-2025 savings more concentrated,2025,all,"net worth, median",soles,33716
+ENAHO-2025 savings more concentrated,2025,tenth 1,share of net worth,percent,-0.94
+ENAHO-2025 savings more concentrated,2025,tenth 2,share of net worth,percent,0.15
+ENAHO-2025 savings more concentrated,2025,bottom half,share of net worth,percent,4.7
+ENAHO-2025 savings more concentrated,2025,top tenth,share of net worth,percent,56.17
+ENAHO-2025 savings more concentrated,2025,top 1%,share of net worth,percent,18.55
+ENAHO-2025 commercial banks' deposits only,2025,tenth 1,households,number,1071231
+ENAHO-2025 commercial banks' deposits only,2025,tenth 1,"net worth, all households of the tenth",soles mn,-8328.887
+ENAHO-2025 commercial banks' deposits only,2025,tenth 1,net worth,soles,-7775
+ENAHO-2025 commercial banks' deposits only,2025,tenth 2,households,number,1071205
+ENAHO-2025 commercial banks' deposits only,2025,tenth 2,"net worth, all households of the tenth",soles mn,2321.691
+ENAHO-2025 commercial banks' deposits only,2025,tenth 2,net worth,soles,2167
+ENAHO-2025 commercial banks' deposits only,2025,tenth 3,households,number,1071267
+ENAHO-2025 commercial banks' deposits only,2025,tenth 3,"net worth, all households of the tenth",soles mn,9659.73
+ENAHO-2025 commercial banks' deposits only,2025,tenth 3,net worth,soles,9017
+ENAHO-2025 commercial banks' deposits only,2025,tenth 4,households,number,1071273
+ENAHO-2025 commercial banks' deposits only,2025,tenth 4,"net worth, all households of the tenth",soles mn,18360.382
+ENAHO-2025 commercial banks' deposits only,2025,tenth 4,net worth,soles,17139
+ENAHO-2025 commercial banks' deposits only,2025,tenth 5,households,number,1071269
+ENAHO-2025 commercial banks' deposits only,2025,tenth 5,"net worth, all households of the tenth",soles mn,30051.886
+ENAHO-2025 commercial banks' deposits only,2025,tenth 5,net worth,soles,28053
+ENAHO-2025 commercial banks' deposits only,2025,tenth 6,households,number,1071184
+ENAHO-2025 commercial banks' deposits only,2025,tenth 6,"net worth, all households of the tenth",soles mn,46283.364
+ENAHO-2025 commercial banks' deposits only,2025,tenth 6,net worth,soles,43208
+ENAHO-2025 commercial banks' deposits only,2025,tenth 7,households,number,1071312
+ENAHO-2025 commercial banks' deposits only,2025,tenth 7,"net worth, all households of the tenth",soles mn,70185.166
+ENAHO-2025 commercial banks' deposits only,2025,tenth 7,net worth,soles,65513
+ENAHO-2025 commercial banks' deposits only,2025,tenth 8,households,number,1071253
+ENAHO-2025 commercial banks' deposits only,2025,tenth 8,"net worth, all households of the tenth",soles mn,104927.532
+ENAHO-2025 commercial banks' deposits only,2025,tenth 8,net worth,soles,97948
+ENAHO-2025 commercial banks' deposits only,2025,tenth 9,households,number,1071283
+ENAHO-2025 commercial banks' deposits only,2025,tenth 9,"net worth, all households of the tenth",soles mn,175363.459
+ENAHO-2025 commercial banks' deposits only,2025,tenth 9,net worth,soles,163695
+ENAHO-2025 commercial banks' deposits only,2025,tenth 10,households,number,1071172
+ENAHO-2025 commercial banks' deposits only,2025,tenth 10,"net worth, all households of the tenth",soles mn,515647.292
+ENAHO-2025 commercial banks' deposits only,2025,tenth 10,net worth,soles,481386
+ENAHO-2025 commercial banks' deposits only,2025,all,households below zero,percent,5.65
+ENAHO-2025 commercial banks' deposits only,2025,all,"net worth, mean",soles,90033
+ENAHO-2025 commercial banks' deposits only,2025,all,"net worth, median",soles,34964
+ENAHO-2025 commercial banks' deposits only,2025,tenth 1,share of net worth,percent,-0.86
+ENAHO-2025 commercial banks' deposits only,2025,tenth 2,share of net worth,percent,0.24
+ENAHO-2025 commercial banks' deposits only,2025,bottom half,share of net worth,percent,5.4
+ENAHO-2025 commercial banks' deposits only,2025,top tenth,share of net worth,percent,53.46
+ENAHO-2025 commercial banks' deposits only,2025,top 1%,share of net worth,percent,15.17
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 1,households,number,1071220
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 1,"net worth, all households of the tenth",soles mn,-10050.258
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 1,net worth,soles,-9382
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 2,households,number,1071274
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 2,"net worth, all households of the tenth",soles mn,1983.542
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 2,net worth,soles,1852
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 3,households,number,1071223
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 3,"net worth, all households of the tenth",soles mn,8837.321
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 3,net worth,soles,8250
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 4,households,number,1071271
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 4,"net worth, all households of the tenth",soles mn,17190.158
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 4,net worth,soles,16047
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 5,households,number,1071251
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 5,"net worth, all households of the tenth",soles mn,27904.682
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 5,net worth,soles,26049
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 6,households,number,1071248
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 6,"net worth, all households of the tenth",soles mn,42948.661
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 6,net worth,soles,40092
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 7,households,number,1071234
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 7,"net worth, all households of the tenth",soles mn,64710.688
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 7,net worth,soles,60408
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 8,households,number,1071246
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 8,"net worth, all households of the tenth",soles mn,97310.946
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 8,net worth,soles,90839
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 9,households,number,1071248
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 9,"net worth, all households of the tenth",soles mn,162624.527
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 9,net worth,soles,151808
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 10,households,number,1071235
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 10,"net worth, all households of the tenth",soles mn,584668.741
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 10,net worth,soles,545789
+ENAHO-2025 rented homes all with those who receive rent,2025,all,households below zero,percent,6.11
+ENAHO-2025 rented homes all with those who receive rent,2025,all,"net worth, mean",soles,93175
+ENAHO-2025 rented homes all with those who receive rent,2025,all,"net worth, median",soles,32480
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 1,share of net worth,percent,-1.01
+ENAHO-2025 rented homes all with those who receive rent,2025,tenth 2,share of net worth,percent,0.2
+ENAHO-2025 rented homes all with those who receive rent,2025,bottom half,share of net worth,percent,4.6
+ENAHO-2025 rented homes all with those who receive rent,2025,top tenth,share of net worth,percent,58.58
+ENAHO-2025 rented homes all with those who receive rent,2025,top 1%,share of net worth,percent,19.93
+ENAHO-2025 rented homes spread wider,2025,tenth 1,households,number,1071248
+ENAHO-2025 rented homes spread wider,2025,tenth 1,"net worth, all households of the tenth",soles mn,-7053.372
+ENAHO-2025 rented homes spread wider,2025,tenth 1,net worth,soles,-6584
+ENAHO-2025 rented homes spread wider,2025,tenth 2,households,number,1071231
+ENAHO-2025 rented homes spread wider,2025,tenth 2,"net worth, all households of the tenth",soles mn,4152.843
+ENAHO-2025 rented homes spread wider,2025,tenth 2,net worth,soles,3877
+ENAHO-2025 rented homes spread wider,2025,tenth 3,households,number,1071235
+ENAHO-2025 rented homes spread wider,2025,tenth 3,"net worth, all households of the tenth",soles mn,12681.693
+ENAHO-2025 rented homes spread wider,2025,tenth 3,net worth,soles,11838
+ENAHO-2025 rented homes spread wider,2025,tenth 4,households,number,1071269
+ENAHO-2025 rented homes spread wider,2025,tenth 4,"net worth, all households of the tenth",soles mn,22261.227
+ENAHO-2025 rented homes spread wider,2025,tenth 4,net worth,soles,20780
+ENAHO-2025 rented homes spread wider,2025,tenth 5,households,number,1071210
+ENAHO-2025 rented homes spread wider,2025,tenth 5,"net worth, all households of the tenth",soles mn,35223.22
+ENAHO-2025 rented homes spread wider,2025,tenth 5,net worth,soles,32882
+ENAHO-2025 rented homes spread wider,2025,tenth 6,households,number,1071237
+ENAHO-2025 rented homes spread wider,2025,tenth 6,"net worth, all households of the tenth",soles mn,52476.969
+ENAHO-2025 rented homes spread wider,2025,tenth 6,net worth,soles,48987
+ENAHO-2025 rented homes spread wider,2025,tenth 7,households,number,1071288
+ENAHO-2025 rented homes spread wider,2025,tenth 7,"net worth, all households of the tenth",soles mn,77244.379
+ENAHO-2025 rented homes spread wider,2025,tenth 7,net worth,soles,72104
+ENAHO-2025 rented homes spread wider,2025,tenth 8,households,number,1071194
+ENAHO-2025 rented homes spread wider,2025,tenth 8,"net worth, all households of the tenth",soles mn,111548.407
+ENAHO-2025 rented homes spread wider,2025,tenth 8,net worth,soles,104135
+ENAHO-2025 rented homes spread wider,2025,tenth 9,households,number,1071308
+ENAHO-2025 rented homes spread wider,2025,tenth 9,"net worth, all households of the tenth",soles mn,179594.744
+ENAHO-2025 rented homes spread wider,2025,tenth 9,net worth,soles,167641
+ENAHO-2025 rented homes spread wider,2025,tenth 10,households,number,1071230
+ENAHO-2025 rented homes spread wider,2025,tenth 10,"net worth, all households of the tenth",soles mn,509669.506
+ENAHO-2025 rented homes spread wider,2025,tenth 10,net worth,soles,475780
+ENAHO-2025 rented homes spread wider,2025,all,households below zero,percent,4.76
+ENAHO-2025 rented homes spread wider,2025,all,"net worth, mean",soles,93144
+ENAHO-2025 rented homes spread wider,2025,all,"net worth, median",soles,39948
+ENAHO-2025 rented homes spread wider,2025,tenth 1,share of net worth,percent,-0.71
+ENAHO-2025 rented homes spread wider,2025,tenth 2,share of net worth,percent,0.42
+ENAHO-2025 rented homes spread wider,2025,bottom half,share of net worth,percent,6.74
+ENAHO-2025 rented homes spread wider,2025,top tenth,share of net worth,percent,51.08
+ENAHO-2025 rented homes spread wider,2025,top 1%,share of net worth,percent,14.97
+ENAHO-2025,2025,all,"home, total",soles mn,676341.2
+ENAHO-2025,2025,all,"property let, total",soles mn,231588.2
+ENAHO-2025,2025,all,"vehicles, total",soles mn,34277.5
+ENAHO-2025,2025,all,"animals, total",soles mn,12022.7
+ENAHO-2025,2025,all,"savings, total",soles mn,206749.0
+ENAHO-2025,2025,all,"other debt, total",soles mn,91070.0
+ENAHO-2025,2025,all,"home loans, total",soles mn,72109.0
+ENAHO-2025,2025,all,"net worth, total",soles mn,997799.6
+BCRP-REF,2025,all,"credit to households, September 2025",soles mn,163179
+BCRP-REF,2025,all,"consumer credit to households, September 2025",soles mn,91070
+BCRP-REF,2025,all,"home loans to households, September 2025",soles mn,72109
+BCRP-PER,2025,Lima,"years of rent in a flat's price, third quarter 2025",years,16.7
+SBS-deposits,2025,individuals at commercial banks,"current deposits, September 2025",soles mn,5882.34
+SBS-deposits,2025,individuals at commercial banks,"people with current deposits, September 2025",number,1592608
+SBS-deposits,2025,individuals at commercial banks,"savings deposits, September 2025",soles mn,115357
+SBS-deposits,2025,individuals at commercial banks,"people with savings deposits, September 2025",number,44367738
+SBS-deposits,2025,individuals at commercial banks,"term deposits, September 2025",soles mn,52182.3
+SBS-deposits,2025,individuals at commercial banks,"people with term deposits, September 2025",number,947175
+SBS-deposits,2025,individuals at commercial banks,"severance (CTS) deposits, September 2025",soles mn,6003.69
+SBS-deposits,2025,individuals at commercial banks,"people with severance (CTS) deposits, September 2025",number,5475151
+SBS-deposits,2025,individuals at commercial banks,"accounts of 118,300 soles or more",number,270632
+SBS-deposits,2025,individuals at commercial banks,money in them,soles mn,89800
+SBS-loans,2025,commercial banks,"people with consumer credit, September 2025",number,4979029
+SBS-loans,2025,commercial banks,"people with a home loan, September 2025",number,269591
+SBS-loans,2025,commercial banks,"consumer loans, September 2025",soles mn,60500
+SBS-loans,2025,commercial banks,"home loans, September 2025",soles mn,70000
+FEPCMAC,2025,all,"deposits at municipal savings banks, September 2025",soles mn,33328
