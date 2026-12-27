@@ -223,8 +223,20 @@ def chile():
                   totals[t - 1])
 
 
+def russia():
+    """Russia's household finance survey, waves 2022 and 2024: tenths of net worth, ranked from the Bank of Russia's published answers by
+    scripts/rosfin_tenths.py (inequality/russia/figures.csv). The answers themselves are not in the repository."""
+    with open(OUT.parent / "russia" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(int(r["year"]), r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"].startswith("CBR-")}
+    for year in (2022, 2024):
+        totals = [value[(year, f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
+        for t in range(1, 11):
+            yield row("russia", year, t, round(value[(year, f"tenth {t}", "households")]), value[(year, f"tenth {t}", "net worth")],
+                      100 * totals[t - 1] / sum(totals), totals[t - 1])
+
+
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

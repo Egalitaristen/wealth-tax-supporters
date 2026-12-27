@@ -1,0 +1,565 @@
+table,year,group,item,measure,value
+CBR-2024,2024,all,households,number,66518228
+CBR-2024,2024,all,household records,number,6079
+CBR-2024,2024,all,people per household,number,2.16
+CBR-2024,2024,all,"net worth, mean",ruble,4098069
+CBR-2024,2024,all,households below zero,percent,1.62
+CBR-2024,2024,all,net worth,million ruble,272596309.7
+CBR-2024,2024,all,debts to lenders,million ruble,7246100.8
+CBR-2024,2024,all,home loans,million ruble,2996263.2
+CBR-2024,2024,all,other property loans,million ruble,1376938.0
+CBR-2024,2024,all,consumer loans,million ruble,1592850.1
+CBR-2024,2024,all,car loans,million ruble,924825.1
+CBR-2024,2024,all,card debt,million ruble,275673.0
+CBR-2024,2024,all,small lender debt,million ruble,24558.5
+CBR-2024,2024,all,education loans,million ruble,54992.8
+CBR-2024,2024,all,private debts,million ruble,123243.5
+CBR-2024,2024,all,future interest,million ruble,2880882.7
+CBR-2024,2024,all,"net worth, p10",ruble,63000
+CBR-2024,2024,all,"net worth, p50",ruble,2500000
+CBR-2024,2024,all,"net worth, p90",ruble,9691738
+CBR-2024,2024,tenth 1,households,number,6651823
+CBR-2024,2024,tenth 1,household records,number,533
+CBR-2024,2024,tenth 1,net worth,ruble,-49328
+CBR-2024,2024,tenth 1,"net worth, all households of the tenth",million ruble,-328122.3
+CBR-2024,2024,tenth 1,households below zero,percent,16.21
+CBR-2024,2024,tenth 1,households with debt,percent,21.05
+CBR-2024,2024,tenth 1,home,ruble,19652
+CBR-2024,2024,tenth 1,other flats,ruble,1313
+CBR-2024,2024,tenth 1,other houses,ruble,1434
+CBR-2024,2024,tenth 1,land,ruble,645
+CBR-2024,2024,tenth 1,garages,ruble,428
+CBR-2024,2024,tenth 1,vehicles,ruble,6924
+CBR-2024,2024,tenth 1,savings,ruble,11508
+CBR-2024,2024,tenth 1,securities,ruble,30
+CBR-2024,2024,tenth 1,business,ruble,0
+CBR-2024,2024,tenth 1,money lent,ruble,654
+CBR-2024,2024,tenth 1,home loans,ruble,39236
+CBR-2024,2024,tenth 1,other property loans,ruble,2375
+CBR-2024,2024,tenth 1,consumer loans,ruble,40960
+CBR-2024,2024,tenth 1,car loans,ruble,482
+CBR-2024,2024,tenth 1,card debt,ruble,6534
+CBR-2024,2024,tenth 1,small lender debt,ruble,1367
+CBR-2024,2024,tenth 1,education loans,ruble,0
+CBR-2024,2024,tenth 1,private debts,ruble,962
+CBR-2024,2024,tenth 1,future interest,ruble,27043
+CBR-2024,2024,tenth 1,share of all debts to lenders,percent,8.35
+CBR-2024,2024,tenth 2,households,number,6651823
+CBR-2024,2024,tenth 2,household records,number,578
+CBR-2024,2024,tenth 2,net worth,ruble,398258
+CBR-2024,2024,tenth 2,"net worth, all households of the tenth",million ruble,2649138.7
+CBR-2024,2024,tenth 2,households below zero,percent,0.0
+CBR-2024,2024,tenth 2,households with debt,percent,17.82
+CBR-2024,2024,tenth 2,home,ruble,260452
+CBR-2024,2024,tenth 2,other flats,ruble,16876
+CBR-2024,2024,tenth 2,other houses,ruble,11882
+CBR-2024,2024,tenth 2,land,ruble,17574
+CBR-2024,2024,tenth 2,garages,ruble,4716
+CBR-2024,2024,tenth 2,vehicles,ruble,85918
+CBR-2024,2024,tenth 2,savings,ruble,86265
+CBR-2024,2024,tenth 2,securities,ruble,1510
+CBR-2024,2024,tenth 2,business,ruble,0
+CBR-2024,2024,tenth 2,money lent,ruble,2505
+CBR-2024,2024,tenth 2,home loans,ruble,43756
+CBR-2024,2024,tenth 2,other property loans,ruble,12279
+CBR-2024,2024,tenth 2,consumer loans,ruble,18477
+CBR-2024,2024,tenth 2,car loans,ruble,9925
+CBR-2024,2024,tenth 2,card debt,ruble,3344
+CBR-2024,2024,tenth 2,small lender debt,ruble,68
+CBR-2024,2024,tenth 2,education loans,ruble,128
+CBR-2024,2024,tenth 2,private debts,ruble,1464
+CBR-2024,2024,tenth 2,future interest,ruble,24933
+CBR-2024,2024,tenth 2,share of all debts to lenders,percent,8.08
+CBR-2024,2024,tenth 3,households,number,6651823
+CBR-2024,2024,tenth 3,household records,number,572
+CBR-2024,2024,tenth 3,net worth,ruble,1048887
+CBR-2024,2024,tenth 3,"net worth, all households of the tenth",million ruble,6977010.9
+CBR-2024,2024,tenth 3,households below zero,percent,0.0
+CBR-2024,2024,tenth 3,households with debt,percent,18.91
+CBR-2024,2024,tenth 3,home,ruble,835886
+CBR-2024,2024,tenth 3,other flats,ruble,17088
+CBR-2024,2024,tenth 3,other houses,ruble,43899
+CBR-2024,2024,tenth 3,land,ruble,20479
+CBR-2024,2024,tenth 3,garages,ruble,6350
+CBR-2024,2024,tenth 3,vehicles,ruble,95232
+CBR-2024,2024,tenth 3,savings,ruble,65676
+CBR-2024,2024,tenth 3,securities,ruble,3354
+CBR-2024,2024,tenth 3,business,ruble,0
+CBR-2024,2024,tenth 3,money lent,ruble,554
+CBR-2024,2024,tenth 3,home loans,ruble,13535
+CBR-2024,2024,tenth 3,other property loans,ruble,172
+CBR-2024,2024,tenth 3,consumer loans,ruble,12827
+CBR-2024,2024,tenth 3,car loans,ruble,10069
+CBR-2024,2024,tenth 3,card debt,ruble,1550
+CBR-2024,2024,tenth 3,small lender debt,ruble,594
+CBR-2024,2024,tenth 3,education loans,ruble,0
+CBR-2024,2024,tenth 3,private debts,ruble,882
+CBR-2024,2024,tenth 3,future interest,ruble,7888
+CBR-2024,2024,tenth 3,share of all debts to lenders,percent,3.56
+CBR-2024,2024,tenth 4,households,number,6651823
+CBR-2024,2024,tenth 4,household records,number,618
+CBR-2024,2024,tenth 4,net worth,ruble,1503292
+CBR-2024,2024,tenth 4,"net worth, all households of the tenth",million ruble,9999630.0
+CBR-2024,2024,tenth 4,households below zero,percent,0.0
+CBR-2024,2024,tenth 4,households with debt,percent,11.35
+CBR-2024,2024,tenth 4,home,ruble,1217655
+CBR-2024,2024,tenth 4,other flats,ruble,41594
+CBR-2024,2024,tenth 4,other houses,ruble,40776
+CBR-2024,2024,tenth 4,land,ruble,15554
+CBR-2024,2024,tenth 4,garages,ruble,11892
+CBR-2024,2024,tenth 4,vehicles,ruble,134082
+CBR-2024,2024,tenth 4,savings,ruble,67884
+CBR-2024,2024,tenth 4,securities,ruble,2975
+CBR-2024,2024,tenth 4,business,ruble,0
+CBR-2024,2024,tenth 4,money lent,ruble,577
+CBR-2024,2024,tenth 4,home loans,ruble,10305
+CBR-2024,2024,tenth 4,other property loans,ruble,2722
+CBR-2024,2024,tenth 4,consumer loans,ruble,10501
+CBR-2024,2024,tenth 4,car loans,ruble,3384
+CBR-2024,2024,tenth 4,card debt,ruble,2244
+CBR-2024,2024,tenth 4,small lender debt,ruble,16
+CBR-2024,2024,tenth 4,education loans,ruble,168
+CBR-2024,2024,tenth 4,private debts,ruble,356
+CBR-2024,2024,tenth 4,future interest,ruble,9933
+CBR-2024,2024,tenth 4,share of all debts to lenders,percent,2.69
+CBR-2024,2024,tenth 5,households,number,6651823
+CBR-2024,2024,tenth 5,household records,number,602
+CBR-2024,2024,tenth 5,net worth,ruble,2130549
+CBR-2024,2024,tenth 5,"net worth, all households of the tenth",million ruble,14172031.4
+CBR-2024,2024,tenth 5,households below zero,percent,0.0
+CBR-2024,2024,tenth 5,households with debt,percent,16.19
+CBR-2024,2024,tenth 5,home,ruble,1714915
+CBR-2024,2024,tenth 5,other flats,ruble,84135
+CBR-2024,2024,tenth 5,other houses,ruble,61382
+CBR-2024,2024,tenth 5,land,ruble,30383
+CBR-2024,2024,tenth 5,garages,ruble,16819
+CBR-2024,2024,tenth 5,vehicles,ruble,193608
+CBR-2024,2024,tenth 5,savings,ruble,82278
+CBR-2024,2024,tenth 5,securities,ruble,2520
+CBR-2024,2024,tenth 5,business,ruble,1320
+CBR-2024,2024,tenth 5,money lent,ruble,2517
+CBR-2024,2024,tenth 5,home loans,ruble,20387
+CBR-2024,2024,tenth 5,other property loans,ruble,12752
+CBR-2024,2024,tenth 5,consumer loans,ruble,13279
+CBR-2024,2024,tenth 5,car loans,ruble,8229
+CBR-2024,2024,tenth 5,card debt,ruble,3724
+CBR-2024,2024,tenth 5,small lender debt,ruble,394
+CBR-2024,2024,tenth 5,education loans,ruble,128
+CBR-2024,2024,tenth 5,private debts,ruble,436
+CBR-2024,2024,tenth 5,future interest,ruble,21995
+CBR-2024,2024,tenth 5,share of all debts to lenders,percent,5.41
+CBR-2024,2024,tenth 6,households,number,6651823
+CBR-2024,2024,tenth 6,household records,number,594
+CBR-2024,2024,tenth 6,net worth,ruble,2893246
+CBR-2024,2024,tenth 6,"net worth, all households of the tenth",million ruble,19245362.1
+CBR-2024,2024,tenth 6,households below zero,percent,0.0
+CBR-2024,2024,tenth 6,households with debt,percent,19.12
+CBR-2024,2024,tenth 6,home,ruble,2143142
+CBR-2024,2024,tenth 6,other flats,ruble,370783
+CBR-2024,2024,tenth 6,other houses,ruble,91122
+CBR-2024,2024,tenth 6,land,ruble,53993
+CBR-2024,2024,tenth 6,garages,ruble,18451
+CBR-2024,2024,tenth 6,vehicles,ruble,195477
+CBR-2024,2024,tenth 6,savings,ruble,96967
+CBR-2024,2024,tenth 6,securities,ruble,4606
+CBR-2024,2024,tenth 6,business,ruble,0
+CBR-2024,2024,tenth 6,money lent,ruble,2143
+CBR-2024,2024,tenth 6,home loans,ruble,34903
+CBR-2024,2024,tenth 6,other property loans,ruble,19014
+CBR-2024,2024,tenth 6,consumer loans,ruble,14794
+CBR-2024,2024,tenth 6,car loans,ruble,7832
+CBR-2024,2024,tenth 6,card debt,ruble,5831
+CBR-2024,2024,tenth 6,small lender debt,ruble,26
+CBR-2024,2024,tenth 6,education loans,ruble,141
+CBR-2024,2024,tenth 6,private debts,ruble,896
+CBR-2024,2024,tenth 6,future interest,ruble,35261
+CBR-2024,2024,tenth 6,share of all debts to lenders,percent,7.58
+CBR-2024,2024,tenth 7,households,number,6651823
+CBR-2024,2024,tenth 7,household records,number,626
+CBR-2024,2024,tenth 7,net worth,ruble,3850398
+CBR-2024,2024,tenth 7,"net worth, all households of the tenth",million ruble,25612164.8
+CBR-2024,2024,tenth 7,households below zero,percent,0.0
+CBR-2024,2024,tenth 7,households with debt,percent,21.67
+CBR-2024,2024,tenth 7,home,ruble,2954605
+CBR-2024,2024,tenth 7,other flats,ruble,373704
+CBR-2024,2024,tenth 7,other houses,ruble,113614
+CBR-2024,2024,tenth 7,land,ruble,39163
+CBR-2024,2024,tenth 7,garages,ruble,30231
+CBR-2024,2024,tenth 7,vehicles,ruble,272697
+CBR-2024,2024,tenth 7,savings,ruble,154998
+CBR-2024,2024,tenth 7,securities,ruble,6773
+CBR-2024,2024,tenth 7,business,ruble,4820
+CBR-2024,2024,tenth 7,money lent,ruble,986
+CBR-2024,2024,tenth 7,home loans,ruble,35970
+CBR-2024,2024,tenth 7,other property loans,ruble,21127
+CBR-2024,2024,tenth 7,consumer loans,ruble,22377
+CBR-2024,2024,tenth 7,car loans,ruble,14260
+CBR-2024,2024,tenth 7,card debt,ruble,4414
+CBR-2024,2024,tenth 7,small lender debt,ruble,433
+CBR-2024,2024,tenth 7,education loans,ruble,0
+CBR-2024,2024,tenth 7,private debts,ruble,2612
+CBR-2024,2024,tenth 7,future interest,ruble,36679
+CBR-2024,2024,tenth 7,share of all debts to lenders,percent,9.05
+CBR-2024,2024,tenth 8,households,number,6651823
+CBR-2024,2024,tenth 8,household records,number,651
+CBR-2024,2024,tenth 8,net worth,ruble,5240504
+CBR-2024,2024,tenth 8,"net worth, all households of the tenth",million ruble,34858906.2
+CBR-2024,2024,tenth 8,households below zero,percent,0.0
+CBR-2024,2024,tenth 8,households with debt,percent,24.73
+CBR-2024,2024,tenth 8,home,ruble,4000988
+CBR-2024,2024,tenth 8,other flats,ruble,529246
+CBR-2024,2024,tenth 8,other houses,ruble,222140
+CBR-2024,2024,tenth 8,land,ruble,39369
+CBR-2024,2024,tenth 8,garages,ruble,22561
+CBR-2024,2024,tenth 8,vehicles,ruble,344595
+CBR-2024,2024,tenth 8,savings,ruble,188172
+CBR-2024,2024,tenth 8,securities,ruble,11469
+CBR-2024,2024,tenth 8,business,ruble,8988
+CBR-2024,2024,tenth 8,money lent,ruble,909
+CBR-2024,2024,tenth 8,home loans,ruble,62080
+CBR-2024,2024,tenth 8,other property loans,ruble,16830
+CBR-2024,2024,tenth 8,consumer loans,ruble,26692
+CBR-2024,2024,tenth 8,car loans,ruble,15091
+CBR-2024,2024,tenth 8,card debt,ruble,3745
+CBR-2024,2024,tenth 8,small lender debt,ruble,628
+CBR-2024,2024,tenth 8,education loans,ruble,1116
+CBR-2024,2024,tenth 8,private debts,ruble,1751
+CBR-2024,2024,tenth 8,future interest,ruble,63031
+CBR-2024,2024,tenth 8,share of all debts to lenders,percent,11.58
+CBR-2024,2024,tenth 9,households,number,6651823
+CBR-2024,2024,tenth 9,household records,number,661
+CBR-2024,2024,tenth 9,net worth,ruble,7568942
+CBR-2024,2024,tenth 9,"net worth, all households of the tenth",million ruble,50347258.5
+CBR-2024,2024,tenth 9,households below zero,percent,0.0
+CBR-2024,2024,tenth 9,households with debt,percent,27.51
+CBR-2024,2024,tenth 9,home,ruble,5502051
+CBR-2024,2024,tenth 9,other flats,ruble,1001968
+CBR-2024,2024,tenth 9,other houses,ruble,383922
+CBR-2024,2024,tenth 9,land,ruble,51334
+CBR-2024,2024,tenth 9,garages,ruble,56797
+CBR-2024,2024,tenth 9,vehicles,ruble,498760
+CBR-2024,2024,tenth 9,savings,ruble,254593
+CBR-2024,2024,tenth 9,securities,ruble,3275
+CBR-2024,2024,tenth 9,business,ruble,45893
+CBR-2024,2024,tenth 9,money lent,ruble,4413
+CBR-2024,2024,tenth 9,home loans,ruble,94532
+CBR-2024,2024,tenth 9,other property loans,ruble,49813
+CBR-2024,2024,tenth 9,consumer loans,ruble,45033
+CBR-2024,2024,tenth 9,car loans,ruble,31361
+CBR-2024,2024,tenth 9,card debt,ruble,5869
+CBR-2024,2024,tenth 9,small lender debt,ruble,146
+CBR-2024,2024,tenth 9,education loans,ruble,4220
+CBR-2024,2024,tenth 9,private debts,ruble,3089
+CBR-2024,2024,tenth 9,future interest,ruble,100435
+CBR-2024,2024,tenth 9,share of all debts to lenders,percent,21.2
+CBR-2024,2024,tenth 10,households,number,6651823
+CBR-2024,2024,tenth 10,household records,number,653
+CBR-2024,2024,tenth 10,net worth,ruble,16395946
+CBR-2024,2024,tenth 10,"net worth, all households of the tenth",million ruble,109062929.4
+CBR-2024,2024,tenth 10,households below zero,percent,0.0
+CBR-2024,2024,tenth 10,households with debt,percent,25.27
+CBR-2024,2024,tenth 10,home,ruble,10289529
+CBR-2024,2024,tenth 10,other flats,ruble,3356050
+CBR-2024,2024,tenth 10,other houses,ruble,1156420
+CBR-2024,2024,tenth 10,land,ruble,108782
+CBR-2024,2024,tenth 10,garages,ruble,100448
+CBR-2024,2024,tenth 10,vehicles,ruble,772983
+CBR-2024,2024,tenth 10,savings,ruble,552835
+CBR-2024,2024,tenth 10,securities,ruble,16237
+CBR-2024,2024,tenth 10,business,ruble,235128
+CBR-2024,2024,tenth 10,money lent,ruble,58765
+CBR-2024,2024,tenth 10,home loans,ruble,95738
+CBR-2024,2024,tenth 10,other property loans,ruble,69917
+CBR-2024,2024,tenth 10,consumer loans,ruble,34520
+CBR-2024,2024,tenth 10,car loans,ruble,38400
+CBR-2024,2024,tenth 10,card debt,ruble,4188
+CBR-2024,2024,tenth 10,small lender debt,ruble,20
+CBR-2024,2024,tenth 10,education loans,ruble,2366
+CBR-2024,2024,tenth 10,private debts,ruble,6080
+CBR-2024,2024,tenth 10,future interest,ruble,105901
+CBR-2024,2024,tenth 10,share of all debts to lenders,percent,22.5
+CBR-2024,2024,all,individual records,number,11835
+CBR-2022,2022,all,households,number,57208496
+CBR-2022,2022,all,household records,number,6081
+CBR-2022,2022,all,people per household,number,2.52
+CBR-2022,2022,all,"net worth, mean",ruble,3538344
+CBR-2022,2022,all,households below zero,percent,1.94
+CBR-2022,2022,all,net worth,million ruble,202423331.1
+CBR-2022,2022,all,debts to lenders,million ruble,5894812.7
+CBR-2022,2022,all,home loans,million ruble,2156106.5
+CBR-2022,2022,all,other property loans,million ruble,1032161.0
+CBR-2022,2022,all,consumer loans,million ruble,1656091.0
+CBR-2022,2022,all,car loans,million ruble,786041.5
+CBR-2022,2022,all,card debt,million ruble,200116.9
+CBR-2022,2022,all,small lender debt,million ruble,22956.2
+CBR-2022,2022,all,education loans,million ruble,41339.6
+CBR-2022,2022,all,private debts,million ruble,140462.4
+CBR-2022,2022,all,future interest,million ruble,2071098.4
+CBR-2022,2022,all,"net worth, p10",ruble,60000
+CBR-2022,2022,all,"net worth, p50",ruble,2030036
+CBR-2022,2022,all,"net worth, p90",ruble,8000000
+CBR-2022,2022,tenth 1,households,number,5720850
+CBR-2022,2022,tenth 1,household records,number,603
+CBR-2022,2022,tenth 1,net worth,ruble,-23455
+CBR-2022,2022,tenth 1,"net worth, all households of the tenth",million ruble,-134182.4
+CBR-2022,2022,tenth 1,households below zero,percent,19.42
+CBR-2022,2022,tenth 1,households with debt,percent,24.98
+CBR-2022,2022,tenth 1,home,ruble,21273
+CBR-2022,2022,tenth 1,other flats,ruble,8123
+CBR-2022,2022,tenth 1,other houses,ruble,1533
+CBR-2022,2022,tenth 1,land,ruble,35
+CBR-2022,2022,tenth 1,garages,ruble,739
+CBR-2022,2022,tenth 1,vehicles,ruble,7075
+CBR-2022,2022,tenth 1,savings,ruble,10838
+CBR-2022,2022,tenth 1,securities,ruble,170
+CBR-2022,2022,tenth 1,business,ruble,0
+CBR-2022,2022,tenth 1,money lent,ruble,782
+CBR-2022,2022,tenth 1,home loans,ruble,19092
+CBR-2022,2022,tenth 1,other property loans,ruble,8433
+CBR-2022,2022,tenth 1,consumer loans,ruble,36257
+CBR-2022,2022,tenth 1,car loans,ruble,2280
+CBR-2022,2022,tenth 1,card debt,ruble,3943
+CBR-2022,2022,tenth 1,small lender debt,ruble,399
+CBR-2022,2022,tenth 1,education loans,ruble,460
+CBR-2022,2022,tenth 1,private debts,ruble,3159
+CBR-2022,2022,tenth 1,future interest,ruble,18043
+CBR-2022,2022,tenth 1,share of all debts to lenders,percent,6.88
+CBR-2022,2022,tenth 2,households,number,5720850
+CBR-2022,2022,tenth 2,household records,number,614
+CBR-2022,2022,tenth 2,net worth,ruble,421578
+CBR-2022,2022,tenth 2,"net worth, all households of the tenth",million ruble,2411786.9
+CBR-2022,2022,tenth 2,households below zero,percent,0.0
+CBR-2022,2022,tenth 2,households with debt,percent,23.72
+CBR-2022,2022,tenth 2,home,ruble,278955
+CBR-2022,2022,tenth 2,other flats,ruble,14101
+CBR-2022,2022,tenth 2,other houses,ruble,11181
+CBR-2022,2022,tenth 2,land,ruble,12944
+CBR-2022,2022,tenth 2,garages,ruble,6821
+CBR-2022,2022,tenth 2,vehicles,ruble,82261
+CBR-2022,2022,tenth 2,savings,ruble,59786
+CBR-2022,2022,tenth 2,securities,ruble,842
+CBR-2022,2022,tenth 2,business,ruble,0
+CBR-2022,2022,tenth 2,money lent,ruble,1565
+CBR-2022,2022,tenth 2,home loans,ruble,14480
+CBR-2022,2022,tenth 2,other property loans,ruble,2790
+CBR-2022,2022,tenth 2,consumer loans,ruble,19802
+CBR-2022,2022,tenth 2,car loans,ruble,5950
+CBR-2022,2022,tenth 2,card debt,ruble,2576
+CBR-2022,2022,tenth 2,small lender debt,ruble,51
+CBR-2022,2022,tenth 2,education loans,ruble,460
+CBR-2022,2022,tenth 2,private debts,ruble,768
+CBR-2022,2022,tenth 2,future interest,ruble,14372
+CBR-2022,2022,tenth 2,share of all debts to lenders,percent,4.47
+CBR-2022,2022,tenth 3,households,number,5720850
+CBR-2022,2022,tenth 3,household records,number,617
+CBR-2022,2022,tenth 3,net worth,ruble,971183
+CBR-2022,2022,tenth 3,"net worth, all households of the tenth",million ruble,5555992.2
+CBR-2022,2022,tenth 3,households below zero,percent,0.0
+CBR-2022,2022,tenth 3,households with debt,percent,22.71
+CBR-2022,2022,tenth 3,home,ruble,791007
+CBR-2022,2022,tenth 3,other flats,ruble,28558
+CBR-2022,2022,tenth 3,other houses,ruble,49352
+CBR-2022,2022,tenth 3,land,ruble,23669
+CBR-2022,2022,tenth 3,garages,ruble,5916
+CBR-2022,2022,tenth 3,vehicles,ruble,85034
+CBR-2022,2022,tenth 3,savings,ruble,46626
+CBR-2022,2022,tenth 3,securities,ruble,670
+CBR-2022,2022,tenth 3,business,ruble,1480
+CBR-2022,2022,tenth 3,money lent,ruble,4303
+CBR-2022,2022,tenth 3,home loans,ruble,19132
+CBR-2022,2022,tenth 3,other property loans,ruble,7641
+CBR-2022,2022,tenth 3,consumer loans,ruble,23747
+CBR-2022,2022,tenth 3,car loans,ruble,9933
+CBR-2022,2022,tenth 3,card debt,ruble,2775
+CBR-2022,2022,tenth 3,small lender debt,ruble,512
+CBR-2022,2022,tenth 3,education loans,ruble,0
+CBR-2022,2022,tenth 3,private debts,ruble,1693
+CBR-2022,2022,tenth 3,future interest,ruble,15305
+CBR-2022,2022,tenth 3,share of all debts to lenders,percent,6.19
+CBR-2022,2022,tenth 4,households,number,5720850
+CBR-2022,2022,tenth 4,household records,number,613
+CBR-2022,2022,tenth 4,net worth,ruble,1369821
+CBR-2022,2022,tenth 4,"net worth, all households of the tenth",million ruble,7836541.3
+CBR-2022,2022,tenth 4,households below zero,percent,0.0
+CBR-2022,2022,tenth 4,households with debt,percent,22.03
+CBR-2022,2022,tenth 4,home,ruble,1115745
+CBR-2022,2022,tenth 4,other flats,ruble,46989
+CBR-2022,2022,tenth 4,other houses,ruble,36345
+CBR-2022,2022,tenth 4,land,ruble,28490
+CBR-2022,2022,tenth 4,garages,ruble,11780
+CBR-2022,2022,tenth 4,vehicles,ruble,120484
+CBR-2022,2022,tenth 4,savings,ruble,57706
+CBR-2022,2022,tenth 4,securities,ruble,289
+CBR-2022,2022,tenth 4,business,ruble,1888
+CBR-2022,2022,tenth 4,money lent,ruble,1690
+CBR-2022,2022,tenth 4,home loans,ruble,19656
+CBR-2022,2022,tenth 4,other property loans,ruble,11034
+CBR-2022,2022,tenth 4,consumer loans,ruble,12354
+CBR-2022,2022,tenth 4,car loans,ruble,5141
+CBR-2022,2022,tenth 4,card debt,ruble,2629
+CBR-2022,2022,tenth 4,small lender debt,ruble,212
+CBR-2022,2022,tenth 4,education loans,ruble,0
+CBR-2022,2022,tenth 4,private debts,ruble,557
+CBR-2022,2022,tenth 4,future interest,ruble,20069
+CBR-2022,2022,tenth 4,share of all debts to lenders,percent,4.95
+CBR-2022,2022,tenth 5,households,number,5720850
+CBR-2022,2022,tenth 5,household records,number,613
+CBR-2022,2022,tenth 5,net worth,ruble,1806033
+CBR-2022,2022,tenth 5,"net worth, all households of the tenth",million ruble,10332042.8
+CBR-2022,2022,tenth 5,households below zero,percent,0.0
+CBR-2022,2022,tenth 5,households with debt,percent,23.96
+CBR-2022,2022,tenth 5,home,ruble,1418465
+CBR-2022,2022,tenth 5,other flats,ruble,127009
+CBR-2022,2022,tenth 5,other houses,ruble,54201
+CBR-2022,2022,tenth 5,land,ruble,18582
+CBR-2022,2022,tenth 5,garages,ruble,11140
+CBR-2022,2022,tenth 5,vehicles,ruble,183161
+CBR-2022,2022,tenth 5,savings,ruble,65387
+CBR-2022,2022,tenth 5,securities,ruble,544
+CBR-2022,2022,tenth 5,business,ruble,340
+CBR-2022,2022,tenth 5,money lent,ruble,709
+CBR-2022,2022,tenth 5,home loans,ruble,27061
+CBR-2022,2022,tenth 5,other property loans,ruble,5558
+CBR-2022,2022,tenth 5,consumer loans,ruble,16688
+CBR-2022,2022,tenth 5,car loans,ruble,17950
+CBR-2022,2022,tenth 5,card debt,ruble,4210
+CBR-2022,2022,tenth 5,small lender debt,ruble,203
+CBR-2022,2022,tenth 5,education loans,ruble,23
+CBR-2022,2022,tenth 5,private debts,ruble,1814
+CBR-2022,2022,tenth 5,future interest,ruble,19024
+CBR-2022,2022,tenth 5,share of all debts to lenders,percent,6.96
+CBR-2022,2022,tenth 6,households,number,5720850
+CBR-2022,2022,tenth 6,household records,number,610
+CBR-2022,2022,tenth 6,net worth,ruble,2359637
+CBR-2022,2022,tenth 6,"net worth, all households of the tenth",million ruble,13499130.3
+CBR-2022,2022,tenth 6,households below zero,percent,0.0
+CBR-2022,2022,tenth 6,households with debt,percent,23.47
+CBR-2022,2022,tenth 6,home,ruble,1847705
+CBR-2022,2022,tenth 6,other flats,ruble,184317
+CBR-2022,2022,tenth 6,other houses,ruble,86574
+CBR-2022,2022,tenth 6,land,ruble,29850
+CBR-2022,2022,tenth 6,garages,ruble,23138
+CBR-2022,2022,tenth 6,vehicles,ruble,166178
+CBR-2022,2022,tenth 6,savings,ruble,98129
+CBR-2022,2022,tenth 6,securities,ruble,2766
+CBR-2022,2022,tenth 6,business,ruble,982
+CBR-2022,2022,tenth 6,money lent,ruble,1420
+CBR-2022,2022,tenth 6,home loans,ruble,36623
+CBR-2022,2022,tenth 6,other property loans,ruble,6463
+CBR-2022,2022,tenth 6,consumer loans,ruble,17424
+CBR-2022,2022,tenth 6,car loans,ruble,14161
+CBR-2022,2022,tenth 6,card debt,ruble,1539
+CBR-2022,2022,tenth 6,small lender debt,ruble,1739
+CBR-2022,2022,tenth 6,education loans,ruble,12
+CBR-2022,2022,tenth 6,private debts,ruble,3463
+CBR-2022,2022,tenth 6,future interest,ruble,42321
+CBR-2022,2022,tenth 6,share of all debts to lenders,percent,7.57
+CBR-2022,2022,tenth 7,households,number,5720850
+CBR-2022,2022,tenth 7,household records,number,602
+CBR-2022,2022,tenth 7,net worth,ruble,3089683
+CBR-2022,2022,tenth 7,"net worth, all households of the tenth",million ruble,17675610.9
+CBR-2022,2022,tenth 7,households below zero,percent,0.0
+CBR-2022,2022,tenth 7,households with debt,percent,22.23
+CBR-2022,2022,tenth 7,home,ruble,2461504
+CBR-2022,2022,tenth 7,other flats,ruble,197363
+CBR-2022,2022,tenth 7,other houses,ruble,105589
+CBR-2022,2022,tenth 7,land,ruble,33873
+CBR-2022,2022,tenth 7,garages,ruble,25268
+CBR-2022,2022,tenth 7,vehicles,ruble,223825
+CBR-2022,2022,tenth 7,savings,ruble,98295
+CBR-2022,2022,tenth 7,securities,ruble,9147
+CBR-2022,2022,tenth 7,business,ruble,10141
+CBR-2022,2022,tenth 7,money lent,ruble,1500
+CBR-2022,2022,tenth 7,home loans,ruble,38843
+CBR-2022,2022,tenth 7,other property loans,ruble,2104
+CBR-2022,2022,tenth 7,consumer loans,ruble,20624
+CBR-2022,2022,tenth 7,car loans,ruble,9750
+CBR-2022,2022,tenth 7,card debt,ruble,2706
+CBR-2022,2022,tenth 7,small lender debt,ruble,38
+CBR-2022,2022,tenth 7,education loans,ruble,128
+CBR-2022,2022,tenth 7,private debts,ruble,2629
+CBR-2022,2022,tenth 7,future interest,ruble,26610
+CBR-2022,2022,tenth 7,share of all debts to lenders,percent,7.2
+CBR-2022,2022,tenth 8,households,number,5720850
+CBR-2022,2022,tenth 8,household records,number,608
+CBR-2022,2022,tenth 8,net worth,ruble,4120301
+CBR-2022,2022,tenth 8,"net worth, all households of the tenth",million ruble,23571625.0
+CBR-2022,2022,tenth 8,households below zero,percent,0.0
+CBR-2022,2022,tenth 8,households with debt,percent,28.7
+CBR-2022,2022,tenth 8,home,ruble,3053937
+CBR-2022,2022,tenth 8,other flats,ruble,433892
+CBR-2022,2022,tenth 8,other houses,ruble,204831
+CBR-2022,2022,tenth 8,land,ruble,31937
+CBR-2022,2022,tenth 8,garages,ruble,35988
+CBR-2022,2022,tenth 8,vehicles,ruble,332782
+CBR-2022,2022,tenth 8,savings,ruble,132277
+CBR-2022,2022,tenth 8,securities,ruble,2635
+CBR-2022,2022,tenth 8,business,ruble,14173
+CBR-2022,2022,tenth 8,money lent,ruble,5772
+CBR-2022,2022,tenth 8,home loans,ruble,43699
+CBR-2022,2022,tenth 8,other property loans,ruble,22042
+CBR-2022,2022,tenth 8,consumer loans,ruble,33387
+CBR-2022,2022,tenth 8,car loans,ruble,22259
+CBR-2022,2022,tenth 8,card debt,ruble,4663
+CBR-2022,2022,tenth 8,small lender debt,ruble,43
+CBR-2022,2022,tenth 8,education loans,ruble,0
+CBR-2022,2022,tenth 8,private debts,ruble,1828
+CBR-2022,2022,tenth 8,future interest,ruble,45458
+CBR-2022,2022,tenth 8,share of all debts to lenders,percent,12.24
+CBR-2022,2022,tenth 9,households,number,5720850
+CBR-2022,2022,tenth 9,household records,number,608
+CBR-2022,2022,tenth 9,net worth,ruble,6169849
+CBR-2022,2022,tenth 9,"net worth, all households of the tenth",million ruble,35296776.8
+CBR-2022,2022,tenth 9,households below zero,percent,0.0
+CBR-2022,2022,tenth 9,households with debt,percent,30.31
+CBR-2022,2022,tenth 9,home,ruble,4488853
+CBR-2022,2022,tenth 9,other flats,ruble,698928
+CBR-2022,2022,tenth 9,other houses,ruble,374081
+CBR-2022,2022,tenth 9,land,ruble,57480
+CBR-2022,2022,tenth 9,garages,ruble,45309
+CBR-2022,2022,tenth 9,vehicles,ruble,451214
+CBR-2022,2022,tenth 9,savings,ruble,213156
+CBR-2022,2022,tenth 9,securities,ruble,6933
+CBR-2022,2022,tenth 9,business,ruble,25638
+CBR-2022,2022,tenth 9,money lent,ruble,8031
+CBR-2022,2022,tenth 9,home loans,ruble,72434
+CBR-2022,2022,tenth 9,other property loans,ruble,37745
+CBR-2022,2022,tenth 9,consumer loans,ruble,63136
+CBR-2022,2022,tenth 9,car loans,ruble,19683
+CBR-2022,2022,tenth 9,card debt,ruble,4151
+CBR-2022,2022,tenth 9,small lender debt,ruble,586
+CBR-2022,2022,tenth 9,education loans,ruble,918
+CBR-2022,2022,tenth 9,private debts,ruble,1120
+CBR-2022,2022,tenth 9,future interest,ruble,58425
+CBR-2022,2022,tenth 9,share of all debts to lenders,percent,19.28
+CBR-2022,2022,tenth 10,households,number,5720850
+CBR-2022,2022,tenth 10,household records,number,602
+CBR-2022,2022,tenth 10,net worth,ruble,15098808
+CBR-2022,2022,tenth 10,"net worth, all households of the tenth",million ruble,86378007.3
+CBR-2022,2022,tenth 10,households below zero,percent,0.0
+CBR-2022,2022,tenth 10,households with debt,percent,33.41
+CBR-2022,2022,tenth 10,home,ruble,9236173
+CBR-2022,2022,tenth 10,other flats,ruble,3044306
+CBR-2022,2022,tenth 10,other houses,ruble,1309943
+CBR-2022,2022,tenth 10,land,ruble,90893
+CBR-2022,2022,tenth 10,garages,ruble,91536
+CBR-2022,2022,tenth 10,vehicles,ruble,823447
+CBR-2022,2022,tenth 10,savings,ruble,415108
+CBR-2022,2022,tenth 10,securities,ruble,28901
+CBR-2022,2022,tenth 10,business,ruble,299075
+CBR-2022,2022,tenth 10,money lent,ruble,17023
+CBR-2022,2022,tenth 10,home loans,ruble,85866
+CBR-2022,2022,tenth 10,other property loans,ruble,76611
+CBR-2022,2022,tenth 10,consumer loans,ruble,46063
+CBR-2022,2022,tenth 10,car loans,ruble,30291
+CBR-2022,2022,tenth 10,card debt,ruble,5789
+CBR-2022,2022,tenth 10,small lender debt,ruble,230
+CBR-2022,2022,tenth 10,education loans,ruble,5224
+CBR-2022,2022,tenth 10,private debts,ruble,7521
+CBR-2022,2022,tenth 10,future interest,ruble,102400
+CBR-2022,2022,tenth 10,share of all debts to lenders,percent,24.27
+CBR-2022,2022,all,individual records,number,12162
+WB-population,2024,all,population,number,143669648
+WB-population,2022,all,population,number,144236933
+BIS-TC,2024,all,"credit to households and NPISHs, 30 June",million ruble,41986868
+BIS-TC,2022,all,"credit to households and NPISHs, 30 June",million ruble,28821785

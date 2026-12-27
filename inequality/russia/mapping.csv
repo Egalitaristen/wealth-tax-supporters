@@ -1,0 +1,12 @@
+component,standard,household_survey,deviation,effect
+Homes and land,Counted at market value,Counted at the owner's estimate of what they would sell for,A home shared with outsiders counts half,
+Vehicles,Counted,Counted at what they would sell for,None,
+Household goods,Left out,Not asked,None,
+Savings,Counted,"Accounts, and the household's own figure for all its savings",We take the larger of the two,
+Securities and business,Counted,Counted,Very few households report any,
+Private pensions,Left out,Asked,We leave them out,
+Debts,Deducted in full,Every loan and debt reported; about a sixth to a fifth of lenders' total,We add part of what is missed,Large: see method.md
+Future interest,Not a debt yet,"Included in home, property and study loans",We take it out,About RUB 27000 in the poorest tenth of 2024
+Unpaid tax,Deducted,Not counted,Not read,
+The very rich,Counted,Not added,Surveys miss them,Top shares too low
+Unit,Household,Household,None,
