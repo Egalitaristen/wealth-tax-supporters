@@ -1,0 +1,12 @@
+component,standard,household_survey,deviation,effect
+"Homes, business property and land",Counted at market value,"As owners value them, spread by the survey's published shares",Built from published results,"THB 841,341 a household in the poorest tenth"
+Vehicles,Counted,As owners value them,Built from published results,"THB 173,055 a household in the poorest tenth"
+"Deposits, bonds and shares",Counted,A small financial total,Topped up to people's assumed half of all deposits,"THB 222,660 a household in the poorest tenth"
+"Gold, jewellery and money lent",Gold held to invest counted; jewellery left out,One figure for all three,All left out; counted in one end of the range,
+Pension savings,Left out,Government pension fund savings inside the financial total,Cannot be separated; the total is set by deposits,
+Business stock and equipment,Counted,Not measured,Left out,The top is understated
+Debt the survey records,Debt,"42% of households, 3.8 trillion baht","Paired with assets by assumption, set to the 2017 shares by fifth",
+Debt the survey misses,Debt,Not recorded,"Lenders' total less the survey's, to households with debt, by kind of loan","THB 1,505,158 a household in the poorest tenth"
+"Debts to family and moneylenders, unpaid bills",Debt,Partly in the survey,Only what the survey records,The bottom would be deeper
+Unpaid tax,"Debt, on record less write-offs",No total for individuals found,Left out,The bottom would be a little deeper
+Household goods,Left out,Left out,None,
