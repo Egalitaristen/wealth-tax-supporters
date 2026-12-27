@@ -41,6 +41,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Norway | Claims of the Tax Administration | Everyone (press) | NOK 40bn (August 2026) | Not stated | NOK 2,900 |
 | Finland | Income tax | Individuals | EUR 1.3bn (end 2023) | Outstanding only | EUR 200 |
 | Canada | Tax | Everyone | CAD 68.9bn (2022-23, secondary report) | Collectible only | CAD 800 |
+| Mexico (2023) | Tax | Individuals (their part of the collectible total, press) | MXN 76bn (March 2023) | Disputed and hardly collectible left out | MXN 1,000 |
 | France, Belgium, Iceland | | | No total found | | not counted |
 
 The Netherlands' registers already include tax debts.

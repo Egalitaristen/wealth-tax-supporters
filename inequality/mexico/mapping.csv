@@ -1,0 +1,15 @@
+component,standard,household_survey,deviation,effect
+Homes,Counted at market value,What the household thinks it would sell for,None; INEGI fills a band where no sum is given,
+"Other property: houses, land, shops, ranches",Counted at market value,"The household's own part, at what it would sell for",None,
+Cars and other vehicles,Counted,Counted at what they would sell for,None,"MXN 5,700 a household in the poorest tenth, 2023"
+"Businesses, farm and work equipment, animals",Counted,"Counted at what they would sell for, without the premises",None,
+"Bank accounts, funds, informal savings",Counted,"Counted; we also count internet accounts, which INEGI's own total leaves out (MXN 3.4bn)",Shares and bonds held directly are not asked about apart from funds,"Unknown, small at the bottom"
+Retirement accounts (Afore),Left out,Counted by INEGI,We take them out,"MXN 4.2tn in 2023; 81,000 a household in the poorest tenth"
+Life insurance with savings,Left out,Counted by INEGI,We take it out,Small
+"Household goods, art and bicycles",Left out,Counted by INEGI,We take them out,"MXN 1.3tn in 2023; 23,000 a household in the poorest tenth"
+Debts,Deducted in full,"Home, card, payroll, personal, vehicle, study, group, online, business and private loans",None; a balance over ten times the amount lent is replaced by the amount lent,"MXN 91bn set aside in 2023, 7.5bn in 2019"
+Debt the survey misses,Deducted,Lenders report about twice the survey's total,We add part of the gap,Large at the bottom
+Unpaid tax,Deducted,Not asked,"We add the collectible part owed by individuals, 2023 only",Small
+Coverage,All households,Households in private dwellings,The very rich are thinly covered,Lowers the top share
+Ranking,By net wealth,We rank the records,None,
+Unit,Household,Household,None,
