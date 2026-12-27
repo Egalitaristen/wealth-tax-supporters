@@ -327,5 +327,31 @@
    "Lenders' totals and survey answers are not counted the same way, so the deepest case for missed loans is an outer bound.",
    "Unpaid tax is not counted: no total has been read."
   ]
+ },
+ "russia": {
+  "name": "Russia",
+  "currency": "RUB",
+  "unit": "households",
+  "kind": "A sample survey of households in 32 regions, run in 2022 and 2024",
+  "computed": true,
+  "source": "Bank of Russia, All-Russian Survey of Household Consumer Finances (our tabulation of the published answers)",
+  "url": "https://www.cbr.ru/ec_research/vserossiyskoe-obsledovanie-domokhozyaystv-po-potrebitel-skim-finansam/",
+  "licence": "The bank allows reuse with the source named, and not for commercial use; only totals and averages are published here",
+  "definitions": {
+   "Homes": "Counted, at what the household says it would sell for; other flats, houses, land and garages too",
+   "Bank deposits": "Counted",
+   "Debt": "Home, property, consumer, car, card, study and private loans the household reports, without future interest",
+   "Cars and household goods": "Vehicles counted; household goods not asked",
+   "Pensions": "Private pension savings not counted",
+   "Business shares": "Shares, funds, bonds, crypto and a business of one's own counted",
+   "Cash": "Counted inside the household's own figure for its savings",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "Households report about a sixth to a fifth of the credit lenders have out, so the missed debt is a large part of our estimate.",
+   "Which households hold the missed debt is not known. Each tenth is given its share of the debt that is reported.",
+   "Unpaid tax is not counted: no total has been read.",
+   "The very rich are not added."
+  ]
  }
 }
