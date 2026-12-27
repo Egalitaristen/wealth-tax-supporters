@@ -1,4 +1,788 @@
 table,year,group,item,measure,value
+SES-model,2025,all,households,number,24791289
+SES-model,2025,all,debt the survey misses,baht mn,12649660
+SES-model,2025,all,deposits the survey misses,baht mn,4772081
+SES-model,2025,fifth 1,share of net wealth before the missing debt,percent,1.2
+SES-model,2025,fifth 1,share of net wealth in the 2017 tabulation,percent,0.4
+SES-model,2025,fifth 1,share of debt before the missing debt,percent,3.2
+SES-model,2025,fifth 1,share of debt in the 2017 tabulation,percent,2.5
+SES-model,2025,fifth 2,share of net wealth before the missing debt,percent,4.9
+SES-model,2025,fifth 2,share of net wealth in the 2017 tabulation,percent,4.3
+SES-model,2025,fifth 2,share of debt before the missing debt,percent,6.9
+SES-model,2025,fifth 2,share of debt in the 2017 tabulation,percent,7.3
+SES-model,2025,fifth 3,share of net wealth before the missing debt,percent,10.4
+SES-model,2025,fifth 3,share of net wealth in the 2017 tabulation,percent,10.0
+SES-model,2025,fifth 3,share of debt before the missing debt,percent,12.5
+SES-model,2025,fifth 3,share of debt in the 2017 tabulation,percent,12.1
+SES-model,2025,fifth 4,share of net wealth before the missing debt,percent,18.2
+SES-model,2025,fifth 4,share of net wealth in the 2017 tabulation,percent,19.1
+SES-model,2025,fifth 4,share of debt before the missing debt,percent,24.2
+SES-model,2025,fifth 4,share of debt in the 2017 tabulation,percent,24.4
+SES-model,2025,fifth 5,share of net wealth before the missing debt,percent,65.3
+SES-model,2025,fifth 5,share of net wealth in the 2017 tabulation,percent,66.0
+SES-model,2025,fifth 5,share of debt before the missing debt,percent,53.3
+SES-model,2025,fifth 5,share of debt in the 2017 tabulation,percent,53.7
+SES-model,2025,tenth 1,households,number,2479129
+SES-model,2025,tenth 1,"net worth, all households of the tenth",baht mn,-664657.2
+SES-model,2025,tenth 1,net worth,baht,-268101
+SES-model,2025,tenth 1,households below zero,percent,100.0
+SES-model,2025,tenth 1,home,baht,595367
+SES-model,2025,tenth 1,business property and land,baht,245974
+SES-model,2025,tenth 1,vehicles,baht,173055
+SES-model,2025,tenth 1,savings,baht,222660
+SES-model,2025,tenth 1,gold and money lent,baht,0
+SES-model,2025,tenth 1,debt,baht,1505158
+SES-model,2025,tenth 2,households,number,2479129
+SES-model,2025,tenth 2,"net worth, all households of the tenth",baht mn,-165757.5
+SES-model,2025,tenth 2,net worth,baht,-66861
+SES-model,2025,tenth 2,households below zero,percent,100.0
+SES-model,2025,tenth 2,home,baht,272570
+SES-model,2025,tenth 2,business property and land,baht,82476
+SES-model,2025,tenth 2,vehicles,baht,83728
+SES-model,2025,tenth 2,savings,baht,110912
+SES-model,2025,tenth 2,gold and money lent,baht,0
+SES-model,2025,tenth 2,debt,baht,616548
+SES-model,2025,tenth 3,households,number,2479129
+SES-model,2025,tenth 3,"net worth, all households of the tenth",baht mn,-12759.4
+SES-model,2025,tenth 3,net worth,baht,-5147
+SES-model,2025,tenth 3,households below zero,percent,54.81
+SES-model,2025,tenth 3,home,baht,265401
+SES-model,2025,tenth 3,business property and land,baht,88543
+SES-model,2025,tenth 3,vehicles,baht,100988
+SES-model,2025,tenth 3,savings,baht,133196
+SES-model,2025,tenth 3,gold and money lent,baht,0
+SES-model,2025,tenth 3,debt,baht,593275
+SES-model,2025,tenth 4,households,number,2479129
+SES-model,2025,tenth 4,"net worth, all households of the tenth",baht mn,160314.8
+SES-model,2025,tenth 4,net worth,baht,64666
+SES-model,2025,tenth 4,households below zero,percent,0.0
+SES-model,2025,tenth 4,home,baht,349883
+SES-model,2025,tenth 4,business property and land,baht,125890
+SES-model,2025,tenth 4,vehicles,baht,125303
+SES-model,2025,tenth 4,savings,baht,136471
+SES-model,2025,tenth 4,gold and money lent,baht,0
+SES-model,2025,tenth 4,debt,baht,672882
+SES-model,2025,tenth 5,households,number,2479129
+SES-model,2025,tenth 5,"net worth, all households of the tenth",baht mn,583793.4
+SES-model,2025,tenth 5,net worth,baht,235483
+SES-model,2025,tenth 5,households below zero,percent,0.0
+SES-model,2025,tenth 5,home,baht,372595
+SES-model,2025,tenth 5,business property and land,baht,163377
+SES-model,2025,tenth 5,vehicles,baht,126093
+SES-model,2025,tenth 5,savings,baht,204457
+SES-model,2025,tenth 5,gold and money lent,baht,0
+SES-model,2025,tenth 5,debt,baht,631038
+SES-model,2025,tenth 6,households,number,2479129
+SES-model,2025,tenth 6,"net worth, all households of the tenth",baht mn,1095238.2
+SES-model,2025,tenth 6,net worth,baht,441783
+SES-model,2025,tenth 6,households below zero,percent,0.0
+SES-model,2025,tenth 6,home,baht,420681
+SES-model,2025,tenth 6,business property and land,baht,141872
+SES-model,2025,tenth 6,vehicles,baht,107683
+SES-model,2025,tenth 6,savings,baht,188357
+SES-model,2025,tenth 6,gold and money lent,baht,0
+SES-model,2025,tenth 6,debt,baht,416809
+SES-model,2025,tenth 7,households,number,2479129
+SES-model,2025,tenth 7,"net worth, all households of the tenth",baht mn,1807415.9
+SES-model,2025,tenth 7,net worth,baht,729053
+SES-model,2025,tenth 7,households below zero,percent,0.0
+SES-model,2025,tenth 7,home,baht,561775
+SES-model,2025,tenth 7,business property and land,baht,209017
+SES-model,2025,tenth 7,vehicles,baht,178493
+SES-model,2025,tenth 7,savings,baht,198436
+SES-model,2025,tenth 7,gold and money lent,baht,0
+SES-model,2025,tenth 7,debt,baht,418667
+SES-model,2025,tenth 8,households,number,2479129
+SES-model,2025,tenth 8,"net worth, all households of the tenth",baht mn,2881593.5
+SES-model,2025,tenth 8,net worth,baht,1162341
+SES-model,2025,tenth 8,households below zero,percent,0.0
+SES-model,2025,tenth 8,home,baht,775092
+SES-model,2025,tenth 8,business property and land,baht,333599
+SES-model,2025,tenth 8,vehicles,baht,256889
+SES-model,2025,tenth 8,savings,baht,268684
+SES-model,2025,tenth 8,gold and money lent,baht,0
+SES-model,2025,tenth 8,debt,baht,471923
+SES-model,2025,tenth 9,households,number,2479129
+SES-model,2025,tenth 9,"net worth, all households of the tenth",baht mn,4795617.9
+SES-model,2025,tenth 9,net worth,baht,1934396
+SES-model,2025,tenth 9,households below zero,percent,0.0
+SES-model,2025,tenth 9,home,baht,1097170
+SES-model,2025,tenth 9,business property and land,baht,555654
+SES-model,2025,tenth 9,vehicles,baht,348906
+SES-model,2025,tenth 9,savings,baht,410427
+SES-model,2025,tenth 9,gold and money lent,baht,0
+SES-model,2025,tenth 9,debt,baht,477761
+SES-model,2025,tenth 10,households,number,2479129
+SES-model,2025,tenth 10,"net worth, all households of the tenth",baht mn,16199888.3
+SES-model,2025,tenth 10,net worth,baht,6534508
+SES-model,2025,tenth 10,households below zero,percent,0.0
+SES-model,2025,tenth 10,home,baht,3106030
+SES-model,2025,tenth 10,business property and land,baht,1954014
+SES-model,2025,tenth 10,vehicles,baht,885340
+SES-model,2025,tenth 10,savings,baht,1417879
+SES-model,2025,tenth 10,gold and money lent,baht,0
+SES-model,2025,tenth 10,debt,baht,828754
+SES-model,2025,all,households below zero,percent,25.48
+SES-model,2025,all,"net worth, mean",baht,1076212
+SES-model,2025,all,"net worth, median",baht,334265
+SES-model,2025,tenth 1,share of net worth,percent,-2.49
+SES-model,2025,tenth 2,share of net worth,percent,-0.62
+SES-model,2025,bottom half,share of net worth,percent,-0.37
+SES-model,2025,top tenth,share of net worth,percent,60.72
+SES-model,2025,top 1%,share of net worth,percent,19.93
+SES-model homes and property worth more,2025,tenth 1,households,number,2479129
+SES-model homes and property worth more,2025,tenth 1,"net worth, all households of the tenth",baht mn,-287715.8
+SES-model homes and property worth more,2025,tenth 1,net worth,baht,-116055
+SES-model homes and property worth more,2025,tenth 2,households,number,2479129
+SES-model homes and property worth more,2025,tenth 2,"net worth, all households of the tenth",baht mn,-22094.7
+SES-model homes and property worth more,2025,tenth 2,net worth,baht,-8912
+SES-model homes and property worth more,2025,tenth 3,households,number,2479129
+SES-model homes and property worth more,2025,tenth 3,"net worth, all households of the tenth",baht mn,185446.1
+SES-model homes and property worth more,2025,tenth 3,net worth,baht,74803
+SES-model homes and property worth more,2025,tenth 4,households,number,2479129
+SES-model homes and property worth more,2025,tenth 4,"net worth, all households of the tenth",baht mn,507977.1
+SES-model homes and property worth more,2025,tenth 4,net worth,baht,204901
+SES-model homes and property worth more,2025,tenth 5,households,number,2479129
+SES-model homes and property worth more,2025,tenth 5,"net worth, all households of the tenth",baht mn,898457.1
+SES-model homes and property worth more,2025,tenth 5,net worth,baht,362408
+SES-model homes and property worth more,2025,tenth 6,households,number,2479129
+SES-model homes and property worth more,2025,tenth 6,"net worth, all households of the tenth",baht mn,1482533.5
+SES-model homes and property worth more,2025,tenth 6,net worth,baht,598006
+SES-model homes and property worth more,2025,tenth 7,households,number,2479129
+SES-model homes and property worth more,2025,tenth 7,"net worth, all households of the tenth",baht mn,2309114.1
+SES-model homes and property worth more,2025,tenth 7,net worth,baht,931422
+SES-model homes and property worth more,2025,tenth 8,households,number,2479129
+SES-model homes and property worth more,2025,tenth 8,"net worth, all households of the tenth",baht mn,3600830.6
+SES-model homes and property worth more,2025,tenth 8,net worth,baht,1452458
+SES-model homes and property worth more,2025,tenth 9,households,number,2479129
+SES-model homes and property worth more,2025,tenth 9,"net worth, all households of the tenth",baht mn,5876190.1
+SES-model homes and property worth more,2025,tenth 9,net worth,baht,2370264
+SES-model homes and property worth more,2025,tenth 10,households,number,2479129
+SES-model homes and property worth more,2025,tenth 10,"net worth, all households of the tenth",baht mn,19391925.7
+SES-model homes and property worth more,2025,tenth 10,net worth,baht,7822072
+SES-model homes and property worth more,2025,all,households below zero,percent,15.94
+SES-model homes and property worth more,2025,all,"net worth, mean",baht,1369137
+SES-model homes and property worth more,2025,all,"net worth, median",baht,465715
+SES-model homes and property worth more,2025,tenth 1,share of net worth,percent,-0.85
+SES-model homes and property worth more,2025,tenth 2,share of net worth,percent,-0.07
+SES-model homes and property worth more,2025,bottom half,share of net worth,percent,3.78
+SES-model homes and property worth more,2025,top tenth,share of net worth,percent,57.13
+SES-model homes and property worth more,2025,top 1%,share of net worth,percent,18.73
+SES-model homes and property worth less,2025,tenth 1,households,number,2479129
+SES-model homes and property worth less,2025,tenth 1,"net worth, all households of the tenth",baht mn,-1403811.9
+SES-model homes and property worth less,2025,tenth 1,net worth,baht,-566252
+SES-model homes and property worth less,2025,tenth 2,households,number,2479129
+SES-model homes and property worth less,2025,tenth 2,"net worth, all households of the tenth",baht mn,-508487.1
+SES-model homes and property worth less,2025,tenth 2,net worth,baht,-205107
+SES-model homes and property worth less,2025,tenth 3,households,number,2479129
+SES-model homes and property worth less,2025,tenth 3,"net worth, all households of the tenth",baht mn,-273688.1
+SES-model homes and property worth less,2025,tenth 3,net worth,baht,-110397
+SES-model homes and property worth less,2025,tenth 4,households,number,2479129
+SES-model homes and property worth less,2025,tenth 4,"net worth, all households of the tenth",baht mn,-71705.1
+SES-model homes and property worth less,2025,tenth 4,net worth,baht,-28923
+SES-model homes and property worth less,2025,tenth 5,households,number,2479129
+SES-model homes and property worth less,2025,tenth 5,"net worth, all households of the tenth",baht mn,286896.6
+SES-model homes and property worth less,2025,tenth 5,net worth,baht,115725
+SES-model homes and property worth less,2025,tenth 6,households,number,2479129
+SES-model homes and property worth less,2025,tenth 6,"net worth, all households of the tenth",baht mn,803182.0
+SES-model homes and property worth less,2025,tenth 6,net worth,baht,323977
+SES-model homes and property worth less,2025,tenth 7,households,number,2479129
+SES-model homes and property worth less,2025,tenth 7,"net worth, all households of the tenth",baht mn,1370853.5
+SES-model homes and property worth less,2025,tenth 7,net worth,baht,552958
+SES-model homes and property worth less,2025,tenth 8,households,number,2479129
+SES-model homes and property worth less,2025,tenth 8,"net worth, all households of the tenth",baht mn,2255100.5
+SES-model homes and property worth less,2025,tenth 8,net worth,baht,909634
+SES-model homes and property worth less,2025,tenth 9,households,number,2479129
+SES-model homes and property worth less,2025,tenth 9,"net worth, all households of the tenth",baht mn,3831567.2
+SES-model homes and property worth less,2025,tenth 9,net worth,baht,1545530
+SES-model homes and property worth less,2025,tenth 10,households,number,2479129
+SES-model homes and property worth less,2025,tenth 10,"net worth, all households of the tenth",baht mn,13128804.0
+SES-model homes and property worth less,2025,tenth 10,net worth,baht,5295733
+SES-model homes and property worth less,2025,all,households below zero,percent,38.08
+SES-model homes and property worth less,2025,all,"net worth, mean",baht,783288
+SES-model homes and property worth less,2025,all,"net worth, median",baht,243496
+SES-model homes and property worth less,2025,tenth 1,share of net worth,percent,-7.23
+SES-model homes and property worth less,2025,tenth 2,share of net worth,percent,-2.62
+SES-model homes and property worth less,2025,bottom half,share of net worth,percent,-10.15
+SES-model homes and property worth less,2025,top tenth,share of net worth,percent,67.61
+SES-model homes and property worth less,2025,top 1%,share of net worth,percent,22.17
+SES-model vehicles worth more,2025,tenth 1,households,number,2479129
+SES-model vehicles worth more,2025,tenth 1,"net worth, all households of the tenth",baht mn,-510656.8
+SES-model vehicles worth more,2025,tenth 1,net worth,baht,-205982
+SES-model vehicles worth more,2025,tenth 2,households,number,2479129
+SES-model vehicles worth more,2025,tenth 2,"net worth, all households of the tenth",baht mn,-93213.6
+SES-model vehicles worth more,2025,tenth 2,net worth,baht,-37599
+SES-model vehicles worth more,2025,tenth 3,households,number,2479129
+SES-model vehicles worth more,2025,tenth 3,"net worth, all households of the tenth",baht mn,82896.0
+SES-model vehicles worth more,2025,tenth 3,net worth,baht,33438
+SES-model vehicles worth more,2025,tenth 4,households,number,2479129
+SES-model vehicles worth more,2025,tenth 4,"net worth, all households of the tenth",baht mn,297950.3
+SES-model vehicles worth more,2025,tenth 4,net worth,baht,120183
+SES-model vehicles worth more,2025,tenth 5,households,number,2479129
+SES-model vehicles worth more,2025,tenth 5,"net worth, all households of the tenth",baht mn,709151.5
+SES-model vehicles worth more,2025,tenth 5,net worth,baht,286049
+SES-model vehicles worth more,2025,tenth 6,households,number,2479129
+SES-model vehicles worth more,2025,tenth 6,"net worth, all households of the tenth",baht mn,1206746.5
+SES-model vehicles worth more,2025,tenth 6,net worth,baht,486762
+SES-model vehicles worth more,2025,tenth 7,households,number,2479129
+SES-model vehicles worth more,2025,tenth 7,"net worth, all households of the tenth",baht mn,1989081.5
+SES-model vehicles worth more,2025,tenth 7,net worth,baht,802331
+SES-model vehicles worth more,2025,tenth 8,households,number,2479129
+SES-model vehicles worth more,2025,tenth 8,"net worth, all households of the tenth",baht mn,3138366.7
+SES-model vehicles worth more,2025,tenth 8,net worth,baht,1265915
+SES-model vehicles worth more,2025,tenth 9,households,number,2479129
+SES-model vehicles worth more,2025,tenth 9,"net worth, all households of the tenth",baht mn,5144268.4
+SES-model vehicles worth more,2025,tenth 9,net worth,baht,2075031
+SES-model vehicles worth more,2025,tenth 10,households,number,2479129
+SES-model vehicles worth more,2025,tenth 10,"net worth, all households of the tenth",baht mn,17082651.4
+SES-model vehicles worth more,2025,tenth 10,net worth,baht,6890586
+SES-model vehicles worth more,2025,all,households below zero,percent,20.05
+SES-model vehicles worth more,2025,all,"net worth, mean",baht,1171671
+SES-model vehicles worth more,2025,all,"net worth, median",baht,373478
+SES-model vehicles worth more,2025,tenth 1,share of net worth,percent,-1.76
+SES-model vehicles worth more,2025,tenth 2,share of net worth,percent,-0.32
+SES-model vehicles worth more,2025,bottom half,share of net worth,percent,1.67
+SES-model vehicles worth more,2025,top tenth,share of net worth,percent,58.81
+SES-model vehicles worth more,2025,top 1%,share of net worth,percent,19.3
+SES-model vehicles worth less,2025,tenth 1,households,number,2479129
+SES-model vehicles worth less,2025,tenth 1,"net worth, all households of the tenth",baht mn,-804816.5
+SES-model vehicles worth less,2025,tenth 1,net worth,baht,-324637
+SES-model vehicles worth less,2025,tenth 2,households,number,2479129
+SES-model vehicles worth less,2025,tenth 2,"net worth, all households of the tenth",baht mn,-238755.7
+SES-model vehicles worth less,2025,tenth 2,net worth,baht,-96306
+SES-model vehicles worth less,2025,tenth 3,households,number,2479129
+SES-model vehicles worth less,2025,tenth 3,"net worth, all households of the tenth",baht mn,-86215.2
+SES-model vehicles worth less,2025,tenth 3,net worth,baht,-34776
+SES-model vehicles worth less,2025,tenth 4,households,number,2479129
+SES-model vehicles worth less,2025,tenth 4,"net worth, all households of the tenth",baht mn,75621.8
+SES-model vehicles worth less,2025,tenth 4,net worth,baht,30503
+SES-model vehicles worth less,2025,tenth 5,households,number,2479129
+SES-model vehicles worth less,2025,tenth 5,"net worth, all households of the tenth",baht mn,491128.9
+SES-model vehicles worth less,2025,tenth 5,net worth,baht,198105
+SES-model vehicles worth less,2025,tenth 6,households,number,2479129
+SES-model vehicles worth less,2025,tenth 6,"net worth, all households of the tenth",baht mn,1017325.1
+SES-model vehicles worth less,2025,tenth 6,net worth,baht,410356
+SES-model vehicles worth less,2025,tenth 7,households,number,2479129
+SES-model vehicles worth less,2025,tenth 7,"net worth, all households of the tenth",baht mn,1677479.1
+SES-model vehicles worth less,2025,tenth 7,net worth,baht,676641
+SES-model vehicles worth less,2025,tenth 8,households,number,2479129
+SES-model vehicles worth less,2025,tenth 8,"net worth, all households of the tenth",baht mn,2692162.8
+SES-model vehicles worth less,2025,tenth 8,net worth,baht,1085931
+SES-model vehicles worth less,2025,tenth 9,households,number,2479129
+SES-model vehicles worth less,2025,tenth 9,"net worth, all households of the tenth",baht mn,4537888.1
+SES-model vehicles worth less,2025,tenth 9,net worth,baht,1830437
+SES-model vehicles worth less,2025,tenth 10,households,number,2479129
+SES-model vehicles worth less,2025,tenth 10,"net worth, all households of the tenth",baht mn,15543953.9
+SES-model vehicles worth less,2025,tenth 10,net worth,baht,6269926
+SES-model vehicles worth less,2025,all,households below zero,percent,30.76
+SES-model vehicles worth less,2025,all,"net worth, mean",baht,1004618
+SES-model vehicles worth less,2025,all,"net worth, median",baht,307015
+SES-model vehicles worth less,2025,tenth 1,share of net worth,percent,-3.23
+SES-model vehicles worth less,2025,tenth 2,share of net worth,percent,-0.96
+SES-model vehicles worth less,2025,bottom half,share of net worth,percent,-2.26
+SES-model vehicles worth less,2025,top tenth,share of net worth,percent,62.41
+SES-model vehicles worth less,2025,top 1%,share of net worth,percent,20.48
+"SES-model gold, jewellery and money lent counted",2025,tenth 1,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 1,"net worth, all households of the tenth",baht mn,-609642.3
+"SES-model gold, jewellery and money lent counted",2025,tenth 1,net worth,baht,-245910
+"SES-model gold, jewellery and money lent counted",2025,tenth 2,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 2,"net worth, all households of the tenth",baht mn,-138281.4
+"SES-model gold, jewellery and money lent counted",2025,tenth 2,net worth,baht,-55778
+"SES-model gold, jewellery and money lent counted",2025,tenth 3,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 3,"net worth, all households of the tenth",baht mn,20564.4
+"SES-model gold, jewellery and money lent counted",2025,tenth 3,net worth,baht,8295
+"SES-model gold, jewellery and money lent counted",2025,tenth 4,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 4,"net worth, all households of the tenth",baht mn,196605.0
+"SES-model gold, jewellery and money lent counted",2025,tenth 4,net worth,baht,79304
+"SES-model gold, jewellery and money lent counted",2025,tenth 5,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 5,"net worth, all households of the tenth",baht mn,635294.4
+"SES-model gold, jewellery and money lent counted",2025,tenth 5,net worth,baht,256257
+"SES-model gold, jewellery and money lent counted",2025,tenth 6,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 6,"net worth, all households of the tenth",baht mn,1143663.2
+"SES-model gold, jewellery and money lent counted",2025,tenth 6,net worth,baht,461317
+"SES-model gold, jewellery and money lent counted",2025,tenth 7,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 7,"net worth, all households of the tenth",baht mn,1858105.8
+"SES-model gold, jewellery and money lent counted",2025,tenth 7,net worth,baht,749499
+"SES-model gold, jewellery and money lent counted",2025,tenth 8,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 8,"net worth, all households of the tenth",baht mn,2950760.9
+"SES-model gold, jewellery and money lent counted",2025,tenth 8,net worth,baht,1190241
+"SES-model gold, jewellery and money lent counted",2025,tenth 9,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 9,"net worth, all households of the tenth",baht mn,4901421.1
+"SES-model gold, jewellery and money lent counted",2025,tenth 9,net worth,baht,1977074
+"SES-model gold, jewellery and money lent counted",2025,tenth 10,households,number,2479129
+"SES-model gold, jewellery and money lent counted",2025,tenth 10,"net worth, all households of the tenth",baht mn,16562855.7
+"SES-model gold, jewellery and money lent counted",2025,tenth 10,net worth,baht,6680918
+"SES-model gold, jewellery and money lent counted",2025,all,households below zero,percent,23.39
+"SES-model gold, jewellery and money lent counted",2025,all,"net worth, mean",baht,1110122
+"SES-model gold, jewellery and money lent counted",2025,all,"net worth, median",baht,353736
+"SES-model gold, jewellery and money lent counted",2025,tenth 1,share of net worth,percent,-2.22
+"SES-model gold, jewellery and money lent counted",2025,tenth 2,share of net worth,percent,-0.5
+"SES-model gold, jewellery and money lent counted",2025,bottom half,share of net worth,percent,0.38
+"SES-model gold, jewellery and money lent counted",2025,top tenth,share of net worth,percent,60.18
+"SES-model gold, jewellery and money lent counted",2025,top 1%,share of net worth,percent,19.75
+SES-model survey debts only,2025,tenth 1,households,number,2479129
+SES-model survey debts only,2025,tenth 1,"net worth, all households of the tenth",baht mn,117945.7
+SES-model survey debts only,2025,tenth 1,net worth,baht,47575
+SES-model survey debts only,2025,tenth 2,households,number,2479129
+SES-model survey debts only,2025,tenth 2,"net worth, all households of the tenth",baht mn,525869.3
+SES-model survey debts only,2025,tenth 2,net worth,baht,212119
+SES-model survey debts only,2025,tenth 3,households,number,2479129
+SES-model survey debts only,2025,tenth 3,"net worth, all households of the tenth",baht mn,829302.9
+SES-model survey debts only,2025,tenth 3,net worth,baht,334514
+SES-model survey debts only,2025,tenth 4,households,number,2479129
+SES-model survey debts only,2025,tenth 4,"net worth, all households of the tenth",baht mn,1206568.1
+SES-model survey debts only,2025,tenth 4,net worth,baht,486690
+SES-model survey debts only,2025,tenth 5,households,number,2479129
+SES-model survey debts only,2025,tenth 5,"net worth, all households of the tenth",baht mn,1721098.8
+SES-model survey debts only,2025,tenth 5,net worth,baht,694235
+SES-model survey debts only,2025,tenth 6,households,number,2479129
+SES-model survey debts only,2025,tenth 6,"net worth, all households of the tenth",baht mn,2254170.6
+SES-model survey debts only,2025,tenth 6,net worth,baht,909259
+SES-model survey debts only,2025,tenth 7,households,number,2479129
+SES-model survey debts only,2025,tenth 7,"net worth, all households of the tenth",baht mn,2920761.4
+SES-model survey debts only,2025,tenth 7,net worth,baht,1178140
+SES-model survey debts only,2025,tenth 8,households,number,2479129
+SES-model survey debts only,2025,tenth 8,"net worth, all households of the tenth",baht mn,4078968.9
+SES-model survey debts only,2025,tenth 8,net worth,baht,1645323
+SES-model survey debts only,2025,tenth 9,households,number,2479129
+SES-model survey debts only,2025,tenth 9,"net worth, all households of the tenth",baht mn,6524729.4
+SES-model survey debts only,2025,tenth 9,net worth,baht,2631864
+SES-model survey debts only,2025,tenth 10,households,number,2479129
+SES-model survey debts only,2025,tenth 10,"net worth, all households of the tenth",baht mn,19150932.4
+SES-model survey debts only,2025,tenth 10,net worth,baht,7724864
+SES-model survey debts only,2025,all,households below zero,percent,0.03
+SES-model survey debts only,2025,all,"net worth, mean",baht,1586458
+SES-model survey debts only,2025,all,"net worth, median",baht,801045
+SES-model survey debts only,2025,tenth 1,share of net worth,percent,0.3
+SES-model survey debts only,2025,tenth 2,share of net worth,percent,1.34
+SES-model survey debts only,2025,bottom half,share of net worth,percent,11.19
+SES-model survey debts only,2025,top tenth,share of net worth,percent,48.69
+SES-model survey debts only,2025,top 1%,share of net worth,percent,15.81
+SES-model business loans left out,2025,tenth 1,households,number,2479129
+SES-model business loans left out,2025,tenth 1,"net worth, all households of the tenth",baht mn,-297159.8
+SES-model business loans left out,2025,tenth 1,net worth,baht,-119865
+SES-model business loans left out,2025,tenth 2,households,number,2479129
+SES-model business loans left out,2025,tenth 2,"net worth, all households of the tenth",baht mn,-15338.6
+SES-model business loans left out,2025,tenth 2,net worth,baht,-6187
+SES-model business loans left out,2025,tenth 3,households,number,2479129
+SES-model business loans left out,2025,tenth 3,"net worth, all households of the tenth",baht mn,183782.1
+SES-model business loans left out,2025,tenth 3,net worth,baht,74132
+SES-model business loans left out,2025,tenth 4,households,number,2479129
+SES-model business loans left out,2025,tenth 4,"net worth, all households of the tenth",baht mn,491248.1
+SES-model business loans left out,2025,tenth 4,net worth,baht,198153
+SES-model business loans left out,2025,tenth 5,households,number,2479129
+SES-model business loans left out,2025,tenth 5,"net worth, all households of the tenth",baht mn,820020.8
+SES-model business loans left out,2025,tenth 5,net worth,baht,330770
+SES-model business loans left out,2025,tenth 6,households,number,2479129
+SES-model business loans left out,2025,tenth 6,"net worth, all households of the tenth",baht mn,1302731.3
+SES-model business loans left out,2025,tenth 6,net worth,baht,525479
+SES-model business loans left out,2025,tenth 7,households,number,2479129
+SES-model business loans left out,2025,tenth 7,"net worth, all households of the tenth",baht mn,2017474.8
+SES-model business loans left out,2025,tenth 7,net worth,baht,813784
+SES-model business loans left out,2025,tenth 8,households,number,2479129
+SES-model business loans left out,2025,tenth 8,"net worth, all households of the tenth",baht mn,3133872.1
+SES-model business loans left out,2025,tenth 8,net worth,baht,1264102
+SES-model business loans left out,2025,tenth 9,households,number,2479129
+SES-model business loans left out,2025,tenth 9,"net worth, all households of the tenth",baht mn,5117830.5
+SES-model business loans left out,2025,tenth 9,net worth,baht,2064366
+SES-model business loans left out,2025,tenth 10,households,number,2479129
+SES-model business loans left out,2025,tenth 10,"net worth, all households of the tenth",baht mn,16824592.8
+SES-model business loans left out,2025,tenth 10,net worth,baht,6786494
+SES-model business loans left out,2025,all,households below zero,percent,15.55
+SES-model business loans left out,2025,all,"net worth, mean",baht,1193123
+SES-model business loans left out,2025,all,"net worth, median",baht,412454
+SES-model business loans left out,2025,tenth 1,share of net worth,percent,-1.0
+SES-model business loans left out,2025,tenth 2,share of net worth,percent,-0.05
+SES-model business loans left out,2025,bottom half,share of net worth,percent,4.0
+SES-model business loans left out,2025,top tenth,share of net worth,percent,56.88
+SES-model business loans left out,2025,top 1%,share of net worth,percent,18.75
+SES-model all missing debt follows what households own,2025,tenth 1,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 1,"net worth, all households of the tenth",baht mn,-490177.9
+SES-model all missing debt follows what households own,2025,tenth 1,net worth,baht,-197722
+SES-model all missing debt follows what households own,2025,tenth 2,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 2,"net worth, all households of the tenth",baht mn,84224.3
+SES-model all missing debt follows what households own,2025,tenth 2,net worth,baht,33973
+SES-model all missing debt follows what households own,2025,tenth 3,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 3,"net worth, all households of the tenth",baht mn,219555.2
+SES-model all missing debt follows what households own,2025,tenth 3,net worth,baht,88561
+SES-model all missing debt follows what households own,2025,tenth 4,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 4,"net worth, all households of the tenth",baht mn,414649.1
+SES-model all missing debt follows what households own,2025,tenth 4,net worth,baht,167256
+SES-model all missing debt follows what households own,2025,tenth 5,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 5,"net worth, all households of the tenth",baht mn,654666.0
+SES-model all missing debt follows what households own,2025,tenth 5,net worth,baht,264071
+SES-model all missing debt follows what households own,2025,tenth 6,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 6,"net worth, all households of the tenth",baht mn,1036777.0
+SES-model all missing debt follows what households own,2025,tenth 6,net worth,baht,418202
+SES-model all missing debt follows what households own,2025,tenth 7,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 7,"net worth, all households of the tenth",baht mn,1708560.5
+SES-model all missing debt follows what households own,2025,tenth 7,net worth,baht,689178
+SES-model all missing debt follows what households own,2025,tenth 8,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 8,"net worth, all households of the tenth",baht mn,2744308.9
+SES-model all missing debt follows what households own,2025,tenth 8,net worth,baht,1106965
+SES-model all missing debt follows what households own,2025,tenth 9,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 9,"net worth, all households of the tenth",baht mn,4623315.4
+SES-model all missing debt follows what households own,2025,tenth 9,net worth,baht,1864895
+SES-model all missing debt follows what households own,2025,tenth 10,households,number,2479129
+SES-model all missing debt follows what households own,2025,tenth 10,"net worth, all households of the tenth",baht mn,15684809.5
+SES-model all missing debt follows what households own,2025,tenth 10,net worth,baht,6326742
+SES-model all missing debt follows what households own,2025,all,households below zero,percent,7.45
+SES-model all missing debt follows what households own,2025,all,"net worth, mean",baht,1076212
+SES-model all missing debt follows what households own,2025,all,"net worth, median",baht,323242
+SES-model all missing debt follows what households own,2025,tenth 1,share of net worth,percent,-1.84
+SES-model all missing debt follows what households own,2025,tenth 2,share of net worth,percent,0.32
+SES-model all missing debt follows what households own,2025,bottom half,share of net worth,percent,3.31
+SES-model all missing debt follows what households own,2025,top tenth,share of net worth,percent,58.79
+SES-model all missing debt follows what households own,2025,top 1%,share of net worth,percent,19.1
+SES-model personal loans the same for every borrower,2025,tenth 1,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 1,"net worth, all households of the tenth",baht mn,-1080310.1
+SES-model personal loans the same for every borrower,2025,tenth 1,net worth,baht,-435762
+SES-model personal loans the same for every borrower,2025,tenth 2,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 2,"net worth, all households of the tenth",baht mn,-661089.6
+SES-model personal loans the same for every borrower,2025,tenth 2,net worth,baht,-266662
+SES-model personal loans the same for every borrower,2025,tenth 3,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 3,"net worth, all households of the tenth",baht mn,-128885.4
+SES-model personal loans the same for every borrower,2025,tenth 3,net worth,baht,-51988
+SES-model personal loans the same for every borrower,2025,tenth 4,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 4,"net worth, all households of the tenth",baht mn,214162.4
+SES-model personal loans the same for every borrower,2025,tenth 4,net worth,baht,86386
+SES-model personal loans the same for every borrower,2025,tenth 5,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 5,"net worth, all households of the tenth",baht mn,706090.3
+SES-model personal loans the same for every borrower,2025,tenth 5,net worth,baht,284814
+SES-model personal loans the same for every borrower,2025,tenth 6,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 6,"net worth, all households of the tenth",baht mn,1211531.1
+SES-model personal loans the same for every borrower,2025,tenth 6,net worth,baht,488692
+SES-model personal loans the same for every borrower,2025,tenth 7,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 7,"net worth, all households of the tenth",baht mn,1935162.8
+SES-model personal loans the same for every borrower,2025,tenth 7,net worth,baht,780582
+SES-model personal loans the same for every borrower,2025,tenth 8,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 8,"net worth, all households of the tenth",baht mn,3040232.2
+SES-model personal loans the same for every borrower,2025,tenth 8,net worth,baht,1226331
+SES-model personal loans the same for every borrower,2025,tenth 9,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 9,"net worth, all households of the tenth",baht mn,4979594.3
+SES-model personal loans the same for every borrower,2025,tenth 9,net worth,baht,2008606
+SES-model personal loans the same for every borrower,2025,tenth 10,households,number,2479129
+SES-model personal loans the same for every borrower,2025,tenth 10,"net worth, all households of the tenth",baht mn,16464199.8
+SES-model personal loans the same for every borrower,2025,tenth 10,net worth,baht,6641123
+SES-model personal loans the same for every borrower,2025,all,households below zero,percent,27.14
+SES-model personal loans the same for every borrower,2025,all,"net worth, mean",baht,1076212
+SES-model personal loans the same for every borrower,2025,all,"net worth, median",baht,369553
+SES-model personal loans the same for every borrower,2025,tenth 1,share of net worth,percent,-4.05
+SES-model personal loans the same for every borrower,2025,tenth 2,share of net worth,percent,-2.48
+SES-model personal loans the same for every borrower,2025,bottom half,share of net worth,percent,-3.56
+SES-model personal loans the same for every borrower,2025,top tenth,share of net worth,percent,61.71
+SES-model personal loans the same for every borrower,2025,top 1%,share of net worth,percent,20.18
+SES-model personal loans vary between households,2025,tenth 1,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 1,"net worth, all households of the tenth",baht mn,-1059019.5
+SES-model personal loans vary between households,2025,tenth 1,net worth,baht,-427174
+SES-model personal loans vary between households,2025,tenth 2,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 2,"net worth, all households of the tenth",baht mn,-187255.9
+SES-model personal loans vary between households,2025,tenth 2,net worth,baht,-75533
+SES-model personal loans vary between households,2025,tenth 3,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 3,"net worth, all households of the tenth",baht mn,40198.0
+SES-model personal loans vary between households,2025,tenth 3,net worth,baht,16215
+SES-model personal loans vary between households,2025,tenth 4,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 4,"net worth, all households of the tenth",baht mn,276037.3
+SES-model personal loans vary between households,2025,tenth 4,net worth,baht,111344
+SES-model personal loans vary between households,2025,tenth 5,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 5,"net worth, all households of the tenth",baht mn,686677.3
+SES-model personal loans vary between households,2025,tenth 5,net worth,baht,276983
+SES-model personal loans vary between households,2025,tenth 6,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 6,"net worth, all households of the tenth",baht mn,1134934.6
+SES-model personal loans vary between households,2025,tenth 6,net worth,baht,457796
+SES-model personal loans vary between households,2025,tenth 7,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 7,"net worth, all households of the tenth",baht mn,1833751.7
+SES-model personal loans vary between households,2025,tenth 7,net worth,baht,739676
+SES-model personal loans vary between households,2025,tenth 8,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 8,"net worth, all households of the tenth",baht mn,2911558.4
+SES-model personal loans vary between households,2025,tenth 8,net worth,baht,1174428
+SES-model personal loans vary between households,2025,tenth 9,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 9,"net worth, all households of the tenth",baht mn,4823988.2
+SES-model personal loans vary between households,2025,tenth 9,net worth,baht,1945840
+SES-model personal loans vary between households,2025,tenth 10,households,number,2479129
+SES-model personal loans vary between households,2025,tenth 10,"net worth, all households of the tenth",baht mn,16219817.8
+SES-model personal loans vary between households,2025,tenth 10,net worth,baht,6542547
+SES-model personal loans vary between households,2025,all,households below zero,percent,22.73
+SES-model personal loans vary between households,2025,all,"net worth, mean",baht,1076212
+SES-model personal loans vary between households,2025,all,"net worth, median",baht,351872
+SES-model personal loans vary between households,2025,tenth 1,share of net worth,percent,-3.97
+SES-model personal loans vary between households,2025,tenth 2,share of net worth,percent,-0.7
+SES-model personal loans vary between households,2025,bottom half,share of net worth,percent,-0.91
+SES-model personal loans vary between households,2025,top tenth,share of net worth,percent,60.79
+SES-model personal loans vary between households,2025,top 1%,share of net worth,percent,19.94
+SES-model personal loans very unevenly sized,2025,tenth 1,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 1,"net worth, all households of the tenth",baht mn,-1879678.7
+SES-model personal loans very unevenly sized,2025,tenth 1,net worth,baht,-758201
+SES-model personal loans very unevenly sized,2025,tenth 2,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 2,"net worth, all households of the tenth",baht mn,-91228.0
+SES-model personal loans very unevenly sized,2025,tenth 2,net worth,baht,-36798
+SES-model personal loans very unevenly sized,2025,tenth 3,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 3,"net worth, all households of the tenth",baht mn,142002.5
+SES-model personal loans very unevenly sized,2025,tenth 3,net worth,baht,57279
+SES-model personal loans very unevenly sized,2025,tenth 4,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 4,"net worth, all households of the tenth",baht mn,442995.7
+SES-model personal loans very unevenly sized,2025,tenth 4,net worth,baht,178690
+SES-model personal loans very unevenly sized,2025,tenth 5,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 5,"net worth, all households of the tenth",baht mn,806472.7
+SES-model personal loans very unevenly sized,2025,tenth 5,net worth,baht,325305
+SES-model personal loans very unevenly sized,2025,tenth 6,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 6,"net worth, all households of the tenth",baht mn,1228657.0
+SES-model personal loans very unevenly sized,2025,tenth 6,net worth,baht,495600
+SES-model personal loans very unevenly sized,2025,tenth 7,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 7,"net worth, all households of the tenth",baht mn,1896684.7
+SES-model personal loans very unevenly sized,2025,tenth 7,net worth,baht,765061
+SES-model personal loans very unevenly sized,2025,tenth 8,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 8,"net worth, all households of the tenth",baht mn,2974628.3
+SES-model personal loans very unevenly sized,2025,tenth 8,net worth,baht,1199868
+SES-model personal loans very unevenly sized,2025,tenth 9,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 9,"net worth, all households of the tenth",baht mn,4886174.8
+SES-model personal loans very unevenly sized,2025,tenth 9,net worth,baht,1970924
+SES-model personal loans very unevenly sized,2025,tenth 10,households,number,2479129
+SES-model personal loans very unevenly sized,2025,tenth 10,"net worth, all households of the tenth",baht mn,16273978.7
+SES-model personal loans very unevenly sized,2025,tenth 10,net worth,baht,6564394
+SES-model personal loans very unevenly sized,2025,all,households below zero,percent,17.38
+SES-model personal loans very unevenly sized,2025,all,"net worth, mean",baht,1076212
+SES-model personal loans very unevenly sized,2025,all,"net worth, median",baht,394330
+SES-model personal loans very unevenly sized,2025,tenth 1,share of net worth,percent,-7.05
+SES-model personal loans very unevenly sized,2025,tenth 2,share of net worth,percent,-0.34
+SES-model personal loans very unevenly sized,2025,bottom half,share of net worth,percent,-2.17
+SES-model personal loans very unevenly sized,2025,top tenth,share of net worth,percent,61.0
+SES-model personal loans very unevenly sized,2025,top 1%,share of net worth,percent,19.97
+SES-model as many borrow as in 2021,2025,tenth 1,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 1,"net worth, all households of the tenth",baht mn,-246000.2
+SES-model as many borrow as in 2021,2025,tenth 1,net worth,baht,-99228
+SES-model as many borrow as in 2021,2025,tenth 2,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 2,"net worth, all households of the tenth",baht mn,-24340.7
+SES-model as many borrow as in 2021,2025,tenth 2,net worth,baht,-9818
+SES-model as many borrow as in 2021,2025,tenth 3,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 3,"net worth, all households of the tenth",baht mn,130118.1
+SES-model as many borrow as in 2021,2025,tenth 3,net worth,baht,52485
+SES-model as many borrow as in 2021,2025,tenth 4,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 4,"net worth, all households of the tenth",baht mn,354865.1
+SES-model as many borrow as in 2021,2025,tenth 4,net worth,baht,143141
+SES-model as many borrow as in 2021,2025,tenth 5,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 5,"net worth, all households of the tenth",baht mn,677511.2
+SES-model as many borrow as in 2021,2025,tenth 5,net worth,baht,273286
+SES-model as many borrow as in 2021,2025,tenth 6,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 6,"net worth, all households of the tenth",baht mn,1073636.5
+SES-model as many borrow as in 2021,2025,tenth 6,net worth,baht,433070
+SES-model as many borrow as in 2021,2025,tenth 7,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 7,"net worth, all households of the tenth",baht mn,1705993.4
+SES-model as many borrow as in 2021,2025,tenth 7,net worth,baht,688142
+SES-model as many borrow as in 2021,2025,tenth 8,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 8,"net worth, all households of the tenth",baht mn,2746685.5
+SES-model as many borrow as in 2021,2025,tenth 8,net worth,baht,1107924
+SES-model as many borrow as in 2021,2025,tenth 9,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 9,"net worth, all households of the tenth",baht mn,4614851.8
+SES-model as many borrow as in 2021,2025,tenth 9,net worth,baht,1861481
+SES-model as many borrow as in 2021,2025,tenth 10,households,number,2479129
+SES-model as many borrow as in 2021,2025,tenth 10,"net worth, all households of the tenth",baht mn,15647299.4
+SES-model as many borrow as in 2021,2025,tenth 10,net worth,baht,6311612
+SES-model as many borrow as in 2021,2025,all,households below zero,percent,16.63
+SES-model as many borrow as in 2021,2025,all,"net worth, mean",baht,1076209
+SES-model as many borrow as in 2021,2025,all,"net worth, median",baht,338787
+SES-model as many borrow as in 2021,2025,tenth 1,share of net worth,percent,-0.92
+SES-model as many borrow as in 2021,2025,tenth 2,share of net worth,percent,-0.09
+SES-model as many borrow as in 2021,2025,bottom half,share of net worth,percent,3.34
+SES-model as many borrow as in 2021,2025,top tenth,share of net worth,percent,58.65
+SES-model as many borrow as in 2021,2025,top 1%,share of net worth,percent,19.5
+SES-model surveyed debts more even,2025,tenth 1,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 1,"net worth, all households of the tenth",baht mn,-614096.3
+SES-model surveyed debts more even,2025,tenth 1,net worth,baht,-247706
+SES-model surveyed debts more even,2025,tenth 2,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 2,"net worth, all households of the tenth",baht mn,-174622.6
+SES-model surveyed debts more even,2025,tenth 2,net worth,baht,-70437
+SES-model surveyed debts more even,2025,tenth 3,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 3,"net worth, all households of the tenth",baht mn,-26293.9
+SES-model surveyed debts more even,2025,tenth 3,net worth,baht,-10606
+SES-model surveyed debts more even,2025,tenth 4,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 4,"net worth, all households of the tenth",baht mn,147955.0
+SES-model surveyed debts more even,2025,tenth 4,net worth,baht,59680
+SES-model surveyed debts more even,2025,tenth 5,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 5,"net worth, all households of the tenth",baht mn,580864.8
+SES-model surveyed debts more even,2025,tenth 5,net worth,baht,234302
+SES-model surveyed debts more even,2025,tenth 6,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 6,"net worth, all households of the tenth",baht mn,1086309.8
+SES-model surveyed debts more even,2025,tenth 6,net worth,baht,438182
+SES-model surveyed debts more even,2025,tenth 7,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 7,"net worth, all households of the tenth",baht mn,1797463.3
+SES-model surveyed debts more even,2025,tenth 7,net worth,baht,725038
+SES-model surveyed debts more even,2025,tenth 8,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 8,"net worth, all households of the tenth",baht mn,2868766.9
+SES-model surveyed debts more even,2025,tenth 8,net worth,baht,1157167
+SES-model surveyed debts more even,2025,tenth 9,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 9,"net worth, all households of the tenth",baht mn,4786165.2
+SES-model surveyed debts more even,2025,tenth 9,net worth,baht,1930583
+SES-model surveyed debts more even,2025,tenth 10,households,number,2479129
+SES-model surveyed debts more even,2025,tenth 10,"net worth, all households of the tenth",baht mn,16228111.3
+SES-model surveyed debts more even,2025,tenth 10,net worth,baht,6545893
+SES-model surveyed debts more even,2025,all,households below zero,percent,26.33
+SES-model surveyed debts more even,2025,all,"net worth, mean",baht,1076210
+SES-model surveyed debts more even,2025,all,"net worth, median",baht,331787
+SES-model surveyed debts more even,2025,tenth 1,share of net worth,percent,-2.3
+SES-model surveyed debts more even,2025,tenth 2,share of net worth,percent,-0.65
+SES-model surveyed debts more even,2025,bottom half,share of net worth,percent,-0.32
+SES-model surveyed debts more even,2025,top tenth,share of net worth,percent,60.82
+SES-model surveyed debts more even,2025,top 1%,share of net worth,percent,19.99
+SES-model surveyed debts more uneven,2025,tenth 1,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 1,"net worth, all households of the tenth",baht mn,-693689.2
+SES-model surveyed debts more uneven,2025,tenth 1,net worth,baht,-279812
+SES-model surveyed debts more uneven,2025,tenth 2,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 2,"net worth, all households of the tenth",baht mn,-156473.9
+SES-model surveyed debts more uneven,2025,tenth 2,net worth,baht,-63117
+SES-model surveyed debts more uneven,2025,tenth 3,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 3,"net worth, all households of the tenth",baht mn,-9852.6
+SES-model surveyed debts more uneven,2025,tenth 3,net worth,baht,-3974
+SES-model surveyed debts more uneven,2025,tenth 4,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 4,"net worth, all households of the tenth",baht mn,164136.9
+SES-model surveyed debts more uneven,2025,tenth 4,net worth,baht,66207
+SES-model surveyed debts more uneven,2025,tenth 5,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 5,"net worth, all households of the tenth",baht mn,588953.6
+SES-model surveyed debts more uneven,2025,tenth 5,net worth,baht,237565
+SES-model surveyed debts more uneven,2025,tenth 6,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 6,"net worth, all households of the tenth",baht mn,1102968.5
+SES-model surveyed debts more uneven,2025,tenth 6,net worth,baht,444902
+SES-model surveyed debts more uneven,2025,tenth 7,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 7,"net worth, all households of the tenth",baht mn,1816196.9
+SES-model surveyed debts more uneven,2025,tenth 7,net worth,baht,732595
+SES-model surveyed debts more uneven,2025,tenth 8,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 8,"net worth, all households of the tenth",baht mn,2892117.2
+SES-model surveyed debts more uneven,2025,tenth 8,net worth,baht,1166586
+SES-model surveyed debts more uneven,2025,tenth 9,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 9,"net worth, all households of the tenth",baht mn,4804138.7
+SES-model surveyed debts more uneven,2025,tenth 9,net worth,baht,1937833
+SES-model surveyed debts more uneven,2025,tenth 10,households,number,2479129
+SES-model surveyed debts more uneven,2025,tenth 10,"net worth, all households of the tenth",baht mn,16172594.1
+SES-model surveyed debts more uneven,2025,tenth 10,net worth,baht,6523499
+SES-model surveyed debts more uneven,2025,all,households below zero,percent,25.3
+SES-model surveyed debts more uneven,2025,all,"net worth, mean",baht,1076228
+SES-model surveyed debts more uneven,2025,all,"net worth, median",baht,336340
+SES-model surveyed debts more uneven,2025,tenth 1,share of net worth,percent,-2.6
+SES-model surveyed debts more uneven,2025,tenth 2,share of net worth,percent,-0.59
+SES-model surveyed debts more uneven,2025,bottom half,share of net worth,percent,-0.4
+SES-model surveyed debts more uneven,2025,top tenth,share of net worth,percent,60.61
+SES-model surveyed debts more uneven,2025,top 1%,share of net worth,percent,19.86
+SES-model people hold less of deposits,2025,tenth 1,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 1,"net worth, all households of the tenth",baht mn,-847759.2
+SES-model people hold less of deposits,2025,tenth 1,net worth,baht,-341958
+SES-model people hold less of deposits,2025,tenth 2,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 2,"net worth, all households of the tenth",baht mn,-258482.4
+SES-model people hold less of deposits,2025,tenth 2,net worth,baht,-104263
+SES-model people hold less of deposits,2025,tenth 3,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 3,"net worth, all households of the tenth",baht mn,-114833.8
+SES-model people hold less of deposits,2025,tenth 3,net worth,baht,-46320
+SES-model people hold less of deposits,2025,tenth 4,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 4,"net worth, all households of the tenth",baht mn,69710.3
+SES-model people hold less of deposits,2025,tenth 4,net worth,baht,28119
+SES-model people hold less of deposits,2025,tenth 5,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 5,"net worth, all households of the tenth",baht mn,426760.1
+SES-model people hold less of deposits,2025,tenth 5,net worth,baht,172141
+SES-model people hold less of deposits,2025,tenth 6,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 6,"net worth, all households of the tenth",baht mn,957664.9
+SES-model people hold less of deposits,2025,tenth 6,net worth,baht,386291
+SES-model people hold less of deposits,2025,tenth 7,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 7,"net worth, all households of the tenth",baht mn,1660868.7
+SES-model people hold less of deposits,2025,tenth 7,net worth,baht,669940
+SES-model people hold less of deposits,2025,tenth 8,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 8,"net worth, all households of the tenth",baht mn,2687805.7
+SES-model people hold less of deposits,2025,tenth 8,net worth,baht,1084173
+SES-model people hold less of deposits,2025,tenth 9,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 9,"net worth, all households of the tenth",baht mn,4498872.6
+SES-model people hold less of deposits,2025,tenth 9,net worth,baht,1814699
+SES-model people hold less of deposits,2025,tenth 10,households,number,2479129
+SES-model people hold less of deposits,2025,tenth 10,"net worth, all households of the tenth",baht mn,15152081.1
+SES-model people hold less of deposits,2025,tenth 10,net worth,baht,6111857
+SES-model people hold less of deposits,2025,all,households below zero,percent,31.08
+SES-model people hold less of deposits,2025,all,"net worth, mean",baht,977468
+SES-model people hold less of deposits,2025,all,"net worth, median",baht,277606
+SES-model people hold less of deposits,2025,tenth 1,share of net worth,percent,-3.5
+SES-model people hold less of deposits,2025,tenth 2,share of net worth,percent,-1.07
+SES-model people hold less of deposits,2025,bottom half,share of net worth,percent,-2.99
+SES-model people hold less of deposits,2025,top tenth,share of net worth,percent,62.53
+SES-model people hold less of deposits,2025,top 1%,share of net worth,percent,20.52
+SES-model people hold more of deposits,2025,tenth 1,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 1,"net worth, all households of the tenth",baht mn,-513343.7
+SES-model people hold more of deposits,2025,tenth 1,net worth,baht,-207066
+SES-model people hold more of deposits,2025,tenth 2,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 2,"net worth, all households of the tenth",baht mn,-89139.5
+SES-model people hold more of deposits,2025,tenth 2,net worth,baht,-35956
+SES-model people hold more of deposits,2025,tenth 3,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 3,"net worth, all households of the tenth",baht mn,80011.0
+SES-model people hold more of deposits,2025,tenth 3,net worth,baht,32274
+SES-model people hold more of deposits,2025,tenth 4,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 4,"net worth, all households of the tenth",baht mn,271992.6
+SES-model people hold more of deposits,2025,tenth 4,net worth,baht,109713
+SES-model people hold more of deposits,2025,tenth 5,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 5,"net worth, all households of the tenth",baht mn,730673.4
+SES-model people hold more of deposits,2025,tenth 5,net worth,baht,294730
+SES-model people hold more of deposits,2025,tenth 6,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 6,"net worth, all households of the tenth",baht mn,1237172.8
+SES-model people hold more of deposits,2025,tenth 6,net worth,baht,499035
+SES-model people hold more of deposits,2025,tenth 7,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 7,"net worth, all households of the tenth",baht mn,1955297.1
+SES-model people hold more of deposits,2025,tenth 7,net worth,baht,788703
+SES-model people hold more of deposits,2025,tenth 8,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 8,"net worth, all households of the tenth",baht mn,3085633.0
+SES-model people hold more of deposits,2025,tenth 8,net worth,baht,1244644
+SES-model people hold more of deposits,2025,tenth 9,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 9,"net worth, all households of the tenth",baht mn,5109083.0
+SES-model people hold more of deposits,2025,tenth 9,net worth,baht,2060838
+SES-model people hold more of deposits,2025,tenth 10,households,number,2479129
+SES-model people hold more of deposits,2025,tenth 10,"net worth, all households of the tenth",baht mn,17261308.3
+SES-model people hold more of deposits,2025,tenth 10,net worth,baht,6962651
+SES-model people hold more of deposits,2025,all,households below zero,percent,20.11
+SES-model people hold more of deposits,2025,all,"net worth, mean",baht,1174957
+SES-model people hold more of deposits,2025,all,"net worth, median",baht,390667
+SES-model people hold more of deposits,2025,tenth 1,share of net worth,percent,-1.76
+SES-model people hold more of deposits,2025,tenth 2,share of net worth,percent,-0.31
+SES-model people hold more of deposits,2025,bottom half,share of net worth,percent,1.65
+SES-model people hold more of deposits,2025,top tenth,share of net worth,percent,59.26
+SES-model people hold more of deposits,2025,top 1%,share of net worth,percent,19.45
+SES-model asset shares of 2019,2025,tenth 1,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 1,"net worth, all households of the tenth",baht mn,-629161.1
+SES-model asset shares of 2019,2025,tenth 1,net worth,baht,-253783
+SES-model asset shares of 2019,2025,tenth 2,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 2,"net worth, all households of the tenth",baht mn,-207516.2
+SES-model asset shares of 2019,2025,tenth 2,net worth,baht,-83705
+SES-model asset shares of 2019,2025,tenth 3,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 3,"net worth, all households of the tenth",baht mn,-71930.9
+SES-model asset shares of 2019,2025,tenth 3,net worth,baht,-29015
+SES-model asset shares of 2019,2025,tenth 4,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 4,"net worth, all households of the tenth",baht mn,113358.0
+SES-model asset shares of 2019,2025,tenth 4,net worth,baht,45725
+SES-model asset shares of 2019,2025,tenth 5,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 5,"net worth, all households of the tenth",baht mn,420120.6
+SES-model asset shares of 2019,2025,tenth 5,net worth,baht,169463
+SES-model asset shares of 2019,2025,tenth 6,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 6,"net worth, all households of the tenth",baht mn,991537.5
+SES-model asset shares of 2019,2025,tenth 6,net worth,baht,399954
+SES-model asset shares of 2019,2025,tenth 7,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 7,"net worth, all households of the tenth",baht mn,1727881.6
+SES-model asset shares of 2019,2025,tenth 7,net worth,baht,696971
+SES-model asset shares of 2019,2025,tenth 8,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 8,"net worth, all households of the tenth",baht mn,2929004.4
+SES-model asset shares of 2019,2025,tenth 8,net worth,baht,1181465
+SES-model asset shares of 2019,2025,tenth 9,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 9,"net worth, all households of the tenth",baht mn,5008322.6
+SES-model asset shares of 2019,2025,tenth 9,net worth,baht,2020194
+SES-model asset shares of 2019,2025,tenth 10,households,number,2479129
+SES-model asset shares of 2019,2025,tenth 10,"net worth, all households of the tenth",baht mn,16399023.9
+SES-model asset shares of 2019,2025,tenth 10,net worth,baht,6614833
+SES-model asset shares of 2019,2025,all,households below zero,percent,28.09
+SES-model asset shares of 2019,2025,all,"net worth, mean",baht,1076210
+SES-model asset shares of 2019,2025,all,"net worth, median",baht,260177
+SES-model asset shares of 2019,2025,tenth 1,share of net worth,percent,-2.36
+SES-model asset shares of 2019,2025,tenth 2,share of net worth,percent,-0.78
+SES-model asset shares of 2019,2025,bottom half,share of net worth,percent,-1.41
+SES-model asset shares of 2019,2025,top tenth,share of net worth,percent,61.46
+SES-model asset shares of 2019,2025,top 1%,share of net worth,percent,20.05
+SES-model,2025,all,"home, total",baht mn,19378269
+SES-model,2025,all,"business property and land, total",baht mn,9669635
+SES-model,2025,all,"vehicles, total",baht mn,5916385
+SES-model,2025,all,"savings, total",baht mn,8160000
+SES-model,2025,all,"gold and money lent, total",baht mn,0
+SES-model,2025,all,"debt, total",baht mn,16443601
+SES-model,2025,all,"net worth, total",baht mn,26680688
 UNDP-THDR,2019,tenth 1,share of gross assets,percent,0.1
 UNDP-THDR,2019,tenth 2,share of gross assets,percent,0.5
 UNDP-THDR,2019,tenth 3,share of gross assets,percent,1.5
@@ -50,3 +834,53 @@ SES-2025-report,2025,all households,"of which gold, jewellery and money lent, to
 SES-2025-report,2025,all households,average debt per household,baht,153038
 SES-2025-report,2025,all households,average monthly income per household,baht,28308
 NESDC-2023,2023,all households,Gini of net wealth,index,0.625
+SEACEN-2020,2017,fifth 1 by net wealth,financial assets,"thousand US dollars, read from a chart",1.1
+SEACEN-2020,2017,fifth 1 by net wealth,debt,"thousand US dollars, read from a chart",0.8
+SEACEN-2020,2017,fifth 1 by net wealth,net wealth,"thousand US dollars, read from a chart",1.1
+SEACEN-2020,2017,fifth 2 by net wealth,dwelling,"thousand US dollars, read from a chart",7.7
+SEACEN-2020,2017,fifth 2 by net wealth,business land and buildings,"thousand US dollars, read from a chart",0.8
+SEACEN-2020,2017,fifth 2 by net wealth,vehicles,"thousand US dollars, read from a chart",1.5
+SEACEN-2020,2017,fifth 2 by net wealth,financial assets,"thousand US dollars, read from a chart",1.5
+SEACEN-2020,2017,fifth 2 by net wealth,debt,"thousand US dollars, read from a chart",2.3
+SEACEN-2020,2017,fifth 2 by net wealth,net wealth,"thousand US dollars, read from a chart",11.1
+SEACEN-2020,2017,fifth 3 by net wealth,dwelling,"thousand US dollars, read from a chart",15.3
+SEACEN-2020,2017,fifth 3 by net wealth,business land and buildings,"thousand US dollars, read from a chart",4.6
+SEACEN-2020,2017,fifth 3 by net wealth,vehicles,"thousand US dollars, read from a chart",5.4
+SEACEN-2020,2017,fifth 3 by net wealth,financial assets,"thousand US dollars, read from a chart",2.3
+SEACEN-2020,2017,fifth 3 by net wealth,debt,"thousand US dollars, read from a chart",3.8
+SEACEN-2020,2017,fifth 3 by net wealth,net wealth,"thousand US dollars, read from a chart",25.7
+SEACEN-2020,2017,fifth 4 by net wealth,dwelling,"thousand US dollars, read from a chart",27.6
+SEACEN-2020,2017,fifth 4 by net wealth,business land and buildings,"thousand US dollars, read from a chart",13.8
+SEACEN-2020,2017,fifth 4 by net wealth,vehicles,"thousand US dollars, read from a chart",9.2
+SEACEN-2020,2017,fifth 4 by net wealth,financial assets,"thousand US dollars, read from a chart",4.6
+SEACEN-2020,2017,fifth 4 by net wealth,debt,"thousand US dollars, read from a chart",7.7
+SEACEN-2020,2017,fifth 4 by net wealth,net wealth,"thousand US dollars, read from a chart",49.0
+SEACEN-2020,2017,fifth 5 by net wealth,dwelling,"thousand US dollars, read from a chart",80.5
+SEACEN-2020,2017,fifth 5 by net wealth,business land and buildings,"thousand US dollars, read from a chart",62.1
+SEACEN-2020,2017,fifth 5 by net wealth,vehicles,"thousand US dollars, read from a chart",22.2
+SEACEN-2020,2017,fifth 5 by net wealth,financial assets,"thousand US dollars, read from a chart",19.9
+SEACEN-2020,2017,fifth 5 by net wealth,debt,"thousand US dollars, read from a chart",16.9
+SEACEN-2020,2017,fifth 5 by net wealth,net wealth,"thousand US dollars, read from a chart",169.0
+WB-2023,2021,all households,Gini of net wealth,index,63.1
+WB-2023,2019,all households,households with debt,percent,45.2
+WB-2023,2021,all households,households with debt,percent,51.5
+WB-2023,2019,richest fifth,share of net wealth,percent,67.4
+KJSS-2023,2021,tenth 1 by wealth,gross assets per household,thousand baht,47.29
+KJSS-2023,2021,tenth 2 by wealth,gross assets per household,thousand baht,246.47
+KJSS-2023,2021,tenth 3 by wealth,gross assets per household,thousand baht,480.33
+KJSS-2023,2021,tenth 4 by wealth,gross assets per household,thousand baht,663.65
+KJSS-2023,2021,tenth 5 by wealth,gross assets per household,thousand baht,862.75
+KJSS-2023,2021,tenth 6 by wealth,gross assets per household,thousand baht,1106.87
+KJSS-2023,2021,tenth 7 by wealth,gross assets per household,thousand baht,1408.86
+KJSS-2023,2021,tenth 8 by wealth,gross assets per household,thousand baht,1912.45
+KJSS-2023,2021,tenth 9 by wealth,gross assets per household,thousand baht,2707.64
+KJSS-2023,2021,tenth 10 by wealth,gross assets per household,thousand baht,6608.97
+SES-2025-report,2025,all households,households,number,24791289
+SES-2025-report,2025,all households,households with debt,percent,42.1
+BOT-2025,2025,"households, end of 2025","household debt, total",baht mn,16443669
+BOT-2025,2025,"households, end of 2025","household debt, for property",baht mn,5732899
+BOT-2025,2025,"households, end of 2025","household debt, for cars and motorcycles",baht mn,1306520
+BOT-2025,2025,"households, end of 2025","household debt, for other consumption",baht mn,5012501
+BOT-2025,2025,"households, end of 2025","household debt, for business",baht mn,2898366
+DPA-2024,2024,"all depositors, end of 2024",deposits,baht mn,16320000
+DPA-2024,2024,"all depositors, end of 2024",depositors fully covered,percent,98.2

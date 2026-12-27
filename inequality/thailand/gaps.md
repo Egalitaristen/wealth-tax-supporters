@@ -1,23 +1,13 @@
-# Thailand: no figure of our own yet
+# Thailand: what is missing or uncertain
 
-Thailand measures household wealth, but we have no figure of our own, because nothing published sets debts against assets by tenth. Nothing
-about it is shown on the page.
-
-| Missing | Why it matters | Who holds it |
-|---|---|---|
-| Household records of the Socio-Economic Survey 2025 (57,600 households): value of homes and land, vehicles, financial assets and debts | They would give measured tenths of net wealth, not a model | National Statistical Office, on a signed official letter with a research proposal (services@nso.mail.go.th) |
-| Net wealth by tenth | The report read gives assets by region and kind of household only | The same survey; the planning council's poverty and inequality report may tabulate it |
-
-## What is published
-
-- Shares of **gross** assets by tenth, 2021: the poorest tenth holds 0.2%, the poorest half 10.5%, the richest tenth 47.9%. Debts are not
-  taken off.
-- Assets in 2025: homes, land and buildings THB 29.0 trillion, vehicles 5.9, savings and investments 4.2 (gold and jewellery, 0.8, are inside
-  that last figure and our standard leaves them out). Average debt is THB 153,000 a household.
-- The planning council puts the Gini of net wealth at 0.625 in 2023.
-
-## What WID shows
-
-WID gives -1.0% of net wealth to the poorest tenth and 65.7% to the richest in 2025, and marks the series with its lowest quality grade, the
-grade of countries filled in from income data, although Thailand surveys wealth. The survey's richest tenth holds less, 47.9% of gross assets
-in 2021; the two are not like for like, as the survey misses much at the top and counts households, not adults.
+- **The records.** The survey's household records would replace this model with measured tenths. The National Statistical Office releases them
+  on a signed official letter with a research proposal (services@nso.mail.go.th); a fee and a data-use agreement may apply.
+- **Who holds the debt the survey misses** is not published. It decides how deep the bottom goes.
+- **The 2017 tabulation** was read from a chart, and its poorest fifth is too small to read precisely.
+- **Asset shares by tenth** are for 2021 and for gross assets; the survey's 2025 report gives no tenths.
+- **Deposits:** no split into people's and firms' was found, so half is assumed.
+- **Lenders' debt and deposits** were read in press accounts, not in the Bank of Thailand's or the insurer's own releases.
+- **Left out:** gold, jewellery and money lent (one figure in the survey), a business's stock and equipment, household goods.
+- **Pension savings** of government staff sit inside the survey's financial total and cannot be separated; the total is set by deposits.
+- **Sites that did not answer:** the planning council's site redirects in a loop, and the open-data portal refused the request.
+- **Reference dates:** survey and lenders 2025, deposits 2024, asset shares 2021, debt and mix by fifth 2017.
