@@ -16,6 +16,7 @@ import charts as chartlib  # inline charts for the argument pages
 import static_pages as sp  # plain-HTML page bodies for crawlers that do not run the app
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "skill" / "scripts"))
 import countries as cc_map  # folder code or slug -> ISO code and flag
+import inequality_pages  # what the Wealth Inequality Database's pages show
 DATA = ROOT / "data"
 
 
@@ -1878,11 +1879,30 @@ def share_pages(out, base, countries, full, unique=None, bodies=(), resources=()
               "Scales from Spain to the US, in force, ended and proposed. Only the part above each line is taxed. Change the rates and share the result."),
               body=sp.calculator_body(calc_presets()))
 
+    wi_index, wi_detail = inequality_pages.build(load_inequality(), load_europe(), load_fifths(),
+                                                 list(csv.DictReader(open(ROOT / "inequality" / "wid_bottom.csv", encoding="utf-8", newline=""))))
     write("/wealth-inequality", "Wealth Inequality Database · Wealth Tax Supporters",
           "Net wealth by tenth of households, with the debts left in: who owns less than nothing, country by country, from official statistics and our own estimates.",
           "wealth-inequality", "Wealth Inequality Database", lambda o: cards.page_card(o, "Preliminary", "Wealth Inequality Database", "What each tenth owns after what it owes, with the debts left in.",
                                     [("1", "Ten tenths per country"), ("2", "Nothing below zero hidden"), ("3", "Every source named")]),
-          body=sp.inequality_body(load_inequality()))
+          body=sp.inequality_body(wi_index))
+    write("/wealth-inequality/compare", "Compare countries · Wealth Inequality Database · Wealth Tax Supporters",
+          "Set the net wealth of each tenth of households side by side, country by country.",
+          "wealth-inequality", "Wealth Inequality Database", lambda o: None, body=sp.inequality_body(wi_index))
+    write("/wealth-inequality/method", "How we measure · Wealth Inequality Database · Wealth Tax Supporters",
+          "What our figures count, how they are built, where the World Inequality Database's come from, and every download.",
+          "wealth-inequality", "Wealth Inequality Database", lambda o: None, body=sp.inequality_method_body())
+    for c in wi_index:
+        d = wi_detail[c["slug"]]
+        low = c["poorest_mean"] if c["poorest_mean"] is not None else c["fifth_mean"]
+        group = "tenth" if c["poorest_mean"] is not None else "fifth"
+        money = f"{'−' if low < 0 else ''}{c['currency']} {abs(low):,}"
+        line = f"The poorest {group} of households averages {money} after debts ({c['year']})."
+        write(f"/wealth-inequality/{c['slug']}", f"{c['name']}: wealth inequality · Wealth Tax Supporters", line + " Every figure with its source.",
+              f"wealth-inequality/{c['slug']}", f"{c['name']}: wealth after debts",
+              lambda o, c=c, money=money, group=group: cards.page_card(o, "Wealth inequality", c["name"], f"What households own after what they owe, {c['year']}.",
+                                                                       [(money, f"poorest {group}, average")]),
+              body=sp.inequality_country_body(d))
 
     write("/report", "Report a mistake · Wealth Tax Supporters",
           "Something wrong in an entry, or want one about you removed or corrected? Tell us here. No account needed.",
@@ -2190,6 +2210,14 @@ def main():
         shutil.copy(ROOT / "inequality" / f"{name}.csv", out / "data" / f"wealth-inequality-{name}.csv")
     shutil.copy(ROOT / "inequality" / "tenth_limits.csv", out / "data" / "wealth-inequality-tenth-limits.csv")
     shutil.copy(ROOT / "inequality" / "standard_basis.csv", out / "data" / "wealth-inequality-standard.csv")
+    # the explorer's list, and one file and one download per country
+    places_index, places_detail = inequality_pages.build(load_inequality(), europe, load_fifths(), wid)
+    dump = lambda data, name: json.dump(data, open(out / "data" / name, "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    dump(places_index, "inequality-index.json")
+    for slug, detail in places_detail.items():
+        dump(detail, f"inequality-country-{slug}.json")
+        with open(out / "data" / f"wealth-inequality-country-{slug}.csv", "w", encoding="utf-8", newline="") as f:
+            csv.writer(f, lineterminator="\n").writerows(inequality_pages.country_csv(detail))
     json.dump(dict(people=index, places=places), open(out / "data" / "index.json", "w", encoding="utf-8"),
               separators=(",", ":"), ensure_ascii=False)
     # A hash of the data files goes into the page (meta data-version) and onto each data request.

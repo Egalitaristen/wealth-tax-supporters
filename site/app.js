@@ -157,7 +157,7 @@ async function render(fresh) {
     else if (parts[0] === 'directory' && parts.length === 2 && typeFromSlug(parts[1])) { params.set('type', typeFromSlug(parts[1])); await globalDirectory(W, params); }
     else if ((parts[0] === 'contribute' || parts[0] === 'suggest') && parts.length === 1) contributePage(W, params);
     else if (parts[0] === 'calculator' && parts.length === 1) calcPage(params);
-    else if (parts[0] === 'wealth-inequality' && parts.length === 1) await inequalityPage(params);
+    else if (parts[0] === 'wealth-inequality' && parts.length <= 2) await inequalityRoute(parts[1], params);
     else if (parts[0] === 'feedback' && parts.length === 1) feedbackPage(params);
     else if (parts[0] === 'report' && parts.length === 1) reportPage(params);
     else if (parts[0] === 'quiz' && parts.length === 1) await quizPage();
@@ -1987,12 +1987,445 @@ function msHtml(id, what, searchPh) {
 }
 
 // ---------- the Wealth Inequality Database ----------
-// Net wealth by tenth from /data/inequality.json (built from inequality/). Published figures are shown as published; where we have our own
-// estimate it leads, with the published figure beside it. Below zero is drawn leftwards from the zero line, never floored.
-async function inequalityPage(params) {
+// /wealth-inequality is the explorer, /wealth-inequality/<country> one page per country (all the same layout), with /compare and /method beside them.
+// Our own estimate leads where we have one, with the source's figure beside it. Below zero is always drawn below zero, never floored.
+const WI_REGIONS = ['All', 'Europe', 'Latin America', 'North America', 'Asia-Pacific', 'Africa'];
+const WI_EVIDENCE = {measured: ['Measured', 'Official figures, or our count of survey or tax records'],
+  estimate: ['Survey, adjusted', 'A household survey brought to our standard, with debts it misses added'],
+  model: ['Model', 'Built from surveys and national totals where household records are missing or closed']};
+const WI_KINDS = {published: 'Published by the statistics office and shown as published, with our adjustments to the bottom where we have them.',
+  tabulated: 'Our count of the country’s survey or tax records.', estimate: 'Our estimate from a household survey, brought to our standard.',
+  model: 'Our model: the household records needed are missing or closed, so households are built from surveys and national totals.'};
+const WI_METRICS = {
+  poorest: {label: 'Poorest tenth', what: 'Share of all net wealth held by the poorest tenth of households. Below zero means they owe more than they own.', get: c => c.poorest, wid: c => c.wid_poorest, dir: 1},
+  half: {label: 'Poorest half', what: 'Share of all net wealth held by the poorest half of households.', get: c => c.bottom_half, wid: null, dir: 1},
+  top: {label: 'Richest tenth', what: 'Share of all net wealth held by the richest tenth of households.', get: c => c.top10, wid: c => c.wid_top10, dir: -1},
+};
+const WI_PARTS = [['homes', 'Home', 'var(--wx-home)'], ['savings', 'Savings', 'var(--wx-savings)'], ['vehicles', 'Vehicles', 'var(--wx-vehicles)'], ['other', 'Other property and assets', 'var(--wx-other)']];
+const wiEvidence = c => c.kind === 'estimate' ? 'estimate' : c.kind === 'model' ? 'model' : 'measured';
+const wiDot = c => `<i class="wx-ev ${wiEvidence(c)}" title="${WI_EVIDENCE[wiEvidence(c)][0]}"></i>`;
+const wiLegend = () => Object.entries(WI_EVIDENCE).map(([k, [name, text]]) => `<span title="${esc(text)}"><i class="wx-ev ${k}"></i>${name}</span>`).join('');
+const wiCurrency = (v, cur, opts) => v == null ? '–' : (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, ...opts}).format(Math.abs(v));
+const wiShort = (v, cur) => wiCurrency(v, cur, {notation: 'compact', maximumSignificantDigits: 3});
+const wiFull = (v, cur) => wiCurrency(v, cur, {maximumFractionDigits: 0});
+const wiPct = (v, plus) => v == null ? '–' : (v < 0 ? '−' : plus && v > 0 ? '+' : '') + Math.abs(v).toFixed(v && Math.abs(v) < 0.1 ? 2 : 1) + '%';
+const wiLow = c => c.poorest_mean ?? c.fifth_mean;
+const wiTipText = c => `${c.name} ${c.year}|${WI_EVIDENCE[wiEvidence(c)][0]}|Poorest tenth: ${c.poorest == null ? 'no comparable share yet' : wiPct(c.poorest)}` +
+  `${c.poorest_mean == null ? '' : ` (${wiShort(c.poorest_mean, c.currency)} a household)`}${c.top10 == null ? '' : `|Richest tenth: ${wiPct(c.top10)}`}`;
+
+// one floating label for every chart and row on these pages: data-tip="heading|line|line"
+function wiTooltips() {
+  const tip = document.createElement('div');
+  tip.className = 'wx-tip'; tip.hidden = true; tip.setAttribute('role', 'tooltip');
+  document.body.appendChild(tip);
+  const move = e => {
+    const target = e.target.closest?.('[data-tip]');
+    if (!target) { tip.hidden = true; return; }
+    const [head, ...rest] = target.dataset.tip.split('|');
+    tip.innerHTML = `<b>${esc(head)}</b>${rest.filter(Boolean).map(esc).join('<br>')}`;
+    tip.hidden = false;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(e.clientX + 14, innerWidth - w - 8)) + 'px';
+    tip.style.top = (e.clientY + h + 24 > innerHeight ? e.clientY - h - 12 : e.clientY + 16) + 'px';
+  };
+  document.addEventListener('mousemove', move);
+  return () => { document.removeEventListener('mousemove', move); tip.remove(); };
+}
+// charts are drawn to the width they get, so they are drawn again when it changes
+function wiRedrawOnResize(draw) {
+  let width = innerWidth, timer;
+  const resize = () => { clearTimeout(timer); timer = setTimeout(() => { if (innerWidth !== width) { width = innerWidth; draw(); } }, 150); };
+  addEventListener('resize', resize);
+  return () => { clearTimeout(timer); removeEventListener('resize', resize); };
+}
+
+async function inequalityRoute(page, params) {
+  if (!page && location.hash.startsWith('#wi-')) { go('/wealth-inequality/method' + (location.hash === '#wi-europe' ? '#wi-notes' : location.hash), {replace: true}); return; }
+  if (!page && params.get('c')) { go('/wealth-inequality/' + encodeURIComponent(params.get('c')), {replace: true}); return; }  // the address country views used to have
+  // set up what must be undone on leaving before anything loads, and draw nothing once the reader has moved on
+  let gone = false, redraw = () => {};
+  const off = wiTooltips(), stop = wiRedrawOnResize(() => redraw());
+  leaving = () => { gone = true; off(); stop(); };
+  const here = {gone: () => gone, onResize: draw => { redraw = draw; }};
+  const index = await getJSON('/data/inequality-index.json');
+  if (gone) return;
+  if (!page) return wiExplorer(index, params);
+  if (page === 'compare') return wiCompare(index, params, here);
+  if (page === 'method') return wiMethod(index, here);
+  if (!index.some(c => c.slug === page)) return notFound();
+  const country = await getJSON(`/data/inequality-country-${page}.json`);
+  if (!gone) wiCountry(index, country, here);
+}
+
+const wiStat = (kicker, value, note, red) => `<div class="wx-stat"><span class="kicker">${kicker}</span><b class="${red ? 'neg' : ''}">${value}</b><p>${note}</p></div>`;
+const wiChips = (name, options, value) => `<span class="wx-seg" role="group">${options.map(([k, l]) => `<button type="button" class="chip${k === value ? ' on' : ''}" data-set="${name}" data-v="${esc(k)}" aria-pressed="${k === value}">${l}</button>`).join('')}</span>`;
+
+// ---------- the explorer ----------
+function wiExplorer(index, params) {
   setTitle('Wealth Inequality Database');
+  const pick = (key, allowed, fallback) => allowed.includes(params.get(key)) ? params.get(key) : fallback;
+  const s = {measure: pick('measure', Object.keys(WI_METRICS), 'poorest'), view: pick('view', ['rank', 'map', 'table'], 'rank'),
+    region: pick('region', WI_REGIONS, 'All'), wid: params.get('wid') === '1', sort: ['poorest', 1]};
+  const red = index.filter(c => wiLow(c) < 0);
+  main.innerHTML = `<div class="wrap fade wx">
+    <div class="page-head"><div class="kicker">Preliminary</div><h1>Wealth Inequality <em>Database</em></h1>
+      <p class="lede">What households own after what they owe, country by country, with every figure traceable to its source.</p></div>
+    <div class="wx-stats">
+      ${wiStat('The poorest are in the red in', `${red.length} of ${index.length}`, 'countries: the bottom tenth or fifth owes more than it owns.', true)}
+      ${wiStat('Of those, the World Inequality Database shows', String(red.filter(c => c.wid_poorest != null && c.wid_poorest >= 0).length), 'at zero or above at the bottom.')}
+      ${wiStat('Every tenth, poorest to richest', String(index.filter(c => c.coverage === 'tenths').length), 'countries so far. For the rest the bottom is estimated.')}
+    </div>
+    <div class="wx-controls" id="wx-controls"></div>
+    <div id="wx-view"></div>
+    <p class="wx-more"><a href="/wealth-inequality/compare">Compare countries</a><a href="/wealth-inequality/method">How we measure, and where we differ from WID</a>
+      <a href="/data/wealth-inequality-tenths.csv" download>Every figure by tenth (CSV)</a><a href="/feedback">Report a mistake</a></p></div>`;
+  const inRegion = c => s.region === 'All' || c.region === s.region;
+  const draw = () => {
+    const m = WI_METRICS[s.measure];
+    $('#wx-controls').innerHTML = `${wiChips('measure', Object.entries(WI_METRICS).map(([k, v]) => [k, v.label]), s.measure)}
+      ${wiChips('view', [['rank', 'Ranking'], ['map', 'Map'], ['table', 'Table']], s.view)}
+      <label>Region <select data-set="region">${WI_REGIONS.map(r => `<option${r === s.region ? ' selected' : ''}>${r}</option>`).join('')}</select></label>
+      ${s.view === 'rank' && m.wid ? `<label><input type="checkbox" data-set="wid"${s.wid ? ' checked' : ''}> Show WID’s figure</label>` : ''}`;
+    $('#wx-view').innerHTML = `<h2>${m.label}</h2><p class="fine">${m.what}</p>
+      <div class="wx-legend">${wiLegend()}${s.view === 'rank' && s.measure === 'poorest' ? '<span><i class="wx-rangekey"></i>Range</span>' : ''}${s.view === 'rank' && s.wid && m.wid ? '<span><i class="wx-widkey"></i>WID</span>' : ''}</div>
+      ${s.view === 'rank' ? wiRanking(index.filter(inRegion), s) : s.view === 'map' ? wiRamp(s.measure) + wiTiles(index, s.measure, null, inRegion) : wiTable(index.filter(inRegion), s)}
+      ${s.view === 'rank' && s.measure === 'poorest' ? '<p class="fine">Sources do not all count the same things, so compare with care. Denmark is counted adult by adult, the others by household or family. Sweden’s figures are from 2007, the last year its wealth was measured.</p>' : ''}`;
+  };
+  const address = () => {
+    const q = new URLSearchParams();
+    if (s.measure !== 'poorest') q.set('measure', s.measure);
+    if (s.view !== 'rank') q.set('view', s.view);
+    if (s.region !== 'All') q.set('region', s.region);
+    if (s.wid) q.set('wid', '1');
+    history.replaceState(null, '', '/wealth-inequality' + (q.toString() ? '?' + q : ''));
+  };
+  const box = $('.wx');
+  box.addEventListener('click', e => {
+    const set = e.target.closest('button[data-set]');
+    if (set) { s[set.dataset.set] = set.dataset.v; address(); draw(); return; }
+    const sort = e.target.closest('th[data-sort]');
+    if (sort) { s.sort = [sort.dataset.sort, s.sort[0] === sort.dataset.sort ? -s.sort[1] : 1]; draw(); return; }
+    const row = e.target.closest('tr[data-go]');
+    if (row && !e.target.closest('a')) go('/wealth-inequality/' + row.dataset.go);
+  });
+  box.addEventListener('change', e => {
+    const key = e.target.dataset.set;
+    if (key) { s[key] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; address(); draw(); }
+  });
+  draw();
+}
+
+function wiRanking(countries, s) {
+  const m = WI_METRICS[s.measure], showWid = s.wid && m.wid;
+  const list = countries.filter(c => m.get(c) != null).sort((a, b) => (m.get(a) - m.get(b)) * m.dir);
+  const missing = countries.filter(c => m.get(c) == null);
+  const without = missing.length ? `<details class="wx-fold"><summary>${missing.length} more ${missing.length === 1 ? 'country' : 'countries'} without a comparable figure yet</summary><p>${missing.map(c => `<a href="/wealth-inequality/${c.slug}">${esc(c.name)}</a>`).join(', ')}</p></details>` : '';
+  if (!list.length) return `<p class="fine">No country in this region has this figure yet.</p>${without}`;
+  const values = list.map(m.get).concat(showWid ? list.map(m.wid).filter(v => v != null) : []);
+  let lo = Math.min(0, ...values), hi = Math.max(0, ...values);
+  const pad = (hi - lo) * .12 || 1;
+  if (lo < 0) lo -= pad;
+  hi += s.measure === 'top' ? 2 : Math.max(pad * .5, (hi - lo) * .06);
+  const x = v => (v - lo) / (hi - lo) * 100, zero = x(0);
+  const step = (hi - lo) > 40 ? 20 : (hi - lo) > 12 ? 5 : (hi - lo) > 4 ? 1 : .5;
+  const ticks = [];
+  for (let t = Math.ceil(lo / step) * step; t <= hi; t += step) ticks.push(Math.abs(t) < 1e-9 ? 0 : t);
+  const row = c => {
+    const v = m.get(c), w = showWid ? m.wid(c) : null, r = s.measure === 'poorest' ? c.poorest_range : null;
+    let whisk = '';
+    if (r) {
+      const low = Math.min(...r), high = Math.max(...r), a = Math.max(lo, low), b = Math.min(hi, high);
+      if (b - a > (hi - lo) * .006) whisk = `<i class="wx-whisk${low < lo ? ' cut-l' : ''}${high > hi ? ' cut-r' : ''}" style="left:${x(a)}%;width:${x(b) - x(a)}%"></i>`;
+    }
+    const tip = wiTipText(c) + (r ? `|Range ${wiPct(Math.min(...r))} to ${wiPct(Math.max(...r), true)}` : '') + (w != null ? `|WID: ${wiPct(w)}` : '');
+    return `<a class="wx-row" href="/wealth-inequality/${c.slug}" data-tip="${esc(tip)}">
+      <span class="wx-name">${wiDot(c)}<span>${esc(c.name)} <small>${c.year}</small></span></span>
+      <span class="wx-track" aria-hidden="true"><i class="wx-zero" style="left:${zero}%"></i><i class="wx-bar ${v < 0 ? 'neg' : 'pos'}" style="left:${v < 0 ? x(v) : zero}%;width:${Math.abs(x(v) - zero)}%"></i>${whisk}${w != null ? `<i class="wx-wid" style="left:${x(w)}%"></i>` : ''}</span>
+      <span class="wx-val${v < 0 ? ' neg' : ''}">${wiPct(v)}</span></a>`;
+  };
+  return `<div class="wx-axis" aria-hidden="true"><span></span><span>${ticks.map(t => `<span style="left:${x(t)}%">${t}%</span>`).join('')}</span><span></span></div>
+    <div class="wx-rank">${list.map(row).join('')}</div>${without}`;
+}
+
+function wiTiles(index, measure, selected, inRegion = () => true) {
+  const m = WI_METRICS[measure];
+  const style = c => {
+    const v = m.get(c);
+    if (v == null) return '';
+    const top = measure === 'top';
+    const strength = top ? Math.max(0, Math.min(1, (v - 30) / 45)) : Math.min(1, Math.abs(v) / (measure === 'poorest' ? 3.5 : 10));
+    const hue = top ? 'var(--wx-other)' : v < 0 ? 'var(--signal)' : 'var(--ink-3)';
+    return `background:color-mix(in srgb, ${hue} ${Math.round(12 + strength * 83)}%, var(--paper-2));${strength > .55 ? 'color:var(--on-signal);' : ''}`;
+  };
+  return `<div class="wx-tiles">${index.map(c => {
+    const v = m.get(c);
+    return `<a class="wx-tile${v == null ? ' none' : ''}${selected === c.slug ? ' on' : ''}${inRegion(c) ? '' : ' off'}" href="/wealth-inequality/${c.slug}" style="grid-column:${c.col + 1};grid-row:${c.row + 1};${style(c)}" data-tip="${esc(wiTipText(c))}" aria-label="${esc(c.name)}: ${v == null ? 'no comparable figure' : wiPct(v)}">
+      <b>${c.iso}</b><span>${v == null ? '–' : v.toFixed(1)}</span></a>`;
+  }).join('')}</div>`;
+}
+const wiRamp = measure => {
+  const hue = measure === 'top' ? 'var(--wx-other)' : 'var(--signal)';
+  return `<div class="wx-legend"><span><span class="wx-ramp">${[15, 35, 55, 75, 95].map(p => `<i style="background:color-mix(in srgb, ${hue} ${p}%, var(--paper-2))"></i>`).join('')}</span>${measure === 'top' ? '30% to 75% of all wealth' : 'Near zero to further below zero'}</span>${measure !== 'top' ? '<span><i class="wx-sw" style="background:var(--ink-3)"></i>Above zero</span>' : ''}<span><i class="wx-sw wx-dash"></i>No comparable figure yet</span></div>`;
+};
+
+function wiTable(countries, s) {
+  const cols = [['name', 'Country', c => c.name, c => `${wiDot(c)} <a href="/wealth-inequality/${c.slug}">${esc(c.name)}</a>`], ['year', 'Year', c => c.year, c => c.year],
+    ['ev', 'How we know', c => wiEvidence(c), c => WI_EVIDENCE[wiEvidence(c)][0]],
+    ['poorest', 'Poorest tenth', c => c.poorest, c => `<span class="${c.poorest < 0 ? 'neg' : ''}">${wiPct(c.poorest)}</span>`],
+    ['mean', 'Per household', c => c.poorest_mean, c => wiShort(c.poorest_mean, c.currency)],
+    ['half', 'Poorest half', c => c.bottom_half, c => wiPct(c.bottom_half)], ['top', 'Richest tenth', c => c.top10, c => wiPct(c.top10)],
+    ['wid', 'WID poorest tenth', c => c.wid_poorest, c => wiPct(c.wid_poorest)]];
+  const [key, dir] = s.sort, col = cols.find(c => c[0] === key);
+  const list = countries.slice().sort((a, b) => {
+    const x = col[2](a), y = col[2](b);
+    if (x == null || y == null) return (x == null) - (y == null);
+    return (typeof x === 'string' ? x.localeCompare(y) : x - y) * dir;
+  });
+  return `<div class="calc-tw wx-tw"><table class="calc-t wx-t"><thead><tr>${cols.map(c => `<th scope="col" data-sort="${c[0]}" aria-sort="${c[0] === key ? (dir > 0 ? 'ascending' : 'descending') : 'none'}">${c[1]}${c[0] === key ? (dir > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead>
+    <tbody>${list.map(c => `<tr data-go="${c.slug}">${cols.map(k => `<td>${k[3](c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+
+// ---------- charts ----------
+function wiTicks(lo, hi, count) {
+  const rough = (hi - lo || 1) / count, pow = 10 ** Math.floor(Math.log10(rough)), step = [1, 2, 2.5, 5, 10].find(n => n * pow >= rough) * pow;
+  const ticks = [];
+  for (let t = Math.ceil(lo / step) * step; t <= hi + step / 1e6; t += step) ticks.push(Math.abs(t) < step / 1e6 ? 0 : t);
+  return {ticks, step};
+}
+const wiGrid = (ticks, y, fmt, left, width) => ticks.map(t => `<line class="${t === 0 ? 'base' : 'grid'}" x1="${left}" x2="${width}" y1="${y(t)}" y2="${y(t)}"></line><text x="${left - 8}" y="${y(t) + 4}" text-anchor="end">${fmt(t)}</text>`).join('');
+
+// one column per tenth, above and below zero; a faint band behind a column is its range
+function wiColumns(el, {labels, values, ranges, fmt, tips, height = 280, domain, label}) {
+  const W = Math.max(el.clientWidth, 260), H = height, left = 66, right = 8, top = 22, bottom = 26;
+  const inRange = (ranges || []).filter(Boolean).flat();
+  let lo = domain ? domain[0] : Math.min(0, ...values), hi = domain ? domain[1] : Math.max(0, ...values);
+  if (!domain && inRange.length) {  // show the ranges, without letting a very wide one flatten the chart
+    const span = hi - lo || 1;
+    lo = Math.min(lo, Math.max(Math.min(...inRange), lo - span * .8));
+    hi = Math.max(hi, Math.min(Math.max(...inRange), hi + span * .2));
+  }
+  const span = hi - lo || 1;
+  lo -= lo < 0 ? span * .08 : 0; hi += span * .08;
+  const y = v => top + (hi - v) / (hi - lo) * (H - top - bottom);
+  const slot = (W - left - right) / values.length, width = Math.max(Math.min(46, slot - 6), 4);
+  const bar = (v, x) => {
+    const a = y(0), b = y(v), h = Math.max(Math.abs(b - a), 1), r = Math.min(4, h, width / 2);
+    return v >= 0 ? `M${x},${a}V${a - h + r}q0,-${r} ${r},-${r}h${width - 2 * r}q${r},0 ${r},${r}V${a}Z`
+      : `M${x},${a}V${a + h - r}q0,${r} ${r},${r}h${width - 2 * r}q${r},0 ${r},-${r}V${a}Z`;
+  };
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(label)}">${wiGrid(wiTicks(lo, hi, 4).ticks, y, fmt, left, W - right)}
+    ${values.map((v, i) => {
+      const x = left + slot * i + (slot - width) / 2, mid = x + width / 2, r = ranges && ranges[i];
+      let band = '';
+      if (r) {
+        const a = y(Math.min(hi, Math.max(...r))), b = y(Math.max(lo, Math.min(...r))), w = Math.min(width, 18);
+        if (b - a > 6) band = `<rect x="${mid - w / 2}" y="${a}" width="${w}" height="${b - a}" rx="6" fill="var(--ink)" opacity=".13"></rect>`;
+      }
+      const text = slot > 58 ? `<text class="val" x="${mid}" y="${v >= 0 ? y(v) - 6 : y(v) + 15}" text-anchor="middle">${fmt(v)}</text>` : '';
+      return `<g data-tip="${esc(tips[i])}"><rect x="${left + slot * i}" y="${top}" width="${slot}" height="${H - top - bottom}" fill="transparent"></rect>
+        ${band}<path d="${bar(v, x)}" fill="${v < 0 ? 'var(--signal)' : 'var(--ink-3)'}"></path>${text}<text x="${mid}" y="${H - 8}" text-anchor="middle">${labels[i]}</text></g>`;
+    }).join('')}</svg>`;
+}
+
+// what each tenth owns (above zero) and owes (below), with what is left marked
+function wiStacked(el, c, count) {
+  const rows = c.parts.slice(0, count), W = Math.max(el.clientWidth, 260), H = 320, left = 66, right = 8, top = 12, bottom = 26;
+  let hi = Math.max(...rows.map(r => WI_PARTS.reduce((t, [k]) => t + r[k], 0))), lo = -Math.max(...rows.map(r => r.debts), 0);
+  const pad = (hi - lo) * .05; hi += pad; lo -= pad;
+  const y = v => top + (hi - v) / (hi - lo) * (H - top - bottom);
+  const slot = (W - left - right) / rows.length, width = Math.max(Math.min(56, slot - 8), 6);
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="What each tenth owns and owes">${wiGrid(wiTicks(lo, hi, 5).ticks, y, t => wiShort(t, c.currency), left, W - right)}
+    ${rows.map((r, i) => {
+      const x = left + slot * i + (slot - width) / 2, mid = x + width / 2, net = c.means[i];
+      let at = 0;
+      const stack = WI_PARTS.map(([k, , colour]) => { const a = y(at), b = y(at += r[k]); return a - b > 2 ? `<rect x="${x}" y="${b + 1}" width="${width}" height="${a - b - 2}" fill="${colour}"></rect>` : ''; }).join('');
+      const tip = `Tenth ${i + 1}|${WI_PARTS.map(([k, l]) => `${l}: ${wiShort(r[k], c.currency)}`).join('|')}|Debts: ${wiShort(-r.debts, c.currency)}|Net wealth: ${wiShort(net, c.currency)}`;
+      return `<g data-tip="${esc(tip)}"><rect x="${left + slot * i}" y="${top}" width="${slot}" height="${H - top - bottom}" fill="transparent"></rect>${stack}
+        <rect x="${x}" y="${y(0) + 1}" width="${width}" height="${Math.max(y(-r.debts) - y(0) - 1, 0)}" fill="var(--signal)"></rect>
+        <path d="M${mid},${y(net) - 7}l7,7l-7,7l-7,-7Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"></path>
+        <text x="${mid}" y="${H - 8}" text-anchor="middle">${i + 1}</text></g>`;
+    }).join('')}</svg>`;
+}
+
+function wiLine(el, points, colour, label) {
+  const W = Math.max(el.clientWidth, 240), H = 170, left = 52, right = 50, top = 12, bottom = 22;
+  const xs = points.map(p => p[0]), ys = points.map(p => p[1]);
+  let lo = Math.min(...ys), hi = Math.max(...ys);
+  const {step} = wiTicks(lo, hi === lo ? lo + 1 : hi, 2.5);
+  lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
+  if (hi <= lo) hi = lo + step;
+  const x = v => left + (v - xs[0]) / (xs[xs.length - 1] - xs[0]) * (W - left - right), y = v => top + (hi - v) / (hi - lo || 1) * (H - top - bottom);
+  const last = points[points.length - 1];
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(label)}">${wiGrid(wiTicks(lo, hi, 2.5).ticks, y, v => wiPct(v), left, W - right)}
+    <polyline points="${points.map(p => `${x(p[0])},${y(p[1])}`).join(' ')}" fill="none" stroke="${colour}" stroke-width="2"></polyline>
+    ${points.map(p => `<circle cx="${x(p[0])}" cy="${y(p[1])}" r="8" fill="transparent" data-tip="${esc(`${p[0]}|${wiPct(p[1])}`)}"></circle>`).join('')}
+    <circle cx="${x(last[0])}" cy="${y(last[1])}" r="4" fill="${colour}" stroke="var(--card)" stroke-width="2"></circle>
+    <text class="val" x="${x(last[0]) + 7}" y="${y(last[1]) + 4}">${wiPct(last[1])}</text>
+    <text x="${x(xs[0])}" y="${H - 6}">${xs[0]}</text><text x="${x(last[0])}" y="${H - 6}" text-anchor="end">${last[0]}</text></svg>`;
+}
+
+// ---------- one country ----------
+const wiSteps = c => c.coverage === 'tenths' && c.steps.length ? [{label: 'Source figure', central: c.start}, ...c.steps] : c.steps;
+function wiHow(c) {
+  if (!c.steps.length) return '';
+  const cur = c.currency;
+  if (c.how_kind === 'range') {
+    const items = c.steps.filter(h => Math.abs(h.deeper) + Math.abs(h.shallower) > 0)
+      .sort((a, b) => (Math.abs(b.deeper) + Math.abs(b.shallower)) - (Math.abs(a.deeper) + Math.abs(a.shallower)));
+    const max = Math.max(...items.flatMap(h => [Math.abs(h.deeper), Math.abs(h.shallower)]), 1);
+    return `<h2>What could move the poorest tenth</h2><p>Each choice tried on its own, around our central figure of ${wiShort(c.poorest_mean, cur)}. Longer bars matter more.</p>
+      <div class="wx-legend"><span><i class="wx-sw" style="background:var(--signal)"></i>Could be deeper</span><span><i class="wx-sw" style="background:var(--ink-3)"></i>Could be shallower</span></div>
+      <div class="wx-box"><div class="wx-steps">${items.map(h => `<span>${esc(h.label)}</span>
+        <span class="wx-track" data-tip="${esc(`${h.label}|${h.note}`)}"><i class="wx-zero" style="left:50%"></i>
+          <i class="wx-bar neg" style="left:${50 - Math.abs(h.deeper) / max * 50}%;width:${Math.abs(h.deeper) / max * 50}%"></i><i class="wx-bar pos" style="left:50%;width:${Math.abs(h.shallower) / max * 50}%"></i></span>
+        <span class="wx-num">${h.deeper ? wiShort(h.deeper, cur) : '0'} · ${h.shallower ? '+' + wiShort(Math.abs(h.shallower), cur) : '0'}</span>`).join('')}</div></div>`;
+  }
+  let at = 0;
+  const steps = wiSteps(c).map((h, i) => { const from = i ? at : 0; at = from + h.central; return {label: h.label, note: h.note, from, to: at, v: h.central, first: !i}; });
+  steps.push({label: 'Our estimate', from: 0, to: at, v: at, total: true});
+  const lo = Math.min(0, ...steps.flatMap(s => [s.from, s.to])), hi = Math.max(0, ...steps.flatMap(s => [s.from, s.to])), x = v => (v - lo) / (hi - lo || 1) * 100;
+  return `<h2>How the poorest tenth’s figure is built</h2><p>Each step from the source’s own figure to ours, per household.</p>
+    <div class="wx-box"><div class="wx-steps">${steps.map(s => `<span>${s.total ? `<b>${esc(s.label)}</b>` : esc(s.label)}</span>
+      <span class="wx-track"${s.note ? ` data-tip="${esc(`${s.label}|${s.note}`)}"` : ''}><i class="wx-zero" style="left:${x(0)}%"></i><i class="wx-bar ${s.to < s.from ? 'neg' : 'pos'}" style="left:${x(Math.min(s.from, s.to))}%;width:${Math.max(Math.abs(x(s.to) - x(s.from)), .5)}%"></i></span>
+      <span class="wx-num">${s.total || s.first ? wiShort(s.v, cur) : (s.v > 0 ? '+' : '') + wiShort(s.v, cur)}</span>`).join('')}</div></div>`;
+}
+// every step with its range, basis and source, for a reader who wants to check the figure
+function wiStepTable(c) {
+  const cur = c.currency;
+  if (c.coverage === 'bottom') {
+    const cell = e => `<td><b>${wiFull(e[1], cur)}</b><span class="fine">${wiFull(e[0], cur)} to ${wiFull(e[2], cur)}</span></td>`;
+    const rows = c.groups[0].steps.map((st, i) => `<tr><th scope="row">${esc(st[0])}</th>${c.groups.map(g => {
+      const [, , v, high] = g.steps[i];
+      return `<td>${i && v > 0 ? '+' : ''}${wiFull(v, cur)}${i && !v && high ? `<span class="fine">shallow end ${high > 0 ? '+' : ''}${wiFull(high, cur)}</span>` : ''}${!i && g.modelled ? '<span class="fine">modelled</span>' : ''}</td>`; }).join('')}</tr>`).join('');
+    return `<details class="wx-fold"><summary>Every step, group by group</summary><div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Step</th>${c.groups.map(g => `<th scope="col">${esc(g.label)}</th>`).join('')}</tr></thead>
+      <tbody>${rows}<tr><th scope="row">Our estimate, with its range</th>${c.groups.map(g => cell(g.estimate)).join('')}</tr></tbody></table></div></details>`;
+  }
+  if (!c.steps.length) return '';
+  const bn = v => { const tn = Math.abs(v) >= 1e12;  // won totals run to trillions
+    return (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, minimumFractionDigits: 2, maximumFractionDigits: 2}).format(Math.abs(v) / (tn ? 1e12 : 1e9)) + (tn ? 'tn' : 'bn'); };
+  const start = c.start_total_m * 1e6, sum = [0, 1, 2].map(k => c.steps.reduce((t, s) => t + s.bn[k] * 1e9, start));
+  return `<details class="wx-fold"><summary>Every step, with its source</summary><p class="fine">Totals for the whole tenth.</p><div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Step</th><th scope="col">Shallowest</th><th scope="col">Central</th><th scope="col">Deepest</th><th scope="col">Basis</th></tr></thead><tbody>
+    <tr><th scope="row">Source figure</th>${[0, 1, 2].map(() => `<td>${bn(start)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
+    ${c.steps.map(it => `<tr><th scope="row">${esc(it.label)}</th>${it.bn.map(v => `<td>${v > 0 ? '+' : ''}${bn(v * 1e9)}</td>`).join('')}<td class="wx-note">${it.basis === 'assumption' ? '<b>Assumption.</b> ' : ''}${esc(it.note)}${it.url ? it.url.split('|').map((u, k) => ` <a href="${esc(u)}" rel="noopener">Source ${k + 1}</a>`).join('') : ''}</td></tr>`).join('')}
+    <tr><th scope="row">Our estimate</th>${sum.map(v => `<td><b>${bn(v)}</b></td>`).join('')}<td></td></tr></tbody></table></div></details>`;
+}
+
+function wiCountry(index, c, here) {
+  setTitle(`${c.name}: wealth inequality`);
+  const cur = c.currency, money = v => wiShort(v, cur), first = c.ranges && c.ranges[0];
+  const tiles = [
+    c.poorest_mean != null ? wiStat('Poorest tenth, a household', money(c.poorest_mean), first ? `Range ${money(Math.min(...first))} to ${money(Math.max(...first))}`
+      : c.poorest_range_money ? `Range ${money(Math.min(...c.poorest_range_money))} to ${money(Math.max(...c.poorest_range_money))}` : 'As the source counts it', c.poorest_mean < 0)
+      : wiStat('Poorest fifth, a household', money(c.fifth_mean), 'No figure by tenth is published.', c.fifth_mean < 0),
+    c.poorest != null ? wiStat('Its share of all wealth', wiPct(c.poorest), c.poorest < 0 ? 'Below zero: it owes more than it owns.' : 'Of all net wealth.', c.poorest < 0) : '',
+    c.top10 != null ? wiStat('Richest tenth’s share', wiPct(c.top10), c.bottom_half != null ? `The poorest half holds ${wiPct(c.bottom_half)}.` : '') : '',
+    c.survey_fifth != null && c.coverage === 'bottom' ? wiStat(`Poorest fifth in the ${esc(c.source_word)}`, money(c.survey_fifth), 'Before our changes.', c.survey_fifth < 0) : '',
+    c.wid_poorest != null ? wiStat('WID’s poorest tenth', wiPct(c.wid_poorest), 'World Inequality Database, 2025.', c.wid_poorest < 0) : ''].join('');
+  const used = c.sources.filter(r => r.status === 'used'), other = c.sources.filter(r => r.status !== 'used');
+  const sourceRows = rows => rows.map(r => `<tr><th scope="row">${r.url.startsWith('http') ? `<a href="${esc(r.url)}" rel="noopener">${esc(r.title)}</a>` : esc(r.title)}<span class="fine">${esc(r.publisher)}${r.years ? `, ${esc(r.years)}` : ''}</span></th><td class="wx-note">${esc(r.used_for)}</td></tr>`).join('');
+  main.innerHTML = `<div class="wrap fade wx wx-country">
+    <p class="wx-crumbs"><a href="/wealth-inequality">Wealth Inequality Database</a> › ${esc(c.region)} › ${esc(c.name)}</p>
+    <div class="page-head wx-head"><h1>${esc(c.name)}</h1>
+      <label>Go to <select id="wx-jump">${index.map(x => `<option value="${x.slug}"${x.slug === c.slug ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select></label></div>
+    <p class="lede">${wiDot(c)} <b>${WI_EVIDENCE[wiEvidence(c)][0]}.</b> ${WI_KINDS[c.kind]} Figures for ${c.year}, after debts.</p>
+    <p class="fine wx-about">${esc(c.about)}.${c.coverage === 'tenths' ? ` ${esc(c.unit[0].toUpperCase() + c.unit.slice(1))}, ranked by net wealth.` : ''}${c.latest > c.year ? ` Shown for ${c.year}, the year our estimate covers; ${c.latest} is published.` : ''}${c.removed ? ` These figures leave out ${esc(c.removed)}, as our standard does. ${esc(c.ranking || 'The tenths keep the source’s ranking.')}` : ''}${c.note ? ` ${esc(c.note)}.` : ''}</p>
+    <div class="wx-stats">${tiles}</div>
+    ${c.means ? `<section class="wx-block"><h2>Net wealth, tenth by tenth</h2><p>Average per household. A faint band behind a column is its range, where we have one.</p>
+      <div class="wx-two"><div class="wx-box"><span class="kicker">The poorest half, on its own scale</span><div id="wx-bottom"></div></div>
+      <div class="wx-box"><span class="kicker">All ten tenths</span><div id="wx-all"></div></div></div></section>`
+      : `<section class="wx-block"><h2>Tenth by tenth</h2><p>Only the bottom is estimated for ${esc(c.name)} so far.</p></section>`}
+    ${c.parts ? `<section class="wx-block"><h2>What each tenth owns and owes</h2><p>Assets above the line, debts below. The diamond is what is left.</p>
+      <div class="wx-legend">${WI_PARTS.map(([, l, col]) => `<span><i class="wx-sw" style="background:${col}"></i>${l}</span>`).join('')}<span><i class="wx-sw" style="background:var(--signal)"></i>Debts</span><span><i class="wx-widkey"></i>Net wealth</span>
+        <span class="wx-seg" role="group"><button type="button" class="chip on" data-parts="5" aria-pressed="true">Poorest five</button><button type="button" class="chip" data-parts="10" aria-pressed="false">All ten</button></span></div>
+      <div class="wx-box"><div id="wx-parts"></div></div></section>` : ''}
+    ${c.history.length > 1 ? `<section class="wx-block"><h2>Over time</h2><p>Figures as the source counts them${c.removed ? ', to our standard' : ''}. Each chart has its own scale.</p>
+      <div class="wx-two"><div class="wx-box"><span class="kicker">Poorest tenth’s share</span><div id="wx-h1"></div></div><div class="wx-box"><span class="kicker">Richest tenth’s share</span><div id="wx-h2"></div></div></div></section>` : ''}
+    ${c.steps.length ? `<section class="wx-block">${wiHow(c)}${wiStepTable(c)}</section>` : ''}
+    <section class="wx-block"><h2>Against the World Inequality Database</h2>
+      <div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Share of all net wealth</th><th scope="col">Ours, ${c.year}</th><th scope="col">WID, 2025</th></tr></thead><tbody>
+      <tr><th scope="row">Poorest tenth</th><td>${wiPct(c.poorest)}</td><td>${wiPct(c.wid_poorest)}</td></tr><tr><th scope="row">Richest tenth</th><td>${wiPct(c.top10)}</td><td>${wiPct(c.wid_top10)}</td></tr></tbody></table></div>
+      <p class="fine">WID ranks adults with a couple’s wealth split; our figures are for households.${c.files.differences ? ` <a href="${c.files.differences}" rel="noopener">What we found about the difference</a>.` : ''}</p></section>
+    <section class="wx-block"><h2>Method and sources</h2>
+      ${c.caveats.length ? `<ul class="wx-caveats">${c.caveats.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+      ${Object.keys(c.definitions).length ? `<details class="wx-fold"><summary>What the figures count</summary><div class="calc-tw"><table class="calc-t wx-t"><tbody>${Object.entries(c.definitions).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td class="wx-note">${esc(v)}</td></tr>`).join('')}</tbody></table></div></details>` : ''}
+      <details class="wx-fold"><summary>Sources${used.length ? ` (${used.length} used)` : ''}</summary>
+        <p><a href="${esc(c.url)}" rel="noopener">${esc(c.source)}</a>${c.licence ? `. ${esc(c.licence)}.` : ''}</p>
+        ${used.length ? `<div class="calc-tw"><table class="calc-t wx-t"><tbody>${sourceRows(used)}</tbody></table></div>` : ''}
+        ${other.length ? `<p class="kicker">Also looked at</p><div class="calc-tw"><table class="calc-t wx-t"><tbody>${sourceRows(other)}</tbody></table></div>` : ''}</details>
+      <p class="wx-actions"><a class="chip" href="/data/wealth-inequality-country-${c.slug}.csv" download>Download ${esc(c.name)} (CSV)</a>
+        ${c.files.method ? `<a class="chip" href="${c.files.method}" rel="noopener">Full method</a>` : ''}${c.files.gaps ? `<a class="chip" href="${c.files.gaps}" rel="noopener">What is missing</a>` : ''}
+        ${c.means ? `<a class="chip" href="/wealth-inequality/compare?c=${c.slug}">Compare with others</a>` : ''}<a class="chip" href="/feedback">Report a mistake</a></p></section>
+    <p class="wx-more"><a href="/wealth-inequality">Every country</a><a href="/wealth-inequality/method">How we measure</a></p></div>`;
+  let count = 5;
+  const charts = () => {
+    if (c.means) {
+      const tips = c.means.map((v, i) => `Tenth ${i + 1}|${money(v)} a household|${wiPct(c.shares[i])} of all wealth${c.ranges[i] ? `|Range ${money(Math.min(...c.ranges[i]))} to ${money(Math.max(...c.ranges[i]))}` : ''}`);
+      wiColumns($('#wx-bottom'), {labels: [1, 2, 3, 4, 5], values: c.means.slice(0, 5), ranges: c.ranges.slice(0, 5), fmt: money, tips: tips.slice(0, 5), label: 'Net wealth of the five poorest tenths'});
+      wiColumns($('#wx-all'), {labels: c.means.map((_, i) => i + 1), values: c.means, fmt: money, tips, label: 'Net wealth of all ten tenths'});
+    }
+    if (c.parts) wiStacked($('#wx-parts'), c, count);
+    if (c.history.length > 1) {
+      wiLine($('#wx-h1'), c.history.map(h => [h[0], h[1]]), 'var(--signal)', 'The poorest tenth’s share over time');
+      wiLine($('#wx-h2'), c.history.map(h => [h[0], h[2]]), 'var(--wx-home)', 'The richest tenth’s share over time');
+    }
+  };
+  charts();
+  $('#wx-jump').addEventListener('change', e => go('/wealth-inequality/' + e.target.value));
+  $('.wx').addEventListener('click', e => {
+    const b = e.target.closest('[data-parts]');
+    if (!b) return;
+    count = +b.dataset.parts;
+    $$('[data-parts]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    wiStacked($('#wx-parts'), c, count);
+  });
+  here.onResize(charts);
+}
+
+// ---------- compare ----------
+async function wiCompare(index, params, here) {
+  setTitle('Compare countries · Wealth Inequality Database');
+  const can = index.filter(c => c.coverage === 'tenths');
+  let chosen = (params.get('c') || '').split(',').filter(s => can.some(c => c.slug === s)).slice(0, 4);
+  if (chosen.length === 1) chosen.push(...['norway', 'netherlands', 'united-states', 'brazil'].filter(s => s !== chosen[0]).slice(0, 3));
+  if (!chosen.length) chosen = ['norway', 'netherlands', 'united-states', 'brazil'];
+  let shown = [];
+  const charts = () => {
+    const domain = [Math.min(0, ...shown.flatMap(c => c.shares)), Math.max(...shown.flatMap(c => c.shares))];
+    shown.forEach(c => wiColumns($(`[data-multi="${c.slug}"]`), {labels: c.shares.map((_, i) => i + 1), values: c.shares, domain: [...domain], fmt: v => Math.round(v) + '%', height: 240,
+      tips: c.shares.map((v, i) => `${c.name}, tenth ${i + 1}|${wiPct(v)} of all wealth|${wiShort(c.means[i], c.currency)} a household`), label: `${c.name}: each tenth’s share`}));
+  };
+  const draw = async () => {
+    const loaded = await Promise.all(chosen.map(s => getJSON(`/data/inequality-country-${s}.json`)));
+    if (here.gone()) return;
+    shown = loaded;
+    history.replaceState(null, '', '/wealth-inequality/compare?c=' + chosen.join(','));
+    main.innerHTML = `<div class="wrap fade wx">
+      <p class="wx-crumbs"><a href="/wealth-inequality">Wealth Inequality Database</a> › Compare</p>
+      <div class="page-head"><h1>Compare <em>countries</em></h1><p class="lede">Each tenth’s share of all net wealth, on one scale, so that countries with different currencies can be set side by side.</p></div>
+      <div class="wx-controls">${shown.map(c => `<button type="button" class="chip on" data-remove="${c.slug}" aria-label="Remove ${esc(c.name)}">${esc(c.name)} <span class="x">×</span></button>`).join('')}
+        ${chosen.length < 4 ? `<select id="wx-add" aria-label="Add a country"><option value="">Add a country…</option>${can.filter(c => !chosen.includes(c.slug)).map(c => `<option value="${c.slug}">${esc(c.name)}</option>`).join('')}</select>` : ''}</div>
+      <div class="wx-multi">${shown.map(c => `<div class="wx-box"><h3><a href="/wealth-inequality/${c.slug}">${esc(c.name)}</a> <small>${c.year}</small></h3><div data-multi="${c.slug}"></div></div>`).join('')}</div>
+      <section class="wx-block"><h2>Side by side</h2><div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col"></th>${shown.map(c => `<th scope="col">${esc(c.name)}</th>`).join('')}</tr></thead><tbody>
+        ${[['How we know', c => WI_EVIDENCE[wiEvidence(c)][0]], ['Year', c => c.year], ['Poorest tenth', c => wiPct(c.poorest)], ['Poorest half', c => wiPct(c.bottom_half)], ['Richest tenth', c => wiPct(c.top10)],
+          ['Poorest tenth, a household', c => wiShort(c.poorest_mean, c.currency)], ['WID poorest tenth', c => wiPct(c.wid_poorest)]].map(([l, f]) => `<tr><th scope="row">${l}</th>${shown.map(c => `<td>${f(c)}</td>`).join('')}</tr>`).join('')}
+      </tbody></table></div></section>
+      <p class="wx-more"><a href="/wealth-inequality">Every country</a><a href="/wealth-inequality/method">How we measure</a></p></div>`;
+    charts();
+    $('.wx').addEventListener('click', e => {
+      const b = e.target.closest('[data-remove]');
+      if (b && chosen.length > 1) { chosen = chosen.filter(s => s !== b.dataset.remove); draw(); }
+    });
+    $('#wx-add')?.addEventListener('change', e => { if (e.target.value) { chosen.push(e.target.value); draw(); } });
+  };
+  here.onResize(charts);
+  await draw();
+}
+
+// ---------- how we measure, with what used to sit on the database's one long page ----------
+async function wiMethod(index, here) {
+  setTitle('How we measure · Wealth Inequality Database');
   const [D, F, X, E, W] = await Promise.all(['', '-fifths', '-tops', '-europe', '-wid'].map(k => getJSON(`/data/inequality${k}.json`)));
-  let slug = D[params.get('c')] ? params.get('c') : 'netherlands';
+  if (here.gone()) return;
   const money = (v, cur) => (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, maximumFractionDigits: 0}).format(Math.abs(v));
   const pct = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(v && Math.abs(v) < 0.1 ? 2 : 1) + '%';
   const latest = c => Object.keys(c.years).sort().pop();
@@ -2008,53 +2441,7 @@ async function inequalityPage(params) {
       <span class="wi-track" role="cell" aria-hidden="true"><i class="${v < 0 ? 'neg' : 'pos'}" style="left:${v < 0 ? zero + v / span * 100 : zero}%;width:${Math.max(Math.abs(v) / span * 100, v ? .4 : 0)}%"></i><b style="left:${zero}%"></b></span>
       <span class="wi-val${v < 0 ? ' neg' : ''}" role="cell">${esc(text)}</span></div>`).join('')}</div>`;
   };
-  const poorRow = (c, t, y, extra) => [`${c.name} ${y}${extra}`, t[2], pct(t[2]), `${c.name} ${y}${extra}: ${money(t[1], c.currency)} on average, ${pct(t[2])} of all net wealth`];
-  // Our own estimate where we have one: its share is the tenth's total over all net wealth with our adjustments in. Else the source's figure.
-  const ourRow = (c, y) => {
-    const e = c.estimates[y]['1'], mine = e.start_total_m - e.missing_bn[1] * 1000;
-    const whole = (c.narrow[y] || c.years[y]).reduce((s, t) => s + t[3], 0) - Object.values(c.estimates[y]).reduce((s, x) => s + x.missing_bn[1] * 1000, 0);
-    const share = 100 * mine / whole, name = `${c.name} ${y}`;
-    return [name, share, pct(share), `${name}: ${money(e.mean[1], c.currency)} on average, ${pct(share)} of all net wealth, our estimate`];
-  };
-  const poorest = bars(Object.values(D).map(c => { const est = Object.keys(c.estimates).sort().pop(), y = latest(c), n = c.narrow[y];
-    return est ? ourRow(c, est) : poorRow(c, (n || c.years[y])[0], y, n ? ', to our standard' : ', as published'); })
-    .sort((a, b) => a[1] - b[1]), 'Share of all net wealth held by the poorest tenth');
   const fields = [...new Set(Object.values(D).flatMap(c => Object.keys(c.definitions)))];
-  // Countries where we have built our own figures for the bottom but not all ten tenths. Each figure is [low, central, high], in the
-  // country's own currency: euros for the European ones, which are listed together and ranked; the others follow, unranked against them.
-  const europeSection = () => {
-    const eur = v => money(v, 'EUR');
-    const cell = (c, e, note) => { const m = v => money(v, c.currency);
-      return `<td><b${e[1] < 0 ? ' class="neg"' : ''}>${m(e[1])}</b><span class="fine"><span class="nw">${m(e[0])}</span> to <span class="nw">${m(e[2])}</span></span>${note ? `<span class="fine">${note}</span>` : ''}</td>`; };
-    const group = (c, key) => c.groups.find(g => g.key === key);
-    const ranked = list => list.sort((a, b) => (a.fifth ? a.fifth[1] : Infinity) - (b.fifth ? b.fifth[1] : Infinity));
-    const euro = ranked(E.filter(c => c.currency === 'EUR')), other = ranked(E.filter(c => c.currency !== 'EUR'));
-    const row = c => {
-      const tenth = group(c, 'tenth1'), quarter = group(c, 'quarter1');
-      return `<tr><th scope="row">${esc(c.name)} <span class="fine">${c.year}</span></th>
-          ${tenth ? cell(c, tenth.estimate, tenth.modelled ? 'modelled' : c.note) : '<td><span class="fine">Not published</span></td>'}
-          ${c.fifth ? cell(c, c.fifth, c.fifth_from_tenths ? 'average of two tenths' : '') : `<td><span class="fine">Not published${quarter ? `; poorest quarter ${money(quarter.estimate[1], c.currency)}` : ''}</span></td>`}
-          <td>${c.survey_fifth == null ? '<span class="fine">Not published</span>' : money(c.survey_fifth, c.currency)}${c.source_word !== 'survey' ? `<span class="fine">${esc(c.source_word)}</span>` : ''}</td></tr>`; };
-    const how = c => {
-      const m = v => money(v, c.currency);
-      const same = c.groups.every(g => g.steps[0][0] === c.groups[0].steps[0][0]), modelled = c.groups.some(g => g.modelled);
-      const steps = c.groups[0].steps.map((s, i) => `<tr><th scope="row">${esc(i ? s[0] : same ? s[0] : 'Starting figure')}</th>${c.groups.map(g => {
-        const [, , v, high] = g.steps[i];
-        // a step that moves only the shallow end of the range would otherwise read as nothing
-        const range = i && !v && high ? `<span class="fine">shallow end <span class="nw">${high > 0 ? '+' : ''}${m(high)}</span></span>` : '';
-        return `<td>${i && v > 0 ? '+' : ''}${m(v)}${!i && g.modelled ? '<span class="fine">modelled</span>' : ''}${range}</td>`; }).join('')}</tr>`).join('');
-      return `<details class="wi-how"><summary>${esc(c.name)}: from the ${esc(c.source_word)} to our figure</summary>
-        <p class="fine">${esc(c.survey)}. ${{EUR: 'Euros', NZD: 'New Zealand dollars', CHF: 'Swiss francs', INR: 'Indian rupees', USD: 'US dollars', TWD: 'New Taiwan dollars', CNY: 'Chinese yuan', ARS: 'Argentine pesos', BRL: 'Brazilian reais', COP: 'Colombian pesos', PEN: 'Peruvian soles', THB: 'Thai baht'}[c.currency] || esc(c.currency)} per household, central case. Grade ${esc(c.grade)}${modelled && c.grade !== 'D' ? '; the modelled tenths are grade D' : ''}.</p>
-        <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step</th>${c.groups.map(g => `<th scope="col">${esc(g.label)}</th>`).join('')}</tr></thead>
-        <tbody>${steps}<tr><th scope="row">Our estimate</th>${c.groups.map(g => cell(c, g.estimate)).join('')}</tr></tbody></table></div>
-        <p class="fine"><a href="https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/inequality/${c.slug}/method.md" rel="noopener">Method and sources for ${esc(c.name)}</a></p></details>`;
-    };
-    return `<section id="wi-europe"><h2>Our estimates for ${E.length} more countries</h2>
-      <p>We start from each country’s household survey, or a distribution published from it or by its statistics office, take out what our standard leaves out and add the debts the survey misses. Each figure is average net wealth per household, with our low-to-high range under it.</p>
-      <div class="calc-tw"><table class="calc-t wi-t wi-eu"><thead><tr><th scope="col">Country</th><th scope="col">Poorest tenth</th><th scope="col">Poorest fifth</th><th scope="col">Survey’s own fifth</th></tr></thead><tbody>${euro.map(row).join('')}${other.length ? `<tr><th scope="colgroup" colspan="4">In other currencies, not ranked</th></tr>${other.map(row).join('')}` : ''}</tbody></table></div>
-      <p class="fine">Germany, France and Belgium publish no tenths. The tenths for Greece, Portugal, Estonia, Lithuania, Latvia, Croatia, Slovenia, Cyprus, Czechia, Luxembourg, Malta, Slovakia, New Zealand, Poland, Uruguay and Taiwan are modelled from the survey’s limits, and India’s from tables that rank households by what they own, not by net worth. China’s start from researchers’ tenths of a university survey, which rank people rather than households, and its household goods and missed debt rest on assumptions. These are the least certain figures here. Cyprus’s figures cover the government-controlled south only, not the north of the island. Unpaid tax and social security is counted as debt, less what the collector has written off, and spread evenly over households because nothing published says who owes it. It is very large in Italy and Greece. No total was found for France, Belgium or Poland, and for Germany and Lithuania only unpaid health contributions; India’s, Taiwan’s and China’s have not been read, and Uruguay’s survey counts only debts to public bodies as households report them. Switzerland is the exception: its tax statistic enters debts beyond assets as zero and no survey read shows them, so about CHF 20 billion in certificates of loss, debts left unpaid when there was too little to seize, is put on the poorest tenth: all of it at the deep end, the 60% never repaid in the middle, an even share at the shallow end. Spain publishes quarters in place of fifths. The last column is the poorest fifth in the European Central Bank’s table, which for Spain is an earlier year and for Poland, whose last survey was in 2016, the round before; New Zealand’s is from Stats NZ, whose margin of error on it is wide (−NZ$18,000 to +NZ$500); India’s survey publishes none; Uruguay’s is from its own report and Taiwan’s from its statistics office, which counts life insurance and pension reserves; China’s is the researchers’ own. Switzerland’s is from its tax statistic, in which the whole poorest fifth is at zero. <a href="/data/wealth-inequality-europe.csv" download>Every step (CSV)</a></p>
-      <h3>How each figure is built</h3>${[...euro, ...other].map(how).join('')}</section>`;
-  };
   // Where the World Inequality Database's poorest tenth comes from: what its technical note says it takes from data, against our own figure.
   const widSection = () => {
     const ours = slug => {
@@ -2076,10 +2463,10 @@ async function inequalityPage(params) {
       <p>The World Inequality Database (WID) is the usual source for who owns what. Its own technical note says, country by country, how much of each distribution is taken from data; the rest is filled in. For ${gaps.length} of these ${W.length} countries the poorest tenth is not among what is taken from data. For ${old.length} of the other ${all.length} the data stop in 2019 or earlier.</p>
       <div class="calc-tw"><table class="calc-t wi-t wi-eu wi-wid"><thead><tr><th scope="col">Country, and what WID takes from data</th><th scope="col">WID: share of all wealth, 2025</th><th scope="col">Ours: average after debts</th></tr></thead><tbody>${rows.map(r => {
         const o = ours(r.country), share = +r.wid_poorest_tenth_share_pct_2025;
-        return `<tr><th scope="row"><a href="https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/inequality/${esc(r.country)}/differences.md" rel="noopener">${esc(r.name)}</a><span class="fine">${from(r)}</span></th>
+        return `<tr><th scope="row"><a href="/wealth-inequality/${esc(r.country)}">${esc(r.name)}</a><span class="fine">${from(r)}</span></th>
           <td><b${share < 0 ? ' class="neg"' : ''}>${pct(share)}</b></td>
           <td><b${o.value < 0 ? ' class="neg"' : ''}>${money(o.value, o.cur)}</b>${o.note ? `<span class="fine">${o.note}</span>` : ''}</td></tr>`; }).join('')}</tbody></table></div>
-      <p class="fine">From WID’s technical note 2026/14, <a href="https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations/" rel="noopener">Global wealth inequality on WID.world: estimates and imputations</a>, table A1 and section C.1, and wid.world, read 26 and 27 December 2026. WID ranks adults with a couple’s wealth split; our figures are for households. “All of it” says the source covers the whole distribution, not how well it records debts. Each country’s name opens what we found. <a href="/data/wealth-inequality-wid.csv" download>Download (CSV)</a></p></section>`;
+      <p class="fine">From WID’s technical note 2026/14, <a href="https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations/" rel="noopener">Global wealth inequality on WID.world: estimates and imputations</a>, table A1 and section C.1, and wid.world, read 26 and 27 December 2026. WID ranks adults with a couple’s wealth split; our figures are for households. “All of it” says the source covers the whole distribution, not how well it records debts. Each country’s name opens its page. <a href="/data/wealth-inequality-wid.csv" download>Download (CSV)</a></p></section>`;
   };
   // The euro-area survey publishes fifths, not tenths, so it has its own section: nothing finer is drawn than is published.
   const fifthsSection = () => {
@@ -2087,7 +2474,7 @@ async function inequalityPage(params) {
     const bottom = k => { const t = D[k].years['2023']; return money((t[0][1] + t[1][1]) / 2, D[k].currency); };
     const find = n => rows.find(c => c.name === n);
     return `<section id="wi-fifths"><h2>${rows.length} European countries, by fifths</h2>
-      <p>The average net wealth of the poorest fifth of households in the European Central Bank's household finance survey, ${wave} wave. It counts voluntary pensions, life insurance, jewellery and other valuables, which our standard leaves out, so it puts the bottom higher than our figures would. For ${E.filter(c => c.currency === 'EUR').length} of these countries <a href="#wi-europe">our own figures</a> are above.</p>
+      <p>The average net wealth of the poorest fifth of households in the European Central Bank's household finance survey, ${wave} wave. It counts voluntary pensions, life insurance, jewellery and other valuables, which our standard leaves out, so it puts the bottom higher than our figures would. For ${E.filter(c => c.currency === 'EUR').length} of these countries we have <a href="/wealth-inequality">our own figures</a>, on their pages.</p>
       ${bars(rows.map(c => [c.name, c.groups[0][1], money(c.groups[0][1], 'EUR'), `${c.name}: ${money(c.groups[0][1], 'EUR')}, ${c.below}% of households below zero`]), 'Average net wealth of the poorest fifth')}
       <p><b>A survey can put the bottom much higher than registers do,</b> partly from what it counts and partly from debts people do not report. Where we have both: in the Netherlands the survey has the poorest fifth at ${money(find('Netherlands').groups[0][1], 'EUR')}, the registers at ${bottom('netherlands')}. In Finland, where the survey draws on registers, they agree: ${money(find('Finland').groups[0][1], 'EUR')} and ${bottom('finland')}.</p>
       <p><b>A fifth hides how far down the bottom goes.</b> The survey does not publish tenths, but it gives the wealth below which a tenth and a fifth of households fall. Together with the fifth's average, that sets limits on the poorest tenth's average. In ${rows.filter(c => c.tenth[1] < 0).length} of these countries the tenth is below zero even at the upper limit.</p>
@@ -2112,63 +2499,33 @@ async function inequalityPage(params) {
       ${lines}
       <p class="fine">The United Kingdom figures come from a rich list extended statistically (Tippet and Zucman 2026). <a href="/data/wealth-inequality-tops.csv" download>Top shares (CSV)</a> · <a href="/data/wealth-inequality-lines.csv" download>Above set sums (CSV)</a> · <a href="${esc(X.shares[0].source_url)}" rel="noopener">Forbes 400, 2025</a></p></section>`;
   };
-  main.innerHTML = `<div class="wrap fade wi">
-    <div class="page-head"><div class="kicker">Preliminary</div><h1>Wealth Inequality <em>Database</em></h1>
+  const toc = [['wi-how', 'How we work'], ['wi-notes', 'Notes on the estimates'], ['wi-counted', 'What each source counts'], ['wi-wid', 'Where WID’s figures come from'], ['wi-top', 'The very top'], ['wi-fifths', 'European fifths'], ['wi-downloads', 'Downloads']];
+  main.innerHTML = `<div class="wrap fade wx wi">
+    <p class="wx-crumbs"><a href="/wealth-inequality">Wealth Inequality Database</a> › How we measure</p>
+    <div class="page-head"><h1>How we <em>measure</em></h1>
       <p class="lede">What each tenth of households owns after what it owes. Nothing below zero is netted against someone else's savings, or set to zero.</p></div>
-    <section><h2>The poorest tenth</h2>
-      <p>Its share of all net wealth, by our estimate where we have one. A negative share means the tenth owes more than it owns.</p>${poorest}
-      <p class="fine">The offices do not count the same things, so compare with care. Denmark is counted adult by adult and the others by household or family, so its figure is not like for like. Sweden’s is from 2007, the last year its wealth was measured. No survey records wealth in Argentina, Brazil, Colombia, Ecuador or Peru, so their figures are our own models, as is Thailand’s, whose survey records are closed. <a href="#wi-counted">What each one counts</a>. For ${E.length} more countries we have <a href="#wi-europe">our own figures for the bottom</a>.</p></section>
-    ${europeSection()}
-    <section><div class="wi-pick" role="group" aria-label="Country">${Object.entries(D).map(([k, c]) => `<button type="button" class="chip" data-c="${k}">${esc(c.name)}</button>`).join('')}</div>
-      <div id="wi-country"></div></section>
-    ${topSection()}
-    ${fifthsSection()}
-    ${widSection()}
+    <p class="wx-toc">${toc.map(([id, label]) => `<a class="chip" href="#${id}">${label}</a>`).join('')}</p>
+    <section id="wi-how"><h2>How we work</h2>
+      <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals. For the United States we work out the tenths ourselves from the Federal Reserve's public survey file. Argentina, Brazil, Colombia, Ecuador and Peru record wealth in no survey: there we model each household's balance sheet from household surveys and national debt figures. Thailand's survey records wealth but releases its records only on an official letter, so we rebuild its households from its published results.</p>
+      <p><b>Our standard</b> counts savings, investments, businesses, homes, other property and cars, less all debts. Pensions, savings-type life insurance, jewellery, art and other household goods are left out. Where a source counts one of these and gives it by tenth, we take it out and mark the figure.</p>
+      <p><b>Our estimate</b> takes the published total, subtracts debts the source does not record and adds assets it leaves out, such as cars. Each step is listed with its source. Where the sources do not give the figure outright, each step says how we got from what they do give to ours, with a low, a central and a high case. The tenths are not re-sorted after the debts are added.</p>
+      <h3>How we know</h3>
+      <ul class="wx-caveats">${Object.entries(WI_EVIDENCE).map(([k, [name, text]]) => `<li><i class="wx-ev ${k}"></i> <b>${name}.</b> ${text}.</li>`).join('')}</ul>
+      <p><b>This is a first version.</b> All ten tenths for ${Object.keys(D).length} countries, our own figures for the bottom in ${E.length} more, and survey fifths for ${F.length} European countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p></section>
+    <section id="wi-notes"><h2>Notes on the estimates</h2>
+      <p>We start from each country’s household survey, or a distribution published from it or by its statistics office, take out what our standard leaves out and add the debts the survey misses. Each figure is average net wealth per household, with our low-to-high range under it.</p>
+      <p class="fine">Germany, France and Belgium publish no tenths. The tenths for Greece, Portugal, Estonia, Lithuania, Latvia, Croatia, Slovenia, Cyprus, Czechia, Luxembourg, Malta, Slovakia, New Zealand, Poland, Uruguay and Taiwan are modelled from the survey’s limits, and India’s from tables that rank households by what they own, not by net worth. China’s start from researchers’ tenths of a university survey, which rank people rather than households, and its household goods and missed debt rest on assumptions. These are the least certain figures here. Cyprus’s figures cover the government-controlled south only, not the north of the island. Unpaid tax and social security is counted as debt, less what the collector has written off, and spread evenly over households because nothing published says who owes it. It is very large in Italy and Greece. No total was found for France, Belgium or Poland, and for Germany and Lithuania only unpaid health contributions; India’s, Taiwan’s and China’s have not been read, and Uruguay’s survey counts only debts to public bodies as households report them. Switzerland is the exception: its tax statistic enters debts beyond assets as zero and no survey read shows them, so about CHF 20 billion in certificates of loss, debts left unpaid when there was too little to seize, is put on the poorest tenth: all of it at the deep end, the 60% never repaid in the middle, an even share at the shallow end. Spain publishes quarters in place of fifths. The last column is the poorest fifth in the European Central Bank’s table, which for Spain is an earlier year and for Poland, whose last survey was in 2016, the round before; New Zealand’s is from Stats NZ, whose margin of error on it is wide (−NZ$18,000 to +NZ$500); India’s survey publishes none; Uruguay’s is from its own report and Taiwan’s from its statistics office, which counts life insurance and pension reserves; China’s is the researchers’ own. Switzerland’s is from its tax statistic, in which the whole poorest fifth is at zero. <a href="/data/wealth-inequality-europe.csv" download>Every step (CSV)</a></p></section>
     <section id="wi-counted"><h2>What each source counts</h2>
       <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col"></th>${Object.values(D).map(c => `<th scope="col">${esc(c.name)}</th>`).join('')}</tr></thead>
       <tbody><tr><th scope="row">Unit</th>${Object.values(D).map(c => `<td>${esc(c.unit)}</td>`).join('')}</tr>
       ${fields.map(f => `<tr><th scope="row">${esc(f)}</th>${Object.values(D).map(c => `<td>${esc(c.definitions[f] || 'Not stated')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>
-    <section><h2>How we work</h2>
-      <p><b>Published figures</b> come from each country's statistics office and are shown as published. Shares and averages are theirs, or worked out from their totals. For the United States we work out the tenths ourselves from the Federal Reserve's public survey file. Argentina, Brazil, Colombia, Ecuador and Peru record wealth in no survey: there we model each household's balance sheet from household surveys and national debt figures. Thailand's survey records wealth but releases its records only on an official letter, so we rebuild its households from its published results.</p>
-      <p><b>Our standard</b> counts savings, investments, businesses, homes, other property and cars, less all debts. Pensions, savings-type life insurance, jewellery, art and other household goods are left out. Where a source counts one of these and gives it by tenth, we take it out and mark the figure.</p>
-      <p><b>Our estimate</b> takes the published total, subtracts debts the source does not record and adds assets it leaves out, such as cars. Each step is listed with its source. Where the sources do not give the figure outright, each step says how we got from what they do give to ours, with a low, a central and a high case. The tenths are not re-sorted after the debts are added.</p>
-      <p><b>This is a first version.</b> All ten tenths for ${Object.keys(D).length} countries, our own figures for the bottom in ${E.length} more, and survey fifths for ${F.length} European countries so far. If you work with household wealth data and can sharpen a step, <a href="/feedback">please tell us</a>.</p>
-      <p>Download: <a href="/data/wealth-inequality-tenths.csv" download>every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>the adjustments behind our estimate (CSV)</a> · <a href="/data/wealth-inequality-standard.csv" download>what we take out to reach our standard (CSV)</a></p></section>
+    ${widSection()}
+    ${topSection()}
+    ${fifthsSection()}
+    <section id="wi-downloads"><h2>Downloads</h2>
+      <p><a href="/data/wealth-inequality-tenths.csv" download>Every country, year and tenth (CSV)</a> · <a href="/data/wealth-inequality-adjustments.csv" download>The adjustments behind our estimate (CSV)</a> · <a href="/data/wealth-inequality-europe.csv" download>Every step for the estimated bottoms (CSV)</a> · <a href="/data/wealth-inequality-standard.csv" download>What we take out to reach our standard (CSV)</a></p>
+      <p class="fine">Each country’s page has its own download and its list of sources.</p></section>
   </div>`;
-  const draw = () => {
-    const c = D[slug], year = Object.keys(c.estimates).sort().pop() || latest(c), T = c.years[year], cur = c.currency, est = estimate(c, year, '1');
-    $$('.wi-pick [data-c]').forEach(b => { b.classList.toggle('on', b.dataset.c === slug); b.setAttribute('aria-pressed', b.dataset.c === slug); });
-    const narrow = c.narrow[year];  // to our standard: what the source counts and we leave out, taken out tenth by tenth
-    const value = i => { const e = estimate(c, year, String(i + 1)); return e ? e.mean[1] : (narrow || T)[i][1]; };
-    const rows = (from, to) => T.slice(from, to).map((t, k) => { const i = from + k, e = estimate(c, year, String(i + 1));
-      return [i === 0 ? 'Poorest tenth' : i === 9 ? 'Richest tenth' : `Tenth ${i + 1}`, value(i), money(value(i), cur) + (e ? ' *' : ''),
-        e ? `Our estimate, range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. ${c.modelled ? c.model_note || 'Modelled: no survey records wealth here' : `${c.computed ? 'From the survey alone' : 'Published'}: ${money(t[1], cur)}`}` : narrow ? `To our standard: ${money(narrow[i][1], cur)}. As the source counts it: ${money(t[1], cur)}` : `Published: ${money(t[1], cur)}, ${pct(t[2])} of all net wealth`]; });
-    const lead = [0, 1].map(i => { const e = estimate(c, year, String(i + 1)), name = i ? 'Second tenth' : 'Poorest tenth';
-      return `<div><span class="kicker">${name}, average${e ? ', our estimate' : narrow ? ', to our standard' : c.computed ? '' : ', as published'}</span><b class="${value(i) < 0 ? 'neg' : ''}">${money(value(i), cur)}</b>
-        <span class="fine">${e ? `Range ${money(e.mean[2], cur)} to ${money(e.mean[0], cur)}. ${c.modelled ? c.model_note || 'Modelled: no survey records wealth here' : `${c.computed ? 'From the survey alone' : 'Published'}: ${money(T[i][1], cur)}`}` : narrow ? `${pct(narrow[i][2])} of all net wealth. As the source counts it: ${money(T[i][1], cur)}` : `${pct(T[i][2])} of all net wealth. We have no estimate of our own yet`}</span></div>`; }).join('');
-    const bridge = est ? `<h3>${c.modelled ? 'What moves our estimate' : 'From the published figure to ours'}, poorest tenth</h3>
-      <div class="calc-tw"><table class="calc-t wi-t"><thead><tr><th scope="col">Step, combined for the tenth</th><th scope="col">Shallowest</th><th scope="col">Central</th><th scope="col">Deepest</th><th scope="col">Basis</th></tr></thead><tbody>
-      <tr><th scope="row">${narrow ? 'Source figure, to our standard' : c.modelled ? 'Our model, central case' : c.computed ? 'Tabulated from the survey' : 'Published net wealth'}</th>${[0, 1, 2].map(() => `<td>${bn(est.start_total_m * 1e6, cur)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
-      ${est.items.map(it => `<tr><th scope="row">${esc(it.label)}</th>${it.missing_bn.map(m => `<td>${m < 0 ? '+' : ''}${bn(-m * 1e9, cur)}</td>`).join('')}<td>${it.basis === 'assumption' ? '<b>Assumption.</b> ' : ''}${esc(it.note)}${it.url ? it.url.split('|').map((u, k) => ` <a href="${esc(u)}" rel="noopener">Source ${k + 1}</a>`).join('') : ''}</td></tr>`).join('')}
-      <tr><th scope="row">Our estimate</th>${est.missing_bn.map(m => `<td><b>${bn(est.start_total_m * 1e6 - m * 1e9, cur)}</b></td>`).join('')}<td></td></tr></tbody></table></div>` : '';
-    const years = Object.keys(c.years).sort(), shares = years.map(y => (c.narrow[y] || c.years[y])[0][2]), depth = Math.min(...shares, -0.1);
-    $('#wi-country').innerHTML = `<h2>${esc(c.name)}, ${year}</h2><p class="fine">${esc(c.kind)}. ${esc(c.unit[0].toUpperCase() + c.unit.slice(1))}, ranked by net wealth. <a href="${esc(c.url)}" rel="noopener">${esc(c.source)}</a>.${year < latest(c) ? ` Shown for ${year}, the year our estimate covers; ${latest(c)} is published.` : ''}</p>
-      <div class="wi-lead">${lead}</div>
-      ${narrow ? `<p class="fine">These figures leave out ${esc(c.removed)}, as our standard does. ${esc(c.ranking || 'The tenths keep the source’s ranking.')}</p>` : ''}
-      <h3>The bottom half, on its own scale</h3>${bars(rows(0, 5), 'Average net wealth, bottom five tenths')}
-      <h3>All ten tenths</h3>${bars(rows(0, 10), 'Average net wealth by tenth')}
-      ${Object.keys(c.estimates[year] || {}).length ? `<p class="fine">* Our estimate.${c.modelled ? ' Every tenth comes from our model.' : ` The other tenths are ${narrow ? 'the source’s figures to our standard' : c.computed ? 'tabulated from the survey alone' : 'as published'}.`}</p>` : ''}
-      ${bridge}
-      ${years.length < 2 ? '' : `<h3>The poorest tenth over time</h3><p class="fine">Its share of all net wealth, ${narrow ? 'to our standard' : 'as published'}, ${years[0]} to ${years[years.length - 1]}. Longer bars go further below zero.</p>
-      <div class="wi-years" role="img" aria-label="Poorest tenth's share of net wealth: ${years.map((y, i) => `${y} ${pct(shares[i])}`).join(', ')}">${years.map((y, i) => `<span title="${y}: ${pct(shares[i])}"><i style="height:${Math.max(0, shares[i] / depth) * 100}%"></i></span>`).join('')}</div>
-      <p class="fine wi-ends"><span>${years[0]}: ${pct(shares[0])}</span><span>Lowest: ${pct(Math.min(...shares))}</span><span>${years[years.length - 1]}: ${pct(shares[shares.length - 1])}</span></p>`}
-      ${c.caveats.map(t => `<p class="fine">${esc(t)}</p>`).join('')}`;
-  };
-  $('.wi-pick').addEventListener('click', e => {
-    const b = e.target.closest('[data-c]'); if (!b) return;
-    slug = b.dataset.c; history.replaceState(null, '', '/wealth-inequality?c=' + slug); draw();
-  });
-  draw();
 }
 
 // ---------- the bracket calculator ----------
