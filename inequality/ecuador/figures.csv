@@ -1,0 +1,1111 @@
+table,year,group,item,measure,value
+ENIGHUR-2025,2025,all,households,number,5461665
+ENIGHUR-2025,2025,all,household records,number,35398
+ENIGHUR-2025,2025,all,adults,number,12615341
+ENIGHUR-2025,2025,all,households that own their home,percent,60.4
+ENIGHUR-2025,2025,all,households that rent,percent,20.7
+ENIGHUR-2025,2025,all,households lent their home or housed for work,percent,18.9
+ENIGHUR-2025,2025,all,households paying off their home,percent,3.6
+ENIGHUR-2025,2025,all,median home value of owners,dollars,31320
+ENIGHUR-2025,2025,all,"years of rent in a home's price, from the survey's buyers",years,17.4
+ENIGHUR-2025,2025,all,buyers that ratio rests on,number,48
+ENIGHUR-2025,2025,all,middle price paid for a plot of land,dollars,12000
+ENIGHUR-2025,2025,all,lower quarter price of a plot,dollars,5000
+ENIGHUR-2025,2025,all,upper quarter price of a plot,dollars,20000
+ENIGHUR-2025,2025,all,plot purchases those rest on,number,139
+ENIGHUR-2025,2025,all,middle price paid for a car,dollars,11000
+ENIGHUR-2025,2025,all,car purchases that rests on,number,677
+ENIGHUR-2025,2025,all,middle price paid for a motorcycle,dollars,1000
+ENIGHUR-2025,2025,all,motorcycle purchases that rests on,number,673
+ENIGHUR-2025,2025,all,households with a car,percent,21.6
+ENIGHUR-2025,2025,all,households with a motorcycle,percent,16.6
+ENIGHUR-2025,2025,all,households with a business vehicle,percent,6.1
+ENIGHUR-2025,2025,all,households with a premises,percent,3.4
+ENIGHUR-2025,2025,all,households with a plot,percent,4.6
+ENIGHUR-2025,2025,all,households with a farm plot,percent,9.7
+ENIGHUR-2025,2025,all,households with a further home,percent,6.0
+ENIGHUR-2025,2025,all,households that receive rent,percent,4.6
+ENIGHUR-2025,2025,all,adults with an account,percent,72.1
+ENIGHUR-2025,2025,all,households with a credit card,percent,18.9
+ENIGHUR-2025,2025,all,households that repaid a loan in the year,percent,36.7
+ENIGHUR-2025,2025,all,households that took a loan in the year,percent,16.1
+ENIGHUR-2025,2025,all,loan repayments reported in the year,dollars mn,8235.6
+ENIGHUR-2025,2025,all,households that saved in the year,percent,25.1
+ENIGHUR-2025,2025,all,"household income, mean a year",dollars,13625
+ENIGHUR-2025,2025,all,value of homes rented or lent,dollars mn,63693.7
+ENIGHUR-2025,2025,all,value of further homes and premises reported,dollars mn,31118.2
+ENIGHUR-2025,2025,all,rented or lent homes drawn,dollars mn,32575.5
+ENIGHUR-2025,2025,all,households with debt as modelled,number,2412324
+ENIGHUR-2025,2025,all,households with a home loan as modelled,number,300140
+ENIGHUR-2025,2025,all,value added to mortgaged homes,dollars mn,3763.1
+ENIGHUR-2025,2025,all,"adults with over 50,000 dollars in deposits as modelled",number,170807
+ENIGHUR-2025,2025,all,share of deposits held by them as modelled,percent,40.3
+ENIGHUR-2025,2025,tenth 1,households,number,546147
+ENIGHUR-2025,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4897.494
+ENIGHUR-2025,2025,tenth 1,net worth,dollars,-8967
+ENIGHUR-2025,2025,tenth 1,household records,number,3772
+ENIGHUR-2025,2025,tenth 1,households below zero,percent,90.26
+ENIGHUR-2025,2025,tenth 1,households that own their home,percent,10.8
+ENIGHUR-2025,2025,tenth 1,households in the countryside,percent,19.8
+ENIGHUR-2025,2025,tenth 1,home,dollars,3930
+ENIGHUR-2025,2025,tenth 1,other property,dollars,1122
+ENIGHUR-2025,2025,tenth 1,land,dollars,563
+ENIGHUR-2025,2025,tenth 1,vehicles,dollars,1598
+ENIGHUR-2025,2025,tenth 1,savings,dollars,2826
+ENIGHUR-2025,2025,tenth 1,other debt,dollars,16916
+ENIGHUR-2025,2025,tenth 1,home loans,dollars,2090
+ENIGHUR-2025,2025,tenth 1,yearly income,dollars,14022
+ENIGHUR-2025,2025,tenth 2,households,number,546197
+ENIGHUR-2025,2025,tenth 2,"net worth, all households of the tenth",dollars mn,173.652
+ENIGHUR-2025,2025,tenth 2,net worth,dollars,318
+ENIGHUR-2025,2025,tenth 2,household records,number,3487
+ENIGHUR-2025,2025,tenth 2,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 2,households that own their home,percent,1.1
+ENIGHUR-2025,2025,tenth 2,households in the countryside,percent,22.5
+ENIGHUR-2025,2025,tenth 2,home,dollars,274
+ENIGHUR-2025,2025,tenth 2,other property,dollars,57
+ENIGHUR-2025,2025,tenth 2,land,dollars,53
+ENIGHUR-2025,2025,tenth 2,vehicles,dollars,165
+ENIGHUR-2025,2025,tenth 2,savings,dollars,486
+ENIGHUR-2025,2025,tenth 2,other debt,dollars,624
+ENIGHUR-2025,2025,tenth 2,home loans,dollars,93
+ENIGHUR-2025,2025,tenth 2,yearly income,dollars,6874
+ENIGHUR-2025,2025,tenth 3,households,number,546153
+ENIGHUR-2025,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1792.064
+ENIGHUR-2025,2025,tenth 3,net worth,dollars,3281
+ENIGHUR-2025,2025,tenth 3,household records,number,3597
+ENIGHUR-2025,2025,tenth 3,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 3,households that own their home,percent,14.7
+ENIGHUR-2025,2025,tenth 3,households in the countryside,percent,24.1
+ENIGHUR-2025,2025,tenth 3,home,dollars,2664
+ENIGHUR-2025,2025,tenth 3,other property,dollars,474
+ENIGHUR-2025,2025,tenth 3,land,dollars,372
+ENIGHUR-2025,2025,tenth 3,vehicles,dollars,949
+ENIGHUR-2025,2025,tenth 3,savings,dollars,3100
+ENIGHUR-2025,2025,tenth 3,other debt,dollars,3409
+ENIGHUR-2025,2025,tenth 3,home loans,dollars,868
+ENIGHUR-2025,2025,tenth 3,yearly income,dollars,9676
+ENIGHUR-2025,2025,tenth 4,households,number,546167
+ENIGHUR-2025,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5848.192
+ENIGHUR-2025,2025,tenth 4,net worth,dollars,10708
+ENIGHUR-2025,2025,tenth 4,household records,number,3751
+ENIGHUR-2025,2025,tenth 4,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 4,households that own their home,percent,54.0
+ENIGHUR-2025,2025,tenth 4,households in the countryside,percent,35.0
+ENIGHUR-2025,2025,tenth 4,home,dollars,8612
+ENIGHUR-2025,2025,tenth 4,other property,dollars,981
+ENIGHUR-2025,2025,tenth 4,land,dollars,1475
+ENIGHUR-2025,2025,tenth 4,vehicles,dollars,1686
+ENIGHUR-2025,2025,tenth 4,savings,dollars,4134
+ENIGHUR-2025,2025,tenth 4,other debt,dollars,4831
+ENIGHUR-2025,2025,tenth 4,home loans,dollars,1350
+ENIGHUR-2025,2025,tenth 4,yearly income,dollars,9816
+ENIGHUR-2025,2025,tenth 5,households,number,546157
+ENIGHUR-2025,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10138.124
+ENIGHUR-2025,2025,tenth 5,net worth,dollars,18563
+ENIGHUR-2025,2025,tenth 5,household records,number,3502
+ENIGHUR-2025,2025,tenth 5,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 5,households that own their home,percent,81.4
+ENIGHUR-2025,2025,tenth 5,households in the countryside,percent,33.6
+ENIGHUR-2025,2025,tenth 5,home,dollars,16042
+ENIGHUR-2025,2025,tenth 5,other property,dollars,1382
+ENIGHUR-2025,2025,tenth 5,land,dollars,1710
+ENIGHUR-2025,2025,tenth 5,vehicles,dollars,1139
+ENIGHUR-2025,2025,tenth 5,savings,dollars,3815
+ENIGHUR-2025,2025,tenth 5,other debt,dollars,4267
+ENIGHUR-2025,2025,tenth 5,home loans,dollars,1258
+ENIGHUR-2025,2025,tenth 5,yearly income,dollars,9403
+ENIGHUR-2025,2025,tenth 6,households,number,546199
+ENIGHUR-2025,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14031.98
+ENIGHUR-2025,2025,tenth 6,net worth,dollars,25690
+ENIGHUR-2025,2025,tenth 6,household records,number,3714
+ENIGHUR-2025,2025,tenth 6,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 6,households that own their home,percent,85.8
+ENIGHUR-2025,2025,tenth 6,households in the countryside,percent,35.2
+ENIGHUR-2025,2025,tenth 6,home,dollars,19967
+ENIGHUR-2025,2025,tenth 6,other property,dollars,2392
+ENIGHUR-2025,2025,tenth 6,land,dollars,3028
+ENIGHUR-2025,2025,tenth 6,vehicles,dollars,1517
+ENIGHUR-2025,2025,tenth 6,savings,dollars,5410
+ENIGHUR-2025,2025,tenth 6,other debt,dollars,5047
+ENIGHUR-2025,2025,tenth 6,home loans,dollars,1577
+ENIGHUR-2025,2025,tenth 6,yearly income,dollars,10883
+ENIGHUR-2025,2025,tenth 7,households,number,546193
+ENIGHUR-2025,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19038.199
+ENIGHUR-2025,2025,tenth 7,net worth,dollars,34856
+ENIGHUR-2025,2025,tenth 7,household records,number,3435
+ENIGHUR-2025,2025,tenth 7,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 7,households that own their home,percent,88.8
+ENIGHUR-2025,2025,tenth 7,households in the countryside,percent,27.3
+ENIGHUR-2025,2025,tenth 7,home,dollars,26363
+ENIGHUR-2025,2025,tenth 7,other property,dollars,3702
+ENIGHUR-2025,2025,tenth 7,land,dollars,2863
+ENIGHUR-2025,2025,tenth 7,vehicles,dollars,1820
+ENIGHUR-2025,2025,tenth 7,savings,dollars,6068
+ENIGHUR-2025,2025,tenth 7,other debt,dollars,4547
+ENIGHUR-2025,2025,tenth 7,home loans,dollars,1414
+ENIGHUR-2025,2025,tenth 7,yearly income,dollars,11820
+ENIGHUR-2025,2025,tenth 8,households,number,546147
+ENIGHUR-2025,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26242.778
+ENIGHUR-2025,2025,tenth 8,net worth,dollars,48051
+ENIGHUR-2025,2025,tenth 8,household records,number,3415
+ENIGHUR-2025,2025,tenth 8,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 8,households that own their home,percent,88.9
+ENIGHUR-2025,2025,tenth 8,households in the countryside,percent,23.0
+ENIGHUR-2025,2025,tenth 8,home,dollars,33225
+ENIGHUR-2025,2025,tenth 8,other property,dollars,7498
+ENIGHUR-2025,2025,tenth 8,land,dollars,3435
+ENIGHUR-2025,2025,tenth 8,vehicles,dollars,2466
+ENIGHUR-2025,2025,tenth 8,savings,dollars,9167
+ENIGHUR-2025,2025,tenth 8,other debt,dollars,5812
+ENIGHUR-2025,2025,tenth 8,home loans,dollars,1929
+ENIGHUR-2025,2025,tenth 8,yearly income,dollars,14227
+ENIGHUR-2025,2025,tenth 9,households,number,546122
+ENIGHUR-2025,2025,tenth 9,"net worth, all households of the tenth",dollars mn,39947.516
+ENIGHUR-2025,2025,tenth 9,net worth,dollars,73148
+ENIGHUR-2025,2025,tenth 9,household records,number,3376
+ENIGHUR-2025,2025,tenth 9,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 9,households that own their home,percent,88.9
+ENIGHUR-2025,2025,tenth 9,households in the countryside,percent,16.3
+ENIGHUR-2025,2025,tenth 9,home,dollars,42129
+ENIGHUR-2025,2025,tenth 9,other property,dollars,19643
+ENIGHUR-2025,2025,tenth 9,land,dollars,3509
+ENIGHUR-2025,2025,tenth 9,vehicles,dollars,3572
+ENIGHUR-2025,2025,tenth 9,savings,dollars,15933
+ENIGHUR-2025,2025,tenth 9,other debt,dollars,8292
+ENIGHUR-2025,2025,tenth 9,home loans,dollars,3347
+ENIGHUR-2025,2025,tenth 9,yearly income,dollars,19029
+ENIGHUR-2025,2025,tenth 10,households,number,546185
+ENIGHUR-2025,2025,tenth 10,"net worth, all households of the tenth",dollars mn,100487.107
+ENIGHUR-2025,2025,tenth 10,net worth,dollars,183980
+ENIGHUR-2025,2025,tenth 10,household records,number,3347
+ENIGHUR-2025,2025,tenth 10,households below zero,percent,0.0
+ENIGHUR-2025,2025,tenth 10,households that own their home,percent,89.7
+ENIGHUR-2025,2025,tenth 10,households in the countryside,percent,9.8
+ENIGHUR-2025,2025,tenth 10,home,dollars,66995
+ENIGHUR-2025,2025,tenth 10,other property,dollars,79367
+ENIGHUR-2025,2025,tenth 10,land,dollars,3320
+ENIGHUR-2025,2025,tenth 10,vehicles,dollars,5185
+ENIGHUR-2025,2025,tenth 10,savings,dollars,48473
+ENIGHUR-2025,2025,tenth 10,other debt,dollars,12874
+ENIGHUR-2025,2025,tenth 10,home loans,dollars,6486
+ENIGHUR-2025,2025,tenth 10,yearly income,dollars,30504
+ENIGHUR-2025,2025,all,households below zero,percent,9.03
+ENIGHUR-2025,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025,2025,all,"net worth, median",dollars,21690
+ENIGHUR-2025,2025,tenth 1,share of net worth,percent,-2.3
+ENIGHUR-2025,2025,tenth 2,share of net worth,percent,0.08
+ENIGHUR-2025,2025,bottom half,share of net worth,percent,6.13
+ENIGHUR-2025,2025,top tenth,share of net worth,percent,47.22
+ENIGHUR-2025,2025,top 1%,share of net worth,percent,12.27
+ENIGHUR-2025 homes worth more,2025,tenth 1,households,number,546164
+ENIGHUR-2025 homes worth more,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4588.619
+ENIGHUR-2025 homes worth more,2025,tenth 1,net worth,dollars,-8402
+ENIGHUR-2025 homes worth more,2025,tenth 2,households,number,546137
+ENIGHUR-2025 homes worth more,2025,tenth 2,"net worth, all households of the tenth",dollars mn,202.335
+ENIGHUR-2025 homes worth more,2025,tenth 2,net worth,dollars,370
+ENIGHUR-2025 homes worth more,2025,tenth 3,households,number,546144
+ENIGHUR-2025 homes worth more,2025,tenth 3,"net worth, all households of the tenth",dollars mn,2052.841
+ENIGHUR-2025 homes worth more,2025,tenth 3,net worth,dollars,3759
+ENIGHUR-2025 homes worth more,2025,tenth 4,households,number,546230
+ENIGHUR-2025 homes worth more,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6951.882
+ENIGHUR-2025 homes worth more,2025,tenth 4,net worth,dollars,12727
+ENIGHUR-2025 homes worth more,2025,tenth 5,households,number,546139
+ENIGHUR-2025 homes worth more,2025,tenth 5,"net worth, all households of the tenth",dollars mn,12340.975
+ENIGHUR-2025 homes worth more,2025,tenth 5,net worth,dollars,22597
+ENIGHUR-2025 homes worth more,2025,tenth 6,households,number,546178
+ENIGHUR-2025 homes worth more,2025,tenth 6,"net worth, all households of the tenth",dollars mn,16952.695
+ENIGHUR-2025 homes worth more,2025,tenth 6,net worth,dollars,31039
+ENIGHUR-2025 homes worth more,2025,tenth 7,households,number,546180
+ENIGHUR-2025 homes worth more,2025,tenth 7,"net worth, all households of the tenth",dollars mn,22998.618
+ENIGHUR-2025 homes worth more,2025,tenth 7,net worth,dollars,42108
+ENIGHUR-2025 homes worth more,2025,tenth 8,households,number,546173
+ENIGHUR-2025 homes worth more,2025,tenth 8,"net worth, all households of the tenth",dollars mn,31614.723
+ENIGHUR-2025 homes worth more,2025,tenth 8,net worth,dollars,57884
+ENIGHUR-2025 homes worth more,2025,tenth 9,households,number,546141
+ENIGHUR-2025 homes worth more,2025,tenth 9,"net worth, all households of the tenth",dollars mn,48102.675
+ENIGHUR-2025 homes worth more,2025,tenth 9,net worth,dollars,88077
+ENIGHUR-2025 homes worth more,2025,tenth 10,households,number,546180
+ENIGHUR-2025 homes worth more,2025,tenth 10,"net worth, all households of the tenth",dollars mn,120242.053
+ENIGHUR-2025 homes worth more,2025,tenth 10,net worth,dollars,220151
+ENIGHUR-2025 homes worth more,2025,all,households below zero,percent,8.57
+ENIGHUR-2025 homes worth more,2025,all,"net worth, mean",dollars,47031
+ENIGHUR-2025 homes worth more,2025,all,"net worth, median",dollars,26399
+ENIGHUR-2025 homes worth more,2025,tenth 1,share of net worth,percent,-1.79
+ENIGHUR-2025 homes worth more,2025,tenth 2,share of net worth,percent,0.08
+ENIGHUR-2025 homes worth more,2025,bottom half,share of net worth,percent,6.6
+ENIGHUR-2025 homes worth more,2025,top tenth,share of net worth,percent,46.81
+ENIGHUR-2025 homes worth more,2025,top 1%,share of net worth,percent,11.9
+ENIGHUR-2025 homes worth less,2025,tenth 1,households,number,546164
+ENIGHUR-2025 homes worth less,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5433.315
+ENIGHUR-2025 homes worth less,2025,tenth 1,net worth,dollars,-9948
+ENIGHUR-2025 homes worth less,2025,tenth 2,households,number,546188
+ENIGHUR-2025 homes worth less,2025,tenth 2,"net worth, all households of the tenth",dollars mn,129.174
+ENIGHUR-2025 homes worth less,2025,tenth 2,net worth,dollars,237
+ENIGHUR-2025 homes worth less,2025,tenth 3,households,number,546169
+ENIGHUR-2025 homes worth less,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1448.326
+ENIGHUR-2025 homes worth less,2025,tenth 3,net worth,dollars,2652
+ENIGHUR-2025 homes worth less,2025,tenth 4,households,number,546128
+ENIGHUR-2025 homes worth less,2025,tenth 4,"net worth, all households of the tenth",dollars mn,4631.432
+ENIGHUR-2025 homes worth less,2025,tenth 4,net worth,dollars,8480
+ENIGHUR-2025 homes worth less,2025,tenth 5,households,number,546199
+ENIGHUR-2025 homes worth less,2025,tenth 5,"net worth, all households of the tenth",dollars mn,7912.112
+ENIGHUR-2025 homes worth less,2025,tenth 5,net worth,dollars,14486
+ENIGHUR-2025 homes worth less,2025,tenth 6,households,number,546152
+ENIGHUR-2025 homes worth less,2025,tenth 6,"net worth, all households of the tenth",dollars mn,11148.762
+ENIGHUR-2025 homes worth less,2025,tenth 6,net worth,dollars,20413
+ENIGHUR-2025 homes worth less,2025,tenth 7,households,number,546211
+ENIGHUR-2025 homes worth less,2025,tenth 7,"net worth, all households of the tenth",dollars mn,15092.5
+ENIGHUR-2025 homes worth less,2025,tenth 7,net worth,dollars,27631
+ENIGHUR-2025 homes worth less,2025,tenth 8,households,number,546129
+ENIGHUR-2025 homes worth less,2025,tenth 8,"net worth, all households of the tenth",dollars mn,20917.246
+ENIGHUR-2025 homes worth less,2025,tenth 8,net worth,dollars,38301
+ENIGHUR-2025 homes worth less,2025,tenth 9,households,number,546145
+ENIGHUR-2025 homes worth less,2025,tenth 9,"net worth, all households of the tenth",dollars mn,31850.06
+ENIGHUR-2025 homes worth less,2025,tenth 9,net worth,dollars,58318
+ENIGHUR-2025 homes worth less,2025,tenth 10,households,number,546180
+ENIGHUR-2025 homes worth less,2025,tenth 10,"net worth, all households of the tenth",dollars mn,81430.826
+ENIGHUR-2025 homes worth less,2025,tenth 10,net worth,dollars,149092
+ENIGHUR-2025 homes worth less,2025,all,households below zero,percent,9.83
+ENIGHUR-2025 homes worth less,2025,all,"net worth, mean",dollars,30966
+ENIGHUR-2025 homes worth less,2025,all,"net worth, median",dollars,16951
+ENIGHUR-2025 homes worth less,2025,tenth 1,share of net worth,percent,-3.21
+ENIGHUR-2025 homes worth less,2025,tenth 2,share of net worth,percent,0.08
+ENIGHUR-2025 homes worth less,2025,bottom half,share of net worth,percent,5.14
+ENIGHUR-2025 homes worth less,2025,top tenth,share of net worth,percent,48.15
+ENIGHUR-2025 homes worth less,2025,top 1%,share of net worth,percent,12.98
+ENIGHUR-2025 land dearer,2025,tenth 1,households,number,546203
+ENIGHUR-2025 land dearer,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4746.761
+ENIGHUR-2025 land dearer,2025,tenth 1,net worth,dollars,-8690
+ENIGHUR-2025 land dearer,2025,tenth 2,households,number,546143
+ENIGHUR-2025 land dearer,2025,tenth 2,"net worth, all households of the tenth",dollars mn,186.203
+ENIGHUR-2025 land dearer,2025,tenth 2,net worth,dollars,341
+ENIGHUR-2025 land dearer,2025,tenth 3,households,number,546170
+ENIGHUR-2025 land dearer,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1887.303
+ENIGHUR-2025 land dearer,2025,tenth 3,net worth,dollars,3456
+ENIGHUR-2025 land dearer,2025,tenth 4,households,number,546168
+ENIGHUR-2025 land dearer,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6171.965
+ENIGHUR-2025 land dearer,2025,tenth 4,net worth,dollars,11300
+ENIGHUR-2025 land dearer,2025,tenth 5,households,number,546128
+ENIGHUR-2025 land dearer,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10741.167
+ENIGHUR-2025 land dearer,2025,tenth 5,net worth,dollars,19668
+ENIGHUR-2025 land dearer,2025,tenth 6,households,number,546214
+ENIGHUR-2025 land dearer,2025,tenth 6,"net worth, all households of the tenth",dollars mn,15060.712
+ENIGHUR-2025 land dearer,2025,tenth 6,net worth,dollars,27573
+ENIGHUR-2025 land dearer,2025,tenth 7,households,number,546180
+ENIGHUR-2025 land dearer,2025,tenth 7,"net worth, all households of the tenth",dollars mn,20099.676
+ENIGHUR-2025 land dearer,2025,tenth 7,net worth,dollars,36800
+ENIGHUR-2025 land dearer,2025,tenth 8,households,number,546128
+ENIGHUR-2025 land dearer,2025,tenth 8,"net worth, all households of the tenth",dollars mn,27512.586
+ENIGHUR-2025 land dearer,2025,tenth 8,net worth,dollars,50378
+ENIGHUR-2025 land dearer,2025,tenth 9,households,number,546173
+ENIGHUR-2025 land dearer,2025,tenth 9,"net worth, all households of the tenth",dollars mn,41426.165
+ENIGHUR-2025 land dearer,2025,tenth 9,net worth,dollars,75848
+ENIGHUR-2025 land dearer,2025,tenth 10,households,number,546159
+ENIGHUR-2025 land dearer,2025,tenth 10,"net worth, all households of the tenth",dollars mn,101865.057
+ENIGHUR-2025 land dearer,2025,tenth 10,net worth,dollars,186512
+ENIGHUR-2025 land dearer,2025,all,households below zero,percent,8.82
+ENIGHUR-2025 land dearer,2025,all,"net worth, mean",dollars,40318
+ENIGHUR-2025 land dearer,2025,all,"net worth, median",dollars,22872
+ENIGHUR-2025 land dearer,2025,tenth 1,share of net worth,percent,-2.16
+ENIGHUR-2025 land dearer,2025,tenth 2,share of net worth,percent,0.08
+ENIGHUR-2025 land dearer,2025,bottom half,share of net worth,percent,6.47
+ENIGHUR-2025 land dearer,2025,top tenth,share of net worth,percent,46.26
+ENIGHUR-2025 land dearer,2025,top 1%,share of net worth,percent,11.91
+ENIGHUR-2025 land cheaper,2025,tenth 1,households,number,546204
+ENIGHUR-2025 land cheaper,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5155.01
+ENIGHUR-2025 land cheaper,2025,tenth 1,net worth,dollars,-9438
+ENIGHUR-2025 land cheaper,2025,tenth 2,households,number,546129
+ENIGHUR-2025 land cheaper,2025,tenth 2,"net worth, all households of the tenth",dollars mn,150.834
+ENIGHUR-2025 land cheaper,2025,tenth 2,net worth,dollars,276
+ENIGHUR-2025 land cheaper,2025,tenth 3,households,number,546161
+ENIGHUR-2025 land cheaper,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1619.171
+ENIGHUR-2025 land cheaper,2025,tenth 3,net worth,dollars,2965
+ENIGHUR-2025 land cheaper,2025,tenth 4,households,number,546194
+ENIGHUR-2025 land cheaper,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5268.331
+ENIGHUR-2025 land cheaper,2025,tenth 4,net worth,dollars,9646
+ENIGHUR-2025 land cheaper,2025,tenth 5,households,number,546134
+ENIGHUR-2025 land cheaper,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9378.859
+ENIGHUR-2025 land cheaper,2025,tenth 5,net worth,dollars,17173
+ENIGHUR-2025 land cheaper,2025,tenth 6,households,number,546211
+ENIGHUR-2025 land cheaper,2025,tenth 6,"net worth, all households of the tenth",dollars mn,13158.598
+ENIGHUR-2025 land cheaper,2025,tenth 6,net worth,dollars,24091
+ENIGHUR-2025 land cheaper,2025,tenth 7,households,number,546129
+ENIGHUR-2025 land cheaper,2025,tenth 7,"net worth, all households of the tenth",dollars mn,18136.035
+ENIGHUR-2025 land cheaper,2025,tenth 7,net worth,dollars,33208
+ENIGHUR-2025 land cheaper,2025,tenth 8,households,number,546194
+ENIGHUR-2025 land cheaper,2025,tenth 8,"net worth, all households of the tenth",dollars mn,25254.815
+ENIGHUR-2025 land cheaper,2025,tenth 8,net worth,dollars,46238
+ENIGHUR-2025 land cheaper,2025,tenth 9,households,number,546175
+ENIGHUR-2025 land cheaper,2025,tenth 9,"net worth, all households of the tenth",dollars mn,38995.858
+ENIGHUR-2025 land cheaper,2025,tenth 9,net worth,dollars,71398
+ENIGHUR-2025 land cheaper,2025,tenth 10,households,number,546135
+ENIGHUR-2025 land cheaper,2025,tenth 10,"net worth, all households of the tenth",dollars mn,99517.914
+ENIGHUR-2025 land cheaper,2025,tenth 10,net worth,dollars,182222
+ENIGHUR-2025 land cheaper,2025,all,households below zero,percent,9.43
+ENIGHUR-2025 land cheaper,2025,all,"net worth, mean",dollars,37777
+ENIGHUR-2025 land cheaper,2025,all,"net worth, median",dollars,20885
+ENIGHUR-2025 land cheaper,2025,tenth 1,share of net worth,percent,-2.5
+ENIGHUR-2025 land cheaper,2025,tenth 2,share of net worth,percent,0.07
+ENIGHUR-2025 land cheaper,2025,bottom half,share of net worth,percent,5.46
+ENIGHUR-2025 land cheaper,2025,top tenth,share of net worth,percent,48.23
+ENIGHUR-2025 land cheaper,2025,top 1%,share of net worth,percent,12.6
+ENIGHUR-2025 farm land left out,2025,tenth 1,households,number,546149
+ENIGHUR-2025 farm land left out,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5165.188
+ENIGHUR-2025 farm land left out,2025,tenth 1,net worth,dollars,-9457
+ENIGHUR-2025 farm land left out,2025,tenth 2,households,number,546188
+ENIGHUR-2025 farm land left out,2025,tenth 2,"net worth, all households of the tenth",dollars mn,137.841
+ENIGHUR-2025 farm land left out,2025,tenth 2,net worth,dollars,252
+ENIGHUR-2025 farm land left out,2025,tenth 3,households,number,546139
+ENIGHUR-2025 farm land left out,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1495.459
+ENIGHUR-2025 farm land left out,2025,tenth 3,net worth,dollars,2738
+ENIGHUR-2025 farm land left out,2025,tenth 4,households,number,546180
+ENIGHUR-2025 farm land left out,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5055.691
+ENIGHUR-2025 farm land left out,2025,tenth 4,net worth,dollars,9256
+ENIGHUR-2025 farm land left out,2025,tenth 5,households,number,546188
+ENIGHUR-2025 farm land left out,2025,tenth 5,"net worth, all households of the tenth",dollars mn,8984.361
+ENIGHUR-2025 farm land left out,2025,tenth 5,net worth,dollars,16449
+ENIGHUR-2025 farm land left out,2025,tenth 6,households,number,546166
+ENIGHUR-2025 farm land left out,2025,tenth 6,"net worth, all households of the tenth",dollars mn,12833.343
+ENIGHUR-2025 farm land left out,2025,tenth 6,net worth,dollars,23497
+ENIGHUR-2025 farm land left out,2025,tenth 7,households,number,546120
+ENIGHUR-2025 farm land left out,2025,tenth 7,"net worth, all households of the tenth",dollars mn,17897.359
+ENIGHUR-2025 farm land left out,2025,tenth 7,net worth,dollars,32772
+ENIGHUR-2025 farm land left out,2025,tenth 8,households,number,546211
+ENIGHUR-2025 farm land left out,2025,tenth 8,"net worth, all households of the tenth",dollars mn,25118.986
+ENIGHUR-2025 farm land left out,2025,tenth 8,net worth,dollars,45988
+ENIGHUR-2025 farm land left out,2025,tenth 9,households,number,546165
+ENIGHUR-2025 farm land left out,2025,tenth 9,"net worth, all households of the tenth",dollars mn,38981.356
+ENIGHUR-2025 farm land left out,2025,tenth 9,net worth,dollars,71373
+ENIGHUR-2025 farm land left out,2025,tenth 10,households,number,546158
+ENIGHUR-2025 farm land left out,2025,tenth 10,"net worth, all households of the tenth",dollars mn,99708.854
+ENIGHUR-2025 farm land left out,2025,tenth 10,net worth,dollars,182564
+ENIGHUR-2025 farm land left out,2025,all,households below zero,percent,9.54
+ENIGHUR-2025 farm land left out,2025,all,"net worth, mean",dollars,37543
+ENIGHUR-2025 farm land left out,2025,all,"net worth, median",dollars,20790
+ENIGHUR-2025 farm land left out,2025,tenth 1,share of net worth,percent,-2.52
+ENIGHUR-2025 farm land left out,2025,tenth 2,share of net worth,percent,0.07
+ENIGHUR-2025 farm land left out,2025,bottom half,share of net worth,percent,5.12
+ENIGHUR-2025 farm land left out,2025,top tenth,share of net worth,percent,48.63
+ENIGHUR-2025 farm land left out,2025,top 1%,share of net worth,percent,12.7
+ENIGHUR-2025 vehicles worth more,2025,tenth 1,households,number,546188
+ENIGHUR-2025 vehicles worth more,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4580.572
+ENIGHUR-2025 vehicles worth more,2025,tenth 1,net worth,dollars,-8386
+ENIGHUR-2025 vehicles worth more,2025,tenth 2,households,number,546131
+ENIGHUR-2025 vehicles worth more,2025,tenth 2,"net worth, all households of the tenth",dollars mn,208.435
+ENIGHUR-2025 vehicles worth more,2025,tenth 2,net worth,dollars,382
+ENIGHUR-2025 vehicles worth more,2025,tenth 3,households,number,546195
+ENIGHUR-2025 vehicles worth more,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1987.119
+ENIGHUR-2025 vehicles worth more,2025,tenth 3,net worth,dollars,3638
+ENIGHUR-2025 vehicles worth more,2025,tenth 4,households,number,546155
+ENIGHUR-2025 vehicles worth more,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6209.734
+ENIGHUR-2025 vehicles worth more,2025,tenth 4,net worth,dollars,11370
+ENIGHUR-2025 vehicles worth more,2025,tenth 5,households,number,546156
+ENIGHUR-2025 vehicles worth more,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10391.049
+ENIGHUR-2025 vehicles worth more,2025,tenth 5,net worth,dollars,19026
+ENIGHUR-2025 vehicles worth more,2025,tenth 6,households,number,546198
+ENIGHUR-2025 vehicles worth more,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14363.86
+ENIGHUR-2025 vehicles worth more,2025,tenth 6,net worth,dollars,26298
+ENIGHUR-2025 vehicles worth more,2025,tenth 7,households,number,546170
+ENIGHUR-2025 vehicles worth more,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19437.282
+ENIGHUR-2025 vehicles worth more,2025,tenth 7,net worth,dollars,35588
+ENIGHUR-2025 vehicles worth more,2025,tenth 8,households,number,546131
+ENIGHUR-2025 vehicles worth more,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26793.836
+ENIGHUR-2025 vehicles worth more,2025,tenth 8,net worth,dollars,49061
+ENIGHUR-2025 vehicles worth more,2025,tenth 9,households,number,546166
+ENIGHUR-2025 vehicles worth more,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40746.475
+ENIGHUR-2025 vehicles worth more,2025,tenth 9,net worth,dollars,74605
+ENIGHUR-2025 vehicles worth more,2025,tenth 10,households,number,546176
+ENIGHUR-2025 vehicles worth more,2025,tenth 10,"net worth, all households of the tenth",dollars mn,101635.339
+ENIGHUR-2025 vehicles worth more,2025,tenth 10,net worth,dollars,186085
+ENIGHUR-2025 vehicles worth more,2025,all,households below zero,percent,8.63
+ENIGHUR-2025 vehicles worth more,2025,all,"net worth, mean",dollars,39767
+ENIGHUR-2025 vehicles worth more,2025,all,"net worth, median",dollars,22150
+ENIGHUR-2025 vehicles worth more,2025,tenth 1,share of net worth,percent,-2.11
+ENIGHUR-2025 vehicles worth more,2025,tenth 2,share of net worth,percent,0.1
+ENIGHUR-2025 vehicles worth more,2025,bottom half,share of net worth,percent,6.55
+ENIGHUR-2025 vehicles worth more,2025,top tenth,share of net worth,percent,46.8
+ENIGHUR-2025 vehicles worth more,2025,top 1%,share of net worth,percent,12.09
+ENIGHUR-2025 vehicles worth less,2025,tenth 1,households,number,546189
+ENIGHUR-2025 vehicles worth less,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5179.656
+ENIGHUR-2025 vehicles worth less,2025,tenth 1,net worth,dollars,-9483
+ENIGHUR-2025 vehicles worth less,2025,tenth 2,households,number,546143
+ENIGHUR-2025 vehicles worth less,2025,tenth 2,"net worth, all households of the tenth",dollars mn,145.678
+ENIGHUR-2025 vehicles worth less,2025,tenth 2,net worth,dollars,267
+ENIGHUR-2025 vehicles worth less,2025,tenth 3,households,number,546175
+ENIGHUR-2025 vehicles worth less,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1625.901
+ENIGHUR-2025 vehicles worth less,2025,tenth 3,net worth,dollars,2977
+ENIGHUR-2025 vehicles worth less,2025,tenth 4,households,number,546176
+ENIGHUR-2025 vehicles worth less,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5578.101
+ENIGHUR-2025 vehicles worth less,2025,tenth 4,net worth,dollars,10213
+ENIGHUR-2025 vehicles worth less,2025,tenth 5,households,number,546143
+ENIGHUR-2025 vehicles worth less,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9951.407
+ENIGHUR-2025 vehicles worth less,2025,tenth 5,net worth,dollars,18221
+ENIGHUR-2025 vehicles worth less,2025,tenth 6,households,number,546138
+ENIGHUR-2025 vehicles worth less,2025,tenth 6,"net worth, all households of the tenth",dollars mn,13781.831
+ENIGHUR-2025 vehicles worth less,2025,tenth 6,net worth,dollars,25235
+ENIGHUR-2025 vehicles worth less,2025,tenth 7,households,number,546197
+ENIGHUR-2025 vehicles worth less,2025,tenth 7,"net worth, all households of the tenth",dollars mn,18741.675
+ENIGHUR-2025 vehicles worth less,2025,tenth 7,net worth,dollars,34313
+ENIGHUR-2025 vehicles worth less,2025,tenth 8,households,number,546181
+ENIGHUR-2025 vehicles worth less,2025,tenth 8,"net worth, all households of the tenth",dollars mn,25845.307
+ENIGHUR-2025 vehicles worth less,2025,tenth 8,net worth,dollars,47320
+ENIGHUR-2025 vehicles worth less,2025,tenth 9,households,number,546155
+ENIGHUR-2025 vehicles worth less,2025,tenth 9,"net worth, all households of the tenth",dollars mn,39374.17
+ENIGHUR-2025 vehicles worth less,2025,tenth 9,net worth,dollars,72093
+ENIGHUR-2025 vehicles worth less,2025,tenth 10,households,number,546168
+ENIGHUR-2025 vehicles worth less,2025,tenth 10,"net worth, all households of the tenth",dollars mn,99644.873
+ENIGHUR-2025 vehicles worth less,2025,tenth 10,net worth,dollars,182444
+ENIGHUR-2025 vehicles worth less,2025,all,households below zero,percent,9.37
+ENIGHUR-2025 vehicles worth less,2025,all,"net worth, mean",dollars,38360
+ENIGHUR-2025 vehicles worth less,2025,all,"net worth, median",dollars,21412
+ENIGHUR-2025 vehicles worth less,2025,tenth 1,share of net worth,percent,-2.47
+ENIGHUR-2025 vehicles worth less,2025,tenth 2,share of net worth,percent,0.07
+ENIGHUR-2025 vehicles worth less,2025,bottom half,share of net worth,percent,5.79
+ENIGHUR-2025 vehicles worth less,2025,top tenth,share of net worth,percent,47.56
+ENIGHUR-2025 vehicles worth less,2025,top 1%,share of net worth,percent,12.4
+ENIGHUR-2025 debts follow income alone,2025,tenth 1,households,number,546154
+ENIGHUR-2025 debts follow income alone,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-3741.343
+ENIGHUR-2025 debts follow income alone,2025,tenth 1,net worth,dollars,-6850
+ENIGHUR-2025 debts follow income alone,2025,tenth 2,households,number,546196
+ENIGHUR-2025 debts follow income alone,2025,tenth 2,"net worth, all households of the tenth",dollars mn,183.097
+ENIGHUR-2025 debts follow income alone,2025,tenth 2,net worth,dollars,335
+ENIGHUR-2025 debts follow income alone,2025,tenth 3,households,number,546117
+ENIGHUR-2025 debts follow income alone,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1939.207
+ENIGHUR-2025 debts follow income alone,2025,tenth 3,net worth,dollars,3551
+ENIGHUR-2025 debts follow income alone,2025,tenth 4,households,number,546204
+ENIGHUR-2025 debts follow income alone,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6121.871
+ENIGHUR-2025 debts follow income alone,2025,tenth 4,net worth,dollars,11208
+ENIGHUR-2025 debts follow income alone,2025,tenth 5,households,number,546178
+ENIGHUR-2025 debts follow income alone,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10386.796
+ENIGHUR-2025 debts follow income alone,2025,tenth 5,net worth,dollars,19017
+ENIGHUR-2025 debts follow income alone,2025,tenth 6,households,number,546102
+ENIGHUR-2025 debts follow income alone,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14294.658
+ENIGHUR-2025 debts follow income alone,2025,tenth 6,net worth,dollars,26176
+ENIGHUR-2025 debts follow income alone,2025,tenth 7,households,number,546199
+ENIGHUR-2025 debts follow income alone,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19197.29
+ENIGHUR-2025 debts follow income alone,2025,tenth 7,net worth,dollars,35147
+ENIGHUR-2025 debts follow income alone,2025,tenth 8,households,number,546207
+ENIGHUR-2025 debts follow income alone,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26300.87
+ENIGHUR-2025 debts follow income alone,2025,tenth 8,net worth,dollars,48152
+ENIGHUR-2025 debts follow income alone,2025,tenth 9,households,number,546152
+ENIGHUR-2025 debts follow income alone,2025,tenth 9,"net worth, all households of the tenth",dollars mn,39568.437
+ENIGHUR-2025 debts follow income alone,2025,tenth 9,net worth,dollars,72449
+ENIGHUR-2025 debts follow income alone,2025,tenth 10,households,number,546156
+ENIGHUR-2025 debts follow income alone,2025,tenth 10,"net worth, all households of the tenth",dollars mn,98551.235
+ENIGHUR-2025 debts follow income alone,2025,tenth 10,net worth,dollars,180445
+ENIGHUR-2025 debts follow income alone,2025,all,households below zero,percent,9.0
+ENIGHUR-2025 debts follow income alone,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 debts follow income alone,2025,all,"net worth, median",dollars,22115
+ENIGHUR-2025 debts follow income alone,2025,tenth 1,share of net worth,percent,-1.76
+ENIGHUR-2025 debts follow income alone,2025,tenth 2,share of net worth,percent,0.09
+ENIGHUR-2025 debts follow income alone,2025,bottom half,share of net worth,percent,7.0
+ENIGHUR-2025 debts follow income alone,2025,top tenth,share of net worth,percent,46.31
+ENIGHUR-2025 debts follow income alone,2025,top 1%,share of net worth,percent,11.97
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 1,households,number,546143
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4753.367
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 1,net worth,dollars,-8704
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 2,households,number,546179
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 2,"net worth, all households of the tenth",dollars mn,168.318
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 2,net worth,dollars,308
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 3,households,number,546181
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1781.811
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 3,net worth,dollars,3262
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 4,households,number,546162
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5856.71
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 4,net worth,dollars,10723
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 5,households,number,546186
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10132.785
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 5,net worth,dollars,18552
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 6,households,number,546122
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14002.37
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 6,net worth,dollars,25640
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 7,households,number,546196
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19011.215
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 7,net worth,dollars,34807
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 8,households,number,546141
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26190.147
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 8,net worth,dollars,47955
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 9,households,number,546210
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 9,"net worth, all households of the tenth",dollars mn,39921.121
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 9,net worth,dollars,73088
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 10,households,number,546145
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 10,"net worth, all households of the tenth",dollars mn,100491.007
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 10,net worth,dollars,184001
+ENIGHUR-2025 debt sizes follow repayments closely,2025,all,households below zero,percent,9.14
+ENIGHUR-2025 debt sizes follow repayments closely,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 debt sizes follow repayments closely,2025,all,"net worth, median",dollars,21657
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 1,share of net worth,percent,-2.23
+ENIGHUR-2025 debt sizes follow repayments closely,2025,tenth 2,share of net worth,percent,0.08
+ENIGHUR-2025 debt sizes follow repayments closely,2025,bottom half,share of net worth,percent,6.2
+ENIGHUR-2025 debt sizes follow repayments closely,2025,top tenth,share of net worth,percent,47.22
+ENIGHUR-2025 debt sizes follow repayments closely,2025,top 1%,share of net worth,percent,12.29
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 1,households,number,546180
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5202.949
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 1,net worth,dollars,-9526
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 2,households,number,546162
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 2,"net worth, all households of the tenth",dollars mn,182.562
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 2,net worth,dollars,334
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 3,households,number,546167
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1813.029
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 3,net worth,dollars,3320
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 4,households,number,546159
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5849.561
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 4,net worth,dollars,10710
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 5,households,number,546134
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10142.932
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 5,net worth,dollars,18572
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 6,households,number,546215
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14078.739
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 6,net worth,dollars,25775
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 7,households,number,546161
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19095.159
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 7,net worth,dollars,34962
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 8,households,number,546168
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26309.88
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 8,net worth,dollars,48172
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 9,households,number,546114
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40008.527
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 9,net worth,dollars,73260
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 10,households,number,546203
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 10,"net worth, all households of the tenth",dollars mn,100524.678
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 10,net worth,dollars,184043
+ENIGHUR-2025 debt sizes more uneven,2025,all,households below zero,percent,8.82
+ENIGHUR-2025 debt sizes more uneven,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 debt sizes more uneven,2025,all,"net worth, median",dollars,21715
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 1,share of net worth,percent,-2.44
+ENIGHUR-2025 debt sizes more uneven,2025,tenth 2,share of net worth,percent,0.09
+ENIGHUR-2025 debt sizes more uneven,2025,bottom half,share of net worth,percent,6.01
+ENIGHUR-2025 debt sizes more uneven,2025,top tenth,share of net worth,percent,47.24
+ENIGHUR-2025 debt sizes more uneven,2025,top 1%,share of net worth,percent,12.26
+ENIGHUR-2025 more people borrow,2025,tenth 1,households,number,546158
+ENIGHUR-2025 more people borrow,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5090.704
+ENIGHUR-2025 more people borrow,2025,tenth 1,net worth,dollars,-9321
+ENIGHUR-2025 more people borrow,2025,tenth 2,households,number,546157
+ENIGHUR-2025 more people borrow,2025,tenth 2,"net worth, all households of the tenth",dollars mn,39.644
+ENIGHUR-2025 more people borrow,2025,tenth 2,net worth,dollars,73
+ENIGHUR-2025 more people borrow,2025,tenth 3,households,number,546176
+ENIGHUR-2025 more people borrow,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1587.824
+ENIGHUR-2025 more people borrow,2025,tenth 3,net worth,dollars,2907
+ENIGHUR-2025 more people borrow,2025,tenth 4,households,number,546157
+ENIGHUR-2025 more people borrow,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5612.835
+ENIGHUR-2025 more people borrow,2025,tenth 4,net worth,dollars,10277
+ENIGHUR-2025 more people borrow,2025,tenth 5,households,number,546158
+ENIGHUR-2025 more people borrow,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9888.124
+ENIGHUR-2025 more people borrow,2025,tenth 5,net worth,dollars,18105
+ENIGHUR-2025 more people borrow,2025,tenth 6,households,number,546203
+ENIGHUR-2025 more people borrow,2025,tenth 6,"net worth, all households of the tenth",dollars mn,13845.065
+ENIGHUR-2025 more people borrow,2025,tenth 6,net worth,dollars,25348
+ENIGHUR-2025 more people borrow,2025,tenth 7,households,number,546140
+ENIGHUR-2025 more people borrow,2025,tenth 7,"net worth, all households of the tenth",dollars mn,18926.895
+ENIGHUR-2025 more people borrow,2025,tenth 7,net worth,dollars,34656
+ENIGHUR-2025 more people borrow,2025,tenth 8,households,number,546180
+ENIGHUR-2025 more people borrow,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26299.875
+ENIGHUR-2025 more people borrow,2025,tenth 8,net worth,dollars,48152
+ENIGHUR-2025 more people borrow,2025,tenth 9,households,number,546155
+ENIGHUR-2025 more people borrow,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40298.264
+ENIGHUR-2025 more people borrow,2025,tenth 9,net worth,dollars,73785
+ENIGHUR-2025 more people borrow,2025,tenth 10,households,number,546181
+ENIGHUR-2025 more people borrow,2025,tenth 10,"net worth, all households of the tenth",dollars mn,101394.297
+ENIGHUR-2025 more people borrow,2025,tenth 10,net worth,dollars,185642
+ENIGHUR-2025 more people borrow,2025,all,households below zero,percent,11.5
+ENIGHUR-2025 more people borrow,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 more people borrow,2025,all,"net worth, median",dollars,21366
+ENIGHUR-2025 more people borrow,2025,tenth 1,share of net worth,percent,-2.39
+ENIGHUR-2025 more people borrow,2025,tenth 2,share of net worth,percent,0.02
+ENIGHUR-2025 more people borrow,2025,bottom half,share of net worth,percent,5.66
+ENIGHUR-2025 more people borrow,2025,top tenth,share of net worth,percent,47.65
+ENIGHUR-2025 more people borrow,2025,top 1%,share of net worth,percent,12.34
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 1,households,number,546133
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-3630.377
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 1,net worth,dollars,-6647
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 2,households,number,546205
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 2,"net worth, all households of the tenth",dollars mn,169.468
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 2,net worth,dollars,310
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 3,households,number,546145
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1855.723
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 3,net worth,dollars,3398
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 4,households,number,546159
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6025.841
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 4,net worth,dollars,11033
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 5,households,number,546197
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10277.048
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 5,net worth,dollars,18816
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 6,households,number,546157
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14123.3
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 6,net worth,dollars,25859
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 7,households,number,546147
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19034.09
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 7,net worth,dollars,34852
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 8,households,number,546217
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26123.162
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 8,net worth,dollars,47826
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 9,households,number,546159
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 9,"net worth, all households of the tenth",dollars mn,39499.008
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 9,net worth,dollars,72321
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 10,households,number,546147
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 10,"net worth, all households of the tenth",dollars mn,99324.853
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 10,net worth,dollars,181865
+ENIGHUR-2025 debts limited to one year of income,2025,all,households below zero,percent,9.2
+ENIGHUR-2025 debts limited to one year of income,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 debts limited to one year of income,2025,all,"net worth, median",dollars,21908
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 1,share of net worth,percent,-1.71
+ENIGHUR-2025 debts limited to one year of income,2025,tenth 2,share of net worth,percent,0.08
+ENIGHUR-2025 debts limited to one year of income,2025,bottom half,share of net worth,percent,6.91
+ENIGHUR-2025 debts limited to one year of income,2025,top tenth,share of net worth,percent,46.67
+ENIGHUR-2025 debts limited to one year of income,2025,top 1%,share of net worth,percent,12.15
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 1,households,number,546115
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-6233.181
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 1,net worth,dollars,-11414
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 2,households,number,546277
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 2,"net worth, all households of the tenth",dollars mn,168.095
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 2,net worth,dollars,308
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 3,households,number,546133
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1753.777
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 3,net worth,dollars,3211
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 4,households,number,546129
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5831.223
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 4,net worth,dollars,10677
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 5,households,number,546196
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10185.355
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 5,net worth,dollars,18648
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 6,households,number,546128
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14142.445
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 6,net worth,dollars,25896
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 7,households,number,546192
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19161.205
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 7,net worth,dollars,35081
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 8,households,number,546123
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26432.169
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 8,net worth,dollars,48400
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 9,households,number,546215
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40278.277
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 9,net worth,dollars,73741
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 10,households,number,546158
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 10,"net worth, all households of the tenth",dollars mn,101082.752
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 10,net worth,dollars,185080
+ENIGHUR-2025 debts limited to four years of income,2025,all,households below zero,percent,9.08
+ENIGHUR-2025 debts limited to four years of income,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 debts limited to four years of income,2025,all,"net worth, median",dollars,21800
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 1,share of net worth,percent,-2.93
+ENIGHUR-2025 debts limited to four years of income,2025,tenth 2,share of net worth,percent,0.08
+ENIGHUR-2025 debts limited to four years of income,2025,bottom half,share of net worth,percent,5.5
+ENIGHUR-2025 debts limited to four years of income,2025,top tenth,share of net worth,percent,47.5
+ENIGHUR-2025 debts limited to four years of income,2025,top 1%,share of net worth,percent,12.31
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 1,households,number,546186
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4603.52
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 1,net worth,dollars,-8428
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 2,households,number,546163
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 2,"net worth, all households of the tenth",dollars mn,189.983
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 2,net worth,dollars,348
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 3,households,number,546142
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1897.496
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 3,net worth,dollars,3474
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 4,households,number,546198
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5998.263
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 4,net worth,dollars,10982
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 5,households,number,546156
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10266.329
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 5,net worth,dollars,18797
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 6,households,number,546134
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14187.772
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 6,net worth,dollars,25979
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 7,households,number,546154
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19184.943
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 7,net worth,dollars,35127
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 8,households,number,546214
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26439.167
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 8,net worth,dollars,48404
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 9,households,number,546130
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40179.186
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 9,net worth,dollars,73571
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 10,households,number,546188
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 10,"net worth, all households of the tenth",dollars mn,101070.146
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 10,net worth,dollars,185046
+ENIGHUR-2025 home loans only where the household says so,2025,all,households below zero,percent,8.76
+ENIGHUR-2025 home loans only where the household says so,2025,all,"net worth, mean",dollars,39330
+ENIGHUR-2025 home loans only where the household says so,2025,all,"net worth, median",dollars,21895
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 1,share of net worth,percent,-2.14
+ENIGHUR-2025 home loans only where the household says so,2025,tenth 2,share of net worth,percent,0.09
+ENIGHUR-2025 home loans only where the household says so,2025,bottom half,share of net worth,percent,6.4
+ENIGHUR-2025 home loans only where the household says so,2025,top tenth,share of net worth,percent,47.05
+ENIGHUR-2025 home loans only where the household says so,2025,top 1%,share of net worth,percent,12.2
+ENIGHUR-2025 microcredit counted,2025,tenth 1,households,number,546204
+ENIGHUR-2025 microcredit counted,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-7318.357
+ENIGHUR-2025 microcredit counted,2025,tenth 1,net worth,dollars,-13399
+ENIGHUR-2025 microcredit counted,2025,tenth 2,households,number,546116
+ENIGHUR-2025 microcredit counted,2025,tenth 2,"net worth, all households of the tenth",dollars mn,54.942
+ENIGHUR-2025 microcredit counted,2025,tenth 2,net worth,dollars,101
+ENIGHUR-2025 microcredit counted,2025,tenth 3,households,number,546177
+ENIGHUR-2025 microcredit counted,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1299.868
+ENIGHUR-2025 microcredit counted,2025,tenth 3,net worth,dollars,2380
+ENIGHUR-2025 microcredit counted,2025,tenth 4,households,number,546175
+ENIGHUR-2025 microcredit counted,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5079.163
+ENIGHUR-2025 microcredit counted,2025,tenth 4,net worth,dollars,9300
+ENIGHUR-2025 microcredit counted,2025,tenth 5,households,number,546155
+ENIGHUR-2025 microcredit counted,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9350.766
+ENIGHUR-2025 microcredit counted,2025,tenth 5,net worth,dollars,17121
+ENIGHUR-2025 microcredit counted,2025,tenth 6,households,number,546204
+ENIGHUR-2025 microcredit counted,2025,tenth 6,"net worth, all households of the tenth",dollars mn,13203.432
+ENIGHUR-2025 microcredit counted,2025,tenth 6,net worth,dollars,24173
+ENIGHUR-2025 microcredit counted,2025,tenth 7,households,number,546180
+ENIGHUR-2025 microcredit counted,2025,tenth 7,"net worth, all households of the tenth",dollars mn,18186.583
+ENIGHUR-2025 microcredit counted,2025,tenth 7,net worth,dollars,33298
+ENIGHUR-2025 microcredit counted,2025,tenth 8,households,number,546116
+ENIGHUR-2025 microcredit counted,2025,tenth 8,"net worth, all households of the tenth",dollars mn,25123.415
+ENIGHUR-2025 microcredit counted,2025,tenth 8,net worth,dollars,46004
+ENIGHUR-2025 microcredit counted,2025,tenth 9,households,number,546171
+ENIGHUR-2025 microcredit counted,2025,tenth 9,"net worth, all households of the tenth",dollars mn,38294.61
+ENIGHUR-2025 microcredit counted,2025,tenth 9,net worth,dollars,70115
+ENIGHUR-2025 microcredit counted,2025,tenth 10,households,number,546167
+ENIGHUR-2025 microcredit counted,2025,tenth 10,"net worth, all households of the tenth",dollars mn,97801.696
+ENIGHUR-2025 microcredit counted,2025,tenth 10,net worth,dollars,179069
+ENIGHUR-2025 microcredit counted,2025,all,households below zero,percent,10.96
+ENIGHUR-2025 microcredit counted,2025,all,"net worth, mean",dollars,36816
+ENIGHUR-2025 microcredit counted,2025,all,"net worth, median",dollars,20899
+ENIGHUR-2025 microcredit counted,2025,tenth 1,share of net worth,percent,-3.64
+ENIGHUR-2025 microcredit counted,2025,tenth 2,share of net worth,percent,0.03
+ENIGHUR-2025 microcredit counted,2025,bottom half,share of net worth,percent,4.21
+ENIGHUR-2025 microcredit counted,2025,top tenth,share of net worth,percent,48.64
+ENIGHUR-2025 microcredit counted,2025,top 1%,share of net worth,percent,12.78
+ENIGHUR-2025 social security personal loans left out,2025,tenth 1,households,number,546168
+ENIGHUR-2025 social security personal loans left out,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-3769.475
+ENIGHUR-2025 social security personal loans left out,2025,tenth 1,net worth,dollars,-6902
+ENIGHUR-2025 social security personal loans left out,2025,tenth 2,households,number,546129
+ENIGHUR-2025 social security personal loans left out,2025,tenth 2,"net worth, all households of the tenth",dollars mn,234.9
+ENIGHUR-2025 social security personal loans left out,2025,tenth 2,net worth,dollars,430
+ENIGHUR-2025 social security personal loans left out,2025,tenth 3,households,number,546158
+ENIGHUR-2025 social security personal loans left out,2025,tenth 3,"net worth, all households of the tenth",dollars mn,2075.984
+ENIGHUR-2025 social security personal loans left out,2025,tenth 3,net worth,dollars,3801
+ENIGHUR-2025 social security personal loans left out,2025,tenth 4,households,number,546223
+ENIGHUR-2025 social security personal loans left out,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6239.195
+ENIGHUR-2025 social security personal loans left out,2025,tenth 4,net worth,dollars,11422
+ENIGHUR-2025 social security personal loans left out,2025,tenth 5,households,number,546183
+ENIGHUR-2025 social security personal loans left out,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10503.893
+ENIGHUR-2025 social security personal loans left out,2025,tenth 5,net worth,dollars,19231
+ENIGHUR-2025 social security personal loans left out,2025,tenth 6,households,number,546097
+ENIGHUR-2025 social security personal loans left out,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14493.554
+ENIGHUR-2025 social security personal loans left out,2025,tenth 6,net worth,dollars,26540
+ENIGHUR-2025 social security personal loans left out,2025,tenth 7,households,number,546196
+ENIGHUR-2025 social security personal loans left out,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19472.588
+ENIGHUR-2025 social security personal loans left out,2025,tenth 7,net worth,dollars,35651
+ENIGHUR-2025 social security personal loans left out,2025,tenth 8,households,number,546157
+ENIGHUR-2025 social security personal loans left out,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26807.651
+ENIGHUR-2025 social security personal loans left out,2025,tenth 8,net worth,dollars,49084
+ENIGHUR-2025 social security personal loans left out,2025,tenth 9,households,number,546194
+ENIGHUR-2025 social security personal loans left out,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40785.942
+ENIGHUR-2025 social security personal loans left out,2025,tenth 9,net worth,dollars,74673
+ENIGHUR-2025 social security personal loans left out,2025,tenth 10,households,number,546160
+ENIGHUR-2025 social security personal loans left out,2025,tenth 10,"net worth, all households of the tenth",dollars mn,101799.885
+ENIGHUR-2025 social security personal loans left out,2025,tenth 10,net worth,dollars,186392
+ENIGHUR-2025 social security personal loans left out,2025,all,households below zero,percent,8.01
+ENIGHUR-2025 social security personal loans left out,2025,all,"net worth, mean",dollars,40033
+ENIGHUR-2025 social security personal loans left out,2025,all,"net worth, median",dollars,22339
+ENIGHUR-2025 social security personal loans left out,2025,tenth 1,share of net worth,percent,-1.72
+ENIGHUR-2025 social security personal loans left out,2025,tenth 2,share of net worth,percent,0.11
+ENIGHUR-2025 social security personal loans left out,2025,bottom half,share of net worth,percent,6.99
+ENIGHUR-2025 social security personal loans left out,2025,top tenth,share of net worth,percent,46.56
+ENIGHUR-2025 social security personal loans left out,2025,top 1%,share of net worth,percent,12.02
+ENIGHUR-2025 savings spread more evenly,2025,tenth 1,households,number,546177
+ENIGHUR-2025 savings spread more evenly,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4249.73
+ENIGHUR-2025 savings spread more evenly,2025,tenth 1,net worth,dollars,-7781
+ENIGHUR-2025 savings spread more evenly,2025,tenth 2,households,number,546164
+ENIGHUR-2025 savings spread more evenly,2025,tenth 2,"net worth, all households of the tenth",dollars mn,391.221
+ENIGHUR-2025 savings spread more evenly,2025,tenth 2,net worth,dollars,716
+ENIGHUR-2025 savings spread more evenly,2025,tenth 3,households,number,546119
+ENIGHUR-2025 savings spread more evenly,2025,tenth 3,"net worth, all households of the tenth",dollars mn,2473.435
+ENIGHUR-2025 savings spread more evenly,2025,tenth 3,net worth,dollars,4529
+ENIGHUR-2025 savings spread more evenly,2025,tenth 4,households,number,546186
+ENIGHUR-2025 savings spread more evenly,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6443.274
+ENIGHUR-2025 savings spread more evenly,2025,tenth 4,net worth,dollars,11797
+ENIGHUR-2025 savings spread more evenly,2025,tenth 5,households,number,546176
+ENIGHUR-2025 savings spread more evenly,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10606.0
+ENIGHUR-2025 savings spread more evenly,2025,tenth 5,net worth,dollars,19419
+ENIGHUR-2025 savings spread more evenly,2025,tenth 6,households,number,546159
+ENIGHUR-2025 savings spread more evenly,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14621.024
+ENIGHUR-2025 savings spread more evenly,2025,tenth 6,net worth,dollars,26771
+ENIGHUR-2025 savings spread more evenly,2025,tenth 7,households,number,546164
+ENIGHUR-2025 savings spread more evenly,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19610.319
+ENIGHUR-2025 savings spread more evenly,2025,tenth 7,net worth,dollars,35906
+ENIGHUR-2025 savings spread more evenly,2025,tenth 8,households,number,546215
+ENIGHUR-2025 savings spread more evenly,2025,tenth 8,"net worth, all households of the tenth",dollars mn,26836.642
+ENIGHUR-2025 savings spread more evenly,2025,tenth 8,net worth,dollars,49132
+ENIGHUR-2025 savings spread more evenly,2025,tenth 9,households,number,546157
+ENIGHUR-2025 savings spread more evenly,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40321.428
+ENIGHUR-2025 savings spread more evenly,2025,tenth 9,net worth,dollars,73827
+ENIGHUR-2025 savings spread more evenly,2025,tenth 10,households,number,546146
+ENIGHUR-2025 savings spread more evenly,2025,tenth 10,"net worth, all households of the tenth",dollars mn,95748.505
+ENIGHUR-2025 savings spread more evenly,2025,tenth 10,net worth,dollars,175317
+ENIGHUR-2025 savings spread more evenly,2025,all,households below zero,percent,8.03
+ENIGHUR-2025 savings spread more evenly,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 savings spread more evenly,2025,all,"net worth, median",dollars,22569
+ENIGHUR-2025 savings spread more evenly,2025,tenth 1,share of net worth,percent,-2.0
+ENIGHUR-2025 savings spread more evenly,2025,tenth 2,share of net worth,percent,0.18
+ENIGHUR-2025 savings spread more evenly,2025,bottom half,share of net worth,percent,7.36
+ENIGHUR-2025 savings spread more evenly,2025,top tenth,share of net worth,percent,44.99
+ENIGHUR-2025 savings spread more evenly,2025,top 1%,share of net worth,percent,10.83
+ENIGHUR-2025 savings more concentrated,2025,tenth 1,households,number,546148
+ENIGHUR-2025 savings more concentrated,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5539.395
+ENIGHUR-2025 savings more concentrated,2025,tenth 1,net worth,dollars,-10143
+ENIGHUR-2025 savings more concentrated,2025,tenth 2,households,number,546189
+ENIGHUR-2025 savings more concentrated,2025,tenth 2,"net worth, all households of the tenth",dollars mn,60.51
+ENIGHUR-2025 savings more concentrated,2025,tenth 2,net worth,dollars,111
+ENIGHUR-2025 savings more concentrated,2025,tenth 3,households,number,546141
+ENIGHUR-2025 savings more concentrated,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1165.342
+ENIGHUR-2025 savings more concentrated,2025,tenth 3,net worth,dollars,2134
+ENIGHUR-2025 savings more concentrated,2025,tenth 4,households,number,546183
+ENIGHUR-2025 savings more concentrated,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5194.194
+ENIGHUR-2025 savings more concentrated,2025,tenth 4,net worth,dollars,9510
+ENIGHUR-2025 savings more concentrated,2025,tenth 5,households,number,546160
+ENIGHUR-2025 savings more concentrated,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9577.971
+ENIGHUR-2025 savings more concentrated,2025,tenth 5,net worth,dollars,17537
+ENIGHUR-2025 savings more concentrated,2025,tenth 6,households,number,546162
+ENIGHUR-2025 savings more concentrated,2025,tenth 6,"net worth, all households of the tenth",dollars mn,13336.296
+ENIGHUR-2025 savings more concentrated,2025,tenth 6,net worth,dollars,24418
+ENIGHUR-2025 savings more concentrated,2025,tenth 7,households,number,546183
+ENIGHUR-2025 savings more concentrated,2025,tenth 7,"net worth, all households of the tenth",dollars mn,18303.002
+ENIGHUR-2025 savings more concentrated,2025,tenth 7,net worth,dollars,33511
+ENIGHUR-2025 savings more concentrated,2025,tenth 8,households,number,546177
+ENIGHUR-2025 savings more concentrated,2025,tenth 8,"net worth, all households of the tenth",dollars mn,25326.964
+ENIGHUR-2025 savings more concentrated,2025,tenth 8,net worth,dollars,46371
+ENIGHUR-2025 savings more concentrated,2025,tenth 9,households,number,546153
+ENIGHUR-2025 savings more concentrated,2025,tenth 9,"net worth, all households of the tenth",dollars mn,38891.956
+ENIGHUR-2025 savings more concentrated,2025,tenth 9,net worth,dollars,71211
+ENIGHUR-2025 savings more concentrated,2025,tenth 10,households,number,546168
+ENIGHUR-2025 savings more concentrated,2025,tenth 10,"net worth, all households of the tenth",dollars mn,106485.278
+ENIGHUR-2025 savings more concentrated,2025,tenth 10,net worth,dollars,194968
+ENIGHUR-2025 savings more concentrated,2025,all,households below zero,percent,10.0
+ENIGHUR-2025 savings more concentrated,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 savings more concentrated,2025,all,"net worth, median",dollars,20974
+ENIGHUR-2025 savings more concentrated,2025,tenth 1,share of net worth,percent,-2.6
+ENIGHUR-2025 savings more concentrated,2025,tenth 2,share of net worth,percent,0.03
+ENIGHUR-2025 savings more concentrated,2025,bottom half,share of net worth,percent,4.91
+ENIGHUR-2025 savings more concentrated,2025,top tenth,share of net worth,percent,50.04
+ENIGHUR-2025 savings more concentrated,2025,top 1%,share of net worth,percent,14.86
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 1,households,number,546149
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-5151.554
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 1,net worth,dollars,-9433
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 2,households,number,546211
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 2,"net worth, all households of the tenth",dollars mn,133.627
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 2,net worth,dollars,245
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 3,households,number,546125
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1524.392
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 3,net worth,dollars,2791
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 4,households,number,546212
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 4,"net worth, all households of the tenth",dollars mn,5491.002
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 4,net worth,dollars,10053
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 5,households,number,546113
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9794.458
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 5,net worth,dollars,17935
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 6,households,number,546190
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 6,"net worth, all households of the tenth",dollars mn,13580.025
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 6,net worth,dollars,24863
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 7,households,number,546173
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 7,"net worth, all households of the tenth",dollars mn,18514.928
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 7,net worth,dollars,33899
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 8,households,number,546183
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 8,"net worth, all households of the tenth",dollars mn,25458.256
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 8,net worth,dollars,46611
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 9,households,number,546101
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 9,"net worth, all households of the tenth",dollars mn,38594.414
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 9,net worth,dollars,70673
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 10,households,number,546207
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 10,"net worth, all households of the tenth",dollars mn,96478.02
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 10,net worth,dollars,176633
+ENIGHUR-2025 people hold less of bank deposits,2025,all,households below zero,percent,9.42
+ENIGHUR-2025 people hold less of bank deposits,2025,all,"net worth, mean",dollars,37428
+ENIGHUR-2025 people hold less of bank deposits,2025,all,"net worth, median",dollars,21201
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 1,share of net worth,percent,-2.52
+ENIGHUR-2025 people hold less of bank deposits,2025,tenth 2,share of net worth,percent,0.07
+ENIGHUR-2025 people hold less of bank deposits,2025,bottom half,share of net worth,percent,5.77
+ENIGHUR-2025 people hold less of bank deposits,2025,top tenth,share of net worth,percent,47.2
+ENIGHUR-2025 people hold less of bank deposits,2025,top 1%,share of net worth,percent,12.09
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 1,households,number,546136
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4672.524
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 1,net worth,dollars,-8556
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 2,households,number,546202
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 2,"net worth, all households of the tenth",dollars mn,215.676
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 2,net worth,dollars,395
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 3,households,number,546214
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 3,"net worth, all households of the tenth",dollars mn,2050.513
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 3,net worth,dollars,3754
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 4,households,number,546098
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 4,"net worth, all households of the tenth",dollars mn,6183.147
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 4,net worth,dollars,11322
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 5,households,number,546183
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 5,"net worth, all households of the tenth",dollars mn,10448.621
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 5,net worth,dollars,19130
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 6,households,number,546191
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 6,"net worth, all households of the tenth",dollars mn,14478.179
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 6,net worth,dollars,26508
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 7,households,number,546118
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 7,"net worth, all households of the tenth",dollars mn,19542.009
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 7,net worth,dollars,35783
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 8,households,number,546214
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 8,"net worth, all households of the tenth",dollars mn,27015.784
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 8,net worth,dollars,49460
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 9,households,number,546140
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 9,"net worth, all households of the tenth",dollars mn,41283.056
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 9,net worth,dollars,75591
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 10,households,number,546169
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 10,"net worth, all households of the tenth",dollars mn,104642.207
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 10,net worth,dollars,191593
+ENIGHUR-2025 people hold more of bank deposits,2025,all,households below zero,percent,8.67
+ENIGHUR-2025 people hold more of bank deposits,2025,all,"net worth, mean",dollars,40498
+ENIGHUR-2025 people hold more of bank deposits,2025,all,"net worth, median",dollars,22287
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 1,share of net worth,percent,-2.11
+ENIGHUR-2025 people hold more of bank deposits,2025,tenth 2,share of net worth,percent,0.1
+ENIGHUR-2025 people hold more of bank deposits,2025,bottom half,share of net worth,percent,6.43
+ENIGHUR-2025 people hold more of bank deposits,2025,top tenth,share of net worth,percent,47.31
+ENIGHUR-2025 people hold more of bank deposits,2025,top 1%,share of net worth,percent,12.48
+ENIGHUR-2025 rented homes only as reported,2025,tenth 1,households,number,546163
+ENIGHUR-2025 rented homes only as reported,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-6206.105
+ENIGHUR-2025 rented homes only as reported,2025,tenth 1,net worth,dollars,-11363
+ENIGHUR-2025 rented homes only as reported,2025,tenth 2,households,number,546193
+ENIGHUR-2025 rented homes only as reported,2025,tenth 2,"net worth, all households of the tenth",dollars mn,98.739
+ENIGHUR-2025 rented homes only as reported,2025,tenth 2,net worth,dollars,181
+ENIGHUR-2025 rented homes only as reported,2025,tenth 3,households,number,546133
+ENIGHUR-2025 rented homes only as reported,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1275.408
+ENIGHUR-2025 rented homes only as reported,2025,tenth 3,net worth,dollars,2335
+ENIGHUR-2025 rented homes only as reported,2025,tenth 4,households,number,546160
+ENIGHUR-2025 rented homes only as reported,2025,tenth 4,"net worth, all households of the tenth",dollars mn,4869.081
+ENIGHUR-2025 rented homes only as reported,2025,tenth 4,net worth,dollars,8915
+ENIGHUR-2025 rented homes only as reported,2025,tenth 5,households,number,546180
+ENIGHUR-2025 rented homes only as reported,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9013.417
+ENIGHUR-2025 rented homes only as reported,2025,tenth 5,net worth,dollars,16503
+ENIGHUR-2025 rented homes only as reported,2025,tenth 6,households,number,546176
+ENIGHUR-2025 rented homes only as reported,2025,tenth 6,"net worth, all households of the tenth",dollars mn,12762.902
+ENIGHUR-2025 rented homes only as reported,2025,tenth 6,net worth,dollars,23368
+ENIGHUR-2025 rented homes only as reported,2025,tenth 7,households,number,546135
+ENIGHUR-2025 rented homes only as reported,2025,tenth 7,"net worth, all households of the tenth",dollars mn,17379.061
+ENIGHUR-2025 rented homes only as reported,2025,tenth 7,net worth,dollars,31822
+ENIGHUR-2025 rented homes only as reported,2025,tenth 8,households,number,546179
+ENIGHUR-2025 rented homes only as reported,2025,tenth 8,"net worth, all households of the tenth",dollars mn,23486.264
+ENIGHUR-2025 rented homes only as reported,2025,tenth 8,net worth,dollars,43001
+ENIGHUR-2025 rented homes only as reported,2025,tenth 9,households,number,546233
+ENIGHUR-2025 rented homes only as reported,2025,tenth 9,"net worth, all households of the tenth",dollars mn,34502.263
+ENIGHUR-2025 rented homes only as reported,2025,tenth 9,net worth,dollars,63164
+ENIGHUR-2025 rented homes only as reported,2025,tenth 10,households,number,546113
+ENIGHUR-2025 rented homes only as reported,2025,tenth 10,"net worth, all households of the tenth",dollars mn,83050.742
+ENIGHUR-2025 rented homes only as reported,2025,tenth 10,net worth,dollars,152076
+ENIGHUR-2025 rented homes only as reported,2025,all,households below zero,percent,10.27
+ENIGHUR-2025 rented homes only as reported,2025,all,"net worth, mean",dollars,32999
+ENIGHUR-2025 rented homes only as reported,2025,all,"net worth, median",dollars,20785
+ENIGHUR-2025 rented homes only as reported,2025,tenth 1,share of net worth,percent,-3.44
+ENIGHUR-2025 rented homes only as reported,2025,tenth 2,share of net worth,percent,0.05
+ENIGHUR-2025 rented homes only as reported,2025,bottom half,share of net worth,percent,5.02
+ENIGHUR-2025 rented homes only as reported,2025,top tenth,share of net worth,percent,46.08
+ENIGHUR-2025 rented homes only as reported,2025,top 1%,share of net worth,percent,12.02
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 1,households,number,546177
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-6044.52
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 1,net worth,dollars,-11067
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 2,households,number,546171
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 2,"net worth, all households of the tenth",dollars mn,105.151
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 2,net worth,dollars,193
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 3,households,number,546153
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 3,"net worth, all households of the tenth",dollars mn,1308.036
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 3,net worth,dollars,2395
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 4,households,number,546159
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 4,"net worth, all households of the tenth",dollars mn,4955.066
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 4,net worth,dollars,9073
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 5,households,number,546179
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 5,"net worth, all households of the tenth",dollars mn,9172.165
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 5,net worth,dollars,16793
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 6,households,number,546128
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 6,"net worth, all households of the tenth",dollars mn,12962.973
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 6,net worth,dollars,23736
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 7,households,number,546194
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 7,"net worth, all households of the tenth",dollars mn,17841.938
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 7,net worth,dollars,32666
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 8,households,number,546207
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 8,"net worth, all households of the tenth",dollars mn,24722.997
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 8,net worth,dollars,45263
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 9,households,number,546089
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 9,"net worth, all households of the tenth",dollars mn,38947.986
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 9,net worth,dollars,71322
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 10,households,number,546208
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 10,"net worth, all households of the tenth",dollars mn,108835.527
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 10,net worth,dollars,199256
+ENIGHUR-2025 rented homes all with those who report property,2025,all,households below zero,percent,10.15
+ENIGHUR-2025 rented homes all with those who report property,2025,all,"net worth, mean",dollars,38964
+ENIGHUR-2025 rented homes all with those who report property,2025,all,"net worth, median",dollars,20879
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 1,share of net worth,percent,-2.84
+ENIGHUR-2025 rented homes all with those who report property,2025,tenth 2,share of net worth,percent,0.05
+ENIGHUR-2025 rented homes all with those who report property,2025,bottom half,share of net worth,percent,4.46
+ENIGHUR-2025 rented homes all with those who report property,2025,top tenth,share of net worth,percent,51.14
+ENIGHUR-2025 rented homes all with those who report property,2025,top 1%,share of net worth,percent,13.96
+ENIGHUR-2025 rented homes spread wider,2025,tenth 1,households,number,546153
+ENIGHUR-2025 rented homes spread wider,2025,tenth 1,"net worth, all households of the tenth",dollars mn,-4471.969
+ENIGHUR-2025 rented homes spread wider,2025,tenth 1,net worth,dollars,-8188
+ENIGHUR-2025 rented homes spread wider,2025,tenth 2,households,number,546209
+ENIGHUR-2025 rented homes spread wider,2025,tenth 2,"net worth, all households of the tenth",dollars mn,351.594
+ENIGHUR-2025 rented homes spread wider,2025,tenth 2,net worth,dollars,644
+ENIGHUR-2025 rented homes spread wider,2025,tenth 3,households,number,546149
+ENIGHUR-2025 rented homes spread wider,2025,tenth 3,"net worth, all households of the tenth",dollars mn,2853.833
+ENIGHUR-2025 rented homes spread wider,2025,tenth 3,net worth,dollars,5225
+ENIGHUR-2025 rented homes spread wider,2025,tenth 4,households,number,546139
+ENIGHUR-2025 rented homes spread wider,2025,tenth 4,"net worth, all households of the tenth",dollars mn,7019.288
+ENIGHUR-2025 rented homes spread wider,2025,tenth 4,net worth,dollars,12853
+ENIGHUR-2025 rented homes spread wider,2025,tenth 5,households,number,546191
+ENIGHUR-2025 rented homes spread wider,2025,tenth 5,"net worth, all households of the tenth",dollars mn,11089.459
+ENIGHUR-2025 rented homes spread wider,2025,tenth 5,net worth,dollars,20303
+ENIGHUR-2025 rented homes spread wider,2025,tenth 6,households,number,546174
+ENIGHUR-2025 rented homes spread wider,2025,tenth 6,"net worth, all households of the tenth",dollars mn,15231.992
+ENIGHUR-2025 rented homes spread wider,2025,tenth 6,net worth,dollars,27889
+ENIGHUR-2025 rented homes spread wider,2025,tenth 7,households,number,546143
+ENIGHUR-2025 rented homes spread wider,2025,tenth 7,"net worth, all households of the tenth",dollars mn,20244.617
+ENIGHUR-2025 rented homes spread wider,2025,tenth 7,net worth,dollars,37068
+ENIGHUR-2025 rented homes spread wider,2025,tenth 8,households,number,546163
+ENIGHUR-2025 rented homes spread wider,2025,tenth 8,"net worth, all households of the tenth",dollars mn,27462.801
+ENIGHUR-2025 rented homes spread wider,2025,tenth 8,net worth,dollars,50283
+ENIGHUR-2025 rented homes spread wider,2025,tenth 9,households,number,546150
+ENIGHUR-2025 rented homes spread wider,2025,tenth 9,"net worth, all households of the tenth",dollars mn,40340.723
+ENIGHUR-2025 rented homes spread wider,2025,tenth 9,net worth,dollars,73864
+ENIGHUR-2025 rented homes spread wider,2025,tenth 10,households,number,546193
+ENIGHUR-2025 rented homes spread wider,2025,tenth 10,"net worth, all households of the tenth",dollars mn,92679.78
+ENIGHUR-2025 rented homes spread wider,2025,tenth 10,net worth,dollars,169683
+ENIGHUR-2025 rented homes spread wider,2025,all,households below zero,percent,8.06
+ENIGHUR-2025 rented homes spread wider,2025,all,"net worth, mean",dollars,38963
+ENIGHUR-2025 rented homes spread wider,2025,all,"net worth, median",dollars,23511
+ENIGHUR-2025 rented homes spread wider,2025,tenth 1,share of net worth,percent,-2.1
+ENIGHUR-2025 rented homes spread wider,2025,tenth 2,share of net worth,percent,0.17
+ENIGHUR-2025 rented homes spread wider,2025,bottom half,share of net worth,percent,7.91
+ENIGHUR-2025 rented homes spread wider,2025,top tenth,share of net worth,percent,43.55
+ENIGHUR-2025 rented homes spread wider,2025,top 1%,share of net worth,percent,10.88
+ENIGHUR-2025,2025,all,"home, total",dollars mn,120265.9
+ENIGHUR-2025,2025,all,"other property, total",dollars mn,63693.7
+ENIGHUR-2025,2025,all,"land, total",dollars mn,11102.9
+ENIGHUR-2025,2025,all,"vehicles, total",dollars mn,10976.1
+ENIGHUR-2025,2025,all,"savings, total",dollars mn,54295.5
+ENIGHUR-2025,2025,all,"other debt, total",dollars mn,36384.0
+ENIGHUR-2025,2025,all,"home loans, total",dollars mn,11148.0
+ENIGHUR-2025,2025,all,"net worth, total",dollars mn,212802.1
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","accounts, 0 to 1,000 dollars",percent,91.3
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","balances, 0 to 1,000 dollars",percent,4.7
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","accounts, 1,001 to 5,000 dollars",percent,5.0
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","balances, 1,001 to 5,000 dollars",percent,9.9
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","accounts, 5,001 to 10,000 dollars",percent,1.4
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","balances, 5,001 to 10,000 dollars",percent,8.8
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","accounts, 10,001 to 31,000 dollars",percent,1.6
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","balances, 10,001 to 31,000 dollars",percent,25.0
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","accounts, 31,001 to 50,000 dollars",percent,0.4
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","balances, 31,001 to 50,000 dollars",percent,12.0
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","accounts, over 50,000 dollars",percent,0.4
+SEPS-socios,2023,"cooperative deposit accounts, June 2023","balances, over 50,000 dollars",percent,39.5
+SEPS-socios,2023,"cooperative deposit accounts, June 2023",accounts,number,17571213
+SEPS-socios,2023,"cooperative deposit accounts, June 2023",depositors,number,6063879
+SEPS-cifras,2025,"cooperatives, December 2025",deposits,dollars mn,26347
+SEPS-cifras,2025,"cooperatives, December 2025",loans,dollars mn,20430
+BCE-monitor,2025,"private banks and cooperatives, November 2025",deposits on demand,dollars mn,39261
+BCE-monitor,2025,"private banks and cooperatives, November 2025",term deposits,dollars mn,42983
+BCE-monitor,2025,"private banks and cooperatives, November 2025",consumer credit,dollars mn,30470
+BCE-monitor,2025,"private banks and cooperatives, November 2025",microcredit,dollars mn,10645
+BCE-monitor,2025,"private banks and cooperatives, November 2025",home loans,dollars mn,4465
+BCE-monitor,2025,"private banks and cooperatives, November 2025",all loans,dollars mn,70192
+BCE-monitor,2025,"public banks, November 2025",microcredit,dollars mn,1081
+BIESS-2025,2025,"social security bank, December 2025",loans outstanding,dollars mn,12596.67
+EXPRESO-BIESS,2025,"social security bank, December 2025",home loans outstanding,dollars mn,6683
+EXPRESO-BIESS,2025,"social security bank, December 2025",personal loans outstanding,dollars mn,5842
+EXPRESO-BIESS,2025,"social security bank, December 2025",pawn loans outstanding,dollars mn,72
+COSEDE-2025,2025,"private banks, December 2025",depositors within the insured maximum,percent,98.89
+COSEDE-2025,2025,"cooperatives, December 2025",depositors within the insured maximum,percent,97.79
