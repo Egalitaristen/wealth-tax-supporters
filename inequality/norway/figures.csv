@@ -16053,3 +16053,8 @@ table,year,breakdown,group,item,measure,value
 10320,2023,net wealth size class,4 000 000 NOK and more,Estimated net wealth,Households (per cent),28.8
 10320,2024,net wealth size class,4 000 000 NOK and more,Estimated net wealth,Households (per cent),30
 E24-tax,2026,all debtors,All,Unpaid claims of the Tax Administration,NOK billion,40
+iacono-palagi,2011-2018,resident 20+,all,Estimated net wealth,Percentile around which it turns positive,25
+iacono-palagi,2011-2018,resident 20+,richest tenth,Estimated net wealth,"Share of total net wealth (per cent), lowest",50
+iacono-palagi,2011-2018,resident 20+,richest tenth,Estimated net wealth,"Share of total net wealth (per cent), highest",55
+iacono-palagi,2011-2018,resident 20+,richest 1%,Estimated net wealth,"Share of total net wealth (per cent), lowest",20
+iacono-palagi,2011-2018,resident 20+,richest 1%,Estimated net wealth,"Share of total net wealth (per cent), highest",24
