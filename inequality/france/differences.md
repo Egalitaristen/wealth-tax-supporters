@@ -10,9 +10,10 @@ WID ranks adults with a couple's wealth split equally; the survey ranks househol
 
 ## 1. WID has the poorest tenth above zero. Likely wrong at the bottom
 
-WID has it at +0.02% every year from 2013. The ECB's accounts, built on the same survey and national totals, put the poorest tenth's debts at
-about 139% of its assets (2023-2024), which makes its net wealth negative. The ratio is **confirmed**; that WID's positive figure is wrong
-rather than a matter of adults against households is **likely**.
+WID has it at +0.02% every year from 2013. INSEE's own survey put the poorest tenth of households at -EUR 3,200 on average at the start of
+2015, although it counts jewellery, household goods and life insurance; WID shows +0.02% for that year. The ECB's accounts put the poorest
+tenth's debts at about 139% of its assets (2023-2024). Both figures are **confirmed**; that WID's positive figure is wrong rather than a
+matter of adults against households is **likely**.
 
 Acciari, Alvaredo and Morelli (2021), comparing countries, write that the French and Spanish wealth series they compare with were
 "bottom-coded at zero (no negative wealth)". That concerns the series as they stood then; whether today's WID figures still are is **unknown**.
