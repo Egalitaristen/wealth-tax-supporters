@@ -1,0 +1,8 @@
+component,standard,national_balance_sheet,deviation,effect
+Dwellings and other property,Counted at market value,Dwellings and buildings without land,Land left out,Average too low
+Business assets,Counted at market value,Shares and other equity,Unlisted firms roughly valued,Unknown
+Vehicles,Counted,Not counted,Cars missing from the average,Average too low
+Retirement savings,Left out,Pension funds counted,Pension funds taken out,None
+Debts,"All, never netted or floored",All household liabilities,None,
+Unit,Household,Sector totals,Divided by a 2016 household count,Money per household approximate
+Groups,Tenths,No distribution,Borrowed from nine neighbours,The whole shape of the bottom
