@@ -1,0 +1,22 @@
+table,year,group,item,measure,value
+CBR 2023,2019,all households,"net wealth P10, printed as below","euro thousand (table 6)",0.1
+CBR 2023,2019,all households,"net wealth P20, printed as below","euro thousand (table 6)",0.1
+CBR 2023,2019,all households,"net wealth P30","euro thousand (table 6)",3.5
+CBR 2023,2019,all households,"net wealth P40","euro thousand (table 6)",9.1
+CBR 2023,2019,all households,"net wealth P50","euro thousand (table 6)",16.2
+CBR 2023,2019,all households,"net wealth P60","euro thousand (table 6)",24.6
+CBR 2023,2019,all households,"net wealth P70","euro thousand (table 6)",34.9
+CBR 2023,2019,all households,"net wealth P80","euro thousand (table 6)",49.1
+CBR 2023,2019,all households,"net wealth P90","euro thousand (table 6)",75.8
+CBR 2023,2019,all households,"net wealth mean","euro thousand (table 6)",30.4
+CBR 2023,2019,all households,"net wealth P20 over the median","percent (text, section 3.2)",0.6
+CBR 2023,2019,all households,"households with debt","percent (table 5)",53.8
+CBR 2023,2019,all households,"households with a mortgage","percent (table 5)",9.0
+CBR 2023,2019,all households,"households with other debt","percent (table 5)",51.7
+CBR 2023,2019,all households,"households owning their home","percent (table 3)",58.3
+CBR 2023,2019,all households,"debt of an indebted household, median","euro thousand (table 2)",3.3
+CBR 2023,2019,all households,"debt of an indebted household, mean","euro thousand (table 2)",11.2
+CBR 2023,2019,all households,"household debt in the survey","lira million (table A3)",542323
+CBR 2023,2019,all households,"household debt at banks, December 2019","lira million (table A3)",493049
+CBR 2023,2019,all households,"richest tenth, share of net wealth","percent (table 7)",55.3
+CBR 2023,2019,all households,"richest hundredth, share of net wealth","percent (table A5)",22.3
