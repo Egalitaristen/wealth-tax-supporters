@@ -144,7 +144,7 @@ def estimate(figures):
             yield row
     owed = [rows["RPM2018 overview", g, "Debt"] * sum(rows["RPM2018 overview", g, f"Debt: {p}"] for p in CONSUMER) / 100 for g in NET_TENTHS]
     print(f"poorest fifth's consumer debt in its poorest tenth, 2015: {owed[0] / sum(owed):.0%}")
-    yield from tenth_step.rows("FR", 2024, poorest, *cases, owed[0] / sum(owed))
+    yield from tenth_step.rows("FR", 2024, poorest, tenth_step.by_case(poorest, *cases, owed[0] / sum(owed)))
     print(f"bottom half: accounts {loans:.0f}, survey {survey_half:.0f}, gap {gap:.0f} per household")
 
 

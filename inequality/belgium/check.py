@@ -19,12 +19,32 @@ for year, group in {(y, g) for y, g, i in a if i == "NWA N"}:
     if abs(gap) > 5:
         problems.append(f"{year} {group}: assets less debts is off by {gap:.1f}")
 
-for fifth in {r["fifth"] for r in estimate}:
-    rows = {r["step"]: r for r in estimate if r["fifth"] == fifth}
+for fifth in {r["group"] for r in estimate}:
+    rows = {r["step"]: r for r in estimate if r["group"] == fifth}
     for case in ("deepest", "central", "shallowest"):
         total = sum(float(r[case]) for s, r in rows.items() if s != "Our estimate")
         if abs(total - float(rows["Our estimate"][case])) > 150:  # steps are rounded to the hundred
             problems.append(f"{fifth} {case}: the steps add to {total:.0f}")
+
+# the two poorest tenths: the survey's limits, and the fifth's figures
+held = {(r["group"], r["step"]): [float(r[c]) for c in ("deepest", "central", "shallowest")] for r in estimate}
+with open(HERE.parent / "tenth_limits.csv", encoding="utf-8", newline="") as f:
+    limit = next(r for r in csv.DictReader(f) if r["country"] == "BE")
+lowest, highest = float(limit["lowest"]), float(limit["highest"])
+base = held["0-20%", "Published by the survey"][1]
+start = {"0-10%": (lowest, (lowest + highest) / 2, highest), "10-20%": (2 * base - highest, 2 * base - (lowest + highest) / 2, 2 * base - lowest)}
+for group, values in start.items():
+    if any(abs(a - b) > 60 for a, b in zip(held[group, "Modelled from the survey's limits"], values)):
+        problems.append(f"{group}: the start is not what the survey's limits give")
+if not all(float(r["value"]) < 0 for r in figures if r["table"] == "CSB 2020/02" and r["item"] == "share of net wealth"):
+    problems.append("the earlier surveys no longer put the poorest tenth below zero")
+debt = "Debt the survey misses"
+if any(abs(held["0-10%", debt][i]) < abs(held["10-20%", debt][i]) for i in range(3)):
+    problems.append("the second tenth is given more missed debt than the poorest")
+if abs(held["0-10%", debt][1] + held["10-20%", debt][1] - 2 * held["0-20%", debt][1]) > 60:
+    problems.append("the tenths' missed debt does not average to the fifth's")
+if abs((held["0-10%", "Our estimate"][1] + held["10-20%", "Our estimate"][1]) / 2 - held["0-20%", "Our estimate"][1]) > 150:
+    problems.append("the two tenths do not average to the fifth")
 
 problems += sole_trader_step.check("belgium", estimate)  # sole traders' loans, shallow end only
 

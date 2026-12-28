@@ -3,7 +3,7 @@
  {"folder": "france", "modelled": ["tenth1", "tenth2"], "code": "FR", "name": "France", "survey": "INSEE wealth survey 2023-2024", "grade": "C"},
  {"folder": "italy", "code": "IT", "name": "Italy", "survey": "Bank of Italy household survey (SHIW) 2022, records tabulated by us", "grade": "C"},
  {"folder": "spain", "code": "ES", "name": "Spain", "survey": "Bank of Spain household survey (EFF) 2024", "grade": "C"},
- {"folder": "belgium", "code": "BE", "name": "Belgium", "survey": "Household survey 2023, as the European Central Bank tabulates it", "grade": "C"},
+ {"folder": "belgium", "modelled": ["tenth1", "tenth2"], "code": "BE", "name": "Belgium", "survey": "Household survey 2023, as the European Central Bank tabulates it", "grade": "C"},
  {"folder": "austria", "code": "AT", "name": "Austria", "survey": "Austrian National Bank household survey 2023", "grade": "C"},
  {"folder": "greece", "code": "GR", "name": "Greece", "survey": "Bank of Greece household survey, interviews in 2025", "grade": "C",
   "modelled": ["tenth1", "tenth2"]},

@@ -3,7 +3,7 @@
 **Published fifths** are the household survey of 2023 as the European Central Bank tabulates it. **Grade C**: debt is under-reported, and it
 counts valuables and voluntary pensions, which our standard leaves out. Belgium's poorest fifth is +EUR 5,300, and 1.9% of households are below zero.
 
-**Our estimate** (`estimate.csv`) for the two poorest fifths. **Grade C**.
+**Our estimate** (`estimate.csv`) for the two poorest fifths and tenths. **Grade C**; the tenths are modelled (below).
 
 ## Pensions and valuables out
 
@@ -24,6 +24,10 @@ poorest fifth, EUR 2,500 and EUR 800 from the second.
 The survey does not publish this debt by wealth group. Two cases and their midpoint: the whole national gap spread evenly (EUR 3,100), or the
 poorest half's accounts figure less the average the survey records (EUR 1,500). **Our judgement:** both cases, and applying them to fifths.
 
+In the surveys of 2010, 2014 and 2017 the poorest half owed 63%, 47% and 62% of non-mortgage debt (Kuypers and Marx). Above half means it
+already reports more than the average, so the EUR 1,500 case may be high; the shallow end, after sole traders' loans come out, is about
+EUR 200.
+
 **Sole traders' loans, shallow end only** (`../sole_traders.md`). The accounts count a sole trader's business loan as household debt; the survey has already taken it off the value of the business. Sole traders have 28% of banks' consumer and other loans to households here. The shallow case takes that share of the accounts' EUR 4,600 back out, EUR 1,300 a household, which puts the shallow end of the poorest fifth at +EUR 4,300. Deep and central are unchanged.
 
 ## What this gives
@@ -31,10 +35,30 @@ poorest half's accounts figure less the average the survey records (EUR 1,500). 
 The poorest fifth: about +EUR 2,100 (+1,200 to +4,300). It stays above zero. The poorest tenth is probably much lower: the accounts put its
 debts at about 125% of its assets, on a definition that leaves cars out.
 
+## The poorest two tenths
+
+**Modelled, grade D.** The survey's limits put the poorest tenth's average between -EUR 14,100 and +EUR 4,600 as published (below). We
+start from the middle, -4,800, and give the second tenth what is left of the fifth, +15,400.
+
+Kuypers and Marx (University of Antwerp) are the check. In the surveys of 2010, 2014 and 2017 the poorest tenth's share of net wealth was
+**below zero** (-0.1%, -0.2%, -0.1%): roughly -EUR 4,000 a household in 2017 (the share is given to one decimal), counting pensions and
+valuables. In 2017, 3.5% of households owed more than they owned and a tenth had less than EUR 2,000.
+
+| EUR per household | Deepest | Central | Shallowest |
+|---|---|---|---|
+| Poorest tenth | -19,900 | **-8,600** | +3,600 |
+| Second tenth | +1,900 | **+12,800** | +23,800 |
+
+The same steps as for the fifth, except the debt. No Belgian source splits it by tenth. **Borrowed assumption:** the poorest tenth has 78%
+of the two tenths' consumer debt, as in France in 2015. Each size of the missed debt is taken either evenly or split that way; the deepest
+and shallowest cases take whichever goes further, and the centre is halfway.
+
+**The range crosses zero.** The centre is below it.
+
 ## Not done
 
-- No tenths: they need the survey's household records, obtained from the ECB on application.
-- Mortgages are not adjusted. The fifths are not re-ranked. No rich list is added.
+- No measured current tenths: they need the survey's household records, obtained from the ECB on application.
+- Mortgages are not adjusted. The fifths and tenths are not re-ranked. No rich list is added.
 - Leasing is not recorded here.
 
 ## The poorest tenth, limits
