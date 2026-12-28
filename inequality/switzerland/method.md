@@ -30,3 +30,7 @@ added on top, spread evenly over households. Switzerland has neither, so the cer
 **What is assumed.** That the holders are in the poorest tenth and have nothing to set against the debt. Some have since recovered, which the
 central figure allows for only roughly. Other debts beyond assets, such as a mortgage larger than the home, are not counted. The 6% with a
 certificate is close to the 5.7% below zero in Lucerne, which does not show that they are the same people.
+
+**The share of all wealth** sets the poorest tenth's average against an average household's net wealth of CHF 586,900: the wealth
+tax statistic's CHF 2,406 billion over 4.1 million households. It values property at tax values, below market prices, so the true
+share is likely smaller.

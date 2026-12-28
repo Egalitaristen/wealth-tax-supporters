@@ -1,6 +1,7 @@
 """Checks that Uruguay's files hang together, rebuilding the estimate from figures.csv. Run: python inequality/uruguay/check.py
 With --write it rewrites estimate.csv from figures.csv."""
 import csv
+import json
 import sys
 from pathlib import Path
 
@@ -89,5 +90,9 @@ if "--show" in sys.argv:
           f"per household {missed:,.0f}; equipment {equipment:,.0f}")
     for row in made:
         print(row)
+# the average household the poorest tenth's share of all wealth is set against (inequality/europe.json)
+entry = next(c for c in json.load(open(HERE.parent / "europe.json", encoding="utf-8")) if c["folder"] == HERE.name)
+if abs(entry["average"] - index["EFHU2-report", 2014, "all", "net worth, mean", "US dollars"]) > 0.001 * entry["average"]:
+    problems.append("europe.json's average household is not what figures.csv gives")
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(read('wid.csv'))} WID values")
 raise SystemExit(1 if problems else 0)

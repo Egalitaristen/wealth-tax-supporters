@@ -1,5 +1,6 @@
 """Checks that India's files hang together, rebuilding the estimate from figures.csv. Run: python inequality/india/check.py"""
 import csv
+import json
 import sys
 from pathlib import Path
 
@@ -68,5 +69,9 @@ tables = {"NSS-588" if r["table"][:3] in ("A11", "A38", "A39") else r["table"] f
 problems += [f"table {t} has figures but no source row" for t in sorted(tables - known)]
 problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv", "figures.csv")
              if len({len(r) for r in csv.reader(open(HERE / name, encoding="utf-8", newline=""))}) != 1]
+# the average household the poorest tenth's share of all wealth is set against (inequality/europe.json)
+entry = next(c for c in json.load(open(HERE.parent / "europe.json", encoding="utf-8")) if c["folder"] == HERE.name)
+if abs(entry["average"] - (lambda a: (a["assets"] - a["debt"]) / a["households"])(model.totals(model.read()))) > 0.001 * entry["average"]:
+    problems.append("europe.json's average household is not what figures.csv gives")
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(shares)} WID values")
 raise SystemExit(1 if problems else 0)

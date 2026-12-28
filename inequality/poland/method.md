@@ -43,3 +43,6 @@ series for that part was found, so nothing is taken back out (`../sole_traders.m
 
 - No unpaid tax: no total could be read at its source.
 - No records and no tenths from the source. No rich list is added.
+
+**The share of all wealth** sets the poorest tenth's average against an average household's net wealth of EUR 95,500, the survey's
+average, which counts voluntary pensions and valuables.

@@ -123,12 +123,12 @@ def full_country(slug, c, wid):
 
 
 def bottom_country(c, fifths):
-    """A country where only the bottom is estimated. Its share of all wealth needs the average household's, which the euro-area survey's
-    table of fifths gives for its members; elsewhere it is left blank."""
+    """A country where only the bottom is estimated. Its share of all wealth needs the average household's: inequality/europe.json gives it,
+    or the euro-area survey's table of fifths for its members; without either it is left blank."""
     groups = {g["key"]: g for g in c["groups"]}
     tenth, fifth = groups.get("tenth1"), groups.get("fifth1")
     entry = next((f for f in fifths if f["name"] == c["name"]), None)
-    average = entry["groups"][-1][1] * 0.1 / (entry["groups"][-1][2] / 100) if entry else None  # from the richest tenth's mean and share
+    average = c["average"] or (entry["groups"][-1][1] * 0.1 / (entry["groups"][-1][2] / 100) if entry else None)  # else from the richest tenth
     estimate = tenth["estimate"] if tenth else None
     share = lambda mean: round(10 * mean / average, 3) if average else None
     steps = []
@@ -142,7 +142,8 @@ def bottom_country(c, fifths):
     detail = dict(means=None, shares=None, ranges=None, steps=steps, how_kind="steps", history=[], parts=None,
                   about=c["survey"], source=c["survey"], url=f"{GITHUB}/{c['slug']}/method.md", licence="", caveats=[], definitions={},
                   groups=c["groups"], fifth=c["fifth"], fifth_from_tenths=c["fifth_from_tenths"], survey_fifth=c["survey_fifth"],
-                  source_word=c["source_word"], note=c["note"], grade=c["grade"], poorest_range_money=estimate)
+                  source_word=c["source_word"], note=c["note"], grade=c["grade"], poorest_range_money=estimate,
+                  average=c["average"], average_basis=c["average_basis"])
     return summary, detail
 
 

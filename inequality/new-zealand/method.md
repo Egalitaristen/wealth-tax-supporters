@@ -63,3 +63,6 @@ Written-off debt is already off the books. Spread evenly: NZD 1,200 a household 
 
 This work is based on Stats NZ's data, which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International
 licence.
+
+**The share of all wealth** sets the poorest tenth's average against an average household's net wealth of NZD 871,400: Stats NZ's
+average of 1,037,000 less pension funds and four fifths of consumer durables and valuables, a fifth being taken as vehicles.
