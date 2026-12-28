@@ -24,7 +24,7 @@ PLACES = {
     "taiwan": ("TW", "Asia-Pacific", 13, 3), "india": ("IN", "Asia-Pacific", 10, 4), "thailand": ("TH", "Asia-Pacific", 11, 4),
     "indonesia": ("ID", "Asia-Pacific", 12, 5), "philippines": ("PH", "Asia-Pacific", 13, 4),
     "new-zealand": ("NZ", "Asia-Pacific", 13, 6),
-    "south-africa": ("ZA", "Africa", 6, 7),
+    "south-africa": ("ZA", "Africa", 6, 7), "nigeria": ("NG", "Africa", 5, 7),
 }
 # the currency words the country models use as the unit of their money rows
 MONEY_MEASURES = {"baht", "soles", "pesos", "real", "dollars"}

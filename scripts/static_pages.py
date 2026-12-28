@@ -191,8 +191,16 @@ def calculator_body(presets):
                  "and the share of GDP. It is arithmetic on sourced wealth data, not a forecast, and the method is on the page. At the top you can pick things such as more teachers or nurses, priced at official national costs, and see whether the tax covers them or how high it would need to be. It is an illustration of scale, not a spending plan. Start from a scheme that a country had or proposed:") + _list(rows))
 
 
+SHARES_ONLY = "% of average"  # a country with no level of wealth to build on: figures are percentages of an average household's wealth
+
+
 def _money(value, currency):
-    return "not published" if value is None else f"{'−' if value < 0 else ''}{currency} {abs(value):,}"
+    if value is None:
+        return "not published"
+    sign = "−" if value < 0 else ""
+    if currency == SHARES_ONLY:
+        return f"{sign}{abs(value):.1f}% of an average household’s wealth"
+    return f"{sign}{currency} {abs(value):,}"
 
 
 def inequality_body(index):

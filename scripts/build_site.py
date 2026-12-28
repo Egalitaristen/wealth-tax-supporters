@@ -539,6 +539,7 @@ def load_europe():
     Where a country has its two poorest tenths but no poorest fifth, the fifth is their average, range included."""
     folder = ROOT / "inequality"
     read = lambda path: list(csv.DictReader(open(path, encoding="utf-8", newline="")))
+    number = lambda c, x: round(float(x), 2) if c.get("currency") == sp.SHARES_ONLY else int(float(x))
     survey = {r["country"]: int(r["mean"]) for r in read(folder / "fifths.csv") if r["group"] == "Bottom 20%"}
     out = []
     for c in json.load(open(folder / "europe.json", encoding="utf-8")):
@@ -546,7 +547,7 @@ def load_europe():
         for r in read(folder / c["folder"] / "estimate.csv"):
             key = EUROPE_GROUPS[next(r[k] for k in ("fifth", "tenth", "group") if k in r)]
             g = groups.setdefault(key, dict(key=key, label=GROUP_LABELS[key], modelled=key in c.get("modelled", []), steps=[]))
-            values = [int(float(r[k])) for k in ("deepest", "central", "shallowest")]
+            values = [number(c, r[k]) for k in ("deepest", "central", "shallowest")]
             if r["step"] == "Our estimate":
                 g["estimate"] = values
             else:
@@ -555,7 +556,7 @@ def load_europe():
         fifth = groups.get("fifth1", {}).get("estimate")
         from_tenths = not fifth and "tenth1" in groups and "tenth2" in groups
         if from_tenths:
-            fifth = [round((a + b) / 2) for a, b in zip(groups["tenth1"]["estimate"], groups["tenth2"]["estimate"])]
+            fifth = [number(c, (a + b) / 2 if c.get("currency") == sp.SHARES_ONLY else round((a + b) / 2)) for a, b in zip(groups["tenth1"]["estimate"], groups["tenth2"]["estimate"])]
         out.append(dict(slug=c["folder"], name=c["name"], kind=c.get("kind", "estimate"), year=year, survey=c["survey"], grade=c["grade"], groups=list(groups.values()),
                         currency=c.get("currency", "EUR"), source_word=c.get("source_word", "survey"), note=c.get("note", ""), fifth=fifth, fifth_from_tenths=from_tenths,
                         average=c.get("average"), average_basis=c.get("average_basis", ""),
@@ -1898,11 +1899,14 @@ def share_pages(out, base, countries, full, unique=None, bodies=(), resources=()
         low = c["poorest_mean"] if c["poorest_mean"] is not None else c["fifth_mean"]
         group = "tenth" if c["poorest_mean"] is not None else "fifth"
         money = f"{'−' if low < 0 else ''}{c['currency']} {abs(low):,}"
+        figure = (money, f"poorest {group}, average")
+        if c["currency"] == sp.SHARES_ONLY:
+            money, figure = sp._money(low, c["currency"]), (f"{c['poorest']:.1f}%".replace("-", "−"), f"poorest {group}’s share of all wealth")
         line = f"The poorest {group} of households averages {money} after debts ({c['year']})."
         write(f"/wealth-inequality/{c['slug']}", f"{c['name']}: wealth inequality · Wealth Tax Supporters", line + " Every figure with its source.",
               f"wealth-inequality/{c['slug']}", f"{c['name']}: wealth after debts",
-              lambda o, c=c, money=money, group=group: cards.page_card(o, "Wealth inequality", c["name"], f"What households own after what they owe, {c['year']}.",
-                                                                       [(money, f"poorest {group}, average")]),
+              lambda o, c=c, figure=figure: cards.page_card(o, "Wealth inequality", c["name"], f"What households own after what they owe, {c['year']}.",
+                                                        [figure]),
               body=sp.inequality_country_body(d))
 
     write("/report", "Report a mistake · Wealth Tax Supporters",
