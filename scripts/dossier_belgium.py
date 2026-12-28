@@ -1,14 +1,17 @@
-"""Belgium's household wealth figures into inequality/belgium/figures.csv, and our estimate for the two poorest fifths into estimate.csv.
+"""Belgium's household wealth figures into inequality/belgium/figures.csv, and our estimate for the two poorest fifths and tenths into
+estimate.csv. Run scripts/sole_trader_step.py after it: it adds its step.
 
 Read: the ECB's distributional wealth accounts for Belgium, 2023 (CSV; fetched unless a folder holding `dwa_be.csv` is given), and
-../fifths.csv (the ECB household survey, 2023). Figures from the survey's statistical tables, the National Bank's credit register and
-WID's data page are typed in below with their source.
+../fifths.csv (the ECB household survey, 2023). Figures from the survey's statistical tables, the National Bank's credit register,
+WID's data page and Kuypers and Marx's report on the 2010-2017 surveys are typed in below with their source.
 """
 import csv
 import io
 import sys
 import urllib.request
 from pathlib import Path
+
+import tenth_step
 
 ROOT = Path(__file__).resolve().parent.parent / "inequality"
 OUT = ROOT / "belgium"
@@ -27,6 +30,29 @@ CCP = [("borrowers with a credit", "count", 6146895), ("borrowers in default", "
        ("collective debt settlements running", "count", 58715)]
 # average net wealth per adult in the poorest tenth and the second, WID data page, euros
 WID_MEAN = {"p0p10": 0, "p10p20": 0, "p20p30": 14}
+# Kuypers and Marx (2020), CSB report 2020/02, survey waves 2010, 2014 and 2017: the poorest tenth of households by net wealth
+KUYPERS = [("share of net wealth", "percent", "poorest tenth", (-0.1, -0.2, -0.1)),
+           ("net wealth, mean", "euro", "all", (338600, 330300, 366200)),
+           ("share of non-mortgage debt", "percent", "poorest half", (62.8, 47.3, 61.8))]
+KUYPERS_2017 = [("net wealth below which the group falls", "euro", "poorest tenth", 2000),
+                ("households with net wealth below zero", "percent", "all", 3.5)]
+
+
+def studies():
+    for item, measure, group, values in KUYPERS:
+        for year, value in zip((2010, 2014, 2017), values):
+            yield dict(table="CSB 2020/02", year=year, group=group, item=item, measure=measure, value=value)
+    for item, measure, group, value in KUYPERS_2017:
+        yield dict(table="CSB 2020/02", year=2017, group=group, item=item, measure=measure, value=value)
+
+
+def french_share():
+    """No Belgian source splits debt by tenth. The poorest tenth's part of the two poorest tenths' consumer debt, as in France (2015)."""
+    with open(ROOT / "france" / "figures.csv", encoding="utf-8", newline="") as f:
+        fr = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "RPM2018 overview"}
+    owed = [fr[g, "Debt"] * sum(fr[g, f"Debt: {p}"] for p in ("vehicle", "refinancing", "other personal or consumer")) / 100
+            for g in ("net tenth 1", "net tenth 2")]
+    return owed[0] / sum(owed)
 
 
 def accounts(text):
@@ -45,6 +71,7 @@ def estimate(figures):
     survey = MEAN_DEBT * HAS_DEBT / 100 * NON_MORTGAGE / 100  # non-mortgage debt per household, all households
     deep, shallow = everyone - survey, max(half - survey, 0)
     published = {r["group"]: float(r["mean"]) for r in csv.DictReader(open(ROOT / "fifths.csv", encoding="utf-8")) if r["country"] == "BE"}
+    poorest = {}
     for fifth, label in (("0-20%", "Bottom 20%"), ("20-40%", "20-40%")):
         (less, more), valuables = PATTERN[fifth]
         pensions, goods = TOTAL_ASSETS * FINANCIAL / 100 * PENSIONS / 100, TOTAL_ASSETS * REAL / 100 * VALUABLES / 100 * valuables
@@ -54,7 +81,11 @@ def estimate(figures):
                  ("Debt the survey misses", (-deep, -(deep + shallow) / 2, -shallow))]
         steps.append(("Our estimate", tuple(sum(v[i] for _, v in steps) for i in range(3))))
         for step, (d, c, s) in steps:
-            yield dict(year=2023, fifth=fifth, step=step, deepest=round(d, -2) or 0, central=round(c, -2) or 0, shallowest=round(s, -2) or 0)
+            row = dict(year=2023, group=fifth, step=step, deepest=round(d, -2) or 0, central=round(c, -2) or 0, shallowest=round(s, -2) or 0)
+            if fifth == "0-20%":
+                poorest[step] = (row["deepest"], row["central"], row["shallowest"])
+            yield row
+    yield from tenth_step.rows("BE", 2023, poorest, tenth_step.by_size(poorest, french_share()))
     print(f"accounts: all {everyone:.0f}, poorest half {half:.0f}; survey {survey:.0f} per household")
 
 
@@ -84,6 +115,7 @@ def main():
         add("BNB credit register", 2023, "all", item, measure, value)
     for group, value in WID_MEAN.items():
         add("wid-data", 2017, group, "average net wealth per adult", "euro", value)
+    figures += list(studies())
     OUT.mkdir(parents=True, exist_ok=True)
     write("figures.csv", [{k: r[k] for k in FIELDS} for r in figures])
     write("estimate.csv", list(estimate(figures)))

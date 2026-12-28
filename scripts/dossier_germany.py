@@ -123,7 +123,7 @@ def estimate(figures):
                 cases = (tenth_step.hundred(gap), tenth_step.hundred(as_survey))
             yield row
     # the panel finds at most a tenth as much consumer debt in the second tenth: all of the fifth's share in proportion goes on the poorest
-    yield from tenth_step.rows("DE", 2023, poorest, *cases, 1.0)
+    yield from tenth_step.rows("DE", 2023, poorest, tenth_step.by_case(poorest, *cases, 1.0))
     print(f"bottom half: {households / 1e6:.1f} million households, survey debt {survey_half:.0f}, accounts gap {gap:.0f} per household")
 
 

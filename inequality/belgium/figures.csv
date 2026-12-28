@@ -2538,3 +2538,14 @@ BNB credit register,2023,all,collective debt settlements running,count,58715
 wid-data,2017,p0p10,average net wealth per adult,euro,0
 wid-data,2017,p10p20,average net wealth per adult,euro,0
 wid-data,2017,p20p30,average net wealth per adult,euro,14
+CSB 2020/02,2010,poorest tenth,share of net wealth,percent,-0.1
+CSB 2020/02,2014,poorest tenth,share of net wealth,percent,-0.2
+CSB 2020/02,2017,poorest tenth,share of net wealth,percent,-0.1
+CSB 2020/02,2010,all,"net wealth, mean",euro,338600
+CSB 2020/02,2014,all,"net wealth, mean",euro,330300
+CSB 2020/02,2017,all,"net wealth, mean",euro,366200
+CSB 2020/02,2010,poorest half,share of non-mortgage debt,percent,62.8
+CSB 2020/02,2014,poorest half,share of non-mortgage debt,percent,47.3
+CSB 2020/02,2017,poorest half,share of non-mortgage debt,percent,61.8
+CSB 2020/02,2017,poorest tenth,net wealth below which the group falls,euro,2000
+CSB 2020/02,2017,all,households with net wealth below zero,percent,3.5
