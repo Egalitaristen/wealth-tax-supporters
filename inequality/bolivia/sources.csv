@@ -1,0 +1,4 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+ARU 2022,"Wilson Jiménez and Paola García, Fundación ARU and Oxfam",Desigualdad de la riqueza en Bolivia: una aproximación empírica,https://www.aru.org.bo/obs_desigualdad/doc/Desigualdad_de_la_riqueza_en_Bolivia__V__Final_.pdf,2016,"household, assets per adult","Average assets, household size, ceiling for the bottom",used,The only Bolivian wealth distribution found,Terms not checked,2026-12-28
+INE EPF 2015-2016,Instituto Nacional de Estadística,Encuesta de Presupuestos Familiares: microdata,https://anda.ine.gob.bo/index.php/catalog/71,2015-2016,household,Behind the study,check,Needs a registered account; no debt module seen in the catalogue,Terms not checked,2026-12-28
+wid-data,World Inequality Database,"Net personal wealth, shares for Bolivia",https://wid.world/data/,2010-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-28

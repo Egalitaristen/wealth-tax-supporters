@@ -1,0 +1,10 @@
+table,year,group,item,measure,value
+ARU 2022,2016,all households,"gross assets per adult, mean","bolivianos (table 3)",71424.21
+ARU 2022,2016,all households,"household goods, part of wealth","fraction (decomposition table, Sk)",0.1866
+ARU 2022,2016,all households,"adults per household","persons (table 4, household size less children)",2.3
+ARU 2022,2016,all households,"gross wealth, p10 over p50","ratio (table 2)",0.1
+ARU 2022,2016,all households,"gross wealth, Gini","index (table 2)",0.698
+ARU 2022,2016,poorest tenth,"gross assets per adult","thousand bolivianos (read from figure 1)",3.6
+ARU 2022,2016,second tenth,"gross assets per adult","thousand bolivianos (read from figure 1)",11.1
+ARU 2022,2016,poorest tenth,"household goods, part of its assets","fraction (read from figure 2)",0.749
+ARU 2022,2016,second tenth,"household goods, part of its assets","fraction (read from figure 2)",0.451
