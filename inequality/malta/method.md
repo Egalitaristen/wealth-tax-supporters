@@ -9,8 +9,11 @@ Central Bank tabulates it). It publishes fifths: the poorest averages **+EUR 21,
 | | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest fifth | 14,900 | **17,100** | 19,800 |
-| Poorest tenth, modelled | -6,600 | **3,600** | 14,300 |
-| Second tenth, modelled | 20,400 | **30,600** | 41,300 |
+| Poorest tenth, modelled | -9,300 | **2,600** | 14,300 |
+| Second tenth, modelled | 20,400 | **31,600** | 42,000 |
+
+**The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
+and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 

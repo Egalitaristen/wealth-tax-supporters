@@ -5,9 +5,12 @@ fifth averages **-USD 3,700** and the household at the 10th percentile has USD 6
 
 | US dollars per household, 2013-2014 | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth, modelled | -15,000 | **-11,400** | -8,000 |
-| Second tenth, modelled | -5,000 | **-1,400** | 2,000 |
+| Poorest tenth, modelled | -17,600 | **-12,100** | -8,000 |
+| Second tenth, modelled | -5,000 | **-700** | 2,000 |
 | Poorest fifth | -8,800 | **-6,400** | -4,200 |
+
+**The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
+and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
 The tenths are **grade D**. `check.py` rebuilds `estimate.csv` from `figures.csv`.
 
@@ -42,7 +45,7 @@ million, is from the weights of the 2012 survey.
   loan balances, so they cannot give net worth.
 - Pension accounts are not among the survey's assets.
 - Debts to public bodies are counted as reported; tax office arrears have not been read.
-- Each tenth of the fifth is given the same goods and debt, though the poorest probably owes more.
+- Each tenth of the fifth is given the same goods; the debt is split as measured elsewhere (`../tenth_debt.md`).
 
 **The share of all wealth** sets the poorest tenth's average against an average household's net wealth of USD 89,658, the survey's
 average, which counts household goods.

@@ -9,8 +9,11 @@ of the debt that exists, and no unpaid tax or social security at all.
 | | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest fifth | -12,900 | **-5,300** | +3,200 |
-| Poorest tenth, modelled | -24,800 | **-11,600** | +2,600 |
-| Second tenth, modelled | -12,300 | **+1,000** | +15,100 |
+| Poorest tenth, modelled | -27,400 | **-12,500** | +2,600 |
+| Second tenth, modelled | -12,300 | **+1,900** | +15,700 |
+
+**The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
+and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
 Euros per household, 2025. The range is wide because nobody publishes which households owe Greece's unpaid tax. The fifth is **grade C**,
 the tenths **grade D**.
@@ -37,7 +40,7 @@ Non-mortgage debt per household:
 - ECB distributional accounts, poorest half, second quarter of 2025: EUR 2,250.
 
 The gap is EUR 1,630 per household of the poorest half. **Shallow:** evenly over the poorest half. **Deep:** all of it on the poorest fifth
-(EUR 4,100). **Central:** the midpoint (EUR 2,900). Both tenths take the fifth's adjustment.
+(EUR 4,100). **Central:** the midpoint (EUR 2,900). The two tenths split it (above).
 
 **Mortgages are not adjusted.** The accounts put the poorest half's mortgages at EUR 7,200 per household; the survey's all-household average
 is EUR 4,500, and nothing is published for the poorest half. This probably leaves our figures too high.

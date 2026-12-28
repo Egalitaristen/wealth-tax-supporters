@@ -9,7 +9,7 @@ WID ranks adults with wealth split equally; the survey ranks households.
 | The deepest the 2017 survey's limits allow for its poorest tenth | -0.7% |
 | Survey 2017: households below zero | 2.4% |
 | Survey 2023: households below zero | 0.9% |
-| Our central estimate of the poorest tenth's share, 2023 | -0.11% |
+| Our central estimate of the poorest tenth's share, 2023 | -0.24% |
 
 ## 1. WID's poorest tenth is far deeper than the survey it starts from
 

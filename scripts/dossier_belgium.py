@@ -11,6 +11,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
+import tenth_debt_step
 import tenth_step
 
 ROOT = Path(__file__).resolve().parent.parent / "inequality"
@@ -46,15 +47,6 @@ def studies():
         yield dict(table="CSB 2020/02", year=2017, group=group, item=item, measure=measure, value=value)
 
 
-def french_share():
-    """No Belgian source splits debt by tenth. The poorest tenth's part of the two poorest tenths' consumer debt, as in France (2015)."""
-    with open(ROOT / "france" / "figures.csv", encoding="utf-8", newline="") as f:
-        fr = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "RPM2018 overview"}
-    owed = [fr[g, "Debt"] * sum(fr[g, f"Debt: {p}"] for p in ("vehicle", "refinancing", "other personal or consumer")) / 100
-            for g in ("net tenth 1", "net tenth 2")]
-    return owed[0] / sum(owed)
-
-
 def accounts(text):
     for r in csv.DictReader(io.StringIO(text)):
         if r["OBS_VALUE"] and r["UNIT_MEASURE"] in ("EUR", "EUR_R_NH", "PT", "EUR_T"):
@@ -85,7 +77,7 @@ def estimate(figures):
             if fifth == "0-20%":
                 poorest[step] = (row["deepest"], row["central"], row["shallowest"])
             yield row
-    yield from tenth_step.rows("BE", 2023, poorest, tenth_step.by_size(poorest, french_share()))
+    yield from tenth_step.rows("BE", 2023, poorest, tenth_step.by_size(poorest, tenth_debt_step.share()))
     print(f"accounts: all {everyone:.0f}, poorest half {half:.0f}; survey {survey:.0f} per household")
 
 

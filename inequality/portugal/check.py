@@ -7,6 +7,7 @@ HERE = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE.parent.parent / "scripts"))
 import arrears_step  # noqa: E402
+import tenth_debt_step  # noqa: E402
 import sole_trader_step  # noqa: E402
 import wid_scaling_portugal as sim  # noqa: E402
 
@@ -79,6 +80,8 @@ if abs(float(trace["fitted to WID's share"]["poorest_tenth"]) - float(trace["WID
 
 problems += arrears_step.check("portugal", estimate)  # unpaid tax, by the one rule for every country
 problems += sole_trader_step.check("portugal", estimate)  # sole traders\' loans, shallow end only
+
+problems += tenth_debt_step.check("portugal", estimate)  # the two tenths' missed debt
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]

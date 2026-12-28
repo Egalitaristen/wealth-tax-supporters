@@ -46,12 +46,12 @@ valuables. In 2017, 3.5% of households owed more than they owned and a tenth had
 
 | EUR per household | Deepest | Central | Shallowest |
 |---|---|---|---|
-| Poorest tenth | -19,900 | **-8,600** | +3,600 |
-| Second tenth | +1,900 | **+12,800** | +23,800 |
+| Poorest tenth | -20,100 | **-8,700** | +3,600 |
+| Second tenth | +1,900 | **+12,900** | +23,800 |
 
-The same steps as for the fifth, except the debt. No Belgian source splits it by tenth. **Borrowed assumption:** the poorest tenth has 78%
-of the two tenths' consumer debt, as in France in 2015. Each size of the missed debt is taken either evenly or split that way; the deepest
-and shallowest cases take whichever goes further, and the centre is halfway.
+The same steps as for the fifth, except the debt. No Belgian source splits it by tenth. **Borrowed assumption:** the poorest tenth has 81%
+of the two tenths' debt, the median of the countries that publish it (`../tenth_debt.md`). Each size of the missed debt is taken either
+evenly or split that way; the deepest and shallowest cases take whichever goes further, and the centre is halfway.
 
 **The range crosses zero.** The centre is below it.
 

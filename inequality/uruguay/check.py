@@ -5,6 +5,11 @@ import json
 import sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "scripts"))
+import tenth_debt_step  # noqa: E402
+import tenth_step  # noqa: E402
+
 HERE = Path(__file__).resolve().parent
 read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
 figures = read("figures.csv")
@@ -46,8 +51,11 @@ goods = (-2 * report("household equipment", "median, US dollars", "0-20%"), -600
 steps = {"0-20%": "Published by the survey", "0-10%": "Modelled from the survey's limits", "10-20%": "Modelled from the survey's limits"}
 
 made = []
+owed = [round(v / 100) * 100 + 0.0 for v in (-missed, -missed / 2, 0.0)]
+# the two tenths take the shared rule's split of the fifth's missed debt (inequality/tenth_debt.md)
+split = tenth_step.by_size({tenth_step.DEBT: owed}, tenth_debt_step.share())
 for group, values in start.items():
-    rows = [(steps[group], values), ("Household goods and art removed", goods), ("Debt the survey misses", (-missed, -missed / 2, 0.0))]
+    rows = [(steps[group], values), ("Household goods and art removed", goods), ("Debt the survey misses", split.get(group, owed))]
     rounded = [(label, [round(v / 100) * 100 + 0.0 for v in vs]) for label, vs in rows]
     for label, vs in rounded:
         made.append([2014, group, label, *vs])

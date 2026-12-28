@@ -4,8 +4,8 @@ WID ranks adults with wealth split equally; the survey ranks households.
 
 | | Survey 2023 | WID 2023 | WID 2017 |
 |---|---|---|---|
-| Poorest tenth, average | -EUR 56,000 per household, modelled (limits -48,900 to -27,700) | -EUR 7,300 per adult | -EUR 5,300 |
-| Second tenth, average | -EUR 4,200, modelled | +EUR 1,200 | +EUR 900 |
+| Poorest tenth, average | -EUR 61,100 per household, modelled (limits -48,900 to -27,700) | -EUR 7,300 per adult | -EUR 5,300 |
+| Second tenth, average | +EUR 900, modelled | +EUR 1,200 | +EUR 900 |
 | Richest tenth, share | 43% | 67% | 67% |
 
 ## 1. WID counts more adults than there are people
