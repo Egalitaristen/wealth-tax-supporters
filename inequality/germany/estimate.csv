@@ -1,4 +1,4 @@
-year,fifth,step,deepest,central,shallowest
+year,group,step,deepest,central,shallowest
 2023,0-20%,Published by the survey,-10700.0,-10700.0,-10700.0
 2023,0-20%,Private pensions and life insurance removed,-900.0,-900.0,-900.0
 2023,0-20%,Jewellery and other valuables removed,-300.0,-300.0,-300.0
@@ -13,3 +13,17 @@ year,fifth,step,deepest,central,shallowest
 2023,20-40%,Sole traders' business loans taken back out,0.0,0.0,2000.0
 2023,20-40%,Unpaid tax and social security of individuals,-400.0,-200.0,0.0
 2023,20-40%,Our estimate,13100.0,14400.0,17600.0
+2023,0-10%,Modelled from the survey's limits,-28500.0,-25400.0,-22200.0
+2023,0-10%,Private pensions and life insurance removed,-900.0,-900.0,-900.0
+2023,0-10%,Jewellery and other valuables removed,-300.0,-300.0,-300.0
+2023,0-10%,Debt the survey misses,-14600.0,-9700.0,-4700.0
+2023,0-10%,Sole traders' business loans taken back out,0.0,0.0,3600.0
+2023,0-10%,Unpaid tax and social security of individuals,-400.0,-200.0,0.0
+2023,0-10%,Our estimate,-44700.0,-36500.0,-24500.0
+2023,10-20%,Modelled from the survey's limits,800.0,4000.0,7100.0
+2023,10-20%,Private pensions and life insurance removed,-900.0,-900.0,-900.0
+2023,10-20%,Jewellery and other valuables removed,-300.0,-300.0,-300.0
+2023,10-20%,Debt the survey misses,-4700.0,-2300.0,0.0
+2023,10-20%,Sole traders' business loans taken back out,0.0,0.0,-0.0
+2023,10-20%,Unpaid tax and social security of individuals,-400.0,-200.0,0.0
+2023,10-20%,Our estimate,-5500.0,300.0,5900.0

@@ -3,8 +3,8 @@
 **Published fifths** are the Bundesbank's household survey (PHF 2023, interviews May 2023 to February 2024). **Grade C**: debt is
 under-reported, private pensions are counted and valuables are mixed with vehicles.
 
-**Our estimate** (`estimate.csv`) for the two poorest fifths. **Grade C**: the debt step rests on a modelled national-accounts figure.
-Germany publishes no tenths, so none are shown.
+**Our estimate** (`estimate.csv`) for the two poorest fifths and tenths. **Grade C**: the debt step rests on a modelled national-accounts figure.
+The Bundesbank publishes no tenths, so the two poorest are modelled (below).
 
 ## Step 1: private pensions and life insurance out
 
@@ -44,10 +44,26 @@ found**, so none are counted. Added: deep -EUR 400, central -200. The poorest fi
 **The rule, the same in every country** (`../arrears.md`): what individuals owe on record, less what the collector has written off, spread evenly
 over all households, since nothing published says who owes it. Deep: all of it. Shallow: nothing. Central: the middle.
 
+## The poorest two tenths
+
+**Modelled, grade D.** The survey's limits put the poorest tenth's average between -EUR 28,500 and -22,200 as published (`../tenth_limits.csv`):
+a tenth of households have less than +EUR 800, a fifth less than +EUR 7,100, and the fifth averages -10,700. We start from the middle,
+-25,400, and give the second tenth what is left of the fifth, +4,000.
+
+| EUR per household, 2023 | Deepest | Central | Shallowest |
+|---|---|---|---|
+| Poorest tenth | -44,700 | **-36,500** | -24,500 |
+| Second tenth | -5,500 | **+300** | +5,900 |
+
+The same steps as for the fifth, with one difference. **The debt the survey misses is not spread evenly over the fifth.** The German household
+panel shows each tenth: in 2017 the poorest owed about EUR 13,000 of consumer loans per adult and the second at most 1,400 (DIW Weekly Report
+40/2019). So in the deep case all the fifth's share in proportion to debt falls on the poorest tenth (EUR 14,600 a household), in the shallow
+case every household gets the same (4,700), and the centre is halfway (9,700). The two tenths average to the fifth at the centre.
+
 ## Not done
 
-- The fifths are not re-ranked after the steps.
-- The estimate is not on the site's page yet, which draws tenths.
+- The fifths and tenths are not re-ranked after the steps.
+- The survey's sampling error is not in the limits.
 
 ## The top
 

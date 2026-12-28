@@ -2,7 +2,8 @@
 
 | Missing | Why it matters | Who holds it |
 |---|---|---|
-| Tenths and percentiles of net wealth | The poorest tenth cannot be seen | Bundesbank (PHF files for researchers) |
+| Tenths of net wealth from the newest survey | Our two poorest tenths are modelled from percentiles | Bundesbank (PHF files for researchers) |
+| The household panel's tenths after 2017 | Our check is from 2017 | DIW Berlin (SOEP) |
 | Debt the survey misses, by wealth group | Our largest judgement | ECB and Bundesbank (the accounts publish only the poorest half together) |
 | Vehicles apart from valuables | We borrow another country's pattern to remove them | Bundesbank (PHF files) |
 | Cars leased by households, and what they are committed to pay | To record leasing beside the headline | Not found; not yet searched in depth |

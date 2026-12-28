@@ -32,3 +32,15 @@ national accounts and rich lists, carried forward by holding each percentile's a
 ## To check
 
 1. How Albers et al. treat debts and negative wealth.
+
+## The poorest tenth on our standard and beside others
+
+| Share of all net wealth | | Year and unit |
+|---|---|---|
+| Household panel, as published (no vehicles) | -1.2% | 2017, adults |
+| Our estimate | -1.1% (-1.4% to -0.8%) | 2023, households |
+| Bundesbank survey's limits, before our steps | -0.9% to -0.7% | 2023, households |
+| World Inequality Database | -0.3% | 2025, adults, couples split |
+
+The panel and our estimate are not like for like: the panel counts adults one by one, counts private pension insurance and leaves out
+vehicles and student loans in this table. **Likely:** two surveys that agree within half a point make the sign and rough size solid.
