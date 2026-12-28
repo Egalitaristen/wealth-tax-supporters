@@ -4,7 +4,7 @@ WID ranks adults with wealth split equally; the survey ranks households.
 
 | | Survey 2023 | WID 2023 |
 |---|---|---|
-| Poorest tenth, average | -EUR 7,800 per household, modelled (limits -8,900 to +3,600) | -CZK 260,000 per adult (about -EUR 10,800) |
+| Poorest tenth, average | -EUR 9,000 per household, modelled (limits -8,900 to +3,600) | -CZK 260,000 per adult (about -EUR 10,800) |
 | Richest tenth, share | 36% | 60% |
 
 ## 1. WID has no Czech data

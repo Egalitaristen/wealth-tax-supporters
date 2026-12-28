@@ -1,0 +1,11 @@
+country,year,debt,poorest_tenth,second_tenth,unit,basis,source
+netherlands,2025,debts other than home and study loans,15.7,0.5,billion euro,registers,"Statistics Netherlands, table 83834NED"
+iceland,2025,liabilities other than mortgages,165236,5915,"as published",registers,"Statistics Iceland, table THJ09005"
+finland,2023,consumer and other loans,35343,1437,euro a household,survey and registers,"Statistics Finland, table 152a"
+germany,2017,consumer loans,13000,1400,euro an adult (second tenth at most),household panel,"DIW Weekly Report 40/2019"
+austria,2023,unsecured debt,6200,1400,euro a household,survey,"OeNB Report 2025/21"
+sweden,2007,all debts,520,125,thousand kronor a person,registers,"Statistics Sweden"
+france,2015,"vehicle, refinancing and other consumer loans",4098,1145,euro a household,survey,"INSEE, 2018 yearbook"
+hungary,2023,all loans,1962,676,billion forint,survey and accounts,"Magyar Nemzeti Bank"
+united-kingdom,2022,financial debt,20.0,13.0,billion pounds,survey,"Office for National Statistics"
+italy,2022,all debts,2659,2977,euro a household,survey records,"Bank of Italy, SHIW 2022, our tabulation"

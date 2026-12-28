@@ -4,7 +4,7 @@ WID ranks adults with wealth split equally; the survey ranks households.
 
 | 2016 | Survey | WID |
 |---|---|---|
-| Poorest tenth, share of all net wealth | about -0.9% on our central estimate | -9.58% |
+| Poorest tenth, share of all net wealth | about -1.1% on our central estimate | -9.58% |
 | Households, or people, below zero | 2.6% | not given |
 | Richest tenth, share | 41% | 61.6% |
 

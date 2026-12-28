@@ -9,8 +9,11 @@ below zero. **Grade C**: the figures count pensions and valuables, which our sta
 | | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest fifth | 12,700 | **16,300** | 20,000 |
-| Poorest tenth, modelled | -22,600 | **-1,900** | 18,900 |
-| Second tenth, modelled | 13,800 | **34,500** | 55,300 |
+| Poorest tenth, modelled | -28,900 | **-4,100** | 18,900 |
+| Second tenth, modelled | 13,800 | **36,700** | 57,700 |
+
+**The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
+and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**: the percentiles (P10
 EUR 23,000, P20 EUR 59,400) and the fifth's average put the poorest tenth between -EUR 11,200 and +EUR 23,000, and we take the middle.

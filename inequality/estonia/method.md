@@ -9,8 +9,11 @@ valuables, which our standard leaves out.
 | | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest fifth | 2,800 | **3,600** | 4,600 |
-| Poorest tenth, modelled | -14,200 | **-5,000** | 4,500 |
-| Second tenth, modelled | 2,900 | **12,200** | 21,600 |
+| Poorest tenth, modelled | -14,900 | **-5,200** | 4,500 |
+| Second tenth, modelled | 2,900 | **12,400** | 21,800 |
+
+**The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
+and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
 Euros per household, 2024. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 

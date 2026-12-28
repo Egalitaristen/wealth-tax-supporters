@@ -9,8 +9,11 @@ figures count voluntary pension plans and valuables, which our standard leaves o
 | | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest fifth | -7,600 | **-4,400** | -800 |
-| Poorest tenth, modelled | -21,400 | **-11,800** | -1,700 |
-| Second tenth, modelled | -6,700 | **+2,900** | +13,000 |
+| Poorest tenth, modelled | -26,400 | **-13,600** | -1,700 |
+| Second tenth, modelled | -6,700 | **+4,700** | +14,800 |
+
+**The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
+and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
 Euros per household, 2024. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 
@@ -36,7 +39,7 @@ Non-mortgage debt per household:
 - ECB distributional accounts, poorest half, second quarter of 2024: EUR 5,700.
 
 The gap is EUR 3,200 per household of the poorest half. **Shallow:** evenly over the poorest half. **Deep:** all of it on the poorest fifth
-(EUR 8,100). **Central:** the midpoint (EUR 5,700). Both tenths take the fifth's adjustment.
+(EUR 8,100). **Central:** the midpoint (EUR 5,700). The two tenths split it (above).
 
 **This differs from Austria's file,** whose deep case puts the whole gap on the poorest tenth. Here that would take the tenth to about
 -EUR 28,000. The accounts put this tenth's debts at 138% of its assets, so a figure that low needs about EUR 70,000 of assets, and only 3.4%

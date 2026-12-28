@@ -12,8 +12,11 @@ north of the island, under the self-declared Turkish Republic of Northern Cyprus
 | | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest fifth | -38,200 | **-30,100** | -19,900 |
-| Poorest tenth, modelled | -74,700 | **-56,000** | -35,200 |
-| Second tenth, modelled | -22,900 | **-4,200** | 16,600 |
+| Poorest tenth, modelled | -89,400 | **-61,100** | -35,200 |
+| Second tenth, modelled | -22,900 | **900** | 21,200 |
+
+**The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
+and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 

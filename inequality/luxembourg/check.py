@@ -7,6 +7,7 @@ HERE = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE.parent.parent / "scripts"))
 import arrears_step  # noqa: E402
+import tenth_debt_step  # noqa: E402
 import sole_trader_step  # noqa: E402
 
 read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
@@ -52,9 +53,11 @@ for group, values in start.items():
     mine = {s: r for (g, s), r in rows.items() if g == group}
     if not 0 <= -float(mine[pension_step]["central"]) - pensions <= 1000:
         problems.append(f"{group}: the central pension step is not the pensions plus a little for valuables")
+    # the tenths take the shared rule's split of the fifth's missed debt (inequality/tenth_debt.md)
+    owed = missed if group == "0-20%" else [-v for v in tenth_debt_step.wanted(estimate)[group]]
     for i, case in enumerate(cases):
         pension = -float(mine[pension_step][case])
-        want = values[i] - pension - missed[i] - arrears_step.per_household("luxembourg")[i]
+        want = values[i] - pension - owed[i] - arrears_step.per_household("luxembourg")[i]
         want += sole_trader_step.removed("luxembourg", estimate)[group] if case == "shallowest" else 0
         if abs(float(mine["Our estimate"][case]) - want) > 150:  # steps are rounded to the hundred
             problems.append(f"{group} {case}: figures.csv gives {want:,.0f}, estimate.csv {mine['Our estimate'][case]}")
@@ -85,6 +88,8 @@ if not fig("wid-data", "p0p10", "share of net wealth", "percent", 2017) < 4 * sh
 
 problems += arrears_step.check("luxembourg", estimate)  # unpaid tax, by the one rule for every country
 problems += sole_trader_step.check("luxembourg", estimate)  # sole traders\' loans, shallow end only
+
+problems += tenth_debt_step.check("luxembourg", estimate)  # the two tenths' missed debt
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]

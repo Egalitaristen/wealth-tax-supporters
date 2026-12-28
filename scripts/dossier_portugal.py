@@ -7,6 +7,7 @@ in below with their source.
 
 The survey publishes Portugal by fifths only. The two poorest tenths are MODELLED: the poorest is put midway between the limits that
 the published percentiles and the fifth's average allow (../tenth_limits.csv). split_check() tests that rule where tenths are known.
+Run scripts/arrears_step.py, scripts/tenth_debt_step.py and scripts/sole_trader_step.py after it: they add or change their steps.
 """
 import csv
 import io

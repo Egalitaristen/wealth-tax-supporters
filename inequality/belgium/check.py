@@ -7,6 +7,7 @@ HERE = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE.parent.parent / "scripts"))
 import sole_trader_step  # noqa: E402
+import tenth_debt_step  # noqa: E402
 
 read = lambda name: list(csv.DictReader(open(HERE / name, encoding="utf-8", newline="")))
 figures, sources, estimate = read("figures.csv"), read("sources.csv"), read("estimate.csv")
@@ -47,6 +48,8 @@ if abs((held["0-10%", "Our estimate"][1] + held["10-20%", "Our estimate"][1]) / 
     problems.append("the two tenths do not average to the fifth")
 
 problems += sole_trader_step.check("belgium", estimate)  # sole traders' loans, shallow end only
+
+problems += tenth_debt_step.check("belgium", estimate)  # the two tenths' missed debt
 
 known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
