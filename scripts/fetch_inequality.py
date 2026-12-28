@@ -313,8 +313,19 @@ def thailand():
                   100 * totals[t - 1] / sum(totals), totals[t - 1])
 
 
+def indonesia():
+    """Indonesia's survey records need a registration: tenths of net worth that scripts/indonesia_tenths.py models from published results of
+    the Indonesian Family Life Survey and lenders' totals (inequality/indonesia/figures.csv)."""
+    with open(OUT.parent / "indonesia" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "IFLS-model"}
+    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
+    for t in range(1, 11):
+        yield row("indonesia", 2014, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
+                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+
+
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

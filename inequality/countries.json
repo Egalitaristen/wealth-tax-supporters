@@ -541,5 +541,33 @@
    "Households report under a quarter of the debt lenders count, so the bottom depends on who holds the rest.",
    "The survey misses much at the top, so the top share is a floor."
   ]
+ },
+ "indonesia": {
+  "name": "Indonesia",
+  "currency": "IDR",
+  "unit": "households",
+  "kind": "Indonesia's family survey records what households own and owe, but its records need a registration we have not made. These figures are our model, built from two published studies of the survey, with the debts it misses added from lenders' totals",
+  "computed": true,
+  "modelled": true,
+  "model_note": "Modelled from published results of a 2014-15 survey",
+  "source": "Indonesian Family Life Survey 2014-15 as analysed by Thomas Soseco and others, with household credit from the Bank for International Settlements (our model)",
+  "url": "https://www.stata.com/meeting/oceania26/slides/Oceania26_Soseco.pdf",
+  "licence": "Figures quoted with source. The model is ours",
+  "definitions": {
+   "Homes": "As owners value them in the survey",
+   "Bank deposits": "Savings as households report them",
+   "Debt": "Lenders' household credit, shared over tenths as the survey's debts are",
+   "Cars and household goods": "Vehicles counted; appliances, furniture and jewellery taken out",
+   "Pensions": "Left out; the survey does not record them",
+   "Business shares": "Farm and other family businesses counted",
+   "Cash": "Not counted",
+   "Source type": "Model built on published survey results"
+  },
+  "caveats": [
+   "This is a model, not a measurement, and our lowest grade. It is rebuilt from published results, not from the survey's records.",
+   "The survey is from 2014-15 and covers about 83% of the population, in 13 provinces.",
+   "Lenders record about three times the debt households report, so the bottom depends on who holds the rest.",
+   "The survey misses much at the top, so the top share is a floor."
+  ]
  }
 }

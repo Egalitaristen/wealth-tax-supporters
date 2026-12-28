@@ -1,0 +1,9 @@
+component,standard,household_survey,deviation,effect
+"Homes, land and other property",Counted at market value,As owners value them,Built from published results,Not separable by tenth
+Farm and other family businesses,Counted,Counted,"Kept, inside the fitted curve",Not separable by tenth
+Vehicles,Counted,Counted,Kept,Not separable by tenth
+"Deposits, bonds and shares",Counted,Savings as reported; shares little recorded,No top-up,The top is understated
+"Appliances, furniture and jewellery",Left out,Counted,Taken out by how unequally owners hold them,"IDR 0.6 million a household in the poorest tenth"
+Pensions,Left out,Not recorded,None,
+Debt the survey records,Debt,"IDR 10.4 million a household",Inside the fitted curve,
+Debt the survey misses,Debt,Not recorded,"Added from lenders' household credit","IDR 5.3 million a household in the poorest tenth"
