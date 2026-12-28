@@ -1,0 +1,8 @@
+component,standard,national_balance_sheet,deviation,effect
+Dwellings and land,Counted at market value,Modelled from rents and prices,Rough,Unknown
+Vehicles,Counted,Grouped with household goods,Left out of the average and the ceiling with them,Both slightly low
+Household goods,Left out,Counted,Taken out of the average and the ceiling,None
+Business and farm assets,Counted,Counted,None,
+Debts,"All, never netted or floored",Not counted,Borrowed from eight neighbours,The whole shape of the bottom
+Unit,Household,Assets per adult,Multiplied by 2.3 adults,Money per household approximate
+Groups,Tenths,Percentile charts of gross assets,Borrowed for net wealth,The whole shape of the bottom

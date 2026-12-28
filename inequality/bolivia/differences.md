@@ -1,0 +1,12 @@
+# Bolivia: our figures and WID's
+
+WID ranks adults with a couple's wealth split equally; ours are households, and borrowed from neighbouring countries.
+
+| Share of all net wealth, 2016 | Ours | WID |
+|---|---|---|
+| Poorest tenth | -1.38% (-2.44% to +0.16%) | -1.11% |
+| Second tenth | -0.01% | 0.20% |
+
+## WID's series is filled in, not measured
+
+**Confirmed** (WID's data page): every year from 2010 to 2025 is marked as filled in (quality 0). WID's figure lies inside our range.
