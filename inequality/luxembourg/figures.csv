@@ -49,3 +49,5 @@ ECB tables 2017,2017,all,households,thousand,246.1
 wid-data,2017,p0p10,share of net wealth,percent,-1.48
 wid-data,2023,p0p10,share of net wealth,percent,-1.53
 wid-data,2023,p90p100,share of net wealth,percent,59.11
+ECB DWA,2023,D1,ADA,debt as percent of assets,131
+ECB DWA,2023,D2,ADA,debt as percent of assets,70

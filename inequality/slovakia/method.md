@@ -15,6 +15,11 @@ below zero. **Grade C**: the figures count pensions and valuables, which our sta
 **The missed debt is not spread evenly over the two tenths.** In the deep case the poorest takes 81% of their debt, in the shallow case half,
 and at the centre halfway between: what the countries that publish debt by tenth show (`../tenth_debt.md`).
 
+**The ECB's accounts point the other way, so treat the sign as unsettled.** They give the poorest tenth debts of 80% of its assets in 2023,
+and the second tenth 58%. They leave cars and valuables out and raise debts to the national accounts' total, so only the sign and the order
+compare with ours. They put the tenth above zero, where our central case is below. The debt we add for what the survey misses may be too
+large.
+
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**: the percentiles (P10
 EUR 23,000, P20 EUR 59,400) and the fifth's average put the poorest tenth between -EUR 11,200 and +EUR 23,000, and we take the middle.
 

@@ -149,3 +149,5 @@ wid-data,2025,p90p100,"share of net wealth, Romania",percent,59.0
 wid-data,2025,p0p10,"share of net wealth, Lithuania",percent,-0.91
 wid-data,2025,p0p50,"share of net wealth, Lithuania",percent,4.2
 wid-data,2025,p90p100,"share of net wealth, Lithuania",percent,58.82
+ECB DWA,2023,D1,ADA,debt as percent of assets,136
+ECB DWA,2023,D2,ADA,debt as percent of assets,57

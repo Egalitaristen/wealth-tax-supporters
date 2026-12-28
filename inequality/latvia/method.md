@@ -12,6 +12,10 @@ are below zero. **Grade C**: the figures count pensions and valuables, which our
 | Poorest tenth, modelled | -7,000 | **-2,900** | 1,300 |
 | Second tenth, modelled | 2,800 | **6,900** | 11,100 |
 
+**The ECB's accounts agree on the sign of the poorest tenth.** They give the poorest tenth debts of 159% of its assets in 2023, and the
+second tenth 29%. They leave cars and valuables out and raise debts to the national accounts' total, so only the sign and the order compare
+with ours.
+
 Euros per household, 2023. The fifth is the survey's own group, **grade C**. The tenths are modelled, **grade D**.
 
 ## What the poorest fifth has and owes
