@@ -33,3 +33,22 @@ Outside Europe the same comparison gives 100% in Chile, 99% in South Africa, 93%
 The ECB's distributional accounts point the same way. They publish debts against assets for each of the lower tenths, and in seven of
 the eight countries checked (Cyprus, Croatia, Latvia, Lithuania, Luxembourg, Slovakia and Slovenia, not Malta) the ratio is higher in
 the poorest tenth than in the second.
+
+## How much of the poorest half's debt sits in the poorest fifth
+
+Where a national gap has to be placed, twelve of our fifths are built with two cases, the same for every household of the poorest half (40% of
+it on the poorest fifth) and all of it on the poorest fifth, and the centre halfway, **70%**. The same countries show what is recorded, as the
+part of tenths one to five's debt that tenths one and two hold:
+
+| Country | Year | Debt | Poorest fifth | Poorest tenth |
+|---|---|---|---|---|
+| Sweden | 2007 | All debts | 89% | 72% |
+| Iceland | 2025 | Liabilities other than mortgages | 72% | 70% |
+| Finland | 2023 | Consumer and other loans | 71% | 69% |
+| Austria | 2023 | Unsecured debt | 68% | 56% |
+| Netherlands | 2025 | Debts other than home and study loans | 67% | 65% |
+| France | 2015 | Vehicle, refinancing and other consumer loans | 47% | 37% |
+| United Kingdom | 2020-22 | Financial debt | 41% | 25% |
+| Italy | 2022 | All debts | 11% | 5% |
+
+The medians are about 68% and 60%, so the central case's 70% is in line. All of it on the fifth, the deep case, goes beyond any of them.
