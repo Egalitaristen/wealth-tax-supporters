@@ -17,7 +17,7 @@ PLACES = {
     "russia": ("RU", "Europe", 9, 1), "netherlands": ("NL", "Europe", 5, 2), "germany": ("DE", "Europe", 6, 2), "poland": ("PL", "Europe", 7, 2),
     "latvia": ("LV", "Europe", 8, 2), "belgium": ("BE", "Europe", 4, 3), "luxembourg": ("LU", "Europe", 5, 3), "czechia": ("CZ", "Europe", 6, 3),
     "slovakia": ("SK", "Europe", 7, 3), "lithuania": ("LT", "Europe", 8, 3), "france": ("FR", "Europe", 4, 4), "switzerland": ("CH", "Europe", 5, 4),
-    "austria": ("AT", "Europe", 6, 4), "hungary": ("HU", "Europe", 7, 4), "portugal": ("PT", "Europe", 3, 5), "spain": ("ES", "Europe", 4, 5),
+    "austria": ("AT", "Europe", 6, 4), "hungary": ("HU", "Europe", 7, 4), "romania": ("RO", "Europe", 8, 4), "portugal": ("PT", "Europe", 3, 5), "spain": ("ES", "Europe", 4, 5),
     "italy": ("IT", "Europe", 5, 5), "slovenia": ("SI", "Europe", 6, 5), "croatia": ("HR", "Europe", 7, 5), "malta": ("MT", "Europe", 5, 6),
     "greece": ("GR", "Europe", 7, 6), "cyprus": ("CY", "Europe", 8, 6),
     "china": ("CN", "Asia-Pacific", 11, 2), "south-korea": ("KR", "Asia-Pacific", 12, 2), "japan": ("JP", "Asia-Pacific", 13, 2),
@@ -135,7 +135,7 @@ def bottom_country(c, fifths):
     if tenth:
         for i, (label, low, central, high) in enumerate(tenth["steps"]):
             steps.append(dict(label=label, central=central, deeper=low, shallower=high, note="", basis="", url="", bn=None))
-    summary = dict(kind="estimate", coverage="bottom", year=c["year"], currency=c["currency"], unit="households",
+    summary = dict(kind=c.get("kind", "estimate"), coverage="bottom", year=c["year"], currency=c["currency"], unit="households",
                    poorest=share(estimate[1]) if estimate else None, poorest_mean=estimate[1] if estimate else None,
                    poorest_range=[share(x) for x in estimate] if estimate and average else None,
                    fifth_mean=fifth["estimate"][1] if fifth else c["fifth"][1] if c["fifth"] else None, bottom_half=None, top10=None)
