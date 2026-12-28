@@ -21,14 +21,32 @@ summed = sum(net(g) * s for g, s in sizes.items())
 if abs(summed / net("all") - 1) > 0.01:
     problems.append(f"the fifths average {summed:.0f}, not {net('all'):.0f}")
 
-for fifth in {r["fifth"] for r in estimate}:
-    rows = {r["step"]: r for r in estimate if r["fifth"] == fifth}
+for group in {r["group"] for r in estimate}:
+    rows = {r["step"]: r for r in estimate if r["group"] == group}
     for case in ("deepest", "central", "shallowest"):
         total = sum(float(r[case]) for s, r in rows.items() if s != "Our estimate")
         if abs(total - float(rows["Our estimate"][case])) > 150:  # steps are rounded to the hundred
-            problems.append(f"{fifth} {case}: the steps add to {total:.0f}")
-    if float(rows["Published by the survey"]["central"]) != round(net(fifth), -2):
-        problems.append(f"{fifth}: the published figure is not the survey's")
+            problems.append(f"{group} {case}: the steps add to {total:.0f}")
+    if "Published by the survey" in rows and float(rows["Published by the survey"]["central"]) != round(net(group), -2):
+        problems.append(f"{group}: the published figure is not the survey's")
+
+# the two poorest tenths: the survey's limits, and the fifth's debt placed where the household panel finds it
+held = {(r["group"], r["step"]): [float(r[c]) for c in ("deepest", "central", "shallowest")] for r in estimate}
+p10, p20 = (f["PHF annex 1", "2023", p, "Net wealth", "euro"] for p in ("p10", "p20"))
+lowest, highest = 2 * net("0-20%") - p20, min(2 * net("0-20%") - p10, p10)
+middle = (lowest + highest) / 2
+start = {"0-10%": (lowest, middle, highest), "10-20%": (2 * net("0-20%") - highest, 2 * net("0-20%") - middle, 2 * net("0-20%") - lowest)}
+for group, values in start.items():
+    if any(abs(a - b) > 60 for a, b in zip(held[group, "Modelled from the survey's limits"], values)):
+        problems.append(f"{group}: the start is not what the survey's limits give")
+debt = "Debt the survey misses"
+fifth, poorest, second = held["0-20%", debt], held["0-10%", debt], held["10-20%", debt]
+if poorest[0] != 2 * fifth[0] or poorest[2] != fifth[2] or abs(poorest[1] - (poorest[0] + poorest[2]) / 2) > 60 or second[1] != 2 * fifth[1] - poorest[1]:
+    problems.append("the tenths' missed debt does not follow from the fifth's")
+if abs((held["0-10%", "Our estimate"][1] + held["10-20%", "Our estimate"][1]) / 2 - held["0-20%", "Our estimate"][1]) > 150:
+    problems.append("the two tenths do not average to the fifth")
+if not f["DIW-2019", "2017", "tenth 1", "consumer loans per adult", "euro"] > 5 * f["DIW-2019", "2017", "tenth 2", "consumer loans per adult, at most", "euro"]:
+    problems.append("the panel no longer puts the debt in the poorest tenth")
 
 problems += arrears_step.check("germany", estimate)  # unpaid tax, by the one rule for every country
 problems += sole_trader_step.check("germany", estimate)  # sole traders\' loans, shallow end only

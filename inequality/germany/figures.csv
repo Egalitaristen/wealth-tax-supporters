@@ -3055,3 +3055,17 @@ DIW SP1114,2017,survey,"Net wealth, 1st percentile (euro)",euro,-22260
 DIW SP1114,2017,survey with top sample,"Net wealth, 1st percentile (euro)",euro,-22260
 DIW SP1114,2017,survey,"Net wealth, 5th percentile (euro)",euro,-3000
 DIW SP1114,2017,survey with top sample,"Net wealth, 5th percentile (euro)",euro,-3000
+DIW-2019,2017,tenth 1,"share of net wealth, without vehicles and student loans",percent,-1.2
+DIW-2019,2017,tenth 2,"share of net wealth, without vehicles and student loans",percent,0.0
+DIW-2019,2017,tenth 3,"share of net wealth, without vehicles and student loans",percent,0.2
+DIW-2019,2017,tenth 4,"share of net wealth, without vehicles and student loans",percent,0.7
+DIW-2019,2017,tenth 5,"share of net wealth, without vehicles and student loans",percent,1.7
+DIW-2019,2017,tenth 6,"share of net wealth, without vehicles and student loans",percent,3.8
+DIW-2019,2017,tenth 7,"share of net wealth, without vehicles and student loans",percent,7.2
+DIW-2019,2017,tenth 8,"share of net wealth, without vehicles and student loans",percent,12.0
+DIW-2019,2017,tenth 9,"share of net wealth, without vehicles and student loans",percent,19.5
+DIW-2019,2017,tenth 10,"share of net wealth, without vehicles and student loans",percent,56.1
+DIW-2019,2017,tenth 1,consumer loans per adult,euro,13000
+DIW-2019,2017,tenth 2,"consumer loans per adult, at most",euro,1400
+DIW-2019,2017,all,"net wealth without vehicles and student loans, mean per adult",euro,103000
+DIW-2019,2017,all,adults below zero,percent,6.4
