@@ -47,3 +47,6 @@ Nothing is added: the office scales the debts to the national balance sheet.
 - Foreign financial assets are left out of the office's distribution (NT$480,000 of NT$6,690,000 per person). Most are probably at the top.
 - Buildings are valued at what they cost to build, and farm land at its assessed value.
 - Unpaid tax: no total for individuals has been read.
+
+**The share of all wealth** sets the poorest tenth's average against an average household's net wealth of TWD 12,158,000: the
+fifths' average on our standard, without insurance and pension reserves and household goods.

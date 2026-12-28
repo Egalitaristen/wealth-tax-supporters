@@ -59,3 +59,6 @@ household in the central case, and nothing published says who owes the missing d
 - No unpaid tax. The Union Budget publishes tax raised but not realised; not read.
 - Land is at official guideline values, which are commonly below market prices.
 - No rich list is added: this file is about the bottom.
+
+**The share of all wealth** sets the poorest tenth's average against an average household's net wealth of INR 1,891,000, the
+survey's average.

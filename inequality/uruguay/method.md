@@ -43,3 +43,6 @@ million, is from the weights of the 2012 survey.
 - Pension accounts are not among the survey's assets.
 - Debts to public bodies are counted as reported; tax office arrears have not been read.
 - Each tenth of the fifth is given the same goods and debt, though the poorest probably owes more.
+
+**The share of all wealth** sets the poorest tenth's average against an average household's net wealth of USD 89,658, the survey's
+average, which counts household goods.

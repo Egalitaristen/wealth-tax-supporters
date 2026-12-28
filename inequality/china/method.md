@@ -27,4 +27,7 @@ Family Panel Studies (CFPS). Its household records bar AI tools, so we have not 
 wealth, about CNY 332,000 a household. It covers towns and cities only, publishes no tenths, and finds debts above assets in 0.4% of
 households, where the university survey finds net wealth below zero in 4.3%.
 
+**The share of all wealth** sets the poorest tenth's average against an average household's net wealth of CNY 683,705, the same
+survey's average for 2018.
+
 Run `python inequality/china/check.py --show`.

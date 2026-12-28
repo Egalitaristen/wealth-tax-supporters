@@ -1,6 +1,7 @@
 """Checks that Taiwan's files hang together, rebuilding the estimate from figures.csv. Run: python inequality/taiwan/check.py
 With --write it rewrites estimate.csv from figures.csv."""
 import csv
+import json
 import sys
 from pathlib import Path
 
@@ -95,5 +96,9 @@ if "--show" in sys.argv:
     ours = [office("net worth, mean", g) - office("other financial assets", g) * insured - office("household equipment", g) * goods_share for g in GROUPS]
     print(f"our mean {sum(ours) / 5:,.0f}; top fifth {ours[4] / sum(ours):.1%}; bottom two fifths {sum(ours[:2]) / sum(ours):.1%}; "
           f"poorest tenth {have['0-10%', 'Our estimate'][1] / 10 / (sum(ours) / 5):.2%}, on the office's definition {first[1] / 10 / mean:.2%}")
+# the average household the poorest tenth's share of all wealth is set against (inequality/europe.json)
+entry = next(c for c in json.load(open(HERE.parent / "europe.json", encoding="utf-8")) if c["folder"] == HERE.name)
+if abs(entry["average"] - sum(office("net worth, mean", g) - office("other financial assets", g) * insured - office("household equipment", g) * goods_share for g in GROUPS) / 5) > 0.001 * entry["average"]:
+    problems.append("europe.json's average household is not what figures.csv gives")
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(read('wid.csv'))} WID values")
 raise SystemExit(1 if problems else 0)

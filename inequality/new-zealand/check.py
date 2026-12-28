@@ -1,5 +1,6 @@
 """Checks that New Zealand's files hang together, rebuilding the estimate from figures.csv. Run: python inequality/new-zealand/check.py"""
 import csv
+import json
 import sys
 from pathlib import Path
 
@@ -72,5 +73,10 @@ problems += [f"table {t} has figures but no source row" for t in sorted({r["tabl
 problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv", "figures.csv", "estimate.csv")
              if len({len(r) for r in csv.reader(open(HERE / name, encoding="utf-8", newline=""))}) != 1]
 
+# the average household the poorest tenth's share of all wealth is set against (inequality/europe.json)
+mean_of = lambda item: next(float(r["value"]) for r in figures if (r["group"], r["item"], r["measure"]) == ("all", item, "mean over all households, NZD thousand"))
+entry = next(c for c in json.load(open(HERE.parent / "europe.json", encoding="utf-8")) if c["folder"] == HERE.name)
+if abs(entry["average"] - 1000 * (mean_of("net worth") - mean_of("pension funds") - 0.8 * (mean_of("consumer durables") + mean_of("valuables")))) > 0.001 * entry["average"]:
+    problems.append("europe.json's average household is not what figures.csv gives")
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(read('wid.csv'))} WID values")
 raise SystemExit(1 if problems else 0)

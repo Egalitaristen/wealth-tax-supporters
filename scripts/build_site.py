@@ -558,6 +558,7 @@ def load_europe():
             fifth = [round((a + b) / 2) for a, b in zip(groups["tenth1"]["estimate"], groups["tenth2"]["estimate"])]
         out.append(dict(slug=c["folder"], name=c["name"], year=year, survey=c["survey"], grade=c["grade"], groups=list(groups.values()),
                         currency=c.get("currency", "EUR"), source_word=c.get("source_word", "survey"), note=c.get("note", ""), fifth=fifth, fifth_from_tenths=from_tenths,
+                        average=c.get("average"), average_basis=c.get("average_basis", ""),
                         survey_fifth=c["survey_fifth"] if "survey_fifth" in c else survey[c["code"]]))
     return out
 

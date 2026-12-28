@@ -1,5 +1,6 @@
 """Checks that the Polish files hang together, rebuilding the estimate from figures.csv. Run: python inequality/poland/check.py"""
 import csv
+import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -55,5 +56,9 @@ known = {s["id"] for s in sources}
 problems += [f"table {t} has figures but no source row" for t in sorted({r["table"] for r in figures}) if t not in known]
 problems += [f"{name}: a row has the wrong number of columns" for name in ("sources.csv", "mapping.csv", "wid.csv", "figures.csv")
              if len({len(r) for r in csv.reader(open(HERE / name, encoding="utf-8", newline=""))}) != 1]
+# the average household the poorest tenth's share of all wealth is set against (inequality/europe.json)
+entry = next(c for c in json.load(open(HERE.parent / "europe.json", encoding="utf-8")) if c["folder"] == HERE.name)
+if abs(entry["average"] - 1000 * ecb("net wealth, mean", "thousand euro")) > 0.001 * entry["average"]:
+    problems.append("europe.json's average household is not what figures.csv gives")
 print("\n".join(problems) or f"ok: {len(figures)} figures, {len(sources)} sources, {len(shares)} WID values")
 raise SystemExit(1 if problems else 0)
