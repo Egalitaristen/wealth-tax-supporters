@@ -19,7 +19,7 @@ PLACES = {
     "slovakia": ("SK", "Europe", 7, 3), "lithuania": ("LT", "Europe", 8, 3), "france": ("FR", "Europe", 4, 4), "switzerland": ("CH", "Europe", 5, 4),
     "austria": ("AT", "Europe", 6, 4), "hungary": ("HU", "Europe", 7, 4), "romania": ("RO", "Europe", 8, 4), "portugal": ("PT", "Europe", 3, 5), "spain": ("ES", "Europe", 4, 5),
     "italy": ("IT", "Europe", 5, 5), "slovenia": ("SI", "Europe", 6, 5), "croatia": ("HR", "Europe", 7, 5), "malta": ("MT", "Europe", 5, 6),
-    "greece": ("GR", "Europe", 7, 6), "cyprus": ("CY", "Europe", 8, 6),
+    "greece": ("GR", "Europe", 7, 6), "cyprus": ("CY", "Europe", 8, 6), "turkiye": ("TR", "Europe", 9, 6),
     "china": ("CN", "Asia-Pacific", 11, 2), "south-korea": ("KR", "Asia-Pacific", 12, 2), "japan": ("JP", "Asia-Pacific", 13, 2),
     "taiwan": ("TW", "Asia-Pacific", 13, 3), "india": ("IN", "Asia-Pacific", 10, 4), "thailand": ("TH", "Asia-Pacific", 11, 4),
     "indonesia": ("ID", "Asia-Pacific", 12, 5), "philippines": ("PH", "Asia-Pacific", 13, 4),

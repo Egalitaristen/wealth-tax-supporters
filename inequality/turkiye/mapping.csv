@@ -1,0 +1,10 @@
+component,standard,national_balance_sheet,deviation,effect
+Dwellings and other property,Counted at market value,Survey answers,None,
+Vehicles,Counted,Counted,None,
+Valuables,Left out,Counted,Not removed: too small at the bottom to separate,Upper limit slightly high
+Retirement savings,Left out,Voluntary pensions and whole life policies counted,Not removed: few hold them,Upper limit slightly high
+Loans to relatives and friends,"All claims and debts counted",Counted on both sides,None,
+Debts,"All, never netted or floored",All household debts,None,
+Unit,Household,Household,None,
+Year,Latest,2019-2020,Older than most countries here,Money per household is from before high inflation
+Groups,Tenths,Percentile limits only,Poorest tenth modelled,An assumption about debts
