@@ -1,0 +1,4 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+GHS W5 report,"National Bureau of Statistics of Nigeria and World Bank",General Household Survey-Panel Wave 5: survey report,https://www.nigerianstat.gov.ng/pdfuploads/GHS-Panel%20Wave%205%20-%20Survey%20Report.pdf,2023-2024,household,Home ownership; looked for net wealth and debts,used,"Ownership rates only: no loan balances, amounts or values",Terms not checked,2026-12-28
+GHS W5 records,World Bank Microdata Library,"Nigeria General Household Survey-Panel 2023-2024: records",https://microdata.worldbank.org/index.php/catalog/6410,2023-2024,household,Not used,check,"Record loans and the sale value of goods and animals; need registration, research use only",World Bank public use terms,2026-12-28
+wid-data,World Inequality Database,"Net personal wealth, shares for Nigeria",https://wid.world/data/,2010-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-28
