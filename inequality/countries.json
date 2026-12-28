@@ -569,5 +569,32 @@
    "Lenders record about three times the debt households report, so the bottom depends on who holds the rest.",
    "The survey misses much at the top, so the top share is a floor."
   ]
+ },
+ "philippines": {
+  "name": "Philippines",
+  "currency": "PHP",
+  "unit": "households",
+  "kind": "The central bank's Consumer Finance Survey asks households what they own and owe, but releases no records and no tenths. These figures are our model, built from its report, with the debts it misses added from lenders' totals",
+  "computed": true,
+  "modelled": true,
+  "model_note": "Modelled from published results: the survey releases no household records",
+  "source": "Bangko Sentral ng Pilipinas, 2021 Consumer Finance Survey (fieldwork 2022) and its report on the financial system (our model)",
+  "url": "https://www.bsp.gov.ph/Media_And_Research/Consumer%20Finance%20Survey/CFS_2021.pdf",
+  "licence": "Figures quoted with source. The model is ours",
+  "definitions": {
+   "Homes": "As owners value them in the survey",
+   "Bank deposits": "As households report them, with cash at home",
+   "Debt": "Lenders' consumer loans, placed by what each kind follows",
+   "Cars and household goods": "Vehicles counted; appliances, equipment and valuables taken out",
+   "Pensions": "Insurance savings and pensions taken out",
+   "Business shares": "Business assets counted",
+   "Cash": "Counted",
+   "Source type": "Model built on published survey results"
+  },
+  "caveats": [
+   "This is a model, not a measurement, and our lowest grade. It is rebuilt from a report, not from the survey's records.",
+   "Households report about a twentieth of the debt lenders count, so the bottom depends on who holds the rest.",
+   "Tenths are not re-sorted after the debts are added. The survey misses much at the top."
+  ]
  }
 }

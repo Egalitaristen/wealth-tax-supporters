@@ -1,0 +1,232 @@
+table,year,group,item,measure,value
+CFS-2021,2022,all households,net worth negative or zero,percent of households,1.0
+CFS-2021,2022,all households,net worth 1 to 5000,percent of households,5.8
+CFS-2021,2022,all households,net worth 5001 to 10000,percent of households,5.5
+CFS-2021,2022,all households,net worth 10001 to 25000,percent of households,9.3
+CFS-2021,2022,all households,net worth 25001 to 50000,percent of households,9.0
+CFS-2021,2022,all households,net worth 50001 to 100000,percent of households,13.6
+CFS-2021,2022,all households,net worth 100001 to 300000,percent of households,26.1
+CFS-2021,2022,all households,net worth 300001 to 450000,percent of households,7.3
+CFS-2021,2022,all households,net worth 450001 to 1000000,percent of households,10.2
+CFS-2021,2022,all households,net worth 1000001 to 1700000,percent of households,5.9
+CFS-2021,2022,all households,net worth 1700001 to 3000000,percent of households,3.2
+CFS-2021,2022,all households,net worth 3000001 to 4000000,percent of households,1.1
+CFS-2021,2022,all households,net worth above 4000000,percent of households,1.6
+CFS-2021,2022,all households,net worth unspecified,percent of households,0.4
+CFS-2021,2022,all households,net worth,"pesos, mean",435345.85
+CFS-2021,2022,all households,net worth,"pesos, median",120200
+CFS-2021,2022,bottom 30%,total assets,"pesos, mean",22562.43
+CFS-2021,2022,middle 40%,total assets,"pesos, mean",158076.08
+CFS-2021,2022,top 30%,total assets,"pesos, mean",1233694.02
+CFS-2021,2022,bottom 30%,net worth,"pesos, mean",18534.63
+CFS-2021,2022,middle 40%,net worth,"pesos, mean",154552.83
+CFS-2021,2022,top 30%,net worth,"pesos, mean",1226636.44
+CFS-2021,2022,bottom 30%,"total liabilities, those with any","pesos, mean",13347.55
+CFS-2021,2022,middle 40%,"total liabilities, those with any","pesos, mean",10368.22
+CFS-2021,2022,top 30%,"total liabilities, those with any","pesos, mean",27140.36
+CFS-2021,2022,bottom 30%,principal residence,percent of assets,16.4
+CFS-2021,2022,middle 40%,principal residence,percent of assets,58.0
+CFS-2021,2022,top 30%,principal residence,percent of assets,73.1
+CFS-2021,2022,bottom 30%,other real property,percent of assets,0.1
+CFS-2021,2022,middle 40%,other real property,percent of assets,1.8
+CFS-2021,2022,top 30%,other real property,percent of assets,7.8
+CFS-2021,2022,bottom 30%,vehicles,percent of assets,6.4
+CFS-2021,2022,middle 40%,vehicles,percent of assets,10.9
+CFS-2021,2022,top 30%,vehicles,percent of assets,6.1
+CFS-2021,2022,bottom 30%,appliances and equipment,percent of assets,58.7
+CFS-2021,2022,middle 40%,appliances and equipment,percent of assets,15.3
+CFS-2021,2022,top 30%,appliances and equipment,percent of assets,4.6
+CFS-2021,2022,bottom 30%,precious objects,percent of assets,0.3
+CFS-2021,2022,middle 40%,precious objects,percent of assets,0.4
+CFS-2021,2022,top 30%,precious objects,percent of assets,0.4
+CFS-2021,2022,bottom 30%,other non-financial,percent of assets,6.1
+CFS-2021,2022,middle 40%,other non-financial,percent of assets,3.1
+CFS-2021,2022,top 30%,other non-financial,percent of assets,1.0
+CFS-2021,2022,bottom 30%,business assets,percent of assets,1.2
+CFS-2021,2022,middle 40%,business assets,percent of assets,2.7
+CFS-2021,2022,top 30%,business assets,percent of assets,3.2
+CFS-2021,2022,bottom 30%,deposit accounts,percent of assets,3.6
+CFS-2021,2022,middle 40%,deposit accounts,percent of assets,1.9
+CFS-2021,2022,top 30%,deposit accounts,percent of assets,1.3
+CFS-2021,2022,bottom 30%,financial investments,percent of assets,1.5
+CFS-2021,2022,middle 40%,financial investments,percent of assets,0.5
+CFS-2021,2022,top 30%,financial investments,percent of assets,0.2
+CFS-2021,2022,bottom 30%,insurance and pension,percent of assets,1.7
+CFS-2021,2022,middle 40%,insurance and pension,percent of assets,4.0
+CFS-2021,2022,top 30%,insurance and pension,percent of assets,1.8
+CFS-2021,2022,bottom 30%,accounts receivable,percent of assets,1.0
+CFS-2021,2022,middle 40%,accounts receivable,percent of assets,0.2
+CFS-2021,2022,top 30%,accounts receivable,percent of assets,0.2
+CFS-2021,2022,bottom 30%,cash at home,percent of assets,2.8
+CFS-2021,2022,middle 40%,cash at home,percent of assets,1.1
+CFS-2021,2022,top 30%,cash at home,percent of assets,0.4
+CFS-2021,2022,income bottom 30%,households in net worth tenth 1,percent,14.4
+CFS-2021,2022,income bottom 30%,households in net worth tenth 2,percent,12.3
+CFS-2021,2022,income bottom 30%,households in net worth tenth 3,percent,11.6
+CFS-2021,2022,income bottom 30%,households in net worth tenth 4,percent,12.6
+CFS-2021,2022,income bottom 30%,households in net worth tenth 5,percent,10.6
+CFS-2021,2022,income bottom 30%,households in net worth tenth 6,percent,9.9
+CFS-2021,2022,income bottom 30%,households in net worth tenth 7,percent,7.7
+CFS-2021,2022,income bottom 30%,households in net worth tenth 8,percent,7.3
+CFS-2021,2022,income bottom 30%,households in net worth tenth 9,percent,6.9
+CFS-2021,2022,income bottom 30%,households in net worth tenth 10,percent,6.7
+CFS-2021,2022,income middle 40%,households in net worth tenth 1,percent,10.7
+CFS-2021,2022,income middle 40%,households in net worth tenth 2,percent,10.7
+CFS-2021,2022,income middle 40%,households in net worth tenth 3,percent,10.5
+CFS-2021,2022,income middle 40%,households in net worth tenth 4,percent,10.1
+CFS-2021,2022,income middle 40%,households in net worth tenth 5,percent,11.2
+CFS-2021,2022,income middle 40%,households in net worth tenth 6,percent,10.5
+CFS-2021,2022,income middle 40%,households in net worth tenth 7,percent,11.2
+CFS-2021,2022,income middle 40%,households in net worth tenth 8,percent,9.8
+CFS-2021,2022,income middle 40%,households in net worth tenth 9,percent,8.7
+CFS-2021,2022,income middle 40%,households in net worth tenth 10,percent,6.8
+CFS-2021,2022,income top 30%,households in net worth tenth 1,percent,4.7
+CFS-2021,2022,income top 30%,households in net worth tenth 2,percent,6.8
+CFS-2021,2022,income top 30%,households in net worth tenth 3,percent,7.8
+CFS-2021,2022,income top 30%,households in net worth tenth 4,percent,7.3
+CFS-2021,2022,income top 30%,households in net worth tenth 5,percent,7.8
+CFS-2021,2022,income top 30%,households in net worth tenth 6,percent,9.5
+CFS-2021,2022,income top 30%,households in net worth tenth 7,percent,10.7
+CFS-2021,2022,income top 30%,households in net worth tenth 8,percent,12.9
+CFS-2021,2022,income top 30%,households in net worth tenth 9,percent,14.8
+CFS-2021,2022,income top 30%,households in net worth tenth 10,percent,17.6
+CFS-2021,2022,income bottom 30%,monthly income,"pesos, mean",6545.64
+CFS-2021,2022,income middle 40%,monthly income,"pesos, mean",13571.99
+CFS-2021,2022,income top 30%,monthly income,"pesos, mean",28093.68
+CFS-2021,2022,all households,"households with any debt, past due bills counted",percent,29.3
+CFS-2021,2022,all households,households with a credit card,percent,1.1
+BSP-2022,2022,"banks, end of 2022",housing loans,million pesos,938000
+BSP-2022,2022,"banks, end of 2022",credit card receivables,million pesos,555400
+BSP-2022,2022,"banks, end of 2022",motor vehicle loans,million pesos,441000
+BSP-2022,2022,"banks, end of 2022",salary-based loans,million pesos,264400
+BSP-2022,2022,"banks, end of 2022",other consumer loans,million pesos,35100
+BSP-2022,2022,"savings and loan associations, end of 2022",loans,million pesos,252900
+PSA-2020,2020,all households,households,number,26393906
+CFS-2021,2022,all households,share of debt: credit card,percent,2.0
+CFS-2021,2022,all households,share of debt: housing loans,percent,1.5
+CFS-2021,2022,all households,share of debt: vehicle loans,percent,4.0
+CFS-2021,2022,all households,share of debt: business loans,percent,18.2
+CFS-2021,2022,all households,share of debt: other loans,percent,25.3
+CFS-2021,2022,all households,share of debt: loans of unspecified type,percent,0.7
+CFS-2021,2022,all households,share of debt: past due household bills,percent,48.4
+CFS-model,2022,all,households,number,26393906
+CFS-model,2022,tenth 1,households,number,2639391
+CFS-model,2022,tenth 1,"net worth, as published","pesos, published",3405
+CFS-model,2022,tenth 1,debt the survey records,"pesos, published",4028
+CFS-model,2022,tenth 1,debt the survey misses,"pesos, published",25698
+CFS-model,2022,tenth 1,home,pesos,1221
+CFS-model,2022,tenth 1,other property,pesos,7
+CFS-model,2022,tenth 1,vehicles,pesos,477
+CFS-model,2022,tenth 1,business assets,pesos,89
+CFS-model,2022,tenth 1,other assets,pesos,454
+CFS-model,2022,tenth 1,savings,pesos,663
+CFS-model,2022,tenth 1,debt,pesos,29725
+CFS-model,2022,tenth 1,net worth,pesos,-26813
+CFS-model,2022,tenth 2,households,number,2639391
+CFS-model,2022,tenth 2,"net worth, as published","pesos, published",13435
+CFS-model,2022,tenth 2,debt the survey records,"pesos, published",4028
+CFS-model,2022,tenth 2,debt the survey misses,"pesos, published",32317
+CFS-model,2022,tenth 2,home,pesos,2870
+CFS-model,2022,tenth 2,other property,pesos,17
+CFS-model,2022,tenth 2,vehicles,pesos,1120
+CFS-model,2022,tenth 2,business assets,pesos,210
+CFS-model,2022,tenth 2,other assets,pesos,1067
+CFS-model,2022,tenth 2,savings,pesos,1557
+CFS-model,2022,tenth 2,debt,pesos,36345
+CFS-model,2022,tenth 2,net worth,pesos,-29503
+CFS-model,2022,tenth 3,households,number,2639391
+CFS-model,2022,tenth 3,"net worth, as published","pesos, published",32964
+CFS-model,2022,tenth 3,debt the survey records,"pesos, published",4028
+CFS-model,2022,tenth 3,debt the survey misses,"pesos, published",36197
+CFS-model,2022,tenth 3,home,pesos,6079
+CFS-model,2022,tenth 3,other property,pesos,37
+CFS-model,2022,tenth 3,vehicles,pesos,2372
+CFS-model,2022,tenth 3,business assets,pesos,445
+CFS-model,2022,tenth 3,other assets,pesos,2261
+CFS-model,2022,tenth 3,savings,pesos,3299
+CFS-model,2022,tenth 3,debt,pesos,40225
+CFS-model,2022,tenth 3,net worth,pesos,-25732
+CFS-model,2022,tenth 4,households,number,2639391
+CFS-model,2022,tenth 4,"net worth, as published","pesos, published",62764
+CFS-model,2022,tenth 4,debt the survey records,"pesos, published",3523
+CFS-model,2022,tenth 4,debt the survey misses,"pesos, published",40858
+CFS-model,2022,tenth 4,home,pesos,38485
+CFS-model,2022,tenth 4,other property,pesos,1194
+CFS-model,2022,tenth 4,vehicles,pesos,7233
+CFS-model,2022,tenth 4,business assets,pesos,1792
+CFS-model,2022,tenth 4,other assets,pesos,2057
+CFS-model,2022,tenth 4,savings,pesos,2455
+CFS-model,2022,tenth 4,debt,pesos,44381
+CFS-model,2022,tenth 4,net worth,pesos,8834
+CFS-model,2022,tenth 5,households,number,2639391
+CFS-model,2022,tenth 5,"net worth, as published","pesos, published",102660
+CFS-model,2022,tenth 5,debt the survey records,"pesos, published",3523
+CFS-model,2022,tenth 5,debt the survey misses,"pesos, published",47632
+CFS-model,2022,tenth 5,home,pesos,61648
+CFS-model,2022,tenth 5,other property,pesos,1913
+CFS-model,2022,tenth 5,vehicles,pesos,11586
+CFS-model,2022,tenth 5,business assets,pesos,2870
+CFS-model,2022,tenth 5,other assets,pesos,3295
+CFS-model,2022,tenth 5,savings,pesos,3933
+CFS-model,2022,tenth 5,debt,pesos,51155
+CFS-model,2022,tenth 5,net worth,pesos,34089
+CFS-model,2022,tenth 6,households,number,2639391
+CFS-model,2022,tenth 6,"net worth, as published","pesos, published",157251
+CFS-model,2022,tenth 6,debt the survey records,"pesos, published",3523
+CFS-model,2022,tenth 6,debt the survey misses,"pesos, published",59112
+CFS-model,2022,tenth 6,home,pesos,93343
+CFS-model,2022,tenth 6,other property,pesos,2897
+CFS-model,2022,tenth 6,vehicles,pesos,17542
+CFS-model,2022,tenth 6,business assets,pesos,4345
+CFS-model,2022,tenth 6,other assets,pesos,4989
+CFS-model,2022,tenth 6,savings,pesos,5955
+CFS-model,2022,tenth 6,debt,pesos,62635
+CFS-model,2022,tenth 6,net worth,pesos,66435
+CFS-model,2022,tenth 7,households,number,2639391
+CFS-model,2022,tenth 7,"net worth, as published","pesos, published",239147
+CFS-model,2022,tenth 7,debt the survey records,"pesos, published",3523
+CFS-model,2022,tenth 7,debt the survey misses,"pesos, published",72984
+CFS-model,2022,tenth 7,home,pesos,140890
+CFS-model,2022,tenth 7,other property,pesos,4372
+CFS-model,2022,tenth 7,vehicles,pesos,26478
+CFS-model,2022,tenth 7,business assets,pesos,6559
+CFS-model,2022,tenth 7,other assets,pesos,7530
+CFS-model,2022,tenth 7,savings,pesos,8988
+CFS-model,2022,tenth 7,debt,pesos,76507
+CFS-model,2022,tenth 7,net worth,pesos,118309
+CFS-model,2022,tenth 8,households,number,2639391
+CFS-model,2022,tenth 8,"net worth, as published","pesos, published",390476
+CFS-model,2022,tenth 8,debt the survey records,"pesos, published",7058
+CFS-model,2022,tenth 8,debt the survey misses,"pesos, published",96008
+CFS-model,2022,tenth 8,home,pesos,290307
+CFS-model,2022,tenth 8,other property,pesos,30977
+CFS-model,2022,tenth 8,vehicles,pesos,24225
+CFS-model,2022,tenth 8,business assets,pesos,12708
+CFS-model,2022,tenth 8,other assets,pesos,3971
+CFS-model,2022,tenth 8,savings,pesos,8340
+CFS-model,2022,tenth 8,debt,pesos,103066
+CFS-model,2022,tenth 8,net worth,pesos,267463
+CFS-model,2022,tenth 9,households,number,2639391
+CFS-model,2022,tenth 9,"net worth, as published","pesos, published",804266
+CFS-model,2022,tenth 9,debt the survey records,"pesos, published",7058
+CFS-model,2022,tenth 9,debt the survey misses,"pesos, published",150364
+CFS-model,2022,tenth 9,home,pesos,592485
+CFS-model,2022,tenth 9,other property,pesos,63220
+CFS-model,2022,tenth 9,vehicles,pesos,49441
+CFS-model,2022,tenth 9,business assets,pesos,25936
+CFS-model,2022,tenth 9,other assets,pesos,8105
+CFS-model,2022,tenth 9,savings,pesos,17021
+CFS-model,2022,tenth 9,debt,pesos,157422
+CFS-model,2022,tenth 9,net worth,pesos,598787
+CFS-model,2022,tenth 10,households,number,2639391
+CFS-model,2022,tenth 10,"net worth, as published","pesos, published",2547089
+CFS-model,2022,tenth 10,debt the survey records,"pesos, published",7058
+CFS-model,2022,tenth 10,debt the survey misses,"pesos, published",365156
+CFS-model,2022,tenth 10,home,pesos,1865216
+CFS-model,2022,tenth 10,other property,pesos,199024
+CFS-model,2022,tenth 10,vehicles,pesos,155647
+CFS-model,2022,tenth 10,business assets,pesos,81651
+CFS-model,2022,tenth 10,other assets,pesos,25516
+CFS-model,2022,tenth 10,savings,pesos,53583
+CFS-model,2022,tenth 10,debt,pesos,372213
+CFS-model,2022,tenth 10,net worth,pesos,2008425
