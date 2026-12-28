@@ -19,11 +19,11 @@ STEP = "Share held in India, Indonesia and the Philippines"
 YEAR = 2022  # the newest of the three borrowed from
 
 
-def shares():
+def shares(peers=PEERS):
     """{country: [(deep, central, shallow) of the poorest tenth, the same of the second]} as percent of all net wealth."""
     _, details = inequality_pages.build(build_site.load_inequality(), build_site.load_europe(), build_site.load_fifths(), [])
     out = {}
-    for slug in PEERS:
+    for slug in peers:
         d = details[slug]
         if d["means"]:  # as the country's own page does it: each end's share is of the total with that tenth changed
             means, total = d["means"], sum(d["means"])
