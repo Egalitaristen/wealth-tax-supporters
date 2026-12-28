@@ -1,0 +1,8 @@
+component,standard,national_balance_sheet,deviation,effect
+Homes and land,Counted at market value,Estimated from rents,Rough,Unknown
+Financial assets,Counted,Estimated from interest and dividends,Rough,Unknown
+Vehicles,Counted,Not counted,Missing from the ceiling,Ceiling slightly low
+Business assets,Counted,Not counted,Missing from the ceiling,Ceiling slightly low
+Debts,"All, never netted or floored",Not counted,Borrowed from three neighbours,The whole shape of the bottom
+Level of wealth,Money per household,Gross wealth per person only,Shown against an average household,No ringgit figure
+Groups,Tenths,Households ranked per person,Borrowed for net wealth,The whole shape of the bottom

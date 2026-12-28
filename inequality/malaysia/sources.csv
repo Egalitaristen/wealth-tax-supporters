@@ -1,0 +1,4 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+Khalid 2011,"Muhammed Abdul Khalid, Jurnal Ekonomi Malaysia 45",Household Wealth in Malaysia: Composition and Inequality among Ethnic Groups,https://www.ukm.my/jem/wp-content/uploads/2021/06/jeko_45-8.pdf,2007,"household, ranked per person",Ceiling for the two poorest tenths,used,The only Malaysian wealth distribution read,CC BY 4.0,2026-12-28
+BNM FSR,Bank Negara Malaysia,Financial Stability Review: household debt by income group,https://www.bnm.gov.my/publications/fsr,,income group,Debts,check,The site refuses automated fetches,,2026-12-28
+wid-data,World Inequality Database,"Net personal wealth, shares for Malaysia",https://wid.world/data/,2010-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-28
