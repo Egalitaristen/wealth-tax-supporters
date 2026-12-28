@@ -3711,3 +3711,28 @@ BdF 2025,2025,households filing for debt relief,"debt excluding property loans, 
 BdF 2025,2025,households filing for debt relief,"debt excluding property loans, mean",euro,30746
 BdF 2025,2025,households filing for debt relief,total debt,million euro,5000
 BdF 2025,2025,households filing for debt relief,"consumer debt, share of total",percent,44
+RPM2018 overview,2015,net tenth 1,Net wealth,"euro, mean",-3200
+RPM2018 overview,2015,net tenth 1,Gross wealth,"euro, mean",12500
+RPM2018 overview,2015,net tenth 1,Debt,"euro, mean",15700
+RPM2018 overview,2015,net tenth 1,Households in debt,percent,38
+RPM2018 overview,2015,net tenth 1,Debt: main home,percent of the group's debt,22.9
+RPM2018 overview,2015,net tenth 1,Debt: other property or land,percent of the group's debt,39.0
+RPM2018 overview,2015,net tenth 1,Debt: major works,percent of the group's debt,2.6
+RPM2018 overview,2015,net tenth 1,Debt: vehicle,percent of the group's debt,4.0
+RPM2018 overview,2015,net tenth 1,Debt: refinancing,percent of the group's debt,5.5
+RPM2018 overview,2015,net tenth 1,Debt: other personal or consumer,percent of the group's debt,16.6
+RPM2018 overview,2015,net tenth 1,Debt: business,percent of the group's debt,9.4
+RPM2018 overview,2015,net tenth 2,Net wealth,"euro, mean",6000
+RPM2018 overview,2015,net tenth 2,Gross wealth,"euro, mean",9300
+RPM2018 overview,2015,net tenth 2,Debt,"euro, mean",3300
+RPM2018 overview,2015,net tenth 2,Households in debt,percent,27
+RPM2018 overview,2015,net tenth 2,Debt: main home,percent of the group's debt,53.6
+RPM2018 overview,2015,net tenth 2,Debt: other property or land,percent of the group's debt,9.8
+RPM2018 overview,2015,net tenth 2,Debt: major works,percent of the group's debt,0.2
+RPM2018 overview,2015,net tenth 2,Debt: vehicle,percent of the group's debt,19.7
+RPM2018 overview,2015,net tenth 2,Debt: refinancing,percent of the group's debt,6.4
+RPM2018 overview,2015,net tenth 2,Debt: other personal or consumer,percent of the group's debt,8.6
+RPM2018 overview,2015,net tenth 2,Debt: business,percent of the group's debt,1.7
+RPM2018 overview,2015,all,Households with negative net wealth,percent,2.2
+RPM2018 sheet 2.7,2015,D1,Net wealth,"euro, threshold",3000
+RPM2018 sheet 2.7,2015,D2,Net wealth,"euro, threshold",10100

@@ -2,7 +2,7 @@
 
 | Missing | Why it matters | Who holds it |
 |---|---|---|
-| Net wealth by tenth of net wealth | The poorest tenth cannot be seen | INSEE (survey files for researchers) |
+| Net wealth by tenth of net wealth after 2015 | Our poorest tenth is modelled; INSEE published the figure once, for 2015 | INSEE (survey files for researchers) |
 | Debt the survey misses, by wealth group | Our largest judgement | ECB and Banque de France (the accounts publish the poorest half together) |
 | Household goods and valuables by net wealth group | They should be left out | INSEE |
 | Cars leased by households, and what they are committed to pay | To record leasing beside the headline | Not found; not yet searched in depth |

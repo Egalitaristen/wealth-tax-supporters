@@ -1,9 +1,11 @@
-"""France's household wealth breakdowns into inequality/france/figures.csv, and our estimate for the two poorest fifths into estimate.csv.
+"""France's household wealth breakdowns into inequality/france/figures.csv, and our estimate for the two poorest fifths and tenths into
+estimate.csv.
 
 Read: INSEE's Insee Focus 371 workbook and seven tables from its 2023-2024 wealth survey (Excel, needs openpyxl), and the ECB's
 distributional wealth accounts for France (CSV). The published fifths come from ../fifths.csv (the same survey, as the ECB tabulates it).
 With a folder as argument the files are read from it instead of being fetched. The Banque de France figures are typed in from its
-2025 over-indebtedness report.
+2025 over-indebtedness report, and INSEE's figures by tenth of net wealth from the 2018 edition of Les revenus et le patrimoine des menages
+(PDF: overview, household wealth, figure 6 and its text; sheet 2.7).
 """
 import csv
 import io
@@ -12,6 +14,8 @@ import urllib.request
 from pathlib import Path
 
 import openpyxl
+
+import tenth_step
 
 ROOT = Path(__file__).resolve().parent.parent / "inequality"
 OUT = ROOT / "france"
@@ -29,6 +33,24 @@ TENTHS = ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G10"]  # tenths
 # Banque de France, over-indebtedness 2025 (households filing for debt relief)
 FILINGS = {("filings", "count"): 148013, ("debt excluding property loans, median", "euro"): 17951, ("debt excluding property loans, mean", "euro"): 30746,
            ("total debt", "million euro"): 5000, ("consumer debt, share of total", "percent"): 44}
+# INSEE, 2018 edition, survey of 2014-2015: the two poorest tenths of NET wealth. Debt by purpose is measured off the bars of figure 6
+NET_TENTHS = {"net tenth 1": (-3200, 12500, 15700, 38), "net tenth 2": (6000, 9300, 3300, 27)}  # net, gross, debt (euro); percent in debt
+PURPOSES = {"main home": (22.9, 53.6), "other property or land": (39.0, 9.8), "major works": (2.6, 0.2), "vehicle": (4.0, 19.7),
+            "refinancing": (5.5, 6.4), "other personal or consumer": (16.6, 8.6), "business": (9.4, 1.7)}
+CONSUMER = ("vehicle", "refinancing", "other personal or consumer")
+THRESHOLDS_2015 = {"D1": 3000, "D2": 10100}
+
+
+def net_tenths():
+    for i, (group, values) in enumerate(NET_TENTHS.items()):
+        for item, measure, v in zip(("Net wealth", "Gross wealth", "Debt", "Households in debt"),
+                                    ("euro, mean", "euro, mean", "euro, mean", "percent"), values):
+            yield dict(table="RPM2018 overview", year=2015, group=group, item=item, measure=measure, value=v)
+        for purpose, pair in PURPOSES.items():
+            yield dict(table="RPM2018 overview", year=2015, group=group, item=f"Debt: {purpose}", measure="percent of the group's debt", value=pair[i])
+    yield dict(table="RPM2018 overview", year=2015, group="all", item="Households with negative net wealth", measure="percent", value=2.2)
+    for group, v in THRESHOLDS_2015.items():
+        yield dict(table="RPM2018 sheet 2.7", year=2015, group=group, item="Net wealth", measure="euro, threshold", value=v)
 
 
 def fetch(url):
@@ -105,6 +127,7 @@ def estimate(figures):
     loans = -sum(dwa[(q, "F4X L", "thousand euro per household")] for q in quarters) / 4 * 1000
     gap = loans - survey_half
     published = {r["group"]: float(r["mean"]) for r in csv.DictReader(open(ROOT / "fifths.csv", encoding="utf-8")) if r["country"] == "FR"}
+    poorest = {}
     for fifth, label, tenths in (("0-20%", "Bottom 20%", TENTHS[:2]), ("20-40%", "20-40%", TENTHS[2:4])):
         as_survey = gap * sum(consumer[g] for g in tenths) / 2 / survey_half
         low, high = sorted([gap, as_survey])
@@ -114,7 +137,14 @@ def estimate(figures):
                  ("Jewellery and other valuables removed", *(-VALUABLES * VALUABLES_PATTERN[fifth],) * 3),
                  ("Debt the survey misses", -high, -(low + high) / 2, -low)]
         for item, deep, central, shallow in steps + [("Our estimate", *[sum(s[i] for s in steps) for i in (1, 2, 3)])]:
-            yield dict(year=2024, fifth=fifth, step=item, deepest=round(deep, -2) or 0, central=round(central, -2) or 0, shallowest=round(shallow, -2) or 0)
+            row = dict(year=2024, group=fifth, step=item, deepest=round(deep, -2) or 0, central=round(central, -2) or 0, shallowest=round(shallow, -2) or 0)
+            if fifth == "0-20%":
+                poorest[item] = (row["deepest"], row["central"], row["shallowest"])
+                cases = (tenth_step.hundred(gap), tenth_step.hundred(as_survey))
+            yield row
+    owed = [rows["RPM2018 overview", g, "Debt"] * sum(rows["RPM2018 overview", g, f"Debt: {p}"] for p in CONSUMER) / 100 for g in NET_TENTHS]
+    print(f"poorest fifth's consumer debt in its poorest tenth, 2015: {owed[0] / sum(owed):.0%}")
+    yield from tenth_step.rows("FR", 2024, poorest, *cases, owed[0] / sum(owed))
     print(f"bottom half: accounts {loans:.0f}, survey {survey_half:.0f}, gap {gap:.0f} per household")
 
 
@@ -144,6 +174,7 @@ def main():
     figures += list(accounts(read("dwa_fr.csv", DWA)))
     figures += [dict(table="BdF 2025", year=2025, group="households filing for debt relief", item=item, measure=unit, value=v)
                 for (item, unit), v in FILINGS.items()]
+    figures += list(net_tenths())
     OUT.mkdir(parents=True, exist_ok=True)
     write("figures.csv", [{k: r[k] for k in FIELDS} for r in figures])
     write("estimate.csv", list(estimate(figures)))
