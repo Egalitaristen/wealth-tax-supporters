@@ -324,8 +324,19 @@ def indonesia():
                   100 * totals[t - 1] / sum(totals), totals[t - 1])
 
 
+def philippines():
+    """The Philippines' survey releases no records: tenths that scripts/philippines_tenths.py models from the central bank's report
+    (inequality/philippines/figures.csv). The rows here are the published definition; adjustments.csv brings them to ours."""
+    with open(OUT.parent / "philippines" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "CFS-model"}
+    totals = [value[(f"tenth {t}", "net worth, as published")] * value[(f"tenth {t}", "households")] / 1e6 for t in range(1, 11)]
+    for t in range(1, 11):
+        yield row("philippines", 2022, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth, as published")],
+                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+
+
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia, philippines)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

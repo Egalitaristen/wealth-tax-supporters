@@ -1,0 +1,11 @@
+component,standard,consumer_finance_survey,deviation,effect
+Dwellings and other property,Counted at market value,Owner's own estimate,Self-assessed,Unknown
+Business assets,Counted at market value,Counted,Self-assessed,Likely low at the top
+Vehicles,Counted,Counted,None,
+"Household goods, jewellery, art",Left out,Counted: most of what the poorest group owns,Removed at its share of assets,Large at the bottom
+Retirement savings and life insurance,Left out,Counted as insurance and pension,Removed at its share of assets,Small
+Cash,Counted as savings,Cash kept at home counted,None,
+Debts,"All, never netted or floored",About a twentieth of lenders' consumer loans,Lenders' totals added,Large
+Unit,Household,"Primary economic unit, close to a household",None,
+Groups,Tenths,Net worth bands and three wealth groups,Tenths modelled,The least certain part
+Unpaid tax,Counted as debt,Not recorded,No total found,Not counted
