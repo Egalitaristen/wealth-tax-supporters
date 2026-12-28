@@ -29,3 +29,7 @@ China build their tenths another way.
 
 Outside Europe the same comparison gives 100% in Chile, 99% in South Africa, 93% in Japan, about 90% in Mexico, 85% in the United States,
 69% in Russia and 67% in Canada. They are not in the median.
+
+The ECB's distributional accounts point the same way. They publish debts against assets for each of the lower tenths, and in seven of
+the eight countries checked (Cyprus, Croatia, Latvia, Lithuania, Luxembourg, Slovakia and Slovenia, not Malta) the ratio is higher in
+the poorest tenth than in the second.
