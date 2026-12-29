@@ -1,0 +1,18 @@
+table,year,group,item,measure,value
+INS-2024-census,2024,all,households,number,3472188
+INS-2024-occupation,2024,all,own their home,percent of households,75
+INS-2024-occupation,2024,urban,own their home,percent of households,69
+INS-2024-occupation,2024,rural,own their home,percent of households,92
+INS-2024-occupation,2024,all,rent their home,percent of households,18
+INS-2024-occupation,2024,all,housed free,percent of households,7
+INS-2024-ownership,2024,all,built their home,percent of owners,74
+INS-2024-ownership,2024,all,inherited their home,percent of owners,17
+INS-2024-ownership,2024,all,bought from a developer,percent of owners,6
+INS-2024-ownership,2024,all,bought from a person,percent of owners,3
+INS-2024-equipment,2024,all,have a car,percent of households,29
+INS-2024-equipment,2024,urban,have a car,percent of households,33
+INS-2024-equipment,2024,rural,have a car,percent of households,19
+BCT-2025,2024,all,bank debt of individuals,million dinars (table 5),30036
+BCT-2025,2024,all,of which home loans,million dinars (table 5),13531
+BCT-2025,2025,all,bank debt of individuals,million dinars (table 5),30535
+INC-2018-press,2018,all,households repaying debts,"percent, as reported",39
