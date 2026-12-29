@@ -12,3 +12,6 @@ WID ranks adults with a couple's wealth split equally; ours are households, borr
 
 **Confirmed** (WID's data page): every year from 2010 to 2025 is marked as filled in (quality 0). We found no Venezuelan wealth survey
 for it to rest on.
+
+**WID gives Bolivia, Paraguay and Venezuela one and the same series** (poorest and richest tenths within 0.03 points in every year from
+2010 to 2024, all filled in), so it measures none of them.

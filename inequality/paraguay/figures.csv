@@ -1,0 +1,10 @@
+table,year,group,item,measure,value
+Observa-2026,2025,all,people with loans,millions (an IMF figure),2.2
+Observa-2026,2026,all,household debt to banks and cooperatives,billion guaranies,67415
+Observa-2026,2026,all,household debt to banks and cooperatives,percent of GDP,16.8
+Findex-2024,2024,adults,borrowed from a financial institution,"percent of 1,000 interviewed, unweighted",12.6
+Findex-2024,2024,adults,borrowed from family or friends,"percent of 1,000 interviewed, unweighted",22.7
+Findex-2024,2024,adults,borrowed at all,"percent of 1,000 interviewed, unweighted",54.2
+EPHC-2022-press,2022,all,people in a home their household owns,percent of people,82
+EPHC-2022-press,2022,urban,people in a home their household owns,percent of people,76
+EPHC-2022-press,2022,rural,people in a home their household owns,percent of people,86
