@@ -36,6 +36,7 @@ Who owes these debts is not published anywhere we looked. Spreading them evenly 
 | Germany | Health insurance contributions only | People paying their own | EUR 14.5bn (June 2025) | None published | 200 |
 | United Kingdom | Tax; council tax in England and Wales | Everyone (tax); households (council tax) | GBP 57.5bn and GBP 4.6bn (March 2021) | Already left out (tax); none (council tax) | GBP 500 |
 | New Zealand | Income tax; overpaid Working for Families tax credits | Individuals | NZD 2.3bn (June 2024) | Already left out | NZD 600 |
+| Singapore | Income tax, goods and services tax, property tax | Everyone | SGD 363m (2022/23) | Outstanding only | SGD 0 (100 deep) |
 | South Korea | National tax being collected; local tax | Everyone | KRW 22.5tn and KRW 11.1tn (end 2025, press) | Suspended national tax left out; not stated (local) | KRW 282,000 |
 | Japan | National tax only | Everyone | JPY 971bn (March 2025, secondary report) | Outstanding only | JPY 3,500 |
 | Norway | Claims of the Tax Administration | Everyone (press) | NOK 40bn (August 2026) | Not stated | NOK 2,900 |

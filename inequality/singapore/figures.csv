@@ -1,0 +1,70 @@
+table,year,group,item,measure,value
+MOF-B1,2023,all,property asset value,"average, SGD thousand",1121
+MOF-B1,2023,0-20%,property asset value,"average, SGD thousand",221
+MOF-B1,2023,20-40%,property asset value,"average, SGD thousand",500
+MOF-B1,2023,40-60%,property asset value,"average, SGD thousand",634
+MOF-B1,2023,60-80%,property asset value,"average, SGD thousand",861
+MOF-B1,2023,80-100%,property asset value,"average, SGD thousand",3388
+MOF-B1,2023,all,net CPF balances,"average, SGD thousand",387
+MOF-B1,2023,0-20%,net CPF balances,"average, SGD thousand",114
+MOF-B1,2023,20-40%,net CPF balances,"average, SGD thousand",199
+MOF-B1,2023,40-60%,net CPF balances,"average, SGD thousand",328
+MOF-B1,2023,60-80%,net CPF balances,"average, SGD thousand",520
+MOF-B1,2023,80-100%,net CPF balances,"average, SGD thousand",771
+MOF-B1,2023,all,other financial assets,"average, SGD thousand",401
+MOF-B1,2023,0-20%,other financial assets,"average, SGD thousand",29
+MOF-B1,2023,20-40%,other financial assets,"average, SGD thousand",68
+MOF-B1,2023,40-60%,other financial assets,"average, SGD thousand",142
+MOF-B1,2023,60-80%,other financial assets,"average, SGD thousand",330
+MOF-B1,2023,80-100%,other financial assets,"average, SGD thousand",1435
+MOF-B1,2023,all,total assets,"average, SGD thousand",1909
+MOF-B1,2023,0-20%,total assets,"average, SGD thousand",365
+MOF-B1,2023,20-40%,total assets,"average, SGD thousand",768
+MOF-B1,2023,40-60%,total assets,"average, SGD thousand",1105
+MOF-B1,2023,60-80%,total assets,"average, SGD thousand",1711
+MOF-B1,2023,80-100%,total assets,"average, SGD thousand",5595
+MOF-B1,2023,all,mortgages,"average, SGD thousand",146
+MOF-B1,2023,0-20%,mortgages,"average, SGD thousand",64
+MOF-B1,2023,20-40%,mortgages,"average, SGD thousand",97
+MOF-B1,2023,40-60%,mortgages,"average, SGD thousand",105
+MOF-B1,2023,60-80%,mortgages,"average, SGD thousand",146
+MOF-B1,2023,80-100%,mortgages,"average, SGD thousand",317
+MOF-B1,2023,all,other liabilities,"average, SGD thousand",8
+MOF-B1,2023,0-20%,other liabilities,"average, SGD thousand",8
+MOF-B1,2023,20-40%,other liabilities,"average, SGD thousand",5
+MOF-B1,2023,40-60%,other liabilities,"average, SGD thousand",6
+MOF-B1,2023,60-80%,other liabilities,"average, SGD thousand",7
+MOF-B1,2023,80-100%,other liabilities,"average, SGD thousand",13
+MOF-B1,2023,all,total liabilities,"average, SGD thousand",153
+MOF-B1,2023,0-20%,total liabilities,"average, SGD thousand",71
+MOF-B1,2023,20-40%,total liabilities,"average, SGD thousand",101
+MOF-B1,2023,40-60%,total liabilities,"average, SGD thousand",111
+MOF-B1,2023,60-80%,total liabilities,"average, SGD thousand",153
+MOF-B1,2023,80-100%,total liabilities,"average, SGD thousand",331
+MOF-B1,2023,all,total wealth,"average, SGD thousand",1755
+MOF-B1,2023,0-20%,total wealth,"average, SGD thousand",293
+MOF-B1,2023,20-40%,total wealth,"average, SGD thousand",666
+MOF-B1,2023,40-60%,total wealth,"average, SGD thousand",994
+MOF-B1,2023,60-80%,total wealth,"average, SGD thousand",1558
+MOF-B1,2023,80-100%,total wealth,"average, SGD thousand",5264
+MOF-PQ,2023,top 1%,total household wealth,"share, %",14
+MOF-PQ,2023,top 5%,total household wealth,"share, %",33
+SS-HBS,2023,all households,financial assets,"SGD million, end of June",1737359
+SS-HBS,2023,all households,currency and deposits,"SGD million, end of June",606246.1
+SS-HBS,2023,all households,shares and securities,"SGD million, end of June",297141.1
+SS-HBS,2023,all households,life insurance,"SGD million, end of June",261001.2
+SS-HBS,2023,all households,CPF,"SGD million, end of June",556495.8
+SS-HBS,2023,all households,pension funds,"SGD million, end of June",16474.8
+SS-HBS,2023,all households,residential property,"SGD million, end of June",1337894.1
+SS-HBS,2023,all households,liabilities,"SGD million, end of June",359845.3
+SS-HBS,2023,all households,mortgage loans,"SGD million, end of June",264899
+SS-HBS,2023,all households,personal loans,"SGD million, end of June",94946.2
+SS-HBS,2023,all households,motor vehicle loans,"SGD million, end of June",9744.7
+SS-HBS,2023,all households,credit and charge cards,"SGD million, end of June",13289.2
+SS-households,2024,all,resident households,thousand,1463.4
+SS-households,2024,all,resident households,"growth over 2023, %",2.7
+IRAS-2023,2023,all,"arrears of income tax, GST and property tax",SGD million,363.1
+peers,2023,Malta,poorest tenth over poorest fifth,ratio of averages,0.15
+peers,2023,United Kingdom,poorest tenth over poorest fifth,ratio of averages,0.3
+peers,2023,Lithuania,poorest tenth over poorest fifth,ratio of averages,0.36
+peers,2023,Philippines,poorest tenth over poorest fifth,ratio of averages,0.4
