@@ -1,0 +1,5 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+HCP-2024,Haut-Commissariat au Plan,Share of households that own their home (2024 census),https://www.hcp.ma/Proportion-des-menages-proprietaires-de-logement-en_a3472.html,2024,household,Home ownership,used,Official census figure,,2026-12-29
+BAM-RSF-2025,"Bank Al-Maghrib, ACAPS and AMMC","Financial Stability Report, 2025",https://www.bkam.ma/content/download/848253/9167875/RSF%202025.pdf,2025,household sector,Household debt and deposits,used,The official totals,,2026-12-29
+Findex-2024,World Bank,"Global Findex 2025 survey, Morocco 2024: variable tables",https://microdata.worldbank.org/catalog/7949,2024,adult,"Who borrows, and from whom",used,The only count of borrowers by source read,,2026-12-29
+wid-data,World Inequality Database,"Net personal wealth, shares for Morocco",https://wid.world/data/,2010-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-29

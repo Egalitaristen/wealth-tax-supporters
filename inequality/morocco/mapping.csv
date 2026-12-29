@@ -1,0 +1,8 @@
+component,standard,national_balance_sheet,deviation,effect
+Homes and land,Counted at market value,No balance sheet read,"Ownership known, no values",Shape borrowed
+Vehicles,Counted,No balance sheet read,Not read,Shape borrowed
+Financial assets,Counted,Household deposits and securities in total,No split by household,Shape borrowed
+Business assets,Counted,No balance sheet read,Not read,Shape borrowed
+Debts,"All, never netted or floored",Total household debt,No split by household,Shape borrowed
+Level of wealth,Money per household,No balance sheet read,None,Shown against an average household
+Groups,Tenths,No distribution,Borrowed,The whole shape of the bottom

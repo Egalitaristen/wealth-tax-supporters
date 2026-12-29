@@ -1,0 +1,9 @@
+table,year,group,item,measure,value
+HCP-2024,2024,all,own their home,percent of households,69.4
+BAM-RSF-2025,2025,all,household debt,billion dirhams,456
+BAM-RSF-2025,2025,all,household debt,percent of GDP,27
+BAM-RSF-2025,2025,all,home loans in household debt,percent,60
+BAM-RSF-2025,2025,all,household bank deposits,billion dirhams,935
+Findex-2024,2024,adults,borrowed from a financial institution,"percent of 1,014 interviewed, unweighted",1.5
+Findex-2024,2024,adults,borrowed from family or friends,"percent of 1,014 interviewed, unweighted",30.2
+Findex-2024,2024,adults,borrowed at all,"percent of 1,014 interviewed, unweighted",57
