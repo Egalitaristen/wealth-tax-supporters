@@ -1,0 +1,11 @@
+component,standard,household_survey,deviation,effect
+Dwellings and other property,Counted at market value,"Market value of similar homes, second quarter 2023; homes not lived in counted",None known,
+Deposits and securities,Counted,Respondents and registers,Under-reported,The national balance sheet holds about twice as much with foreigners in it
+Business assets,Counted at market value,Unlisted assets asked of respondents,Hard to value (ministry),Likely low at the top
+Vehicles,Counted,Not in the official figures,Missing,Little on the shares
+Pensions (CPF),Left out,Counted,Removed by fifth,"SGD 114,000 a household in the poorest fifth"
+Life insurance and private pensions,Left out,Counted in other financial assets,Removed by the national balance sheet's share,"SGD 6,800 a household in the poorest fifth, central"
+"Household goods, jewellery, art and valuables",Left out,Not counted,None,
+Mortgages,Counted as debt,Housing board records and bank loans respondents report,Below the national balance sheet,Unknown at the bottom
+Other debts,Counted,Asked of respondents,"Far below the national balance sheet, which counts foreigners",Not added: nothing says who owes it
+Unpaid tax and social security,Counted as debt,Not asked,Added,At most SGD 100 a household
