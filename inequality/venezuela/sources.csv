@@ -1,0 +1,5 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+Findex-2021,World Bank,"Global Financial Inclusion (Global Findex) Database 2021, Venezuela: variable tables",https://microdata.worldbank.org/catalog/4727,2021,adult,"How many borrow, and from whom",used,The only count of borrowers read,,2026-12-29
+CC-2024,Caracas Chronicles,"After Venezuela's credit crunch, Cashea, a BNPL app, is booming",https://www.caracaschronicles.com/2024/10/03/after-venezuelas-credit-crunch-cashea-a-bnpl-app-is-booming/,2014-2024,loans,Size of bank lending and of instalment apps,used,Press account of an economic consultancy's estimates,,2026-12-29
+ENCOVI-2025,Universidad Catolica Andres Bello,Encuesta Nacional sobre Condiciones de Vida 2025: presentation,https://elucabista.com/wp-content/uploads/2023/01/ENCOVI-2025_presentacion_UCAB-07-05-2026.pdf,2025,household,Number of households,used,The newest household survey read; no ownership figures in it,,2026-12-29
+wid-data,World Inequality Database,"Net personal wealth, shares for Venezuela",https://wid.world/data/,2010-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-29
