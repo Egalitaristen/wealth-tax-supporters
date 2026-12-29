@@ -596,5 +596,32 @@
    "Households report about a twentieth of the debt lenders count, so the bottom depends on who holds the rest.",
    "Tenths are not re-sorted after the debts are added. The survey misses much at the top."
   ]
+ },
+ "pakistan": {
+  "name": "Pakistan",
+  "currency": "PKR",
+  "unit": "households",
+  "kind": "A sample survey of 30,000 households, interviewed from October 2024 to June 2025",
+  "computed": true,
+  "source": "Pakistan Bureau of Statistics, Household Integrated Economic Survey 2024-25 and 2018-19 (our tabulation of the public records)",
+  "url": "https://www.pbs.gov.pk/hies/",
+  "licence": "The bureau releases the records under an open licence; only totals and averages are published here",
+  "definitions": {
+   "Homes": "Counted, at what the household expects a sale to bring",
+   "Bank deposits": "Counted, as the household's net savings",
+   "Debt": "All loans the household says it owes, from lenders or anyone else",
+   "Cars and household goods": "Vehicles counted at the price households got for them; household goods left out",
+   "Pensions": "Not counted",
+   "Business shares": "Securities, own businesses and farm animals counted",
+   "Cash": "Not asked apart from savings",
+   "Source type": "Sample survey"
+  },
+  "caveats": [
+   "Many owners’ homes have no value in the 2024-25 records; we count them at what similar owners say.",
+   "Savings are thinly reported: under a fifth of households report any.",
+   "The survey is unlikely to reach the very rich, so the top is understated.",
+   "Lenders’ totals and survey answers are not counted the same way, so the deepest case is an outer bound.",
+   "Unpaid tax is not counted: no total has been read."
+  ]
  }
 }

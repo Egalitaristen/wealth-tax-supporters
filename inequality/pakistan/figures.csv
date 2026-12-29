@@ -1,0 +1,866 @@
+table,year,group,item,measure,value
+HIES-2025,2025,all,households,number,40115426
+HIES-2025,2025,all,household records,number,30123
+HIES-2025,2025,all,people,number,240649603
+HIES-2025,2025,all,"net worth, mean",rupee,6562275
+HIES-2025,2025,all,households below zero,percent,2.61
+HIES-2025,2025,all,households with nothing or less,percent,7.41
+HIES-2025,2025,all,"net worth, p10",rupee,45000
+HIES-2025,2025,all,"net worth, p50",rupee,2545000
+HIES-2025,2025,all,"net worth, p90",rupee,13145000
+HIES-2025,2025,all,"net worth, p99",rupee,66077500
+HIES-2025,2025,all,homes,million rupee,132258054
+HIES-2025,2025,all,commercial buildings,million rupee,7259464
+HIES-2025,2025,all,non-farm land,million rupee,7324894
+HIES-2025,2025,all,farmland,million rupee,96250668
+HIES-2025,2025,all,animals,million rupee,6102667
+HIES-2025,2025,all,business,million rupee,8009098
+HIES-2025,2025,all,vehicles,million rupee,5055056
+HIES-2025,2025,all,savings,million rupee,2963048
+HIES-2025,2025,all,securities,million rupee,27545
+HIES-2025,2025,all,loans,million rupee,2002033
+HIES-2025,2025,all,net worth,million rupee,263248460
+HIES-2025,2025,all,gold,million rupee,7286160
+HIES-2025,2025,all,farmland from area,million rupee,35413676
+HIES-2025,2025,all,homes counted that the records leave without a value,million rupee,18951128
+HIES-2025,2025,all,households with loans,percent,15.7
+HIES-2025,2025,all,households with savings,percent,18.1
+HIES-2025,2025,all,households with vehicles,percent,60.1
+HIES-2025,2025,all,households with homes,percent,83.6
+HIES-2025,2025,all,households that own their home and report no value for one,percent,15.4
+HIES-2025,2025,tenth 1,households,number,4011543
+HIES-2025,2025,tenth 1,household records,number,3042
+HIES-2025,2025,tenth 1,net worth,rupee,-75390
+HIES-2025,2025,tenth 1,"net worth, all households of the group",million rupee,-302431.3
+HIES-2025,2025,tenth 1,households with loans,percent,28.8
+HIES-2025,2025,tenth 1,households below zero,percent,26.1
+HIES-2025,2025,tenth 1,households that own their home and report no value for one,percent,0.0
+HIES-2025,2025,tenth 1,homes,rupee,24092
+HIES-2025,2025,tenth 1,commercial buildings,rupee,3293
+HIES-2025,2025,tenth 1,non-farm land,rupee,1248
+HIES-2025,2025,tenth 1,farmland,rupee,4235
+HIES-2025,2025,tenth 1,animals,rupee,1447
+HIES-2025,2025,tenth 1,business,rupee,4728
+HIES-2025,2025,tenth 1,vehicles,rupee,12767
+HIES-2025,2025,tenth 1,savings,rupee,683
+HIES-2025,2025,tenth 1,securities,rupee,10
+HIES-2025,2025,tenth 1,loans,rupee,127893
+HIES-2025,2025,tenth 1,share of all loans,percent,25.63
+HIES-2025,2025,tenth 1,"gold and jewellery, not counted",rupee,33695
+HIES-2025,2025,tenth 2,households,number,4011543
+HIES-2025,2025,tenth 2,household records,number,3413
+HIES-2025,2025,tenth 2,net worth,rupee,264680
+HIES-2025,2025,tenth 2,"net worth, all households of the group",million rupee,1061773.4
+HIES-2025,2025,tenth 2,households with loans,percent,13.7
+HIES-2025,2025,tenth 2,households below zero,percent,0.0
+HIES-2025,2025,tenth 2,households that own their home and report no value for one,percent,1.2
+HIES-2025,2025,tenth 2,homes,rupee,203931
+HIES-2025,2025,tenth 2,commercial buildings,rupee,39
+HIES-2025,2025,tenth 2,non-farm land,rupee,3374
+HIES-2025,2025,tenth 2,farmland,rupee,2420
+HIES-2025,2025,tenth 2,animals,rupee,20256
+HIES-2025,2025,tenth 2,business,rupee,21007
+HIES-2025,2025,tenth 2,vehicles,rupee,26692
+HIES-2025,2025,tenth 2,savings,rupee,15103
+HIES-2025,2025,tenth 2,securities,rupee,60
+HIES-2025,2025,tenth 2,loans,rupee,28203
+HIES-2025,2025,tenth 2,share of all loans,percent,5.65
+HIES-2025,2025,tenth 2,"gold and jewellery, not counted",rupee,56851
+HIES-2025,2025,tenth 3,households,number,4011543
+HIES-2025,2025,tenth 3,household records,number,3538
+HIES-2025,2025,tenth 3,net worth,rupee,862147
+HIES-2025,2025,tenth 3,"net worth, all households of the group",million rupee,3458537.6
+HIES-2025,2025,tenth 3,households with loans,percent,15.6
+HIES-2025,2025,tenth 3,households below zero,percent,0.0
+HIES-2025,2025,tenth 3,households that own their home and report no value for one,percent,21.3
+HIES-2025,2025,tenth 3,homes,rupee,737598
+HIES-2025,2025,tenth 3,commercial buildings,rupee,1120
+HIES-2025,2025,tenth 3,non-farm land,rupee,8450
+HIES-2025,2025,tenth 3,farmland,rupee,12130
+HIES-2025,2025,tenth 3,animals,rupee,47781
+HIES-2025,2025,tenth 3,business,rupee,19150
+HIES-2025,2025,tenth 3,vehicles,rupee,58864
+HIES-2025,2025,tenth 3,savings,rupee,9945
+HIES-2025,2025,tenth 3,securities,rupee,0
+HIES-2025,2025,tenth 3,loans,rupee,32890
+HIES-2025,2025,tenth 3,share of all loans,percent,6.59
+HIES-2025,2025,tenth 3,"gold and jewellery, not counted",rupee,52237
+HIES-2025,2025,tenth 4,households,number,4011543
+HIES-2025,2025,tenth 4,household records,number,3103
+HIES-2025,2025,tenth 4,net worth,rupee,1466451
+HIES-2025,2025,tenth 4,"net worth, all households of the group",million rupee,5882728.9
+HIES-2025,2025,tenth 4,households with loans,percent,18.3
+HIES-2025,2025,tenth 4,households below zero,percent,0.0
+HIES-2025,2025,tenth 4,households that own their home and report no value for one,percent,16.9
+HIES-2025,2025,tenth 4,homes,rupee,1271902
+HIES-2025,2025,tenth 4,commercial buildings,rupee,1765
+HIES-2025,2025,tenth 4,non-farm land,rupee,15635
+HIES-2025,2025,tenth 4,farmland,rupee,36031
+HIES-2025,2025,tenth 4,animals,rupee,81696
+HIES-2025,2025,tenth 4,business,rupee,33911
+HIES-2025,2025,tenth 4,vehicles,rupee,42429
+HIES-2025,2025,tenth 4,savings,rupee,17030
+HIES-2025,2025,tenth 4,securities,rupee,0
+HIES-2025,2025,tenth 4,loans,rupee,33948
+HIES-2025,2025,tenth 4,share of all loans,percent,6.8
+HIES-2025,2025,tenth 4,"gold and jewellery, not counted",rupee,74232
+HIES-2025,2025,tenth 5,households,number,4011543
+HIES-2025,2025,tenth 5,household records,number,2916
+HIES-2025,2025,tenth 5,net worth,rupee,2153676
+HIES-2025,2025,tenth 5,"net worth, all households of the group",million rupee,8639562.8
+HIES-2025,2025,tenth 5,households with loans,percent,17.4
+HIES-2025,2025,tenth 5,households below zero,percent,0.0
+HIES-2025,2025,tenth 5,households that own their home and report no value for one,percent,21.2
+HIES-2025,2025,tenth 5,homes,rupee,1860397
+HIES-2025,2025,tenth 5,commercial buildings,rupee,4926
+HIES-2025,2025,tenth 5,non-farm land,rupee,23892
+HIES-2025,2025,tenth 5,farmland,rupee,79426
+HIES-2025,2025,tenth 5,animals,rupee,99459
+HIES-2025,2025,tenth 5,business,rupee,52031
+HIES-2025,2025,tenth 5,vehicles,rupee,48189
+HIES-2025,2025,tenth 5,savings,rupee,21949
+HIES-2025,2025,tenth 5,securities,rupee,34
+HIES-2025,2025,tenth 5,loans,rupee,36627
+HIES-2025,2025,tenth 5,share of all loans,percent,7.34
+HIES-2025,2025,tenth 5,"gold and jewellery, not counted",rupee,94320
+HIES-2025,2025,tenth 6,households,number,4011543
+HIES-2025,2025,tenth 6,household records,number,2803
+HIES-2025,2025,tenth 6,net worth,rupee,3077455
+HIES-2025,2025,tenth 6,"net worth, all households of the group",million rupee,12345340.9
+HIES-2025,2025,tenth 6,households with loans,percent,14.0
+HIES-2025,2025,tenth 6,households below zero,percent,0.0
+HIES-2025,2025,tenth 6,households that own their home and report no value for one,percent,23.3
+HIES-2025,2025,tenth 6,homes,rupee,2621579
+HIES-2025,2025,tenth 6,commercial buildings,rupee,11721
+HIES-2025,2025,tenth 6,non-farm land,rupee,29105
+HIES-2025,2025,tenth 6,farmland,rupee,174129
+HIES-2025,2025,tenth 6,animals,rupee,108769
+HIES-2025,2025,tenth 6,business,rupee,75017
+HIES-2025,2025,tenth 6,vehicles,rupee,63392
+HIES-2025,2025,tenth 6,savings,rupee,27699
+HIES-2025,2025,tenth 6,securities,rupee,126
+HIES-2025,2025,tenth 6,loans,rupee,34082
+HIES-2025,2025,tenth 6,share of all loans,percent,6.83
+HIES-2025,2025,tenth 6,"gold and jewellery, not counted",rupee,111143
+HIES-2025,2025,tenth 7,households,number,4011543
+HIES-2025,2025,tenth 7,household records,number,2861
+HIES-2025,2025,tenth 7,net worth,rupee,4281412
+HIES-2025,2025,tenth 7,"net worth, all households of the group",million rupee,17175065.3
+HIES-2025,2025,tenth 7,households with loans,percent,16.9
+HIES-2025,2025,tenth 7,households below zero,percent,0.0
+HIES-2025,2025,tenth 7,households that own their home and report no value for one,percent,16.9
+HIES-2025,2025,tenth 7,homes,rupee,3471274
+HIES-2025,2025,tenth 7,commercial buildings,rupee,19785
+HIES-2025,2025,tenth 7,non-farm land,rupee,67903
+HIES-2025,2025,tenth 7,farmland,rupee,410798
+HIES-2025,2025,tenth 7,animals,rupee,121995
+HIES-2025,2025,tenth 7,business,rupee,110830
+HIES-2025,2025,tenth 7,vehicles,rupee,85988
+HIES-2025,2025,tenth 7,savings,rupee,38278
+HIES-2025,2025,tenth 7,securities,rupee,53
+HIES-2025,2025,tenth 7,loans,rupee,45493
+HIES-2025,2025,tenth 7,share of all loans,percent,9.12
+HIES-2025,2025,tenth 7,"gold and jewellery, not counted",rupee,146625
+HIES-2025,2025,tenth 8,households,number,4011543
+HIES-2025,2025,tenth 8,household records,number,2771
+HIES-2025,2025,tenth 8,net worth,rupee,6214138
+HIES-2025,2025,tenth 8,"net worth, all households of the group",million rupee,24928281.1
+HIES-2025,2025,tenth 8,households with loans,percent,13.6
+HIES-2025,2025,tenth 8,households below zero,percent,0.0
+HIES-2025,2025,tenth 8,households that own their home and report no value for one,percent,23.3
+HIES-2025,2025,tenth 8,homes,rupee,4590635
+HIES-2025,2025,tenth 8,commercial buildings,rupee,38633
+HIES-2025,2025,tenth 8,non-farm land,rupee,104336
+HIES-2025,2025,tenth 8,farmland,rupee,969529
+HIES-2025,2025,tenth 8,animals,rupee,162268
+HIES-2025,2025,tenth 8,business,rupee,190454
+HIES-2025,2025,tenth 8,vehicles,rupee,127326
+HIES-2025,2025,tenth 8,savings,rupee,68963
+HIES-2025,2025,tenth 8,securities,rupee,170
+HIES-2025,2025,tenth 8,loans,rupee,38176
+HIES-2025,2025,tenth 8,share of all loans,percent,7.65
+HIES-2025,2025,tenth 8,"gold and jewellery, not counted",rupee,213995
+HIES-2025,2025,tenth 9,households,number,4011543
+HIES-2025,2025,tenth 9,household records,number,2835
+HIES-2025,2025,tenth 9,net worth,rupee,9738186
+HIES-2025,2025,tenth 9,"net worth, all households of the group",million rupee,39065145.9
+HIES-2025,2025,tenth 9,households with loans,percent,10.4
+HIES-2025,2025,tenth 9,households below zero,percent,0.0
+HIES-2025,2025,tenth 9,households that own their home and report no value for one,percent,15.9
+HIES-2025,2025,tenth 9,homes,rupee,5810601
+HIES-2025,2025,tenth 9,commercial buildings,rupee,145437
+HIES-2025,2025,tenth 9,non-farm land,rupee,248329
+HIES-2025,2025,tenth 9,farmland,rupee,2558710
+HIES-2025,2025,tenth 9,animals,rupee,264362
+HIES-2025,2025,tenth 9,business,rupee,385980
+HIES-2025,2025,tenth 9,vehicles,rupee,228337
+HIES-2025,2025,tenth 9,savings,rupee,140833
+HIES-2025,2025,tenth 9,securities,rupee,448
+HIES-2025,2025,tenth 9,loans,rupee,44852
+HIES-2025,2025,tenth 9,share of all loans,percent,8.99
+HIES-2025,2025,tenth 9,"gold and jewellery, not counted",rupee,304278
+HIES-2025,2025,tenth 10,households,number,4011543
+HIES-2025,2025,tenth 10,household records,number,2850
+HIES-2025,2025,tenth 10,net worth,rupee,37639998
+HIES-2025,2025,tenth 10,"net worth, all households of the group",million rupee,150994455.4
+HIES-2025,2025,tenth 10,households with loans,percent,8.6
+HIES-2025,2025,tenth 10,households below zero,percent,0.0
+HIES-2025,2025,tenth 10,households that own their home and report no value for one,percent,14.0
+HIES-2025,2025,tenth 10,homes,rupee,12377368
+HIES-2025,2025,tenth 10,commercial buildings,rupee,1582925
+HIES-2025,2025,tenth 10,non-farm land,rupee,1323681
+HIES-2025,2025,tenth 10,farmland,rupee,19746022
+HIES-2025,2025,tenth 10,animals,rupee,613243
+HIES-2025,2025,tenth 10,business,rupee,1103406
+HIES-2025,2025,tenth 10,vehicles,rupee,566144
+HIES-2025,2025,tenth 10,savings,rupee,398147
+HIES-2025,2025,tenth 10,securities,rupee,5965
+HIES-2025,2025,tenth 10,loans,rupee,76903
+HIES-2025,2025,tenth 10,share of all loans,percent,15.41
+HIES-2025,2025,tenth 10,"gold and jewellery, not counted",rupee,728924
+HIES-2025,2025,fifth 1,households,number,8023085
+HIES-2025,2025,fifth 1,household records,number,6454
+HIES-2025,2025,fifth 1,net worth,rupee,94645
+HIES-2025,2025,fifth 1,"net worth, all households of the group",million rupee,759342.1
+HIES-2025,2025,fifth 1,households with loans,percent,21.3
+HIES-2025,2025,fifth 1,households below zero,percent,13.1
+HIES-2025,2025,fifth 1,households that own their home and report no value for one,percent,0.6
+HIES-2025,2025,fifth 1,homes,rupee,114011
+HIES-2025,2025,fifth 1,commercial buildings,rupee,1666
+HIES-2025,2025,fifth 1,non-farm land,rupee,2311
+HIES-2025,2025,fifth 1,farmland,rupee,3328
+HIES-2025,2025,fifth 1,animals,rupee,10852
+HIES-2025,2025,fifth 1,business,rupee,12867
+HIES-2025,2025,fifth 1,vehicles,rupee,19729
+HIES-2025,2025,fifth 1,savings,rupee,7893
+HIES-2025,2025,fifth 1,securities,rupee,35
+HIES-2025,2025,fifth 1,loans,rupee,78048
+HIES-2025,2025,fifth 1,share of all loans,percent,31.28
+HIES-2025,2025,fifth 1,"gold and jewellery, not counted",rupee,45273
+HIES-2025,2025,fifth 2,households,number,8023085
+HIES-2025,2025,fifth 2,household records,number,6640
+HIES-2025,2025,fifth 2,net worth,rupee,1164299
+HIES-2025,2025,fifth 2,"net worth, all households of the group",million rupee,9341266.6
+HIES-2025,2025,fifth 2,households with loans,percent,16.9
+HIES-2025,2025,fifth 2,households below zero,percent,0.0
+HIES-2025,2025,fifth 2,households that own their home and report no value for one,percent,19.1
+HIES-2025,2025,fifth 2,homes,rupee,1004750
+HIES-2025,2025,fifth 2,commercial buildings,rupee,1442
+HIES-2025,2025,fifth 2,non-farm land,rupee,12042
+HIES-2025,2025,fifth 2,farmland,rupee,24080
+HIES-2025,2025,fifth 2,animals,rupee,64739
+HIES-2025,2025,fifth 2,business,rupee,26530
+HIES-2025,2025,fifth 2,vehicles,rupee,50646
+HIES-2025,2025,fifth 2,savings,rupee,13488
+HIES-2025,2025,fifth 2,securities,rupee,0
+HIES-2025,2025,fifth 2,loans,rupee,33419
+HIES-2025,2025,fifth 2,share of all loans,percent,13.39
+HIES-2025,2025,fifth 2,"gold and jewellery, not counted",rupee,63234
+HIES-2025,2025,fifth 3,households,number,8023085
+HIES-2025,2025,fifth 3,household records,number,5718
+HIES-2025,2025,fifth 3,net worth,rupee,2615565
+HIES-2025,2025,fifth 3,"net worth, all households of the group",million rupee,20984903.7
+HIES-2025,2025,fifth 3,households with loans,percent,15.7
+HIES-2025,2025,fifth 3,households below zero,percent,0.0
+HIES-2025,2025,fifth 3,households that own their home and report no value for one,percent,22.2
+HIES-2025,2025,fifth 3,homes,rupee,2240988
+HIES-2025,2025,fifth 3,commercial buildings,rupee,8323
+HIES-2025,2025,fifth 3,non-farm land,rupee,26499
+HIES-2025,2025,fifth 3,farmland,rupee,126777
+HIES-2025,2025,fifth 3,animals,rupee,104114
+HIES-2025,2025,fifth 3,business,rupee,63524
+HIES-2025,2025,fifth 3,vehicles,rupee,55791
+HIES-2025,2025,fifth 3,savings,rupee,24824
+HIES-2025,2025,fifth 3,securities,rupee,80
+HIES-2025,2025,fifth 3,loans,rupee,35354
+HIES-2025,2025,fifth 3,share of all loans,percent,14.17
+HIES-2025,2025,fifth 3,"gold and jewellery, not counted",rupee,102731
+HIES-2025,2025,fifth 4,households,number,8023085
+HIES-2025,2025,fifth 4,household records,number,5631
+HIES-2025,2025,fifth 4,net worth,rupee,5247775
+HIES-2025,2025,fifth 4,"net worth, all households of the group",million rupee,42103346.5
+HIES-2025,2025,fifth 4,households with loans,percent,15.2
+HIES-2025,2025,fifth 4,households below zero,percent,0.0
+HIES-2025,2025,fifth 4,households that own their home and report no value for one,percent,20.1
+HIES-2025,2025,fifth 4,homes,rupee,4030954
+HIES-2025,2025,fifth 4,commercial buildings,rupee,29209
+HIES-2025,2025,fifth 4,non-farm land,rupee,86120
+HIES-2025,2025,fifth 4,farmland,rupee,690164
+HIES-2025,2025,fifth 4,animals,rupee,142132
+HIES-2025,2025,fifth 4,business,rupee,150642
+HIES-2025,2025,fifth 4,vehicles,rupee,106657
+HIES-2025,2025,fifth 4,savings,rupee,53621
+HIES-2025,2025,fifth 4,securities,rupee,111
+HIES-2025,2025,fifth 4,loans,rupee,41834
+HIES-2025,2025,fifth 4,share of all loans,percent,16.77
+HIES-2025,2025,fifth 4,"gold and jewellery, not counted",rupee,180310
+HIES-2025,2025,fifth 5,households,number,8023085
+HIES-2025,2025,fifth 5,household records,number,5684
+HIES-2025,2025,fifth 5,net worth,rupee,23689092
+HIES-2025,2025,fifth 5,"net worth, all households of the group",million rupee,190059601.3
+HIES-2025,2025,fifth 5,households with loans,percent,9.5
+HIES-2025,2025,fifth 5,households below zero,percent,0.0
+HIES-2025,2025,fifth 5,households that own their home and report no value for one,percent,15.0
+HIES-2025,2025,fifth 5,homes,rupee,9093984
+HIES-2025,2025,fifth 5,commercial buildings,rupee,864181
+HIES-2025,2025,fifth 5,non-farm land,rupee,786005
+HIES-2025,2025,fifth 5,farmland,rupee,11152366
+HIES-2025,2025,fifth 5,animals,rupee,438802
+HIES-2025,2025,fifth 5,business,rupee,744693
+HIES-2025,2025,fifth 5,vehicles,rupee,397241
+HIES-2025,2025,fifth 5,savings,rupee,269490
+HIES-2025,2025,fifth 5,securities,rupee,3207
+HIES-2025,2025,fifth 5,loans,rupee,60878
+HIES-2025,2025,fifth 5,share of all loans,percent,24.4
+HIES-2025,2025,fifth 5,"gold and jewellery, not counted",rupee,516601
+HIES-2025,2025,top 1%,households,number,401154
+HIES-2025,2025,top 1%,household records,number,290
+HIES-2025,2025,top 1%,net worth,rupee,143804215
+HIES-2025,2025,top 1%,"net worth, all households of the group",million rupee,57687673.2
+HIES-2025,2025,top 1%,households with loans,percent,7.1
+HIES-2025,2025,top 1%,households below zero,percent,0.0
+HIES-2025,2025,top 1%,households that own their home and report no value for one,percent,11.1
+HIES-2025,2025,top 1%,homes,rupee,33626554
+HIES-2025,2025,top 1%,commercial buildings,rupee,8905141
+HIES-2025,2025,top 1%,non-farm land,rupee,4889514
+HIES-2025,2025,top 1%,farmland,rupee,90194015
+HIES-2025,2025,top 1%,animals,rupee,1184859
+HIES-2025,2025,top 1%,business,rupee,2944787
+HIES-2025,2025,top 1%,vehicles,rupee,1175458
+HIES-2025,2025,top 1%,savings,rupee,932431
+HIES-2025,2025,top 1%,securities,rupee,48403
+HIES-2025,2025,top 1%,loans,rupee,96947
+HIES-2025,2025,top 1%,share of all loans,percent,1.94
+HIES-2025,2025,top 1%,"gold and jewellery, not counted",rupee,884859
+HIES-2025,2025,"homes as answered, tenth 1",net worth,rupee,-95392
+HIES-2025,2025,"homes as answered, tenth 1",share of all net worth,percent,-0.16
+HIES-2025,2025,"homes as answered, tenth 2",net worth,rupee,37090
+HIES-2025,2025,"homes as answered, tenth 2",share of all net worth,percent,0.06
+HIES-2025,2025,"homes as answered, tenth 3",net worth,rupee,293158
+HIES-2025,2025,"homes as answered, tenth 3",share of all net worth,percent,0.48
+HIES-2025,2025,"homes as answered, tenth 4",net worth,rupee,887170
+HIES-2025,2025,"homes as answered, tenth 4",share of all net worth,percent,1.46
+HIES-2025,2025,"homes as answered, tenth 5",net worth,rupee,1574291
+HIES-2025,2025,"homes as answered, tenth 5",share of all net worth,percent,2.59
+HIES-2025,2025,"homes as answered, tenth 6",net worth,rupee,2446275
+HIES-2025,2025,"homes as answered, tenth 6",share of all net worth,percent,4.02
+HIES-2025,2025,"homes as answered, tenth 7",net worth,rupee,3699586
+HIES-2025,2025,"homes as answered, tenth 7",share of all net worth,percent,6.07
+HIES-2025,2025,"homes as answered, tenth 8",net worth,rupee,5623092
+HIES-2025,2025,"homes as answered, tenth 8",share of all net worth,percent,9.23
+HIES-2025,2025,"homes as answered, tenth 9",net worth,rupee,9276747
+HIES-2025,2025,"homes as answered, tenth 9",share of all net worth,percent,15.23
+HIES-2025,2025,"homes as answered, tenth 10",net worth,rupee,37156584
+HIES-2025,2025,"homes as answered, tenth 10",share of all net worth,percent,61.01
+HIES-2025,2025,"gold and jewellery counted, tenth 1",net worth,rupee,-65643
+HIES-2025,2025,"gold and jewellery counted, tenth 1",share of all net worth,percent,-0.1
+HIES-2025,2025,"gold and jewellery counted, tenth 2",net worth,rupee,326235
+HIES-2025,2025,"gold and jewellery counted, tenth 2",share of all net worth,percent,0.48
+HIES-2025,2025,"gold and jewellery counted, tenth 3",net worth,rupee,913383
+HIES-2025,2025,"gold and jewellery counted, tenth 3",share of all net worth,percent,1.35
+HIES-2025,2025,"gold and jewellery counted, tenth 4",net worth,rupee,1533247
+HIES-2025,2025,"gold and jewellery counted, tenth 4",share of all net worth,percent,2.27
+HIES-2025,2025,"gold and jewellery counted, tenth 5",net worth,rupee,2243029
+HIES-2025,2025,"gold and jewellery counted, tenth 5",share of all net worth,percent,3.33
+HIES-2025,2025,"gold and jewellery counted, tenth 6",net worth,rupee,3184469
+HIES-2025,2025,"gold and jewellery counted, tenth 6",share of all net worth,percent,4.72
+HIES-2025,2025,"gold and jewellery counted, tenth 7",net worth,rupee,4427637
+HIES-2025,2025,"gold and jewellery counted, tenth 7",share of all net worth,percent,6.57
+HIES-2025,2025,"gold and jewellery counted, tenth 8",net worth,rupee,6424048
+HIES-2025,2025,"gold and jewellery counted, tenth 8",share of all net worth,percent,9.53
+HIES-2025,2025,"gold and jewellery counted, tenth 9",net worth,rupee,10054516
+HIES-2025,2025,"gold and jewellery counted, tenth 9",share of all net worth,percent,14.91
+HIES-2025,2025,"gold and jewellery counted, tenth 10",net worth,rupee,38398130
+HIES-2025,2025,"gold and jewellery counted, tenth 10",share of all net worth,percent,56.94
+HIES-2025,2025,"vehicles left out, tenth 1",net worth,rupee,-89739
+HIES-2025,2025,"vehicles left out, tenth 1",share of all net worth,percent,-0.14
+HIES-2025,2025,"vehicles left out, tenth 2",net worth,rupee,210110
+HIES-2025,2025,"vehicles left out, tenth 2",share of all net worth,percent,0.33
+HIES-2025,2025,"vehicles left out, tenth 3",net worth,rupee,817093
+HIES-2025,2025,"vehicles left out, tenth 3",share of all net worth,percent,1.27
+HIES-2025,2025,"vehicles left out, tenth 4",net worth,rupee,1423053
+HIES-2025,2025,"vehicles left out, tenth 4",share of all net worth,percent,2.21
+HIES-2025,2025,"vehicles left out, tenth 5",net worth,rupee,2102910
+HIES-2025,2025,"vehicles left out, tenth 5",share of all net worth,percent,3.27
+HIES-2025,2025,"vehicles left out, tenth 6",net worth,rupee,3014182
+HIES-2025,2025,"vehicles left out, tenth 6",share of all net worth,percent,4.68
+HIES-2025,2025,"vehicles left out, tenth 7",net worth,rupee,4195130
+HIES-2025,2025,"vehicles left out, tenth 7",share of all net worth,percent,6.52
+HIES-2025,2025,"vehicles left out, tenth 8",net worth,rupee,6080743
+HIES-2025,2025,"vehicles left out, tenth 8",share of all net worth,percent,9.45
+HIES-2025,2025,"vehicles left out, tenth 9",net worth,rupee,9518080
+HIES-2025,2025,"vehicles left out, tenth 9",share of all net worth,percent,14.79
+HIES-2025,2025,"vehicles left out, tenth 10",net worth,rupee,37091060
+HIES-2025,2025,"vehicles left out, tenth 10",share of all net worth,percent,57.63
+HIES-2025,2025,"farmland by area left out, tenth 1",net worth,rupee,-79539
+HIES-2025,2025,"farmland by area left out, tenth 1",share of all net worth,percent,-0.14
+HIES-2025,2025,"farmland by area left out, tenth 2",net worth,rupee,257454
+HIES-2025,2025,"farmland by area left out, tenth 2",share of all net worth,percent,0.45
+HIES-2025,2025,"farmland by area left out, tenth 3",net worth,rupee,838813
+HIES-2025,2025,"farmland by area left out, tenth 3",share of all net worth,percent,1.48
+HIES-2025,2025,"farmland by area left out, tenth 4",net worth,rupee,1404855
+HIES-2025,2025,"farmland by area left out, tenth 4",share of all net worth,percent,2.47
+HIES-2025,2025,"farmland by area left out, tenth 5",net worth,rupee,2031053
+HIES-2025,2025,"farmland by area left out, tenth 5",share of all net worth,percent,3.58
+HIES-2025,2025,"farmland by area left out, tenth 6",net worth,rupee,2855678
+HIES-2025,2025,"farmland by area left out, tenth 6",share of all net worth,percent,5.03
+HIES-2025,2025,"farmland by area left out, tenth 7",net worth,rupee,3909732
+HIES-2025,2025,"farmland by area left out, tenth 7",share of all net worth,percent,6.88
+HIES-2025,2025,"farmland by area left out, tenth 8",net worth,rupee,5575929
+HIES-2025,2025,"farmland by area left out, tenth 8",share of all net worth,percent,9.82
+HIES-2025,2025,"farmland by area left out, tenth 9",net worth,rupee,8437142
+HIES-2025,2025,"farmland by area left out, tenth 9",share of all net worth,percent,14.86
+HIES-2025,2025,"farmland by area left out, tenth 10",net worth,rupee,31563689
+HIES-2025,2025,"farmland by area left out, tenth 10",share of all net worth,percent,55.57
+HIES-2025,2025,"all, as the study counts",homes against net worth,percent,52.1
+HIES-2025,2025,"all, as the study counts",land against net worth,percent,38.1
+HIES-2025,2025,"all, as the study counts","savings, securities and gold against net worth",percent,4.1
+HIES-2025,2025,"all, as the study counts",loans against net worth,percent,0.7
+HIES-2025,2025,price,motorcycle,rupee each,45000
+HIES-2025,2025,price,scooter,rupee each,45000
+HIES-2025,2025,price,car,rupee each,825000
+HIES-2025,2025,price,"van, truck or bus",rupee each,825000
+HIES-2025,2025,price,tractor,rupee each,1400000
+HIES-2025,2025,price,animal cart,rupee each,27500
+HIES-2025,2025,"price, province 1 region 1",farmland,rupee an acre,2500000
+HIES-2025,2025,"price, province 1 region 2",farmland,rupee an acre,5028000
+HIES-2025,2025,"price, province 2 region 1",farmland,rupee an acre,3000000
+HIES-2025,2025,"price, province 2 region 2",farmland,rupee an acre,3000000
+HIES-2025,2025,"price, province 3 region 1",farmland,rupee an acre,1200000
+HIES-2025,2025,"price, province 3 region 2",farmland,rupee an acre,1510000
+HIES-2025,2025,"price, province 4 region 1",farmland,rupee an acre,683333
+HIES-2025,2025,"price, province 4 region 2",farmland,rupee an acre,846667
+HIES-2019,2019,all,households,number,33338617
+HIES-2019,2019,all,household records,number,24809
+HIES-2019,2019,all,people,number,207893616
+HIES-2019,2019,all,"net worth, mean",rupee,3296132
+HIES-2019,2019,all,households below zero,percent,2.55
+HIES-2019,2019,all,households with nothing or less,percent,5.99
+HIES-2019,2019,all,"net worth, p10",rupee,46000
+HIES-2019,2019,all,"net worth, p50",rupee,1333000
+HIES-2019,2019,all,"net worth, p90",rupee,7025000
+HIES-2019,2019,all,"net worth, p99",rupee,31175000
+HIES-2019,2019,all,homes,million rupee,54983195
+HIES-2019,2019,all,commercial buildings,million rupee,2568069
+HIES-2019,2019,all,non-farm land,million rupee,1308199
+HIES-2019,2019,all,farmland,million rupee,41569175
+HIES-2019,2019,all,animals,million rupee,2701809
+HIES-2019,2019,all,business,million rupee,3610205
+HIES-2019,2019,all,vehicles,million rupee,2491041
+HIES-2019,2019,all,savings,million rupee,1905939
+HIES-2019,2019,all,securities,million rupee,9093
+HIES-2019,2019,all,loans,million rupee,1258241
+HIES-2019,2019,all,net worth,million rupee,109888485
+HIES-2019,2019,all,gold,million rupee,2401610
+HIES-2019,2019,all,farmland from area,million rupee,25607183
+HIES-2019,2019,all,homes counted that the records leave without a value,million rupee,750022
+HIES-2019,2019,all,households with loans,percent,21.3
+HIES-2019,2019,all,households with savings,percent,16.0
+HIES-2019,2019,all,households with vehicles,percent,56.3
+HIES-2019,2019,all,households with homes,percent,85.5
+HIES-2019,2019,all,households that own their home and report no value for one,percent,1.4
+HIES-2019,2019,tenth 1,households,number,3333862
+HIES-2019,2019,tenth 1,household records,number,2415
+HIES-2019,2019,tenth 1,net worth,rupee,-54618
+HIES-2019,2019,tenth 1,"net worth, all households of the group",million rupee,-182089.8
+HIES-2019,2019,tenth 1,households with loans,percent,30.3
+HIES-2019,2019,tenth 1,households below zero,percent,25.5
+HIES-2019,2019,tenth 1,households that own their home and report no value for one,percent,0.0
+HIES-2019,2019,tenth 1,homes,rupee,17028
+HIES-2019,2019,tenth 1,commercial buildings,rupee,60
+HIES-2019,2019,tenth 1,non-farm land,rupee,227
+HIES-2019,2019,tenth 1,farmland,rupee,1660
+HIES-2019,2019,tenth 1,animals,rupee,1625
+HIES-2019,2019,tenth 1,business,rupee,3489
+HIES-2019,2019,tenth 1,vehicles,rupee,10903
+HIES-2019,2019,tenth 1,savings,rupee,611
+HIES-2019,2019,tenth 1,securities,rupee,0
+HIES-2019,2019,tenth 1,loans,rupee,90221
+HIES-2019,2019,tenth 1,share of all loans,percent,23.91
+HIES-2019,2019,tenth 1,"gold and jewellery, not counted",rupee,26675
+HIES-2019,2019,tenth 2,households,number,3333862
+HIES-2019,2019,tenth 2,household records,number,2879
+HIES-2019,2019,tenth 2,net worth,rupee,172966
+HIES-2019,2019,tenth 2,"net worth, all households of the group",million rupee,576645.7
+HIES-2019,2019,tenth 2,households with loans,percent,22.7
+HIES-2019,2019,tenth 2,households below zero,percent,0.0
+HIES-2019,2019,tenth 2,households that own their home and report no value for one,percent,0.4
+HIES-2019,2019,tenth 2,homes,rupee,141586
+HIES-2019,2019,tenth 2,commercial buildings,rupee,0
+HIES-2019,2019,tenth 2,non-farm land,rupee,2351
+HIES-2019,2019,tenth 2,farmland,rupee,1175
+HIES-2019,2019,tenth 2,animals,rupee,13204
+HIES-2019,2019,tenth 2,business,rupee,15844
+HIES-2019,2019,tenth 2,vehicles,rupee,12239
+HIES-2019,2019,tenth 2,savings,rupee,11893
+HIES-2019,2019,tenth 2,securities,rupee,0
+HIES-2019,2019,tenth 2,loans,rupee,25325
+HIES-2019,2019,tenth 2,share of all loans,percent,6.71
+HIES-2019,2019,tenth 2,"gold and jewellery, not counted",rupee,31770
+HIES-2019,2019,tenth 3,households,number,3333862
+HIES-2019,2019,tenth 3,household records,number,2725
+HIES-2019,2019,tenth 3,net worth,rupee,426838
+HIES-2019,2019,tenth 3,"net worth, all households of the group",million rupee,1423017.9
+HIES-2019,2019,tenth 3,households with loans,percent,23.4
+HIES-2019,2019,tenth 3,households below zero,percent,0.0
+HIES-2019,2019,tenth 3,households that own their home and report no value for one,percent,1.0
+HIES-2019,2019,tenth 3,homes,rupee,366053
+HIES-2019,2019,tenth 3,commercial buildings,rupee,442
+HIES-2019,2019,tenth 3,non-farm land,rupee,4814
+HIES-2019,2019,tenth 3,farmland,rupee,6680
+HIES-2019,2019,tenth 3,animals,rupee,34293
+HIES-2019,2019,tenth 3,business,rupee,15638
+HIES-2019,2019,tenth 3,vehicles,rupee,10764
+HIES-2019,2019,tenth 3,savings,rupee,9643
+HIES-2019,2019,tenth 3,securities,rupee,2
+HIES-2019,2019,tenth 3,loans,rupee,21490
+HIES-2019,2019,tenth 3,share of all loans,percent,5.69
+HIES-2019,2019,tenth 3,"gold and jewellery, not counted",rupee,22773
+HIES-2019,2019,tenth 4,households,number,3333862
+HIES-2019,2019,tenth 4,household records,number,2534
+HIES-2019,2019,tenth 4,net worth,rupee,723167
+HIES-2019,2019,tenth 4,"net worth, all households of the group",million rupee,2410937.3
+HIES-2019,2019,tenth 4,households with loans,percent,23.4
+HIES-2019,2019,tenth 4,households below zero,percent,0.0
+HIES-2019,2019,tenth 4,households that own their home and report no value for one,percent,1.3
+HIES-2019,2019,tenth 4,homes,rupee,598128
+HIES-2019,2019,tenth 4,commercial buildings,rupee,1352
+HIES-2019,2019,tenth 4,non-farm land,rupee,7012
+HIES-2019,2019,tenth 4,farmland,rupee,21875
+HIES-2019,2019,tenth 4,animals,rupee,55050
+HIES-2019,2019,tenth 4,business,rupee,21866
+HIES-2019,2019,tenth 4,vehicles,rupee,30464
+HIES-2019,2019,tenth 4,savings,rupee,12612
+HIES-2019,2019,tenth 4,securities,rupee,0
+HIES-2019,2019,tenth 4,loans,rupee,25193
+HIES-2019,2019,tenth 4,share of all loans,percent,6.68
+HIES-2019,2019,tenth 4,"gold and jewellery, not counted",rupee,35459
+HIES-2019,2019,tenth 5,households,number,3333862
+HIES-2019,2019,tenth 5,household records,number,2467
+HIES-2019,2019,tenth 5,net worth,rupee,1091170
+HIES-2019,2019,tenth 5,"net worth, all households of the group",million rupee,3637810.4
+HIES-2019,2019,tenth 5,households with loans,percent,22.3
+HIES-2019,2019,tenth 5,households below zero,percent,0.0
+HIES-2019,2019,tenth 5,households that own their home and report no value for one,percent,2.3
+HIES-2019,2019,tenth 5,homes,rupee,850347
+HIES-2019,2019,tenth 5,commercial buildings,rupee,3511
+HIES-2019,2019,tenth 5,non-farm land,rupee,13191
+HIES-2019,2019,tenth 5,farmland,rupee,79721
+HIES-2019,2019,tenth 5,animals,rupee,67267
+HIES-2019,2019,tenth 5,business,rupee,35955
+HIES-2019,2019,tenth 5,vehicles,rupee,43010
+HIES-2019,2019,tenth 5,savings,rupee,22600
+HIES-2019,2019,tenth 5,securities,rupee,97
+HIES-2019,2019,tenth 5,loans,rupee,24529
+HIES-2019,2019,tenth 5,share of all loans,percent,6.5
+HIES-2019,2019,tenth 5,"gold and jewellery, not counted",rupee,46974
+HIES-2019,2019,tenth 6,households,number,3333862
+HIES-2019,2019,tenth 6,household records,number,2457
+HIES-2019,2019,tenth 6,net worth,rupee,1632636
+HIES-2019,2019,tenth 6,"net worth, all households of the group",million rupee,5442982.3
+HIES-2019,2019,tenth 6,households with loans,percent,22.5
+HIES-2019,2019,tenth 6,households below zero,percent,0.0
+HIES-2019,2019,tenth 6,households that own their home and report no value for one,percent,2.0
+HIES-2019,2019,tenth 6,homes,rupee,1242473
+HIES-2019,2019,tenth 6,commercial buildings,rupee,7375
+HIES-2019,2019,tenth 6,non-farm land,rupee,19511
+HIES-2019,2019,tenth 6,farmland,rupee,197799
+HIES-2019,2019,tenth 6,animals,rupee,64750
+HIES-2019,2019,tenth 6,business,rupee,53731
+HIES-2019,2019,tenth 6,vehicles,rupee,51941
+HIES-2019,2019,tenth 6,savings,rupee,28873
+HIES-2019,2019,tenth 6,securities,rupee,90
+HIES-2019,2019,tenth 6,loans,rupee,33907
+HIES-2019,2019,tenth 6,share of all loans,percent,8.98
+HIES-2019,2019,tenth 6,"gold and jewellery, not counted",rupee,53991
+HIES-2019,2019,tenth 7,households,number,3333862
+HIES-2019,2019,tenth 7,household records,number,2403
+HIES-2019,2019,tenth 7,net worth,rupee,2326883
+HIES-2019,2019,tenth 7,"net worth, all households of the group",million rupee,7757507.6
+HIES-2019,2019,tenth 7,households with loans,percent,21.1
+HIES-2019,2019,tenth 7,households below zero,percent,0.0
+HIES-2019,2019,tenth 7,households that own their home and report no value for one,percent,2.0
+HIES-2019,2019,tenth 7,homes,rupee,1641039
+HIES-2019,2019,tenth 7,commercial buildings,rupee,15237
+HIES-2019,2019,tenth 7,non-farm land,rupee,22949
+HIES-2019,2019,tenth 7,farmland,rupee,442523
+HIES-2019,2019,tenth 7,animals,rupee,79476
+HIES-2019,2019,tenth 7,business,rupee,66625
+HIES-2019,2019,tenth 7,vehicles,rupee,54291
+HIES-2019,2019,tenth 7,savings,rupee,34831
+HIES-2019,2019,tenth 7,securities,rupee,55
+HIES-2019,2019,tenth 7,loans,rupee,30143
+HIES-2019,2019,tenth 7,share of all loans,percent,7.99
+HIES-2019,2019,tenth 7,"gold and jewellery, not counted",rupee,57433
+HIES-2019,2019,tenth 8,households,number,3333862
+HIES-2019,2019,tenth 8,household records,number,2354
+HIES-2019,2019,tenth 8,net worth,rupee,3405994
+HIES-2019,2019,tenth 8,"net worth, all households of the group",million rupee,11355113.1
+HIES-2019,2019,tenth 8,households with loans,percent,19.5
+HIES-2019,2019,tenth 8,households below zero,percent,0.0
+HIES-2019,2019,tenth 8,households that own their home and report no value for one,percent,2.0
+HIES-2019,2019,tenth 8,homes,rupee,2225125
+HIES-2019,2019,tenth 8,commercial buildings,rupee,26404
+HIES-2019,2019,tenth 8,non-farm land,rupee,36174
+HIES-2019,2019,tenth 8,farmland,rupee,837863
+HIES-2019,2019,tenth 8,animals,rupee,95644
+HIES-2019,2019,tenth 8,business,rupee,105950
+HIES-2019,2019,tenth 8,vehicles,rupee,69084
+HIES-2019,2019,tenth 8,savings,rupee,48181
+HIES-2019,2019,tenth 8,securities,rupee,127
+HIES-2019,2019,tenth 8,loans,rupee,38560
+HIES-2019,2019,tenth 8,share of all loans,percent,10.22
+HIES-2019,2019,tenth 8,"gold and jewellery, not counted",rupee,77351
+HIES-2019,2019,tenth 9,households,number,3333862
+HIES-2019,2019,tenth 9,household records,number,2332
+HIES-2019,2019,tenth 9,net worth,rupee,5301938
+HIES-2019,2019,tenth 9,"net worth, all households of the group",million rupee,17675926.4
+HIES-2019,2019,tenth 9,households with loans,percent,15.5
+HIES-2019,2019,tenth 9,households below zero,percent,0.0
+HIES-2019,2019,tenth 9,households that own their home and report no value for one,percent,1.6
+HIES-2019,2019,tenth 9,homes,rupee,2922066
+HIES-2019,2019,tenth 9,commercial buildings,rupee,62430
+HIES-2019,2019,tenth 9,non-farm land,rupee,67423
+HIES-2019,2019,tenth 9,farmland,rupee,1763546
+HIES-2019,2019,tenth 9,animals,rupee,146384
+HIES-2019,2019,tenth 9,business,rupee,167143
+HIES-2019,2019,tenth 9,vehicles,rupee,126525
+HIES-2019,2019,tenth 9,savings,rupee,82206
+HIES-2019,2019,tenth 9,securities,rupee,139
+HIES-2019,2019,tenth 9,loans,rupee,35924
+HIES-2019,2019,tenth 9,share of all loans,percent,9.52
+HIES-2019,2019,tenth 9,"gold and jewellery, not counted",rupee,115014
+HIES-2019,2019,tenth 10,households,number,3333862
+HIES-2019,2019,tenth 10,household records,number,2252
+HIES-2019,2019,tenth 10,net worth,rupee,17934348
+HIES-2019,2019,tenth 10,"net worth, all households of the group",million rupee,59790634.5
+HIES-2019,2019,tenth 10,households with loans,percent,12.3
+HIES-2019,2019,tenth 10,households below zero,percent,0.0
+HIES-2019,2019,tenth 10,households that own their home and report no value for one,percent,0.9
+HIES-2019,2019,tenth 10,homes,rupee,6488499
+HIES-2019,2019,tenth 10,commercial buildings,rupee,653487
+HIES-2019,2019,tenth 10,non-farm land,rupee,218746
+HIES-2019,2019,tenth 10,farmland,rupee,9115934
+HIES-2019,2019,tenth 10,animals,rupee,252722
+HIES-2019,2019,tenth 10,business,rupee,596650
+HIES-2019,2019,tenth 10,vehicles,rupee,337973
+HIES-2019,2019,tenth 10,savings,rupee,320240
+HIES-2019,2019,tenth 10,securities,rupee,2217
+HIES-2019,2019,tenth 10,loans,rupee,52122
+HIES-2019,2019,tenth 10,share of all loans,percent,13.81
+HIES-2019,2019,tenth 10,"gold and jewellery, not counted",rupee,252929
+HIES-2019,2019,fifth 1,households,number,6667723
+HIES-2019,2019,fifth 1,household records,number,5293
+HIES-2019,2019,fifth 1,net worth,rupee,59174
+HIES-2019,2019,fifth 1,"net worth, all households of the group",million rupee,394556.0
+HIES-2019,2019,fifth 1,households with loans,percent,26.5
+HIES-2019,2019,fifth 1,households below zero,percent,12.7
+HIES-2019,2019,fifth 1,households that own their home and report no value for one,percent,0.2
+HIES-2019,2019,fifth 1,homes,rupee,79307
+HIES-2019,2019,fifth 1,commercial buildings,rupee,30
+HIES-2019,2019,fifth 1,non-farm land,rupee,1289
+HIES-2019,2019,fifth 1,farmland,rupee,1418
+HIES-2019,2019,fifth 1,animals,rupee,7414
+HIES-2019,2019,fifth 1,business,rupee,9666
+HIES-2019,2019,fifth 1,vehicles,rupee,11571
+HIES-2019,2019,fifth 1,savings,rupee,6252
+HIES-2019,2019,fifth 1,securities,rupee,0
+HIES-2019,2019,fifth 1,loans,rupee,57773
+HIES-2019,2019,fifth 1,share of all loans,percent,30.62
+HIES-2019,2019,fifth 1,"gold and jewellery, not counted",rupee,29223
+HIES-2019,2019,fifth 2,households,number,6667723
+HIES-2019,2019,fifth 2,household records,number,5258
+HIES-2019,2019,fifth 2,net worth,rupee,575002
+HIES-2019,2019,fifth 2,"net worth, all households of the group",million rupee,3833955.3
+HIES-2019,2019,fifth 2,households with loans,percent,23.4
+HIES-2019,2019,fifth 2,households below zero,percent,0.0
+HIES-2019,2019,fifth 2,households that own their home and report no value for one,percent,1.1
+HIES-2019,2019,fifth 2,homes,rupee,482090
+HIES-2019,2019,fifth 2,commercial buildings,rupee,897
+HIES-2019,2019,fifth 2,non-farm land,rupee,5913
+HIES-2019,2019,fifth 2,farmland,rupee,14278
+HIES-2019,2019,fifth 2,animals,rupee,44671
+HIES-2019,2019,fifth 2,business,rupee,18752
+HIES-2019,2019,fifth 2,vehicles,rupee,20614
+HIES-2019,2019,fifth 2,savings,rupee,11128
+HIES-2019,2019,fifth 2,securities,rupee,1
+HIES-2019,2019,fifth 2,loans,rupee,23341
+HIES-2019,2019,fifth 2,share of all loans,percent,12.37
+HIES-2019,2019,fifth 2,"gold and jewellery, not counted",rupee,29116
+HIES-2019,2019,fifth 3,households,number,6667723
+HIES-2019,2019,fifth 3,household records,number,4923
+HIES-2019,2019,fifth 3,net worth,rupee,1361903
+HIES-2019,2019,fifth 3,"net worth, all households of the group",million rupee,9080792.6
+HIES-2019,2019,fifth 3,households with loans,percent,22.4
+HIES-2019,2019,fifth 3,households below zero,percent,0.0
+HIES-2019,2019,fifth 3,households that own their home and report no value for one,percent,2.2
+HIES-2019,2019,fifth 3,homes,rupee,1046410
+HIES-2019,2019,fifth 3,commercial buildings,rupee,5443
+HIES-2019,2019,fifth 3,non-farm land,rupee,16351
+HIES-2019,2019,fifth 3,farmland,rupee,138760
+HIES-2019,2019,fifth 3,animals,rupee,66009
+HIES-2019,2019,fifth 3,business,rupee,44843
+HIES-2019,2019,fifth 3,vehicles,rupee,47476
+HIES-2019,2019,fifth 3,savings,rupee,25736
+HIES-2019,2019,fifth 3,securities,rupee,94
+HIES-2019,2019,fifth 3,loans,rupee,29218
+HIES-2019,2019,fifth 3,share of all loans,percent,15.48
+HIES-2019,2019,fifth 3,"gold and jewellery, not counted",rupee,50483
+HIES-2019,2019,fifth 4,households,number,6667723
+HIES-2019,2019,fifth 4,household records,number,4756
+HIES-2019,2019,fifth 4,net worth,rupee,2866439
+HIES-2019,2019,fifth 4,"net worth, all households of the group",million rupee,19112620.7
+HIES-2019,2019,fifth 4,households with loans,percent,20.3
+HIES-2019,2019,fifth 4,households below zero,percent,0.0
+HIES-2019,2019,fifth 4,households that own their home and report no value for one,percent,2.0
+HIES-2019,2019,fifth 4,homes,rupee,1933082
+HIES-2019,2019,fifth 4,commercial buildings,rupee,20821
+HIES-2019,2019,fifth 4,non-farm land,rupee,29561
+HIES-2019,2019,fifth 4,farmland,rupee,640193
+HIES-2019,2019,fifth 4,animals,rupee,87560
+HIES-2019,2019,fifth 4,business,rupee,86288
+HIES-2019,2019,fifth 4,vehicles,rupee,61688
+HIES-2019,2019,fifth 4,savings,rupee,41506
+HIES-2019,2019,fifth 4,securities,rupee,91
+HIES-2019,2019,fifth 4,loans,rupee,34351
+HIES-2019,2019,fifth 4,share of all loans,percent,18.2
+HIES-2019,2019,fifth 4,"gold and jewellery, not counted",rupee,67392
+HIES-2019,2019,fifth 5,households,number,6667723
+HIES-2019,2019,fifth 5,household records,number,4583
+HIES-2019,2019,fifth 5,net worth,rupee,11618143
+HIES-2019,2019,fifth 5,"net worth, all households of the group",million rupee,77466560.9
+HIES-2019,2019,fifth 5,households with loans,percent,13.9
+HIES-2019,2019,fifth 5,households below zero,percent,0.0
+HIES-2019,2019,fifth 5,households that own their home and report no value for one,percent,1.3
+HIES-2019,2019,fifth 5,homes,rupee,4705282
+HIES-2019,2019,fifth 5,commercial buildings,rupee,357959
+HIES-2019,2019,fifth 5,non-farm land,rupee,143085
+HIES-2019,2019,fifth 5,farmland,rupee,5439740
+HIES-2019,2019,fifth 5,animals,rupee,199553
+HIES-2019,2019,fifth 5,business,rupee,381896
+HIES-2019,2019,fifth 5,vehicles,rupee,232249
+HIES-2019,2019,fifth 5,savings,rupee,201223
+HIES-2019,2019,fifth 5,securities,rupee,1178
+HIES-2019,2019,fifth 5,loans,rupee,44023
+HIES-2019,2019,fifth 5,share of all loans,percent,23.33
+HIES-2019,2019,fifth 5,"gold and jewellery, not counted",rupee,183971
+HIES-2019,2019,top 1%,households,number,333386
+HIES-2019,2019,top 1%,household records,number,219
+HIES-2019,2019,top 1%,net worth,rupee,66586803
+HIES-2019,2019,top 1%,"net worth, all households of the group",million rupee,22199119.0
+HIES-2019,2019,top 1%,households with loans,percent,7.7
+HIES-2019,2019,top 1%,households below zero,percent,0.0
+HIES-2019,2019,top 1%,households that own their home and report no value for one,percent,1.5
+HIES-2019,2019,top 1%,homes,rupee,17818814
+HIES-2019,2019,top 1%,commercial buildings,rupee,3066521
+HIES-2019,2019,top 1%,non-farm land,rupee,814788
+HIES-2019,2019,top 1%,farmland,rupee,40693893
+HIES-2019,2019,top 1%,animals,rupee,522957
+HIES-2019,2019,top 1%,business,rupee,1774937
+HIES-2019,2019,top 1%,vehicles,rupee,716308
+HIES-2019,2019,top 1%,savings,rupee,1236360
+HIES-2019,2019,top 1%,securities,rupee,9283
+HIES-2019,2019,top 1%,loans,rupee,67059
+HIES-2019,2019,top 1%,share of all loans,percent,1.78
+HIES-2019,2019,top 1%,"gold and jewellery, not counted",rupee,545063
+HIES-2019,2019,"homes as answered, tenth 1",net worth,rupee,-59385
+HIES-2019,2019,"homes as answered, tenth 1",share of all net worth,percent,-0.18
+HIES-2019,2019,"homes as answered, tenth 2",net worth,rupee,151893
+HIES-2019,2019,"homes as answered, tenth 2",share of all net worth,percent,0.46
+HIES-2019,2019,"homes as answered, tenth 3",net worth,rupee,405006
+HIES-2019,2019,"homes as answered, tenth 3",share of all net worth,percent,1.24
+HIES-2019,2019,"homes as answered, tenth 4",net worth,rupee,697569
+HIES-2019,2019,"homes as answered, tenth 4",share of all net worth,percent,2.13
+HIES-2019,2019,"homes as answered, tenth 5",net worth,rupee,1059976
+HIES-2019,2019,"homes as answered, tenth 5",share of all net worth,percent,3.24
+HIES-2019,2019,"homes as answered, tenth 6",net worth,rupee,1598351
+HIES-2019,2019,"homes as answered, tenth 6",share of all net worth,percent,4.88
+HIES-2019,2019,"homes as answered, tenth 7",net worth,rupee,2297216
+HIES-2019,2019,"homes as answered, tenth 7",share of all net worth,percent,7.02
+HIES-2019,2019,"homes as answered, tenth 8",net worth,rupee,3382724
+HIES-2019,2019,"homes as answered, tenth 8",share of all net worth,percent,10.33
+HIES-2019,2019,"homes as answered, tenth 9",net worth,rupee,5281077
+HIES-2019,2019,"homes as answered, tenth 9",share of all net worth,percent,16.13
+HIES-2019,2019,"homes as answered, tenth 10",net worth,rupee,17921924
+HIES-2019,2019,"homes as answered, tenth 10",share of all net worth,percent,54.75
+HIES-2019,2019,"gold and jewellery counted, tenth 1",net worth,rupee,-39853
+HIES-2019,2019,"gold and jewellery counted, tenth 1",share of all net worth,percent,-0.12
+HIES-2019,2019,"gold and jewellery counted, tenth 2",net worth,rupee,206508
+HIES-2019,2019,"gold and jewellery counted, tenth 2",share of all net worth,percent,0.61
+HIES-2019,2019,"gold and jewellery counted, tenth 3",net worth,rupee,451712
+HIES-2019,2019,"gold and jewellery counted, tenth 3",share of all net worth,percent,1.34
+HIES-2019,2019,"gold and jewellery counted, tenth 4",net worth,rupee,753977
+HIES-2019,2019,"gold and jewellery counted, tenth 4",share of all net worth,percent,2.24
+HIES-2019,2019,"gold and jewellery counted, tenth 5",net worth,rupee,1137998
+HIES-2019,2019,"gold and jewellery counted, tenth 5",share of all net worth,percent,3.38
+HIES-2019,2019,"gold and jewellery counted, tenth 6",net worth,rupee,1689326
+HIES-2019,2019,"gold and jewellery counted, tenth 6",share of all net worth,percent,5.02
+HIES-2019,2019,"gold and jewellery counted, tenth 7",net worth,rupee,2387967
+HIES-2019,2019,"gold and jewellery counted, tenth 7",share of all net worth,percent,7.09
+HIES-2019,2019,"gold and jewellery counted, tenth 8",net worth,rupee,3480165
+HIES-2019,2019,"gold and jewellery counted, tenth 8",share of all net worth,percent,10.33
+HIES-2019,2019,"gold and jewellery counted, tenth 9",net worth,rupee,5421939
+HIES-2019,2019,"gold and jewellery counted, tenth 9",share of all net worth,percent,16.1
+HIES-2019,2019,"gold and jewellery counted, tenth 10",net worth,rupee,18191951
+HIES-2019,2019,"gold and jewellery counted, tenth 10",share of all net worth,percent,54.01
+HIES-2019,2019,"vehicles left out, tenth 1",net worth,rupee,-68339
+HIES-2019,2019,"vehicles left out, tenth 1",share of all net worth,percent,-0.21
+HIES-2019,2019,"vehicles left out, tenth 2",net worth,rupee,152157
+HIES-2019,2019,"vehicles left out, tenth 2",share of all net worth,percent,0.47
+HIES-2019,2019,"vehicles left out, tenth 3",net worth,rupee,402271
+HIES-2019,2019,"vehicles left out, tenth 3",share of all net worth,percent,1.25
+HIES-2019,2019,"vehicles left out, tenth 4",net worth,rupee,688071
+HIES-2019,2019,"vehicles left out, tenth 4",share of all net worth,percent,2.14
+HIES-2019,2019,"vehicles left out, tenth 5",net worth,rupee,1050367
+HIES-2019,2019,"vehicles left out, tenth 5",share of all net worth,percent,3.26
+HIES-2019,2019,"vehicles left out, tenth 6",net worth,rupee,1585900
+HIES-2019,2019,"vehicles left out, tenth 6",share of all net worth,percent,4.92
+HIES-2019,2019,"vehicles left out, tenth 7",net worth,rupee,2276844
+HIES-2019,2019,"vehicles left out, tenth 7",share of all net worth,percent,7.07
+HIES-2019,2019,"vehicles left out, tenth 8",net worth,rupee,3335154
+HIES-2019,2019,"vehicles left out, tenth 8",share of all net worth,percent,10.35
+HIES-2019,2019,"vehicles left out, tenth 9",net worth,rupee,5183378
+HIES-2019,2019,"vehicles left out, tenth 9",share of all net worth,percent,16.09
+HIES-2019,2019,"vehicles left out, tenth 10",net worth,rupee,17608325
+HIES-2019,2019,"vehicles left out, tenth 10",share of all net worth,percent,54.66
+HIES-2019,2019,"farmland by area left out, tenth 1",net worth,rupee,-58515
+HIES-2019,2019,"farmland by area left out, tenth 1",share of all net worth,percent,-0.23
+HIES-2019,2019,"farmland by area left out, tenth 2",net worth,rupee,160953
+HIES-2019,2019,"farmland by area left out, tenth 2",share of all net worth,percent,0.64
+HIES-2019,2019,"farmland by area left out, tenth 3",net worth,rupee,391630
+HIES-2019,2019,"farmland by area left out, tenth 3",share of all net worth,percent,1.55
+HIES-2019,2019,"farmland by area left out, tenth 4",net worth,rupee,632124
+HIES-2019,2019,"farmland by area left out, tenth 4",share of all net worth,percent,2.5
+HIES-2019,2019,"farmland by area left out, tenth 5",net worth,rupee,899947
+HIES-2019,2019,"farmland by area left out, tenth 5",share of all net worth,percent,3.56
+HIES-2019,2019,"farmland by area left out, tenth 6",net worth,rupee,1251732
+HIES-2019,2019,"farmland by area left out, tenth 6",share of all net worth,percent,4.95
+HIES-2019,2019,"farmland by area left out, tenth 7",net worth,rupee,1754267
+HIES-2019,2019,"farmland by area left out, tenth 7",share of all net worth,percent,6.94
+HIES-2019,2019,"farmland by area left out, tenth 8",net worth,rupee,2506234
+HIES-2019,2019,"farmland by area left out, tenth 8",share of all net worth,percent,9.91
+HIES-2019,2019,"farmland by area left out, tenth 9",net worth,rupee,3939814
+HIES-2019,2019,"farmland by area left out, tenth 9",share of all net worth,percent,15.58
+HIES-2019,2019,"farmland by area left out, tenth 10",net worth,rupee,13802197
+HIES-2019,2019,"farmland by area left out, tenth 10",share of all net worth,percent,54.6
+HIES-2019,2019,"all, as the study counts",homes against net worth,percent,55.2
+HIES-2019,2019,"all, as the study counts",land against net worth,percent,35.7
+HIES-2019,2019,"all, as the study counts","savings, securities and gold against net worth",percent,4.0
+HIES-2019,2019,"all, as the study counts",loans against net worth,percent,1.0
+HIES-2019,2019,price,motorcycle,rupee each,25000
+HIES-2019,2019,price,scooter,rupee each,25000
+HIES-2019,2019,price,car,rupee each,860000
+HIES-2019,2019,price,"van, truck or bus",rupee each,860000
+HIES-2019,2019,"price, province 1 region 1",farmland,rupee an acre,1520000
+HIES-2019,2019,"price, province 1 region 2",farmland,rupee an acre,2517500
+HIES-2019,2019,"price, province 2 region 1",farmland,rupee an acre,1200000
+HIES-2019,2019,"price, province 2 region 2",farmland,rupee an acre,1500000
+HIES-2019,2019,"price, province 3 region 1",farmland,rupee an acre,400000
+HIES-2019,2019,"price, province 3 region 2",farmland,rupee an acre,475000
+HIES-2019,2019,"price, province 4 region 1",farmland,rupee an acre,118333
+HIES-2019,2019,"price, province 4 region 2",farmland,rupee an acre,100000
+NEWS-consumer,2025,all,"consumer loans, June",billion rupee,913.2
+NEWS-farm,2025,all,"farm loans, February",billion rupee,933.2
+IZA-17876,2018,all,"homes, months of consumption",months,38.47
+IZA-17876,2018,all,"land, months of consumption",months,30.65
+IZA-17876,2018,all,"net worth, months of consumption",months,75.72
