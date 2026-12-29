@@ -1,0 +1,14 @@
+table,year,group,item,measure,value
+SSLC-2022,2022,all,households,number,164894
+SSLC-2022,2022,all,household records,number,2502
+SSLC-2022,2022,all,households that own their home with a mortgage,percent,6.6
+SSLC-2022,2022,all,households that own their home without one,percent,54.1
+SSLC-2022,2022,all,households that live in an inherited family estate,percent,17.5
+SSLC-2022,2022,all,households that rent,percent,10.6
+SSLC-2022,2022,all,"households that live rent-free, squat or other",percent,11.1
+SSLC-2022,2022,all,households with a car,percent,63.2
+SSLC-2022,2022,all,households with a savings account,percent,56.8
+SSLC-2022,2022,all,households repaying a loan or mortgage,percent,19.4
+SSLC-2022,2022,all,households repaying a loan with no home of their own or their family's,percent,4.1
+SSLC-2022,2022,all,"households with no such home, no car and no loan",percent,8.1
+SSLC-2022,2022,all,"amount first borrowed, middle household repaying",Surinamese dollars,20000
