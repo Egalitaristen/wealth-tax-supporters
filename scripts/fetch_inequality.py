@@ -335,8 +335,20 @@ def philippines():
                   100 * totals[t - 1] / sum(totals), totals[t - 1])
 
 
+def pakistan():
+    """Pakistan's household economic survey, 2018-19 and 2024-25: tenths of net worth on our standard, ranked from the statistics bureau's
+    public records by scripts/pakistan_tenths.py (inequality/pakistan/figures.csv). The records themselves are not in the repository."""
+    with open(OUT.parent / "pakistan" / "figures.csv", encoding="utf-8", newline="") as f:
+        value = {(int(r["year"]), r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"].startswith("HIES-")}
+    for year in (2019, 2025):
+        totals = [value[(year, f"tenth {t}", "net worth, all households of the group")] for t in range(1, 11)]
+        for t in range(1, 11):
+            yield row("pakistan", year, t, round(value[(year, f"tenth {t}", "households")]), value[(year, f"tenth {t}", "net worth")],
+                      100 * totals[t - 1] / sum(totals), totals[t - 1])
+
+
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia, philippines)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia, philippines, pakistan)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

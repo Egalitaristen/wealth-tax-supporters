@@ -1,0 +1,15 @@
+component,standard,household_survey,deviation,effect
+Homes,Counted at market value,The household's expected sale price,Many owners give none in 2024-25; we count what similar owners say,Second tenth PKR 37100 as answered and 264700 with them
+Commercial buildings and non-farm land,Counted,Expected sale price,None,
+Farmland,Counted,Expected sale price; the farm sheet asks area only,Area without a value priced at the province's middle price per acre,PKR 35.4tn of 96.3tn
+Farm animals,Counted,Expected value of those owned,None,
+Own businesses,Counted,"Expected sale value of premises and equipment, and unsold goods",Larger firms have no sheet,Unknown
+Cars and other vehicles,Counted,Counted but not valued,Each at the middle price households got for one that year,Poorest tenth PKR 12800
+"Deposits, shares and securities",Counted,Net savings at present and securities,Thinly reported,Under a fifth of households report savings
+Debt,All debts,Loans currently owed,May be short of informal and formal loans,Deepest case adds all lenders' loans
+Unpaid tax,Deducted,Not asked,No total read,Not added
+"Gold, jewellery and household goods",Left out,Gold and jewellery asked,Left out by rule,Counted the poorest tenth is PKR -65600
+Pensions,Left out,Not asked as a balance,None,
+Coverage,All households,The four provinces,Azad Jammu and Kashmir and Gilgit-Baltistan not surveyed,Unknown
+Ranking,By net wealth,We rank the records,None,
+Unit,Household,Household,None,
