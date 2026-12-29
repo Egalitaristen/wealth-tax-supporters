@@ -1,0 +1,20 @@
+table,year,group,item,measure,value
+BoA-2024,2024,all,households with a bank loan,"number (credit register, end of year)",1095791
+ONS-2011,2011,all,households,number,6265110
+ONS-2011,2011,all,own or co-own their home,percent of households (table 14),67.6
+ONS-2011,2011,all,buying their home,percent of households (table 14),3.2
+ONS-2011,2011,all,rent their home,"percent of households (table 14, private and public)",14.2
+ONS-2011,2011,all,housed free,percent of households (table 14),12.3
+ONS-2011,2011,all,occupy without right,percent of households (table 14),2.6
+ONS-2011-equipment,2011,all,have a car,percent of households (table 8),28.0
+ONS-2011-equipment,2011,spending fifth 1,have a car,percent of households (table 8),11.3
+ONS-2011-equipment,2011,spending fifth 2,have a car,percent of households (table 8),16.5
+ONS-2011-equipment,2011,spending fifth 3,have a car,percent of households (table 8),22.7
+ONS-2011-equipment,2011,spending fifth 4,have a car,percent of households (table 8),30.7
+ONS-2011-equipment,2011,spending fifth 5,have a car,percent of households (table 8),49.5
+MICS-2019,2019,all,a member owns the dwelling,percent of households (table SR.2.2),74.8
+MICS-2019,2019,all,rent their home,percent of households (table SR.2.2),10.4
+MICS-2019,2019,all,have a car or truck,percent of households (table SR.2.2),41.4
+MICS-2019,2019,all,own farmland,percent of households (table SR.2.2),8.7
+MICS-2019,2019,all,own farm animals,percent of households (table SR.2.2),8.7
+MICS-2019,2019,all,a member has a bank account,percent of households (table SR.2.2),78.7
