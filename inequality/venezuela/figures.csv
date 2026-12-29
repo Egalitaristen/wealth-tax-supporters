@@ -1,0 +1,9 @@
+table,year,group,item,measure,value
+Findex-2021,2021,adults,borrowed from a financial institution,"percent of 1,000 interviewed, unweighted",4.3
+Findex-2021,2021,adults,borrowed from family or friends,"percent of 1,000 interviewed, unweighted",35.3
+CC-2024,2014,all,bank credit,million US dollars (almost 16 billion),16000
+CC-2024,2021,all,bank credit,million US dollars,200
+CC-2024,2024,all,"bank credit, mostly to companies","million US dollars, about",2000
+CC-2024,2024,all,have a credit card,"percent of the population, an estimate",7
+CC-2024,2024,all,have an instalment-app account,"percent of the population, an estimate (over)",20
+ENCOVI-2025,2025,all,households,"millions, about",9
