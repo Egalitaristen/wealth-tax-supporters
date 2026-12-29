@@ -95,5 +95,23 @@
   "survey_fifth": null,
   "source_word": "survey",
   "note": ""
+ },
+ {
+  "folder": "bangladesh",
+  "code": "BD",
+  "name": "Bangladesh",
+  "survey": "No record of Bangladeshi households’ net wealth could be used: the two poorest tenths hold the share they hold in ten countries here where, as in Bangladesh, a third to a half of households borrow, shown against an average household’s wealth rather than in taka",
+  "grade": "D",
+  "currency": "% of average",
+  "kind": "model",
+  "modelled": [
+   "tenth1",
+   "tenth2"
+  ],
+  "average": 100,
+  "average_basis": "",
+  "survey_fifth": null,
+  "source_word": "survey",
+  "note": ""
  }
 ]

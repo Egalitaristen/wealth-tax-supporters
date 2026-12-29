@@ -1,0 +1,8 @@
+table,year,group,item,measure,value
+HIES-2022,2022,all,households that took a loan in the past year,percent,37.03
+HIES-2022,2022,rural,households that took a loan in the past year,percent,39.35
+HIES-2022,2022,urban,households that took a loan in the past year,percent,32.11
+HIES-2022,2022,all,"amount borrowed in the past year, all households",taka,73980
+WhitePaper-2024,2022,all,"gross asset Gini coefficient",ratio,0.84
+WhitePaper-2024,2022,rural,"gross asset Gini coefficient",ratio,0.81
+WhitePaper-2024,2022,urban,"gross asset Gini coefficient",ratio,0.84
