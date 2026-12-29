@@ -1,0 +1,9 @@
+table,year,group,item,measure,value
+Oxfam-2026,2024,Lebanese,households in debt,percent,63
+Oxfam-2026,2024,migrants,households in debt,percent,55
+Oxfam-2026,2024,Syrian refugees,households in debt,percent,88
+Findex-2024,2024,adults,borrowed from a financial institution,"percent of 1,010 interviewed, unweighted",2.8
+Findex-2024,2024,adults,borrowed from family or friends,"percent of 1,010 interviewed, unweighted",30.3
+LFHLCS-2018-19,2019,all,homes occupied by their owners,percent of primary residences,69.5
+LFHLCS-2018-19,2019,all,homes rented,percent of primary residences,30.5
+LFHLCS-2018-19,2019,all,households with a vehicle,"percent (car, motorcycle, bus or pick-up)",70.2

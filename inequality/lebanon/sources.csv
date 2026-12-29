@@ -1,0 +1,5 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+Oxfam-2026,Oxfam,Borrowing to survive: why cash assistance needs a debt lens,https://www.oxfam.org/en/research/borrowing-survive-why-cash-assistance-needs-debt-lens-and-what-looks,2024,household,Share of households in debt,used,Quotes the 2024 assessments of needs in Lebanon,,2026-12-29
+Findex-2024,World Bank,"Global Findex 2025 survey, Lebanon 2024: variable tables",https://microdata.worldbank.org/catalog/7933,2024,adult,Who borrows from banks and from family,used,The newest count of borrowing by source read,,2026-12-29
+LFHLCS-2018-19,Central Administration of Statistics and ILO,Labour Force and Household Living Conditions Survey in Lebanon 2018-2019,https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40arabstates/%40ro-beirut/documents/publication/wcms_732567.pdf,2018-2019,household,Home and vehicle ownership,used,The newest official household survey read,,2026-12-29
+wid-data,World Inequality Database,"Net personal wealth, shares for Lebanon",https://wid.world/data/,2010-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-29
