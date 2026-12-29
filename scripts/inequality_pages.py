@@ -11,7 +11,7 @@ PLACES = {
     "canada": ("CA", "North America", 0, 1), "united-states": ("US", "North America", 0, 2), "mexico": ("MX", "Latin America", 0, 3),
     "ecuador": ("EC", "Latin America", 0, 4), "colombia": ("CO", "Latin America", 1, 4), "peru": ("PE", "Latin America", 0, 5),
     "brazil": ("BR", "Latin America", 1, 5), "chile": ("CL", "Latin America", 0, 6), "argentina": ("AR", "Latin America", 1, 6),
-    "uruguay": ("UY", "Latin America", 2, 6), "venezuela": ("VE", "Latin America", 2, 4), "lebanon": ("LB", "Middle East", 9, 7), "bolivia": ("BO", "Latin America", 2, 5),
+    "uruguay": ("UY", "Latin America", 2, 6), "venezuela": ("VE", "Latin America", 2, 4), "lebanon": ("LB", "Middle East", 9, 7), "paraguay": ("PY", "Latin America", 2, 7), "bolivia": ("BO", "Latin America", 2, 5),
     "iceland": ("IS", "Europe", 3, 0), "norway": ("NO", "Europe", 6, 0), "sweden": ("SE", "Europe", 7, 0), "finland": ("FI", "Europe", 8, 0),
     "ireland": ("IE", "Europe", 3, 1), "united-kingdom": ("GB", "Europe", 4, 1), "denmark": ("DK", "Europe", 6, 1), "estonia": ("EE", "Europe", 8, 1),
     "russia": ("RU", "Europe", 9, 1), "netherlands": ("NL", "Europe", 5, 2), "germany": ("DE", "Europe", 6, 2), "poland": ("PL", "Europe", 7, 2),

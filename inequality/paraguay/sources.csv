@@ -1,0 +1,5 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+Observa-2026,Observatorio Economico FCCAE-UC,"Coyuntura August 2026, chapter 8: household and business debt",https://observa.top/coyuntura/agosto-2026/08-endeudamiento.html,2025-2026,people and loans,People with loans and household debt,used,Quotes the IMF and central bank figures,,2026-12-29
+Findex-2024,World Bank,"Global Findex 2025 survey, Paraguay 2024: variable tables",https://microdata.worldbank.org/catalog/7963,2024,adult,"Who borrows, and from whom",used,The only count of borrowers by source read,,2026-12-29
+EPHC-2022-press,ABC Color,"82% of Paraguayans live in their own home, says the statistics institute",https://www.abc.com.py/nacionales/2024/01/22/el-82-de-la-poblacion-paraguaya-tiene-vivienda-propia-segun-el-ine/,2022,people,Home ownership,used,The institute's own pages did not resolve,,2026-12-29
+wid-data,World Inequality Database,"Net personal wealth, shares for Paraguay",https://wid.world/data/,2010-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-29
