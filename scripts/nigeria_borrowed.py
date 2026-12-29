@@ -21,7 +21,9 @@ YEAR = 2022  # the newest of the three borrowed from
 
 def shares(peers=PEERS):
     """{country: [(deep, central, shallow) of the poorest tenth, the same of the second]} as percent of all net wealth."""
-    _, details = inequality_pages.build(build_site.load_inequality(), build_site.load_europe(), build_site.load_fifths(), [])
+    europe, fifths = build_site.load_europe(), build_site.load_fifths()
+    _, details = inequality_pages.build(build_site.load_inequality(), europe, fifths, [])
+    by_slug = {c["slug"]: c for c in europe}
     out = {}
     for slug in peers:
         d = details[slug]
@@ -30,7 +32,8 @@ def shares(peers=PEERS):
             out[slug] = [tuple(100 * x / (total - means[i] + x) for x in d["ranges"][i]) for i in range(2)]
         else:  # a country with only its bottom estimated
             groups = {g["key"]: g["estimate"] for g in d["groups"]}
-            out[slug] = [tuple(100 * x / (10 * d["average"]) for x in groups[key]) for key in ("tenth1", "tenth2")]
+            average = inequality_pages.average_wealth(by_slug[slug], fifths)
+            out[slug] = [tuple(100 * x / (10 * average) for x in groups[key]) for key in ("tenth1", "tenth2")]
     return out
 
 

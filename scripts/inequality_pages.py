@@ -24,7 +24,7 @@ PLACES = {
     "taiwan": ("TW", "Asia-Pacific", 13, 3), "india": ("IN", "Asia-Pacific", 10, 4), "thailand": ("TH", "Asia-Pacific", 11, 4),
     "indonesia": ("ID", "Asia-Pacific", 12, 5), "malaysia": ("MY", "Asia-Pacific", 11, 5), "philippines": ("PH", "Asia-Pacific", 13, 4),
     "new-zealand": ("NZ", "Asia-Pacific", 13, 6),
-    "south-africa": ("ZA", "Africa", 6, 7), "nigeria": ("NG", "Africa", 5, 7),
+    "south-africa": ("ZA", "Africa", 6, 7), "nigeria": ("NG", "Africa", 5, 7), "algeria": ("DZ", "Africa", 4, 6),
 }
 # the currency words the country models use as the unit of their money rows
 MONEY_MEASURES = {"baht", "soles", "pesos", "real", "dollars"}
@@ -122,13 +122,18 @@ def full_country(slug, c, wid):
     return summary, detail
 
 
+def average_wealth(c, fifths):
+    """A bottom-only country's average household wealth: its own figure, else from the euro-area survey's richest tenth of fifths table."""
+    entry = next((f for f in fifths if f["name"] == c["name"]), None)
+    return c["average"] or (entry["groups"][-1][1] * 0.1 / (entry["groups"][-1][2] / 100) if entry else None)
+
+
 def bottom_country(c, fifths):
     """A country where only the bottom is estimated. Its share of all wealth needs the average household's: inequality/europe.json gives it,
     or the euro-area survey's table of fifths for its members; without either it is left blank."""
     groups = {g["key"]: g for g in c["groups"]}
     tenth, fifth = groups.get("tenth1"), groups.get("fifth1")
-    entry = next((f for f in fifths if f["name"] == c["name"]), None)
-    average = c["average"] or (entry["groups"][-1][1] * 0.1 / (entry["groups"][-1][2] / 100) if entry else None)  # else from the richest tenth
+    average = average_wealth(c, fifths)
     estimate = tenth["estimate"] if tenth else None
     share = lambda mean: round(10 * mean / average, 3) if average else None
     steps = []

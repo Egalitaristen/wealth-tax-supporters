@@ -1,0 +1,8 @@
+component,standard,national_balance_sheet,deviation,effect
+Homes and land,Counted at market value,No balance sheet read,"Ownership known, no values",Shape borrowed
+Vehicles,Counted,No balance sheet read,"Ownership known, no values",Shape borrowed
+Financial assets,Counted,No balance sheet read,Only bank account ownership read,Shape borrowed
+Business assets,Counted,No balance sheet read,Not read,Shape borrowed
+Debts,"All, never netted or floored",No total for households,Only the number of bank borrowers is known,Chooses which countries to borrow from
+Level of wealth,Money per household,No balance sheet read,None,Shown against an average household
+Groups,Tenths,No distribution,Borrowed,The whole shape of the bottom
