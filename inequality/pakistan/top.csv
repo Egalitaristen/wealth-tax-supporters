@@ -1,0 +1,26 @@
+year,unit,kind,name,case,units_above,excess_rupees,share_pct,begins_at_rupees,records,evidence
+2019,adults,group,top 10%,central,10347064,,52.8,2238571,2500,survey records
+2019,adults,group,top 1%,central,1034706,,18.96,9468750,240,survey records
+2019,adults,group,top 0.1%,central,,,,,25,not measured: fewer than 30 records
+2019,adults,group,top 0.01%,central,,,,,4,not measured: fewer than 30 records
+2019,households,amount,1000000,central,18905820,85715299000000,,,13458,survey records
+2019,households,amount,1000000,low,18667426,85242817000000,,,13306,survey records
+2019,households,amount,10000000,central,1993557,28693017000000,,,1326,survey records
+2019,households,amount,10000000,low,1993557,28665011000000,,,1326,survey records
+2019,households,amount,50000000,central,144451,7668856000000,,,93,survey records
+2019,households,amount,50000000,low,142584,7668075000000,,,92,survey records
+2019,households,amount,100000000,central,48114,3978452000000,,,32,survey records
+2019,households,amount,100000000,low,48114,3978452000000,,,32,survey records
+2025,adults,group,top 10%,central,12297282,,55.11,4361250,3031,survey records
+2025,adults,group,top 1%,central,1229728,,20.87,20447500,320,survey records
+2025,adults,group,top 0.1%,central,,,,,29,not measured: fewer than 30 records
+2025,adults,group,top 0.01%,central,,,,,4,not measured: fewer than 30 records
+2025,households,amount,1000000,central,28933018,231018124000000,,,20903,survey records
+2025,households,amount,1000000,low,25154556,215849192000000,,,18272,survey records
+2025,households,amount,10000000,central,5568610,113196431000000,,,3969,survey records
+2025,households,amount,10000000,low,5259887,110540897000000,,,3755,survey records
+2025,households,amount,50000000,central,639611,39434454000000,,,450,survey records
+2025,households,amount,50000000,low,634558,39162197000000,,,447,survey records
+2025,households,amount,100000000,central,188164,21745775000000,,,137,survey records
+2025,households,amount,100000000,low,186492,21636941000000,,,135,survey records
+2025,individuals,amount,10000000000,declared,12,,,,,"tax returns, as quoted by the Federal Board of Revenue's chairman"

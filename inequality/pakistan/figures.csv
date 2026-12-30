@@ -416,6 +416,485 @@ HIES-2025,2025,"all, as the study counts",homes against net worth,percent,52.1
 HIES-2025,2025,"all, as the study counts",land against net worth,percent,38.1
 HIES-2025,2025,"all, as the study counts","savings, securities and gold against net worth",percent,4.1
 HIES-2025,2025,"all, as the study counts",loans against net worth,percent,0.7
+HIES-2025-adults,2025,all,adults,number,122972819
+HIES-2025-adults,2025,all,"net worth, mean",rupee per adult,2140704
+HIES-2025-adults,2025,all,adults below zero,percent,2.31
+HIES-2025-adults,2025,all,adults with nothing or less,percent,6.08
+HIES-2025-adults,2025,all,net worth,million rupee,263248460
+HIES-2025-adults,2025,all,loans,million rupee,2002033
+HIES-2025-adults,2025,tenth 1,adults,number,12297282
+HIES-2025-adults,2025,tenth 1,household records,number,3403
+HIES-2025-adults,2025,tenth 1,net worth,rupee per adult,-22329
+HIES-2025-adults,2025,tenth 1,"net worth, all adults of the group",million rupee,-274589.4
+HIES-2025-adults,2025,tenth 1,share of all net worth,percent,-0.104
+HIES-2025-adults,2025,tenth 1,adults below zero,percent,23.1
+HIES-2025-adults,2025,tenth 1,homes,rupee per adult,8198
+HIES-2025-adults,2025,tenth 1,commercial buildings,rupee per adult,1074
+HIES-2025-adults,2025,tenth 1,non-farm land,rupee per adult,407
+HIES-2025-adults,2025,tenth 1,farmland,rupee per adult,1381
+HIES-2025-adults,2025,tenth 1,animals,rupee per adult,510
+HIES-2025-adults,2025,tenth 1,business,rupee per adult,1712
+HIES-2025-adults,2025,tenth 1,vehicles,rupee per adult,6056
+HIES-2025-adults,2025,tenth 1,savings,rupee per adult,346
+HIES-2025-adults,2025,tenth 1,securities,rupee per adult,7
+HIES-2025-adults,2025,tenth 1,loans,rupee per adult,42022
+HIES-2025-adults,2025,tenth 1,share of all loans,percent,25.81
+HIES-2025-adults,2025,tenth 2,adults,number,12297282
+HIES-2025-adults,2025,tenth 2,household records,number,3377
+HIES-2025-adults,2025,tenth 2,net worth,rupee per adult,130602
+HIES-2025-adults,2025,tenth 2,"net worth, all adults of the group",million rupee,1606045.0
+HIES-2025-adults,2025,tenth 2,share of all net worth,percent,0.61
+HIES-2025-adults,2025,tenth 2,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 2,homes,rupee per adult,98046
+HIES-2025-adults,2025,tenth 2,commercial buildings,rupee per adult,376
+HIES-2025-adults,2025,tenth 2,non-farm land,rupee per adult,1332
+HIES-2025-adults,2025,tenth 2,farmland,rupee per adult,2124
+HIES-2025-adults,2025,tenth 2,animals,rupee per adult,11290
+HIES-2025-adults,2025,tenth 2,business,rupee per adult,8938
+HIES-2025-adults,2025,tenth 2,vehicles,rupee per adult,13315
+HIES-2025-adults,2025,tenth 2,savings,rupee per adult,5564
+HIES-2025-adults,2025,tenth 2,securities,rupee per adult,16
+HIES-2025-adults,2025,tenth 2,loans,rupee per adult,10398
+HIES-2025-adults,2025,tenth 2,share of all loans,percent,6.39
+HIES-2025-adults,2025,tenth 3,adults,number,12297282
+HIES-2025-adults,2025,tenth 3,household records,number,3242
+HIES-2025-adults,2025,tenth 3,net worth,rupee per adult,342447
+HIES-2025-adults,2025,tenth 3,"net worth, all adults of the group",million rupee,4211163.9
+HIES-2025-adults,2025,tenth 3,share of all net worth,percent,1.6
+HIES-2025-adults,2025,tenth 3,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 3,homes,rupee per adult,291487
+HIES-2025-adults,2025,tenth 3,commercial buildings,rupee per adult,558
+HIES-2025-adults,2025,tenth 3,non-farm land,rupee per adult,3007
+HIES-2025-adults,2025,tenth 3,farmland,rupee per adult,7318
+HIES-2025-adults,2025,tenth 3,animals,rupee per adult,19602
+HIES-2025-adults,2025,tenth 3,business,rupee per adult,9052
+HIES-2025-adults,2025,tenth 3,vehicles,rupee per adult,17896
+HIES-2025-adults,2025,tenth 3,savings,rupee per adult,4637
+HIES-2025-adults,2025,tenth 3,securities,rupee per adult,0
+HIES-2025-adults,2025,tenth 3,loans,rupee per adult,11111
+HIES-2025-adults,2025,tenth 3,share of all loans,percent,6.82
+HIES-2025-adults,2025,tenth 4,adults,number,12297282
+HIES-2025-adults,2025,tenth 4,household records,number,2909
+HIES-2025-adults,2025,tenth 4,net worth,rupee per adult,545290
+HIES-2025-adults,2025,tenth 4,"net worth, all adults of the group",million rupee,6705585.2
+HIES-2025-adults,2025,tenth 4,share of all net worth,percent,2.547
+HIES-2025-adults,2025,tenth 4,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 4,homes,rupee per adult,467012
+HIES-2025-adults,2025,tenth 4,commercial buildings,rupee per adult,2104
+HIES-2025-adults,2025,tenth 4,non-farm land,rupee per adult,8138
+HIES-2025-adults,2025,tenth 4,farmland,rupee per adult,18206
+HIES-2025-adults,2025,tenth 4,animals,rupee per adult,26680
+HIES-2025-adults,2025,tenth 4,business,rupee per adult,14572
+HIES-2025-adults,2025,tenth 4,vehicles,rupee per adult,15502
+HIES-2025-adults,2025,tenth 4,savings,rupee per adult,7186
+HIES-2025-adults,2025,tenth 4,securities,rupee per adult,8
+HIES-2025-adults,2025,tenth 4,loans,rupee per adult,14118
+HIES-2025-adults,2025,tenth 4,share of all loans,percent,8.67
+HIES-2025-adults,2025,tenth 5,adults,number,12297282
+HIES-2025-adults,2025,tenth 5,household records,number,2720
+HIES-2025-adults,2025,tenth 5,net worth,rupee per adult,774609
+HIES-2025-adults,2025,tenth 5,"net worth, all adults of the group",million rupee,9525583.6
+HIES-2025-adults,2025,tenth 5,share of all net worth,percent,3.618
+HIES-2025-adults,2025,tenth 5,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 5,homes,rupee per adult,644441
+HIES-2025-adults,2025,tenth 5,commercial buildings,rupee per adult,1627
+HIES-2025-adults,2025,tenth 5,non-farm land,rupee per adult,7600
+HIES-2025-adults,2025,tenth 5,farmland,rupee per adult,41545
+HIES-2025-adults,2025,tenth 5,animals,rupee per adult,39195
+HIES-2025-adults,2025,tenth 5,business,rupee per adult,20862
+HIES-2025-adults,2025,tenth 5,vehicles,rupee per adult,21706
+HIES-2025-adults,2025,tenth 5,savings,rupee per adult,8922
+HIES-2025-adults,2025,tenth 5,securities,rupee per adult,46
+HIES-2025-adults,2025,tenth 5,loans,rupee per adult,11337
+HIES-2025-adults,2025,tenth 5,share of all loans,percent,6.96
+HIES-2025-adults,2025,tenth 6,adults,number,12297282
+HIES-2025-adults,2025,tenth 6,household records,number,2831
+HIES-2025-adults,2025,tenth 6,net worth,rupee per adult,1054952
+HIES-2025-adults,2025,tenth 6,"net worth, all adults of the group",million rupee,12973047.3
+HIES-2025-adults,2025,tenth 6,share of all net worth,percent,4.928
+HIES-2025-adults,2025,tenth 6,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 6,homes,rupee per adult,861143
+HIES-2025-adults,2025,tenth 6,commercial buildings,rupee per adult,4041
+HIES-2025-adults,2025,tenth 6,non-farm land,rupee per adult,11955
+HIES-2025-adults,2025,tenth 6,farmland,rupee per adult,82519
+HIES-2025-adults,2025,tenth 6,animals,rupee per adult,38161
+HIES-2025-adults,2025,tenth 6,business,rupee per adult,33528
+HIES-2025-adults,2025,tenth 6,vehicles,rupee per adult,23132
+HIES-2025-adults,2025,tenth 6,savings,rupee per adult,11750
+HIES-2025-adults,2025,tenth 6,securities,rupee per adult,9
+HIES-2025-adults,2025,tenth 6,loans,rupee per adult,11287
+HIES-2025-adults,2025,tenth 6,share of all loans,percent,6.93
+HIES-2025-adults,2025,tenth 7,adults,number,12297282
+HIES-2025-adults,2025,tenth 7,household records,number,2736
+HIES-2025-adults,2025,tenth 7,net worth,rupee per adult,1455768
+HIES-2025-adults,2025,tenth 7,"net worth, all adults of the group",million rupee,17901988.6
+HIES-2025-adults,2025,tenth 7,share of all net worth,percent,6.8
+HIES-2025-adults,2025,tenth 7,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 7,homes,rupee per adult,1116372
+HIES-2025-adults,2025,tenth 7,commercial buildings,rupee per adult,8098
+HIES-2025-adults,2025,tenth 7,non-farm land,rupee per adult,21688
+HIES-2025-adults,2025,tenth 7,farmland,rupee per adult,182856
+HIES-2025-adults,2025,tenth 7,animals,rupee per adult,40481
+HIES-2025-adults,2025,tenth 7,business,rupee per adult,51397
+HIES-2025-adults,2025,tenth 7,vehicles,rupee per adult,32435
+HIES-2025-adults,2025,tenth 7,savings,rupee per adult,14827
+HIES-2025-adults,2025,tenth 7,securities,rupee per adult,13
+HIES-2025-adults,2025,tenth 7,loans,rupee per adult,12401
+HIES-2025-adults,2025,tenth 7,share of all loans,percent,7.62
+HIES-2025-adults,2025,tenth 8,adults,number,12297282
+HIES-2025-adults,2025,tenth 8,household records,number,2936
+HIES-2025-adults,2025,tenth 8,net worth,rupee per adult,2060105
+HIES-2025-adults,2025,tenth 8,"net worth, all adults of the group",million rupee,25333694.5
+HIES-2025-adults,2025,tenth 8,share of all net worth,percent,9.623
+HIES-2025-adults,2025,tenth 8,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 8,homes,rupee per adult,1416799
+HIES-2025-adults,2025,tenth 8,commercial buildings,rupee per adult,14265
+HIES-2025-adults,2025,tenth 8,non-farm land,rupee per adult,40743
+HIES-2025-adults,2025,tenth 8,farmland,rupee per adult,399997
+HIES-2025-adults,2025,tenth 8,animals,rupee per adult,57718
+HIES-2025-adults,2025,tenth 8,business,rupee per adult,74881
+HIES-2025-adults,2025,tenth 8,vehicles,rupee per adult,43498
+HIES-2025-adults,2025,tenth 8,savings,rupee per adult,25749
+HIES-2025-adults,2025,tenth 8,securities,rupee per adult,18
+HIES-2025-adults,2025,tenth 8,loans,rupee per adult,13562
+HIES-2025-adults,2025,tenth 8,share of all loans,percent,8.33
+HIES-2025-adults,2025,tenth 9,adults,number,12297282
+HIES-2025-adults,2025,tenth 9,household records,number,2947
+HIES-2025-adults,2025,tenth 9,net worth,rupee per adult,3267802
+HIES-2025-adults,2025,tenth 9,"net worth, all adults of the group",million rupee,40185082.0
+HIES-2025-adults,2025,tenth 9,share of all net worth,percent,15.265
+HIES-2025-adults,2025,tenth 9,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 9,homes,rupee per adult,1869334
+HIES-2025-adults,2025,tenth 9,commercial buildings,rupee per adult,61310
+HIES-2025-adults,2025,tenth 9,non-farm land,rupee per adult,96061
+HIES-2025-adults,2025,tenth 9,farmland,rupee per adult,944856
+HIES-2025-adults,2025,tenth 9,animals,rupee per adult,92727
+HIES-2025-adults,2025,tenth 9,business,rupee per adult,108948
+HIES-2025-adults,2025,tenth 9,vehicles,rupee per adult,71786
+HIES-2025-adults,2025,tenth 9,savings,rupee per adult,39504
+HIES-2025-adults,2025,tenth 9,securities,rupee per adult,129
+HIES-2025-adults,2025,tenth 9,loans,rupee per adult,16853
+HIES-2025-adults,2025,tenth 9,share of all loans,percent,10.35
+HIES-2025-adults,2025,tenth 10,adults,number,12297282
+HIES-2025-adults,2025,tenth 10,household records,number,3031
+HIES-2025-adults,2025,tenth 10,net worth,rupee per adult,11797799
+HIES-2025-adults,2025,tenth 10,"net worth, all adults of the group",million rupee,145080859.5
+HIES-2025-adults,2025,tenth 10,share of all net worth,percent,55.112
+HIES-2025-adults,2025,tenth 10,adults below zero,percent,0.0
+HIES-2025-adults,2025,tenth 10,homes,rupee per adult,3982231
+HIES-2025-adults,2025,tenth 10,commercial buildings,rupee per adult,496876
+HIES-2025-adults,2025,tenth 10,non-farm land,rupee per adult,404720
+HIES-2025-adults,2025,tenth 10,farmland,rupee per adult,6146185
+HIES-2025-adults,2025,tenth 10,animals,rupee per adult,169897
+HIES-2025-adults,2025,tenth 10,business,rupee per adult,327400
+HIES-2025-adults,2025,tenth 10,vehicles,rupee per adult,165747
+HIES-2025-adults,2025,tenth 10,savings,rupee per adult,122465
+HIES-2025-adults,2025,tenth 10,securities,rupee per adult,1993
+HIES-2025-adults,2025,tenth 10,loans,rupee per adult,19715
+HIES-2025-adults,2025,tenth 10,share of all loans,percent,12.11
+HIES-2025-adults,2025,top 10%,household records,number,3031
+HIES-2025-adults,2025,top 10%,share of all net worth,percent,55.11
+HIES-2025-adults,2025,top 10%,net worth where the group begins,rupee per adult,4361250
+HIES-2025-adults,2025,top 10%,adults,number,12297282
+HIES-2025-adults,2025,top 1%,household records,number,320
+HIES-2025-adults,2025,top 1%,share of all net worth,percent,20.87
+HIES-2025-adults,2025,top 1%,net worth where the group begins,rupee per adult,20447500
+HIES-2025-adults,2025,top 1%,adults,number,1229728
+HIES-2025-adults,2025,top 0.1%,household records,number,29
+HIES-2025-adults,2025,top 0.01%,household records,number,4
+HIES-2025-adults,2025,"homes as answered, tenth 1",net worth,rupee per adult,-30830
+HIES-2025-adults,2025,"homes as answered, tenth 1",share of all net worth,percent,-0.155
+HIES-2025-adults,2025,"homes as answered, tenth 2",net worth,rupee per adult,20673
+HIES-2025-adults,2025,"homes as answered, tenth 2",share of all net worth,percent,0.104
+HIES-2025-adults,2025,"homes as answered, tenth 3",net worth,rupee per adult,151593
+HIES-2025-adults,2025,"homes as answered, tenth 3",share of all net worth,percent,0.763
+HIES-2025-adults,2025,"homes as answered, tenth 4",net worth,rupee per adult,360759
+HIES-2025-adults,2025,"homes as answered, tenth 4",share of all net worth,percent,1.816
+HIES-2025-adults,2025,"homes as answered, tenth 5",net worth,rupee per adult,591570
+HIES-2025-adults,2025,"homes as answered, tenth 5",share of all net worth,percent,2.978
+HIES-2025-adults,2025,"homes as answered, tenth 6",net worth,rupee per adult,871877
+HIES-2025-adults,2025,"homes as answered, tenth 6",share of all net worth,percent,4.389
+HIES-2025-adults,2025,"homes as answered, tenth 7",net worth,rupee per adult,1269508
+HIES-2025-adults,2025,"homes as answered, tenth 7",share of all net worth,percent,6.39
+HIES-2025-adults,2025,"homes as answered, tenth 8",net worth,rupee per adult,1885687
+HIES-2025-adults,2025,"homes as answered, tenth 8",share of all net worth,percent,9.492
+HIES-2025-adults,2025,"homes as answered, tenth 9",net worth,rupee per adult,3097782
+HIES-2025-adults,2025,"homes as answered, tenth 9",share of all net worth,percent,15.593
+HIES-2025-adults,2025,"homes as answered, tenth 10",net worth,rupee per adult,11647344
+HIES-2025-adults,2025,"homes as answered, tenth 10",share of all net worth,percent,58.63
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 1",net worth,rupee per adult,-18099
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 1",share of all net worth,percent,-0.082
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 2",net worth,rupee per adult,153394
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 2",share of all net worth,percent,0.697
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 3",net worth,rupee per adult,362482
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 3",share of all net worth,percent,1.648
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 4",net worth,rupee per adult,572597
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 4",share of all net worth,percent,2.603
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 5",net worth,rupee per adult,808061
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 5",share of all net worth,percent,3.673
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 6",net worth,rupee per adult,1096002
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 6",share of all net worth,percent,4.982
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 7",net worth,rupee per adult,1507377
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 7",share of all net worth,percent,6.852
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 8",net worth,rupee per adult,2125203
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 8",share of all net worth,percent,9.66
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 9",net worth,rupee per adult,3361609
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 9",share of all net worth,percent,15.28
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 10",net worth,rupee per adult,12030918
+HIES-2025-adults,2025,"gold and jewellery counted, tenth 10",share of all net worth,percent,54.687
+HIES-2025-adults,2025,"vehicles left out, tenth 1",net worth,rupee per adult,-29274
+HIES-2025-adults,2025,"vehicles left out, tenth 1",share of all net worth,percent,-0.139
+HIES-2025-adults,2025,"vehicles left out, tenth 2",net worth,rupee per adult,110668
+HIES-2025-adults,2025,"vehicles left out, tenth 2",share of all net worth,percent,0.527
+HIES-2025-adults,2025,"vehicles left out, tenth 3",net worth,rupee per adult,326920
+HIES-2025-adults,2025,"vehicles left out, tenth 3",share of all net worth,percent,1.557
+HIES-2025-adults,2025,"vehicles left out, tenth 4",net worth,rupee per adult,526931
+HIES-2025-adults,2025,"vehicles left out, tenth 4",share of all net worth,percent,2.51
+HIES-2025-adults,2025,"vehicles left out, tenth 5",net worth,rupee per adult,755263
+HIES-2025-adults,2025,"vehicles left out, tenth 5",share of all net worth,percent,3.597
+HIES-2025-adults,2025,"vehicles left out, tenth 6",net worth,rupee per adult,1029622
+HIES-2025-adults,2025,"vehicles left out, tenth 6",share of all net worth,percent,4.904
+HIES-2025-adults,2025,"vehicles left out, tenth 7",net worth,rupee per adult,1424827
+HIES-2025-adults,2025,"vehicles left out, tenth 7",share of all net worth,percent,6.786
+HIES-2025-adults,2025,"vehicles left out, tenth 8",net worth,rupee per adult,2015694
+HIES-2025-adults,2025,"vehicles left out, tenth 8",share of all net worth,percent,9.6
+HIES-2025-adults,2025,"vehicles left out, tenth 9",net worth,rupee per adult,3199737
+HIES-2025-adults,2025,"vehicles left out, tenth 9",share of all net worth,percent,15.24
+HIES-2025-adults,2025,"vehicles left out, tenth 10",net worth,rupee per adult,11635586
+HIES-2025-adults,2025,"vehicles left out, tenth 10",share of all net worth,percent,55.418
+HIES-2025-adults,2025,"farmland by area left out, tenth 1",net worth,rupee per adult,-23759
+HIES-2025-adults,2025,"farmland by area left out, tenth 1",share of all net worth,percent,-0.128
+HIES-2025-adults,2025,"farmland by area left out, tenth 2",net worth,rupee per adult,125785
+HIES-2025-adults,2025,"farmland by area left out, tenth 2",share of all net worth,percent,0.679
+HIES-2025-adults,2025,"farmland by area left out, tenth 3",net worth,rupee per adult,328755
+HIES-2025-adults,2025,"farmland by area left out, tenth 3",share of all net worth,percent,1.774
+HIES-2025-adults,2025,"farmland by area left out, tenth 4",net worth,rupee per adult,513150
+HIES-2025-adults,2025,"farmland by area left out, tenth 4",share of all net worth,percent,2.77
+HIES-2025-adults,2025,"farmland by area left out, tenth 5",net worth,rupee per adult,718955
+HIES-2025-adults,2025,"farmland by area left out, tenth 5",share of all net worth,percent,3.881
+HIES-2025-adults,2025,"farmland by area left out, tenth 6",net worth,rupee per adult,960222
+HIES-2025-adults,2025,"farmland by area left out, tenth 6",share of all net worth,percent,5.183
+HIES-2025-adults,2025,"farmland by area left out, tenth 7",net worth,rupee per adult,1297004
+HIES-2025-adults,2025,"farmland by area left out, tenth 7",share of all net worth,percent,7.001
+HIES-2025-adults,2025,"farmland by area left out, tenth 8",net worth,rupee per adult,1796190
+HIES-2025-adults,2025,"farmland by area left out, tenth 8",share of all net worth,percent,9.695
+HIES-2025-adults,2025,"farmland by area left out, tenth 9",net worth,rupee per adult,2799014
+HIES-2025-adults,2025,"farmland by area left out, tenth 9",share of all net worth,percent,15.108
+HIES-2025-adults,2025,"farmland by area left out, tenth 10",net worth,rupee per adult,10011930
+HIES-2025-adults,2025,"farmland by area left out, tenth 10",share of all net worth,percent,54.039
+HIES-2025-couples,2025,all,adults,number,122972819
+HIES-2025-couples,2025,all,"net worth, mean",rupee per adult,2140704
+HIES-2025-couples,2025,all,adults below zero,percent,1.56
+HIES-2025-couples,2025,all,adults with nothing or less,percent,44.71
+HIES-2025-couples,2025,all,net worth,million rupee,263248460
+HIES-2025-couples,2025,all,loans,million rupee,2002033
+HIES-2025-couples,2025,tenth 1,adults,number,12297282
+HIES-2025-couples,2025,tenth 1,household records,number,4363
+HIES-2025-couples,2025,tenth 1,net worth,rupee per adult,-27682
+HIES-2025-couples,2025,tenth 1,"net worth, all adults of the group",million rupee,-340418.7
+HIES-2025-couples,2025,tenth 1,share of all net worth,percent,-0.129
+HIES-2025-couples,2025,tenth 1,adults below zero,percent,15.6
+HIES-2025-couples,2025,tenth 1,homes,rupee per adult,7281
+HIES-2025-couples,2025,tenth 1,commercial buildings,rupee per adult,1074
+HIES-2025-couples,2025,tenth 1,non-farm land,rupee per adult,407
+HIES-2025-couples,2025,tenth 1,farmland,rupee per adult,1368
+HIES-2025-couples,2025,tenth 1,animals,rupee per adult,419
+HIES-2025-couples,2025,tenth 1,business,rupee per adult,1193
+HIES-2025-couples,2025,tenth 1,vehicles,rupee per adult,1212
+HIES-2025-couples,2025,tenth 1,savings,rupee per adult,76
+HIES-2025-couples,2025,tenth 1,securities,rupee per adult,0
+HIES-2025-couples,2025,tenth 1,loans,rupee per adult,40714
+HIES-2025-couples,2025,tenth 1,share of all loans,percent,25.01
+HIES-2025-couples,2025,tenth 2,adults,number,12297282
+HIES-2025-couples,2025,tenth 2,household records,number,3278
+HIES-2025-couples,2025,tenth 2,net worth,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,"net worth, all adults of the group",million rupee,0.0
+HIES-2025-couples,2025,tenth 2,share of all net worth,percent,0.0
+HIES-2025-couples,2025,tenth 2,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 2,homes,rupee per adult,288
+HIES-2025-couples,2025,tenth 2,commercial buildings,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,non-farm land,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,farmland,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,animals,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,business,rupee per adult,1
+HIES-2025-couples,2025,tenth 2,vehicles,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,savings,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,securities,rupee per adult,0
+HIES-2025-couples,2025,tenth 2,loans,rupee per adult,289
+HIES-2025-couples,2025,tenth 2,share of all loans,percent,0.18
+HIES-2025-couples,2025,tenth 3,adults,number,12297282
+HIES-2025-couples,2025,tenth 3,household records,number,3174
+HIES-2025-couples,2025,tenth 3,net worth,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,"net worth, all adults of the group",million rupee,0.0
+HIES-2025-couples,2025,tenth 3,share of all net worth,percent,0.0
+HIES-2025-couples,2025,tenth 3,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 3,homes,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,commercial buildings,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,non-farm land,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,farmland,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,animals,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,business,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,vehicles,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,savings,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,securities,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,loans,rupee per adult,0
+HIES-2025-couples,2025,tenth 3,share of all loans,percent,0.0
+HIES-2025-couples,2025,tenth 4,adults,number,12297282
+HIES-2025-couples,2025,tenth 4,household records,number,4225
+HIES-2025-couples,2025,tenth 4,net worth,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,"net worth, all adults of the group",million rupee,0.0
+HIES-2025-couples,2025,tenth 4,share of all net worth,percent,0.0
+HIES-2025-couples,2025,tenth 4,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 4,homes,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,commercial buildings,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,non-farm land,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,farmland,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,animals,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,business,rupee per adult,3
+HIES-2025-couples,2025,tenth 4,vehicles,rupee per adult,19
+HIES-2025-couples,2025,tenth 4,savings,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,securities,rupee per adult,0
+HIES-2025-couples,2025,tenth 4,loans,rupee per adult,21
+HIES-2025-couples,2025,tenth 4,share of all loans,percent,0.01
+HIES-2025-couples,2025,tenth 5,adults,number,12297282
+HIES-2025-couples,2025,tenth 5,household records,number,4708
+HIES-2025-couples,2025,tenth 5,net worth,rupee per adult,29680
+HIES-2025-couples,2025,tenth 5,"net worth, all adults of the group",million rupee,364978.6
+HIES-2025-couples,2025,tenth 5,share of all net worth,percent,0.139
+HIES-2025-couples,2025,tenth 5,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 5,homes,rupee per adult,15563
+HIES-2025-couples,2025,tenth 5,commercial buildings,rupee per adult,13
+HIES-2025-couples,2025,tenth 5,non-farm land,rupee per adult,246
+HIES-2025-couples,2025,tenth 5,farmland,rupee per adult,91
+HIES-2025-couples,2025,tenth 5,animals,rupee per adult,2473
+HIES-2025-couples,2025,tenth 5,business,rupee per adult,4094
+HIES-2025-couples,2025,tenth 5,vehicles,rupee per adult,9190
+HIES-2025-couples,2025,tenth 5,savings,rupee per adult,2828
+HIES-2025-couples,2025,tenth 5,securities,rupee per adult,23
+HIES-2025-couples,2025,tenth 5,loans,rupee per adult,4842
+HIES-2025-couples,2025,tenth 5,share of all loans,percent,2.97
+HIES-2025-couples,2025,tenth 6,adults,number,12297282
+HIES-2025-couples,2025,tenth 6,household records,number,5591
+HIES-2025-couples,2025,tenth 6,net worth,rupee per adult,439354
+HIES-2025-couples,2025,tenth 6,"net worth, all adults of the group",million rupee,5402862.4
+HIES-2025-couples,2025,tenth 6,share of all net worth,percent,2.052
+HIES-2025-couples,2025,tenth 6,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 6,homes,rupee per adult,370993
+HIES-2025-couples,2025,tenth 6,commercial buildings,rupee per adult,416
+HIES-2025-couples,2025,tenth 6,non-farm land,rupee per adult,4967
+HIES-2025-couples,2025,tenth 6,farmland,rupee per adult,7463
+HIES-2025-couples,2025,tenth 6,animals,rupee per adult,29004
+HIES-2025-couples,2025,tenth 6,business,rupee per adult,12448
+HIES-2025-couples,2025,tenth 6,vehicles,rupee per adult,25334
+HIES-2025-couples,2025,tenth 6,savings,rupee per adult,6625
+HIES-2025-couples,2025,tenth 6,securities,rupee per adult,0
+HIES-2025-couples,2025,tenth 6,loans,rupee per adult,17897
+HIES-2025-couples,2025,tenth 6,share of all loans,percent,10.99
+HIES-2025-couples,2025,tenth 7,adults,number,12297282
+HIES-2025-couples,2025,tenth 7,household records,number,4898
+HIES-2025-couples,2025,tenth 7,net worth,rupee per adult,1000246
+HIES-2025-couples,2025,tenth 7,"net worth, all adults of the group",million rupee,12300303.6
+HIES-2025-couples,2025,tenth 7,share of all net worth,percent,4.673
+HIES-2025-couples,2025,tenth 7,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 7,homes,rupee per adult,860098
+HIES-2025-couples,2025,tenth 7,commercial buildings,rupee per adult,1399
+HIES-2025-couples,2025,tenth 7,non-farm land,rupee per adult,9784
+HIES-2025-couples,2025,tenth 7,farmland,rupee per adult,35308
+HIES-2025-couples,2025,tenth 7,animals,rupee per adult,49102
+HIES-2025-couples,2025,tenth 7,business,rupee per adult,26423
+HIES-2025-couples,2025,tenth 7,vehicles,rupee per adult,25807
+HIES-2025-couples,2025,tenth 7,savings,rupee per adult,10972
+HIES-2025-couples,2025,tenth 7,securities,rupee per adult,11
+HIES-2025-couples,2025,tenth 7,loans,rupee per adult,18658
+HIES-2025-couples,2025,tenth 7,share of all loans,percent,11.46
+HIES-2025-couples,2025,tenth 8,adults,number,12297282
+HIES-2025-couples,2025,tenth 8,household records,number,4751
+HIES-2025-couples,2025,tenth 8,net worth,rupee per adult,1839561
+HIES-2025-couples,2025,tenth 8,"net worth, all adults of the group",million rupee,22621604.4
+HIES-2025-couples,2025,tenth 8,share of all net worth,percent,8.593
+HIES-2025-couples,2025,tenth 8,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 8,homes,rupee per adult,1508174
+HIES-2025-couples,2025,tenth 8,commercial buildings,rupee per adult,8292
+HIES-2025-couples,2025,tenth 8,non-farm land,rupee per adult,22622
+HIES-2025-couples,2025,tenth 8,farmland,rupee per adult,148645
+HIES-2025-couples,2025,tenth 8,animals,rupee per adult,65308
+HIES-2025-couples,2025,tenth 8,business,rupee per adult,50749
+HIES-2025-couples,2025,tenth 8,vehicles,rupee per adult,41451
+HIES-2025-couples,2025,tenth 8,savings,rupee per adult,16995
+HIES-2025-couples,2025,tenth 8,securities,rupee per adult,59
+HIES-2025-couples,2025,tenth 8,loans,rupee per adult,22733
+HIES-2025-couples,2025,tenth 8,share of all loans,percent,13.96
+HIES-2025-couples,2025,tenth 9,adults,number,12297282
+HIES-2025-couples,2025,tenth 9,household records,number,4771
+HIES-2025-couples,2025,tenth 9,net worth,rupee per adult,3381469
+HIES-2025-couples,2025,tenth 9,"net worth, all adults of the group",million rupee,41582877.6
+HIES-2025-couples,2025,tenth 9,share of all net worth,percent,15.796
+HIES-2025-couples,2025,tenth 9,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 9,homes,rupee per adult,2460481
+HIES-2025-couples,2025,tenth 9,commercial buildings,rupee per adult,26539
+HIES-2025-couples,2025,tenth 9,non-farm land,rupee per adult,59455
+HIES-2025-couples,2025,tenth 9,farmland,rupee per adult,539935
+HIES-2025-couples,2025,tenth 9,animals,rupee per adult,88499
+HIES-2025-couples,2025,tenth 9,business,rupee per adult,116668
+HIES-2025-couples,2025,tenth 9,vehicles,rupee per adult,73834
+HIES-2025-couples,2025,tenth 9,savings,rupee per adult,39414
+HIES-2025-couples,2025,tenth 9,securities,rupee per adult,74
+HIES-2025-couples,2025,tenth 9,loans,rupee per adult,23428
+HIES-2025-couples,2025,tenth 9,share of all loans,percent,14.39
+HIES-2025-couples,2025,tenth 10,adults,number,12297282
+HIES-2025-couples,2025,tenth 10,household records,number,5098
+HIES-2025-couples,2025,tenth 10,net worth,rupee per adult,14744417
+HIES-2025-couples,2025,tenth 10,"net worth, all adults of the group",million rupee,181316252.3
+HIES-2025-couples,2025,tenth 10,share of all net worth,percent,68.876
+HIES-2025-couples,2025,tenth 10,adults below zero,percent,0.0
+HIES-2025-couples,2025,tenth 10,homes,rupee per adult,5532186
+HIES-2025-couples,2025,tenth 10,commercial buildings,rupee per adult,552599
+HIES-2025-couples,2025,tenth 10,non-farm land,rupee per adult,498170
+HIES-2025-couples,2025,tenth 10,farmland,rupee per adult,7094177
+HIES-2025-couples,2025,tenth 10,animals,rupee per adult,261457
+HIES-2025-couples,2025,tenth 10,business,rupee per adult,439711
+HIES-2025-couples,2025,tenth 10,vehicles,rupee per adult,234223
+HIES-2025-couples,2025,tenth 10,savings,rupee per adult,164041
+HIES-2025-couples,2025,tenth 10,securities,rupee per adult,2074
+HIES-2025-couples,2025,tenth 10,loans,rupee per adult,34220
+HIES-2025-couples,2025,tenth 10,share of all loans,percent,21.02
+HIES-2025-couples,2025,top 10%,household records,number,5098
+HIES-2025-couples,2025,top 10%,share of all net worth,percent,68.88
+HIES-2025-couples,2025,top 10%,net worth where the group begins,rupee per adult,4700000
+HIES-2025-couples,2025,top 10%,adults,number,12297282
+HIES-2025-couples,2025,top 1%,household records,number,515
+HIES-2025-couples,2025,top 1%,share of all net worth,percent,27.97
+HIES-2025-couples,2025,top 1%,net worth where the group begins,rupee per adult,26895000
+HIES-2025-couples,2025,top 1%,adults,number,1229728
+HIES-2025-couples,2025,top 0.1%,household records,number,48
+HIES-2025-couples,2025,top 0.1%,share of all net worth,percent,9.66
+HIES-2025-couples,2025,top 0.1%,net worth where the group begins,rupee per adult,101810000
+HIES-2025-couples,2025,top 0.1%,adults,number,122973
+HIES-2025-couples,2025,top 0.01%,household records,number,5
+HIES-2025-lines,2025,above 1000000,household records,number,20903
+HIES-2025-lines,2025,above 1000000,households,number,28933018
+HIES-2025-lines,2025,above 1000000,wealth in excess of the amount,million rupee,231018124
+HIES-2025-lines,2025,above 10000000,household records,number,3969
+HIES-2025-lines,2025,above 10000000,households,number,5568610
+HIES-2025-lines,2025,above 10000000,wealth in excess of the amount,million rupee,113196431
+HIES-2025-lines,2025,above 50000000,household records,number,450
+HIES-2025-lines,2025,above 50000000,households,number,639611
+HIES-2025-lines,2025,above 50000000,wealth in excess of the amount,million rupee,39434454
+HIES-2025-lines,2025,above 100000000,household records,number,137
+HIES-2025-lines,2025,above 100000000,households,number,188164
+HIES-2025-lines,2025,above 100000000,wealth in excess of the amount,million rupee,21745775
+HIES-2025-lines,2025,"above 1000000, homes as answered",household records,number,18272
+HIES-2025-lines,2025,"above 1000000, homes as answered",households,number,25154556
+HIES-2025-lines,2025,"above 1000000, homes as answered",wealth in excess of the amount,million rupee,215849192
+HIES-2025-lines,2025,"above 10000000, homes as answered",household records,number,3755
+HIES-2025-lines,2025,"above 10000000, homes as answered",households,number,5259887
+HIES-2025-lines,2025,"above 10000000, homes as answered",wealth in excess of the amount,million rupee,110540897
+HIES-2025-lines,2025,"above 50000000, homes as answered",household records,number,447
+HIES-2025-lines,2025,"above 50000000, homes as answered",households,number,634558
+HIES-2025-lines,2025,"above 50000000, homes as answered",wealth in excess of the amount,million rupee,39162197
+HIES-2025-lines,2025,"above 100000000, homes as answered",household records,number,135
+HIES-2025-lines,2025,"above 100000000, homes as answered",households,number,186492
+HIES-2025-lines,2025,"above 100000000, homes as answered",wealth in excess of the amount,million rupee,21636941
 HIES-2025,2025,price,motorcycle,rupee each,45000
 HIES-2025,2025,price,scooter,rupee each,45000
 HIES-2025,2025,price,car,rupee each,825000
@@ -847,6 +1326,485 @@ HIES-2019,2019,"all, as the study counts",homes against net worth,percent,55.2
 HIES-2019,2019,"all, as the study counts",land against net worth,percent,35.7
 HIES-2019,2019,"all, as the study counts","savings, securities and gold against net worth",percent,4.0
 HIES-2019,2019,"all, as the study counts",loans against net worth,percent,1.0
+HIES-2019-adults,2019,all,adults,number,103470644
+HIES-2019-adults,2019,all,"net worth, mean",rupee per adult,1062026
+HIES-2019-adults,2019,all,adults below zero,percent,2.27
+HIES-2019-adults,2019,all,adults with nothing or less,percent,4.85
+HIES-2019-adults,2019,all,net worth,million rupee,109888485
+HIES-2019-adults,2019,all,loans,million rupee,1258241
+HIES-2019-adults,2019,tenth 1,adults,number,10347064
+HIES-2019-adults,2019,tenth 1,household records,number,2745
+HIES-2019-adults,2019,tenth 1,net worth,rupee per adult,-14567
+HIES-2019-adults,2019,tenth 1,"net worth, all adults of the group",million rupee,-150730.1
+HIES-2019-adults,2019,tenth 1,share of all net worth,percent,-0.137
+HIES-2019-adults,2019,tenth 1,adults below zero,percent,22.7
+HIES-2019-adults,2019,tenth 1,homes,rupee per adult,7544
+HIES-2019-adults,2019,tenth 1,commercial buildings,rupee per adult,19
+HIES-2019-adults,2019,tenth 1,non-farm land,rupee per adult,143
+HIES-2019-adults,2019,tenth 1,farmland,rupee per adult,576
+HIES-2019-adults,2019,tenth 1,animals,rupee per adult,929
+HIES-2019-adults,2019,tenth 1,business,rupee per adult,1575
+HIES-2019-adults,2019,tenth 1,vehicles,rupee per adult,4312
+HIES-2019-adults,2019,tenth 1,savings,rupee per adult,725
+HIES-2019-adults,2019,tenth 1,securities,rupee per adult,0
+HIES-2019-adults,2019,tenth 1,loans,rupee per adult,30392
+HIES-2019-adults,2019,tenth 1,share of all loans,percent,24.99
+HIES-2019-adults,2019,tenth 2,adults,number,10347064
+HIES-2019-adults,2019,tenth 2,household records,number,2776
+HIES-2019-adults,2019,tenth 2,net worth,rupee per adult,73166
+HIES-2019-adults,2019,tenth 2,"net worth, all adults of the group",million rupee,757049.7
+HIES-2019-adults,2019,tenth 2,share of all net worth,percent,0.689
+HIES-2019-adults,2019,tenth 2,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 2,homes,rupee per adult,56013
+HIES-2019-adults,2019,tenth 2,commercial buildings,rupee per adult,151
+HIES-2019-adults,2019,tenth 2,non-farm land,rupee per adult,1113
+HIES-2019-adults,2019,tenth 2,farmland,rupee per adult,1101
+HIES-2019-adults,2019,tenth 2,animals,rupee per adult,7325
+HIES-2019-adults,2019,tenth 2,business,rupee per adult,5976
+HIES-2019-adults,2019,tenth 2,vehicles,rupee per adult,4399
+HIES-2019-adults,2019,tenth 2,savings,rupee per adult,5017
+HIES-2019-adults,2019,tenth 2,securities,rupee per adult,0
+HIES-2019-adults,2019,tenth 2,loans,rupee per adult,7928
+HIES-2019-adults,2019,tenth 2,share of all loans,percent,6.52
+HIES-2019-adults,2019,tenth 3,adults,number,10347064
+HIES-2019-adults,2019,tenth 3,household records,number,2534
+HIES-2019-adults,2019,tenth 3,net worth,rupee per adult,167030
+HIES-2019-adults,2019,tenth 3,"net worth, all adults of the group",million rupee,1728265.5
+HIES-2019-adults,2019,tenth 3,share of all net worth,percent,1.573
+HIES-2019-adults,2019,tenth 3,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 3,homes,rupee per adult,138805
+HIES-2019-adults,2019,tenth 3,commercial buildings,rupee per adult,339
+HIES-2019-adults,2019,tenth 3,non-farm land,rupee per adult,2318
+HIES-2019-adults,2019,tenth 3,farmland,rupee per adult,4802
+HIES-2019-adults,2019,tenth 3,animals,rupee per adult,13589
+HIES-2019-adults,2019,tenth 3,business,rupee per adult,5782
+HIES-2019-adults,2019,tenth 3,vehicles,rupee per adult,5410
+HIES-2019-adults,2019,tenth 3,savings,rupee per adult,3753
+HIES-2019-adults,2019,tenth 3,securities,rupee per adult,1
+HIES-2019-adults,2019,tenth 3,loans,rupee per adult,7769
+HIES-2019-adults,2019,tenth 3,share of all loans,percent,6.39
+HIES-2019-adults,2019,tenth 4,adults,number,10347064
+HIES-2019-adults,2019,tenth 4,household records,number,2450
+HIES-2019-adults,2019,tenth 4,net worth,rupee per adult,265089
+HIES-2019-adults,2019,tenth 4,"net worth, all adults of the group",million rupee,2742896.5
+HIES-2019-adults,2019,tenth 4,share of all net worth,percent,2.496
+HIES-2019-adults,2019,tenth 4,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 4,homes,rupee per adult,211964
+HIES-2019-adults,2019,tenth 4,commercial buildings,rupee per adult,818
+HIES-2019-adults,2019,tenth 4,non-farm land,rupee per adult,3218
+HIES-2019-adults,2019,tenth 4,farmland,rupee per adult,14303
+HIES-2019-adults,2019,tenth 4,animals,rupee per adult,16952
+HIES-2019-adults,2019,tenth 4,business,rupee per adult,9110
+HIES-2019-adults,2019,tenth 4,vehicles,rupee per adult,11273
+HIES-2019-adults,2019,tenth 4,savings,rupee per adult,6212
+HIES-2019-adults,2019,tenth 4,securities,rupee per adult,1
+HIES-2019-adults,2019,tenth 4,loans,rupee per adult,8762
+HIES-2019-adults,2019,tenth 4,share of all loans,percent,7.21
+HIES-2019-adults,2019,tenth 5,adults,number,10347064
+HIES-2019-adults,2019,tenth 5,household records,number,2396
+HIES-2019-adults,2019,tenth 5,net worth,rupee per adult,390298
+HIES-2019-adults,2019,tenth 5,"net worth, all adults of the group",million rupee,4038442.8
+HIES-2019-adults,2019,tenth 5,share of all net worth,percent,3.675
+HIES-2019-adults,2019,tenth 5,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 5,homes,rupee per adult,303065
+HIES-2019-adults,2019,tenth 5,commercial buildings,rupee per adult,1560
+HIES-2019-adults,2019,tenth 5,non-farm land,rupee per adult,4099
+HIES-2019-adults,2019,tenth 5,farmland,rupee per adult,36291
+HIES-2019-adults,2019,tenth 5,animals,rupee per adult,19509
+HIES-2019-adults,2019,tenth 5,business,rupee per adult,13346
+HIES-2019-adults,2019,tenth 5,vehicles,rupee per adult,14064
+HIES-2019-adults,2019,tenth 5,savings,rupee per adult,7530
+HIES-2019-adults,2019,tenth 5,securities,rupee per adult,12
+HIES-2019-adults,2019,tenth 5,loans,rupee per adult,9178
+HIES-2019-adults,2019,tenth 5,share of all loans,percent,7.55
+HIES-2019-adults,2019,tenth 6,adults,number,10347064
+HIES-2019-adults,2019,tenth 6,household records,number,2248
+HIES-2019-adults,2019,tenth 6,net worth,rupee per adult,548365
+HIES-2019-adults,2019,tenth 6,"net worth, all adults of the group",million rupee,5673964.3
+HIES-2019-adults,2019,tenth 6,share of all net worth,percent,5.163
+HIES-2019-adults,2019,tenth 6,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 6,homes,rupee per adult,399155
+HIES-2019-adults,2019,tenth 6,commercial buildings,rupee per adult,2851
+HIES-2019-adults,2019,tenth 6,non-farm land,rupee per adult,5216
+HIES-2019-adults,2019,tenth 6,farmland,rupee per adult,83022
+HIES-2019-adults,2019,tenth 6,animals,rupee per adult,22141
+HIES-2019-adults,2019,tenth 6,business,rupee per adult,19389
+HIES-2019-adults,2019,tenth 6,vehicles,rupee per adult,17457
+HIES-2019-adults,2019,tenth 6,savings,rupee per adult,9577
+HIES-2019-adults,2019,tenth 6,securities,rupee per adult,2
+HIES-2019-adults,2019,tenth 6,loans,rupee per adult,10446
+HIES-2019-adults,2019,tenth 6,share of all loans,percent,8.59
+HIES-2019-adults,2019,tenth 7,adults,number,10347064
+HIES-2019-adults,2019,tenth 7,household records,number,2370
+HIES-2019-adults,2019,tenth 7,net worth,rupee per adult,767617
+HIES-2019-adults,2019,tenth 7,"net worth, all adults of the group",million rupee,7942582.5
+HIES-2019-adults,2019,tenth 7,share of all net worth,percent,7.228
+HIES-2019-adults,2019,tenth 7,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 7,homes,rupee per adult,527434
+HIES-2019-adults,2019,tenth 7,commercial buildings,rupee per adult,6926
+HIES-2019-adults,2019,tenth 7,non-farm land,rupee per adult,9272
+HIES-2019-adults,2019,tenth 7,farmland,rupee per adult,146746
+HIES-2019-adults,2019,tenth 7,animals,rupee per adult,24717
+HIES-2019-adults,2019,tenth 7,business,rupee per adult,27767
+HIES-2019-adults,2019,tenth 7,vehicles,rupee per adult,21794
+HIES-2019-adults,2019,tenth 7,savings,rupee per adult,13339
+HIES-2019-adults,2019,tenth 7,securities,rupee per adult,70
+HIES-2019-adults,2019,tenth 7,loans,rupee per adult,10448
+HIES-2019-adults,2019,tenth 7,share of all loans,percent,8.59
+HIES-2019-adults,2019,tenth 8,adults,number,10347064
+HIES-2019-adults,2019,tenth 8,household records,number,2384
+HIES-2019-adults,2019,tenth 8,net worth,rupee per adult,1100052
+HIES-2019-adults,2019,tenth 8,"net worth, all adults of the group",million rupee,11382304.3
+HIES-2019-adults,2019,tenth 8,share of all net worth,percent,10.358
+HIES-2019-adults,2019,tenth 8,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 8,homes,rupee per adult,694726
+HIES-2019-adults,2019,tenth 8,commercial buildings,rupee per adult,7741
+HIES-2019-adults,2019,tenth 8,non-farm land,rupee per adult,9108
+HIES-2019-adults,2019,tenth 8,farmland,rupee per adult,289696
+HIES-2019-adults,2019,tenth 8,animals,rupee per adult,31871
+HIES-2019-adults,2019,tenth 8,business,rupee per adult,35628
+HIES-2019-adults,2019,tenth 8,vehicles,rupee per adult,26041
+HIES-2019-adults,2019,tenth 8,savings,rupee per adult,17051
+HIES-2019-adults,2019,tenth 8,securities,rupee per adult,41
+HIES-2019-adults,2019,tenth 8,loans,rupee per adult,11851
+HIES-2019-adults,2019,tenth 8,share of all loans,percent,9.75
+HIES-2019-adults,2019,tenth 9,adults,number,10347064
+HIES-2019-adults,2019,tenth 9,household records,number,2415
+HIES-2019-adults,2019,tenth 9,net worth,rupee per adult,1716111
+HIES-2019-adults,2019,tenth 9,"net worth, all adults of the group",million rupee,17756714.8
+HIES-2019-adults,2019,tenth 9,share of all net worth,percent,16.159
+HIES-2019-adults,2019,tenth 9,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 9,homes,rupee per adult,924840
+HIES-2019-adults,2019,tenth 9,commercial buildings,rupee per adult,25919
+HIES-2019-adults,2019,tenth 9,non-farm land,rupee per adult,25346
+HIES-2019-adults,2019,tenth 9,farmland,rupee per adult,572183
+HIES-2019-adults,2019,tenth 9,animals,rupee per adult,46635
+HIES-2019-adults,2019,tenth 9,business,rupee per adult,64663
+HIES-2019-adults,2019,tenth 9,vehicles,rupee per adult,38453
+HIES-2019-adults,2019,tenth 9,savings,rupee per adult,27077
+HIES-2019-adults,2019,tenth 9,securities,rupee per adult,233
+HIES-2019-adults,2019,tenth 9,loans,rupee per adult,9238
+HIES-2019-adults,2019,tenth 9,share of all loans,percent,7.6
+HIES-2019-adults,2019,tenth 10,adults,number,10347064
+HIES-2019-adults,2019,tenth 10,household records,number,2500
+HIES-2019-adults,2019,tenth 10,net worth,rupee per adult,5607097
+HIES-2019-adults,2019,tenth 10,"net worth, all adults of the group",million rupee,58016995.2
+HIES-2019-adults,2019,tenth 10,share of all net worth,percent,52.796
+HIES-2019-adults,2019,tenth 10,adults below zero,percent,0.0
+HIES-2019-adults,2019,tenth 10,homes,rupee per adult,2050347
+HIES-2019-adults,2019,tenth 10,commercial buildings,rupee per adult,201868
+HIES-2019-adults,2019,tenth 10,non-farm land,rupee per adult,66599
+HIES-2019-adults,2019,tenth 10,farmland,rupee per adult,2868765
+HIES-2019-adults,2019,tenth 10,animals,rupee per adult,77450
+HIES-2019-adults,2019,tenth 10,business,rupee per adult,165676
+HIES-2019-adults,2019,tenth 10,vehicles,rupee per adult,97546
+HIES-2019-adults,2019,tenth 10,savings,rupee per adult,93918
+HIES-2019-adults,2019,tenth 10,securities,rupee per adult,519
+HIES-2019-adults,2019,tenth 10,loans,rupee per adult,15591
+HIES-2019-adults,2019,tenth 10,share of all loans,percent,12.82
+HIES-2019-adults,2019,top 10%,household records,number,2500
+HIES-2019-adults,2019,top 10%,share of all net worth,percent,52.8
+HIES-2019-adults,2019,top 10%,net worth where the group begins,rupee per adult,2238571
+HIES-2019-adults,2019,top 10%,adults,number,10347064
+HIES-2019-adults,2019,top 1%,household records,number,240
+HIES-2019-adults,2019,top 1%,share of all net worth,percent,18.96
+HIES-2019-adults,2019,top 1%,net worth where the group begins,rupee per adult,9468750
+HIES-2019-adults,2019,top 1%,adults,number,1034706
+HIES-2019-adults,2019,top 0.1%,household records,number,25
+HIES-2019-adults,2019,top 0.01%,household records,number,4
+HIES-2019-adults,2019,"homes as answered, tenth 1",net worth,rupee per adult,-16970
+HIES-2019-adults,2019,"homes as answered, tenth 1",share of all net worth,percent,-0.161
+HIES-2019-adults,2019,"homes as answered, tenth 2",net worth,rupee per adult,65300
+HIES-2019-adults,2019,"homes as answered, tenth 2",share of all net worth,percent,0.619
+HIES-2019-adults,2019,"homes as answered, tenth 3",net worth,rupee per adult,158760
+HIES-2019-adults,2019,"homes as answered, tenth 3",share of all net worth,percent,1.505
+HIES-2019-adults,2019,"homes as answered, tenth 4",net worth,rupee per adult,256269
+HIES-2019-adults,2019,"homes as answered, tenth 4",share of all net worth,percent,2.43
+HIES-2019-adults,2019,"homes as answered, tenth 5",net worth,rupee per adult,380845
+HIES-2019-adults,2019,"homes as answered, tenth 5",share of all net worth,percent,3.611
+HIES-2019-adults,2019,"homes as answered, tenth 6",net worth,rupee per adult,539848
+HIES-2019-adults,2019,"homes as answered, tenth 6",share of all net worth,percent,5.118
+HIES-2019-adults,2019,"homes as answered, tenth 7",net worth,rupee per adult,759971
+HIES-2019-adults,2019,"homes as answered, tenth 7",share of all net worth,percent,7.205
+HIES-2019-adults,2019,"homes as answered, tenth 8",net worth,rupee per adult,1094205
+HIES-2019-adults,2019,"homes as answered, tenth 8",share of all net worth,percent,10.374
+HIES-2019-adults,2019,"homes as answered, tenth 9",net worth,rupee per adult,1710072
+HIES-2019-adults,2019,"homes as answered, tenth 9",share of all net worth,percent,16.213
+HIES-2019-adults,2019,"homes as answered, tenth 10",net worth,rupee per adult,5599470
+HIES-2019-adults,2019,"homes as answered, tenth 10",share of all net worth,percent,53.087
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 1",net worth,rupee per adult,-8230
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 1",share of all net worth,percent,-0.076
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 2",net worth,rupee per adult,84408
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 2",share of all net worth,percent,0.778
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 3",net worth,rupee per adult,176292
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 3",share of all net worth,percent,1.624
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 4",net worth,rupee per adult,277582
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 4",share of all net worth,percent,2.558
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 5",net worth,rupee per adult,405068
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 5",share of all net worth,percent,3.733
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 6",net worth,rupee per adult,566471
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 6",share of all net worth,percent,5.22
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 7",net worth,rupee per adult,790258
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 7",share of all net worth,percent,7.282
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 8",net worth,rupee per adult,1126551
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 8",share of all net worth,percent,10.381
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 9",net worth,rupee per adult,1750648
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 9",share of all net worth,percent,16.131
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 10",net worth,rupee per adult,5683315
+HIES-2019-adults,2019,"gold and jewellery counted, tenth 10",share of all net worth,percent,52.369
+HIES-2019-adults,2019,"vehicles left out, tenth 1",net worth,rupee per adult,-20110
+HIES-2019-adults,2019,"vehicles left out, tenth 1",share of all net worth,percent,-0.194
+HIES-2019-adults,2019,"vehicles left out, tenth 2",net worth,rupee per adult,65469
+HIES-2019-adults,2019,"vehicles left out, tenth 2",share of all net worth,percent,0.631
+HIES-2019-adults,2019,"vehicles left out, tenth 3",net worth,rupee per adult,157153
+HIES-2019-adults,2019,"vehicles left out, tenth 3",share of all net worth,percent,1.514
+HIES-2019-adults,2019,"vehicles left out, tenth 4",net worth,rupee per adult,252484
+HIES-2019-adults,2019,"vehicles left out, tenth 4",share of all net worth,percent,2.433
+HIES-2019-adults,2019,"vehicles left out, tenth 5",net worth,rupee per adult,376487
+HIES-2019-adults,2019,"vehicles left out, tenth 5",share of all net worth,percent,3.627
+HIES-2019-adults,2019,"vehicles left out, tenth 6",net worth,rupee per adult,533269
+HIES-2019-adults,2019,"vehicles left out, tenth 6",share of all net worth,percent,5.138
+HIES-2019-adults,2019,"vehicles left out, tenth 7",net worth,rupee per adult,746938
+HIES-2019-adults,2019,"vehicles left out, tenth 7",share of all net worth,percent,7.196
+HIES-2019-adults,2019,"vehicles left out, tenth 8",net worth,rupee per adult,1076399
+HIES-2019-adults,2019,"vehicles left out, tenth 8",share of all net worth,percent,10.37
+HIES-2019-adults,2019,"vehicles left out, tenth 9",net worth,rupee per adult,1677869
+HIES-2019-adults,2019,"vehicles left out, tenth 9",share of all net worth,percent,16.165
+HIES-2019-adults,2019,"vehicles left out, tenth 10",net worth,rupee per adult,5513552
+HIES-2019-adults,2019,"vehicles left out, tenth 10",share of all net worth,percent,53.12
+HIES-2019-adults,2019,"farmland by area left out, tenth 1",net worth,rupee per adult,-16110
+HIES-2019-adults,2019,"farmland by area left out, tenth 1",share of all net worth,percent,-0.198
+HIES-2019-adults,2019,"farmland by area left out, tenth 2",net worth,rupee per adult,65624
+HIES-2019-adults,2019,"farmland by area left out, tenth 2",share of all net worth,percent,0.806
+HIES-2019-adults,2019,"farmland by area left out, tenth 3",net worth,rupee per adult,144738
+HIES-2019-adults,2019,"farmland by area left out, tenth 3",share of all net worth,percent,1.777
+HIES-2019-adults,2019,"farmland by area left out, tenth 4",net worth,rupee per adult,220671
+HIES-2019-adults,2019,"farmland by area left out, tenth 4",share of all net worth,percent,2.709
+HIES-2019-adults,2019,"farmland by area left out, tenth 5",net worth,rupee per adult,306604
+HIES-2019-adults,2019,"farmland by area left out, tenth 5",share of all net worth,percent,3.764
+HIES-2019-adults,2019,"farmland by area left out, tenth 6",net worth,rupee per adult,417678
+HIES-2019-adults,2019,"farmland by area left out, tenth 6",share of all net worth,percent,5.128
+HIES-2019-adults,2019,"farmland by area left out, tenth 7",net worth,rupee per adult,565725
+HIES-2019-adults,2019,"farmland by area left out, tenth 7",share of all net worth,percent,6.945
+HIES-2019-adults,2019,"farmland by area left out, tenth 8",net worth,rupee per adult,801543
+HIES-2019-adults,2019,"farmland by area left out, tenth 8",share of all net worth,percent,9.84
+HIES-2019-adults,2019,"farmland by area left out, tenth 9",net worth,rupee per adult,1268366
+HIES-2019-adults,2019,"farmland by area left out, tenth 9",share of all net worth,percent,15.572
+HIES-2019-adults,2019,"farmland by area left out, tenth 10",net worth,rupee per adult,4370591
+HIES-2019-adults,2019,"farmland by area left out, tenth 10",share of all net worth,percent,53.657
+HIES-2019-couples,2019,all,adults,number,103470644
+HIES-2019-couples,2019,all,"net worth, mean",rupee per adult,1062026
+HIES-2019-couples,2019,all,adults below zero,percent,1.53
+HIES-2019-couples,2019,all,adults with nothing or less,percent,44.36
+HIES-2019-couples,2019,all,net worth,million rupee,109888485
+HIES-2019-couples,2019,all,loans,million rupee,1258241
+HIES-2019-couples,2019,tenth 1,adults,number,10347064
+HIES-2019-couples,2019,tenth 1,household records,number,3554
+HIES-2019-couples,2019,tenth 1,net worth,rupee per adult,-20813
+HIES-2019-couples,2019,tenth 1,"net worth, all adults of the group",million rupee,-215351.4
+HIES-2019-couples,2019,tenth 1,share of all net worth,percent,-0.196
+HIES-2019-couples,2019,tenth 1,adults below zero,percent,15.3
+HIES-2019-couples,2019,tenth 1,homes,rupee per adult,4925
+HIES-2019-couples,2019,tenth 1,commercial buildings,rupee per adult,13
+HIES-2019-couples,2019,tenth 1,non-farm land,rupee per adult,55
+HIES-2019-couples,2019,tenth 1,farmland,rupee per adult,509
+HIES-2019-couples,2019,tenth 1,animals,rupee per adult,359
+HIES-2019-couples,2019,tenth 1,business,rupee per adult,620
+HIES-2019-couples,2019,tenth 1,vehicles,rupee per adult,911
+HIES-2019-couples,2019,tenth 1,savings,rupee per adult,67
+HIES-2019-couples,2019,tenth 1,securities,rupee per adult,0
+HIES-2019-couples,2019,tenth 1,loans,rupee per adult,28273
+HIES-2019-couples,2019,tenth 1,share of all loans,percent,23.25
+HIES-2019-couples,2019,tenth 2,adults,number,10347064
+HIES-2019-couples,2019,tenth 2,household records,number,2713
+HIES-2019-couples,2019,tenth 2,net worth,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,"net worth, all adults of the group",million rupee,0.0
+HIES-2019-couples,2019,tenth 2,share of all net worth,percent,0.0
+HIES-2019-couples,2019,tenth 2,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 2,homes,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,commercial buildings,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,non-farm land,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,farmland,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,animals,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,business,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,vehicles,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,savings,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,securities,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,loans,rupee per adult,0
+HIES-2019-couples,2019,tenth 2,share of all loans,percent,0.0
+HIES-2019-couples,2019,tenth 3,adults,number,10347064
+HIES-2019-couples,2019,tenth 3,household records,number,2802
+HIES-2019-couples,2019,tenth 3,net worth,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,"net worth, all adults of the group",million rupee,0.0
+HIES-2019-couples,2019,tenth 3,share of all net worth,percent,0.0
+HIES-2019-couples,2019,tenth 3,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 3,homes,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,commercial buildings,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,non-farm land,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,farmland,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,animals,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,business,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,vehicles,rupee per adult,9
+HIES-2019-couples,2019,tenth 3,savings,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,securities,rupee per adult,0
+HIES-2019-couples,2019,tenth 3,loans,rupee per adult,9
+HIES-2019-couples,2019,tenth 3,share of all loans,percent,0.01
+HIES-2019-couples,2019,tenth 4,adults,number,10347064
+HIES-2019-couples,2019,tenth 4,household records,number,3222
+HIES-2019-couples,2019,tenth 4,net worth,rupee per adult,0
+HIES-2019-couples,2019,tenth 4,"net worth, all adults of the group",million rupee,0.0
+HIES-2019-couples,2019,tenth 4,share of all net worth,percent,0.0
+HIES-2019-couples,2019,tenth 4,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 4,homes,rupee per adult,13
+HIES-2019-couples,2019,tenth 4,commercial buildings,rupee per adult,0
+HIES-2019-couples,2019,tenth 4,non-farm land,rupee per adult,0
+HIES-2019-couples,2019,tenth 4,farmland,rupee per adult,0
+HIES-2019-couples,2019,tenth 4,animals,rupee per adult,0
+HIES-2019-couples,2019,tenth 4,business,rupee per adult,28
+HIES-2019-couples,2019,tenth 4,vehicles,rupee per adult,10
+HIES-2019-couples,2019,tenth 4,savings,rupee per adult,0
+HIES-2019-couples,2019,tenth 4,securities,rupee per adult,0
+HIES-2019-couples,2019,tenth 4,loans,rupee per adult,52
+HIES-2019-couples,2019,tenth 4,share of all loans,percent,0.04
+HIES-2019-couples,2019,tenth 5,adults,number,10347064
+HIES-2019-couples,2019,tenth 5,household records,number,4268
+HIES-2019-couples,2019,tenth 5,net worth,rupee per adult,21469
+HIES-2019-couples,2019,tenth 5,"net worth, all adults of the group",million rupee,222137.8
+HIES-2019-couples,2019,tenth 5,share of all net worth,percent,0.202
+HIES-2019-couples,2019,tenth 5,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 5,homes,rupee per adult,13464
+HIES-2019-couples,2019,tenth 5,commercial buildings,rupee per adult,6
+HIES-2019-couples,2019,tenth 5,non-farm land,rupee per adult,161
+HIES-2019-couples,2019,tenth 5,farmland,rupee per adult,142
+HIES-2019-couples,2019,tenth 5,animals,rupee per adult,1939
+HIES-2019-couples,2019,tenth 5,business,rupee per adult,3270
+HIES-2019-couples,2019,tenth 5,vehicles,rupee per adult,4818
+HIES-2019-couples,2019,tenth 5,savings,rupee per adult,2007
+HIES-2019-couples,2019,tenth 5,securities,rupee per adult,0
+HIES-2019-couples,2019,tenth 5,loans,rupee per adult,4337
+HIES-2019-couples,2019,tenth 5,share of all loans,percent,3.57
+HIES-2019-couples,2019,tenth 6,adults,number,10347064
+HIES-2019-couples,2019,tenth 6,household records,number,4441
+HIES-2019-couples,2019,tenth 6,net worth,rupee per adult,208687
+HIES-2019-couples,2019,tenth 6,"net worth, all adults of the group",million rupee,2159294.2
+HIES-2019-couples,2019,tenth 6,share of all net worth,percent,1.965
+HIES-2019-couples,2019,tenth 6,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 6,homes,rupee per adult,177542
+HIES-2019-couples,2019,tenth 6,commercial buildings,rupee per adult,142
+HIES-2019-couples,2019,tenth 6,non-farm land,rupee per adult,2781
+HIES-2019-couples,2019,tenth 6,farmland,rupee per adult,3055
+HIES-2019-couples,2019,tenth 6,animals,rupee per adult,18040
+HIES-2019-couples,2019,tenth 6,business,rupee per adult,8416
+HIES-2019-couples,2019,tenth 6,vehicles,rupee per adult,6085
+HIES-2019-couples,2019,tenth 6,savings,rupee per adult,5726
+HIES-2019-couples,2019,tenth 6,securities,rupee per adult,1
+HIES-2019-couples,2019,tenth 6,loans,rupee per adult,13101
+HIES-2019-couples,2019,tenth 6,share of all loans,percent,10.77
+HIES-2019-couples,2019,tenth 7,adults,number,10347064
+HIES-2019-couples,2019,tenth 7,household records,number,4202
+HIES-2019-couples,2019,tenth 7,net worth,rupee per adult,492841
+HIES-2019-couples,2019,tenth 7,"net worth, all adults of the group",million rupee,5099453.4
+HIES-2019-couples,2019,tenth 7,share of all net worth,percent,4.641
+HIES-2019-couples,2019,tenth 7,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 7,homes,rupee per adult,388483
+HIES-2019-couples,2019,tenth 7,commercial buildings,rupee per adult,1566
+HIES-2019-couples,2019,tenth 7,non-farm land,rupee per adult,5164
+HIES-2019-couples,2019,tenth 7,farmland,rupee per adult,30004
+HIES-2019-couples,2019,tenth 7,animals,rupee per adult,33126
+HIES-2019-couples,2019,tenth 7,business,rupee per adult,17437
+HIES-2019-couples,2019,tenth 7,vehicles,rupee per adult,21693
+HIES-2019-couples,2019,tenth 7,savings,rupee per adult,8978
+HIES-2019-couples,2019,tenth 7,securities,rupee per adult,10
+HIES-2019-couples,2019,tenth 7,loans,rupee per adult,13620
+HIES-2019-couples,2019,tenth 7,share of all loans,percent,11.2
+HIES-2019-couples,2019,tenth 8,adults,number,10347064
+HIES-2019-couples,2019,tenth 8,household records,number,4088
+HIES-2019-couples,2019,tenth 8,net worth,rupee per adult,963991
+HIES-2019-couples,2019,tenth 8,"net worth, all adults of the group",million rupee,9974474.4
+HIES-2019-couples,2019,tenth 8,share of all net worth,percent,9.077
+HIES-2019-couples,2019,tenth 8,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 8,homes,rupee per adult,714808
+HIES-2019-couples,2019,tenth 8,commercial buildings,rupee per adult,5340
+HIES-2019-couples,2019,tenth 8,non-farm land,rupee per adult,9943
+HIES-2019-couples,2019,tenth 8,farmland,rupee per adult,139216
+HIES-2019-couples,2019,tenth 8,animals,rupee per adult,36765
+HIES-2019-couples,2019,tenth 8,business,rupee per adult,28550
+HIES-2019-couples,2019,tenth 8,vehicles,rupee per adult,28478
+HIES-2019-couples,2019,tenth 8,savings,rupee per adult,17231
+HIES-2019-couples,2019,tenth 8,securities,rupee per adult,58
+HIES-2019-couples,2019,tenth 8,loans,rupee per adult,16399
+HIES-2019-couples,2019,tenth 8,share of all loans,percent,13.49
+HIES-2019-couples,2019,tenth 9,adults,number,10347064
+HIES-2019-couples,2019,tenth 9,household records,number,4025
+HIES-2019-couples,2019,tenth 9,net worth,rupee per adult,1815418
+HIES-2019-couples,2019,tenth 9,"net worth, all adults of the group",million rupee,18784245.7
+HIES-2019-couples,2019,tenth 9,share of all net worth,percent,17.094
+HIES-2019-couples,2019,tenth 9,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 9,homes,rupee per adult,1165802
+HIES-2019-couples,2019,tenth 9,commercial buildings,rupee per adult,14427
+HIES-2019-couples,2019,tenth 9,non-farm land,rupee per adult,18995
+HIES-2019-couples,2019,tenth 9,farmland,rupee per adult,451462
+HIES-2019-couples,2019,tenth 9,animals,rupee per adult,57540
+HIES-2019-couples,2019,tenth 9,business,rupee per adult,59851
+HIES-2019-couples,2019,tenth 9,vehicles,rupee per adult,41085
+HIES-2019-couples,2019,tenth 9,savings,rupee per adult,26455
+HIES-2019-couples,2019,tenth 9,securities,rupee per adult,80
+HIES-2019-couples,2019,tenth 9,loans,rupee per adult,20279
+HIES-2019-couples,2019,tenth 9,share of all loans,percent,16.68
+HIES-2019-couples,2019,tenth 10,adults,number,10347064
+HIES-2019-couples,2019,tenth 10,household records,number,4148
+HIES-2019-couples,2019,tenth 10,net worth,rupee per adult,7138665
+HIES-2019-couples,2019,tenth 10,"net worth, all adults of the group",million rupee,73864231.3
+HIES-2019-couples,2019,tenth 10,share of all net worth,percent,67.217
+HIES-2019-couples,2019,tenth 10,adults below zero,percent,0.0
+HIES-2019-couples,2019,tenth 10,homes,rupee per adult,2848857
+HIES-2019-couples,2019,tenth 10,commercial buildings,rupee per adult,226698
+HIES-2019-couples,2019,tenth 10,non-farm land,rupee per adult,89333
+HIES-2019-couples,2019,tenth 10,farmland,rupee per adult,3393097
+HIES-2019-couples,2019,tenth 10,animals,rupee per adult,113350
+HIES-2019-couples,2019,tenth 10,business,rupee per adult,230738
+HIES-2019-couples,2019,tenth 10,vehicles,rupee per adult,137660
+HIES-2019-couples,2019,tenth 10,savings,rupee per adult,123737
+HIES-2019-couples,2019,tenth 10,securities,rupee per adult,730
+HIES-2019-couples,2019,tenth 10,loans,rupee per adult,25534
+HIES-2019-couples,2019,tenth 10,share of all loans,percent,21.0
+HIES-2019-couples,2019,top 10%,household records,number,4148
+HIES-2019-couples,2019,top 10%,share of all net worth,percent,67.22
+HIES-2019-couples,2019,top 10%,net worth where the group begins,rupee per adult,2510000
+HIES-2019-couples,2019,top 10%,adults,number,10347064
+HIES-2019-couples,2019,top 1%,household records,number,417
+HIES-2019-couples,2019,top 1%,share of all net worth,percent,26.34
+HIES-2019-couples,2019,top 1%,net worth where the group begins,rupee per adult,12152500
+HIES-2019-couples,2019,top 1%,adults,number,1034706
+HIES-2019-couples,2019,top 0.1%,household records,number,42
+HIES-2019-couples,2019,top 0.1%,share of all net worth,percent,8.83
+HIES-2019-couples,2019,top 0.1%,net worth where the group begins,rupee per adult,49130000
+HIES-2019-couples,2019,top 0.1%,adults,number,103471
+HIES-2019-couples,2019,top 0.01%,household records,number,6
+HIES-2019-lines,2019,above 1000000,household records,number,13458
+HIES-2019-lines,2019,above 1000000,households,number,18905820
+HIES-2019-lines,2019,above 1000000,wealth in excess of the amount,million rupee,85715299
+HIES-2019-lines,2019,above 10000000,household records,number,1326
+HIES-2019-lines,2019,above 10000000,households,number,1993557
+HIES-2019-lines,2019,above 10000000,wealth in excess of the amount,million rupee,28693017
+HIES-2019-lines,2019,above 50000000,household records,number,93
+HIES-2019-lines,2019,above 50000000,households,number,144451
+HIES-2019-lines,2019,above 50000000,wealth in excess of the amount,million rupee,7668856
+HIES-2019-lines,2019,above 100000000,household records,number,32
+HIES-2019-lines,2019,above 100000000,households,number,48114
+HIES-2019-lines,2019,above 100000000,wealth in excess of the amount,million rupee,3978452
+HIES-2019-lines,2019,"above 1000000, homes as answered",household records,number,13306
+HIES-2019-lines,2019,"above 1000000, homes as answered",households,number,18667426
+HIES-2019-lines,2019,"above 1000000, homes as answered",wealth in excess of the amount,million rupee,85242817
+HIES-2019-lines,2019,"above 10000000, homes as answered",household records,number,1326
+HIES-2019-lines,2019,"above 10000000, homes as answered",households,number,1993557
+HIES-2019-lines,2019,"above 10000000, homes as answered",wealth in excess of the amount,million rupee,28665011
+HIES-2019-lines,2019,"above 50000000, homes as answered",household records,number,92
+HIES-2019-lines,2019,"above 50000000, homes as answered",households,number,142584
+HIES-2019-lines,2019,"above 50000000, homes as answered",wealth in excess of the amount,million rupee,7668075
+HIES-2019-lines,2019,"above 100000000, homes as answered",household records,number,32
+HIES-2019-lines,2019,"above 100000000, homes as answered",households,number,48114
+HIES-2019-lines,2019,"above 100000000, homes as answered",wealth in excess of the amount,million rupee,3978452
 HIES-2019,2019,price,motorcycle,rupee each,25000
 HIES-2019,2019,price,scooter,rupee each,25000
 HIES-2019,2019,price,car,rupee each,860000
@@ -864,3 +1822,4 @@ NEWS-farm,2025,all,"farm loans, February",billion rupee,933.2
 IZA-17876,2018,all,"homes, months of consumption",months,38.47
 IZA-17876,2018,all,"land, months of consumption",months,30.65
 IZA-17876,2018,all,"net worth, months of consumption",months,75.72
+FBR-2025,2025,individuals,declared wealth above PKR 10 billion,number,12
