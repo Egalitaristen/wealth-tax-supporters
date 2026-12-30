@@ -18,6 +18,7 @@ A plan, not yet started. It covers `inequality/<country>/` only. **Decided** poi
 | Amounts | Round numbers in each country's own money |
 | Sources | Traced to primary data, with frequency, blind spots and access |
 | Unit | Adults aged 20 and over, each with an equal share of their household's wealth and debts |
+| Revenue | The calculator will use our own figures, including modelled ones. The data comes first |
 
 ## Proposed
 
@@ -123,6 +124,9 @@ A country is done when its folder has the layout above, figures per adult (or ma
 | Bottom only, from a survey or official figures | 28 |
 | Bottom only, modelled or borrowed | 16 |
 
-## Open
+## Later: revenue
 
-- **The calculator and fitted tops.** Its rule is that every figure is published, or derived from published numbers, never an estimate of ours. A fitted curve would break that rule. Proposed: the calculator uses measured and published amounts only, and fitted ones appear on the country page alone.
+Once the data is in place, the calculator moves to our own figures. Its rule that no figure is an estimate of ours changes then, and
+each figure says whether it was measured or fitted. So that nothing has to be collected twice, `top.csv` keeps from the start what a
+revenue estimate needs: units above each amount, wealth in excess of it, a low, central and high case, the unit, what is counted and the
+method.
