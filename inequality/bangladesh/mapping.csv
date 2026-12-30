@@ -1,0 +1,8 @@
+component,standard,household_survey,deviation,effect
+Homes and land,Counted at market value,"Self-reported values, called hugely under-reported",Not usable as a money level,Shape borrowed
+Vehicles,Counted,In the survey's asset list,Not published by wealth,Shape borrowed
+Financial assets,Counted,In the survey's asset list,Not published by wealth,Shape borrowed
+Business and farm assets,Counted,Livestock and land only as published,Not published by wealth,Shape borrowed
+Debts,"All, never netted or floored",Loans taken in the past year from any source,"A flow, not what is still owed",Chooses which countries to borrow from
+Level of wealth,Money per household,No usable level,None,Shown against an average household
+Groups,Tenths,No distribution of net wealth,Borrowed,The whole shape of the bottom
