@@ -1,0 +1,8 @@
+component,standard,household_survey,deviation,effect
+Homes and land,Counted at market value,No values read,Not measured,Shape borrowed
+Vehicles,Counted,No values read,Not measured,Shape borrowed
+Financial assets,Counted,"Who saves, no balances",Not measured,Shape borrowed
+Business and farm assets,Counted,No values read,Not measured,Shape borrowed
+Debts,"All, never netted or floored",Whether an adult uses credit,"No amounts, per adult",Chooses which countries to borrow from
+Level of wealth,Money per household,Not measured,None,Shown against an average household
+Groups,Tenths,No distribution,Borrowed,The whole shape of the bottom
