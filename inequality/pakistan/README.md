@@ -66,7 +66,7 @@ PKR 1 million is the line of the 2013 levy, which counted movable assets only, s
 | Households | −0.12% | 7.1% | 57.4% |
 | Adults, household split among all | −0.10% | 8.3% | 55.1% |
 | Adults, split between head and spouse only | −0.13% | 0.01% | 68.9% |
-| WID | −0.91% | 4.1% | 59.6% |
+| WID, 2025 | −0.91% | 4.1% | 59.6% |
 <!-- end:units -->
 
 Splitting among all adults stays close to the household figures. Splitting only between the head of the household and the spouse does not:

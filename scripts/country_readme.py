@@ -36,8 +36,45 @@ def percent(value, digits=1):
     return number(value, 2 if value and abs(value) < 1 else digits) + "%"
 
 
-def year_label(year):
-    return f"{int(year) - 1}-{str(year)[2:]}"
+UNITS = {"households": "Households", "adults": "Adults, household split among all", "adults, couples only": "Adults, split between head and spouse only"}
+# how the counts above set amounts are headed: unit -> (first column, count column)
+ABOVE = {"households": ("Households above, {cur}", "Households"), "adults": ("Adults above, {cur}", "Adults"),
+         "individuals, taxable values": ("People above, {cur} of taxable value", "People")}
+NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%"}
+
+
+def top_block(country, top, year, label):
+    """The richest groups and the counts above set amounts, each in the unit its figures come in."""
+    cur, out = country["currency"], []
+    for unit in ("adults", "households"):
+        rows = [r for r in top if r["year"] == year and r["kind"] == "group" and r["unit"] == unit]
+        if not rows:
+            continue
+        counted = any(r["records"] for r in rows)
+        last = ("Survey records" if counted else "Adults" if unit == "adults" else "Households", "How we know")
+        head = [f"Group of {unit}", "Share of all net wealth", f"Begins at, {cur} per {unit[:-1]}", last[0]] + ([] if counted else [last[1]])
+        out.append(table(head, [
+            [NAMED[r["name"]], percent(r["share_pct"]) if r["share_pct"] else "not measured",
+             number(r["begins_at"]) if r["begins_at"] else "not measured", number(r["records"] if counted else r["units_above"])]
+            + ([] if counted else [r["evidence"]]) for r in rows]))
+    amounts = [r for r in top if r["kind"] == "amount" and r["case"] != "declared"]
+    for unit in dict.fromkeys(r["unit"] for r in amounts):
+        latest = max(r["year"] for r in amounts if r["unit"] == unit)
+        rows = [r for r in amounts if r["unit"] == unit and r["year"] == latest]
+        central, low = [r for r in rows if r["case"] == "central"], {r["name"]: r for r in rows if r["case"] == "low"}
+        counted = any(r["records"] for r in central)
+        first, count = ABOVE[unit]
+        head = [first.format(cur=cur) + (f" ({label(latest)})" if latest != year else ""), count, "Wealth in excess of it, trillion"]
+        head += (["Low case: households"] if low else []) + (["Survey records"] if counted else ["How we know"])
+        out.append(table(head, [
+            [number(r["name"]), number(r["units_above"]), number(float(r["excess"]) / 1e12, 1)]
+            + ([number(low[r["name"]]["units_above"]) if r["name"] in low else ""] if low else [])
+            + [number(r["records"]) if counted else r["evidence"]] for r in central]))
+    out.append(country["top_note"])
+    for d in (r for r in top if r["case"] == "declared"):
+        out.append(f"**Tax returns show far less.** {number(d['units_above'])} individuals declared more than {cur} "
+                   f"{number(float(d['name']) / 1e9)} billion ({d['evidence']}, {country['declared_when']}).")
+    return "\n\n".join(out)
 
 
 def blocks(folder):
@@ -47,56 +84,42 @@ def blocks(folder):
     estimate, top, sources = read(folder / "estimate.csv"), read(folder / "top.csv"), read(folder / "sources.csv")
     wid = {(r["group"], r["year"]): float(r["share_pct"]) for r in read(ROOT / "wid.csv") if r["country"] == folder.name}
     year = max(r["year"] for r in estimate)
-    ours = {(r["unit"], r["group"], r["measure"]): r for r in estimate if r["year"] == year and r["step"] == "Our estimate"}
-    share = lambda group, unit="adults": float(ours[unit, group, "percent of all net wealth"]["central"])
-    mean = lambda group, unit="adults", case="central": float(ours[unit, group, "rupees"][case])
+    wid_year = str(country.get("wid_year", year))  # the latest year WID's own figures are fit to compare
+    label = lambda y: f"{int(y) - 1}-{str(y)[2:]}" if country.get("fiscal_years") else str(y)
+    ours = {(r["year"], r["unit"], r["group"], r["measure"]): r for r in estimate if r["step"] == "Our estimate"}
+    share = lambda group, unit="adults", y=year: float(ours[y, unit, group, "percent of all net wealth"]["central"])
+    mean = lambda group, unit="adults", case="central": float(ours[year, unit, group, "amount"][case])
     tenths = [f"tenth {t}" for t in range(1, 11)]
-    group = {r["name"]: r for r in top if r["year"] == year and r["kind"] == "group"}
 
-    def shares(name):
-        r = ours["adults", name, "percent of all net wealth"]
-        return f"{percent(r['central'])} ({percent(r['deepest'])} to {percent(r['shallowest'])})"
+    def shown(name, y):
+        r = ours[y, "adults", name, "percent of all net wealth"]
+        low, high = percent(r["deepest"]), percent(r["shallowest"])
+        span = f" ({low} to {high})" if low != high else ""
+        return percent(r["central"]) + span
 
-    headline = table(["Share of all net wealth", f"Ours, {year_label(year)}", "WID, 2025"], [
-        ["Poorest tenth", shares("tenth 1"), percent(wid["p0p10", "2025"])],
-        ["Second tenth", shares("tenth 2"), percent(wid["p10p20", "2025"])],
-        ["Poorest half", percent(sum(share(g) for g in tenths[:5])), percent(wid["p0p50", "2025"])],
-        ["Richest tenth", percent(share("tenth 10")), percent(wid["p90p100", "2025"])],
-        ["Richest 1%", percent(group["top 1%"]["share_pct"]), percent(wid["p99p100", "2025"])]])
+    years = [year] + ([wid_year] if wid_year != year else [])
+    richest_1 = {r["year"]: percent(r["share_pct"]) for r in top if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%"}
+    headline = table(["Share of all net wealth", *(f"Ours, {label(y)}" for y in years), f"WID, {wid_year}"], [
+        ["Poorest tenth", *(shown("tenth 1", y) for y in years), percent(wid["p0p10", wid_year])],
+        ["Second tenth", *(shown("tenth 2", y) for y in years), percent(wid["p10p20", wid_year])],
+        ["Poorest half", *(percent(sum(share(g, y=y) for g in tenths[:5])) for y in years), percent(wid["p0p50", wid_year])],
+        ["Richest tenth", *(percent(share("tenth 10", y=y)) for y in years), percent(wid["p90p100", wid_year])],
+        ["Richest 1%", *(richest_1[y] for y in years), percent(wid["p99p100", wid_year])]])
     headline += "\n\nWID counts adults with a couple's wealth split equally. Ours splits a household's wealth among all its adults. Ranges are deep to shallow."
 
+    span = lambda deep, shallow: f"{number(deep)} to {number(shallow)}" if deep != shallow else ""
     ten = table(["Tenth of adults", f"{cur} per adult", "Range", "Share of all net wealth"],
-                [[g.split()[1], number(mean(g)), f"{number(mean(g, case='deepest'))} to {number(mean(g, case='shallowest'))}", percent(share(g))]
-                 for g in tenths])
+                [[g.split()[1], number(mean(g)), span(mean(g, case="deepest"), mean(g, case="shallowest")), percent(share(g))] for g in tenths])
 
-    named = {"top 10%": "Richest 10%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%"}
-    groups = table(["Group of adults", "Share of all net wealth", f"Begins at, {cur} per adult", "Survey records"],
-                   [[named[k], percent(r["share_pct"]) if r["share_pct"] else "not measured",
-                     number(r["begins_at_rupees"]) if r["begins_at_rupees"] else "not measured", number(r["records"])] for k, r in group.items()])
-    lines = {(r["name"], r["case"]): r for r in top if r["year"] == year and r["kind"] == "amount" and r["unit"] == "households"}
-    amounts = table([f"Households above, {cur}", "Households", "Wealth in excess of it, trillion", "Low case: households", "Survey records"],
-                    [[number(name), number(r["units_above"]), number(float(r["excess_rupees"]) / 1e12, 1),
-                      number(lines[name, "low"]["units_above"]) if (name, "low") in lines else "", number(r["records"])]
-                     for (name, case), r in lines.items() if case == "central"])
-    declared = [r for r in top if r["case"] == "declared"]
-    above = ("\n\nAmounts are counted by household, the survey's own unit; a tax would set its own. The low case leaves out homes the records give no "
-             "value for. An amount with fewer than 30 records above it is left out.")
-    if declared:
-        d = declared[0]
-        above += (f"\n\n**Tax returns show far less.** {number(d['units_above'])} individuals declared more than {cur} "
-                  f"{number(float(d['name']) / 1e9)} billion ({d['evidence']}, January 2025).")
-
-    unit_rows = []
-    for label, unit in (("Households", "households"), ("Adults, household split among all", "adults"),
-                        ("Adults, split between head and spouse only", "adults, couples only")):
-        unit_rows.append([label, percent(share("tenth 1", unit)), percent(sum(share(g, unit) for g in tenths[:5])), percent(share("tenth 10", unit))])
-    unit_rows.append(["WID", percent(wid["p0p10", "2025"]), percent(wid["p0p50", "2025"]), percent(wid["p90p100", "2025"])])
+    unit_rows = [[name, percent(share("tenth 1", unit)), percent(sum(share(g, unit) for g in tenths[:5])), percent(share("tenth 10", unit))]
+                 for unit, name in UNITS.items() if (year, unit, "tenth 1", "percent of all net wealth") in ours]
+    unit_rows.append([f"WID, {wid_year}", percent(wid["p0p10", wid_year]), percent(wid["p0p50", wid_year]), percent(wid["p90p100", wid_year])])
     units = table(["Share of all net wealth", "Poorest tenth", "Poorest half", "Richest tenth"], unit_rows)
 
-    steps = [r for r in estimate if r["year"] == year and r["unit"] == "adults" and r["measure"] == "rupees" and r["group"] in tenths[:2]]
+    steps = [r for r in estimate if r["year"] == year and r["unit"] == "adults" and r["measure"] == "amount" and r["group"] in tenths[:2]]
     names = [s for s in dict.fromkeys(r["step"] for r in steps)]
     by = {(r["step"], r["group"]): r for r in steps}
-    signed = lambda s, v: ("+" if s not in ("Records as counted", "Our estimate") and float(v) > 0 else "") + number(v)
+    signed = lambda s, v: ("+" if s not in (names[0], "Our estimate") and float(v) > 0 else "") + number(v)
     steps_table = table([f"{cur} per adult", "Poorest tenth: deep", "central", "shallow", "Second tenth: deep", "central", "shallow"],
                         [[s] + [signed(s, by[s, g][c]) for g in tenths[:2] for c in ("deepest", "central", "shallowest")] for s in names])
 
@@ -112,8 +135,8 @@ def blocks(folder):
     under = table(["Dataset underneath", "What it measures", "Years", "What it misses", "Access", "Ask"],
                   [[f"[{d['name']}]({d['url']}), {d['holder']}", d["measures"], d["frequency"], d["misses"], d["access"], d["contact"]]
                    for d in (datasets[i] for i in dict.fromkeys(wanted) if i in datasets)])
-    return {"headline": headline, "tenths": ten, "top": groups + "\n\n" + amounts + above, "units": units, "steps": steps_table, "grade": grade,
-            "counted": counted, "gaps": gaps, "sources": used + "\n\n" + under}
+    return {"headline": headline, "tenths": ten, "top": top_block(country, top, year, label), "units": units, "steps": steps_table,
+            "grade": grade, "counted": counted, "gaps": gaps, "sources": used + "\n\n" + under}
 
 
 def render(folder, text):

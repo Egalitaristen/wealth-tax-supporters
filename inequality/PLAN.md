@@ -1,6 +1,6 @@
 # Second pass over the country folders
 
-Pakistan, the first pilot country, is done; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
+Two pilot countries are done, Pakistan and Norway; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
 
 ## Why
 

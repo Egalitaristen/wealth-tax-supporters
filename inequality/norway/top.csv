@@ -1,0 +1,382 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2010,adults,group,top 10%,central,368010,,51.48,2299028,,modelled
+2010,adults,group,top 5%,central,184005,,38.07,3328501,,modelled
+2010,adults,group,top 1%,central,36801,,20.15,7471016,,modelled
+2010,adults,group,top 0.1%,central,3680,,9.74,28508453,,modelled
+2010,adults,group,top 0.01%,central,368,,5.01,147757248,,extrapolated along the top's curve
+2010,households,group,top 10%,central,217206,,51.0,4017900,,published
+2010,households,group,top 5%,central,108603,,37.5,5586600,,published
+2010,households,group,top 1%,central,21721,,20.1,11874600,,published
+2010,households,group,top 0.1%,central,2172,,9.8,49431200,,published
+2010,adults,amount,1000000,central,1237793,2008542287585,,,,modelled
+2010,adults,amount,1700000,central,635413,1374747823073,,,,modelled
+2010,adults,amount,5000000,central,78582,611145394671,,,,modelled
+2010,adults,amount,10000000,central,20466,410091845104,,,,modelled
+2010,adults,amount,20000000,central,6359,300704289762,,,,modelled
+2010,adults,amount,50000000,central,1703,207736347993,,,,extrapolated along the top's curve
+2010,adults,amount,100000000,central,640,156228550002,,,,extrapolated along the top's curve
+2011,adults,group,top 10%,central,374264,,50.81,2447810,,modelled
+2011,adults,group,top 5%,central,187132,,37.34,3535991,,modelled
+2011,adults,group,top 1%,central,37426,,19.41,7805766,,modelled
+2011,adults,group,top 0.1%,central,3743,,9.18,29325701,,modelled
+2011,adults,group,top 0.01%,central,374,,4.62,149422994,,extrapolated along the top's curve
+2011,households,group,top 10%,central,220617,,50.3,4285700,,published
+2011,households,group,top 5%,central,110308,,36.7,5936200,,published
+2011,households,group,top 1%,central,22062,,19.3,12476800,,published
+2011,households,group,top 0.1%,central,2206,,9.3,50944900,,published
+2011,adults,amount,1000000,central,1329929,2218194422765,,,,modelled
+2011,adults,amount,1700000,central,711705,1523108061282,,,,modelled
+2011,adults,amount,5000000,central,90335,651846198431,,,,modelled
+2011,adults,amount,10000000,central,22742,425883067102,,,,modelled
+2011,adults,amount,20000000,central,6631,306853348716,,,,modelled
+2011,adults,amount,50000000,central,1781,208400779428,,,,extrapolated along the top's curve
+2011,adults,amount,100000000,central,665,154680856931,,,,extrapolated along the top's curve
+2012,adults,group,top 10%,central,380459,,49.32,2632122,,modelled
+2012,adults,group,top 5%,central,190230,,35.96,3792794,,modelled
+2012,adults,group,top 1%,central,38046,,18.25,8307760,,modelled
+2012,adults,group,top 0.1%,central,3805,,8.31,30354870,,modelled
+2012,adults,group,top 0.01%,central,380,,4.03,148932543,,extrapolated along the top's curve
+2012,households,group,top 10%,central,224546,,48.8,4597300,,published
+2012,households,group,top 5%,central,112273,,35.3,6376000,,published
+2012,households,group,top 1%,central,22455,,18.1,13256500,,published
+2012,households,group,top 0.1%,central,2245,,8.4,52479100,,published
+2012,adults,amount,1000000,central,1448647,2486256741461,,,,modelled
+2012,adults,amount,1700000,central,807628,1715237474779,,,,modelled
+2012,adults,amount,5000000,central,106590,702751399698,,,,modelled
+2012,adults,amount,10000000,central,26088,440866985071,,,,modelled
+2012,adults,amount,20000000,central,7087,307878810000,,,,modelled
+2012,adults,amount,50000000,central,1835,202839688895,,,,extrapolated along the top's curve
+2012,adults,amount,100000000,central,682,147252033169,,,,extrapolated along the top's curve
+2013,adults,group,top 10%,central,385632,,49.94,2764306,,modelled
+2013,adults,group,top 5%,central,192816,,36.44,4001972,,modelled
+2013,adults,group,top 1%,central,38563,,18.43,8829850,,modelled
+2013,adults,group,top 0.1%,central,3856,,8.24,32635819,,modelled
+2013,adults,group,top 0.01%,central,386,,3.92,154587074,,extrapolated along the top's curve
+2013,households,group,top 10%,central,226734,,49.5,4852200,,published
+2013,households,group,top 5%,central,113367,,35.8,6754500,,published
+2013,households,group,top 1%,central,22673,,18.3,14162700,,published
+2013,households,group,top 0.1%,central,2267,,8.3,55797400,,published
+2013,adults,amount,1000000,central,1517637,2721420235999,,,,modelled
+2013,adults,amount,1700000,central,870526,1903875781650,,,,modelled
+2013,adults,amount,5000000,central,121473,782264482730,,,,modelled
+2013,adults,amount,10000000,central,30130,482761704896,,,,modelled
+2013,adults,amount,20000000,central,8323,330184710739,,,,modelled
+2013,adults,amount,50000000,central,1948,213148294152,,,,extrapolated along the top's curve
+2013,adults,amount,100000000,central,733,152897898236,,,,extrapolated along the top's curve
+2014,adults,group,top 10%,central,391038,,50.64,2839072,,modelled
+2014,adults,group,top 5%,central,195519,,37.19,4126819,,modelled
+2014,adults,group,top 1%,central,39104,,19.13,9291734,,modelled
+2014,adults,group,top 0.1%,central,3910,,8.72,34635141,,modelled
+2014,adults,group,top 0.01%,central,391,,4.2,169649991,,extrapolated along the top's curve
+2014,households,group,top 10%,central,229892,,50.2,4990000,,published
+2014,households,group,top 5%,central,114946,,36.6,6970700,,published
+2014,households,group,top 1%,central,22989,,19.0,14844700,,published
+2014,households,group,top 0.1%,central,2299,,8.8,60257900,,published
+2014,adults,amount,1000000,central,1553525,2914231970493,,,,modelled
+2014,adults,amount,1700000,central,908231,2070515554373,,,,modelled
+2014,adults,amount,5000000,central,132504,878500428710,,,,modelled
+2014,adults,amount,10000000,central,33436,550319713909,,,,modelled
+2014,adults,amount,20000000,central,8888,379488295227,,,,modelled
+2014,adults,amount,50000000,central,2297,247885718542,,,,extrapolated along the top's curve
+2014,adults,amount,100000000,central,844,179317106513,,,,extrapolated along the top's curve
+2015,adults,group,top 10%,central,395438,,50.96,3048746,,modelled
+2015,adults,group,top 5%,central,197719,,37.77,4456188,,modelled
+2015,adults,group,top 1%,central,39544,,19.9,10139574,,modelled
+2015,adults,group,top 0.1%,central,3954,,9.32,39187072,,modelled
+2015,adults,group,top 0.01%,central,395,,4.6,195540024,,extrapolated along the top's curve
+2015,households,group,top 10%,central,231736,,50.6,5368700,,published
+2015,households,group,top 5%,central,115868,,37.2,7543400,,published
+2015,households,group,top 1%,central,23174,,19.8,16381900,,published
+2015,households,group,top 0.1%,central,2317,,9.4,68418600,,published
+2015,adults,amount,1000000,central,1660353,3358339885715,,,,modelled
+2015,adults,amount,1700000,central,1005790,2443901247982,,,,modelled
+2015,adults,amount,5000000,central,157430,1080969746232,,,,modelled
+2015,adults,amount,10000000,central,40959,688770985105,,,,modelled
+2015,adults,amount,20000000,central,11257,478423370324,,,,modelled
+2015,adults,amount,50000000,central,2800,317554425380,,,,extrapolated along the top's curve
+2015,adults,amount,100000000,central,1043,233989300053,,,,extrapolated along the top's curve
+2015,adults,amount,500000000,central,102,113885177552,,,,extrapolated along the top's curve
+2016,adults,group,top 10%,central,399557,,50.29,3365799,,modelled
+2016,adults,group,top 5%,central,199779,,37.06,4762915,,modelled
+2016,adults,group,top 1%,central,39956,,19.52,10923606,,modelled
+2016,adults,group,top 0.1%,central,3996,,9.0,43215919,,modelled
+2016,adults,group,top 0.01%,central,400,,4.32,207045650,,extrapolated along the top's curve
+2016,households,group,top 10%,central,234129,,50.7,5795500,,published
+2016,households,group,top 5%,central,117065,,37.3,8211000,,published
+2016,households,group,top 1%,central,23413,,19.8,18045200,,published
+2016,households,group,top 0.1%,central,2341,,9.2,75374200,,published
+2016,adults,amount,1000000,central,1768403,3810567436452,,,,modelled
+2016,adults,amount,1700000,central,1124943,2813598325824,,,,modelled
+2016,adults,amount,5000000,central,180435,1218706879808,,,,modelled
+2016,adults,amount,10000000,central,46952,770282700688,,,,modelled
+2016,adults,amount,20000000,central,13074,525085576739,,,,modelled
+2016,adults,amount,50000000,central,3061,341462321650,,,,extrapolated along the top's curve
+2016,adults,amount,100000000,central,1165,247623802235,,,,extrapolated along the top's curve
+2016,adults,amount,500000000,central,110,115910461107,,,,extrapolated along the top's curve
+2017,adults,group,top 10%,central,403473,,51.19,3626905,,modelled
+2017,adults,group,top 5%,central,201736,,38.16,5167373,,modelled
+2017,adults,group,top 1%,central,40347,,20.65,12206216,,modelled
+2017,adults,group,top 0.1%,central,4035,,9.75,49771616,,modelled
+2017,adults,group,top 0.01%,central,403,,4.7,245165991,,extrapolated along the top's curve
+2017,households,group,top 10%,central,236845,,51.6,6225800,,published
+2017,households,group,top 5%,central,118423,,38.5,8887300,,published
+2017,households,group,top 1%,central,23685,,21.0,19977100,,published
+2017,households,group,top 0.1%,central,2368,,10.0,89083200,,published
+2017,adults,amount,1000000,central,1862202,4389081558237,,,,modelled
+2017,adults,amount,1700000,central,1222890,3324912817528,,,,modelled
+2017,adults,amount,5000000,central,215278,1517565046478,,,,modelled
+2017,adults,amount,10000000,central,56011,978386851466,,,,modelled
+2017,adults,amount,20000000,central,16416,674665171114,,,,modelled
+2017,adults,amount,50000000,central,4008,443370828859,,,,extrapolated along the top's curve
+2017,adults,amount,100000000,central,1511,323169054729,,,,extrapolated along the top's curve
+2017,adults,amount,500000000,central,143,151943012756,,,,extrapolated along the top's curve
+2018,adults,group,top 10%,central,407275,,52.42,3682229,,modelled
+2018,adults,group,top 5%,central,203637,,39.45,5262109,,modelled
+2018,adults,group,top 1%,central,40727,,21.91,12631206,,modelled
+2018,adults,group,top 0.1%,central,4073,,10.61,54456929,,modelled
+2018,adults,group,top 0.01%,central,407,,5.18,273214752,,extrapolated along the top's curve
+2018,households,group,top 10%,central,239825,,52.9,6297200,,published
+2018,households,group,top 5%,central,119912,,39.8,9029900,,published
+2018,households,group,top 1%,central,23982,,22.3,20617500,,published
+2018,households,group,top 0.1%,central,2398,,10.9,97192100,,published
+2018,adults,amount,1000000,central,1875768,4617282945604,,,,modelled
+2018,adults,amount,1700000,central,1243910,3540270124023,,,,modelled
+2018,adults,amount,5000000,central,224786,1676887871728,,,,modelled
+2018,adults,amount,10000000,central,59437,1109696475840,,,,modelled
+2018,adults,amount,20000000,central,18412,780406796958,,,,modelled
+2018,adults,amount,50000000,central,4761,521914822683,,,,modelled
+2018,adults,amount,100000000,central,1753,384036193717,,,,extrapolated along the top's curve
+2018,adults,amount,500000000,central,169,183954160848,,,,extrapolated along the top's curve
+2019,adults,group,top 10%,central,411882,,52.87,3841904,,modelled
+2019,adults,group,top 5%,central,205941,,40.06,5500284,,modelled
+2019,adults,group,top 1%,central,41188,,22.65,13295171,,modelled
+2019,adults,group,top 0.1%,central,4119,,11.3,59225296,,modelled
+2019,adults,group,top 0.01%,central,412,,5.7,303250239,,extrapolated along the top's curve
+2019,households,group,top 10%,central,243600,,53.5,6554500,,published
+2019,households,group,top 5%,central,121800,,40.5,9420100,,published
+2019,households,group,top 1%,central,24360,,23.1,21668300,,published
+2019,households,group,top 0.1%,central,2436,,11.6,104264400,,published
+2019,adults,amount,1000000,central,1941126,5034102333827,,,,modelled
+2019,adults,amount,1700000,central,1309416,3909886914926,,,,modelled
+2019,adults,amount,5000000,central,248410,1903044485557,,,,modelled
+2019,adults,amount,10000000,central,65113,1275221604142,,,,modelled
+2019,adults,amount,20000000,central,20182,910605518997,,,,modelled
+2019,adults,amount,50000000,central,5156,623224115712,,,,modelled
+2019,adults,amount,100000000,central,1963,467649252107,,,,extrapolated along the top's curve
+2019,adults,amount,500000000,central,202,234561828470,,,,extrapolated along the top's curve
+2020,adults,group,top 10%,central,415357,,53.03,4056882,,modelled
+2020,adults,group,top 5%,central,207678,,40.48,5803693,,modelled
+2020,adults,group,top 1%,central,41536,,23.35,14281638,,modelled
+2020,adults,group,top 0.1%,central,4154,,11.95,65601577,,modelled
+2020,adults,group,top 0.01%,central,415,,6.13,343882182,,extrapolated along the top's curve
+2020,households,group,top 10%,central,246733,,53.7,6897400,,published
+2020,households,group,top 5%,central,123366,,41.0,9909800,,published
+2020,households,group,top 1%,central,24673,,23.8,23100000,,published
+2020,households,group,top 0.1%,central,2467,,12.3,115470300,,published
+2020,adults,amount,1000000,central,2032165,5576695080187,,,,modelled
+2020,adults,amount,1700000,central,1395262,4389604283767,,,,modelled
+2020,adults,amount,5000000,central,278454,2195036683889,,,,modelled
+2020,adults,amount,10000000,central,72962,1489768213204,,,,modelled
+2020,adults,amount,20000000,central,23044,1079298763885,,,,modelled
+2020,adults,amount,50000000,central,5476,750222763263,,,,modelled
+2020,adults,amount,100000000,central,2258,570379362362,,,,extrapolated along the top's curve
+2020,adults,amount,500000000,central,243,293395541028,,,,extrapolated along the top's curve
+2021,adults,group,top 10%,central,419053,,52.09,4552079,,modelled
+2021,adults,group,top 5%,central,209527,,39.76,6516350,,modelled
+2021,adults,group,top 1%,central,41905,,22.88,16100033,,modelled
+2021,adults,group,top 0.1%,central,4191,,11.61,73891712,,modelled
+2021,adults,group,top 0.01%,central,419,,5.86,383783098,,extrapolated along the top's curve
+2021,households,group,top 10%,central,249940,,52.9,7715100,,published
+2021,households,group,top 5%,central,124970,,40.4,11133000,,published
+2021,households,group,top 1%,central,24994,,23.4,26075500,,published
+2021,households,group,top 0.1%,central,2499,,12.0,131321100,,published
+2021,adults,amount,1000000,central,2219774,6618547455841,,,,modelled
+2021,adults,amount,1700000,central,1584006,5297573374002,,,,modelled
+2021,adults,amount,5000000,central,351572,2677370979704,,,,modelled
+2021,adults,amount,10000000,central,91181,1784726490434,,,,modelled
+2021,adults,amount,20000000,central,28422,1279449248092,,,,modelled
+2021,adults,amount,50000000,central,6865,878163288363,,,,modelled
+2021,adults,amount,100000000,central,2749,663658290607,,,,extrapolated along the top's curve
+2021,adults,amount,500000000,central,287,333908759201,,,,extrapolated along the top's curve
+2021,adults,amount,1000000000,central,106,247998890313,,,,extrapolated along the top's curve
+2022,adults,group,top 10%,central,424756,,50.87,4754650,,modelled
+2022,adults,group,top 5%,central,212378,,38.51,6764512,,modelled
+2022,adults,group,top 1%,central,42476,,21.71,16635764,,modelled
+2022,adults,group,top 0.1%,central,4248,,10.54,76017245,,modelled
+2022,adults,group,top 0.01%,central,425,,5.0,370981765,,extrapolated along the top's curve
+2022,households,group,top 10%,central,254472,,51.7,8038500,,published
+2022,households,group,top 5%,central,127236,,39.2,11507100,,published
+2022,households,group,top 1%,central,25447,,22.3,26746300,,published
+2022,households,group,top 0.1%,central,2545,,10.9,134659100,,published
+2022,adults,amount,1000000,central,2321724,7010457602555,,,,modelled
+2022,adults,amount,1700000,central,1687520,5617337935214,,,,modelled
+2022,adults,amount,5000000,central,386410,2772274445166,,,,modelled
+2022,adults,amount,10000000,central,98906,1798593676738,,,,modelled
+2022,adults,amount,20000000,central,30521,1259461915108,,,,modelled
+2022,adults,amount,50000000,central,7136,832743391160,,,,modelled
+2022,adults,amount,100000000,central,2793,608168651010,,,,extrapolated along the top's curve
+2022,adults,amount,500000000,central,272,279451422042,,,,extrapolated along the top's curve
+2023,adults,group,top 10%,central,430593,,50.97,4800478,,modelled
+2023,adults,group,top 5%,central,215296,,38.38,6843954,,modelled
+2023,adults,group,top 1%,central,43059,,21.28,16692652,,modelled
+2023,adults,group,top 0.1%,central,4306,,10.11,73978871,,modelled
+2023,adults,group,top 0.01%,central,431,,4.75,354312575,,extrapolated along the top's curve
+2023,households,group,top 10%,central,258354,,51.8,8103400,,published
+2023,households,group,top 5%,central,129177,,39.0,11617800,,published
+2023,households,group,top 1%,central,25835,,21.8,26980900,,published
+2023,households,group,top 0.1%,central,2584,,10.4,129333700,,published
+2023,adults,amount,1000000,central,2320217,7071308419907,,,,modelled
+2023,adults,amount,1700000,central,1696302,5675330695553,,,,modelled
+2023,adults,amount,5000000,central,398993,2778588108900,,,,modelled
+2023,adults,amount,10000000,central,102022,1771222256060,,,,modelled
+2023,adults,amount,20000000,central,31152,1217618457668,,,,modelled
+2023,adults,amount,50000000,central,7203,790347145830,,,,modelled
+2023,adults,amount,100000000,central,2715,571713187869,,,,extrapolated along the top's curve
+2023,adults,amount,500000000,central,258,258949687964,,,,extrapolated along the top's curve
+2024,adults,group,top 10%,central,435155,,51.09,5016998,,modelled
+2024,adults,group,top 5%,central,217578,,38.44,7166151,,modelled
+2024,adults,group,top 1%,central,43516,,21.22,17446000,,modelled
+2024,adults,group,top 0.1%,central,4352,,10.01,76325052,,modelled
+2024,adults,group,top 0.01%,central,435,,4.7,364728032,,extrapolated along the top's curve
+2024,households,group,top 10%,central,261683,,51.9,8454200,,published
+2024,households,group,top 5%,central,130841,,39.1,12140200,,published
+2024,households,group,top 1%,central,26168,,21.7,28250400,,published
+2024,households,group,top 0.1%,central,2617,,10.3,133425400,,published
+2024,adults,amount,1000000,central,2375933,7549077121239,,,,modelled
+2024,adults,amount,1700000,central,1762322,6110205538396,,,,modelled
+2024,adults,amount,5000000,central,437820,3025342490610,,,,modelled
+2024,adults,amount,10000000,central,113595,1910482556537,,,,modelled
+2024,adults,amount,20000000,central,34607,1302302143981,,,,modelled
+2024,adults,amount,50000000,central,7503,837587399624,,,,modelled
+2024,adults,amount,100000000,central,2838,604791159017,,,,extrapolated along the top's curve
+2024,adults,amount,500000000,central,272,273235667084,,,,extrapolated along the top's curve
+2000,"individuals, taxable values",amount,1000000,central,141915,287178134600,,,,published
+2000,"individuals, taxable values",amount,5000000,central,11557,143739063700,,,,published
+2000,"individuals, taxable values",amount,10000000,central,4600,107878353500,,,,published
+2000,"individuals, taxable values",amount,50000000,central,475,50799241000,,,,published
+2000,"individuals, taxable values",amount,100000000,central,195,36162009000,,,,published
+2001,"individuals, taxable values",amount,1000000,central,158303,299470580100,,,,published
+2001,"individuals, taxable values",amount,5000000,central,11854,144667051800,,,,published
+2001,"individuals, taxable values",amount,10000000,central,4671,108289272800,,,,published
+2001,"individuals, taxable values",amount,50000000,central,477,51589512200,,,,published
+2001,"individuals, taxable values",amount,100000000,central,191,37271549000,,,,published
+2002,"individuals, taxable values",amount,1000000,central,165372,305464962900,,,,published
+2002,"individuals, taxable values",amount,5000000,central,12407,143281608300,,,,published
+2002,"individuals, taxable values",amount,10000000,central,4941,105087786100,,,,published
+2002,"individuals, taxable values",amount,50000000,central,485,46045873300,,,,published
+2002,"individuals, taxable values",amount,100000000,central,189,31810382100,,,,published
+2003,"individuals, taxable values",amount,1000000,central,175504,331502783900,,,,published
+2003,"individuals, taxable values",amount,5000000,central,13677,154856331300,,,,published
+2003,"individuals, taxable values",amount,10000000,central,5368,112901429400,,,,published
+2003,"individuals, taxable values",amount,50000000,central,534,48566202600,,,,published
+2003,"individuals, taxable values",amount,100000000,central,194,32830794600,,,,published
+2004,"individuals, taxable values",amount,1000000,central,186158,376020705100,,,,published
+2004,"individuals, taxable values",amount,5000000,central,14923,184924849400,,,,published
+2004,"individuals, taxable values",amount,10000000,central,5946,138682555600,,,,published
+2004,"individuals, taxable values",amount,50000000,central,631,65778698600,,,,published
+2004,"individuals, taxable values",amount,100000000,central,235,46631379000,,,,published
+2005,"individuals, taxable values",amount,1000000,central,192790,416837462300,,,,published
+2005,"individuals, taxable values",amount,5000000,central,16706,213000796900,,,,published
+2005,"individuals, taxable values",amount,10000000,central,6778,160871075300,,,,published
+2005,"individuals, taxable values",amount,50000000,central,766,76678584100,,,,published
+2005,"individuals, taxable values",amount,100000000,central,287,53131592500,,,,published
+2006,"individuals, taxable values",amount,1000000,central,239770,563517789800,,,,published
+2006,"individuals, taxable values",amount,5000000,central,20049,309507297900,,,,published
+2006,"individuals, taxable values",amount,10000000,central,8146,247241200000,,,,published
+2006,"individuals, taxable values",amount,50000000,central,1032,141137009200,,,,published
+2006,"individuals, taxable values",amount,100000000,central,431,108869436300,,,,published
+2007,"individuals, taxable values",amount,1000000,central,279744,712166216800,,,,published
+2007,"individuals, taxable values",amount,5000000,central,24794,403077939800,,,,published
+2007,"individuals, taxable values",amount,10000000,central,10053,326094877300,,,,published
+2007,"individuals, taxable values",amount,50000000,central,1333,193449909300,,,,published
+2007,"individuals, taxable values",amount,100000000,central,559,150778119700,,,,published
+2008,"individuals, taxable values",amount,1000000,central,308750,788260611500,,,,published
+2008,"individuals, taxable values",amount,5000000,central,28219,443569966100,,,,published
+2008,"individuals, taxable values",amount,10000000,central,11608,355253096400,,,,published
+2008,"individuals, taxable values",amount,50000000,central,1518,201949274400,,,,published
+2008,"individuals, taxable values",amount,100000000,central,672,152103705600,,,,published
+2009,"individuals, taxable values",amount,1000000,central,346153,861179923500,,,,published
+2009,"individuals, taxable values",amount,5000000,central,31654,470439148500,,,,published
+2009,"individuals, taxable values",amount,10000000,central,12861,372278559000,,,,published
+2009,"individuals, taxable values",amount,50000000,central,1636,204190424000,,,,published
+2009,"individuals, taxable values",amount,100000000,central,686,151567584000,,,,published
+2010,"individuals, taxable values",amount,1000000,central,430636,1013299961400,,,,published
+2010,"individuals, taxable values",amount,5000000,central,36998,529657332800,,,,published
+2010,"individuals, taxable values",amount,10000000,central,14318,417916928800,,,,published
+2010,"individuals, taxable values",amount,50000000,central,1785,233113331600,,,,published
+2010,"individuals, taxable values",amount,100000000,central,736,176702486400,,,,published
+2011,"individuals, taxable values",amount,1000000,central,462967,1064549772600,,,,published
+2011,"individuals, taxable values",amount,5000000,central,38865,544736250000,,,,published
+2011,"individuals, taxable values",amount,10000000,central,14945,427534114000,,,,published
+2011,"individuals, taxable values",amount,50000000,central,1884,234598992000,,,,published
+2011,"individuals, taxable values",amount,100000000,central,768,175658342400,,,,published
+2012,"individuals, taxable values",amount,1000000,central,508911,1142001509900,,,,published
+2012,"individuals, taxable values",amount,5000000,central,42950,560834219000,,,,published
+2012,"individuals, taxable values",amount,10000000,central,15937,433238962200,,,,published
+2012,"individuals, taxable values",amount,50000000,central,1937,230513562200,,,,published
+2012,"individuals, taxable values",amount,100000000,central,759,171365805600,,,,published
+2013,"individuals, taxable values",amount,1000000,central,558719,1281650117200,,,,published
+2013,"individuals, taxable values",amount,5000000,central,50221,619434850800,,,,published
+2013,"individuals, taxable values",amount,10000000,central,18223,472355348800,,,,published
+2013,"individuals, taxable values",amount,50000000,central,2145,244220030400,,,,published
+2013,"individuals, taxable values",amount,100000000,central,843,178854589200,,,,published
+2014,"individuals, taxable values",amount,1000000,central,601961,1450569692300,,,,published
+2014,"individuals, taxable values",amount,5000000,central,57388,712796117600,,,,published
+2014,"individuals, taxable values",amount,10000000,central,20764,544744946400,,,,published
+2014,"individuals, taxable values",amount,50000000,central,2491,284702725100,,,,published
+2014,"individuals, taxable values",amount,100000000,central,972,208599559200,,,,published
+2015,"individuals, taxable values",amount,1000000,central,662524,1724808085500,,,,published
+2015,"individuals, taxable values",amount,5000000,central,67942,879217523500,,,,published
+2015,"individuals, taxable values",amount,10000000,central,24913,679480860500,,,,published
+2015,"individuals, taxable values",amount,50000000,central,3016,366083759200,,,,published
+2015,"individuals, taxable values",amount,100000000,central,1174,274255205000,,,,published
+2016,"individuals, taxable values",amount,1000000,central,724199,1974365750000,,,,published
+2016,"individuals, taxable values",amount,5000000,central,80541,1008027941200,,,,published
+2016,"individuals, taxable values",amount,10000000,central,29060,772167714100,,,,published
+2016,"individuals, taxable values",amount,50000000,central,3485,406751209100,,,,published
+2016,"individuals, taxable values",amount,100000000,central,1329,300183223500,,,,published
+2017,"individuals, taxable values",amount,1000000,central,767528,2169729822100,,,,published
+2017,"individuals, taxable values",amount,5000000,central,88415,1120745269100,,,,published
+2017,"individuals, taxable values",amount,10000000,central,31630,863045485600,,,,published
+2017,"individuals, taxable values",amount,50000000,central,3926,462326642400,,,,published
+2017,"individuals, taxable values",amount,100000000,central,1564,340657811600,,,,published
+2018,"individuals, taxable values",amount,1000000,central,779308,2192123304300,,,,published
+2018,"individuals, taxable values",amount,5000000,central,88511,1126202322100,,,,published
+2018,"individuals, taxable values",amount,10000000,central,31258,869662319100,,,,published
+2018,"individuals, taxable values",amount,50000000,central,3951,471921473100,,,,published
+2018,"individuals, taxable values",amount,100000000,central,1632,347828812800,,,,published
+2019,"individuals, taxable values",amount,1000000,central,834393,2405722826500,,,,published
+2019,"individuals, taxable values",amount,5000000,central,99802,1232359978100,,,,published
+2019,"individuals, taxable values",amount,10000000,central,34415,945537331800,,,,published
+2019,"individuals, taxable values",amount,50000000,central,4148,519566294500,,,,published
+2019,"individuals, taxable values",amount,100000000,central,1715,388620886500,,,,published
+2020,"individuals, taxable values",amount,1000000,central,887474,2514316591900,,,,published
+2020,"individuals, taxable values",amount,5000000,central,106243,1257371781300,,,,published
+2020,"individuals, taxable values",amount,10000000,central,35440,956245290400,,,,published
+2020,"individuals, taxable values",amount,50000000,central,4077,528894379800,,,,published
+2020,"individuals, taxable values",amount,100000000,central,1722,398827942800,,,,published
+2021,"individuals, taxable values",amount,1000000,central,971122,2704209741500,,,,published
+2021,"individuals, taxable values",amount,5000000,central,120288,1297162662200,,,,published
+2021,"individuals, taxable values",amount,10000000,central,38672,962484558200,,,,published
+2021,"individuals, taxable values",amount,50000000,central,4086,515968524000,,,,published
+2021,"individuals, taxable values",amount,100000000,central,1736,384986644000,,,,published
+2022,"individuals, taxable values",amount,1000000,central,1040430,3333581423900,,,,published
+2022,"individuals, taxable values",amount,5000000,central,147151,1733119025800,,,,published
+2022,"individuals, taxable values",amount,10000000,central,50170,1312047974600,,,,published
+2022,"individuals, taxable values",amount,50000000,central,5844,706946909600,,,,published
+2022,"individuals, taxable values",amount,100000000,central,2492,521133020800,,,,published
+2023,"individuals, taxable values",amount,1000000,central,1008141,3531886152500,,,,published
+2023,"individuals, taxable values",amount,5000000,central,162510,1875087950500,,,,published
+2023,"individuals, taxable values",amount,10000000,central,56377,1403341626800,,,,published
+2023,"individuals, taxable values",amount,50000000,central,6277,733786346800,,,,published
+2023,"individuals, taxable values",amount,100000000,central,2567,538046793800,,,,published
+2024,"individuals, taxable values",amount,1000000,central,1054134,3792462688800,,,,published
+2024,"individuals, taxable values",amount,5000000,central,179274,2010555678900,,,,published
+2024,"individuals, taxable values",amount,10000000,central,61899,1491335028900,,,,published
+2024,"individuals, taxable values",amount,50000000,central,6712,766850366600,,,,published
+2024,"individuals, taxable values",amount,100000000,central,2701,559107810300,,,,published
+2025,"individuals, taxable values",amount,1000000,central,1118273,4205941223500,,,,published
+2025,"individuals, taxable values",amount,5000000,central,201282,2254500094800,,,,published
+2025,"individuals, taxable values",amount,10000000,central,69646,1670273074000,,,,published
+2025,"individuals, taxable values",amount,50000000,central,7382,865692233200,,,,published
+2025,"individuals, taxable values",amount,100000000,central,2960,636315936000,,,,published

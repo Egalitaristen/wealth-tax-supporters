@@ -81,16 +81,13 @@ def united_states(year=2025):
 
 
 def norway():
-    deciles = [f"Decile {n}" for n in range(1, 11)]
-    data = px("https://data.ssb.no/api/v0/en/table/10318", lambda c, v, t: only(t, v, deciles) if c == "Desiler" else None)
-    cells = {}
-    for k, value in data:
-        cells.setdefault((int(k["Tid"]), int(k["Desiler"].split()[1])), {})[k["ContentsCode"]] = value
-    for (year, tenth), c in sorted(cells.items()):
-        n, mean = c["Number of households"], c["Average estimated net wealth (NOK)"]
-        if n is None or mean is None:
-            continue
-        yield row("norway", year, tenth, n, mean, c["Share of total net wealth (per cent)"], n * mean / 1e6)
+    """Norway, 2010-2024: tenths of adults, each with an equal share of their household's net wealth, converted by scripts/norway_tenths.py from
+    Statistics Norway's household tables (inequality/norway/figures.csv, filled by scripts/dossier_norway.py). The households column holds the
+    number of adults."""
+    import norway_tenths
+    for year, tenths in norway_tenths.results(norway_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("norway", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def netherlands():
