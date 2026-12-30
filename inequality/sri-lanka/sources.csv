@@ -1,0 +1,4 @@
+id,publisher,title,url,years,unit,used_for,status,why,licence,accessed
+DCS-HECS-2023,"Department of Census and Statistics, Sri Lanka",Household Survey on Impact of Economic Crisis 2023 (bulletin),https://www.statistics.gov.lk/WebReleases/HECS_Bulletin_Final,2023,household,The share of households in debt,used,The newest official count of households in debt,Terms not checked,2026-12-30
+wid-data,World Inequality Database,"Net personal wealth, shares for Sri Lanka",https://wid.world/data/,1980-2025,"adult, equal split",Comparison only,check,The series we compare against,,2026-12-30
+WID-TN,World Inequality Lab,Global wealth inequality on WID.world: estimates and imputations (table A1),https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations/,1980-2025,"adult, equal split",What WID takes from data,used,Sri Lanka is listed among the countries filled in from income inequality,,2026-12-26

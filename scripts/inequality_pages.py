@@ -23,7 +23,7 @@ PLACES = {
     "china": ("CN", "Asia-Pacific", 11, 2), "south-korea": ("KR", "Asia-Pacific", 12, 2), "japan": ("JP", "Asia-Pacific", 13, 2),
     "taiwan": ("TW", "Asia-Pacific", 13, 3), "india": ("IN", "Asia-Pacific", 10, 4), "thailand": ("TH", "Asia-Pacific", 11, 4),
     "indonesia": ("ID", "Asia-Pacific", 12, 5), "malaysia": ("MY", "Asia-Pacific", 11, 5), "philippines": ("PH", "Asia-Pacific", 13, 4),
-    "new-zealand": ("NZ", "Asia-Pacific", 13, 6), "singapore": ("SG", "Asia-Pacific", 11, 6), "pakistan": ("PK", "Asia-Pacific", 9, 4), "bangladesh": ("BD", "Asia-Pacific", 10, 5),
+    "new-zealand": ("NZ", "Asia-Pacific", 13, 6), "singapore": ("SG", "Asia-Pacific", 11, 6), "pakistan": ("PK", "Asia-Pacific", 9, 4), "bangladesh": ("BD", "Asia-Pacific", 10, 5), "sri-lanka": ("LK", "Asia-Pacific", 10, 6),
     "south-africa": ("ZA", "Africa", 6, 7), "nigeria": ("NG", "Africa", 5, 7), "algeria": ("DZ", "Africa", 4, 6), "tunisia": ("TN", "Africa", 4, 7),
 }
 # the currency words the country models use as the unit of their money rows
