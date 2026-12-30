@@ -12,7 +12,9 @@ debts, car loans included.
   the commitment pays for future use of the car, much as a tenancy does.
 - Recorded separately and **left out of the headline**: pensions of every kind, and household goods, which include jewellery, art and other valuables.
 - Assets at market value. Where a source uses tax value or face value, say so and say which way it pushes the figure.
-- Unit: household. Where a source uses families or adults, say so; do not convert without household-level data.
+- Unit: **adults** aged 20 and over, each with an equal share of their household's wealth and debts. Where a source publishes only household
+  or family figures, say so; convert them only by a stated method, marked as ours, and keep the source's figure beside it. Thresholds and
+  amounts at the top stay in the unit of the source or the tax. Countries not yet converted still show the source's unit.
 - Year: the date the wealth is measured.
 
 ## Groups
@@ -41,6 +43,10 @@ Never netted away, never set to zero. Debts a source does not record are estimat
 A country page shows the grade beside each figure.
 
 ## The files for each country (`inequality/<country>/`)
+
+A converted country has `README.md` (everything in words, its tables written from the data), `country.json` (currency, grade, what the source
+counts), `estimate.csv`, `top.csv`, `sources.csv` and `figures.csv`, with large raw tables in `extracts/`. The others still have the files
+below; see `PLAN.md`.
 
 | File | What it holds |
 |---|---|

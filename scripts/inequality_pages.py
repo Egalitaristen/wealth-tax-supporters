@@ -39,7 +39,9 @@ def number(value):
 
 
 def wid_top(slug):
-    rows = [r for r in read(ROOT / slug / "wid.csv") if r["group"] == "p90p100" and r["year"] == "2025"]
+    own = ROOT / slug / "wid.csv"  # a converted country's WID figures are in the shared file
+    series = read(own) if own.exists() else [r for r in read(ROOT / "wid.csv") if r["country"] == slug]
+    rows = [r for r in series if r["group"] == "p90p100" and r["year"] == "2025"]
     return float(rows[0]["share_pct"]) if rows else None
 
 
@@ -70,6 +72,9 @@ def parts(slug, net_by_tenth):
 
 
 def files(slug):
+    if (ROOT / slug / "README.md").exists():
+        at = f"{GITHUB}/{slug}/README.md"
+        return dict(method=f"{at}#how-we-got-there", differences=f"{at}#where-we-differ-from-wid", gaps=f"{at}#what-is-missing")
     return {name: f"{GITHUB}/{slug}/{name}.md" for name in ("method", "differences", "gaps") if (ROOT / slug / f"{name}.md").exists()}
 
 
@@ -172,7 +177,8 @@ def build(countries, europe, fifths, wid_rows):
 def country_csv(detail):
     """One country's figures as rows, for its download button."""
     if detail["means"]:
-        rows = [["country", "year", "currency", "tenth", "net_wealth_per_household", "share_pct", "deepest", "shallowest"]]
+        one = "adult" if detail.get("unit") == "adults" else "household"
+        rows = [["country", "year", "currency", "tenth", f"net_wealth_per_{one}", "share_pct", "deepest", "shallowest"]]
         for i, mean in enumerate(detail["means"]):
             r = detail["ranges"][i]
             rows.append([detail["name"], detail["year"], detail["currency"], i + 1, mean, detail["shares"][i], r[0] if r else "", r[2] if r else ""])

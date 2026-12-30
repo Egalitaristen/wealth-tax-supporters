@@ -4,12 +4,15 @@ Net wealth by tenth of households, with negative wealth left in. Page: `/wealth-
 
 | File | What |
 |---|---|
-| `tenths.csv` | One row per country, year, tenth and basis: published figures, and for the US our tabulation of the Survey of Consumer Finances (`basis=narrow` leaves out cars and retirement accounts). Written by `python scripts/fetch_inequality.py`; do not edit by hand. |
+| `tenths.csv` | One row per country, year, tenth and basis (the households column counts the country's units: households, families or adults): published figures, and for the US our tabulation of the Survey of Consumer Finances (`basis=narrow` leaves out cars and retirement accounts). Written by `python scripts/fetch_inequality.py`; do not edit by hand. |
 | `standard_basis.csv` | What to take out of each tenth to match the standard (pensions, life insurance, collectibles), where the source gives it by tenth. Written by `python scripts/standard_basis.py`. |
 | `tenth_limits.csv` | What each survey country's poorest tenth can average, from the fifth's mean and the 10th and 20th percentiles. Written by `fetch_hfcs.py`. |
 | `fifths.csv` | The euro-area survey by country in fifths (ECB HFCS), written by `python scripts/fetch_hfcs.py` (needs pymupdf). |
 | `tops.csv`, `lines.csv` | The top groups and wealth above set sums, written by `python scripts/fetch_tops.py`; the US has the Forbes 400 added. |
-| `countries.json` | What each source is and counts. |
+| `countries.json` | What each source is and counts, for the countries not yet in the new layout. |
+| `<country>/country.json`, `README.md`, `estimate.csv`, `top.csv`, `sources.csv`, `figures.csv` | The new folder layout (see `PLAN.md`), so far Pakistan. `scripts/country_readme.py` writes the README's tables; `scripts/check_inequality.py` checks the folder. |
+| `datasets.csv` | Every primary dataset a converted country rests on: what it measures and misses, years, access and terms. |
+| `wid.csv` | WID's figures for converted countries. |
 | `wid_homes.md`, `wid_homes.csv`, `wid_homes_inputs.csv` | Whether WID's recipe needs home values cut, country by country (`scripts/wid_homes.py`). |
 | `arrears.csv`, `arrears.md` | Unpaid tax and social security by country, and what counting it would do. Every European estimate and the US one count it by one rule (`scripts/arrears_step.py`). |
 | `sole_traders.csv`, `sole_traders.md` | Sole traders' business loans inside the debt the survey misses, taken out at the shallow end of each range (`scripts/sole_trader_step.py`). |

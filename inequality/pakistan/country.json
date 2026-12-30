@@ -1,0 +1,165 @@
+{
+ "code": "PK",
+ "name": "Pakistan",
+ "grade": "B",
+ "script": "pakistan_tenths",
+ "currency": "PKR",
+ "unit": "adults",
+ "kind": "A sample survey of 30,000 households, interviewed from October 2024 to June 2025",
+ "computed": true,
+ "source": "Pakistan Bureau of Statistics, Household Integrated Economic Survey 2024-25 and 2018-19 (our tabulation of the public records)",
+ "url": "https://www.pbs.gov.pk/hies/",
+ "licence": "The bureau releases the records under an open licence; only totals and averages are published here",
+ "definitions": {
+  "Homes": "Counted, at what the household expects a sale to bring",
+  "Bank deposits": "Counted, as the household's net savings",
+  "Debt": "All loans the household says it owes, from lenders or anyone else",
+  "Cars and household goods": "Vehicles counted at the price households got for them; household goods left out",
+  "Pensions": "Not counted",
+  "Business shares": "Securities, own businesses and farm animals counted",
+  "Cash": "Not asked apart from savings",
+  "Source type": "Sample survey"
+ },
+ "caveats": [
+  "Many owners’ homes have no value in the 2024-25 records; we count them at what similar owners say.",
+  "Savings are thinly reported: under a fifth of households report any.",
+  "The survey is unlikely to reach the very rich, so the top is understated.",
+  "Lenders’ totals and survey answers are not counted the same way, so the deepest case is an outer bound.",
+  "Unpaid tax is not counted: no total has been read."
+ ],
+ "mapping": [
+  [
+   "Homes",
+   "Counted at market value",
+   "The sale price the household expects",
+   "Many owners give none in 2024-25; we count what similar owners say",
+   "Second tenth of households PKR 37,100 as answered, 264,700 with them"
+  ],
+  [
+   "Commercial buildings and non-farm land",
+   "Counted",
+   "Expected sale price",
+   "None",
+   ""
+  ],
+  [
+   "Farmland",
+   "Counted",
+   "Expected sale price; the farm sheet asks area only",
+   "Area without a value is priced at the province’s middle price per acre",
+   "PKR 35.4tn of 96.3tn"
+  ],
+  [
+   "Farm animals",
+   "Counted",
+   "Expected value of those owned",
+   "None",
+   ""
+  ],
+  [
+   "Own businesses",
+   "Counted",
+   "Expected sale value of premises and equipment, and unsold goods",
+   "Firms above nine workers have no sheet",
+   "Unknown"
+  ],
+  [
+   "Cars and other vehicles",
+   "Counted",
+   "Counted but not valued",
+   "Each at the middle price households got for one that year",
+   "Motorcycle PKR 45,000, car 825,000"
+  ],
+  [
+   "Deposits, shares and securities",
+   "Counted",
+   "Net savings at present, and securities",
+   "Thinly reported",
+   "Under a fifth of households report savings"
+  ],
+  [
+   "Debt",
+   "All debts",
+   "Loans currently owed",
+   "May miss informal and formal loans",
+   "The deepest case adds all lenders’ loans"
+  ],
+  [
+   "Gold, jewellery, household goods",
+   "Left out",
+   "Gold and jewellery asked",
+   "Left out by rule",
+   "Counted, the poorest tenth of adults would be PKR -18,100"
+  ],
+  [
+   "Pensions",
+   "Left out",
+   "Not asked as a balance",
+   "None",
+   ""
+  ],
+  [
+   "Unpaid tax",
+   "Deducted",
+   "Not asked",
+   "No total read",
+   "Not added"
+  ],
+  [
+   "Coverage",
+   "All adults",
+   "The four provinces",
+   "Azad Jammu and Kashmir and Gilgit-Baltistan are not surveyed",
+   "Unknown"
+  ],
+  [
+   "Unit",
+   "Adults, each with an equal share",
+   "Household, with each member’s age",
+   "Each household’s wealth is split among its adults",
+   "Poorest tenth -0.12% of wealth by household, -0.10% by adult"
+  ]
+ ],
+ "gaps": [
+  [
+   "The very top",
+   "Too few records above the top 1%, and the survey is unlikely to reach the very rich",
+   "No rich list with a stated method was found; the tax authority holds wealth statements"
+  ],
+  [
+   "Home values for one owner in six (2024-25)",
+   "Filled by assumption; it sets the second tenth of households",
+   "Pakistan Bureau of Statistics"
+  ],
+  [
+   "Debts the survey misses",
+   "Only the deepest case covers them",
+   "State Bank of Pakistan’s credit bureau; surveys of informal borrowing"
+  ],
+  [
+   "Savings (18% of households report any)",
+   "The middle and top are understated",
+   "State Bank of Pakistan, deposits by size"
+  ],
+  [
+   "Unpaid tax and utility bills of individuals",
+   "Debts left out",
+   "Federal Board of Revenue; the distribution companies"
+  ],
+  [
+   "Survey rounds 1998-99 to 2015-16",
+   "A longer series could be built from them",
+   "Pakistan Bureau of Statistics, open download; not yet tabulated"
+  ],
+  [
+   "Azad Jammu and Kashmir, Gilgit-Baltistan",
+   "Not surveyed",
+   "Pakistan Bureau of Statistics"
+  ],
+  [
+   "GDP for the year",
+   "Needed to show revenue as a share of it",
+   "Pakistan Bureau of Statistics; to be added with the revenue work"
+  ]
+ ]
+}

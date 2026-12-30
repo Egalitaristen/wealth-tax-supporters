@@ -478,6 +478,8 @@ def load_inequality():
     def read(name):
         return list(csv.DictReader(open(folder / name, encoding="utf-8", newline="")))
     countries = json.load(open(folder / "countries.json", encoding="utf-8"))
+    for own in folder.glob("*/country.json"):  # a converted country keeps its entry in its own folder
+        countries[own.parent.name] = json.load(open(own, encoding="utf-8"))
     for slug, c in countries.items():
         c["years"], c["estimates"], c["narrow"] = {}, {}, {}
     for r in read("tenths.csv"):
