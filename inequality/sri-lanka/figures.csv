@@ -1,0 +1,6 @@
+table,year,group,item,measure,value
+DCS-HECS-2023,2023,all,households in debt,percent,54.9
+DCS-HECS-2023,2023,indebted,borrowed through mortgage matters,percent of indebted households by lending source,31.0
+DCS-HECS-2023,2023,indebted,borrowed from banks,percent of indebted households by lending source,21.9
+DCS-HECS-2023,2023,indebted,borrowed from money lenders,percent of indebted households by lending source,9.7
+DCS-HECS-2023,2023,indebted,borrowed to meet daily food needs,percent of indebted households,22.3
