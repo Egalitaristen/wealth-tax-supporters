@@ -9,6 +9,7 @@ households of each type fall in each quarter of the distribution, the two can be
    below its published median there.
 3. Split each household among its adults, and rank the adults.
 
+Canada publishes no types by quarter, only each type's count, median and mean; place_by_type() does the placing from those.
 scripts/test_per_adult.py runs the same steps on household records, where the true answer can be counted, to show how far off they are.
 Needs numpy.
 """
@@ -99,6 +100,41 @@ def place(wealth, weight, cells):
                 break
         out[here] = x
     return names, out
+
+
+def place_by_type(wealth, weight, stats, shift):
+    """How many households of each type stand at each point, where each type's count, median and mean are published but not its place in the
+    ranking (Canada).
+
+    stats: {type: (households, median, mean)}. Each type starts as a lognormal curve through its median and mean, moved up by `shift` so that
+    values below zero have a place, and is then fitted until every type has its count, half of it below its median, and every point its weight.
+    Returns the type names and an array of points by types.
+    """
+    names = list(stats)
+    count = np.array([stats[t][0] for t in names], dtype=float)
+    count *= weight.sum() / count.sum()
+    curves = []
+    for name in names:
+        _, median, mean = stats[name]
+        middle, average = max(median + shift, 1.0), max(mean + shift, 2.0)
+        spread = max(2 * np.log(average / middle), 0.05)
+        moved = np.maximum(wealth + shift, 1.0)
+        curves.append(np.exp(-(np.log(moved) - np.log(middle)) ** 2 / (2 * spread)) / (moved * np.sqrt(spread)))
+    x = np.array(curves).T * count + 1e-300
+    x *= (weight / x.sum(axis=1))[:, None]
+    sides = []  # (type, which points, how many households belong there)
+    for j, name in enumerate(names):
+        below = wealth < stats[name][1]
+        sides += [(j, below, count[j] / 2), (j, ~below, count[j] / 2)]
+    for _ in range(3000):
+        for j, mask, target in sides:
+            held = x[mask, j].sum()
+            if held > 0:
+                x[mask, j] *= target / held
+        x *= (weight / x.sum(axis=1))[:, None]
+        if max(abs(x[mask, j].sum() - target) for j, mask, target in sides) < 1e-4 * weight.sum():
+            break
+    return names, x
 
 
 def adults_by_type(base, open_types, counts, total):

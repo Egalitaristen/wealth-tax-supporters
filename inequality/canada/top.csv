@@ -1,0 +1,168 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+1999,adults,group,top 10%,central,2195332,,57.31,395009,,"PBO's correction, assumed"
+1999,adults,group,top 5%,central,1097666,,44.62,574671,,"PBO's correction, assumed"
+1999,adults,group,top 1%,central,219533,,26.61,1498471,,"PBO's correction, assumed"
+1999,adults,group,top 0.1%,central,21953,,13.64,6897754,,"PBO's correction, assumed"
+1999,adults,group,top 0.01%,central,2195,,7.05,41635830,,"PBO's correction, assumed"
+1999,adults,amount,500000,central,1428204,1278187989452,,,,survey tenths
+1999,adults,amount,1000000,central,422763,905349802318,,,,"PBO's correction, assumed"
+1999,adults,amount,5000000,central,35438,456600897701,,,,"PBO's correction, assumed"
+1999,adults,amount,10000000,central,13006,351016107517,,,,"PBO's correction, assumed"
+1999,adults,amount,20000000,central,5409,268959458338,,,,"PBO's correction, assumed"
+1999,adults,amount,50000000,central,1752,179061260266,,,,"PBO's correction, assumed"
+1999,adults,amount,100000000,central,678,125357485518,,,,"PBO's correction, assumed"
+1999,families,group,top 10%,central,1221600,,59.72,777160,,"PBO's correction, assumed"
+1999,families,group,top 5%,central,610800,,45.97,1122000,,"PBO's correction, assumed"
+1999,families,group,top 1%,central,122160,,27.08,2901260,,"PBO's correction, assumed"
+1999,families,group,top 0.1%,central,12216,,12.84,13899159,,"PBO's correction, assumed"
+1999,families,group,top 0.01%,central,1222,,5.88,67575605,,"PBO's correction, assumed"
+1999,families,amount,500000,central,1624728,1864594757800,,,,survey tenths
+1999,families,amount,1000000,central,754338,1267098271625,,,,"PBO's correction, assumed"
+1999,families,amount,5000000,central,54972,577724011191,,,,"PBO's correction, assumed"
+1999,families,amount,10000000,central,20156,414033344976,,,,"PBO's correction, assumed"
+1999,families,amount,20000000,central,7330,294267115117,,,,"PBO's correction, assumed"
+1999,families,amount,50000000,central,1955,183942730569,,,,"PBO's correction, assumed"
+1999,families,amount,100000000,central,702,126499560284,,,,"PBO's correction, assumed"
+2005,adults,group,top 10%,central,2387746,,59.14,533868,,"PBO's correction, assumed"
+2005,adults,group,top 5%,central,1193873,,46.02,781835,,"PBO's correction, assumed"
+2005,adults,group,top 1%,central,238775,,27.19,2101528,,"PBO's correction, assumed"
+2005,adults,group,top 0.1%,central,23877,,13.19,9933803,,"PBO's correction, assumed"
+2005,adults,group,top 0.01%,central,2388,,6.58,46445378,,"PBO's correction, assumed"
+2005,adults,amount,500000,central,2691250,2249665043481,,,,survey tenths
+2005,adults,amount,1000000,central,749047,1540431179451,,,,survey tenths
+2005,adults,amount,5000000,central,66037,724155253793,,,,"PBO's correction, assumed"
+2005,adults,amount,10000000,central,23831,528104000368,,,,"PBO's correction, assumed"
+2005,adults,amount,20000000,central,8543,387740809213,,,,"PBO's correction, assumed"
+2005,adults,amount,50000000,central,2161,263361960196,,,,"PBO's correction, assumed"
+2005,adults,amount,100000000,central,830,197877923915,,,,"PBO's correction, assumed"
+2005,adults,amount,500000000,central,100,88779781876,,,,"PBO's correction, assumed"
+2005,families,group,top 10%,central,1334800,,62.17,1047812,,"PBO's correction, assumed"
+2005,families,group,top 5%,central,667400,,47.87,1528681,,"PBO's correction, assumed"
+2005,families,group,top 1%,central,133480,,28.2,3952851,,"PBO's correction, assumed"
+2005,families,group,top 0.1%,central,13348,,13.37,18937048,,"PBO's correction, assumed"
+2005,families,group,top 0.01%,central,1335,,6.13,92069058,,"PBO's correction, assumed"
+2005,families,amount,500000,central,2269160,3077495012699,,,,survey tenths
+2005,families,amount,1000000,central,1344811,2280395805250,,,,survey tenths
+2005,families,amount,5000000,central,93436,995737230333,,,,"PBO's correction, assumed"
+2005,families,amount,10000000,central,34705,715837098442,,,,"PBO's correction, assumed"
+2005,families,amount,20000000,central,12681,510964752165,,,,"PBO's correction, assumed"
+2005,families,amount,50000000,central,3270,321819013078,,,,"PBO's correction, assumed"
+2005,families,amount,100000000,central,1201,223079099545,,,,"PBO's correction, assumed"
+2005,families,amount,500000000,central,104,89512061808,,,,"PBO's correction, assumed"
+2012,adults,group,top 10%,central,2631045,,56.61,655840,,"PBO's correction, assumed"
+2012,adults,group,top 5%,central,1315523,,44.13,948586,,"PBO's correction, assumed"
+2012,adults,group,top 1%,central,263105,,26.36,2483635,,"PBO's correction, assumed"
+2012,adults,group,top 0.1%,central,26310,,13.64,11704968,,"PBO's correction, assumed"
+2012,adults,group,top 0.01%,central,2631,,6.94,69726509,,"PBO's correction, assumed"
+2012,adults,amount,500000,central,3747536,3431686950604,,,,survey tenths
+2012,adults,amount,1000000,central,1175524,2309378339167,,,,survey tenths
+2012,adults,amount,5000000,central,90526,1127321468357,,,,"PBO's correction, assumed"
+2012,adults,amount,10000000,central,32452,861017917782,,,,"PBO's correction, assumed"
+2012,adults,amount,20000000,central,12853,662025277023,,,,"PBO's correction, assumed"
+2012,adults,amount,50000000,central,4094,450666414747,,,,"PBO's correction, assumed"
+2012,adults,amount,100000000,central,1603,323020428035,,,,"PBO's correction, assumed"
+2012,adults,amount,500000000,central,154,134263058483,,,,"PBO's correction, assumed"
+2012,families,group,top 10%,central,1457000,,59.15,1310810,,"PBO's correction, assumed"
+2012,families,group,top 5%,central,728500,,45.51,1878987,,"PBO's correction, assumed"
+2012,families,group,top 1%,central,145700,,26.81,4858669,,"PBO's correction, assumed"
+2012,families,group,top 0.1%,central,14570,,12.71,23677863,,"PBO's correction, assumed"
+2012,families,group,top 0.01%,central,1457,,5.82,113167219,,"PBO's correction, assumed"
+2012,families,amount,500000,central,3952112,4675301990093,,,,survey tenths
+2012,families,amount,1000000,central,1730187,3440406817135,,,,survey tenths
+2012,families,amount,5000000,central,138415,1472242351939,,,,"PBO's correction, assumed"
+2012,families,amount,10000000,central,50995,1060329850707,,,,"PBO's correction, assumed"
+2012,families,amount,20000000,central,18577,758561813918,,,,"PBO's correction, assumed"
+2012,families,amount,50000000,central,4881,480014442768,,,,"PBO's correction, assumed"
+2012,families,amount,100000000,central,1748,334436510925,,,,"PBO's correction, assumed"
+2012,families,amount,500000000,central,158,135307543378,,,,"PBO's correction, assumed"
+2016,adults,group,top 10%,central,2758371,,57.83,783714,,PBO's correction
+2016,adults,group,top 5%,central,1379185,,45.07,1141034,,PBO's correction
+2016,adults,group,top 1%,central,275837,,26.62,3061923,,PBO's correction
+2016,adults,group,top 0.1%,central,27584,,13.24,14175022,,PBO's correction
+2016,adults,group,top 0.01%,central,2758,,6.88,75163975,,PBO's correction
+2016,adults,amount,500000,central,4358573,4697940570865,,,,survey tenths
+2016,adults,amount,1000000,central,1779622,3196161080700,,,,survey tenths
+2016,adults,amount,5000000,central,131131,1475985563173,,,,PBO's correction
+2016,adults,amount,10000000,central,46374,1092028971089,,,,PBO's correction
+2016,adults,amount,20000000,central,16036,822155254635,,,,PBO's correction
+2016,adults,amount,50000000,central,4572,575475363288,,,,PBO's correction
+2016,adults,amount,100000000,central,1939,430406827012,,,,PBO's correction
+2016,adults,amount,500000000,central,209,186792084890,,,,PBO's correction
+2016,families,group,top 10%,central,1534900,,60.66,1546888,,PBO's correction
+2016,families,group,top 5%,central,767450,,46.71,2250799,,PBO's correction
+2016,families,group,top 1%,central,153490,,27.52,5820100,,PBO's correction
+2016,families,group,top 0.1%,central,15349,,13.05,28363224,,PBO's correction
+2016,families,group,top 0.01%,central,1535,,5.98,139293791,,PBO's correction
+2016,families,amount,500000,central,4708306,6195977253519,,,,survey tenths
+2016,families,amount,1000000,central,1999207,4684928218446,,,,survey tenths
+2016,families,amount,5000000,central,188025,2022022593604,,,,PBO's correction
+2016,families,amount,10000000,central,69071,1458273328736,,,,PBO's correction
+2016,families,amount,20000000,central,25326,1045125226709,,,,PBO's correction
+2016,families,amount,50000000,central,6754,664182231108,,,,PBO's correction
+2016,families,amount,100000000,central,2456,464380399856,,,,PBO's correction
+2016,families,amount,500000000,central,217,189529541580,,,,PBO's correction
+2019,adults,group,top 10%,central,2887959,,57.78,801577,,"PBO's correction, assumed"
+2019,adults,group,top 5%,central,1443979,,45.2,1168102,,"PBO's correction, assumed"
+2019,adults,group,top 1%,central,288796,,26.81,3147453,,"PBO's correction, assumed"
+2019,adults,group,top 0.1%,central,28880,,13.58,14490987,,"PBO's correction, assumed"
+2019,adults,group,top 0.01%,central,2888,,6.99,82978445,,"PBO's correction, assumed"
+2019,adults,amount,500000,central,4759613,5186037177384,,,,survey tenths
+2019,adults,amount,1000000,central,1949874,3558395160747,,,,survey tenths
+2019,adults,amount,5000000,central,143084,1660455613632,,,,"PBO's correction, assumed"
+2019,adults,amount,10000000,central,50122,1242667946620,,,,"PBO's correction, assumed"
+2019,adults,amount,20000000,central,18322,945782833081,,,,"PBO's correction, assumed"
+2019,adults,amount,50000000,central,5490,658717145894,,,,"PBO's correction, assumed"
+2019,adults,amount,100000000,central,2302,483485027552,,,,"PBO's correction, assumed"
+2019,adults,amount,500000000,central,232,206472294675,,,,"PBO's correction, assumed"
+2019,families,group,top 10%,central,1591400,,60.34,1606782,,"PBO's correction, assumed"
+2019,families,group,top 5%,central,795700,,46.49,2351143,,"PBO's correction, assumed"
+2019,families,group,top 1%,central,159140,,27.4,6080872,,"PBO's correction, assumed"
+2019,families,group,top 0.1%,central,15914,,12.99,29634050,,"PBO's correction, assumed"
+2019,families,group,top 0.01%,central,1591,,5.95,145534909,,"PBO's correction, assumed"
+2019,families,amount,500000,central,5259577,6815645315429,,,,survey tenths
+2019,families,amount,1000000,central,2148390,5158589230628,,,,survey tenths
+2019,families,amount,5000000,central,210861,2235666278538,,,,"PBO's correction, assumed"
+2019,families,amount,10000000,central,76387,1612961264656,,,,"PBO's correction, assumed"
+2019,families,amount,20000000,central,28247,1156517081478,,,,"PBO's correction, assumed"
+2019,families,amount,50000000,central,7480,735591184120,,,,"PBO's correction, assumed"
+2019,families,amount,100000000,central,2705,514810869267,,,,"PBO's correction, assumed"
+2019,families,amount,500000000,central,243,210580835746,,,,"PBO's correction, assumed"
+2023,adults,group,top 10%,central,3097699,,54.68,986083,,PBO's correction
+2023,adults,group,top 5%,central,1548849,,42.69,1373213,,PBO's correction
+2023,adults,group,top 1%,central,309770,,25.0,3761213,,PBO's correction
+2023,adults,group,top 0.1%,central,30977,,11.92,18878188,,PBO's correction
+2023,adults,group,top 0.01%,central,3098,,5.3,91759795,,PBO's correction
+2023,adults,amount,500000,central,6801673,7281516996616,,,,survey tenths
+2023,adults,amount,1000000,central,3004445,4952981044274,,,,survey tenths
+2023,adults,amount,5000000,central,204016,2204846842075,,,,PBO's correction
+2023,adults,amount,10000000,central,75343,1594491361408,,,,PBO's correction
+2023,adults,amount,20000000,central,28375,1136720204364,,,,PBO's correction
+2023,adults,amount,50000000,central,7668,698959519240,,,,PBO's correction
+2023,adults,amount,100000000,central,2705,471991155206,,,,PBO's correction
+2023,adults,amount,500000000,central,213,182731256736,,,,PBO's correction
+2023,families,group,top 10%,central,1685100,,56.35,1978696,,PBO's correction
+2023,families,group,top 5%,central,842550,,43.12,2733450,,PBO's correction
+2023,families,group,top 1%,central,168510,,25.47,7153234,,PBO's correction
+2023,families,group,top 0.1%,central,16851,,12.1,34869033,,PBO's correction
+2023,families,group,top 0.01%,central,1685,,5.6,169247893,,PBO's correction
+2023,families,amount,500000,central,7140611,9648915125155,,,,survey tenths
+2023,families,amount,1000000,central,3530284,7159866320951,,,,survey tenths
+2023,families,amount,5000000,central,282254,3010971746878,,,,PBO's correction
+2023,families,amount,10000000,central,102791,2172673819035,,,,PBO's correction
+2023,families,amount,20000000,central,37072,1561654594666,,,,PBO's correction
+2023,families,amount,50000000,central,9689,1000639169925,,,,PBO's correction
+2023,families,amount,100000000,central,3623,707758039394,,,,PBO's correction
+2023,families,amount,500000000,central,337,298561966034,,,,PBO's correction
+2023,families,amount,1000000000,central,115,200185677340,,,,PBO's correction
+2023,"families, pensions included",group,top 10%,central,1685300,,52.7,2000000,,published
+2023,"families, pensions included",group,top 5%,central,842900,,40.3,2800000,,published
+2023,"families, pensions included",group,top 1%,central,169400,,23.8,7400000,,published
+2023,"families, pensions included",group,top 0.1%,central,16900,,11.4,35800000,,published
+2023,"families, pensions included",group,top 0.01%,central,1700,,5.3,171500000,,published
+2023,"families, pensions included",amount,1000000,central,4439800,8058200000000,,,,published
+2023,"families, pensions included",amount,2500000,central,1145400,4519500000000,,,,published
+2023,"families, pensions included",amount,5000000,central,297600,3173000000000,,,,published
+2023,"families, pensions included",amount,10000000,central,108000,2291000000000,,,,published
+2023,"families, pensions included",amount,25000000,central,28300,1483500000000,,,,published
+2023,"families, pensions included",amount,50000000,central,10300,1062000000000,,,,published
+2023,"families, pensions included",amount,100000000,central,3700,762000000000,,,,published

@@ -1,6 +1,6 @@
 # Second pass over the country folders
 
-Three pilot countries are done, Pakistan, Norway and Switzerland; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
+Four pilot countries are done, Pakistan, Norway, Switzerland and Canada; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
 
 ## Why
 
@@ -90,6 +90,7 @@ Where a contact could help, we note whom to ask and for what. Nothing is sent.
 | We tabulate household records: Chile, Mexico, Pakistan, Russia, South Africa, United States, and the models for Argentina, Brazil, Colombia, Ecuador, Peru | Rerun the tabulation, where the records give each member's age |
 | Already counted per adult: Denmark | No change |
 | Published household tables only | An estimated conversion, marked as ours, with the household figure kept beside it |
+| Published family tables with no types by quarter: Canada | Converted using the number, median and mean net worth of single people and families by age |
 | Published taxpayer tables: Switzerland | Married couples split, using how many in each wealth class are married. Grown children and cohabiting partners stay on their own for want of a source, and the README says so |
 
 Debt we add from outside a survey (missed loans, unpaid tax) is then spread over adults, not households. The results will differ from WID where WID splits wealth only within couples, so where we have records we also show the couples split.

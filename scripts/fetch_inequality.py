@@ -153,23 +153,13 @@ def finland():
 
 
 def canada():
-    """Statistics Canada table 11-10-0075 (Survey of Financial Security) through its web data service: net worth by published tenth."""
-    url = "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromCubePidCoordAndLatestNPeriods"
-    # coordinate: Canada, net worth, tenth (1 is all, 2 to 11 the tenths), statistic (1 total, 3 number, 6 average), estimate
-    query = [{"productId": 11100075, "coordinate": f"1.9.{d}.{s}.1.0.0.0.0.0", "latestN": 10} for d in range(1, 12) for s in (1, 3, 6)]
-    request = urllib.request.Request(url, json.dumps(query).encode(), {"Content-Type": "application/json", "User-Agent": "household-wealth-fetch/1.0"})
-    with urllib.request.urlopen(request, timeout=60) as r:
-        answer = json.load(r)
-    cells = {}
-    for item in answer:
-        o = item["object"]
-        _, _, tenth, stat = (int(x) for x in o["coordinate"].split(".")[:4])
-        for point in o["vectorDataPoint"]:
-            if point["value"] is not None:
-                cells.setdefault(int(point["refPer"][:4]), {})[(tenth, stat)] = point["value"] * 10 ** point["scalarFactorCode"]
-    for year, c in sorted(cells.items()):
-        for d in range(2, 12):
-            yield row("canada", year, d - 1, c[(d, 3)], c[(d, 6)], 100 * c[(d, 1)] / c[(1, 1)], c[(d, 1)] / 1e6)
+    """Canada, 1999-2023: tenths of adults, converted by scripts/canada_tenths.py from Statistics Canada's family tables
+    (inequality/canada/figures.csv, filled by scripts/dossier_canada.py), with pensions taken out and the richest tenth raised to the Parliamentary
+    Budget Officer's rich-list correction. The households column holds the number of adults."""
+    import canada_tenths
+    for year, tenths in canada_tenths.results(canada_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("canada", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def united_kingdom():

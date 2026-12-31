@@ -37,10 +37,13 @@ def percent(value, digits=1):
 
 
 UNITS = {"households": "Households", "adults": "Adults, household split among all", "adults, couples only": "Adults, split between head and spouse only",
-         "taxpayers": "Taxpayers, a married couple once"}
+         "taxpayers": "Taxpayers, a married couple once",
+         "families": "Families and people on their own"}
+ONE = {"families": "family", "families, pensions included": "family"}  # units whose singular is not the plural less its s
 # how the counts above set amounts are headed: unit -> (first column, count column)
 ABOVE = {"households": ("Households above, {cur}", "Households"), "adults": ("Adults above, {cur}", "Adults"),
-         "taxpayers": ("Taxpayers above, {cur}", "Taxpayers"), "individuals, taxable values": ("People above, {cur} of taxable value", "People"),
+         "taxpayers": ("Taxpayers above, {cur}", "Taxpayers"), "families": ("Families above, {cur}", "Families"),
+         "families, pensions included": ("Families above, {cur}, pensions included (the PBO's own figures)", "Families"), "individuals, taxable values": ("People above, {cur} of taxable value", "People"),
          "rich-list entries": ("Rich-list entries above, {cur}", "Entries")}
 NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%"}
 
@@ -48,13 +51,13 @@ NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%
 def top_block(country, top, year, label):
     """The richest groups and the counts above set amounts, each in the unit its figures come in."""
     cur, out = country["currency"], []
-    for unit in ("adults", "households", "taxpayers"):
+    for unit in ("adults", "households", "taxpayers", "families", "families, pensions included"):
         rows = [r for r in top if r["year"] == year and r["kind"] == "group" and r["unit"] == unit]
         if not rows:
             continue
         counted = any(r["records"] for r in rows)
         last = ("Survey records" if counted else unit.capitalize(), "How we know")
-        head = [f"Group of {unit}", "Share of all net wealth", f"Begins at, {cur} per {unit[:-1]}", last[0]] + ([] if counted else [last[1]])
+        head = [f"Group of {unit}", "Share of all net wealth", f"Begins at, {cur} per {ONE.get(unit, unit[:-1])}", last[0]] + ([] if counted else [last[1]])
         out.append(table(head, [
             [NAMED[r["name"]], percent(r["share_pct"]) if r["share_pct"] else "not measured",
              number(r["begins_at"]) if r["begins_at"] else "not measured", number(r["records"] if counted else r["units_above"])]

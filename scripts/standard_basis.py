@@ -9,14 +9,6 @@ ROOT = Path(__file__).resolve().parent.parent / "inequality"
 read = lambda name: list(csv.DictReader(open(ROOT / name, encoding="utf-8", newline="")))
 
 
-def canada():
-    tenths = {(r["year"], r["tenth"]): r for r in read("tenths.csv") if r["country"] == "canada" and not r["basis"]}
-    for r in read("canada/standard.csv"):
-        t = tenths[(r["year"], r["tenth"])]
-        removed = (float(t["total_m"]) - float(r["net_worth_without_pensions_m_cad"])) * 1e6 / int(t["households"])
-        yield "canada", r["year"], r["tenth"], removed, "private pensions"
-
-
 def finland():
     order = ["I (least wealthy)", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X (wealthiest)"]
     items = ("7. Individual private pension wealth", "8. Savings and investment insurance policies")
@@ -77,7 +69,7 @@ def japan():
 
 def main():
     rows = [dict(country=c, year=y, tenth=t, removed_per_household=round(v), what=w)
-            for source in (canada, finland, united_states, united_kingdom, south_korea, japan) for c, y, t, v, w in source()]
+            for source in (finland, united_states, united_kingdom, south_korea, japan) for c, y, t, v, w in source()]
     with open(ROOT / "standard_basis.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()
