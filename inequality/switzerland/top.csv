@@ -1,0 +1,554 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2003,adults,group,top 10%,central,570963,,71.93,337182,,modelled
+2003,adults,group,top 5%,central,285481,,58.81,582777,,modelled
+2003,adults,group,top 1%,central,57096,,36.36,1808611,,modelled
+2003,adults,group,top 0.1%,central,5710,,18.07,9227219,,modelled
+2003,adults,group,top 0.01%,central,571,,8.9,45677702,,extrapolated along the top's curve
+2003,taxpayers,group,top 10%,central,411956,,74.08,472433,,interpolated in the tax classes
+2003,taxpayers,group,top 5%,central,205978,,60.64,824044,,interpolated in the tax classes
+2003,taxpayers,group,top 1%,central,41196,,37.55,2593264,,interpolated in the tax classes
+2003,taxpayers,group,top 0.1%,central,4120,,18.64,13306184,,extrapolated along the top's curve
+2003,taxpayers,group,top 0.01%,central,412,,9.18,65535851,,extrapolated along the top's curve
+2003,taxpayers,amount,500000,central,387302,497933932855,,,,"published, scaled to residents"
+2003,taxpayers,amount,1000000,central,158101,374500902441,,,,"published, scaled to residents"
+2003,taxpayers,amount,2000000,central,59399,279152140440,,,,"published, scaled to residents"
+2003,taxpayers,amount,3000000,central,33528,234729475011,,,,"published, scaled to residents"
+2003,taxpayers,amount,5000000,central,16359,188251749598,,,,"published, scaled to residents"
+2003,taxpayers,amount,10000000,central,6165,138780681174,,,,"published, scaled to residents"
+2003,taxpayers,amount,50000000,central,603,67896492540,,,,extrapolated along the top's curve
+2003,taxpayers,amount,100000000,central,222,49903402834,,,,extrapolated along the top's curve
+2003,adults,amount,500000,central,347994,418229510998,,,,modelled
+2003,adults,amount,1000000,central,132520,311738419973,,,,modelled
+2003,adults,amount,2000000,central,49583,231901324616,,,,modelled
+2003,adults,amount,3000000,central,28167,194817234910,,,,modelled
+2003,adults,amount,5000000,central,13728,155958851570,,,,modelled
+2003,adults,amount,10000000,central,5108,114773282071,,,,modelled
+2003,adults,amount,50000000,central,501,56151069206,,,,extrapolated along the top's curve
+2003,adults,amount,100000000,central,185,41270353671,,,,extrapolated along the top's curve
+2004,adults,group,top 10%,central,580528,,71.12,352866,,modelled
+2004,adults,group,top 5%,central,290264,,57.94,608886,,modelled
+2004,adults,group,top 1%,central,58053,,35.43,1886686,,modelled
+2004,adults,group,top 0.1%,central,5805,,17.19,9492296,,modelled
+2004,adults,group,top 0.01%,central,581,,8.24,45744593,,extrapolated along the top's curve
+2004,taxpayers,group,top 10%,central,418126,,73.27,497313,,interpolated in the tax classes
+2004,taxpayers,group,top 5%,central,209063,,59.76,862112,,interpolated in the tax classes
+2004,taxpayers,group,top 1%,central,41813,,36.59,2711619,,interpolated in the tax classes
+2004,taxpayers,group,top 0.1%,central,4181,,17.74,13591960,,extrapolated along the top's curve
+2004,taxpayers,group,top 0.01%,central,418,,8.5,65148151,,extrapolated along the top's curve
+2004,taxpayers,amount,500000,central,415654,527554580273,,,,"published, scaled to residents"
+2004,taxpayers,amount,1000000,central,170954,394535924505,,,,"published, scaled to residents"
+2004,taxpayers,amount,2000000,central,64332,291369684738,,,,"published, scaled to residents"
+2004,taxpayers,amount,3000000,central,36218,243287529621,,,,"published, scaled to residents"
+2004,taxpayers,amount,5000000,central,17524,193270290561,,,,"published, scaled to residents"
+2004,taxpayers,amount,10000000,central,6584,140299586662,,,,"published, scaled to residents"
+2004,taxpayers,amount,50000000,central,619,65927358072,,,,extrapolated along the top's curve
+2004,taxpayers,amount,100000000,central,223,47622014014,,,,extrapolated along the top's curve
+2004,adults,amount,500000,central,375111,441650027495,,,,modelled
+2004,adults,amount,1000000,central,143431,326625630829,,,,modelled
+2004,adults,amount,2000000,central,53480,240301579618,,,,modelled
+2004,adults,amount,3000000,central,30280,200379306262,,,,modelled
+2004,adults,amount,5000000,central,14680,158692958924,,,,modelled
+2004,adults,amount,10000000,central,5395,114870854316,,,,modelled
+2004,adults,amount,50000000,central,509,53978050788,,,,extrapolated along the top's curve
+2004,adults,amount,100000000,central,184,38990434742,,,,extrapolated along the top's curve
+2005,adults,group,top 10%,central,588116,,72.31,362725,,modelled
+2005,adults,group,top 5%,central,294058,,59.57,630583,,modelled
+2005,adults,group,top 1%,central,58812,,37.54,1996765,,modelled
+2005,adults,group,top 0.1%,central,5881,,19.21,10467130,,extrapolated along the top's curve
+2005,adults,group,top 0.01%,central,588,,9.77,53249617,,extrapolated along the top's curve
+2005,taxpayers,group,top 10%,central,423403,,74.4,511588,,interpolated in the tax classes
+2005,taxpayers,group,top 5%,central,211701,,61.37,892486,,interpolated in the tax classes
+2005,taxpayers,group,top 1%,central,42340,,38.7,2867972,,interpolated in the tax classes
+2005,taxpayers,group,top 0.1%,central,4234,,19.78,14916689,,extrapolated along the top's curve
+2005,taxpayers,group,top 0.01%,central,423,,10.06,75885937,,extrapolated along the top's curve
+2005,taxpayers,amount,500000,central,433846,597960605541,,,,"published, scaled to residents"
+2005,taxpayers,amount,1000000,central,182247,457780027145,,,,"published, scaled to residents"
+2005,taxpayers,amount,2000000,central,69817,346778955580,,,,"published, scaled to residents"
+2005,taxpayers,amount,3000000,central,39812,294306224812,,,,"published, scaled to residents"
+2005,taxpayers,amount,5000000,central,19498,239047531049,,,,"published, scaled to residents"
+2005,taxpayers,amount,10000000,central,7462,179621555688,,,,"published, scaled to residents"
+2005,taxpayers,amount,50000000,central,765,92038820999,,,,extrapolated along the top's curve
+2005,taxpayers,amount,100000000,central,287,69009359723,,,,extrapolated along the top's curve
+2005,adults,amount,500000,central,396414,507397058230,,,,modelled
+2005,adults,amount,1000000,central,154527,384714777998,,,,modelled
+2005,adults,amount,2000000,central,58683,290845729400,,,,modelled
+2005,adults,amount,3000000,central,33606,246802571326,,,,modelled
+2005,adults,amount,5000000,central,16513,200256435105,,,,modelled
+2005,adults,amount,10000000,central,6253,150283716580,,,,modelled
+2005,adults,amount,50000000,central,637,77005849886,,,,extrapolated along the top's curve
+2005,adults,amount,100000000,central,240,57737968279,,,,extrapolated along the top's curve
+2006,adults,group,top 10%,central,594316,,72.76,377214,,modelled
+2006,adults,group,top 5%,central,297158,,60.24,659192,,modelled
+2006,adults,group,top 1%,central,59432,,38.35,2145195,,modelled
+2006,adults,group,top 0.1%,central,5943,,19.76,11242140,,extrapolated along the top's curve
+2006,adults,group,top 0.01%,central,594,,10.12,57614685,,extrapolated along the top's curve
+2006,taxpayers,group,top 10%,central,428279,,74.83,531366,,interpolated in the tax classes
+2006,taxpayers,group,top 5%,central,214140,,62.07,931244,,interpolated in the tax classes
+2006,taxpayers,group,top 1%,central,42828,,39.57,3054006,,interpolated in the tax classes
+2006,taxpayers,group,top 0.1%,central,4283,,20.41,16215940,,extrapolated along the top's curve
+2006,taxpayers,group,top 0.01%,central,428,,10.46,83104845,,extrapolated along the top's curve
+2006,taxpayers,amount,500000,central,456825,660505441063,,,,"published, scaled to residents"
+2006,taxpayers,amount,1000000,central,195355,511646522730,,,,"published, scaled to residents"
+2006,taxpayers,amount,2000000,central,76253,391441690539,,,,"published, scaled to residents"
+2006,taxpayers,amount,3000000,central,43823,333761821140,,,,"published, scaled to residents"
+2006,taxpayers,amount,5000000,central,21718,272465785144,,,,"published, scaled to residents"
+2006,taxpayers,amount,10000000,central,8423,205908645579,,,,"published, scaled to residents"
+2006,taxpayers,amount,50000000,central,872,106596199417,,,,extrapolated along the top's curve
+2006,taxpayers,amount,100000000,central,328,80278110149,,,,extrapolated along the top's curve
+2006,adults,amount,500000,central,423067,564298657541,,,,modelled
+2006,adults,amount,1000000,central,166895,432472738145,,,,modelled
+2006,adults,amount,2000000,central,65377,329597164932,,,,modelled
+2006,adults,amount,3000000,central,37652,280271053791,,,,modelled
+2006,adults,amount,5000000,central,18470,228094358288,,,,modelled
+2006,adults,amount,10000000,central,7029,172016688170,,,,modelled
+2006,adults,amount,50000000,central,730,89050716279,,,,extrapolated along the top's curve
+2006,adults,amount,100000000,central,275,67064578846,,,,extrapolated along the top's curve
+2007,adults,group,top 10%,central,605584,,74.28,386741,,modelled
+2007,adults,group,top 5%,central,302792,,62.16,680650,,modelled
+2007,adults,group,top 1%,central,60558,,40.67,2250181,,modelled
+2007,adults,group,top 0.1%,central,6056,,21.95,12348157,,extrapolated along the top's curve
+2007,adults,group,top 0.01%,central,606,,11.8,66388367,,extrapolated along the top's curve
+2007,taxpayers,group,top 10%,central,436255,,76.29,545504,,interpolated in the tax classes
+2007,taxpayers,group,top 5%,central,218128,,63.94,961536,,interpolated in the tax classes
+2007,taxpayers,group,top 1%,central,43626,,41.89,3224330,,interpolated in the tax classes
+2007,taxpayers,group,top 0.1%,central,4363,,22.61,17641445,,extrapolated along the top's curve
+2007,taxpayers,group,top 0.01%,central,436,,12.16,94847090,,extrapolated along the top's curve
+2007,taxpayers,amount,500000,central,477830,747904833363,,,,"published, scaled to residents"
+2007,taxpayers,amount,1000000,central,207549,590875072935,,,,"published, scaled to residents"
+2007,taxpayers,amount,2000000,central,82533,462126246683,,,,"published, scaled to residents"
+2007,taxpayers,amount,3000000,central,47902,399520372180,,,,"published, scaled to residents"
+2007,taxpayers,amount,5000000,central,24053,332166835138,,,,"published, scaled to residents"
+2007,taxpayers,amount,10000000,central,9511,257791565124,,,,"published, scaled to residents"
+2007,taxpayers,amount,50000000,central,1050,142359888801,,,,extrapolated along the top's curve
+2007,taxpayers,amount,100000000,central,407,110236219637,,,,extrapolated along the top's curve
+2007,adults,amount,500000,central,446009,646653027695,,,,modelled
+2007,adults,amount,1000000,central,180387,506115516595,,,,modelled
+2007,adults,amount,2000000,central,71015,394648518914,,,,modelled
+2007,adults,amount,3000000,central,41374,340843518815,,,,modelled
+2007,adults,amount,5000000,central,20726,282983188313,,,,modelled
+2007,adults,amount,10000000,central,8134,219322336035,,,,modelled
+2007,adults,amount,50000000,central,895,121116470869,,,,extrapolated along the top's curve
+2007,adults,amount,100000000,central,346,93786320336,,,,extrapolated along the top's curve
+2008,adults,group,top 10%,central,613583,,72.9,375854,,modelled
+2008,adults,group,top 5%,central,306791,,60.39,651776,,modelled
+2008,adults,group,top 1%,central,61358,,38.73,2095001,,modelled
+2008,adults,group,top 0.1%,central,6136,,20.29,11181579,,extrapolated along the top's curve
+2008,adults,group,top 0.01%,central,614,,10.58,58278279,,extrapolated along the top's curve
+2008,taxpayers,group,top 10%,central,443398,,75.1,528366,,interpolated in the tax classes
+2008,taxpayers,group,top 5%,central,221699,,62.32,919979,,interpolated in the tax classes
+2008,taxpayers,group,top 1%,central,44340,,40.06,2977275,,interpolated in the tax classes
+2008,taxpayers,group,top 0.1%,central,4434,,21.04,16074312,,extrapolated along the top's curve
+2008,taxpayers,group,top 0.01%,central,443,,10.96,83779159,,extrapolated along the top's curve
+2008,taxpayers,amount,500000,central,470380,677875838572,,,,"published, scaled to residents"
+2008,taxpayers,amount,1000000,central,198633,525382144899,,,,"published, scaled to residents"
+2008,taxpayers,amount,2000000,central,76437,404300574743,,,,"published, scaled to residents"
+2008,taxpayers,amount,3000000,central,43892,346679162280,,,,"published, scaled to residents"
+2008,taxpayers,amount,5000000,central,21841,285270577039,,,,"published, scaled to residents"
+2008,taxpayers,amount,10000000,central,8596,217791921671,,,,"published, scaled to residents"
+2008,taxpayers,amount,50000000,central,911,115388649578,,,,extrapolated along the top's curve
+2008,taxpayers,amount,100000000,central,346,87770508010,,,,extrapolated along the top's curve
+2008,adults,amount,500000,central,432719,578409367428,,,,modelled
+2008,adults,amount,1000000,central,168746,444491593510,,,,modelled
+2008,adults,amount,2000000,central,65379,341218067059,,,,modelled
+2008,adults,amount,3000000,central,37856,291830618784,,,,modelled
+2008,adults,amount,5000000,central,18670,239243469076,,,,modelled
+2008,adults,amount,10000000,central,7225,182234449404,,,,modelled
+2008,adults,amount,50000000,central,765,96549936060,,,,extrapolated along the top's curve
+2008,adults,amount,100000000,central,290,73440786569,,,,extrapolated along the top's curve
+2009,adults,group,top 10%,central,617167,,73.19,399843,,modelled
+2009,adults,group,top 5%,central,308584,,60.83,695065,,modelled
+2009,adults,group,top 1%,central,61717,,39.3,2256259,,modelled
+2009,adults,group,top 0.1%,central,6172,,20.84,12226542,,extrapolated along the top's curve
+2009,adults,group,top 0.01%,central,617,,11.0,64545730,,extrapolated along the top's curve
+2009,taxpayers,group,top 10%,central,448888,,75.5,558917,,interpolated in the tax classes
+2009,taxpayers,group,top 5%,central,224444,,62.88,979174,,interpolated in the tax classes
+2009,taxpayers,group,top 1%,central,44889,,40.71,3211799,,interpolated in the tax classes
+2009,taxpayers,group,top 0.1%,central,4489,,21.61,17291704,,extrapolated along the top's curve
+2009,taxpayers,group,top 0.01%,central,449,,11.41,91285471,,extrapolated along the top's curve
+2009,taxpayers,amount,500000,central,504874,759244582204,,,,"published, scaled to residents"
+2009,taxpayers,amount,1000000,central,218518,593573015602,,,,"published, scaled to residents"
+2009,taxpayers,amount,2000000,central,84879,459499094345,,,,"published, scaled to residents"
+2009,taxpayers,amount,3000000,central,49134,395298592303,,,,"published, scaled to residents"
+2009,taxpayers,amount,5000000,central,24478,326597509391,,,,"published, scaled to residents"
+2009,taxpayers,amount,10000000,central,9643,251142946071,,,,"published, scaled to residents"
+2009,taxpayers,amount,50000000,central,1040,135376714400,,,,extrapolated along the top's curve
+2009,taxpayers,amount,100000000,central,398,103743353029,,,,extrapolated along the top's curve
+2009,adults,amount,500000,central,471668,651245040412,,,,modelled
+2009,adults,amount,1000000,central,186957,503970423429,,,,modelled
+2009,adults,amount,2000000,central,72714,389100387375,,,,modelled
+2009,adults,amount,3000000,central,42234,334083510055,,,,modelled
+2009,adults,amount,5000000,central,20952,275351859379,,,,modelled
+2009,adults,amount,10000000,central,8112,211286933030,,,,modelled
+2009,adults,amount,50000000,central,876,113892595559,,,,extrapolated along the top's curve
+2009,adults,amount,100000000,central,336,87279414139,,,,extrapolated along the top's curve
+2010,adults,group,top 10%,central,624529,,73.45,405708,,modelled
+2010,adults,group,top 5%,central,312264,,61.17,707538,,modelled
+2010,adults,group,top 1%,central,62453,,39.65,2309016,,modelled
+2010,adults,group,top 0.1%,central,6245,,21.04,12567937,,extrapolated along the top's curve
+2010,adults,group,top 0.01%,central,625,,11.09,66256543,,extrapolated along the top's curve
+2010,taxpayers,group,top 10%,central,455298,,75.8,566458,,interpolated in the tax classes
+2010,taxpayers,group,top 5%,central,227649,,63.24,995189,,interpolated in the tax classes
+2010,taxpayers,group,top 1%,central,45530,,41.06,3292294,,interpolated in the tax classes
+2010,taxpayers,group,top 0.1%,central,4553,,21.8,18017300,,extrapolated along the top's curve
+2010,taxpayers,group,top 0.01%,central,455,,11.49,94984879,,extrapolated along the top's curve
+2010,taxpayers,amount,500000,central,518842,794535054518,,,,"published, scaled to residents"
+2010,taxpayers,amount,1000000,central,226318,623523123479,,,,"published, scaled to residents"
+2010,taxpayers,amount,2000000,central,88558,484045336896,,,,"published, scaled to residents"
+2010,taxpayers,amount,3000000,central,51485,416912539273,,,,"published, scaled to residents"
+2010,taxpayers,amount,5000000,central,25707,344812801975,,,,"published, scaled to residents"
+2010,taxpayers,amount,10000000,central,10213,265202120013,,,,"published, scaled to residents"
+2010,taxpayers,amount,50000000,central,1099,142691219992,,,,extrapolated along the top's curve
+2010,taxpayers,amount,100000000,central,421,109261673245,,,,extrapolated along the top's curve
+2010,adults,amount,500000,central,485962,683228162307,,,,modelled
+2010,adults,amount,1000000,central,194888,530571633241,,,,modelled
+2010,adults,amount,2000000,central,75911,410624697575,,,,modelled
+2010,adults,amount,3000000,central,44249,353146192108,,,,modelled
+2010,adults,amount,5000000,central,22159,291324374487,,,,modelled
+2010,adults,amount,10000000,central,8609,223457664586,,,,modelled
+2010,adults,amount,50000000,central,930,120230496331,,,,extrapolated along the top's curve
+2010,adults,amount,100000000,central,356,92062951927,,,,extrapolated along the top's curve
+2011,adults,group,top 10%,central,630103,,73.54,414067,,modelled
+2011,adults,group,top 5%,central,315052,,61.25,721485,,modelled
+2011,adults,group,top 1%,central,63010,,39.8,2336528,,modelled
+2011,adults,group,top 0.1%,central,6301,,21.32,12808869,,extrapolated along the top's curve
+2011,adults,group,top 0.01%,central,630,,11.35,68205034,,extrapolated along the top's curve
+2011,taxpayers,group,top 10%,central,460542,,75.91,576743,,interpolated in the tax classes
+2011,taxpayers,group,top 5%,central,230271,,63.33,1017190,,interpolated in the tax classes
+2011,taxpayers,group,top 1%,central,46054,,41.14,3326980,,interpolated in the tax classes
+2011,taxpayers,group,top 0.1%,central,4605,,22.04,18081193,,extrapolated along the top's curve
+2011,taxpayers,group,top 0.01%,central,461,,11.74,96279261,,extrapolated along the top's curve
+2011,taxpayers,amount,500000,central,534091,823822240756,,,,"published, scaled to residents"
+2011,taxpayers,amount,1000000,central,235178,646910828299,,,,"published, scaled to residents"
+2011,taxpayers,amount,2000000,central,91932,501905670268,,,,"published, scaled to residents"
+2011,taxpayers,amount,3000000,central,52902,432772257589,,,,"published, scaled to residents"
+2011,taxpayers,amount,5000000,central,26333,358868622196,,,,"published, scaled to residents"
+2011,taxpayers,amount,10000000,central,10460,277584254684,,,,"published, scaled to residents"
+2011,taxpayers,amount,50000000,central,1141,151356612888,,,,extrapolated along the top's curve
+2011,taxpayers,amount,100000000,central,439,116563888145,,,,extrapolated along the top's curve
+2011,adults,amount,500000,central,502523,709317333377,,,,modelled
+2011,adults,amount,1000000,central,201843,551210061532,,,,modelled
+2011,adults,amount,2000000,central,78104,427575316678,,,,modelled
+2011,adults,amount,3000000,central,45255,368672038302,,,,modelled
+2011,adults,amount,5000000,central,22773,305406420140,,,,modelled
+2011,adults,amount,10000000,central,8852,235615433451,,,,modelled
+2011,adults,amount,50000000,central,974,128472007663,,,,extrapolated along the top's curve
+2011,adults,amount,100000000,central,373,98940337444,,,,extrapolated along the top's curve
+2012,adults,group,top 10%,central,634557,,74.05,427095,,modelled
+2012,adults,group,top 5%,central,317278,,61.9,749398,,modelled
+2012,adults,group,top 1%,central,63456,,40.47,2460078,,modelled
+2012,adults,group,top 0.1%,central,6346,,21.69,13702391,,extrapolated along the top's curve
+2012,adults,group,top 0.01%,central,635,,11.51,72691668,,extrapolated along the top's curve
+2012,taxpayers,group,top 10%,central,464165,,76.37,593750,,interpolated in the tax classes
+2012,taxpayers,group,top 5%,central,232083,,63.97,1055410,,interpolated in the tax classes
+2012,taxpayers,group,top 1%,central,46417,,41.83,3504478,,interpolated in the tax classes
+2012,taxpayers,group,top 0.1%,central,4642,,22.42,19357516,,extrapolated along the top's curve
+2012,taxpayers,group,top 0.01%,central,464,,11.89,102692306,,extrapolated along the top's curve
+2012,taxpayers,amount,500000,central,553784,888255296491,,,,"published, scaled to residents"
+2012,taxpayers,amount,1000000,central,247991,703393018662,,,,"published, scaled to residents"
+2012,taxpayers,amount,2000000,central,98533,549241583560,,,,"published, scaled to residents"
+2012,taxpayers,amount,3000000,central,57173,474789039015,,,,"published, scaled to residents"
+2012,taxpayers,amount,5000000,central,28643,394693105158,,,,"published, scaled to residents"
+2012,taxpayers,amount,10000000,central,11613,305695204415,,,,"published, scaled to residents"
+2012,taxpayers,amount,50000000,central,1260,165862183424,,,,extrapolated along the top's curve
+2012,taxpayers,amount,100000000,central,484,127463249969,,,,extrapolated along the top's curve
+2012,adults,amount,500000,central,527261,769179155986,,,,modelled
+2012,adults,amount,1000000,central,215863,601795083864,,,,modelled
+2012,adults,amount,2000000,central,84059,468984004454,,,,modelled
+2012,adults,amount,3000000,central,49020,405386542699,,,,modelled
+2012,adults,amount,5000000,central,25095,336386255902,,,,modelled
+2012,adults,amount,10000000,central,9835,259328959808,,,,modelled
+2012,adults,amount,50000000,central,1062,140704268537,,,,extrapolated along the top's curve
+2012,adults,amount,100000000,central,412,108129373741,,,,extrapolated along the top's curve
+2013,adults,group,top 10%,central,641849,,74.66,442660,,modelled
+2013,adults,group,top 5%,central,320925,,62.68,780490,,modelled
+2013,adults,group,top 1%,central,64185,,41.31,2632363,,modelled
+2013,adults,group,top 0.1%,central,6418,,22.26,14758365,,extrapolated along the top's curve
+2013,adults,group,top 0.01%,central,642,,11.9,78867019,,extrapolated along the top's curve
+2013,taxpayers,group,top 10%,central,470937,,76.97,612095,,interpolated in the tax classes
+2013,taxpayers,group,top 5%,central,235469,,64.77,1097668,,interpolated in the tax classes
+2013,taxpayers,group,top 1%,central,47094,,42.71,3703569,,interpolated in the tax classes
+2013,taxpayers,group,top 0.1%,central,4709,,23.03,20817633,,extrapolated along the top's curve
+2013,taxpayers,group,top 0.01%,central,471,,12.3,111247053,,extrapolated along the top's curve
+2013,taxpayers,amount,500000,central,578358,970879180743,,,,"published, scaled to residents"
+2013,taxpayers,amount,1000000,central,263705,776183800987,,,,"published, scaled to residents"
+2013,taxpayers,amount,2000000,central,106534,610877692855,,,,"published, scaled to residents"
+2013,taxpayers,amount,3000000,central,62336,529990730281,,,,"published, scaled to residents"
+2013,taxpayers,amount,5000000,central,31780,442085186032,,,,"published, scaled to residents"
+2013,taxpayers,amount,10000000,central,12844,343514242958,,,,"published, scaled to residents"
+2013,taxpayers,amount,50000000,central,1407,188192673930,,,,extrapolated along the top's curve
+2013,taxpayers,amount,100000000,central,543,145227487697,,,,extrapolated along the top's curve
+2013,adults,amount,500000,central,558099,846114151310,,,,modelled
+2013,adults,amount,1000000,central,231817,667646901327,,,,modelled
+2013,adults,amount,2000000,central,91962,523759012742,,,,modelled
+2013,adults,amount,3000000,central,54118,453733076207,,,,modelled
+2013,adults,amount,5000000,central,27788,377500124934,,,,modelled
+2013,adults,amount,10000000,central,10877,292127401198,,,,modelled
+2013,adults,amount,50000000,central,1197,160041015846,,,,extrapolated along the top's curve
+2013,adults,amount,100000000,central,464,123502220350,,,,extrapolated along the top's curve
+2014,adults,group,top 10%,central,648443,,75.01,457742,,modelled
+2014,adults,group,top 5%,central,324222,,63.13,808753,,modelled
+2014,adults,group,top 1%,central,64844,,41.75,2770766,,modelled
+2014,adults,group,top 0.1%,central,6484,,22.53,15534180,,extrapolated along the top's curve
+2014,adults,group,top 0.01%,central,648,,12.07,83181992,,extrapolated along the top's curve
+2014,taxpayers,group,top 10%,central,476603,,77.33,629470,,interpolated in the tax classes
+2014,taxpayers,group,top 5%,central,238301,,65.26,1135327,,interpolated in the tax classes
+2014,taxpayers,group,top 1%,central,47660,,43.24,3877126,,interpolated in the tax classes
+2014,taxpayers,group,top 0.1%,central,4766,,23.35,21728839,,extrapolated along the top's curve
+2014,taxpayers,group,top 0.01%,central,477,,12.5,116352981,,extrapolated along the top's curve
+2014,taxpayers,amount,500000,central,600861,1041342658999,,,,"published, scaled to residents"
+2014,taxpayers,amount,1000000,central,277967,837704003486,,,,"published, scaled to residents"
+2014,taxpayers,amount,2000000,central,113607,662514231860,,,,"published, scaled to residents"
+2014,taxpayers,amount,3000000,central,67034,575920670301,,,,"published, scaled to residents"
+2014,taxpayers,amount,5000000,central,34308,481237909780,,,,"published, scaled to residents"
+2014,taxpayers,amount,10000000,central,13935,374355002875,,,,"published, scaled to residents"
+2014,taxpayers,amount,50000000,central,1531,205639370141,,,,extrapolated along the top's curve
+2014,taxpayers,amount,100000000,central,591,158874416313,,,,extrapolated along the top's curve
+2014,adults,amount,500000,central,587170,910925781225,,,,modelled
+2014,adults,amount,1000000,central,246375,722257086512,,,,modelled
+2014,adults,amount,2000000,central,98806,568453800972,,,,modelled
+2014,adults,amount,3000000,central,58518,492983416284,,,,modelled
+2014,adults,amount,5000000,central,30045,410482744926,,,,modelled
+2014,adults,amount,10000000,central,11778,317996252478,,,,modelled
+2014,adults,amount,50000000,central,1296,174680936362,,,,extrapolated along the top's curve
+2014,adults,amount,100000000,central,502,134956264005,,,,extrapolated along the top's curve
+2015,adults,group,top 10%,central,654742,,75.08,464433,,modelled
+2015,adults,group,top 5%,central,327371,,63.23,820884,,modelled
+2015,adults,group,top 1%,central,65474,,41.82,2835105,,modelled
+2015,adults,group,top 0.1%,central,6547,,22.53,15834982,,extrapolated along the top's curve
+2015,adults,group,top 0.01%,central,655,,12.05,84691761,,extrapolated along the top's curve
+2015,taxpayers,group,top 10%,central,481902,,77.39,638211,,interpolated in the tax classes
+2015,taxpayers,group,top 5%,central,240951,,65.34,1150435,,interpolated in the tax classes
+2015,taxpayers,group,top 1%,central,48190,,43.33,3960810,,interpolated in the tax classes
+2015,taxpayers,group,top 0.1%,central,4819,,23.35,22332344,,extrapolated along the top's curve
+2015,taxpayers,group,top 0.01%,central,482,,12.49,119442232,,extrapolated along the top's curve
+2015,taxpayers,amount,500000,central,615688,1075459853541,,,,"published, scaled to residents"
+2015,taxpayers,amount,1000000,central,285545,866424114376,,,,"published, scaled to residents"
+2015,taxpayers,amount,2000000,central,117082,686159373260,,,,"published, scaled to residents"
+2015,taxpayers,amount,3000000,central,69139,596749345665,,,,"published, scaled to residents"
+2015,taxpayers,amount,5000000,central,35564,498460599614,,,,"published, scaled to residents"
+2015,taxpayers,amount,10000000,central,14455,387323112714,,,,"published, scaled to residents"
+2015,taxpayers,amount,50000000,central,1586,212429386175,,,,extrapolated along the top's curve
+2015,taxpayers,amount,100000000,central,612,164009428691,,,,extrapolated along the top's curve
+2015,adults,amount,500000,central,603026,942283968155,,,,modelled
+2015,adults,amount,1000000,central,253719,748192342135,,,,modelled
+2015,adults,amount,2000000,central,102768,589180040623,,,,modelled
+2015,adults,amount,3000000,central,60856,510667194849,,,,modelled
+2015,adults,amount,5000000,central,31152,424758282261,,,,modelled
+2015,adults,amount,10000000,central,12214,328774685823,,,,modelled
+2015,adults,amount,50000000,central,1344,180318673657,,,,extrapolated along the top's curve
+2015,adults,amount,100000000,central,521,139217366932,,,,extrapolated along the top's curve
+2016,adults,group,top 10%,central,661940,,75.2,476708,,modelled
+2016,adults,group,top 5%,central,330970,,63.39,842198,,modelled
+2016,adults,group,top 1%,central,66194,,42.06,2918161,,modelled
+2016,adults,group,top 0.1%,central,6619,,22.73,16319595,,extrapolated along the top's curve
+2016,adults,group,top 0.01%,central,662,,12.19,87556598,,extrapolated along the top's curve
+2016,taxpayers,group,top 10%,central,487531,,77.49,652591,,interpolated in the tax classes
+2016,taxpayers,group,top 5%,central,243766,,65.53,1177182,,interpolated in the tax classes
+2016,taxpayers,group,top 1%,central,48753,,43.58,4072708,,interpolated in the tax classes
+2016,taxpayers,group,top 0.1%,central,4875,,23.55,23000838,,extrapolated along the top's curve
+2016,taxpayers,group,top 0.01%,central,488,,12.64,123402269,,extrapolated along the top's curve
+2016,taxpayers,amount,500000,central,635773,1131472094014,,,,"published, scaled to residents"
+2016,taxpayers,amount,1000000,central,296950,914715663784,,,,"published, scaled to residents"
+2016,taxpayers,amount,2000000,central,122701,726602409550,,,,"published, scaled to residents"
+2016,taxpayers,amount,3000000,central,72748,632683684334,,,,"published, scaled to residents"
+2016,taxpayers,amount,5000000,central,37326,529433345955,,,,"published, scaled to residents"
+2016,taxpayers,amount,10000000,central,15274,412093659511,,,,"published, scaled to residents"
+2016,taxpayers,amount,50000000,central,1682,226945151231,,,,extrapolated along the top's curve
+2016,taxpayers,amount,100000000,central,651,175526773025,,,,extrapolated along the top's curve
+2016,adults,amount,500000,central,628090,993702374849,,,,modelled
+2016,adults,amount,1000000,central,265437,791020869368,,,,modelled
+2016,adults,amount,2000000,central,107493,624485761881,,,,modelled
+2016,adults,amount,3000000,central,63909,542297767634,,,,modelled
+2016,adults,amount,5000000,central,32844,451837746083,,,,modelled
+2016,adults,amount,10000000,central,12913,350348487116,,,,modelled
+2016,adults,amount,50000000,central,1438,192941343599,,,,extrapolated along the top's curve
+2016,adults,amount,100000000,central,555,149227470376,,,,extrapolated along the top's curve
+2017,adults,group,top 10%,central,667900,,75.62,495981,,modelled
+2017,adults,group,top 5%,central,333950,,64.03,879452,,modelled
+2017,adults,group,top 1%,central,66790,,42.86,3098589,,modelled
+2017,adults,group,top 0.1%,central,6679,,23.46,17447981,,extrapolated along the top's curve
+2017,adults,group,top 0.01%,central,668,,12.77,94999194,,extrapolated along the top's curve
+2017,taxpayers,group,top 10%,central,492684,,77.88,676689,,interpolated in the tax classes
+2017,taxpayers,group,top 5%,central,246342,,66.13,1226687,,interpolated in the tax classes
+2017,taxpayers,group,top 1%,central,49268,,44.38,4300709,,interpolated in the tax classes
+2017,taxpayers,group,top 0.1%,central,4927,,24.3,24515858,,extrapolated along the top's curve
+2017,taxpayers,group,top 0.01%,central,493,,13.23,133481735,,extrapolated along the top's curve
+2017,taxpayers,amount,500000,central,664840,1235158115561,,,,"published, scaled to residents"
+2017,taxpayers,amount,1000000,central,314824,1007010614060,,,,"published, scaled to residents"
+2017,taxpayers,amount,2000000,central,131726,806241052140,,,,"published, scaled to residents"
+2017,taxpayers,amount,3000000,central,78686,705092303060,,,,"published, scaled to residents"
+2017,taxpayers,amount,5000000,central,40636,593071751939,,,,"published, scaled to residents"
+2017,taxpayers,amount,10000000,central,16677,464863128901,,,,"published, scaled to residents"
+2017,taxpayers,amount,50000000,central,1872,260960638241,,,,extrapolated along the top's curve
+2017,taxpayers,amount,100000000,central,730,203508624036,,,,extrapolated along the top's curve
+2017,adults,amount,500000,central,662005,1090952083363,,,,modelled
+2017,adults,amount,1000000,central,284124,875711508169,,,,modelled
+2017,adults,amount,2000000,central,116301,696448820522,,,,modelled
+2017,adults,amount,3000000,central,69591,607255417555,,,,modelled
+2017,adults,amount,5000000,central,35835,508558600159,,,,modelled
+2017,adults,amount,10000000,central,14270,397400552355,,,,modelled
+2017,adults,amount,50000000,central,1601,223089134174,,,,extrapolated along the top's curve
+2017,adults,amount,100000000,central,625,173974673176,,,,extrapolated along the top's curve
+2018,adults,group,top 10%,central,675693,,75.52,494941,,modelled
+2018,adults,group,top 5%,central,337847,,63.89,876119,,modelled
+2018,adults,group,top 1%,central,67569,,42.75,3065644,,modelled
+2018,adults,group,top 0.1%,central,6757,,23.38,17426957,,extrapolated along the top's curve
+2018,adults,group,top 0.01%,central,676,,12.71,94729729,,extrapolated along the top's curve
+2018,taxpayers,group,top 10%,central,498742,,77.78,675614,,interpolated in the tax classes
+2018,taxpayers,group,top 5%,central,249371,,65.99,1220661,,interpolated in the tax classes
+2018,taxpayers,group,top 1%,central,49874,,44.27,4262525,,interpolated in the tax classes
+2018,taxpayers,group,top 0.1%,central,4987,,24.22,24494659,,extrapolated along the top's curve
+2018,taxpayers,group,top 0.01%,central,499,,13.16,133148457,,extrapolated along the top's curve
+2018,taxpayers,amount,500000,central,672548,1238583235547,,,,"published, scaled to residents"
+2018,taxpayers,amount,1000000,central,317407,1008098547174,,,,"published, scaled to residents"
+2018,taxpayers,amount,2000000,central,131999,806303446884,,,,"published, scaled to residents"
+2018,taxpayers,amount,3000000,central,78576,705127407966,,,,"published, scaled to residents"
+2018,taxpayers,amount,5000000,central,40641,593115309432,,,,"published, scaled to residents"
+2018,taxpayers,amount,10000000,central,16737,464850636604,,,,"published, scaled to residents"
+2018,taxpayers,amount,50000000,central,1875,260403158888,,,,extrapolated along the top's curve
+2018,taxpayers,amount,100000000,central,731,202889276103,,,,extrapolated along the top's curve
+2018,adults,amount,500000,central,668159,1093070708891,,,,modelled
+2018,adults,amount,1000000,central,285898,876159723747,,,,modelled
+2018,adults,amount,2000000,central,116245,696459553291,,,,modelled
+2018,adults,amount,3000000,central,69433,607401229260,,,,modelled
+2018,adults,amount,5000000,central,35927,508738365307,,,,modelled
+2018,adults,amount,10000000,central,14327,397311132962,,,,modelled
+2018,adults,amount,50000000,central,1607,222568231922,,,,extrapolated along the top's curve
+2018,adults,amount,100000000,central,628,173410267501,,,,extrapolated along the top's curve
+2019,adults,group,top 10%,central,680631,,76.23,517897,,modelled
+2019,adults,group,top 5%,central,340315,,64.86,920804,,modelled
+2019,adults,group,top 1%,central,68063,,43.86,3289426,,modelled
+2019,adults,group,top 0.1%,central,6806,,24.39,18858299,,extrapolated along the top's curve
+2019,adults,group,top 0.01%,central,681,,13.49,104339185,,extrapolated along the top's curve
+2019,taxpayers,group,top 10%,central,503042,,78.44,702690,,interpolated in the tax classes
+2019,taxpayers,group,top 5%,central,251521,,66.92,1278605,,interpolated in the tax classes
+2019,taxpayers,group,top 1%,central,50304,,45.42,4545201,,interpolated in the tax classes
+2019,taxpayers,group,top 0.1%,central,5030,,25.26,26551649,,extrapolated along the top's curve
+2019,taxpayers,group,top 0.01%,central,503,,13.98,146904949,,extrapolated along the top's curve
+2019,taxpayers,amount,500000,central,701616,1369238293455,,,,"published, scaled to residents"
+2019,taxpayers,amount,1000000,central,337645,1126548883627,,,,"published, scaled to residents"
+2019,taxpayers,amount,2000000,central,142721,910137799674,,,,"published, scaled to residents"
+2019,taxpayers,amount,3000000,central,85612,800267344232,,,,"published, scaled to residents"
+2019,taxpayers,amount,5000000,central,44623,677695480313,,,,"published, scaled to residents"
+2019,taxpayers,amount,10000000,central,18552,536206202772,,,,"published, scaled to residents"
+2019,taxpayers,amount,50000000,central,2126,307249969450,,,,extrapolated along the top's curve
+2019,taxpayers,amount,100000000,central,836,241733608999,,,,extrapolated along the top's curve
+2019,adults,amount,500000,central,706403,1217097443667,,,,modelled
+2019,adults,amount,1000000,central,307401,985874684439,,,,modelled
+2019,adults,amount,2000000,central,127335,790902615203,,,,modelled
+2019,adults,amount,3000000,central,76516,692970132202,,,,modelled
+2019,adults,amount,5000000,central,39650,584096695158,,,,modelled
+2019,adults,amount,10000000,central,15866,460566951850,,,,modelled
+2019,adults,amount,50000000,central,1815,263907424152,,,,extrapolated along the top's curve
+2019,adults,amount,100000000,central,717,207633599613,,,,extrapolated along the top's curve
+2020,adults,group,top 10%,central,683654,,75.7,542374,,modelled
+2020,adults,group,top 5%,central,341827,,64.35,959403,,modelled
+2020,adults,group,top 1%,central,68365,,43.44,3417473,,modelled
+2020,adults,group,top 0.1%,central,6837,,24.18,19420329,,extrapolated along the top's curve
+2020,adults,group,top 0.01%,central,684,,13.41,107686328,,extrapolated along the top's curve
+2020,taxpayers,group,top 10%,central,506620,,77.89,734482,,interpolated in the tax classes
+2020,taxpayers,group,top 5%,central,253310,,66.38,1326853,,interpolated in the tax classes
+2020,taxpayers,group,top 1%,central,50662,,45.02,4710907,,interpolated in the tax classes
+2020,taxpayers,group,top 0.1%,central,5066,,25.07,27355041,,extrapolated along the top's curve
+2020,taxpayers,group,top 0.01%,central,507,,13.9,151684557,,extrapolated along the top's curve
+2020,taxpayers,amount,500000,central,738755,1442654523536,,,,published
+2020,taxpayers,amount,1000000,central,356785,1186396090932,,,,published
+2020,taxpayers,amount,2000000,central,150443,957979322945,,,,published
+2020,taxpayers,amount,3000000,central,90045,842263662374,,,,published
+2020,taxpayers,amount,5000000,central,47029,713187868688,,,,published
+2020,taxpayers,amount,10000000,central,19436,564574137166,,,,published
+2020,taxpayers,amount,50000000,central,2234,324409772100,,,,extrapolated along the top's curve
+2020,taxpayers,amount,100000000,central,880,255541533991,,,,extrapolated along the top's curve
+2020,taxpayers,amount,500000000,central,101,146836642607,,,,extrapolated along the top's curve
+2020,adults,amount,500000,central,745635,1283601006518,,,,modelled
+2020,adults,amount,1000000,central,324868,1039267109471,,,,modelled
+2020,adults,amount,2000000,central,134866,833143743415,,,,modelled
+2020,adults,amount,3000000,central,80898,729405915247,,,,modelled
+2020,adults,amount,5000000,central,41622,614685310655,,,,modelled
+2020,adults,amount,10000000,central,16616,485132299797,,,,modelled
+2020,adults,amount,50000000,central,1923,278762173890,,,,extrapolated along the top's curve
+2020,adults,amount,100000000,central,757,219584725262,,,,extrapolated along the top's curve
+2021,adults,group,top 10%,central,691299,,76.23,567376,,modelled
+2021,adults,group,top 5%,central,345650,,65.13,1007338,,modelled
+2021,adults,group,top 1%,central,69130,,44.47,3627153,,modelled
+2021,adults,group,top 0.1%,central,6913,,25.17,20978887,,extrapolated along the top's curve
+2021,adults,group,top 0.01%,central,691,,14.19,118282515,,extrapolated along the top's curve
+2021,taxpayers,group,top 10%,central,513398,,78.35,765031,,interpolated in the tax classes
+2021,taxpayers,group,top 5%,central,256699,,67.08,1386635,,interpolated in the tax classes
+2021,taxpayers,group,top 1%,central,51340,,46.03,4993388,,interpolated in the tax classes
+2021,taxpayers,group,top 0.1%,central,5134,,26.04,29263437,,extrapolated along the top's curve
+2021,taxpayers,group,top 0.01%,central,513,,14.68,164992210,,extrapolated along the top's curve
+2021,taxpayers,amount,500000,central,775697,1591742686671,,,,published
+2021,taxpayers,amount,1000000,central,380466,1320665265263,,,,published
+2021,taxpayers,amount,2000000,central,162140,1075720635580,,,,published
+2021,taxpayers,amount,3000000,central,97591,950708687084,,,,published
+2021,taxpayers,amount,5000000,central,51254,810658794985,,,,published
+2021,taxpayers,amount,10000000,central,21457,647635141375,,,,published
+2021,taxpayers,amount,50000000,central,2518,379972786666,,,,extrapolated along the top's curve
+2021,taxpayers,amount,100000000,central,1001,302007213175,,,,extrapolated along the top's curve
+2021,taxpayers,amount,500000000,central,117,177190079803,,,,extrapolated along the top's curve
+2021,adults,amount,500000,central,790784,1425483584324,,,,modelled
+2021,adults,amount,1000000,central,348633,1164784649893,,,,modelled
+2021,adults,amount,2000000,central,146168,942425451968,,,,modelled
+2021,adults,amount,3000000,central,88311,829604770282,,,,modelled
+2021,adults,amount,5000000,central,45794,703938062023,,,,modelled
+2021,adults,amount,10000000,central,18595,560643081784,,,,modelled
+2021,adults,amount,50000000,central,2168,328932715428,,,,extrapolated along the top's curve
+2021,adults,amount,100000000,central,863,261440425441,,,,extrapolated along the top's curve
+2021,adults,amount,500000000,central,101,153387983555,,,,extrapolated along the top's curve
+2022,adults,group,top 10%,central,696882,,76.04,557211,,modelled
+2022,adults,group,top 5%,central,348441,,64.89,979701,,modelled
+2022,adults,group,top 1%,central,69688,,44.42,3487387,,modelled
+2022,adults,group,top 0.1%,central,6969,,25.38,20256414,,extrapolated along the top's curve
+2022,adults,group,top 0.01%,central,697,,14.46,115378764,,extrapolated along the top's curve
+2022,taxpayers,group,top 10%,central,518862,,78.21,749395,,interpolated in the tax classes
+2022,taxpayers,group,top 5%,central,259431,,66.89,1347767,,interpolated in the tax classes
+2022,taxpayers,group,top 1%,central,51886,,46.01,4771300,,interpolated in the tax classes
+2022,taxpayers,group,top 0.1%,central,5189,,26.3,28195743,,extrapolated along the top's curve
+2022,taxpayers,group,top 0.01%,central,519,,14.98,160600485,,extrapolated along the top's curve
+2022,taxpayers,amount,500000,central,772055,1550399061974,,,,published
+2022,taxpayers,amount,1000000,central,373567,1282205127942,,,,published
+2022,taxpayers,amount,2000000,central,156761,1043604541186,,,,published
+2022,taxpayers,amount,3000000,central,93675,923128424057,,,,published
+2022,taxpayers,amount,5000000,central,49001,788906030505,,,,published
+2022,taxpayers,amount,10000000,central,20479,633013855876,,,,published
+2022,taxpayers,amount,50000000,central,2433,376084433981,,,,extrapolated along the top's curve
+2022,taxpayers,amount,100000000,central,972,300536615301,,,,extrapolated along the top's curve
+2022,taxpayers,amount,500000000,central,116,178553979201,,,,extrapolated along the top's curve
+2022,adults,amount,500000,central,783182,1385808991508,,,,modelled
+2022,adults,amount,1000000,central,339777,1129545632486,,,,modelled
+2022,adults,amount,2000000,central,140534,914361452690,,,,modelled
+2022,adults,amount,3000000,central,84585,806118530254,,,,modelled
+2022,adults,amount,5000000,central,43688,685920890246,,,,modelled
+2022,adults,amount,10000000,central,17722,549009301897,,,,modelled
+2022,adults,amount,50000000,central,2106,326175919404,,,,extrapolated along the top's curve
+2022,adults,amount,100000000,central,839,260652837811,,,,extrapolated along the top's curve
+2023,adults,group,top 10%,central,700932,,76.09,581451,,modelled
+2023,adults,group,top 5%,central,350466,,64.95,1026898,,modelled
+2023,adults,group,top 1%,central,70093,,44.43,3650654,,modelled
+2023,adults,group,top 0.1%,central,7009,,25.39,21173438,,extrapolated along the top's curve
+2023,adults,group,top 0.01%,central,701,,14.47,120715885,,extrapolated along the top's curve
+2023,taxpayers,group,top 10%,central,523775,,78.26,777606,,interpolated in the tax classes
+2023,taxpayers,group,top 5%,central,261887,,66.97,1402555,,interpolated in the tax classes
+2023,taxpayers,group,top 1%,central,52377,,46.05,4999052,,interpolated in the tax classes
+2023,taxpayers,group,top 0.1%,central,5238,,26.31,29466394,,extrapolated along the top's curve
+2023,taxpayers,group,top 0.01%,central,524,,15.0,167996423,,extrapolated along the top's curve
+2023,taxpayers,amount,500000,central,804491,1646882185400,,,,published
+2023,taxpayers,amount,1000000,central,394897,1365462817346,,,,published
+2023,taxpayers,amount,2000000,central,166950,1112058269010,,,,published
+2023,taxpayers,amount,3000000,central,99712,983721275114,,,,published
+2023,taxpayers,amount,5000000,central,52369,840649512881,,,,published
+2023,taxpayers,amount,10000000,central,21763,674197685433,,,,published
+2023,taxpayers,amount,50000000,central,2589,401015158961,,,,extrapolated along the top's curve
+2023,taxpayers,amount,100000000,central,1035,320618634055,,,,extrapolated along the top's curve
+2023,taxpayers,amount,500000000,central,123,190705093297,,,,extrapolated along the top's curve
+2023,adults,amount,500000,central,824060,1476021443374,,,,modelled
+2023,adults,amount,1000000,central,361772,1204683925448,,,,modelled
+2023,adults,amount,2000000,central,149963,975222158364,,,,modelled
+2023,adults,amount,3000000,central,90410,859553894759,,,,modelled
+2023,adults,amount,5000000,central,46554,731201734910,,,,modelled
+2023,adults,amount,10000000,central,18847,585321432280,,,,modelled
+2023,adults,amount,50000000,central,2240,348151016482,,,,extrapolated along the top's curve
+2023,adults,amount,100000000,central,892,278351285341,,,,extrapolated along the top's curve
+2023,adults,amount,500000000,central,107,165564271523,,,,extrapolated along the top's curve
+2023,rich-list entries,amount,100000000,central,300,765025000000,,,,"rich list, its own estimates of market value"

@@ -1,0 +1,61 @@
+{
+ "code": "CH",
+ "name": "Switzerland",
+ "grade": "C",
+ "script": "switzerland_tenths",
+ "currency": "CHF",
+ "unit": "adults",
+ "kind": "The wealth tax statistic, covering every taxpayer, with married couples split by us into two adults",
+ "converted": true,
+ "source_unit": "taxpayers",
+ "split_note": "A married couple's wealth and debts are split equally between the two; everyone else stands alone, as they are taxed.",
+ "unit_names": {
+  "adults": "Adults, married couples split"
+ },
+ "unit_note": "WID counts adults with a couple's wealth split equally, and so do we here. WID adds pension rights, which we leave out. Ranges are deep to shallow.",
+ "history_with_estimate": true,
+ "wid_year": 2017,
+ "source": "Federal Tax Administration, wealth tax statistic (our split of married couples)",
+ "url": "https://www.estv.admin.ch/de/gesamtschweizerische-vermoegenssteuerstatistik",
+ "licence": "Reuse permitted with the source named",
+ "definitions": {
+  "Homes": "Counted at tax value, below market price",
+  "Bank deposits": "Counted",
+  "Debt": "Declared debts; net wealth below zero entered as zero",
+  "Cars and household goods": "Cars not stated; household goods left out",
+  "Pensions": "Left out",
+  "Business shares": "Counted at tax value",
+  "Cash": "Not stated",
+  "Source type": "Tax statistic"
+ },
+ "caveats": [
+  "Homes and land are at tax value, well below market price. That makes the middle look poorer and the richest tenth's share too high.",
+  "The tax statistic enters debts beyond assets as zero. The poorest tenth's figure comes from unpaid debts on certificates of loss, and its range is wide.",
+  "Married couples are split using the Lucerne figures on how many in each wealth class are married. Cohabiting partners and grown children at home are counted on their own.",
+  "2003-2019 are scaled from all taxpayers to residents."
+ ],
+ "top_note": "Amounts are taxable values: homes and land at tax value, well below market price, and no pension rights. The tables for taxpayers use the unit the wealth tax uses, a married couple once. Up to CHF 10 million they are read straight off the tax office's classes; above that they follow a curve fitted to the top class. The rich list counts a family as one and uses its own estimates of market value, so its row does not compare directly with the others.",
+ "mapping": [
+  ["Homes and land", "Counted at market value", "Cantonal tax value", "Below market value: about two thirds in the study the Lucerne authors use, 80% in the one WID uses", "Understates the middle, so overstates the top's share"],
+  ["Deposits and securities", "Counted", "Counted; the statistic has no split by kind of asset", "None known", ""],
+  ["Business assets", "Counted at market value", "Included at tax value", "Not checked", ""],
+  ["Cars", "Counted at market value", "Not stated in what we read", "Unknown", ""],
+  ["Household goods and jewellery", "Left out", "Household goods left out; jewellery not stated", "Unclear", "Small"],
+  ["Life insurance with a surrender value", "Left out", "Listed as not or only partly covered", "Unclear", "Small"],
+  ["Pension rights (pillars 2 and 3a)", "Left out", "Left out", "None", ""],
+  ["Debt", "Deducted in full, never floored", "Deducted, then each taxpayer's result floored at zero", "Anyone who owes more than they own counts as zero", "All wealth below zero is removed; we put certificates of loss back"],
+  ["Unit", "Adults, each with an equal share of their household", "Taxpayers: a married couple once", "We split married couples only", "Cohabiting partners and grown children are not pooled, so the lower half is likely a little low"]
+ ],
+ "gaps": [
+  ["Net wealth below zero, with amounts", "The poorest tenth rests on certificates of loss", "Cantonal tax registers (Bern's keep negative values), the Federal Tax Administration"],
+  ["Property at market value, by wealth class", "The largest bias: it overstates the top's share", "Cantons; the Swiss National Bank has the national total"],
+  ["Who lives with whom", "Our standard pools cohabiting partners and grown children", "Federal Statistical Office (tax data linked to the population register)"],
+  ["Married shares outside Lucerne", "The split into adults rests on one canton", "Other cantonal statistics offices, the Federal Tax Administration"],
+  ["The statistic for 1969, 1981, 1991 and 1997", "A longer series", "Federal Tax Administration (published as PDFs, not yet read)"],
+  ["Amounts above CHF 10 million and the top 0.1%", "Fitted, not counted", "Cantonal tax registers"],
+  ["Certificates of loss by year and by the holder's wealth", "One total of unknown year stands in for every year", "Debt enforcement offices"],
+  ["Assets and debts by wealth class", "No way to see homes or loans", "Federal Tax Administration"],
+  ["A survey that keeps negative values", "A check on the tax data", "Federal Statistical Office"],
+  ["GDP for the year", "Needed to show revenue as a share of it", "Federal Statistical Office; to be added with the revenue work"]
+ ]
+}
