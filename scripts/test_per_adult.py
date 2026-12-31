@@ -111,6 +111,51 @@ def emulate(rows):
     return truth, home, modelled, plain, extra
 
 
+CANADA_AGES = (35, 45, 55, 65, 999)
+
+
+def quantile(values, weights, q):
+    order = np.argsort(values, kind="stable")
+    held = np.cumsum(weights[order])
+    return values[order][np.searchsorted(held, q * held[-1])]
+
+
+def emulate_canada(rows, shift=0.05):
+    """The same, from what Statistics Canada publishes: the mean and median of each household tenth, the richest tenth in full (the Parliamentary
+    Budget Officer's file stands there for Canada), and the number, median and mean of single people and larger households by age of the head."""
+    rows = [(w, v, max(1, sum(a >= ADULT for _, a in m)) if len(m) > 1 else 1, len(m) == 1, next((a for r, a in m if r == "head"), 50))
+            for w, v, m in rows]
+    weight, wealth, size = (np.array([r[i] for r in rows], dtype=float) for i in range(3))
+    alone, age = np.array([r[3] for r in rows]), np.array([r[4] for r in rows])
+    number = weight.sum()
+    order = np.argsort(wealth / size, kind="stable")
+    truth = per_adult.summary((wealth / size)[order], (weight * size)[order])
+
+    order = np.argsort(wealth, kind="stable")
+    values, counts = wealth[order], weight[order]
+    end = np.cumsum(counts)
+    inside = [np.clip(np.minimum(end, number * (k + 1) / 10) - np.maximum(end - counts, number * k / 10), 0, None) for k in range(10)]
+    means = [(i * values).sum() / i.sum() for i in inside]
+    medians = [quantile(values, i + 1e-12, 0.5) for i in inside]
+    edges = [(a + b) / 2 for a, b in zip(medians, medians[1:])]
+    brackets = [(k / 10, (k + 1) / 10, means[k], None if k == 0 else edges[k - 1], edges[k]) for k in range(9)]
+    points, weights = per_adult.households(brackets, number)
+    points, weights = np.concatenate([points, values[inside[9] > 0]]), np.concatenate([weights, inside[9][inside[9] > 0]])
+
+    stats = {}
+    for single in (True, False):
+        for low, high in zip((0,) + CANADA_AGES, CANADA_AGES):
+            mine = (alone == single) & (age >= low) & (age < high)
+            if weight[mine].sum() > 0:
+                stats[single, high] = (weight[mine].sum(), quantile(wealth[mine], weight[mine], 0.5),
+                                       (weight[mine] * wealth[mine]).sum() / weight[mine].sum())
+    larger = ((weight * size).sum() - weight[alone].sum()) / weight[~alone].sum()
+    per_type = {t: 1 if t[0] else larger for t in stats}
+    names, placed = per_adult.place_by_type(points, weights, stats, shift * (weight * wealth).sum() / number)
+    modelled = per_adult.summary(*per_adult.adults(points, placed, names, per_type))
+    return truth, per_adult.summary(values, counts), modelled, larger
+
+
 def main():
     italian, mexican = sys.argv[1], sys.argv[2]
     for label, rows in (("Italy 2022", italy(italian)), ("Mexico 2023", mexico(mexican, 2023)), ("Mexico 2019", mexico(mexican, 2019))):
@@ -119,6 +164,11 @@ def main():
         print(f"{'':34}" + "".join(f"{c:>13}" for c in COLUMNS))
         for name, result in (("counted per adult (truth)", truth), ("per_adult.py", modelled), ("per_adult.py without medians", plain),
                              ("households, not converted", home)):
+            print(f"{name:34}" + "".join(f"{result[c][0]:13.2f}" for c in COLUMNS))
+        rows = {"Italy 2022": lambda: italy(italian), "Mexico 2023": lambda: mexico(mexican, 2023), "Mexico 2019": lambda: mexico(mexican, 2019)}
+        truth, home, modelled, larger = emulate_canada(rows[label]())
+        print(f"as for Canada ({larger:.2f} adults in a household of two or more)")
+        for name, result in (("counted per adult (truth)", truth), ("per_adult.py, by type and age", modelled)):
             print(f"{name:34}" + "".join(f"{result[c][0]:13.2f}" for c in COLUMNS))
 
 

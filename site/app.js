@@ -1994,7 +1994,7 @@ const WI_EVIDENCE = {measured: ['Measured', 'Official figures, or our count of s
   estimate: ['Survey, adjusted', 'A household survey brought to our standard, with debts it misses added'],
   model: ['Model', 'Built from surveys and national totals where household records are missing or closed']};
 const WI_KINDS = {published: 'Published by the statistics office and shown as published, with our adjustments to the bottom where we have them.',
-  converted: 'Published for households or taxpayers and converted by us to adults, with our adjustments to the bottom.',
+  converted: 'Published for households, families or taxpayers and converted by us to adults, with our adjustments to the bottom and, where the source misses it, the top.',
   tabulated: 'Our count of the country’s survey or tax records.', estimate: 'Our estimate from a household survey, brought to our standard.',
   model: 'Our model: the household records needed are missing or closed, so households are built from surveys and national totals.'};
 // A model of the bottom alone builds no households: it borrows a shape, or works from a survey's published limits.

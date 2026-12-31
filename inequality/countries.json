@@ -145,30 +145,6 @@
   "removed": "retirement accounts, the cash value of life insurance, and art, jewellery and other collectibles",
   "ranking": "Families are ranked again without retirement accounts; the smaller items are taken out without ranking again."
  },
- "canada": {
-  "name": "Canada",
-  "currency": "CAD",
-  "unit": "families and single people",
-  "kind": "A sample survey, some years",
-  "source": "Statistics Canada, table 11-10-0075 (Survey of Financial Security)",
-  "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110007501",
-  "licence": "Statistics Canada Open Licence",
-  "definitions": {
-   "Homes": "Counted",
-   "Bank deposits": "Counted",
-   "Debt": "All mortgage and other debt",
-   "Cars and household goods": "Counted among non-financial assets",
-   "Pensions": "Counted by Statistics Canada, employer plans included; taken out of our figures",
-   "Business shares": "Counted (equity in business)",
-   "Cash": "Not stated",
-   "Source type": "Sample survey"
-  },
-  "caveats": [
-   "A sample survey; Statistics Canada publishes confidence intervals with each figure.",
-   "Valuables sit among other non-financial assets and cannot be separated, so they are still counted."
-  ],
-  "removed": "private pensions"
- },
  "united-kingdom": {
   "name": "United Kingdom",
   "currency": "GBP",

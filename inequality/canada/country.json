@@ -1,0 +1,175 @@
+{
+ "code": "CA",
+ "name": "Canada",
+ "grade": "B",
+ "script": "canada_tenths",
+ "currency": "CAD",
+ "unit": "adults",
+ "kind": "A sample survey of families, converted by us to adults, with a rich-list correction to the richest tenth",
+ "converted": true,
+ "source_unit": "families and single people",
+ "split_note": "A family's wealth and debts are split equally among its adults; a person on their own keeps theirs.",
+ "wid_year": 2016,
+ "source": "Statistics Canada, tables 11-10-0075 and 11-10-0016; top corrected with the Parliamentary Budget Officer's files",
+ "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110007501",
+ "licence": "Adapted from Statistics Canada (Open Licence), which does not endorse this",
+ "definitions": {
+  "Homes": "Counted, at the owner's estimate of market value",
+  "Bank deposits": "Counted",
+  "Debt": "All mortgage and other debt",
+  "Cars and household goods": "Counted among non-financial assets",
+  "Pensions": "Counted by Statistics Canada; taken out of our figures",
+  "Business shares": "Counted (equity in business)",
+  "Cash": "Not stated",
+  "Source type": "Sample survey"
+ },
+ "caveats": [
+  "Statistics Canada ranks families. The tenths of adults are our conversion: on Italian and Mexican records the same steps come within 0.1 to 1.2 points of the true share of the poorest half, each time a little low.",
+  "The richest tenth is the survey's, raised by the Parliamentary Budget Officer's correction (rich lists, set to the national accounts). Without it the richest tenth of families would hold 48% in 2023, not 56%.",
+  "The correction is measured for 2016 and 2023. Other years assume it.",
+  "Valuables sit among other non-financial assets and cannot be separated, so they are still counted."
+ ],
+ "top_note": "Amounts are in Canadian dollars of the year shown, without pensions. The richest tenth is the survey's, raised to the Parliamentary Budget Officer's rich-list correction and shaped by their files; figures that rest on it are marked. The amounts include CAD 10, 50 and 100 million, the lines of the New Democratic Party's 2025 wealth tax proposal, and CAD 20 million, the line of its 2019 one. The last group and table are the PBO's own published figures, which count pensions and are scaled to the national accounts.",
+ "mapping": [
+  [
+   "Homes",
+   "Counted at market value",
+   "The owner's estimate of market value",
+   "Self-reported",
+   "Unknown"
+  ],
+  [
+   "Deposits and securities",
+   "Counted",
+   "Financial assets other than pensions",
+   "None",
+   ""
+  ],
+  [
+   "Business",
+   "Counted at market value",
+   "Equity in business, the owner's estimate",
+   "Self-reported",
+   "Unknown"
+  ],
+  [
+   "Cars",
+   "Counted at market value",
+   "Vehicles, inside non-financial assets",
+   "None",
+   ""
+  ],
+  [
+   "Car loans",
+   "Counted",
+   "Inside debts other than mortgages",
+   "None",
+   ""
+  ],
+  [
+   "Leased cars",
+   "Not an asset; commitment recorded separately",
+   "Not identified",
+   "Not recorded",
+   "None on the headline"
+  ],
+  [
+   "Household goods and valuables",
+   "Left out",
+   "Other non-financial assets, contents and collectibles included",
+   "Included and not separable",
+   "Lifts the bottom and middle slightly"
+  ],
+  [
+   "Pensions",
+   "Left out",
+   "Private pensions included and listed separately",
+   "Taken out at each tenth's average; in the richest tenth in proportion to wealth",
+   "Lowers the middle most; leaves the very richest a little low"
+  ],
+  [
+   "Debt",
+   "All debts",
+   "Mortgages and other debt; credit reported is well below the lenders' total",
+   "We add the gap to the two poorest tenths",
+   "The poorest tenth goes further below zero"
+  ],
+  [
+   "Unpaid tax",
+   "Deducted",
+   "Not named",
+   "We take it off",
+   "About CAD 420 an adult, spread evenly"
+  ],
+  [
+   "The very rich",
+   "Included",
+   "Under-covered: the sample cannot reach them",
+   "PBO's rich-list correction",
+   "Richest tenth of families from 48% to 56% (2023)"
+  ],
+  [
+   "Unit",
+   "Adults, each with an equal share",
+   "Economic family or person on their own",
+   "Converted by us, using family type and age",
+   "The poorest half's share is higher by adult than by family"
+  ]
+ ],
+ "gaps": [
+  [
+   "Exact figures per adult",
+   "The conversion is modelled",
+   "Statistics Canada's public records (13M0006X); not obtained, as the site refuses our fetcher"
+  ],
+  [
+   "The top measured, not corrected",
+   "The richest tenth rests on rich lists and a fitted curve",
+   "Statistics Canada Research Data Centres (approved researchers)"
+  ],
+  [
+   "The correction for years other than 2016 and 2023",
+   "Assumed the same",
+   "Parliamentary Budget Officer; the rich lists"
+  ],
+  [
+   "Totals and cut-offs of the rich lists",
+   "A check of the fitted top",
+   "Forbes and Maclean's; we have not read them"
+  ],
+  [
+   "Pensions by wealth inside the richest tenth",
+   "We take them out in proportion to wealth",
+   "Statistics Canada"
+  ],
+  [
+   "Who holds the debt the survey misses",
+   "We follow the reported debt",
+   "Lenders' records; Statistics Canada"
+  ],
+  [
+   "Unpaid tax from the Agency itself, and individuals' part",
+   "A secondary report stands in",
+   "Canada Revenue Agency"
+  ],
+  [
+   "Years before 1999",
+   "A longer series",
+   "The surveys of 1970-1984 and the estate records behind Davies and Di Matteo; the paper's text is not read"
+  ],
+  [
+   "What WID fills in below its top-only source",
+   "The bottom half differs",
+   "WID; nobody has been contacted"
+  ],
+  [
+   "GDP for the year",
+   "Needed to show revenue as a share of it",
+   "Statistics Canada; to be added with the revenue work"
+  ]
+ ],
+ "unit_names": {
+  "adults": "Adults, family split among all"
+ },
+ "unit_note": "WID counts adults with a couple's wealth split equally. Ours splits a family's wealth among all its adults. Ranges are deep to shallow."
+}
