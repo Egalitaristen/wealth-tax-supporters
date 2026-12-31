@@ -121,6 +121,9 @@ def full_country(slug, c, wid):
     history = []
     for y in sorted(c["years"]):
         rows = c["narrow"].get(y) or c["years"][y]
+        # where the source's own bottom is empty by construction (history_with_estimate), the history shows our estimate instead
+        ours = c["estimates"].get(y, {}) if c.get("history_with_estimate") else {}
+        rows = [[t[0], t[1], t[2], t[3] - ours[str(k)]["missing_bn"][1] * 1000] if str(k) in ours else t for k, t in enumerate(rows, 1)]
         total = sum(t[3] for t in rows)
         if total > 0:
             history.append([int(y), round(100 * rows[0][3] / total, 3), round(100 * rows[9][3] / total, 2)])
@@ -132,7 +135,8 @@ def full_country(slug, c, wid):
                   published=[t[1] for t in c["years"][year]], history=history, parts=parts(slug, means) if kind == "model" else None,
                   about=c["kind"], source=c["source"], url=c["url"], licence=c["licence"], caveats=c["caveats"], definitions=c["definitions"],
                   removed=c.get("removed", "") if c["narrow"].get(year) else "", ranking=c.get("ranking", ""), latest=int(latest),
-                  modelled_note=c.get("model_note", ""), wid_then=wid_then(slug, c.get("wid_year"), history))
+                  modelled_note=c.get("model_note", ""), wid_then=wid_then(slug, c.get("wid_year"), history),
+                  source_unit=c.get("source_unit", ""), split_note=c.get("split_note", ""))
     return summary, detail
 
 

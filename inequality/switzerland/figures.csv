@@ -1,80 +1,1007 @@
-table,year,labels,value
-ESTV-VS-2023,2023,0 | taxpayers,1248505
-ESTV-VS-2023,2023,0 | resident taxpayers,1139058
-ESTV-VS-2023,2023,0 | net wealth CHF,0
-ESTV-VS-2023,2023,0 | net wealth of residents CHF,0
-ESTV-VS-2023,2023,> 0 - 50'000 | taxpayers,1717660
-ESTV-VS-2023,2023,> 0 - 50'000 | resident taxpayers,1614595
-ESTV-VS-2023,2023,> 0 - 50'000 | net wealth CHF,29116650043
-ESTV-VS-2023,2023,> 0 - 50'000 | net wealth of residents CHF,27101450905
-ESTV-VS-2023,2023,> 50'000 - 100'000 | taxpayers,551602
-ESTV-VS-2023,2023,> 50'000 - 100'000 | resident taxpayers,496218
-ESTV-VS-2023,2023,> 50'000 - 100'000 | net wealth CHF,40132739571
-ESTV-VS-2023,2023,> 50'000 - 100'000 | net wealth of residents CHF,36058546236
-ESTV-VS-2023,2023,> 100'000 - 200'000 | taxpayers,574613
-ESTV-VS-2023,2023,> 100'000 - 200'000 | resident taxpayers,507831
-ESTV-VS-2023,2023,> 100'000 - 200'000 | net wealth CHF,83198060586
-ESTV-VS-2023,2023,> 100'000 - 200'000 | net wealth of residents CHF,73504991330
-ESTV-VS-2023,2023,> 200'000 - 500'000 | taxpayers,749529
-ESTV-VS-2023,2023,> 200'000 - 500'000 | resident taxpayers,675553
-ESTV-VS-2023,2023,> 200'000 - 500'000 | net wealth CHF,243676760266
-ESTV-VS-2023,2023,> 200'000 - 500'000 | net wealth of residents CHF,220349854634
-ESTV-VS-2023,2023,> 500'000 - 1'000'000 | taxpayers,437808
-ESTV-VS-2023,2023,> 500'000 - 1'000'000 | resident taxpayers,409594
-ESTV-VS-2023,2023,> 500'000 - 1'000'000 | net wealth CHF,308238889723
-ESTV-VS-2023,2023,> 500'000 - 1'000'000 | net wealth of residents CHF,288767868054
-ESTV-VS-2023,2023,> 1'000'000 - 2'000'000 | taxpayers,240100
-ESTV-VS-2023,2023,> 1'000'000 - 2'000'000 | resident taxpayers,227947
-ESTV-VS-2023,2023,> 1'000'000 - 2'000'000 | net wealth CHF,331121449071
-ESTV-VS-2023,2023,> 1'000'000 - 2'000'000 | net wealth of residents CHF,314401548336
-ESTV-VS-2023,2023,> 2'000'000 - 3'000'000 | taxpayers,70549
-ESTV-VS-2023,2023,> 2'000'000 - 3'000'000 | resident taxpayers,67238
-ESTV-VS-2023,2023,> 2'000'000 - 3'000'000 | net wealth CHF,171127649589
-ESTV-VS-2023,2023,> 2'000'000 - 3'000'000 | net wealth of residents CHF,163100993896
-ESTV-VS-2023,2023,> 3'000'000 - 5'000'000 | taxpayers,49461
-ESTV-VS-2023,2023,> 3'000'000 - 5'000'000 | resident taxpayers,47343
-ESTV-VS-2023,2023,> 3'000'000 - 5'000'000 | net wealth CHF,188372186736
-ESTV-VS-2023,2023,> 3'000'000 - 5'000'000 | net wealth of residents CHF,180362762233
-ESTV-VS-2023,2023,> 5'000'000 -10'000'000 | taxpayers,31794
-ESTV-VS-2023,2023,> 5'000'000 -10'000'000 | resident taxpayers,30606
-ESTV-VS-2023,2023,> 5'000'000 -10'000'000 | net wealth CHF,218722512597
-ESTV-VS-2023,2023,> 5'000'000 -10'000'000 | net wealth of residents CHF,210666827448
-ESTV-VS-2023,2023,> 10'000'000 u.m. / et plus | taxpayers,22289
-ESTV-VS-2023,2023,> 10'000'000 u.m. / et plus | resident taxpayers,21763
-ESTV-VS-2023,2023,> 10'000'000 u.m. / et plus | net wealth CHF,911375159274
-ESTV-VS-2023,2023,> 10'000'000 u.m. / et plus | net wealth of residents CHF,891827685433
-ESTV-VS-2023,2023,Total | taxpayers,5693910
-ESTV-VS-2023,2023,Total | resident taxpayers,5237746
-ESTV-VS-2023,2023,Total | net wealth CHF,2525082057456
-ESTV-VS-2023,2023,Total | net wealth of residents CHF,2406142528505
-LU2022,2005-2015,"20-34 | share of individuals below zero, %",7.6
-LU2022,2005-2015,"35-49 | share of individuals below zero, %",8.3
-LU2022,2005-2015,"50-64 | share of individuals below zero, %",5.4
-LU2022,2005-2015,"65+ | share of individuals below zero, %",1.1
-LU2022,2005-2015,"All | share of individuals below zero, %",5.7
-LU2022,2005-2015,"20-34 | share of individuals at zero, %",12.6
-LU2022,2005-2015,"35-49 | share of individuals at zero, %",6.7
-LU2022,2005-2015,"50-64 | share of individuals at zero, %",6.2
-LU2022,2005-2015,"65+ | share of individuals at zero, %",5.7
-LU2022,2005-2015,"All | share of individuals at zero, %",8.6
-LU2022,2005-2015,20-34 | mean net wealth CHF,49435
-LU2022,2005-2015,35-49 | mean net wealth CHF,208891
-LU2022,2005-2015,50-64 | mean net wealth CHF,383362
-LU2022,2005-2015,65+ | mean net wealth CHF,544723
-LU2022,2005-2015,All | mean net wealth CHF,277740
-LU2022,2005-2015,All | 10th percentile CHF,0
-LU2022,2005-2015,All | median CHF,57038
-LU2022,2005-2015,All | 90th percentile CHF,524405
-LU2022,2005-2015,All | 99th percentile CHF,3000000
-LU2022,2005-2015,All | share of the richest 1%,0.353
-LU2022,2005-2015,All | share of the richest 10%,0.69
-BBL-2025-356,,"Certificates of loss | estimated volume, CHF billion",20
-BBL-2025-356,,"Certificates of loss | private persons with at least one, %",6
-BBL-2025-356,,"Certificates of loss | never repaid, % (collection firms' association)",60
-BM-2022,2017,"Top 1% | tax data as published, %",43.5
-BM-2022,2017,"Top 1% | after their adjustments, %",27.5
-BRULHART-A,2005-2015,"Lucerne | taxpayer-years with net wealth above zero, %",79.6
-BRULHART-A,2005-2015,"Bern | taxpayer-years with net wealth above zero, %",75.8
-ESTV-2022,2005,"All | taxpayers with no positive net wealth, %",26.6
-ESTV-2022,2018,"All | taxpayers with no positive net wealth, %",23.8
-BFS-HH,,"Private households, million (about)",4.1
+table,year,breakdown,group,item,measure,value
+ESTV-VS,2003,net wealth class,0,all taxpayers,taxpayers,1272058
+ESTV-VS,2003,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2003,net wealth class,0-50000,all taxpayers,taxpayers,1329106
+ESTV-VS,2003,net wealth class,0-50000,all taxpayers,"net wealth, CHF",23615006054
+ESTV-VS,2003,net wealth class,50000-100000,all taxpayers,taxpayers,463907
+ESTV-VS,2003,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",33695313463
+ESTV-VS,2003,net wealth class,100000-200000,all taxpayers,taxpayers,470622
+ESTV-VS,2003,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",67861127173
+ESTV-VS,2003,net wealth class,200000-500000,all taxpayers,taxpayers,537385
+ESTV-VS,2003,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",171980728883
+ESTV-VS,2003,net wealth class,500000-1000000,all taxpayers,taxpayers,244500
+ESTV-VS,2003,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",169375234282
+ESTV-VS,2003,net wealth class,1000000-2000000,all taxpayers,taxpayers,103932
+ESTV-VS,2003,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",141769514215
+ESTV-VS,2003,net wealth class,2000000-3000000,all taxpayers,taxpayers,27161
+ESTV-VS,2003,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",65758033135
+ESTV-VS,2003,net wealth class,3000000-5000000,all taxpayers,taxpayers,17942
+ESTV-VS,2003,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",68190530013
+ESTV-VS,2003,net wealth class,5000000-10000000,all taxpayers,taxpayers,10590
+ESTV-VS,2003,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",72283069345
+ESTV-VS,2003,net wealth class,10000000-,all taxpayers,taxpayers,6313
+ESTV-VS,2003,net wealth class,10000000-,all taxpayers,"net wealth, CHF",204871074438
+ESTV-VS,2004,net wealth class,0,all taxpayers,taxpayers,1210223
+ESTV-VS,2004,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2004,net wealth class,0-50000,all taxpayers,taxpayers,1365432
+ESTV-VS,2004,net wealth class,0-50000,all taxpayers,"net wealth, CHF",24180924125
+ESTV-VS,2004,net wealth class,50000-100000,all taxpayers,taxpayers,480675
+ESTV-VS,2004,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",34906315227
+ESTV-VS,2004,net wealth class,100000-200000,all taxpayers,taxpayers,489752
+ESTV-VS,2004,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",70644229419
+ESTV-VS,2004,net wealth class,200000-500000,all taxpayers,taxpayers,563965
+ESTV-VS,2004,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",180689032495
+ESTV-VS,2004,net wealth class,500000-1000000,all taxpayers,taxpayers,261034
+ESTV-VS,2004,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",180997245286
+ESTV-VS,2004,net wealth class,1000000-2000000,all taxpayers,taxpayers,112272
+ESTV-VS,2004,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",153145992954
+ESTV-VS,2004,net wealth class,2000000-3000000,all taxpayers,taxpayers,29515
+ESTV-VS,2004,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",71483393854
+ESTV-VS,2004,net wealth class,3000000-5000000,all taxpayers,taxpayers,19536
+ESTV-VS,2004,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",74235265092
+ESTV-VS,2004,net wealth class,5000000-10000000,all taxpayers,taxpayers,11365
+ESTV-VS,2004,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",77614802057
+ESTV-VS,2004,net wealth class,10000000-,all taxpayers,taxpayers,6742
+ESTV-VS,2004,net wealth class,10000000-,all taxpayers,"net wealth, CHF",210705717834
+ESTV-VS,2005,net wealth class,0,all taxpayers,taxpayers,1205036
+ESTV-VS,2005,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2005,net wealth class,0-50000,all taxpayers,taxpayers,1392413
+ESTV-VS,2005,net wealth class,0-50000,all taxpayers,"net wealth, CHF",24400225235
+ESTV-VS,2005,net wealth class,50000-100000,all taxpayers,taxpayers,483273
+ESTV-VS,2005,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",35121652321
+ESTV-VS,2005,net wealth class,100000-200000,all taxpayers,taxpayers,494719
+ESTV-VS,2005,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",71349083074
+ESTV-VS,2005,net wealth class,200000-500000,all taxpayers,taxpayers,572025
+ESTV-VS,2005,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",183397426777
+ESTV-VS,2005,net wealth class,500000-1000000,all taxpayers,taxpayers,268394
+ESTV-VS,2005,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",186287270413
+ESTV-VS,2005,net wealth class,1000000-2000000,all taxpayers,taxpayers,118387
+ESTV-VS,2005,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",161734176102
+ESTV-VS,2005,net wealth class,2000000-3000000,all taxpayers,taxpayers,31501
+ESTV-VS,2005,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",76292142814
+ESTV-VS,2005,net wealth class,3000000-5000000,all taxpayers,taxpayers,21228
+ESTV-VS,2005,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",80660878419
+ESTV-VS,2005,net wealth class,5000000-10000000,all taxpayers,taxpayers,12503
+ESTV-VS,2005,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",85441647729
+ESTV-VS,2005,net wealth class,10000000-,all taxpayers,taxpayers,7642
+ESTV-VS,2005,net wealth class,10000000-,all taxpayers,"net wealth, CHF",259882933368
+ESTV-VS,2006,net wealth class,0,all taxpayers,taxpayers,1196048
+ESTV-VS,2006,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2006,net wealth class,0-50000,all taxpayers,taxpayers,1400473
+ESTV-VS,2006,net wealth class,0-50000,all taxpayers,"net wealth, CHF",24400200903
+ESTV-VS,2006,net wealth class,50000-100000,all taxpayers,taxpayers,485963
+ESTV-VS,2006,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",35323546634
+ESTV-VS,2006,net wealth class,100000-200000,all taxpayers,taxpayers,506457
+ESTV-VS,2006,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",73109891047
+ESTV-VS,2006,net wealth class,200000-500000,all taxpayers,taxpayers,587181
+ESTV-VS,2006,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",188233904512
+ESTV-VS,2006,net wealth class,500000-1000000,all taxpayers,taxpayers,278924
+ESTV-VS,2006,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",193808680213
+ESTV-VS,2006,net wealth class,1000000-2000000,all taxpayers,taxpayers,125412
+ESTV-VS,2006,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",171671930333
+ESTV-VS,2006,net wealth class,2000000-3000000,all taxpayers,taxpayers,34047
+ESTV-VS,2006,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",82639371750
+ESTV-VS,2006,net wealth class,3000000-5000000,all taxpayers,taxpayers,23100
+ESTV-VS,2006,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",87944554426
+ESTV-VS,2006,net wealth class,5000000-10000000,all taxpayers,taxpayers,13811
+ESTV-VS,2006,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",94393970268
+ESTV-VS,2006,net wealth class,10000000-,all taxpayers,taxpayers,8626
+ESTV-VS,2006,net wealth class,10000000-,all taxpayers,"net wealth, CHF",296574685369
+ESTV-VS,2007,net wealth class,0,all taxpayers,taxpayers,1264107
+ESTV-VS,2007,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2007,net wealth class,0-50000,all taxpayers,taxpayers,1426451
+ESTV-VS,2007,net wealth class,0-50000,all taxpayers,"net wealth, CHF",24720280056
+ESTV-VS,2007,net wealth class,50000-100000,all taxpayers,taxpayers,463272
+ESTV-VS,2007,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",33720721798
+ESTV-VS,2007,net wealth class,100000-200000,all taxpayers,taxpayers,492391
+ESTV-VS,2007,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",71280627721
+ESTV-VS,2007,net wealth class,200000-500000,all taxpayers,taxpayers,592432
+ESTV-VS,2007,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",190318245938
+ESTV-VS,2007,net wealth class,500000-1000000,all taxpayers,taxpayers,288322
+ESTV-VS,2007,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",200710593480
+ESTV-VS,2007,net wealth class,1000000-2000000,all taxpayers,taxpayers,131641
+ESTV-VS,2007,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",180284694480
+ESTV-VS,2007,net wealth class,2000000-3000000,all taxpayers,taxpayers,36357
+ESTV-VS,2007,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",88148556877
+ESTV-VS,2007,net wealth class,3000000-5000000,all taxpayers,taxpayers,24922
+ESTV-VS,2007,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",94858204809
+ESTV-VS,2007,net wealth class,5000000-10000000,all taxpayers,taxpayers,15107
+ESTV-VS,2007,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",103340567898
+ESTV-VS,2007,net wealth class,10000000-,all taxpayers,taxpayers,9740
+ESTV-VS,2007,net wealth class,10000000-,all taxpayers,"net wealth, CHF",360727410602
+ESTV-VS,2008,net wealth class,0,all taxpayers,taxpayers,1252085
+ESTV-VS,2008,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2008,net wealth class,0-50000,all taxpayers,taxpayers,1487095
+ESTV-VS,2008,net wealth class,0-50000,all taxpayers,"net wealth, CHF",25643725752
+ESTV-VS,2008,net wealth class,50000-100000,all taxpayers,taxpayers,477378
+ESTV-VS,2008,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",34771928491
+ESTV-VS,2008,net wealth class,100000-200000,all taxpayers,taxpayers,504533
+ESTV-VS,2008,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",72912642748
+ESTV-VS,2008,net wealth class,200000-500000,all taxpayers,taxpayers,603023
+ESTV-VS,2008,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",193550950283
+ESTV-VS,2008,net wealth class,500000-1000000,all taxpayers,taxpayers,289887
+ESTV-VS,2008,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",201409051999
+ESTV-VS,2008,net wealth class,1000000-2000000,all taxpayers,taxpayers,128671
+ESTV-VS,2008,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",175660435011
+ESTV-VS,2008,net wealth class,2000000-3000000,all taxpayers,taxpayers,34168
+ESTV-VS,2008,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",82748356891
+ESTV-VS,2008,net wealth class,3000000-5000000,all taxpayers,taxpayers,23043
+ESTV-VS,2008,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",87634618084
+ESTV-VS,2008,net wealth class,5000000-10000000,all taxpayers,taxpayers,13759
+ESTV-VS,2008,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",94193620030
+ESTV-VS,2008,net wealth class,10000000-,all taxpayers,taxpayers,8803
+ESTV-VS,2008,net wealth class,10000000-,all taxpayers,"net wealth, CHF",310488179141
+ESTV-VS,2009,net wealth class,0,all taxpayers,taxpayers,1242788
+ESTV-VS,2009,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2009,net wealth class,0-50000,all taxpayers,taxpayers,1499921
+ESTV-VS,2009,net wealth class,0-50000,all taxpayers,"net wealth, CHF",25688831896
+ESTV-VS,2009,net wealth class,50000-100000,all taxpayers,taxpayers,478355
+ESTV-VS,2009,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",34836603034
+ESTV-VS,2009,net wealth class,100000-200000,all taxpayers,taxpayers,508946
+ESTV-VS,2009,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",73619840435
+ESTV-VS,2009,net wealth class,200000-500000,all taxpayers,taxpayers,616441
+ESTV-VS,2009,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",198144479174
+ESTV-VS,2009,net wealth class,500000-1000000,all taxpayers,taxpayers,305471
+ESTV-VS,2009,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",212637844160
+ESTV-VS,2009,net wealth class,1000000-2000000,all taxpayers,taxpayers,140720
+ESTV-VS,2009,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",192498605769
+ESTV-VS,2009,net wealth class,2000000-3000000,all taxpayers,taxpayers,37527
+ESTV-VS,2009,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",90869071049
+ESTV-VS,2009,net wealth class,3000000-5000000,all taxpayers,taxpayers,25766
+ESTV-VS,2009,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",97910597370
+ESTV-VS,2009,net wealth class,5000000-10000000,all taxpayers,taxpayers,15411
+ESTV-VS,2009,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",105295986388
+ESTV-VS,2009,net wealth class,10000000-,all taxpayers,taxpayers,9875
+ESTV-VS,2009,net wealth class,10000000-,all taxpayers,"net wealth, CHF",355278869031
+ESTV-VS,2010,net wealth class,0,all taxpayers,taxpayers,1263869
+ESTV-VS,2010,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2010,net wealth class,0-50000,all taxpayers,taxpayers,1520715
+ESTV-VS,2010,net wealth class,0-50000,all taxpayers,"net wealth, CHF",25921589320
+ESTV-VS,2010,net wealth class,50000-100000,all taxpayers,taxpayers,481088
+ESTV-VS,2010,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",35060177313
+ESTV-VS,2010,net wealth class,100000-200000,all taxpayers,taxpayers,511444
+ESTV-VS,2010,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",73942642499
+ESTV-VS,2010,net wealth class,200000-500000,all taxpayers,taxpayers,623759
+ESTV-VS,2010,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",200639802014
+ESTV-VS,2010,net wealth class,500000-1000000,all taxpayers,taxpayers,312051
+ESTV-VS,2010,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",217458290106
+ESTV-VS,2010,net wealth class,1000000-2000000,all taxpayers,taxpayers,145059
+ESTV-VS,2010,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",198653147893
+ESTV-VS,2010,net wealth class,2000000-3000000,all taxpayers,taxpayers,38922
+ESTV-VS,2010,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",94270063520
+ESTV-VS,2010,net wealth class,3000000-5000000,all taxpayers,taxpayers,26938
+ESTV-VS,2010,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",102409214988
+ESTV-VS,2010,net wealth class,5000000-10000000,all taxpayers,taxpayers,16095
+ESTV-VS,2010,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",110068824145
+ESTV-VS,2010,net wealth class,10000000-,all taxpayers,taxpayers,10459
+ESTV-VS,2010,net wealth class,10000000-,all taxpayers,"net wealth, CHF",375478973668
+ESTV-VS,2011,net wealth class,0,all taxpayers,taxpayers,1279104
+ESTV-VS,2011,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2011,net wealth class,0-50000,all taxpayers,taxpayers,1536848
+ESTV-VS,2011,net wealth class,0-50000,all taxpayers,"net wealth, CHF",26078971052
+ESTV-VS,2011,net wealth class,50000-100000,all taxpayers,taxpayers,483823
+ESTV-VS,2011,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",35295483635
+ESTV-VS,2011,net wealth class,100000-200000,all taxpayers,taxpayers,512133
+ESTV-VS,2011,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",74138028061
+ESTV-VS,2011,net wealth class,200000-500000,all taxpayers,taxpayers,629301
+ESTV-VS,2011,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",202710940956
+ESTV-VS,2011,net wealth class,500000-1000000,all taxpayers,taxpayers,318866
+ESTV-VS,2011,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",222426668277
+ESTV-VS,2011,net wealth class,1000000-2000000,all taxpayers,taxpayers,150836
+ESTV-VS,2011,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",206696489009
+ESTV-VS,2011,net wealth class,2000000-3000000,all taxpayers,taxpayers,40976
+ESTV-VS,2011,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",98989908251
+ESTV-VS,2011,net wealth class,3000000-5000000,all taxpayers,taxpayers,27765
+ESTV-VS,2011,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",105465601633
+ESTV-VS,2011,net wealth class,5000000-10000000,all taxpayers,taxpayers,16489
+ESTV-VS,2011,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",112492958519
+ESTV-VS,2011,net wealth class,10000000-,all taxpayers,taxpayers,10712
+ESTV-VS,2011,net wealth class,10000000-,all taxpayers,"net wealth, CHF",390660980576
+ESTV-VS,2012,net wealth class,0,all taxpayers,taxpayers,1273300
+ESTV-VS,2012,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2012,net wealth class,0-50000,all taxpayers,taxpayers,1550392
+ESTV-VS,2012,net wealth class,0-50000,all taxpayers,"net wealth, CHF",26215020328
+ESTV-VS,2012,net wealth class,50000-100000,all taxpayers,taxpayers,486184
+ESTV-VS,2012,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",35472109514
+ESTV-VS,2012,net wealth class,100000-200000,all taxpayers,taxpayers,513918
+ESTV-VS,2012,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",74399963112
+ESTV-VS,2012,net wealth class,200000-500000,all taxpayers,taxpayers,635339
+ESTV-VS,2012,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",204803969251
+ESTV-VS,2012,net wealth class,500000-1000000,all taxpayers,taxpayers,326205
+ESTV-VS,2012,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",227736856992
+ESTV-VS,2012,net wealth class,1000000-2000000,all taxpayers,taxpayers,157377
+ESTV-VS,2012,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",215916626656
+ESTV-VS,2012,net wealth class,2000000-3000000,all taxpayers,taxpayers,43422
+ESTV-VS,2012,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",104982064981
+ESTV-VS,2012,net wealth class,3000000-5000000,all taxpayers,taxpayers,29814
+ESTV-VS,2012,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",113253304466
+ESTV-VS,2012,net wealth class,5000000-10000000,all taxpayers,taxpayers,17691
+ESTV-VS,2012,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",120521564626
+ESTV-VS,2012,net wealth class,10000000-,all taxpayers,taxpayers,11893
+ESTV-VS,2012,net wealth class,10000000-,all taxpayers,"net wealth, CHF",431183387001
+ESTV-VS,2013,net wealth class,0,all taxpayers,taxpayers,1276260
+ESTV-VS,2013,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2013,net wealth class,0-50000,all taxpayers,taxpayers,1581691
+ESTV-VS,2013,net wealth class,0-50000,all taxpayers,"net wealth, CHF",26598174523
+ESTV-VS,2013,net wealth class,50000-100000,all taxpayers,taxpayers,488244
+ESTV-VS,2013,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",35610529730
+ESTV-VS,2013,net wealth class,100000-200000,all taxpayers,taxpayers,515777
+ESTV-VS,2013,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",74665453741
+ESTV-VS,2013,net wealth class,200000-500000,all taxpayers,taxpayers,643700
+ESTV-VS,2013,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",207762436108
+ESTV-VS,2013,net wealth class,500000-1000000,all taxpayers,taxpayers,335657
+ESTV-VS,2013,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",234562018841
+ESTV-VS,2013,net wealth class,1000000-2000000,all taxpayers,taxpayers,165499
+ESTV-VS,2013,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",227358368782
+ESTV-VS,2013,net wealth class,2000000-3000000,all taxpayers,taxpayers,46402
+ESTV-VS,2013,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",112277514106
+ESTV-VS,2013,net wealth class,3000000-5000000,all taxpayers,taxpayers,31931
+ESTV-VS,2013,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",121208585754
+ESTV-VS,2013,net wealth class,5000000-10000000,all taxpayers,taxpayers,19671
+ESTV-VS,2013,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",133968268344
+ESTV-VS,2013,net wealth class,10000000-,all taxpayers,taxpayers,13153
+ESTV-VS,2013,net wealth class,10000000-,all taxpayers,"net wealth, CHF",482417682484
+ESTV-VS,2014,net wealth class,0,all taxpayers,taxpayers,1280956
+ESTV-VS,2014,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2014,net wealth class,0-50000,all taxpayers,taxpayers,1598127
+ESTV-VS,2014,net wealth class,0-50000,all taxpayers,"net wealth, CHF",26750532705
+ESTV-VS,2014,net wealth class,50000-100000,all taxpayers,taxpayers,492156
+ESTV-VS,2014,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",35807735647
+ESTV-VS,2014,net wealth class,100000-200000,all taxpayers,taxpayers,519645
+ESTV-VS,2014,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",75178151851
+ESTV-VS,2014,net wealth class,200000-500000,all taxpayers,taxpayers,651984
+ESTV-VS,2014,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",210619087367
+ESTV-VS,2014,net wealth class,500000-1000000,all taxpayers,taxpayers,344448
+ESTV-VS,2014,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",240882591689
+ESTV-VS,2014,net wealth class,1000000-2000000,all taxpayers,taxpayers,173069
+ESTV-VS,2014,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",237886836113
+ESTV-VS,2014,net wealth class,2000000-3000000,all taxpayers,taxpayers,48895
+ESTV-VS,2014,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",118321958699
+ESTV-VS,2014,net wealth class,3000000-5000000,all taxpayers,taxpayers,34199
+ESTV-VS,2014,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",129809509092
+ESTV-VS,2014,net wealth class,5000000-10000000,all taxpayers,taxpayers,21164
+ESTV-VS,2014,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",144396858985
+ESTV-VS,2014,net wealth class,10000000-,all taxpayers,taxpayers,14270
+ESTV-VS,2014,net wealth class,10000000-,all taxpayers,"net wealth, CHF",525091613408
+ESTV-VS,2015,net wealth class,0,all taxpayers,taxpayers,1284264
+ESTV-VS,2015,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2015,net wealth class,0-50000,all taxpayers,taxpayers,1619911
+ESTV-VS,2015,net wealth class,0-50000,all taxpayers,"net wealth, CHF",27089279191
+ESTV-VS,2015,net wealth class,50000-100000,all taxpayers,taxpayers,496838
+ESTV-VS,2015,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",36136315826
+ESTV-VS,2015,net wealth class,100000-200000,all taxpayers,taxpayers,523750
+ESTV-VS,2015,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",75801524267
+ESTV-VS,2015,net wealth class,200000-500000,all taxpayers,taxpayers,659571
+ESTV-VS,2015,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",213180915354
+ESTV-VS,2015,net wealth class,500000-1000000,all taxpayers,taxpayers,352181
+ESTV-VS,2015,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",246457285261
+ESTV-VS,2015,net wealth class,1000000-2000000,all taxpayers,taxpayers,177389
+ESTV-VS,2015,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",243890463661
+ESTV-VS,2015,net wealth class,2000000-3000000,all taxpayers,taxpayers,50334
+ESTV-VS,2015,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",121947094425
+ESTV-VS,2015,net wealth class,3000000-5000000,all taxpayers,taxpayers,35085
+ESTV-VS,2015,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",133608061977
+ESTV-VS,2015,net wealth class,5000000-10000000,all taxpayers,taxpayers,21929
+ESTV-VS,2015,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",149935243420
+ESTV-VS,2015,net wealth class,10000000-,all taxpayers,taxpayers,14803
+ESTV-VS,2015,net wealth class,10000000-,all taxpayers,"net wealth, CHF",543667405297
+ESTV-VS,2016,net wealth class,0,all taxpayers,taxpayers,1267457
+ESTV-VS,2016,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2016,net wealth class,0-50000,all taxpayers,taxpayers,1648525
+ESTV-VS,2016,net wealth class,0-50000,all taxpayers,"net wealth, CHF",27516336690
+ESTV-VS,2016,net wealth class,50000-100000,all taxpayers,taxpayers,505267
+ESTV-VS,2016,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",36740043297
+ESTV-VS,2016,net wealth class,100000-200000,all taxpayers,taxpayers,531213
+ESTV-VS,2016,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",76864468050
+ESTV-VS,2016,net wealth class,200000-500000,all taxpayers,taxpayers,671296
+ESTV-VS,2016,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",217094132908
+ESTV-VS,2016,net wealth class,500000-1000000,all taxpayers,taxpayers,361441
+ESTV-VS,2016,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",253231526407
+ESTV-VS,2016,net wealth class,1000000-2000000,all taxpayers,taxpayers,183481
+ESTV-VS,2016,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",252328765395
+ESTV-VS,2016,net wealth class,2000000-3000000,all taxpayers,taxpayers,52444
+ESTV-VS,2016,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",127110959848
+ESTV-VS,2016,net wealth class,3000000-5000000,all taxpayers,taxpayers,37016
+ESTV-VS,2016,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",140902414215
+ESTV-VS,2016,net wealth class,5000000-10000000,all taxpayers,taxpayers,22908
+ESTV-VS,2016,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",157013989318
+ESTV-VS,2016,net wealth class,10000000-,all taxpayers,taxpayers,15642
+ESTV-VS,2016,net wealth class,10000000-,all taxpayers,"net wealth, CHF",577361671300
+ESTV-VS,2017,net wealth class,0,all taxpayers,taxpayers,1256448
+ESTV-VS,2017,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2017,net wealth class,0-50000,all taxpayers,taxpayers,1662235
+ESTV-VS,2017,net wealth class,0-50000,all taxpayers,"net wealth, CHF",27759559284
+ESTV-VS,2017,net wealth class,50000-100000,all taxpayers,taxpayers,510188
+ESTV-VS,2017,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",37110438503
+ESTV-VS,2017,net wealth class,100000-200000,all taxpayers,taxpayers,536043
+ESTV-VS,2017,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",77562603939
+ESTV-VS,2017,net wealth class,200000-500000,all taxpayers,taxpayers,683480
+ESTV-VS,2017,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",221300643521
+ESTV-VS,2017,net wealth class,500000-1000000,all taxpayers,taxpayers,373381
+ESTV-VS,2017,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",261808225084
+ESTV-VS,2017,net wealth class,1000000-2000000,all taxpayers,taxpayers,192799
+ESTV-VS,2017,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",265468926169
+ESTV-VS,2017,net wealth class,2000000-3000000,all taxpayers,taxpayers,55685
+ESTV-VS,2017,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",134949292019
+ESTV-VS,2017,net wealth class,3000000-5000000,all taxpayers,taxpayers,39762
+ESTV-VS,2017,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",151384759660
+ESTV-VS,2017,net wealth class,5000000-10000000,all taxpayers,taxpayers,24890
+ESTV-VS,2017,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",170923971778
+ESTV-VS,2017,net wealth class,10000000-,all taxpayers,taxpayers,17078
+ESTV-VS,2017,net wealth class,10000000-,all taxpayers,"net wealth, CHF",645634643497
+ESTV-VS,2018,net wealth class,0,all taxpayers,taxpayers,1277593
+ESTV-VS,2018,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2018,net wealth class,0-50000,all taxpayers,taxpayers,1682145
+ESTV-VS,2018,net wealth class,0-50000,all taxpayers,"net wealth, CHF",28036993709
+ESTV-VS,2018,net wealth class,50000-100000,all taxpayers,taxpayers,514667
+ESTV-VS,2018,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",37435134104
+ESTV-VS,2018,net wealth class,100000-200000,all taxpayers,taxpayers,540253
+ESTV-VS,2018,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",78193731510
+ESTV-VS,2018,net wealth class,200000-500000,all taxpayers,taxpayers,691283
+ESTV-VS,2018,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",223823498498
+ESTV-VS,2018,net wealth class,500000-1000000,all taxpayers,taxpayers,378847
+ESTV-VS,2018,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",265651536986
+ESTV-VS,2018,net wealth class,1000000-2000000,all taxpayers,taxpayers,195232
+ESTV-VS,2018,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",268694180197
+ESTV-VS,2018,net wealth class,2000000-3000000,all taxpayers,taxpayers,56087
+ESTV-VS,2018,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",135897530872
+ESTV-VS,2018,net wealth class,3000000-5000000,all taxpayers,taxpayers,39642
+ESTV-VS,2018,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",151006163751
+ESTV-VS,2018,net wealth class,5000000-10000000,all taxpayers,taxpayers,24832
+ESTV-VS,2018,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",170378024549
+ESTV-VS,2018,net wealth class,10000000-,all taxpayers,taxpayers,17140
+ESTV-VS,2018,net wealth class,10000000-,all taxpayers,"net wealth, CHF",646240726465
+ESTV-VS,2019,net wealth class,0,all taxpayers,taxpayers,1261670
+ESTV-VS,2019,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2019,net wealth class,0-50000,all taxpayers,taxpayers,1697258
+ESTV-VS,2019,net wealth class,0-50000,all taxpayers,"net wealth, CHF",28329297561
+ESTV-VS,2019,net wealth class,50000-100000,all taxpayers,taxpayers,521999
+ESTV-VS,2019,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",37955432543
+ESTV-VS,2019,net wealth class,100000-200000,all taxpayers,taxpayers,544144
+ESTV-VS,2019,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",78718358746
+ESTV-VS,2019,net wealth class,200000-500000,all taxpayers,taxpayers,696070
+ESTV-VS,2019,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",225601053465
+ESTV-VS,2019,net wealth class,500000-1000000,all taxpayers,taxpayers,388267
+ESTV-VS,2019,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",272577629169
+ESTV-VS,2019,net wealth class,1000000-2000000,all taxpayers,taxpayers,205252
+ESTV-VS,2019,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",282812852846
+ESTV-VS,2019,net wealth class,2000000-3000000,all taxpayers,taxpayers,59957
+ESTV-VS,2019,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",145378649814
+ESTV-VS,2019,net wealth class,3000000-5000000,all taxpayers,taxpayers,42833
+ESTV-VS,2019,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",163288713658
+ESTV-VS,2019,net wealth class,5000000-10000000,all taxpayers,taxpayers,27083
+ESTV-VS,2019,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",185933773291
+ESTV-VS,2019,net wealth class,10000000-,all taxpayers,taxpayers,18999
+ESTV-VS,2019,net wealth class,10000000-,all taxpayers,"net wealth, CHF",737734084450
+ESTV-VS,2020,net wealth class,0,all taxpayers,taxpayers,1208192
+ESTV-VS,2020,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2020,net wealth class,0-50000,all taxpayers,taxpayers,1685747
+ESTV-VS,2020,net wealth class,0-50000,all taxpayers,"net wealth, CHF",28835131515
+ESTV-VS,2020,net wealth class,50000-100000,all taxpayers,taxpayers,541012
+ESTV-VS,2020,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",39334512426
+ESTV-VS,2020,net wealth class,100000-200000,all taxpayers,taxpayers,560303
+ESTV-VS,2020,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",81070523139
+ESTV-VS,2020,net wealth class,200000-500000,all taxpayers,taxpayers,719655
+ESTV-VS,2020,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",233435246664
+ESTV-VS,2020,net wealth class,500000-1000000,all taxpayers,taxpayers,406813
+ESTV-VS,2020,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",285976957699
+ESTV-VS,2020,net wealth class,1000000-2000000,all taxpayers,taxpayers,217254
+ESTV-VS,2020,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",299307016751
+ESTV-VS,2020,net wealth class,2000000-3000000,all taxpayers,taxpayers,63489
+ESTV-VS,2020,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",153964809953
+ESTV-VS,2020,net wealth class,3000000-5000000,all taxpayers,taxpayers,44984
+ESTV-VS,2020,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",171548967433
+ESTV-VS,2020,net wealth class,5000000-10000000,all taxpayers,taxpayers,28671
+ESTV-VS,2020,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",196671085769
+ESTV-VS,2020,net wealth class,10000000-,all taxpayers,taxpayers,19922
+ESTV-VS,2020,net wealth class,10000000-,all taxpayers,"net wealth, CHF",774532659046
+ESTV-VS,2020,net wealth class,0,resident taxpayers,taxpayers,1115587
+ESTV-VS,2020,net wealth class,0,resident taxpayers,"net wealth, CHF",0
+ESTV-VS,2020,net wealth class,0-50000,resident taxpayers,taxpayers,1582621
+ESTV-VS,2020,net wealth class,0-50000,resident taxpayers,"net wealth, CHF",26816326350
+ESTV-VS,2020,net wealth class,50000-100000,resident taxpayers,taxpayers,485258
+ESTV-VS,2020,net wealth class,50000-100000,resident taxpayers,"net wealth, CHF",35228555318
+ESTV-VS,2020,net wealth class,100000-200000,resident taxpayers,taxpayers,493572
+ESTV-VS,2020,net wealth class,100000-200000,resident taxpayers,"net wealth, CHF",71420764633
+ESTV-VS,2020,net wealth class,200000-500000,resident taxpayers,taxpayers,650408
+ESTV-VS,2020,net wealth class,200000-500000,resident taxpayers,"net wealth, CHF",211719621346
+ESTV-VS,2020,net wealth class,500000-1000000,resident taxpayers,taxpayers,381970
+ESTV-VS,2020,net wealth class,500000-1000000,resident taxpayers,"net wealth, CHF",268850932604
+ESTV-VS,2020,net wealth class,1000000-2000000,resident taxpayers,taxpayers,206342
+ESTV-VS,2020,net wealth class,1000000-2000000,resident taxpayers,"net wealth, CHF",284315767987
+ESTV-VS,2020,net wealth class,2000000-3000000,resident taxpayers,taxpayers,60398
+ESTV-VS,2020,net wealth class,2000000-3000000,resident taxpayers,"net wealth, CHF",146466660571
+ESTV-VS,2020,net wealth class,3000000-5000000,resident taxpayers,taxpayers,43016
+ESTV-VS,2020,net wealth class,3000000-5000000,resident taxpayers,"net wealth, CHF",164065793686
+ESTV-VS,2020,net wealth class,5000000-10000000,resident taxpayers,taxpayers,27593
+ESTV-VS,2020,net wealth class,5000000-10000000,resident taxpayers,"net wealth, CHF",189398731522
+ESTV-VS,2020,net wealth class,10000000-,resident taxpayers,taxpayers,19436
+ESTV-VS,2020,net wealth class,10000000-,resident taxpayers,"net wealth, CHF",758934137166
+ESTV-VS,2021,net wealth class,0,all taxpayers,taxpayers,1227763
+ESTV-VS,2021,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2021,net wealth class,0-50000,all taxpayers,taxpayers,1672975
+ESTV-VS,2021,net wealth class,0-50000,all taxpayers,"net wealth, CHF",28789238398
+ESTV-VS,2021,net wealth class,50000-100000,all taxpayers,taxpayers,551563
+ESTV-VS,2021,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",40111831389
+ESTV-VS,2021,net wealth class,100000-200000,all taxpayers,taxpayers,570066
+ESTV-VS,2021,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",82415388809
+ESTV-VS,2021,net wealth class,200000-500000,all taxpayers,taxpayers,733724
+ESTV-VS,2021,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",238061066622
+ESTV-VS,2021,net wealth class,500000-1000000,all taxpayers,taxpayers,421085
+ESTV-VS,2021,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",296298057967
+ESTV-VS,2021,net wealth class,1000000-2000000,all taxpayers,taxpayers,229784
+ESTV-VS,2021,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",316884200291
+ESTV-VS,2021,net wealth class,2000000-3000000,all taxpayers,taxpayers,67679
+ESTV-VS,2021,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",164102034968
+ESTV-VS,2021,net wealth class,3000000-5000000,all taxpayers,taxpayers,48356
+ESTV-VS,2021,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",184182589260
+ESTV-VS,2021,net wealth class,5000000-10000000,all taxpayers,taxpayers,30912
+ESTV-VS,2021,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",212297805671
+ESTV-VS,2021,net wealth class,10000000-,all taxpayers,taxpayers,21950
+ESTV-VS,2021,net wealth class,10000000-,all taxpayers,"net wealth, CHF",882169903774
+ESTV-VS,2021,net wealth class,0,resident taxpayers,taxpayers,1127263
+ESTV-VS,2021,net wealth class,0,resident taxpayers,"net wealth, CHF",0
+ESTV-VS,2021,net wealth class,0-50000,resident taxpayers,taxpayers,1569270
+ESTV-VS,2021,net wealth class,0-50000,resident taxpayers,"net wealth, CHF",26759453076
+ESTV-VS,2021,net wealth class,50000-100000,resident taxpayers,taxpayers,495708
+ESTV-VS,2021,net wealth class,50000-100000,resident taxpayers,"net wealth, CHF",36003251500
+ESTV-VS,2021,net wealth class,100000-200000,resident taxpayers,taxpayers,503153
+ESTV-VS,2021,net wealth class,100000-200000,resident taxpayers,"net wealth, CHF",72735129602
+ESTV-VS,2021,net wealth class,200000-500000,resident taxpayers,taxpayers,662890
+ESTV-VS,2021,net wealth class,200000-500000,resident taxpayers,"net wealth, CHF",215813679536
+ESTV-VS,2021,net wealth class,500000-1000000,resident taxpayers,taxpayers,395231
+ESTV-VS,2021,net wealth class,500000-1000000,resident taxpayers,"net wealth, CHF",278459921408
+ESTV-VS,2021,net wealth class,1000000-2000000,resident taxpayers,taxpayers,218326
+ESTV-VS,2021,net wealth class,1000000-2000000,resident taxpayers,"net wealth, CHF",301130629683
+ESTV-VS,2021,net wealth class,2000000-3000000,resident taxpayers,taxpayers,64549
+ESTV-VS,2021,net wealth class,2000000-3000000,resident taxpayers,"net wealth, CHF",156518948496
+ESTV-VS,2021,net wealth class,3000000-5000000,resident taxpayers,taxpayers,46337
+ESTV-VS,2021,net wealth class,3000000-5000000,resident taxpayers,"net wealth, CHF",176552892099
+ESTV-VS,2021,net wealth class,5000000-10000000,resident taxpayers,taxpayers,29797
+ESTV-VS,2021,net wealth class,5000000-10000000,resident taxpayers,"net wealth, CHF",204723653610
+ESTV-VS,2021,net wealth class,10000000-,resident taxpayers,taxpayers,21457
+ESTV-VS,2021,net wealth class,10000000-,resident taxpayers,"net wealth, CHF",862205141375
+ESTV-VS,2022,net wealth class,0,all taxpayers,taxpayers,1258692
+ESTV-VS,2022,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2022,net wealth class,0-50000,all taxpayers,taxpayers,1703168
+ESTV-VS,2022,net wealth class,0-50000,all taxpayers,"net wealth, CHF",28900642016
+ESTV-VS,2022,net wealth class,50000-100000,all taxpayers,taxpayers,548846
+ESTV-VS,2022,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",39930875760
+ESTV-VS,2022,net wealth class,100000-200000,all taxpayers,taxpayers,571093
+ESTV-VS,2022,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",82621249502
+ESTV-VS,2022,net wealth class,200000-500000,all taxpayers,taxpayers,738627
+ESTV-VS,2022,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",239912825256
+ESTV-VS,2022,net wealth class,500000-1000000,all taxpayers,taxpayers,425398
+ESTV-VS,2022,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",299220232464
+ESTV-VS,2022,net wealth class,1000000-2000000,all taxpayers,taxpayers,228350
+ESTV-VS,2022,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",314534053872
+ESTV-VS,2022,net wealth class,2000000-3000000,all taxpayers,taxpayers,66282
+ESTV-VS,2022,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",160715413850
+ESTV-VS,2022,net wealth class,3000000-5000000,all taxpayers,taxpayers,46731
+ESTV-VS,2022,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",178069824212
+ESTV-VS,2022,net wealth class,5000000-10000000,all taxpayers,taxpayers,29665
+ESTV-VS,2022,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",203853271799
+ESTV-VS,2022,net wealth class,10000000-,all taxpayers,taxpayers,20975
+ESTV-VS,2022,net wealth class,10000000-,all taxpayers,"net wealth, CHF",856991544959
+ESTV-VS,2022,net wealth class,0,resident taxpayers,taxpayers,1151963
+ESTV-VS,2022,net wealth class,0,resident taxpayers,"net wealth, CHF",0
+ESTV-VS,2022,net wealth class,0-50000,resident taxpayers,taxpayers,1599826
+ESTV-VS,2022,net wealth class,0-50000,resident taxpayers,"net wealth, CHF",26885261123
+ESTV-VS,2022,net wealth class,50000-100000,resident taxpayers,taxpayers,493409
+ESTV-VS,2022,net wealth class,50000-100000,resident taxpayers,"net wealth, CHF",35851327854
+ESTV-VS,2022,net wealth class,100000-200000,resident taxpayers,taxpayers,504504
+ESTV-VS,2022,net wealth class,100000-200000,resident taxpayers,"net wealth, CHF",72982159906
+ESTV-VS,2022,net wealth class,200000-500000,resident taxpayers,taxpayers,666862
+ESTV-VS,2022,net wealth class,200000-500000,resident taxpayers,"net wealth, CHF",217325746124
+ESTV-VS,2022,net wealth class,500000-1000000,resident taxpayers,taxpayers,398488
+ESTV-VS,2022,net wealth class,500000-1000000,resident taxpayers,"net wealth, CHF",280654434032
+ESTV-VS,2022,net wealth class,1000000-2000000,resident taxpayers,taxpayers,216806
+ESTV-VS,2022,net wealth class,1000000-2000000,resident taxpayers,"net wealth, CHF",298645586756
+ESTV-VS,2022,net wealth class,2000000-3000000,resident taxpayers,taxpayers,63086
+ESTV-VS,2022,net wealth class,2000000-3000000,resident taxpayers,"net wealth, CHF",152973117129
+ESTV-VS,2022,net wealth class,3000000-5000000,resident taxpayers,taxpayers,44674
+ESTV-VS,2022,net wealth class,3000000-5000000,resident taxpayers,"net wealth, CHF",170242393552
+ESTV-VS,2022,net wealth class,5000000-10000000,resident taxpayers,taxpayers,28522
+ESTV-VS,2022,net wealth class,5000000-10000000,resident taxpayers,"net wealth, CHF",196107174629
+ESTV-VS,2022,net wealth class,10000000-,resident taxpayers,taxpayers,20479
+ESTV-VS,2022,net wealth class,10000000-,resident taxpayers,"net wealth, CHF",837803855876
+ESTV-VS,2023,net wealth class,0,all taxpayers,taxpayers,1248505
+ESTV-VS,2023,net wealth class,0,all taxpayers,"net wealth, CHF",0
+ESTV-VS,2023,net wealth class,0-50000,all taxpayers,taxpayers,1717660
+ESTV-VS,2023,net wealth class,0-50000,all taxpayers,"net wealth, CHF",29116650043
+ESTV-VS,2023,net wealth class,50000-100000,all taxpayers,taxpayers,551602
+ESTV-VS,2023,net wealth class,50000-100000,all taxpayers,"net wealth, CHF",40132739571
+ESTV-VS,2023,net wealth class,100000-200000,all taxpayers,taxpayers,574613
+ESTV-VS,2023,net wealth class,100000-200000,all taxpayers,"net wealth, CHF",83198060586
+ESTV-VS,2023,net wealth class,200000-500000,all taxpayers,taxpayers,749529
+ESTV-VS,2023,net wealth class,200000-500000,all taxpayers,"net wealth, CHF",243676760266
+ESTV-VS,2023,net wealth class,500000-1000000,all taxpayers,taxpayers,437808
+ESTV-VS,2023,net wealth class,500000-1000000,all taxpayers,"net wealth, CHF",308238889723
+ESTV-VS,2023,net wealth class,1000000-2000000,all taxpayers,taxpayers,240100
+ESTV-VS,2023,net wealth class,1000000-2000000,all taxpayers,"net wealth, CHF",331121449071
+ESTV-VS,2023,net wealth class,2000000-3000000,all taxpayers,taxpayers,70549
+ESTV-VS,2023,net wealth class,2000000-3000000,all taxpayers,"net wealth, CHF",171127649589
+ESTV-VS,2023,net wealth class,3000000-5000000,all taxpayers,taxpayers,49461
+ESTV-VS,2023,net wealth class,3000000-5000000,all taxpayers,"net wealth, CHF",188372186736
+ESTV-VS,2023,net wealth class,5000000-10000000,all taxpayers,taxpayers,31794
+ESTV-VS,2023,net wealth class,5000000-10000000,all taxpayers,"net wealth, CHF",218722512597
+ESTV-VS,2023,net wealth class,10000000-,all taxpayers,taxpayers,22289
+ESTV-VS,2023,net wealth class,10000000-,all taxpayers,"net wealth, CHF",911375159274
+ESTV-VS,2023,net wealth class,0,resident taxpayers,taxpayers,1139058
+ESTV-VS,2023,net wealth class,0,resident taxpayers,"net wealth, CHF",0
+ESTV-VS,2023,net wealth class,0-50000,resident taxpayers,taxpayers,1614595
+ESTV-VS,2023,net wealth class,0-50000,resident taxpayers,"net wealth, CHF",27101450905
+ESTV-VS,2023,net wealth class,50000-100000,resident taxpayers,taxpayers,496218
+ESTV-VS,2023,net wealth class,50000-100000,resident taxpayers,"net wealth, CHF",36058546236
+ESTV-VS,2023,net wealth class,100000-200000,resident taxpayers,taxpayers,507831
+ESTV-VS,2023,net wealth class,100000-200000,resident taxpayers,"net wealth, CHF",73504991330
+ESTV-VS,2023,net wealth class,200000-500000,resident taxpayers,taxpayers,675553
+ESTV-VS,2023,net wealth class,200000-500000,resident taxpayers,"net wealth, CHF",220349854634
+ESTV-VS,2023,net wealth class,500000-1000000,resident taxpayers,taxpayers,409594
+ESTV-VS,2023,net wealth class,500000-1000000,resident taxpayers,"net wealth, CHF",288767868054
+ESTV-VS,2023,net wealth class,1000000-2000000,resident taxpayers,taxpayers,227947
+ESTV-VS,2023,net wealth class,1000000-2000000,resident taxpayers,"net wealth, CHF",314401548336
+ESTV-VS,2023,net wealth class,2000000-3000000,resident taxpayers,taxpayers,67238
+ESTV-VS,2023,net wealth class,2000000-3000000,resident taxpayers,"net wealth, CHF",163100993896
+ESTV-VS,2023,net wealth class,3000000-5000000,resident taxpayers,taxpayers,47343
+ESTV-VS,2023,net wealth class,3000000-5000000,resident taxpayers,"net wealth, CHF",180362762233
+ESTV-VS,2023,net wealth class,5000000-10000000,resident taxpayers,taxpayers,30606
+ESTV-VS,2023,net wealth class,5000000-10000000,resident taxpayers,"net wealth, CHF",210666827448
+ESTV-VS,2023,net wealth class,10000000-,resident taxpayers,taxpayers,21763
+ESTV-VS,2023,net wealth class,10000000-,resident taxpayers,"net wealth, CHF",891827685433
+LU-TAX,2005,net wealth class,0,unmarried,taxpayers,32288
+LU-TAX,2005,net wealth class,0,married,taxpayers,17525
+LU-TAX,2005,net wealth class,0-10000,unmarried,taxpayers,20767
+LU-TAX,2005,net wealth class,0-10000,married,taxpayers,4966
+LU-TAX,2005,net wealth class,10000-20000,unmarried,taxpayers,11935
+LU-TAX,2005,net wealth class,10000-20000,married,taxpayers,3347
+LU-TAX,2005,net wealth class,20000-50000,unmarried,taxpayers,18648
+LU-TAX,2005,net wealth class,20000-50000,married,taxpayers,7023
+LU-TAX,2005,net wealth class,50000-100000,unmarried,taxpayers,12525
+LU-TAX,2005,net wealth class,50000-100000,married,taxpayers,8189
+LU-TAX,2005,net wealth class,100000-200000,unmarried,taxpayers,10485
+LU-TAX,2005,net wealth class,100000-200000,married,taxpayers,10155
+LU-TAX,2005,net wealth class,200000-500000,unmarried,taxpayers,10424
+LU-TAX,2005,net wealth class,200000-500000,married,taxpayers,13778
+LU-TAX,2005,net wealth class,500000-1000000,unmarried,taxpayers,4014
+LU-TAX,2005,net wealth class,500000-1000000,married,taxpayers,6689
+LU-TAX,2005,net wealth class,1000000-2000000,unmarried,taxpayers,1572
+LU-TAX,2005,net wealth class,1000000-2000000,married,taxpayers,2999
+LU-TAX,2005,net wealth class,2000000-5000000,unmarried,taxpayers,718
+LU-TAX,2005,net wealth class,2000000-5000000,married,taxpayers,1407
+LU-TAX,2005,net wealth class,5000000-,unmarried,taxpayers,333
+LU-TAX,2005,net wealth class,5000000-,married,taxpayers,626
+LU-TAX,2006,net wealth class,0,unmarried,taxpayers,32381
+LU-TAX,2006,net wealth class,0,married,taxpayers,17342
+LU-TAX,2006,net wealth class,0-10000,unmarried,taxpayers,21399
+LU-TAX,2006,net wealth class,0-10000,married,taxpayers,5097
+LU-TAX,2006,net wealth class,10000-20000,unmarried,taxpayers,12300
+LU-TAX,2006,net wealth class,10000-20000,married,taxpayers,3287
+LU-TAX,2006,net wealth class,20000-50000,unmarried,taxpayers,18670
+LU-TAX,2006,net wealth class,20000-50000,married,taxpayers,6913
+LU-TAX,2006,net wealth class,50000-100000,unmarried,taxpayers,12840
+LU-TAX,2006,net wealth class,50000-100000,married,taxpayers,8086
+LU-TAX,2006,net wealth class,100000-200000,unmarried,taxpayers,10664
+LU-TAX,2006,net wealth class,100000-200000,married,taxpayers,10408
+LU-TAX,2006,net wealth class,200000-500000,unmarried,taxpayers,10637
+LU-TAX,2006,net wealth class,200000-500000,married,taxpayers,13824
+LU-TAX,2006,net wealth class,500000-1000000,unmarried,taxpayers,4229
+LU-TAX,2006,net wealth class,500000-1000000,married,taxpayers,6948
+LU-TAX,2006,net wealth class,1000000-2000000,unmarried,taxpayers,1625
+LU-TAX,2006,net wealth class,1000000-2000000,married,taxpayers,3156
+LU-TAX,2006,net wealth class,2000000-5000000,unmarried,taxpayers,801
+LU-TAX,2006,net wealth class,2000000-5000000,married,taxpayers,1516
+LU-TAX,2006,net wealth class,5000000-,unmarried,taxpayers,332
+LU-TAX,2006,net wealth class,5000000-,married,taxpayers,664
+LU-TAX,2007,net wealth class,0,unmarried,taxpayers,31807
+LU-TAX,2007,net wealth class,0,married,taxpayers,17482
+LU-TAX,2007,net wealth class,0-10000,unmarried,taxpayers,21849
+LU-TAX,2007,net wealth class,0-10000,married,taxpayers,5224
+LU-TAX,2007,net wealth class,10000-20000,unmarried,taxpayers,12649
+LU-TAX,2007,net wealth class,10000-20000,married,taxpayers,3300
+LU-TAX,2007,net wealth class,20000-50000,unmarried,taxpayers,19086
+LU-TAX,2007,net wealth class,20000-50000,married,taxpayers,7061
+LU-TAX,2007,net wealth class,50000-100000,unmarried,taxpayers,13033
+LU-TAX,2007,net wealth class,50000-100000,married,taxpayers,8213
+LU-TAX,2007,net wealth class,100000-200000,unmarried,taxpayers,10848
+LU-TAX,2007,net wealth class,100000-200000,married,taxpayers,10316
+LU-TAX,2007,net wealth class,200000-500000,unmarried,taxpayers,10818
+LU-TAX,2007,net wealth class,200000-500000,married,taxpayers,14149
+LU-TAX,2007,net wealth class,500000-1000000,unmarried,taxpayers,4369
+LU-TAX,2007,net wealth class,500000-1000000,married,taxpayers,7186
+LU-TAX,2007,net wealth class,1000000-2000000,unmarried,taxpayers,1735
+LU-TAX,2007,net wealth class,1000000-2000000,married,taxpayers,3274
+LU-TAX,2007,net wealth class,2000000-5000000,unmarried,taxpayers,834
+LU-TAX,2007,net wealth class,2000000-5000000,married,taxpayers,1625
+LU-TAX,2007,net wealth class,5000000-,unmarried,taxpayers,357
+LU-TAX,2007,net wealth class,5000000-,married,taxpayers,697
+LU-TAX,2008,net wealth class,0,unmarried,taxpayers,31881
+LU-TAX,2008,net wealth class,0,married,taxpayers,17536
+LU-TAX,2008,net wealth class,0-10000,unmarried,taxpayers,22637
+LU-TAX,2008,net wealth class,0-10000,married,taxpayers,5304
+LU-TAX,2008,net wealth class,10000-20000,unmarried,taxpayers,13188
+LU-TAX,2008,net wealth class,10000-20000,married,taxpayers,3285
+LU-TAX,2008,net wealth class,20000-50000,unmarried,taxpayers,20270
+LU-TAX,2008,net wealth class,20000-50000,married,taxpayers,7133
+LU-TAX,2008,net wealth class,50000-100000,unmarried,taxpayers,13489
+LU-TAX,2008,net wealth class,50000-100000,married,taxpayers,8210
+LU-TAX,2008,net wealth class,100000-200000,unmarried,taxpayers,11115
+LU-TAX,2008,net wealth class,100000-200000,married,taxpayers,10445
+LU-TAX,2008,net wealth class,200000-500000,unmarried,taxpayers,11002
+LU-TAX,2008,net wealth class,200000-500000,married,taxpayers,14347
+LU-TAX,2008,net wealth class,500000-1000000,unmarried,taxpayers,4353
+LU-TAX,2008,net wealth class,500000-1000000,married,taxpayers,7278
+LU-TAX,2008,net wealth class,1000000-2000000,unmarried,taxpayers,1663
+LU-TAX,2008,net wealth class,1000000-2000000,married,taxpayers,3286
+LU-TAX,2008,net wealth class,2000000-5000000,unmarried,taxpayers,772
+LU-TAX,2008,net wealth class,2000000-5000000,married,taxpayers,1538
+LU-TAX,2008,net wealth class,5000000-,unmarried,taxpayers,309
+LU-TAX,2008,net wealth class,5000000-,married,taxpayers,663
+LU-TAX,2009,net wealth class,0,unmarried,taxpayers,31927
+LU-TAX,2009,net wealth class,0,married,taxpayers,16832
+LU-TAX,2009,net wealth class,0-10000,unmarried,taxpayers,23719
+LU-TAX,2009,net wealth class,0-10000,married,taxpayers,5119
+LU-TAX,2009,net wealth class,10000-20000,unmarried,taxpayers,13388
+LU-TAX,2009,net wealth class,10000-20000,married,taxpayers,3049
+LU-TAX,2009,net wealth class,20000-50000,unmarried,taxpayers,20640
+LU-TAX,2009,net wealth class,20000-50000,married,taxpayers,6671
+LU-TAX,2009,net wealth class,50000-100000,unmarried,taxpayers,14307
+LU-TAX,2009,net wealth class,50000-100000,married,taxpayers,7997
+LU-TAX,2009,net wealth class,100000-200000,unmarried,taxpayers,11524
+LU-TAX,2009,net wealth class,100000-200000,married,taxpayers,10416
+LU-TAX,2009,net wealth class,200000-500000,unmarried,taxpayers,11654
+LU-TAX,2009,net wealth class,200000-500000,married,taxpayers,14614
+LU-TAX,2009,net wealth class,500000-1000000,unmarried,taxpayers,4640
+LU-TAX,2009,net wealth class,500000-1000000,married,taxpayers,7710
+LU-TAX,2009,net wealth class,1000000-2000000,unmarried,taxpayers,1812
+LU-TAX,2009,net wealth class,1000000-2000000,married,taxpayers,3560
+LU-TAX,2009,net wealth class,2000000-5000000,unmarried,taxpayers,853
+LU-TAX,2009,net wealth class,2000000-5000000,married,taxpayers,1720
+LU-TAX,2009,net wealth class,5000000-,unmarried,taxpayers,351
+LU-TAX,2009,net wealth class,5000000-,married,taxpayers,743
+LU-TAX,2010,net wealth class,0,unmarried,taxpayers,31416
+LU-TAX,2010,net wealth class,0,married,taxpayers,16384
+LU-TAX,2010,net wealth class,0-10000,unmarried,taxpayers,24613
+LU-TAX,2010,net wealth class,0-10000,married,taxpayers,5194
+LU-TAX,2010,net wealth class,10000-20000,unmarried,taxpayers,13464
+LU-TAX,2010,net wealth class,10000-20000,married,taxpayers,3113
+LU-TAX,2010,net wealth class,20000-50000,unmarried,taxpayers,21272
+LU-TAX,2010,net wealth class,20000-50000,married,taxpayers,6629
+LU-TAX,2010,net wealth class,50000-100000,unmarried,taxpayers,14538
+LU-TAX,2010,net wealth class,50000-100000,married,taxpayers,7879
+LU-TAX,2010,net wealth class,100000-200000,unmarried,taxpayers,11864
+LU-TAX,2010,net wealth class,100000-200000,married,taxpayers,10334
+LU-TAX,2010,net wealth class,200000-500000,unmarried,taxpayers,11927
+LU-TAX,2010,net wealth class,200000-500000,married,taxpayers,14867
+LU-TAX,2010,net wealth class,500000-1000000,unmarried,taxpayers,4798
+LU-TAX,2010,net wealth class,500000-1000000,married,taxpayers,8026
+LU-TAX,2010,net wealth class,1000000-2000000,unmarried,taxpayers,1907
+LU-TAX,2010,net wealth class,1000000-2000000,married,taxpayers,3689
+LU-TAX,2010,net wealth class,2000000-5000000,unmarried,taxpayers,915
+LU-TAX,2010,net wealth class,2000000-5000000,married,taxpayers,1858
+LU-TAX,2010,net wealth class,5000000-,unmarried,taxpayers,420
+LU-TAX,2010,net wealth class,5000000-,married,taxpayers,860
+LU-TAX,2011,net wealth class,0,unmarried,taxpayers,30314
+LU-TAX,2011,net wealth class,0,married,taxpayers,15688
+LU-TAX,2011,net wealth class,0-10000,unmarried,taxpayers,25805
+LU-TAX,2011,net wealth class,0-10000,married,taxpayers,5393
+LU-TAX,2011,net wealth class,10000-20000,unmarried,taxpayers,13948
+LU-TAX,2011,net wealth class,10000-20000,married,taxpayers,3139
+LU-TAX,2011,net wealth class,20000-50000,unmarried,taxpayers,21677
+LU-TAX,2011,net wealth class,20000-50000,married,taxpayers,6520
+LU-TAX,2011,net wealth class,50000-100000,unmarried,taxpayers,14849
+LU-TAX,2011,net wealth class,50000-100000,married,taxpayers,7955
+LU-TAX,2011,net wealth class,100000-200000,unmarried,taxpayers,12208
+LU-TAX,2011,net wealth class,100000-200000,married,taxpayers,10416
+LU-TAX,2011,net wealth class,200000-500000,unmarried,taxpayers,12391
+LU-TAX,2011,net wealth class,200000-500000,married,taxpayers,14902
+LU-TAX,2011,net wealth class,500000-1000000,unmarried,taxpayers,5011
+LU-TAX,2011,net wealth class,500000-1000000,married,taxpayers,8318
+LU-TAX,2011,net wealth class,1000000-2000000,unmarried,taxpayers,2068
+LU-TAX,2011,net wealth class,1000000-2000000,married,taxpayers,3966
+LU-TAX,2011,net wealth class,2000000-5000000,unmarried,taxpayers,1002
+LU-TAX,2011,net wealth class,2000000-5000000,married,taxpayers,1972
+LU-TAX,2011,net wealth class,5000000-,unmarried,taxpayers,459
+LU-TAX,2011,net wealth class,5000000-,married,taxpayers,882
+LU-TAX,2012,net wealth class,0,unmarried,taxpayers,28085
+LU-TAX,2012,net wealth class,0,married,taxpayers,14992
+LU-TAX,2012,net wealth class,0-10000,unmarried,taxpayers,27241
+LU-TAX,2012,net wealth class,0-10000,married,taxpayers,5577
+LU-TAX,2012,net wealth class,10000-20000,unmarried,taxpayers,14479
+LU-TAX,2012,net wealth class,10000-20000,married,taxpayers,3105
+LU-TAX,2012,net wealth class,20000-50000,unmarried,taxpayers,22362
+LU-TAX,2012,net wealth class,20000-50000,married,taxpayers,6613
+LU-TAX,2012,net wealth class,50000-100000,unmarried,taxpayers,15399
+LU-TAX,2012,net wealth class,50000-100000,married,taxpayers,7897
+LU-TAX,2012,net wealth class,100000-200000,unmarried,taxpayers,12650
+LU-TAX,2012,net wealth class,100000-200000,married,taxpayers,10523
+LU-TAX,2012,net wealth class,200000-500000,unmarried,taxpayers,12852
+LU-TAX,2012,net wealth class,200000-500000,married,taxpayers,15193
+LU-TAX,2012,net wealth class,500000-1000000,unmarried,taxpayers,5297
+LU-TAX,2012,net wealth class,500000-1000000,married,taxpayers,8609
+LU-TAX,2012,net wealth class,1000000-2000000,unmarried,taxpayers,2250
+LU-TAX,2012,net wealth class,1000000-2000000,married,taxpayers,4217
+LU-TAX,2012,net wealth class,2000000-5000000,unmarried,taxpayers,1092
+LU-TAX,2012,net wealth class,2000000-5000000,married,taxpayers,2180
+LU-TAX,2012,net wealth class,5000000-,unmarried,taxpayers,499
+LU-TAX,2012,net wealth class,5000000-,married,taxpayers,948
+LU-TAX,2013,net wealth class,0,unmarried,taxpayers,28228
+LU-TAX,2013,net wealth class,0,married,taxpayers,14709
+LU-TAX,2013,net wealth class,0-10000,unmarried,taxpayers,27147
+LU-TAX,2013,net wealth class,0-10000,married,taxpayers,5575
+LU-TAX,2013,net wealth class,10000-20000,unmarried,taxpayers,14864
+LU-TAX,2013,net wealth class,10000-20000,married,taxpayers,3141
+LU-TAX,2013,net wealth class,20000-50000,unmarried,taxpayers,22914
+LU-TAX,2013,net wealth class,20000-50000,married,taxpayers,6551
+LU-TAX,2013,net wealth class,50000-100000,unmarried,taxpayers,15836
+LU-TAX,2013,net wealth class,50000-100000,married,taxpayers,7747
+LU-TAX,2013,net wealth class,100000-200000,unmarried,taxpayers,12914
+LU-TAX,2013,net wealth class,100000-200000,married,taxpayers,10531
+LU-TAX,2013,net wealth class,200000-500000,unmarried,taxpayers,13267
+LU-TAX,2013,net wealth class,200000-500000,married,taxpayers,15317
+LU-TAX,2013,net wealth class,500000-1000000,unmarried,taxpayers,5606
+LU-TAX,2013,net wealth class,500000-1000000,married,taxpayers,8868
+LU-TAX,2013,net wealth class,1000000-2000000,unmarried,taxpayers,2448
+LU-TAX,2013,net wealth class,1000000-2000000,married,taxpayers,4552
+LU-TAX,2013,net wealth class,2000000-5000000,unmarried,taxpayers,1187
+LU-TAX,2013,net wealth class,2000000-5000000,married,taxpayers,2326
+LU-TAX,2013,net wealth class,5000000-,unmarried,taxpayers,572
+LU-TAX,2013,net wealth class,5000000-,married,taxpayers,1087
+LU-TAX,2014,net wealth class,0,unmarried,taxpayers,28529
+LU-TAX,2014,net wealth class,0,married,taxpayers,14663
+LU-TAX,2014,net wealth class,0-10000,unmarried,taxpayers,27457
+LU-TAX,2014,net wealth class,0-10000,married,taxpayers,5555
+LU-TAX,2014,net wealth class,10000-20000,unmarried,taxpayers,14638
+LU-TAX,2014,net wealth class,10000-20000,married,taxpayers,3179
+LU-TAX,2014,net wealth class,20000-50000,unmarried,taxpayers,23427
+LU-TAX,2014,net wealth class,20000-50000,married,taxpayers,6355
+LU-TAX,2014,net wealth class,50000-100000,unmarried,taxpayers,16014
+LU-TAX,2014,net wealth class,50000-100000,married,taxpayers,7735
+LU-TAX,2014,net wealth class,100000-200000,unmarried,taxpayers,13197
+LU-TAX,2014,net wealth class,100000-200000,married,taxpayers,10588
+LU-TAX,2014,net wealth class,200000-500000,unmarried,taxpayers,13634
+LU-TAX,2014,net wealth class,200000-500000,married,taxpayers,15384
+LU-TAX,2014,net wealth class,500000-1000000,unmarried,taxpayers,5893
+LU-TAX,2014,net wealth class,500000-1000000,married,taxpayers,9105
+LU-TAX,2014,net wealth class,1000000-2000000,unmarried,taxpayers,2586
+LU-TAX,2014,net wealth class,1000000-2000000,married,taxpayers,4819
+LU-TAX,2014,net wealth class,2000000-5000000,unmarried,taxpayers,1243
+LU-TAX,2014,net wealth class,2000000-5000000,married,taxpayers,2457
+LU-TAX,2014,net wealth class,5000000-,unmarried,taxpayers,602
+LU-TAX,2014,net wealth class,5000000-,married,taxpayers,1179
+LU-TAX,2015,net wealth class,0,unmarried,taxpayers,28006
+LU-TAX,2015,net wealth class,0,married,taxpayers,14509
+LU-TAX,2015,net wealth class,0-10000,unmarried,taxpayers,27831
+LU-TAX,2015,net wealth class,0-10000,married,taxpayers,5561
+LU-TAX,2015,net wealth class,10000-20000,unmarried,taxpayers,14894
+LU-TAX,2015,net wealth class,10000-20000,married,taxpayers,3176
+LU-TAX,2015,net wealth class,20000-50000,unmarried,taxpayers,23715
+LU-TAX,2015,net wealth class,20000-50000,married,taxpayers,6375
+LU-TAX,2015,net wealth class,50000-100000,unmarried,taxpayers,16457
+LU-TAX,2015,net wealth class,50000-100000,married,taxpayers,7709
+LU-TAX,2015,net wealth class,100000-200000,unmarried,taxpayers,13575
+LU-TAX,2015,net wealth class,100000-200000,married,taxpayers,10441
+LU-TAX,2015,net wealth class,200000-500000,unmarried,taxpayers,13826
+LU-TAX,2015,net wealth class,200000-500000,married,taxpayers,15590
+LU-TAX,2015,net wealth class,500000-1000000,unmarried,taxpayers,6165
+LU-TAX,2015,net wealth class,500000-1000000,married,taxpayers,9366
+LU-TAX,2015,net wealth class,1000000-2000000,unmarried,taxpayers,2687
+LU-TAX,2015,net wealth class,1000000-2000000,married,taxpayers,4942
+LU-TAX,2015,net wealth class,2000000-5000000,unmarried,taxpayers,1329
+LU-TAX,2015,net wealth class,2000000-5000000,married,taxpayers,2568
+LU-TAX,2015,net wealth class,5000000-,unmarried,taxpayers,641
+LU-TAX,2015,net wealth class,5000000-,married,taxpayers,1262
+LU-TAX,2016,net wealth class,0,unmarried,taxpayers,26632
+LU-TAX,2016,net wealth class,0,married,taxpayers,14004
+LU-TAX,2016,net wealth class,0-10000,unmarried,taxpayers,28128
+LU-TAX,2016,net wealth class,0-10000,married,taxpayers,5482
+LU-TAX,2016,net wealth class,10000-20000,unmarried,taxpayers,15024
+LU-TAX,2016,net wealth class,10000-20000,married,taxpayers,3087
+LU-TAX,2016,net wealth class,20000-50000,unmarried,taxpayers,24299
+LU-TAX,2016,net wealth class,20000-50000,married,taxpayers,6444
+LU-TAX,2016,net wealth class,50000-100000,unmarried,taxpayers,16962
+LU-TAX,2016,net wealth class,50000-100000,married,taxpayers,7771
+LU-TAX,2016,net wealth class,100000-200000,unmarried,taxpayers,13747
+LU-TAX,2016,net wealth class,100000-200000,married,taxpayers,10551
+LU-TAX,2016,net wealth class,200000-500000,unmarried,taxpayers,14366
+LU-TAX,2016,net wealth class,200000-500000,married,taxpayers,15999
+LU-TAX,2016,net wealth class,500000-1000000,unmarried,taxpayers,6464
+LU-TAX,2016,net wealth class,500000-1000000,married,taxpayers,9527
+LU-TAX,2016,net wealth class,1000000-2000000,unmarried,taxpayers,2836
+LU-TAX,2016,net wealth class,1000000-2000000,married,taxpayers,5212
+LU-TAX,2016,net wealth class,2000000-5000000,unmarried,taxpayers,1398
+LU-TAX,2016,net wealth class,2000000-5000000,married,taxpayers,2757
+LU-TAX,2016,net wealth class,5000000-,unmarried,taxpayers,693
+LU-TAX,2016,net wealth class,5000000-,married,taxpayers,1353
+LU-TAX,2017,net wealth class,0,unmarried,taxpayers,25860
+LU-TAX,2017,net wealth class,0,married,taxpayers,13671
+LU-TAX,2017,net wealth class,0-10000,unmarried,taxpayers,28209
+LU-TAX,2017,net wealth class,0-10000,married,taxpayers,5343
+LU-TAX,2017,net wealth class,10000-20000,unmarried,taxpayers,15107
+LU-TAX,2017,net wealth class,10000-20000,married,taxpayers,3114
+LU-TAX,2017,net wealth class,20000-50000,unmarried,taxpayers,24712
+LU-TAX,2017,net wealth class,20000-50000,married,taxpayers,6303
+LU-TAX,2017,net wealth class,50000-100000,unmarried,taxpayers,17251
+LU-TAX,2017,net wealth class,50000-100000,married,taxpayers,7676
+LU-TAX,2017,net wealth class,100000-200000,unmarried,taxpayers,14107
+LU-TAX,2017,net wealth class,100000-200000,married,taxpayers,10486
+LU-TAX,2017,net wealth class,200000-500000,unmarried,taxpayers,14835
+LU-TAX,2017,net wealth class,200000-500000,married,taxpayers,16024
+LU-TAX,2017,net wealth class,500000-1000000,unmarried,taxpayers,6812
+LU-TAX,2017,net wealth class,500000-1000000,married,taxpayers,9908
+LU-TAX,2017,net wealth class,1000000-2000000,unmarried,taxpayers,3042
+LU-TAX,2017,net wealth class,1000000-2000000,married,taxpayers,5467
+LU-TAX,2017,net wealth class,2000000-5000000,unmarried,taxpayers,1526
+LU-TAX,2017,net wealth class,2000000-5000000,married,taxpayers,2967
+LU-TAX,2017,net wealth class,5000000-,unmarried,taxpayers,744
+LU-TAX,2017,net wealth class,5000000-,married,taxpayers,1439
+LU-TAX,2018,net wealth class,0,unmarried,taxpayers,24408
+LU-TAX,2018,net wealth class,0,married,taxpayers,13355
+LU-TAX,2018,net wealth class,0-10000,unmarried,taxpayers,29296
+LU-TAX,2018,net wealth class,0-10000,married,taxpayers,5368
+LU-TAX,2018,net wealth class,10000-20000,unmarried,taxpayers,15301
+LU-TAX,2018,net wealth class,10000-20000,married,taxpayers,3117
+LU-TAX,2018,net wealth class,20000-50000,unmarried,taxpayers,25284
+LU-TAX,2018,net wealth class,20000-50000,married,taxpayers,6301
+LU-TAX,2018,net wealth class,50000-100000,unmarried,taxpayers,17637
+LU-TAX,2018,net wealth class,50000-100000,married,taxpayers,7707
+LU-TAX,2018,net wealth class,100000-200000,unmarried,taxpayers,14435
+LU-TAX,2018,net wealth class,100000-200000,married,taxpayers,10410
+LU-TAX,2018,net wealth class,200000-500000,unmarried,taxpayers,15147
+LU-TAX,2018,net wealth class,200000-500000,married,taxpayers,16189
+LU-TAX,2018,net wealth class,500000-1000000,unmarried,taxpayers,6993
+LU-TAX,2018,net wealth class,500000-1000000,married,taxpayers,10162
+LU-TAX,2018,net wealth class,1000000-2000000,unmarried,taxpayers,3142
+LU-TAX,2018,net wealth class,1000000-2000000,married,taxpayers,5597
+LU-TAX,2018,net wealth class,2000000-5000000,unmarried,taxpayers,1530
+LU-TAX,2018,net wealth class,2000000-5000000,married,taxpayers,3000
+LU-TAX,2018,net wealth class,5000000-,unmarried,taxpayers,749
+LU-TAX,2018,net wealth class,5000000-,married,taxpayers,1440
+LU-TAX,2019,net wealth class,0,unmarried,taxpayers,23612
+LU-TAX,2019,net wealth class,0,married,taxpayers,13052
+LU-TAX,2019,net wealth class,0-10000,unmarried,taxpayers,29129
+LU-TAX,2019,net wealth class,0-10000,married,taxpayers,5419
+LU-TAX,2019,net wealth class,10000-20000,unmarried,taxpayers,15177
+LU-TAX,2019,net wealth class,10000-20000,married,taxpayers,3046
+LU-TAX,2019,net wealth class,20000-50000,unmarried,taxpayers,25503
+LU-TAX,2019,net wealth class,20000-50000,married,taxpayers,6294
+LU-TAX,2019,net wealth class,50000-100000,unmarried,taxpayers,18407
+LU-TAX,2019,net wealth class,50000-100000,married,taxpayers,7647
+LU-TAX,2019,net wealth class,100000-200000,unmarried,taxpayers,14695
+LU-TAX,2019,net wealth class,100000-200000,married,taxpayers,10208
+LU-TAX,2019,net wealth class,200000-500000,unmarried,taxpayers,15624
+LU-TAX,2019,net wealth class,200000-500000,married,taxpayers,16249
+LU-TAX,2019,net wealth class,500000-1000000,unmarried,taxpayers,7335
+LU-TAX,2019,net wealth class,500000-1000000,married,taxpayers,10352
+LU-TAX,2019,net wealth class,1000000-2000000,unmarried,taxpayers,3385
+LU-TAX,2019,net wealth class,1000000-2000000,married,taxpayers,5922
+LU-TAX,2019,net wealth class,2000000-5000000,unmarried,taxpayers,1693
+LU-TAX,2019,net wealth class,2000000-5000000,married,taxpayers,3216
+LU-TAX,2019,net wealth class,5000000-,unmarried,taxpayers,812
+LU-TAX,2019,net wealth class,5000000-,married,taxpayers,1587
+LU-TAX,2020,net wealth class,0,unmarried,taxpayers,22893
+LU-TAX,2020,net wealth class,0,married,taxpayers,12413
+LU-TAX,2020,net wealth class,0-10000,unmarried,taxpayers,27685
+LU-TAX,2020,net wealth class,0-10000,married,taxpayers,5193
+LU-TAX,2020,net wealth class,10000-20000,unmarried,taxpayers,14852
+LU-TAX,2020,net wealth class,10000-20000,married,taxpayers,3052
+LU-TAX,2020,net wealth class,20000-50000,unmarried,taxpayers,26384
+LU-TAX,2020,net wealth class,20000-50000,married,taxpayers,6132
+LU-TAX,2020,net wealth class,50000-100000,unmarried,taxpayers,19745
+LU-TAX,2020,net wealth class,50000-100000,married,taxpayers,7617
+LU-TAX,2020,net wealth class,100000-200000,unmarried,taxpayers,15698
+LU-TAX,2020,net wealth class,100000-200000,married,taxpayers,10253
+LU-TAX,2020,net wealth class,200000-500000,unmarried,taxpayers,16408
+LU-TAX,2020,net wealth class,200000-500000,married,taxpayers,16470
+LU-TAX,2020,net wealth class,500000-1000000,unmarried,taxpayers,7720
+LU-TAX,2020,net wealth class,500000-1000000,married,taxpayers,10609
+LU-TAX,2020,net wealth class,1000000-2000000,unmarried,taxpayers,3640
+LU-TAX,2020,net wealth class,1000000-2000000,married,taxpayers,6191
+LU-TAX,2020,net wealth class,2000000-5000000,unmarried,taxpayers,1809
+LU-TAX,2020,net wealth class,2000000-5000000,married,taxpayers,3308
+LU-TAX,2020,net wealth class,5000000-,unmarried,taxpayers,845
+LU-TAX,2020,net wealth class,5000000-,married,taxpayers,1661
+LU-TAX,2021,net wealth class,0,unmarried,taxpayers,22927
+LU-TAX,2021,net wealth class,0,married,taxpayers,12383
+LU-TAX,2021,net wealth class,0-10000,unmarried,taxpayers,27313
+LU-TAX,2021,net wealth class,0-10000,married,taxpayers,5190
+LU-TAX,2021,net wealth class,10000-20000,unmarried,taxpayers,14582
+LU-TAX,2021,net wealth class,10000-20000,married,taxpayers,2946
+LU-TAX,2021,net wealth class,20000-50000,unmarried,taxpayers,26173
+LU-TAX,2021,net wealth class,20000-50000,married,taxpayers,6121
+LU-TAX,2021,net wealth class,50000-100000,unmarried,taxpayers,20609
+LU-TAX,2021,net wealth class,50000-100000,married,taxpayers,7484
+LU-TAX,2021,net wealth class,100000-200000,unmarried,taxpayers,16756
+LU-TAX,2021,net wealth class,100000-200000,married,taxpayers,10211
+LU-TAX,2021,net wealth class,200000-500000,unmarried,taxpayers,17272
+LU-TAX,2021,net wealth class,200000-500000,married,taxpayers,16485
+LU-TAX,2021,net wealth class,500000-1000000,unmarried,taxpayers,8204
+LU-TAX,2021,net wealth class,500000-1000000,married,taxpayers,10874
+LU-TAX,2021,net wealth class,1000000-2000000,unmarried,taxpayers,3937
+LU-TAX,2021,net wealth class,1000000-2000000,married,taxpayers,6516
+LU-TAX,2021,net wealth class,2000000-5000000,unmarried,taxpayers,1988
+LU-TAX,2021,net wealth class,2000000-5000000,married,taxpayers,3499
+LU-TAX,2021,net wealth class,5000000-,unmarried,taxpayers,928
+LU-TAX,2021,net wealth class,5000000-,married,taxpayers,1759
+LU-TAX,2022,net wealth class,0,unmarried,taxpayers,22848
+LU-TAX,2022,net wealth class,0,married,taxpayers,12476
+LU-TAX,2022,net wealth class,0-10000,unmarried,taxpayers,28277
+LU-TAX,2022,net wealth class,0-10000,married,taxpayers,5308
+LU-TAX,2022,net wealth class,10000-20000,unmarried,taxpayers,14653
+LU-TAX,2022,net wealth class,10000-20000,married,taxpayers,2900
+LU-TAX,2022,net wealth class,20000-50000,unmarried,taxpayers,26223
+LU-TAX,2022,net wealth class,20000-50000,married,taxpayers,6066
+LU-TAX,2022,net wealth class,50000-100000,unmarried,taxpayers,20921
+LU-TAX,2022,net wealth class,50000-100000,married,taxpayers,7362
+LU-TAX,2022,net wealth class,100000-200000,unmarried,taxpayers,17199
+LU-TAX,2022,net wealth class,100000-200000,married,taxpayers,10233
+LU-TAX,2022,net wealth class,200000-500000,unmarried,taxpayers,17766
+LU-TAX,2022,net wealth class,200000-500000,married,taxpayers,16417
+LU-TAX,2022,net wealth class,500000-1000000,unmarried,taxpayers,8550
+LU-TAX,2022,net wealth class,500000-1000000,married,taxpayers,11179
+LU-TAX,2022,net wealth class,1000000-2000000,unmarried,taxpayers,3918
+LU-TAX,2022,net wealth class,1000000-2000000,married,taxpayers,6511
+LU-TAX,2022,net wealth class,2000000-5000000,unmarried,taxpayers,1939
+LU-TAX,2022,net wealth class,2000000-5000000,married,taxpayers,3479
+LU-TAX,2022,net wealth class,5000000-,unmarried,taxpayers,879
+LU-TAX,2022,net wealth class,5000000-,married,taxpayers,1711
+LU-TAX,2023,net wealth class,0,unmarried,taxpayers,22911
+LU-TAX,2023,net wealth class,0,married,taxpayers,12252
+LU-TAX,2023,net wealth class,0-10000,unmarried,taxpayers,28160
+LU-TAX,2023,net wealth class,0-10000,married,taxpayers,5153
+LU-TAX,2023,net wealth class,10000-20000,unmarried,taxpayers,14789
+LU-TAX,2023,net wealth class,10000-20000,married,taxpayers,2884
+LU-TAX,2023,net wealth class,20000-50000,unmarried,taxpayers,26207
+LU-TAX,2023,net wealth class,20000-50000,married,taxpayers,5950
+LU-TAX,2023,net wealth class,50000-100000,unmarried,taxpayers,21155
+LU-TAX,2023,net wealth class,50000-100000,married,taxpayers,7124
+LU-TAX,2023,net wealth class,100000-200000,unmarried,taxpayers,17684
+LU-TAX,2023,net wealth class,100000-200000,married,taxpayers,9993
+LU-TAX,2023,net wealth class,200000-500000,unmarried,taxpayers,18494
+LU-TAX,2023,net wealth class,200000-500000,married,taxpayers,16466
+LU-TAX,2023,net wealth class,500000-1000000,unmarried,taxpayers,9107
+LU-TAX,2023,net wealth class,500000-1000000,married,taxpayers,11488
+LU-TAX,2023,net wealth class,1000000-2000000,unmarried,taxpayers,4291
+LU-TAX,2023,net wealth class,1000000-2000000,married,taxpayers,6905
+LU-TAX,2023,net wealth class,2000000-5000000,unmarried,taxpayers,2105
+LU-TAX,2023,net wealth class,2000000-5000000,married,taxpayers,3699
+LU-TAX,2023,net wealth class,5000000-,unmarried,taxpayers,950
+LU-TAX,2023,net wealth class,5000000-,married,taxpayers,1824
+LU2022,2005-2015,,20-34,,"share of individuals below zero, %",7.6
+LU2022,2005-2015,,35-49,,"share of individuals below zero, %",8.3
+LU2022,2005-2015,,50-64,,"share of individuals below zero, %",5.4
+LU2022,2005-2015,,65+,,"share of individuals below zero, %",1.1
+LU2022,2005-2015,,All,,"share of individuals below zero, %",5.7
+LU2022,2005-2015,,20-34,,"share of individuals at zero, %",12.6
+LU2022,2005-2015,,35-49,,"share of individuals at zero, %",6.7
+LU2022,2005-2015,,50-64,,"share of individuals at zero, %",6.2
+LU2022,2005-2015,,65+,,"share of individuals at zero, %",5.7
+LU2022,2005-2015,,All,,"share of individuals at zero, %",8.6
+LU2022,2005-2015,,20-34,,mean net wealth CHF,49435
+LU2022,2005-2015,,35-49,,mean net wealth CHF,208891
+LU2022,2005-2015,,50-64,,mean net wealth CHF,383362
+LU2022,2005-2015,,65+,,mean net wealth CHF,544723
+LU2022,2005-2015,,All,,mean net wealth CHF,277740
+LU2022,2005-2015,,All,,10th percentile CHF,0
+LU2022,2005-2015,,All,,median CHF,57038
+LU2022,2005-2015,,All,,90th percentile CHF,524405
+LU2022,2005-2015,,All,,99th percentile CHF,3000000
+LU2022,2005-2015,,All,,share of the richest 1%,0.353
+LU2022,2005-2015,,All,,share of the richest 10%,0.69
+BBL-2025-356,,,Certificates of loss,,"estimated volume, CHF billion",20
+BBL-2025-356,,,Certificates of loss,,"private persons with at least one, %",6
+BBL-2025-356,,,Certificates of loss,,"never repaid, % (collection firms' association)",60
+BM-2022,2017,,Top 1%,,"tax data as published, %",43.5
+BM-2022,2017,,Top 1%,,"after their adjustments, %",27.5
+BRULHART-A,2005-2015,,Lucerne,,"taxpayer-years with net wealth above zero, %",79.6
+BRULHART-A,2005-2015,,Bern,,"taxpayer-years with net wealth above zero, %",75.8
+ESTV-2022,2005,,All,,"taxpayers with no positive net wealth, %",26.6
+ESTV-2022,2018,,All,,"taxpayers with no positive net wealth, %",23.8
+BILANZ-300,2023,,rich list,,entries (individuals and families),300
+BILANZ-300,2023,,rich list,,"wealth, CHF billion",795.025
+BILANZ-300,2023,,rich list,,"entry, CHF million",100
+ESTV-NEWS,2022,,Top 1%,,"share of taxable net wealth, %",45.8
+ESTV-NEWS,2023,,Top 1%,,"share of taxable net wealth, %",45.9
+ESTV-2022,2005,,Top 1%,,"share of taxable net wealth, %",38
+ESTV-2022,2018,,Top 1%,,"share of taxable net wealth, %",44
+BFS-POP,2023,,All,,permanent residents at 31 December,8962300

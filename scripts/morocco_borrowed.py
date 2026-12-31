@@ -37,6 +37,8 @@ def shares():
             groups = {g["key"]: g["estimate"][1] for g in d["groups"]}
             average = inequality_pages.average_wealth(bottom[slug], fifths)
             out[slug] = tuple(100 * groups[k] / (10 * average) if k in groups else None for k in ("tenth1", "tenth2"))
+    # Switzerland's second tenth is zero because its tax statistic floors the bottom, not because anything measured it
+    out["switzerland"] = (out["switzerland"][0], None)
     return out
 
 

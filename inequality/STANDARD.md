@@ -15,7 +15,8 @@ debts, car loans included.
 - Unit: **adults** aged 20 and over, each with an equal share of their household's wealth and debts. Where a source publishes only household
   or family figures, say so; convert them only by a stated method, marked as ours, and keep the source's figure beside it. Thresholds and
   amounts at the top stay in the unit of the source or the tax. Countries not yet converted still show the source's unit. Household tables are converted with `scripts/per_adult.py`, which
-  `scripts/test_per_adult.py` tests against household records.
+  `scripts/test_per_adult.py` tests against household records. Where the source counts taxpayers and nothing says who
+  lives with whom (Switzerland), only married couples are split, and the country's files say so.
 - Year: the date the wealth is measured.
 
 ## Groups

@@ -90,6 +90,16 @@ def norway():
             yield row("norway", year, t, adults, mean, share, adults * mean / 1e6)
 
 
+def switzerland():
+    """Switzerland, 2003-2023: tenths of adults, married couples split, from the wealth tax statistic's classes by scripts/switzerland_tenths.py
+    (inequality/switzerland/figures.csv, filled by scripts/dossier_switzerland.py). Debts beyond assets are zero here, as the statistic enters
+    them; the certificates of loss are in adjustments.csv. The households column holds the number of adults."""
+    import switzerland_tenths
+    for year, tenths in switzerland_tenths.results(switzerland_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("switzerland", year, t, adults, mean, share, adults * mean / 1e6)
+
+
 def netherlands():
     base = "https://opendata.cbs.nl/ODataApi/odata/83835NED/"
     classes = {x["Key"]: x["Title"] for x in get(base + "Vermogensklassen")["value"]}
@@ -346,7 +356,7 @@ def pakistan():
 
 
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia, philippines, pakistan)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia, philippines, pakistan, switzerland)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

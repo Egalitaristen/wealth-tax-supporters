@@ -36,22 +36,24 @@ def percent(value, digits=1):
     return number(value, 2 if value and abs(value) < 1 else digits) + "%"
 
 
-UNITS = {"households": "Households", "adults": "Adults, household split among all", "adults, couples only": "Adults, split between head and spouse only"}
+UNITS = {"households": "Households", "adults": "Adults, household split among all", "adults, couples only": "Adults, split between head and spouse only",
+         "taxpayers": "Taxpayers, a married couple once"}
 # how the counts above set amounts are headed: unit -> (first column, count column)
 ABOVE = {"households": ("Households above, {cur}", "Households"), "adults": ("Adults above, {cur}", "Adults"),
-         "individuals, taxable values": ("People above, {cur} of taxable value", "People")}
+         "taxpayers": ("Taxpayers above, {cur}", "Taxpayers"), "individuals, taxable values": ("People above, {cur} of taxable value", "People"),
+         "rich-list entries": ("Rich-list entries above, {cur}", "Entries")}
 NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%"}
 
 
 def top_block(country, top, year, label):
     """The richest groups and the counts above set amounts, each in the unit its figures come in."""
     cur, out = country["currency"], []
-    for unit in ("adults", "households"):
+    for unit in ("adults", "households", "taxpayers"):
         rows = [r for r in top if r["year"] == year and r["kind"] == "group" and r["unit"] == unit]
         if not rows:
             continue
         counted = any(r["records"] for r in rows)
-        last = ("Survey records" if counted else "Adults" if unit == "adults" else "Households", "How we know")
+        last = ("Survey records" if counted else unit.capitalize(), "How we know")
         head = [f"Group of {unit}", "Share of all net wealth", f"Begins at, {cur} per {unit[:-1]}", last[0]] + ([] if counted else [last[1]])
         out.append(table(head, [
             [NAMED[r["name"]], percent(r["share_pct"]) if r["share_pct"] else "not measured",
@@ -105,14 +107,15 @@ def blocks(folder):
         ["Poorest half", *(percent(sum(share(g, y=y) for g in tenths[:5])) for y in years), percent(wid["p0p50", wid_year])],
         ["Richest tenth", *(percent(share("tenth 10", y=y)) for y in years), percent(wid["p90p100", wid_year])],
         ["Richest 1%", *(richest_1[y] for y in years), percent(wid["p99p100", wid_year])]])
-    headline += "\n\nWID counts adults with a couple's wealth split equally. Ours splits a household's wealth among all its adults. Ranges are deep to shallow."
+    headline += "\n\n" + country.get("unit_note", "WID counts adults with a couple's wealth split equally. Ours splits a household's wealth among all its "
+                                        "adults. Ranges are deep to shallow.")
 
     span = lambda deep, shallow: f"{number(deep)} to {number(shallow)}" if deep != shallow else ""
     ten = table(["Tenth of adults", f"{cur} per adult", "Range", "Share of all net wealth"],
                 [[g.split()[1], number(mean(g)), span(mean(g, case="deepest"), mean(g, case="shallowest")), percent(share(g))] for g in tenths])
 
     unit_rows = [[name, percent(share("tenth 1", unit)), percent(sum(share(g, unit) for g in tenths[:5])), percent(share("tenth 10", unit))]
-                 for unit, name in UNITS.items() if (year, unit, "tenth 1", "percent of all net wealth") in ours]
+                 for unit, name in {**UNITS, **country.get("unit_names", {})}.items() if (year, unit, "tenth 1", "percent of all net wealth") in ours]
     unit_rows.append([f"WID, {wid_year}", percent(wid["p0p10", wid_year]), percent(wid["p0p50", wid_year]), percent(wid["p90p100", wid_year])])
     units = table(["Share of all net wealth", "Poorest tenth", "Poorest half", "Richest tenth"], unit_rows)
 
