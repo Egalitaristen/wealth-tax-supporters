@@ -367,7 +367,7 @@ def results(rows):
         for i, g in enumerate(TENTHS):
             if year == 2025:
                 deep[i + 1] = (homes[i], at("-adults", g, "share of all loans") / 100)
-            mean = lambda step, d, c: estimate.append((year, "adults", g, "rupees", step, round(d), round(c), round(c)))
+            mean = lambda step, d, c: estimate.append((year, "adults", g, "amount", step, round(d), round(c), round(c)))
             mean("Records as counted", central[i], central[i])
             if year == 2025:
                 mean(HOMES_STEP, -homes[i], 0)
@@ -377,9 +377,9 @@ def results(rows):
             share = lambda means: round(100 * means[i] * adults[i] / (whole(central) + (means[i] - central[i]) * adults[i]), 3)
             estimate.append((year, "adults", g, "percent of all net wealth", "Our estimate", share(low), share(central), share(central)))
             households = [at("", t, "net worth, all households of the group") for t in TENTHS]
-            estimate.append((year, "households", g, "rupees", "Our estimate", "", round(at("", g, "net worth")), ""))
+            estimate.append((year, "households", g, "amount", "Our estimate", "", round(at("", g, "net worth")), ""))
             estimate.append((year, "households", g, "percent of all net wealth", "Our estimate", "", round(100 * households[i] / sum(households), 3), ""))
-            estimate.append((year, "adults, couples only", g, "rupees", "Our estimate", "", round(at("-couples", g, "net worth")), ""))
+            estimate.append((year, "adults, couples only", g, "amount", "Our estimate", "", round(at("-couples", g, "net worth")), ""))
             estimate.append((year, "adults, couples only", g, "percent of all net wealth", "Our estimate", "", round(at("-couples", g, "share of all net worth"), 3), ""))
 
         survey = "survey records"
@@ -387,8 +387,8 @@ def results(rows):
             records = int(at("-adults", name, "household records"))
             seen = records >= FEWEST
             top.append(dict(year=year, unit="adults", kind="group", name=name, case="central", units_above=round(at("-adults", name, "adults")) if seen else "",
-                            excess_rupees="", share_pct=at("-adults", name, "share of all net worth") if seen else "",
-                            begins_at_rupees=round(at("-adults", name, "net worth where the group begins")) if seen else "", records=records,
+                            excess="", share_pct=at("-adults", name, "share of all net worth") if seen else "",
+                            begins_at=round(at("-adults", name, "net worth where the group begins")) if seen else "", records=records,
                             evidence=survey if seen else f"not measured: fewer than {FEWEST} records"))
         for line in LINES:
             for suffix, case in (("", "central"), (", homes as answered", "low")):
@@ -396,17 +396,17 @@ def results(rows):
                 if key not in value:
                     continue
                 top.append(dict(year=year, unit="households", kind="amount", name=f"{line:.0f}", case=case, units_above=round(value[key]),
-                                excess_rupees=round(at("-lines", f"above {line:.0f}{suffix}", "wealth in excess of the amount") * 1e6), share_pct="",
-                                begins_at_rupees="", records=int(at("-lines", f"above {line:.0f}{suffix}", "household records")), evidence=survey))
+                                excess=round(at("-lines", f"above {line:.0f}{suffix}", "wealth in excess of the amount") * 1e6), share_pct="",
+                                begins_at="", records=int(at("-lines", f"above {line:.0f}{suffix}", "household records")), evidence=survey))
     declared = [r for r in rows if r[0] == "FBR-2025"]
     for r in declared:
-        top.append(dict(year=int(r[1]), unit="individuals", kind="amount", name="10000000000", case="declared", units_above=int(float(r[5])), excess_rupees="",
-                        share_pct="", begins_at_rupees="", records="", evidence="tax returns, as quoted by the Federal Board of Revenue's chairman"))
+        top.append(dict(year=int(r[1]), unit="individuals", kind="amount", name="10000000000", case="declared", units_above=int(float(r[5])), excess="",
+                        share_pct="", begins_at="", records="", evidence="tax returns, as quoted by the Federal Board of Revenue's chairman"))
     return estimate, top, deep
 
 
 ESTIMATE_FIELDS = ["year", "unit", "group", "measure", "step", "deepest", "central", "shallowest"]
-TOP_FIELDS = ["year", "unit", "kind", "name", "case", "units_above", "excess_rupees", "share_pct", "begins_at_rupees", "records", "evidence"]
+TOP_FIELDS = ["year", "unit", "kind", "name", "case", "units_above", "excess", "share_pct", "begins_at", "records", "evidence"]
 
 
 def adjustment_rows(rows):

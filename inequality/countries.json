@@ -1,27 +1,4 @@
 {
- "norway": {
-  "name": "Norway",
-  "currency": "NOK",
-  "unit": "households",
-  "kind": "Registers, all households",
-  "source": "Statistics Norway, table 10318",
-  "url": "https://www.ssb.no/en/statbank/table/10318",
-  "licence": "CC BY 4.0",
-  "definitions": {
-   "Homes": "Counted, at estimated market value",
-   "Bank deposits": "Counted",
-   "Debt": "All debt in the tax return, including student debt",
-   "Cars and household goods": "Counted at tax value",
-   "Pensions": "Left out",
-   "Business shares": "Not yet checked",
-   "Cash": "Not stated",
-   "Source type": "Registers"
-  },
-  "caveats": [
-   "Statistics Norway's table 10320 puts every household below zero in one group, \"less than 250,000 kroner\".",
-   "Some household goods are inside the property figure at tax value and cannot be separated."
-  ]
- },
  "netherlands": {
   "name": "Netherlands",
   "currency": "EUR",

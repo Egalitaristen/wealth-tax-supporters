@@ -45,6 +45,15 @@ def wid_top(slug):
     return float(rows[0]["share_pct"]) if rows else None
 
 
+def wid_then(slug, year, history):
+    """Where WID's latest figures are not fit to compare, the year that is (country.json's wid_year), with our figures for it."""
+    if not year:
+        return None
+    theirs = {r["group"]: float(r["share_pct"]) for r in read(ROOT / "wid.csv") if r["country"] == slug and r["year"] == str(year)}
+    ours = next(h for h in history if h[0] == year)
+    return dict(year=year, poorest=ours[1], top10=ours[2], wid_poorest=theirs["p0p10"], wid_top10=theirs["p90p100"])
+
+
 def parts(slug, net_by_tenth):
     """What each tenth owns and owes, for the countries we model that record it. The debt rows are chosen so that each tenth adds up."""
     by = {}
@@ -108,7 +117,7 @@ def full_country(slug, c, wid):
                               basis=item["basis"], url=item["url"], bn=[round(-low, 4), round(-central, 4), round(-high, 4)]))
     # most countries adjust a published figure step by step; our models instead try choices around a central figure
     how_kind = "range" if all(abs(s["central"]) < 1 for s in steps) else "steps"
-    kind = "model" if c.get("modelled") else "tabulated" if c.get("computed") else "published"
+    kind = "model" if c.get("modelled") else "tabulated" if c.get("computed") else "converted" if c.get("converted") else "published"
     history = []
     for y in sorted(c["years"]):
         rows = c["narrow"].get(y) or c["years"][y]
@@ -123,7 +132,7 @@ def full_country(slug, c, wid):
                   published=[t[1] for t in c["years"][year]], history=history, parts=parts(slug, means) if kind == "model" else None,
                   about=c["kind"], source=c["source"], url=c["url"], licence=c["licence"], caveats=c["caveats"], definitions=c["definitions"],
                   removed=c.get("removed", "") if c["narrow"].get(year) else "", ranking=c.get("ranking", ""), latest=int(latest),
-                  modelled_note=c.get("model_note", ""))
+                  modelled_note=c.get("model_note", ""), wid_then=wid_then(slug, c.get("wid_year"), history))
     return summary, detail
 
 

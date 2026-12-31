@@ -57,7 +57,7 @@ def problems_of(folder):
         out += [f"source {s['id']}: no dataset called {i}" for i in (s["dataset_id"], *s["rests_on"].split(";")) if i and i not in datasets]
     tables = {r[0] for r in figures}
     known = {s["id"] for s in sources}
-    out += [f"table {t} has figures but no source row" for t in sorted(tables) if t not in known and t.split("-")[0] + "-" + t.split("-")[1] not in known]
+    out += [f"table {t} has figures but no source row" for t in sorted(tables) if t not in known and "-".join(t.split("-")[:2]) not in known]
     if not any(r[0] == folder.name for r in rows(ROOT / "wid.csv")[1:]):
         out.append("wid.csv has no rows for this country")
 

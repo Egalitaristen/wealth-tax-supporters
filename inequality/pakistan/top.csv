@@ -1,4 +1,4 @@
-year,unit,kind,name,case,units_above,excess_rupees,share_pct,begins_at_rupees,records,evidence
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
 2019,adults,group,top 10%,central,10347064,,52.8,2238571,2500,survey records
 2019,adults,group,top 1%,central,1034706,,18.96,9468750,240,survey records
 2019,adults,group,top 0.1%,central,,,,,25,not measured: fewer than 30 records

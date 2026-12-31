@@ -161,5 +161,8 @@
    "Needed to show revenue as a share of it",
    "Pakistan Bureau of Statistics; to be added with the revenue work"
   ]
- ]
+ ],
+ "fiscal_years": true,
+ "declared_when": "January 2025",
+ "top_note": "Amounts are counted by household, the survey's own unit; a tax would set its own. The low case leaves out homes the records give no value for. An amount with fewer than 30 records above it is left out."
 }

@@ -1,0 +1,170 @@
+{
+ "code": "NO",
+ "name": "Norway",
+ "grade": "B",
+ "script": "norway_tenths",
+ "currency": "NOK",
+ "unit": "adults",
+ "kind": "Registers covering every household, published by household and converted by us to adults",
+ "converted": true,
+ "wid_year": 2022,
+ "source": "Statistics Norway, tables 10318 and 14975 (our conversion to adults)",
+ "url": "https://www.ssb.no/en/statbank/table/10318",
+ "licence": "CC BY 4.0",
+ "definitions": {
+  "Homes": "Counted, at estimated market value",
+  "Bank deposits": "Counted",
+  "Debt": "All debt in the tax return, including student debt",
+  "Cars and household goods": "Counted at tax value",
+  "Pensions": "Left out",
+  "Business shares": "Not yet checked",
+  "Cash": "Not stated",
+  "Source type": "Registers"
+ },
+ "caveats": [
+  "Statistics Norway ranks households. The tenths of adults are our conversion: on Italian and Mexican records the same steps come within half a point of the true share of the poorest half, each time a little low.",
+  "2010-2015 use the mix of household types of 2016.",
+  "Some household goods are inside the property figure at tax value and cannot be separated."
+ ],
+ "top_note": "Adults and households are at estimated market values. The last table is what the tax sees: people aged 17 and over, one by one, at taxable value, where a home counts at a quarter of its market value (70% of the part above NOK 10 million) and shares at 80% (2024 rules). The amounts include the two lines of the 2024 wealth tax, NOK 1.7 million and NOK 20 million.",
+ "mapping": [
+  [
+   "Homes",
+   "Counted at market value",
+   "Primary and secondary dwellings at estimated market value",
+   "None",
+   ""
+  ],
+  [
+   "Other property",
+   "Counted at market value",
+   "Commercial property, forests and farms at market value; other real estate at tax value",
+   "Some real estate at tax value",
+   "Understates wealth, mostly higher up"
+  ],
+  [
+   "Deposits",
+   "Counted",
+   "Counted",
+   "None",
+   ""
+  ],
+  [
+   "Securities and funds",
+   "Counted at market value",
+   "Tax values adjusted up to estimated market value",
+   "None found",
+   ""
+  ],
+  [
+   "Unlisted shares",
+   "Counted at market value",
+   "Not named on the statistics page",
+   "Not checked",
+   "Would understate the top if at book value"
+  ],
+  [
+   "Cars",
+   "Counted at market value",
+   "Movable property at tax value, inside real capital",
+   "Tax value, and not separable",
+   "Direction and size not checked"
+  ],
+  [
+   "Leased cars",
+   "Not an asset; commitment recorded separately",
+   "Not in the tables we read",
+   "Not recorded",
+   "None on the headline"
+  ],
+  [
+   "Household goods",
+   "Left out",
+   "Movable property at tax value, inside real capital",
+   "Included and not separable",
+   "Lifts the bottom and middle slightly"
+  ],
+  [
+   "Cash",
+   "Counted",
+   "Not mentioned",
+   "Not counted, as far as stated",
+   "Very small"
+  ],
+  [
+   "Pensions",
+   "Left out",
+   "Not included",
+   "None",
+   ""
+  ],
+  [
+   "Debt",
+   "All debts",
+   "All liabilities in the tax return, study debt and unsecured debt shown separately",
+   "Informal debt only if reported",
+   "Small"
+  ],
+  [
+   "Unpaid tax",
+   "Deducted",
+   "Not named in the definition of debt",
+   "We take it off",
+   "NOK 1,750 an adult, spread evenly"
+  ],
+  [
+   "Unit",
+   "Adults, each with an equal share",
+   "Household",
+   "Converted by us, using household types by wealth quarter",
+   "The poorest half's share is 3.5% by household and 4.7% by adult (2024)"
+  ]
+ ],
+ "gaps": [
+  [
+   "Exact figures per adult",
+   "The conversion is modelled",
+   "Statistics Norway (custom table, or approved researchers); the Luxembourg Wealth Study (registration)"
+  ],
+  [
+   "Households by type inside each tenth, not quarter",
+   "Would tighten the conversion",
+   "Statistics Norway"
+  ],
+  [
+   "The top 0.01% and amounts above about NOK 100 million at market value",
+   "Extrapolated",
+   "Statistics Norway's records"
+  ],
+  [
+   "Assets and debts by tenth, not quarter",
+   "Debt types inside the poorest tenth",
+   "Statistics Norway"
+  ],
+  [
+   "Cars separately, and how their tax value compares with market value",
+   "Cars count, and their value matters at the bottom",
+   "Statistics Norway, the Tax Administration"
+  ],
+  [
+   "How many households lease, and what they owe on leases",
+   "To record leasing beside the headline",
+   "Not yet searched"
+  ],
+  [
+   "Valuation of unlisted shares",
+   "Could raise the top's share",
+   "Statistics Norway"
+  ],
+  [
+   "Unpaid tax of individuals, by year",
+   "A press figure of 2026 stands in",
+   "Tax Administration"
+  ],
+  [
+   "GDP for the year",
+   "Needed to show revenue as a share of it",
+   "Statistics Norway; to be added with the revenue work"
+  ]
+ ]
+}

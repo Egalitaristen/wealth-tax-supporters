@@ -1994,12 +1994,13 @@ const WI_EVIDENCE = {measured: ['Measured', 'Official figures, or our count of s
   estimate: ['Survey, adjusted', 'A household survey brought to our standard, with debts it misses added'],
   model: ['Model', 'Built from surveys and national totals where household records are missing or closed']};
 const WI_KINDS = {published: 'Published by the statistics office and shown as published, with our adjustments to the bottom where we have them.',
+  converted: 'Published by the statistics office for households and converted by us to adults, with our adjustments to the bottom.',
   tabulated: 'Our count of the country’s survey or tax records.', estimate: 'Our estimate from a household survey, brought to our standard.',
   model: 'Our model: the household records needed are missing or closed, so households are built from surveys and national totals.'};
 // A model of the bottom alone builds no households: it borrows a shape, or works from a survey's published limits.
 const WI_BOTTOM_MODEL = 'Our model: we have no net wealth by tenth for this country that we can use, so the two poorest tenths are worked out from other evidence.';
 const WI_METRICS = {
-  poorest: {label: 'Poorest tenth', what: 'Share of all net wealth held by the poorest tenth of households. Below zero means they owe more than they own.', get: c => c.poorest, wid: c => c.wid_poorest, dir: 1},
+  poorest: {label: 'Poorest tenth', what: 'Share of all net wealth held by the poorest tenth of households, or of adults where we count per adult. Below zero means they owe more than they own.', get: c => c.poorest, wid: c => c.wid_poorest, dir: 1},
   half: {label: 'Poorest half', what: 'Share of all net wealth held by the poorest half of households.', get: c => c.bottom_half, wid: null, dir: 1},
   top: {label: 'Richest tenth', what: 'Share of all net wealth held by the richest tenth of households.', get: c => c.top10, wid: c => c.wid_top10, dir: -1},
 };
@@ -2271,7 +2272,8 @@ function wiLine(el, points, colour, label) {
 }
 
 // ---------- one country ----------
-const wiSteps = c => c.coverage === 'tenths' && c.steps.length ? [{label: 'Source figure', central: c.start}, ...c.steps] : c.steps;
+const wiStart = c => c.kind === 'converted' ? 'Converted to adults' : 'Source figure';  // where the steps start
+const wiSteps = c => c.coverage === 'tenths' && c.steps.length ? [{label: wiStart(c), central: c.start}, ...c.steps] : c.steps;
 function wiHow(c) {
   if (!c.steps.length) return '';
   const cur = c.currency;
@@ -2290,7 +2292,7 @@ function wiHow(c) {
   const steps = wiSteps(c).map((h, i) => { const from = i ? at : 0; at = from + h.central; return {label: h.label, note: h.note, from, to: at, v: h.central, first: !i}; });
   steps.push({label: 'Our estimate', from: 0, to: at, v: at, total: true});
   const lo = Math.min(0, ...steps.flatMap(s => [s.from, s.to])), hi = Math.max(0, ...steps.flatMap(s => [s.from, s.to])), x = v => (v - lo) / (hi - lo || 1) * 100;
-  return `<h2>How the poorest tenth’s figure is built</h2><p>Each step from the source’s own figure to ours, per ${c.unit === 'adults' ? 'adult' : 'household'}.</p>
+  return `<h2>How the poorest tenth’s figure is built</h2><p>Each step from ${c.kind === 'converted' ? 'the source’s households, converted to adults,' : 'the source’s own figure'} to ours, per ${c.unit === 'adults' ? 'adult' : 'household'}.</p>
     <div class="wx-box"><div class="wx-steps">${steps.map(s => `<span>${s.total ? `<b>${esc(s.label)}</b>` : esc(s.label)}</span>
       <span class="wx-track"${s.note ? ` data-tip="${esc(`${s.label}|${s.note}`)}"` : ''}><i class="wx-zero" style="left:${x(0)}%"></i><i class="wx-bar ${s.to < s.from ? 'neg' : 'pos'}" style="left:${x(Math.min(s.from, s.to))}%;width:${Math.max(Math.abs(x(s.to) - x(s.from)), .5)}%"></i></span>
       <span class="wx-num">${s.total || s.first ? wiShort(s.v, cur) : (s.v > 0 ? '+' : '') + wiShort(s.v, cur)}</span>`).join('')}</div></div>`;
@@ -2311,7 +2313,7 @@ function wiStepTable(c) {
     return (v < 0 ? '−' : '') + new Intl.NumberFormat('en-GB', {style: 'currency', currency: cur, minimumFractionDigits: 2, maximumFractionDigits: 2}).format(Math.abs(v) / (tn ? 1e12 : 1e9)) + (tn ? 'tn' : 'bn'); };
   const start = c.start_total_m * 1e6, sum = [0, 1, 2].map(k => c.steps.reduce((t, s) => t + s.bn[k] * 1e9, start));
   return `<details class="wx-fold"><summary>Every step, with its source</summary><p class="fine">Totals for the whole tenth.</p><div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Step</th><th scope="col">Shallowest</th><th scope="col">Central</th><th scope="col">Deepest</th><th scope="col">Basis</th></tr></thead><tbody>
-    <tr><th scope="row">Source figure</th>${[0, 1, 2].map(() => `<td>${bn(start)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
+    <tr><th scope="row">${wiStart(c)}</th>${[0, 1, 2].map(() => `<td>${bn(start)}</td>`).join('')}<td>${esc(c.source)}</td></tr>
     ${c.steps.map(it => `<tr><th scope="row">${esc(it.label)}</th>${it.bn.map(v => `<td>${v > 0 ? '+' : ''}${bn(v * 1e9)}</td>`).join('')}<td class="wx-note">${it.basis === 'assumption' ? '<b>Assumption.</b> ' : ''}${esc(it.note)}${it.url ? it.url.split('|').map((u, k) => ` <a href="${esc(u)}" rel="noopener">Source ${k + 1}</a>`).join('') : ''}</td></tr>`).join('')}
     <tr><th scope="row">Our estimate</th>${sum.map(v => `<td><b>${bn(v)}</b></td>`).join('')}<td></td></tr></tbody></table></div></details>`;
 }
@@ -2344,12 +2346,12 @@ function wiCountry(index, c, here) {
       <div class="wx-legend">${WI_PARTS.map(([, l, col]) => `<span><i class="wx-sw" style="background:${col}"></i>${l}</span>`).join('')}<span><i class="wx-sw" style="background:var(--signal)"></i>Debts</span><span><i class="wx-widkey"></i>Net wealth</span>
         <span class="wx-seg" role="group"><button type="button" class="chip on" data-parts="5" aria-pressed="true">Poorest five</button><button type="button" class="chip" data-parts="10" aria-pressed="false">All ten</button></span></div>
       <div class="wx-box"><div id="wx-parts"></div></div></section>` : ''}
-    ${c.history.length > 1 ? `<section class="wx-block"><h2>Over time</h2><p>Figures as the source counts them${c.removed ? ', to our standard' : ''}. Each chart has its own scale.</p>
+    ${c.history.length > 1 ? `<section class="wx-block"><h2>Over time</h2><p>${c.kind === 'converted' ? 'The source’s households, converted to adults' : `Figures as the source counts them${c.removed ? ', to our standard' : ''}`}. Each chart has its own scale.</p>
       <div class="wx-two"><div class="wx-box"><span class="kicker">Poorest tenth’s share</span><div id="wx-h1"></div></div><div class="wx-box"><span class="kicker">Richest tenth’s share</span><div id="wx-h2"></div></div></div></section>` : ''}
     ${c.steps.length ? `<section class="wx-block">${wiHow(c)}${wiStepTable(c)}</section>` : ''}
     <section class="wx-block"><h2>Against the World Inequality Database</h2>
-      <div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Share of all net wealth</th><th scope="col">Ours, ${c.year}</th><th scope="col">WID, 2025</th></tr></thead><tbody>
-      <tr><th scope="row">Poorest tenth</th><td>${wiPct(c.poorest)}</td><td>${wiPct(c.wid_poorest)}</td></tr><tr><th scope="row">Richest tenth</th><td>${wiPct(c.top10)}</td><td>${wiPct(c.wid_top10)}</td></tr></tbody></table></div>
+      <div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Share of all net wealth</th><th scope="col">Ours, ${c.year}</th>${c.wid_then ? `<th scope="col">Ours, ${c.wid_then.year}</th>` : ''}<th scope="col">WID, ${c.wid_then ? c.wid_then.year : 2025}</th></tr></thead><tbody>
+      ${[['Poorest tenth', 'poorest'], ['Richest tenth', 'top10']].map(([label, k]) => `<tr><th scope="row">${label}</th><td>${wiPct(c[k])}</td>${c.wid_then ? `<td>${wiPct(c.wid_then[k])}</td>` : ''}<td>${wiPct((c.wid_then || c)['wid_' + k])}</td></tr>`).join('')}</tbody></table></div>
       <p class="fine">WID ranks adults with a couple’s wealth split; our figures are for ${c.unit === 'adults' ? 'adults, with a household’s wealth split among all of them' : 'households'}.${c.files.differences ? ` <a href="${c.files.differences}" rel="noopener">What we found about the difference</a>.` : ''}</p></section>
     <section class="wx-block"><h2>Method and sources</h2>
       ${c.caveats.length ? `<ul class="wx-caveats">${c.caveats.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
