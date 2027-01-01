@@ -1,0 +1,67 @@
+{
+ "code": "NL",
+ "name": "Netherlands",
+ "grade": "B",
+ "script": "netherlands_tenths",
+ "currency": "EUR",
+ "unit": "adults",
+ "kind": "Registers covering all households, split among adults by us from the types of household",
+ "converted": true,
+ "source_unit": "households",
+ "split_note": "Every adult in a household holds an equal share of its wealth and debts. Pensions and household goods are left out; cars and debts the registers miss are added for the two poorest tenths in the latest year.",
+ "source": "Statistics Netherlands, household wealth by household type, 2006-2025 (registers; tables 83835NED and 71488ned), converted by us to adults",
+ "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83835NED/table",
+ "licence": "Reuse with attribution to CBS",
+ "definitions": {
+  "Homes": "Counted, at tax return or official (WOZ) value",
+  "Bank deposits": "Counted",
+  "Debt": "Includes student debt and consumer credit; credit cards, arrears and web-shop debts are missing and added by us",
+  "Cars and household goods": "Left out by Statistics Netherlands; cars added in our estimate",
+  "Pensions": "Left out",
+  "Business shares": "Counted, substantial holdings in private companies at their tax-book value",
+  "Cash": "Not counted",
+  "Source type": "Registers"
+ },
+ "caveats": [
+  "Statistics Netherlands publishes by household. The split into adults is ours, by type of household; its households and the population's adults agree closely.",
+  "Private companies are valued from their tax books. Raising the richest 0.1% of households to the level of the Quote 500 takes the richest 1% of adults from 22% to 26% in 2025.",
+  "Cars and unrecorded debts rest on assumptions and are added only to the two poorest tenths.",
+  "2025 is provisional."
+ ],
+ "series": true,
+ "wid_trace": "WID-recipe",
+ "wid_extra_step": false,
+ "wid_trace_year": 2021,
+ "wid_year_groups": ["poorest tenth", "bottom half", "top 10%"],
+ "wid_year": 2019,
+ "top_excess": "billion",
+ "list_head": "Top at Quote 500 level",
+ "unit_names": {
+  "adults": "Adults, household split among all",
+  "households": "Households"
+ },
+ "wid_note": "By its authors’ account WID’s Dutch series counts households and includes occupational pensions, and its years after 2019 repeat 2019’s. Our figures are for adults, with a household’s wealth split among all of them, without pensions.",
+ "unit_note": "WID's Dutch series counts households, not adults, whatever its label, and adds occupational pensions and life insurance. Ours is per adult, without pensions, with cars and missed debts added to the two poorest tenths in the latest year. Ranges are deep to shallow.",
+ "top_note": "Amounts are in euros of the year shown, without pensions. The main figures are the registers', split among adults; the registers value private companies from their tax books. The other column raises the richest 0.1% of households by half, the gap an ESB article (2026) finds between the Quote 500 and the registers at the same rank; its authors say this may be the office undervaluing, Quote overshooting, or both. For 2025, putting the Quote 500 in place of the richest 500 households instead would add about as much. Inside the registers' open class above EUR 1 million, the figures are a fitted curve.",
+ "mapping": [
+  ["Homes", "Counted at market value", "Own home at tax-return value or official WOZ value", "WOZ value dates from a year earlier", "Small"],
+  ["Other property", "Counted at market value", "Counted", "Valuation method not stated", ""],
+  ["Deposits and securities", "Counted", "Bank balances, foreign ones included, and listed shares at market value", "None", ""],
+  ["Business and substantial holdings", "Counted at market value", "From the companies' tax books; their property at market value", "Private companies not at sale value", "Understates the top"],
+  ["Cars", "Counted at market value", "Left out", "Missing", "Added to the two poorest tenths"],
+  ["Household goods, art, jewellery", "Left out of headline", "Left out", "None", ""],
+  ["Pensions", "Left out of headline", "Left out", "None", ""],
+  ["Debts", "All debts", "Mortgages, consumer credit, overdrafts, tax, benefit, care and student debt", "Cards, arrears and web-shop debts missing", "Added to the two poorest tenths"],
+  ["Unit", "Adults, each with an equal share", "Households, by type", "Converted by us", "Little change to the shares"],
+  ["The very rich", "Included", "All residents are in the registers", "Their companies at tax-book value", "Richest 1% 22%, or 26% at Quote 500 level (2025)"]
+ ],
+ "gaps": [
+  ["Market value of private companies", "The largest part of the very richest households' wealth, and what a wealth tax would have to value", "No one publishes it; Statistics Netherlands holds the tax books"],
+  ["Car ownership and value by wealth tenth", "The largest judgement at the bottom", "Statistics Netherlands (vehicle and wealth registers can be linked; custom table)"],
+  ["Arrears, card and pay-later debt by wealth tenth", "The other judgement", "Statistics Netherlands, AFM, DNB Household Survey"],
+  ["Which adult in a household owns what", "We share everything equally", "Statistics Netherlands microdata (approved researchers)"],
+  ["Art, jewellery, yachts, cash, crypto, foundations, wealth hidden abroad", "Missing at the top", "Not recorded; amnesty studies cover part of the hidden wealth"],
+  ["Lease commitments by wealth", "To record leasing beside the headline", "BKR"],
+  ["Limits between tenths per adult, and finer groups", "For revenue estimates at thresholds", "Statistics Netherlands microdata"]
+ ]
+}
