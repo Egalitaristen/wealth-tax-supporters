@@ -16,7 +16,6 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent.parent / "inequality" / "tenths.csv"
 FIELDS = ["country", "year", "tenth", "households", "mean", "share_pct", "total_m", "basis"]
 # basis is empty for the source's own definition of net wealth; "narrow" leaves out account-type retirement savings (cars stay in)
-SCF = "https://www.federalreserve.gov/econres/files/scfp{year}excel.zip"
 
 
 def get(url, query=None):
@@ -67,17 +66,14 @@ def tenths_of(records):
     return weight, total
 
 
-def united_states(year=2025):
-    request = urllib.request.Request(SCF.format(year=year), headers={"User-Agent": "household-wealth-fetch/1.0"})  # the Fed refuses the library default
-    with urllib.request.urlopen(request, timeout=120) as r:
-        archive = zipfile.ZipFile(io.BytesIO(r.read()))
-    name = next(n for n in archive.namelist() if n.lower().endswith(".csv"))
-    with archive.open(name) as f:  # five rows per family (the survey's implicates), each carrying a fifth of its weight
-        families = [(float(x["NETWORTH"]), float(x["RETQLIQ"]), float(x["WGT"])) for x in csv.DictReader(io.TextIOWrapper(f, "utf-8"))]
-    for basis, records in (("", [(net, w) for net, _, w in families]), ("narrow", [(net - retirement, w) for net, retirement, w in families])):
-        weight, total = tenths_of(records)
-        for i in range(10):
-            yield row("united-states", year, i + 1, weight[i], total[i] / weight[i], 100 * total[i] / sum(total), total[i] / 1e6, basis)
+def united_states():
+    """The United States, 1989-2025: tenths of adults, split from the Survey of Consumer Finances' records by scripts/dossier_us.py and
+    completed by scripts/us_tenths.py, with the Forbes 400 in the richest tenth. In dollars of 2025. The households column holds the
+    number of adults."""
+    import us_tenths
+    for year, tenths in us_tenths.results(us_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("united-states", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def norway():

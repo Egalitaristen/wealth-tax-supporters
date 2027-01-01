@@ -1,0 +1,159 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+1989,adults,group,top 10%,central,16270153,,68.33,461742,994,survey records plus the Forbes 400
+1989,adults,group,top 5%,central,8135077,,55.45,888980,767,survey records plus the Forbes 400
+1989,adults,group,top 1%,central,1627015,,31.6,2978995,410,survey records plus the Forbes 400
+1989,adults,group,top 0.1%,central,162702,,12.42,13073869,175,survey records plus the Forbes 400
+1989,adults,group,top 0.01%,central,16270,,5.32,42627903,53,survey records plus the Forbes 400
+1989,families,group,top 10%,central,9302010,,69.52,794802,1003,survey records plus the Forbes 400
+1989,families,group,top 5%,central,4651005,,57.0,1526525,771,survey records plus the Forbes 400
+1989,families,group,top 1%,central,930201,,32.81,5196999,440,survey records plus the Forbes 400
+1989,families,group,top 0.1%,central,93020,,13.01,23719175,188,survey records plus the Forbes 400
+1989,families,group,top 0.01%,central,9302,,5.83,76250569,60,survey records plus the Forbes 400
+1992,adults,group,top 10%,central,15865056,,68.04,431849,1366,survey records plus the Forbes 400
+1992,adults,group,top 5%,central,7932528,,55.7,757125,1113,survey records plus the Forbes 400
+1992,adults,group,top 1%,central,1586506,,32.47,2826077,682,survey records plus the Forbes 400
+1992,adults,group,top 0.1%,central,158651,,13.58,11395643,343,survey records plus the Forbes 400
+1992,adults,group,top 0.01%,central,15865,,5.99,44331356,118,survey records plus the Forbes 400
+1992,families,group,top 10%,central,9591762,,69.46,655313,1406,survey records plus the Forbes 400
+1992,families,group,top 5%,central,4795881,,57.51,1249970,1139,survey records plus the Forbes 400
+1992,families,group,top 1%,central,959176,,33.86,4686281,705,survey records plus the Forbes 400
+1992,families,group,top 0.1%,central,95918,,14.13,20243729,362,survey records plus the Forbes 400
+1992,families,group,top 0.01%,central,9592,,6.2,74905218,128,survey records plus the Forbes 400
+1995,adults,group,top 10%,central,16220297,,70.16,377761,1473,survey records plus the Forbes 400
+1995,adults,group,top 5%,central,8110149,,59.47,695125,1178,survey records plus the Forbes 400
+1995,adults,group,top 1%,central,1622030,,38.76,2632573,705,survey records plus the Forbes 400
+1995,adults,group,top 0.1%,central,162203,,15.88,17995711,272,survey records plus the Forbes 400
+1995,adults,group,top 0.01%,central,16220,,5.87,52589897,110,survey records plus the Forbes 400
+1995,families,group,top 10%,central,9901046,,71.38,615729,1507,survey records plus the Forbes 400
+1995,families,group,top 5%,central,4950523,,60.67,1145992,1212,survey records plus the Forbes 400
+1995,families,group,top 1%,central,990105,,39.77,4319335,741,survey records plus the Forbes 400
+1995,families,group,top 0.1%,central,99010,,16.59,27546239,294,survey records plus the Forbes 400
+1995,families,group,top 0.01%,central,9901,,6.33,92518587,118,survey records plus the Forbes 400
+1998,adults,group,top 10%,central,16957716,,71.3,464433,1418,survey records plus the Forbes 400
+1998,adults,group,top 5%,central,8478858,,60.8,832987,1143,survey records plus the Forbes 400
+1998,adults,group,top 1%,central,1695772,,38.43,3751184,663,survey records plus the Forbes 400
+1998,adults,group,top 0.1%,central,169577,,16.39,16770978,316,survey records plus the Forbes 400
+1998,adults,group,top 0.01%,central,16958,,7.73,69525305,98,survey records plus the Forbes 400
+1998,families,group,top 10%,central,10254884,,72.63,767437,1447,survey records plus the Forbes 400
+1998,families,group,top 5%,central,5127442,,62.05,1451865,1164,survey records plus the Forbes 400
+1998,families,group,top 1%,central,1025488,,39.71,6619994,673,survey records plus the Forbes 400
+1998,families,group,top 0.1%,central,102549,,17.08,30509522,328,survey records plus the Forbes 400
+1998,families,group,top 0.01%,central,10255,,7.64,130067245,99,survey records plus the Forbes 400
+2001,adults,group,top 10%,central,17761987,,72.26,626564,1431,survey records plus the Forbes 400
+2001,adults,group,top 5%,central,8880994,,60.92,1165647,1140,survey records plus the Forbes 400
+2001,adults,group,top 1%,central,1776199,,36.24,5196770,694,survey records plus the Forbes 400
+2001,adults,group,top 0.1%,central,177620,,14.16,19535694,348,survey records plus the Forbes 400
+2001,adults,group,top 0.01%,central,17762,,6.05,77203846,99,survey records plus the Forbes 400
+2001,families,group,top 10%,central,10649581,,73.5,1021208,1456,survey records plus the Forbes 400
+2001,families,group,top 5%,central,5324790,,62.23,1932455,1188,survey records plus the Forbes 400
+2001,families,group,top 1%,central,1064958,,37.88,9407692,719,survey records plus the Forbes 400
+2001,families,group,top 0.1%,central,106496,,14.55,34897044,369,survey records plus the Forbes 400
+2001,families,group,top 0.01%,central,10650,,6.29,141216874,108,survey records plus the Forbes 400
+2004,adults,group,top 10%,central,19118776,,72.41,660314,1442,survey records plus the Forbes 400
+2004,adults,group,top 5%,central,9559388,,61.08,1306873,1145,survey records plus the Forbes 400
+2004,adults,group,top 1%,central,1911878,,36.54,5247179,717,survey records plus the Forbes 400
+2004,adults,group,top 0.1%,central,191188,,14.86,20682118,378,survey records plus the Forbes 400
+2004,adults,group,top 0.01%,central,19119,,6.12,97124359,131,survey records plus the Forbes 400
+2004,families,group,top 10%,central,11210894,,73.01,1122363,1459,survey records plus the Forbes 400
+2004,families,group,top 5%,central,5605447,,61.96,1996592,1191,survey records plus the Forbes 400
+2004,families,group,top 1%,central,1121089,,38.36,9500533,748,survey records plus the Forbes 400
+2004,families,group,top 0.1%,central,112109,,15.28,40202666,384,survey records plus the Forbes 400
+2004,families,group,top 0.01%,central,11211,,6.24,159882785,145,survey records plus the Forbes 400
+2007,adults,group,top 10%,central,19909347,,74.24,688908,1487,survey records plus the Forbes 400
+2007,adults,group,top 5%,central,9954673,,63.31,1447960,1176,survey records plus the Forbes 400
+2007,adults,group,top 1%,central,1990935,,37.04,6341275,687,survey records plus the Forbes 400
+2007,adults,group,top 0.1%,central,199093,,15.71,24668988,353,survey records plus the Forbes 400
+2007,adults,group,top 0.01%,central,19909,,6.82,101679960,109,survey records plus the Forbes 400
+2007,families,group,top 10%,central,11610764,,75.19,1129048,1516,survey records plus the Forbes 400
+2007,families,group,top 5%,central,5805382,,64.98,2246508,1226,survey records plus the Forbes 400
+2007,families,group,top 1%,central,1161076,,38.86,11316322,720,survey records plus the Forbes 400
+2007,families,group,top 0.1%,central,116108,,16.71,46037355,373,survey records plus the Forbes 400
+2007,families,group,top 0.01%,central,11611,,7.11,196875195,113,survey records plus the Forbes 400
+2010,adults,group,top 10%,central,20525756,,77.13,598027,1510,survey records plus the Forbes 400
+2010,adults,group,top 5%,central,10262878,,65.38,1226397,1137,survey records plus the Forbes 400
+2010,adults,group,top 1%,central,2052576,,38.89,4728465,661,survey records plus the Forbes 400
+2010,adults,group,top 0.1%,central,205258,,16.54,21992929,311,survey records plus the Forbes 400
+2010,adults,group,top 0.01%,central,20526,,7.18,81186180,100,survey records plus the Forbes 400
+2010,families,group,top 10%,central,11760922,,78.16,1022371,1516,survey records plus the Forbes 400
+2010,families,group,top 5%,central,5880461,,66.31,2185587,1143,survey records plus the Forbes 400
+2010,families,group,top 1%,central,1176092,,40.49,8547109,686,survey records plus the Forbes 400
+2010,families,group,top 0.1%,central,117609,,17.12,38576112,328,survey records plus the Forbes 400
+2010,families,group,top 0.01%,central,11761,,7.7,141765760,117,survey records plus the Forbes 400
+2013,adults,group,top 10%,central,21200617,,78.63,530579,1506,survey records plus the Forbes 400
+2013,adults,group,top 5%,central,10600308,,67.39,1134288,1138,survey records plus the Forbes 400
+2013,adults,group,top 1%,central,2120062,,41.21,5076646,651,survey records plus the Forbes 400
+2013,adults,group,top 0.1%,central,212006,,18.39,21560251,315,survey records plus the Forbes 400
+2013,adults,group,top 0.01%,central,21201,,8.65,90351143,96,survey records plus the Forbes 400
+2013,families,group,top 10%,central,12253007,,79.58,887316,1545,survey records plus the Forbes 400
+2013,families,group,top 5%,central,6126504,,69.08,1930644,1165,survey records plus the Forbes 400
+2013,families,group,top 1%,central,1225301,,42.69,9103140,669,survey records plus the Forbes 400
+2013,families,group,top 0.1%,central,122530,,19.05,40302736,335,survey records plus the Forbes 400
+2013,families,group,top 0.01%,central,12253,,8.86,164717084,104,survey records plus the Forbes 400
+2016,adults,group,top 10%,central,21735912,,80.67,655720,1571,survey records plus the Forbes 400
+2016,adults,group,top 5%,central,10867956,,70.51,1378525,1187,survey records plus the Forbes 400
+2016,adults,group,top 1%,central,2173591,,45.07,6513134,686,survey records plus the Forbes 400
+2016,adults,group,top 0.1%,central,217359,,19.55,29077038,338,survey records plus the Forbes 400
+2016,adults,group,top 0.01%,central,21736,,9.15,146932405,90,survey records plus the Forbes 400
+2016,families,group,top 10%,central,12598170,,81.52,1104844,1592,survey records plus the Forbes 400
+2016,families,group,top 5%,central,6299085,,71.49,2340388,1224,survey records plus the Forbes 400
+2016,families,group,top 1%,central,1259817,,46.26,12149860,707,survey records plus the Forbes 400
+2016,families,group,top 0.1%,central,125982,,20.23,55037056,351,survey records plus the Forbes 400
+2016,families,group,top 0.01%,central,12598,,9.3,251059411,98,survey records plus the Forbes 400
+2019,adults,group,top 10%,central,21877055,,79.35,657901,1558,survey records plus the Forbes 400
+2019,adults,group,top 5%,central,10938528,,69.05,1405302,1197,survey records plus the Forbes 400
+2019,adults,group,top 1%,central,2187706,,42.83,6687474,684,survey records plus the Forbes 400
+2019,adults,group,top 0.1%,central,218771,,18.91,27520734,333,survey records plus the Forbes 400
+2019,adults,group,top 0.01%,central,21877,,9.13,113352776,92,survey records plus the Forbes 400
+2019,families,group,top 10%,central,12864243,,80.76,1032902,1619,survey records plus the Forbes 400
+2019,families,group,top 5%,central,6432122,,71.38,2328532,1245,survey records plus the Forbes 400
+2019,families,group,top 1%,central,1286424,,44.95,11761784,727,survey records plus the Forbes 400
+2019,families,group,top 0.1%,central,128642,,19.84,51772071,346,survey records plus the Forbes 400
+2019,families,group,top 0.01%,central,12864,,9.52,211881535,96,survey records plus the Forbes 400
+2022,adults,group,top 10%,central,22464916,,75.48,870419,1274,survey records plus the Forbes 400
+2022,adults,group,top 5%,central,11232458,,64.47,1801675,968,survey records plus the Forbes 400
+2022,adults,group,top 1%,central,2246492,,41.12,7078440,564,survey records plus the Forbes 400
+2022,adults,group,top 0.1%,central,224649,,19.43,35826645,255,survey records plus the Forbes 400
+2022,adults,group,top 0.01%,central,22465,,9.28,157163686,79,survey records plus the Forbes 400
+2022,families,group,top 10%,central,13130639,,76.81,1502582,1298,survey records plus the Forbes 400
+2022,families,group,top 5%,central,6565319,,66.24,3006258,1000,survey records plus the Forbes 400
+2022,families,group,top 1%,central,1313064,,42.39,12436516,585,survey records plus the Forbes 400
+2022,families,group,top 0.1%,central,131306,,20.29,64652868,268,survey records plus the Forbes 400
+2022,families,group,top 0.01%,central,13131,,9.54,286781867,86,survey records plus the Forbes 400
+2025,adults,group,top 10%,central,22990760,,74.45,1054205,1128,survey records plus the Forbes 400
+2025,adults,group,top 5%,central,11495380,,62.18,1994300,884,survey records plus the Forbes 400
+2025,adults,group,top 1%,central,2299076,,38.27,7268100,520,survey records plus the Forbes 400
+2025,adults,group,top 0.1%,central,229908,,18.42,35910500,222,survey records plus the Forbes 400
+2025,adults,group,top 0.01%,central,22991,,8.98,141369500,67,survey records plus the Forbes 400
+2025,families,group,top 10%,central,13496369,,76.46,1689850,1174,survey records plus the Forbes 400
+2025,families,group,top 5%,central,6748185,,64.63,3423000,925,survey records plus the Forbes 400
+2025,families,group,top 1%,central,1349637,,39.92,12703000,546,survey records plus the Forbes 400
+2025,families,group,top 0.1%,central,134964,,19.13,60772700,245,survey records plus the Forbes 400
+2025,families,group,top 0.01%,central,13496,,9.29,265251300,65,survey records plus the Forbes 400
+2025,families,amount,500000,central,36342151,106555613646390,,,1828,survey records plus the Forbes 400
+2025,families,amount,500000,low,36341751,99955813646390,,,1828,survey records alone
+2025,families,amount,1000000,central,20938062,92951340011136,,,1412,survey records plus the Forbes 400
+2025,families,amount,1000000,low,20937662,86351740011136,,,1412,survey records alone
+2025,families,amount,5000000,central,4562219,56498482543365,,,811,survey records plus the Forbes 400
+2025,families,amount,5000000,low,4561819,49900482543365,,,811,survey records alone
+2025,families,amount,10000000,central,2012890,41885022558092,,,614,survey records plus the Forbes 400
+2025,families,amount,10000000,low,2012490,35289022558092,,,614,survey records alone
+2025,families,amount,32000000,central,344512,24205564571895,,,364,survey records plus the Forbes 400
+2025,families,amount,32000000,low,344112,17618364571895,,,364,survey records alone
+2025,families,amount,50000000,central,195975,19690565964365,,,282,survey records plus the Forbes 400
+2025,families,amount,50000000,low,195575,13110565964365,,,282,survey records alone
+2025,families,amount,100000000,central,74723,13931567451571,,,182,survey records plus the Forbes 400
+2025,families,amount,100000000,low,74323,7371567451571,,,182,survey records alone
+2025,families,amount,500000000,central,3288,7693447654344,,,33,survey records plus the Forbes 400
+2025,families,amount,500000000,low,2888,1293447654344,,,33,survey records alone
+2025,families,amount,1000000000,central,1437,6726361071549,,,16,survey records plus the Forbes 400
+2025,adults,amount,500000,central,42811306,94180870964095,,,1479,survey records plus the Forbes 400
+2025,adults,amount,1000000,central,23911299,78716279436275,,,1145,survey records plus the Forbes 400
+2025,adults,amount,5000000,central,3821764,42157509966318,,,620,survey records plus the Forbes 400
+2025,adults,amount,10000000,central,1465838,30534714556987,,,450,survey records plus the Forbes 400
+2025,adults,amount,32000000,central,275424,17896974986050,,,239,survey records plus the Forbes 400
+2025,adults,amount,50000000,central,151820,14254238316769,,,179,survey records plus the Forbes 400
+2025,adults,amount,100000000,central,43191,10440158124624,,,94,survey records plus the Forbes 400
+2025,adults,amount,500000000,central,3004,6672337366330,,,17,survey records plus the Forbes 400
+2025,adults,amount,1000000000,central,1006,5920636121600,,,5,survey records plus the Forbes 400
+2019,"individuals, estate-tax estimate",amount,20000000,central,92221,3309614000000,,,,"published by the IRS, estimated from estate tax returns"
+2019,"individuals, estate-tax estimate",amount,50000000,central,20209,2047817000000,,,,"published by the IRS, estimated from estate tax returns"
