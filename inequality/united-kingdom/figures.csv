@@ -1,150 +1,1700 @@
-table,year,group,item,measure,value
-ONS total wealth 2.2,2020-22,1,total wealth,million pounds,13897
-ONS total wealth 2.2,2020-22,2,total wealth,million pounds,78424
-ONS total wealth 2.2,2020-22,3,total wealth,million pounds,195622
-ONS total wealth 2.2,2020-22,4,total wealth,million pounds,392482
-ONS total wealth 2.2,2020-22,5,total wealth,million pounds,651950
-ONS total wealth 2.2,2020-22,6,total wealth,million pounds,955204
-ONS total wealth 2.2,2020-22,7,total wealth,million pounds,1322966
-ONS total wealth 2.2,2020-22,8,total wealth,million pounds,1805596
-ONS total wealth 2.2,2020-22,9,total wealth,million pounds,2628545
-ONS total wealth 2.2,2020-22,10,total wealth,million pounds,5523204
-ONS total wealth 2.2,2020-22,1,"property wealth, net",million pounds,-656
-ONS total wealth 2.2,2020-22,2,"property wealth, net",million pounds,687
-ONS total wealth 2.2,2020-22,3,"property wealth, net",million pounds,23424
-ONS total wealth 2.2,2020-22,4,"property wealth, net",million pounds,133869
-ONS total wealth 2.2,2020-22,5,"property wealth, net",million pounds,257335
-ONS total wealth 2.2,2020-22,6,"property wealth, net",million pounds,429085
-ONS total wealth 2.2,2020-22,7,"property wealth, net",million pounds,608763
-ONS total wealth 2.2,2020-22,8,"property wealth, net",million pounds,800565
-ONS total wealth 2.2,2020-22,9,"property wealth, net",million pounds,1093601
-ONS total wealth 2.2,2020-22,10,"property wealth, net",million pounds,2114152
-ONS total wealth 2.2,2020-22,1,"financial wealth, net",million pounds,-14581
-ONS total wealth 2.2,2020-22,2,"financial wealth, net",million pounds,3305
-ONS total wealth 2.2,2020-22,3,"financial wealth, net",million pounds,11285
-ONS total wealth 2.2,2020-22,4,"financial wealth, net",million pounds,22298
-ONS total wealth 2.2,2020-22,5,"financial wealth, net",million pounds,46184
-ONS total wealth 2.2,2020-22,6,"financial wealth, net",million pounds,80146
-ONS total wealth 2.2,2020-22,7,"financial wealth, net",million pounds,132778
-ONS total wealth 2.2,2020-22,8,"financial wealth, net",million pounds,211840
-ONS total wealth 2.2,2020-22,9,"financial wealth, net",million pounds,354387
-ONS total wealth 2.2,2020-22,10,"financial wealth, net",million pounds,1067140
-ONS total wealth 2.2,2020-22,1,physical wealth,million pounds,23550
-ONS total wealth 2.2,2020-22,2,physical wealth,million pounds,52963
-ONS total wealth 2.2,2020-22,3,physical wealth,million pounds,77760
-ONS total wealth 2.2,2020-22,4,physical wealth,million pounds,94466
-ONS total wealth 2.2,2020-22,5,physical wealth,million pounds,110828
-ONS total wealth 2.2,2020-22,6,physical wealth,million pounds,133240
-ONS total wealth 2.2,2020-22,7,physical wealth,million pounds,154405
-ONS total wealth 2.2,2020-22,8,physical wealth,million pounds,184613
-ONS total wealth 2.2,2020-22,9,physical wealth,million pounds,221072
-ONS total wealth 2.2,2020-22,10,physical wealth,million pounds,331683
-ONS total wealth 2.2,2020-22,1,private pension wealth,million pounds,5584
-ONS total wealth 2.2,2020-22,2,private pension wealth,million pounds,21469
-ONS total wealth 2.2,2020-22,3,private pension wealth,million pounds,83155
-ONS total wealth 2.2,2020-22,4,private pension wealth,million pounds,141849
-ONS total wealth 2.2,2020-22,5,private pension wealth,million pounds,237604
-ONS total wealth 2.2,2020-22,6,private pension wealth,million pounds,312733
-ONS total wealth 2.2,2020-22,7,private pension wealth,million pounds,427018
-ONS total wealth 2.2,2020-22,8,private pension wealth,million pounds,608578
-ONS total wealth 2.2,2020-22,9,private pension wealth,million pounds,959485
-ONS total wealth 2.2,2020-22,10,private pension wealth,million pounds,2010229
-ONS total wealth 2.2,2020-22,1,households,households,2703000
-ONS total wealth 2.2,2020-22,2,households,households,2695000
-ONS total wealth 2.2,2020-22,3,households,households,2699000
-ONS total wealth 2.2,2020-22,4,households,households,2700000
-ONS total wealth 2.2,2020-22,5,households,households,2698000
-ONS total wealth 2.2,2020-22,6,households,households,2701000
-ONS total wealth 2.2,2020-22,7,households,households,2698000
-ONS total wealth 2.2,2020-22,8,households,households,2699000
-ONS total wealth 2.2,2020-22,9,households,households,2699000
-ONS total wealth 2.2,2020-22,10,households,households,2698000
-ONS physical wealth 4.9,2020-22,all,Household contents (main residence),billion pounds,998
-ONS physical wealth 4.9,2020-22,all,Household contents (other property excluding overseas),billion pounds,31
-ONS physical wealth 4.9,2020-22,all,Household contents (overseas),billion pounds,7
-ONS physical wealth 4.9,2020-22,all,Collectibles and valuables,billion pounds,74
-ONS physical wealth 4.9,2020-22,all,Vehicles (including number plates),billion pounds,275
-ONS physical wealth 4.9,2020-22,all,Total household gross physical wealth,billion pounds,1385
-ONS household debt 7.3,2020-22,1,financial debt,percent of households holding,56
-ONS household debt 7.3,2020-22,2,financial debt,percent of households holding,55
-ONS household debt 7.3,2020-22,3,financial debt,percent of households holding,60
-ONS household debt 7.3,2020-22,4,financial debt,percent of households holding,59
-ONS household debt 7.3,2020-22,5,financial debt,percent of households holding,54
-ONS household debt 7.3,2020-22,6,financial debt,percent of households holding,50
-ONS household debt 7.3,2020-22,7,financial debt,percent of households holding,44
-ONS household debt 7.3,2020-22,8,financial debt,percent of households holding,43
-ONS household debt 7.3,2020-22,9,financial debt,percent of households holding,40
-ONS household debt 7.3,2020-22,10,financial debt,percent of households holding,36
-ONS household debt 7.3,2020-22,1,financial debt,billion pounds,20
-ONS household debt 7.3,2020-22,2,financial debt,billion pounds,13
-ONS household debt 7.3,2020-22,3,financial debt,billion pounds,13
-ONS household debt 7.3,2020-22,4,financial debt,billion pounds,18
-ONS household debt 7.3,2020-22,5,financial debt,billion pounds,17
-ONS household debt 7.3,2020-22,6,financial debt,billion pounds,13
-ONS household debt 7.3,2020-22,7,financial debt,billion pounds,11
-ONS household debt 7.3,2020-22,8,financial debt,billion pounds,13
-ONS household debt 7.3,2020-22,9,financial debt,billion pounds,13
-ONS household debt 7.3,2020-22,10,financial debt,billion pounds,13
-ONS household debt 7.2,2020-22,all,"Credit, store and charge cards (excl. full bill payment, purchases since)2",billion pounds,20
-ONS household debt 7.2,2020-22,all,"Credit, store and charge cards2",billion pounds,23
-ONS household debt 7.2,2020-22,all,"Full payment of latest bill, purchases made since",billion pounds,2
-ONS household debt 7.2,2020-22,all,"Part payment of latest bill, leaving outstanding balance",billion pounds,20
-ONS household debt 7.2,2020-22,all,Mail order,billion pounds,2
-ONS household debt 7.2,2020-22,all,Hire purchase,billion pounds,28
-ONS household debt 7.2,2020-22,all,All loans (excl student loans),billion pounds,41
-ONS household debt 7.2,2020-22,all,Overdrawn current accounts,billion pounds,2
-ONS household debt 7.2,2020-22,all,Student loans from Student Loan Company,billion pounds,48
-ONS financial wealth 5.12,2020-22,all,financial liabilities,billion pounds,146
-BoE database,2020-04,UK,consumer credit excluding student loans (LPMBI2O),million pounds,212619
-BoE database,2020-04,UK,consumer credit including student loans (LPMVZRI),million pounds,371382
-BoE database,2020-05,UK,consumer credit excluding student loans (LPMBI2O),million pounds,207888
-BoE database,2020-05,UK,consumer credit including student loans (LPMVZRI),million pounds,368540
-BoE database,2020-06,UK,consumer credit excluding student loans (LPMBI2O),million pounds,206698
-BoE database,2020-06,UK,consumer credit including student loans (LPMVZRI),million pounds,369139
-BoE database,2020-07,UK,consumer credit excluding student loans (LPMBI2O),million pounds,207595
-BoE database,2020-07,UK,consumer credit including student loans (LPMVZRI),million pounds,371809
-BoE database,2020-08,UK,consumer credit excluding student loans (LPMBI2O),million pounds,207569
-BoE database,2020-08,UK,consumer credit including student loans (LPMVZRI),million pounds,373477
-BoE database,2020-09,UK,consumer credit excluding student loans (LPMBI2O),million pounds,206576
-BoE database,2020-09,UK,consumer credit including student loans (LPMVZRI),million pounds,373923
-BoE database,2020-10,UK,consumer credit excluding student loans (LPMBI2O),million pounds,205633
-BoE database,2020-10,UK,consumer credit including student loans (LPMVZRI),million pounds,377002
-BoE database,2020-11,UK,consumer credit excluding student loans (LPMBI2O),million pounds,203285
-BoE database,2020-11,UK,consumer credit including student loans (LPMVZRI),million pounds,376570
-BoE database,2020-12,UK,consumer credit excluding student loans (LPMBI2O),million pounds,202187
-BoE database,2020-12,UK,consumer credit including student loans (LPMVZRI),million pounds,377106
-BoE database,2021-01,UK,consumer credit excluding student loans (LPMBI2O),million pounds,200051
-BoE database,2021-01,UK,consumer credit including student loans (LPMVZRI),million pounds,377498
-BoE database,2021-02,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198600
-BoE database,2021-02,UK,consumer credit including student loans (LPMVZRI),million pounds,375914
-BoE database,2021-03,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198255
-BoE database,2021-03,UK,consumer credit including student loans (LPMVZRI),million pounds,377274
-BoE database,2021-04,UK,consumer credit excluding student loans (LPMBI2O),million pounds,196732
-BoE database,2021-04,UK,consumer credit including student loans (LPMVZRI),million pounds,377790
-BoE database,2021-05,UK,consumer credit excluding student loans (LPMBI2O),million pounds,197385
-BoE database,2021-05,UK,consumer credit including student loans (LPMVZRI),million pounds,380499
-BoE database,2021-06,UK,consumer credit excluding student loans (LPMBI2O),million pounds,197332
-BoE database,2021-06,UK,consumer credit including student loans (LPMVZRI),million pounds,382230
-BoE database,2021-07,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198051
-BoE database,2021-07,UK,consumer credit including student loans (LPMVZRI),million pounds,384756
-BoE database,2021-08,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198545
-BoE database,2021-08,UK,consumer credit including student loans (LPMVZRI),million pounds,386822
-BoE database,2021-09,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198687
-BoE database,2021-09,UK,consumer credit including student loans (LPMVZRI),million pounds,388744
-BoE database,2021-10,UK,consumer credit excluding student loans (LPMBI2O),million pounds,197373
-BoE database,2021-10,UK,consumer credit including student loans (LPMVZRI),million pounds,389496
-BoE database,2021-11,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198215
-BoE database,2021-11,UK,consumer credit including student loans (LPMVZRI),million pounds,391954
-BoE database,2021-12,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198462
-BoE database,2021-12,UK,consumer credit including student loans (LPMVZRI),million pounds,393921
-BoE database,2022-01,UK,consumer credit excluding student loans (LPMBI2O),million pounds,198519
-BoE database,2022-01,UK,consumer credit including student loans (LPMVZRI),million pounds,396186
-BoE database,2022-02,UK,consumer credit excluding student loans (LPMBI2O),million pounds,199492
-BoE database,2022-02,UK,consumer credit including student loans (LPMVZRI),million pounds,399344
-BoE database,2022-03,UK,consumer credit excluding student loans (LPMBI2O),million pounds,200395
-BoE database,2022-03,UK,consumer credit including student loans (LPMVZRI),million pounds,402161
-ONS households 2021,2021,UK,households,million,28.1
-HMRC annual report,2021-03,UK,tax debt balance,billion pounds,57.5
-LocalGov,2021-03,England,council tax outstanding,billion pounds,4.4
-Welsh Government,2021-03,Wales,council tax outstanding,million pounds,157
-DfE forecasts,2020-21,England,Plan 2 lending not expected to be repaid,percent,53
+table,year,breakdown,group,item,measure,value
+ONS-total,2007,wealth tenth,tenth 1,total,GBP million,-1372
+ONS-total,2009,wealth tenth,tenth 1,total,GBP million,8067
+ONS-total,2011,wealth tenth,tenth 1,total,GBP million,6673
+ONS-total,2013,wealth tenth,tenth 1,total,GBP million,7627
+ONS-total,2015,wealth tenth,tenth 1,total,GBP million,8948
+ONS-total,2017,wealth tenth,tenth 1,total,GBP million,9631
+ONS-total,2019,wealth tenth,tenth 1,total,GBP million,12807
+ONS-total,2021,wealth tenth,tenth 1,total,GBP million,13897
+ONS-total,2007,wealth tenth,tenth 2,total,GBP million,44294
+ONS-total,2009,wealth tenth,tenth 2,total,GBP million,53800
+ONS-total,2011,wealth tenth,tenth 2,total,GBP million,55557
+ONS-total,2013,wealth tenth,tenth 2,total,GBP million,52913
+ONS-total,2015,wealth tenth,tenth 2,total,GBP million,60565
+ONS-total,2017,wealth tenth,tenth 2,total,GBP million,67320
+ONS-total,2019,wealth tenth,tenth 2,total,GBP million,74789
+ONS-total,2021,wealth tenth,tenth 2,total,GBP million,78424
+ONS-total,2007,wealth tenth,tenth 3,total,GBP million,115561
+ONS-total,2009,wealth tenth,tenth 3,total,GBP million,134501
+ONS-total,2011,wealth tenth,tenth 3,total,GBP million,138123
+ONS-total,2013,wealth tenth,tenth 3,total,GBP million,135279
+ONS-total,2015,wealth tenth,tenth 3,total,GBP million,158741
+ONS-total,2017,wealth tenth,tenth 3,total,GBP million,183354
+ONS-total,2019,wealth tenth,tenth 3,total,GBP million,193645
+ONS-total,2021,wealth tenth,tenth 3,total,GBP million,195622
+ONS-total,2007,wealth tenth,tenth 4,total,GBP million,245328
+ONS-total,2009,wealth tenth,tenth 4,total,GBP million,267510
+ONS-total,2011,wealth tenth,tenth 4,total,GBP million,272689
+ONS-total,2013,wealth tenth,tenth 4,total,GBP million,281252
+ONS-total,2015,wealth tenth,tenth 4,total,GBP million,327263
+ONS-total,2017,wealth tenth,tenth 4,total,GBP million,371097
+ONS-total,2019,wealth tenth,tenth 4,total,GBP million,391138
+ONS-total,2021,wealth tenth,tenth 4,total,GBP million,392482
+ONS-total,2007,wealth tenth,tenth 5,total,GBP million,400064
+ONS-total,2009,wealth tenth,tenth 5,total,GBP million,422560
+ONS-total,2011,wealth tenth,tenth 5,total,GBP million,434596
+ONS-total,2013,wealth tenth,tenth 5,total,GBP million,459339
+ONS-total,2015,wealth tenth,tenth 5,total,GBP million,532991
+ONS-total,2017,wealth tenth,tenth 5,total,GBP million,609185
+ONS-total,2019,wealth tenth,tenth 5,total,GBP million,652523
+ONS-total,2021,wealth tenth,tenth 5,total,GBP million,651950
+ONS-total,2007,wealth tenth,tenth 6,total,GBP million,571050
+ONS-total,2009,wealth tenth,tenth 6,total,GBP million,597492
+ONS-total,2011,wealth tenth,tenth 6,total,GBP million,619803
+ONS-total,2013,wealth tenth,tenth 6,total,GBP million,678234
+ONS-total,2015,wealth tenth,tenth 6,total,GBP million,786047
+ONS-total,2017,wealth tenth,tenth 6,total,GBP million,901130
+ONS-total,2019,wealth tenth,tenth 6,total,GBP million,969217
+ONS-total,2021,wealth tenth,tenth 6,total,GBP million,955204
+ONS-total,2007,wealth tenth,tenth 7,total,GBP million,774884
+ONS-total,2009,wealth tenth,tenth 7,total,GBP million,811026
+ONS-total,2011,wealth tenth,tenth 7,total,GBP million,858200
+ONS-total,2013,wealth tenth,tenth 7,total,GBP million,959271
+ONS-total,2015,wealth tenth,tenth 7,total,GBP million,1107388
+ONS-total,2017,wealth tenth,tenth 7,total,GBP million,1300316
+ONS-total,2019,wealth tenth,tenth 7,total,GBP million,1380227
+ONS-total,2021,wealth tenth,tenth 7,total,GBP million,1322966
+ONS-total,2007,wealth tenth,tenth 8,total,GBP million,1053894
+ONS-total,2009,wealth tenth,tenth 8,total,GBP million,1114728
+ONS-total,2011,wealth tenth,tenth 8,total,GBP million,1193402
+ONS-total,2013,wealth tenth,tenth 8,total,GBP million,1370303
+ONS-total,2015,wealth tenth,tenth 8,total,GBP million,1588607
+ONS-total,2017,wealth tenth,tenth 8,total,GBP million,1854202
+ONS-total,2019,wealth tenth,tenth 8,total,GBP million,1961727
+ONS-total,2021,wealth tenth,tenth 8,total,GBP million,1805596
+ONS-total,2007,wealth tenth,tenth 9,total,GBP million,1546515
+ONS-total,2009,wealth tenth,tenth 9,total,GBP million,1639166
+ONS-total,2011,wealth tenth,tenth 9,total,GBP million,1754008
+ONS-total,2013,wealth tenth,tenth 9,total,GBP million,2073144
+ONS-total,2015,wealth tenth,tenth 9,total,GBP million,2398199
+ONS-total,2017,wealth tenth,tenth 9,total,GBP million,2809456
+ONS-total,2019,wealth tenth,tenth 9,total,GBP million,2965899
+ONS-total,2021,wealth tenth,tenth 9,total,GBP million,2628545
+ONS-total,2007,wealth tenth,tenth 10,total,GBP million,3713745
+ONS-total,2009,wealth tenth,tenth 10,total,GBP million,3897434
+ONS-total,2011,wealth tenth,tenth 10,total,GBP million,4115324
+ONS-total,2013,wealth tenth,tenth 10,total,GBP million,4868490
+ONS-total,2015,wealth tenth,tenth 10,total,GBP million,5603689
+ONS-total,2017,wealth tenth,tenth 10,total,GBP million,6522324
+ONS-total,2019,wealth tenth,tenth 10,total,GBP million,6619170
+ONS-total,2021,wealth tenth,tenth 10,total,GBP million,5523204
+ONS-total,2007,wealth tenth,tenth 1,property,GBP million,-8243
+ONS-total,2009,wealth tenth,tenth 1,property,GBP million,-1213
+ONS-total,2011,wealth tenth,tenth 1,property,GBP million,-2778
+ONS-total,2013,wealth tenth,tenth 1,property,GBP million,-2174
+ONS-total,2015,wealth tenth,tenth 1,property,GBP million,-1508
+ONS-total,2017,wealth tenth,tenth 1,property,GBP million,-958
+ONS-total,2019,wealth tenth,tenth 1,property,GBP million,-450
+ONS-total,2021,wealth tenth,tenth 1,property,GBP million,-656
+ONS-total,2007,wealth tenth,tenth 2,property,GBP million,1376
+ONS-total,2009,wealth tenth,tenth 2,property,GBP million,1982
+ONS-total,2011,wealth tenth,tenth 2,property,GBP million,1322
+ONS-total,2013,wealth tenth,tenth 2,property,GBP million,1256
+ONS-total,2015,wealth tenth,tenth 2,property,GBP million,1261
+ONS-total,2017,wealth tenth,tenth 2,property,GBP million,1894
+ONS-total,2019,wealth tenth,tenth 2,property,GBP million,2099
+ONS-total,2021,wealth tenth,tenth 2,property,GBP million,687
+ONS-total,2007,wealth tenth,tenth 3,property,GBP million,20163
+ONS-total,2009,wealth tenth,tenth 3,property,GBP million,24598
+ONS-total,2011,wealth tenth,tenth 3,property,GBP million,25858
+ONS-total,2013,wealth tenth,tenth 3,property,GBP million,21422
+ONS-total,2015,wealth tenth,tenth 3,property,GBP million,29924
+ONS-total,2017,wealth tenth,tenth 3,property,GBP million,39597
+ONS-total,2019,wealth tenth,tenth 3,property,GBP million,39002
+ONS-total,2021,wealth tenth,tenth 3,property,GBP million,23424
+ONS-total,2007,wealth tenth,tenth 4,property,GBP million,106666
+ONS-total,2009,wealth tenth,tenth 4,property,GBP million,104731
+ONS-total,2011,wealth tenth,tenth 4,property,GBP million,103065
+ONS-total,2013,wealth tenth,tenth 4,property,GBP million,99025
+ONS-total,2015,wealth tenth,tenth 4,property,GBP million,115235
+ONS-total,2017,wealth tenth,tenth 4,property,GBP million,141452
+ONS-total,2019,wealth tenth,tenth 4,property,GBP million,142369
+ONS-total,2021,wealth tenth,tenth 4,property,GBP million,133869
+ONS-total,2007,wealth tenth,tenth 5,property,GBP million,212396
+ONS-total,2009,wealth tenth,tenth 5,property,GBP million,205890
+ONS-total,2011,wealth tenth,tenth 5,property,GBP million,206799
+ONS-total,2013,wealth tenth,tenth 5,property,GBP million,197207
+ONS-total,2015,wealth tenth,tenth 5,property,GBP million,233653
+ONS-total,2017,wealth tenth,tenth 5,property,GBP million,272412
+ONS-total,2019,wealth tenth,tenth 5,property,GBP million,289914
+ONS-total,2021,wealth tenth,tenth 5,property,GBP million,257335
+ONS-total,2007,wealth tenth,tenth 6,property,GBP million,313422
+ONS-total,2009,wealth tenth,tenth 6,property,GBP million,300526
+ONS-total,2011,wealth tenth,tenth 6,property,GBP million,295604
+ONS-total,2013,wealth tenth,tenth 6,property,GBP million,313051
+ONS-total,2015,wealth tenth,tenth 6,property,GBP million,349024
+ONS-total,2017,wealth tenth,tenth 6,property,GBP million,413090
+ONS-total,2019,wealth tenth,tenth 6,property,GBP million,454081
+ONS-total,2021,wealth tenth,tenth 6,property,GBP million,429085
+ONS-total,2007,wealth tenth,tenth 7,property,GBP million,400545
+ONS-total,2009,wealth tenth,tenth 7,property,GBP million,385967
+ONS-total,2011,wealth tenth,tenth 7,property,GBP million,397686
+ONS-total,2013,wealth tenth,tenth 7,property,GBP million,411688
+ONS-total,2015,wealth tenth,tenth 7,property,GBP million,454585
+ONS-total,2017,wealth tenth,tenth 7,property,GBP million,553247
+ONS-total,2019,wealth tenth,tenth 7,property,GBP million,589441
+ONS-total,2021,wealth tenth,tenth 7,property,GBP million,608763
+ONS-total,2007,wealth tenth,tenth 8,property,GBP million,493656
+ONS-total,2009,wealth tenth,tenth 8,property,GBP million,491999
+ONS-total,2011,wealth tenth,tenth 8,property,GBP million,504333
+ONS-total,2013,wealth tenth,tenth 8,property,GBP million,551640
+ONS-total,2015,wealth tenth,tenth 8,property,GBP million,625691
+ONS-total,2017,wealth tenth,tenth 8,property,GBP million,723499
+ONS-total,2019,wealth tenth,tenth 8,property,GBP million,806055
+ONS-total,2021,wealth tenth,tenth 8,property,GBP million,800565
+ONS-total,2007,wealth tenth,tenth 9,property,GBP million,656873
+ONS-total,2009,wealth tenth,tenth 9,property,GBP million,645248
+ONS-total,2011,wealth tenth,tenth 9,property,GBP million,666805
+ONS-total,2013,wealth tenth,tenth 9,property,GBP million,725190
+ONS-total,2015,wealth tenth,tenth 9,property,GBP million,829941
+ONS-total,2017,wealth tenth,tenth 9,property,GBP million,972241
+ONS-total,2019,wealth tenth,tenth 9,property,GBP million,1059708
+ONS-total,2021,wealth tenth,tenth 9,property,GBP million,1093601
+ONS-total,2007,wealth tenth,tenth 10,property,GBP million,1350279
+ONS-total,2009,wealth tenth,tenth 10,property,GBP million,1218793
+ONS-total,2011,wealth tenth,tenth 10,property,GBP million,1329717
+ONS-total,2013,wealth tenth,tenth 10,property,GBP million,1487576
+ONS-total,2015,wealth tenth,tenth 10,property,GBP million,1728501
+ONS-total,2017,wealth tenth,tenth 10,property,GBP million,1974014
+ONS-total,2019,wealth tenth,tenth 10,property,GBP million,2075731
+ONS-total,2021,wealth tenth,tenth 10,property,GBP million,2114152
+ONS-total,2007,wealth tenth,tenth 1,financial,GBP million,-11835
+ONS-total,2009,wealth tenth,tenth 1,financial,GBP million,-8886
+ONS-total,2011,wealth tenth,tenth 1,financial,GBP million,-11283
+ONS-total,2013,wealth tenth,tenth 1,financial,GBP million,-9451
+ONS-total,2015,wealth tenth,tenth 1,financial,GBP million,-12107
+ONS-total,2017,wealth tenth,tenth 1,financial,GBP million,-12712
+ONS-total,2019,wealth tenth,tenth 1,financial,GBP million,-11966
+ONS-total,2021,wealth tenth,tenth 1,financial,GBP million,-14581
+ONS-total,2007,wealth tenth,tenth 2,financial,GBP million,-818
+ONS-total,2009,wealth tenth,tenth 2,financial,GBP million,-1270
+ONS-total,2011,wealth tenth,tenth 2,financial,GBP million,-1151
+ONS-total,2013,wealth tenth,tenth 2,financial,GBP million,294
+ONS-total,2015,wealth tenth,tenth 2,financial,GBP million,675
+ONS-total,2017,wealth tenth,tenth 2,financial,GBP million,329
+ONS-total,2019,wealth tenth,tenth 2,financial,GBP million,1118
+ONS-total,2021,wealth tenth,tenth 2,financial,GBP million,3305
+ONS-total,2007,wealth tenth,tenth 3,financial,GBP million,4441
+ONS-total,2009,wealth tenth,tenth 3,financial,GBP million,3778
+ONS-total,2011,wealth tenth,tenth 3,financial,GBP million,1464
+ONS-total,2013,wealth tenth,tenth 3,financial,GBP million,3693
+ONS-total,2015,wealth tenth,tenth 3,financial,GBP million,5413
+ONS-total,2017,wealth tenth,tenth 3,financial,GBP million,7504
+ONS-total,2019,wealth tenth,tenth 3,financial,GBP million,9493
+ONS-total,2021,wealth tenth,tenth 3,financial,GBP million,11285
+ONS-total,2007,wealth tenth,tenth 4,financial,GBP million,13994
+ONS-total,2009,wealth tenth,tenth 4,financial,GBP million,14033
+ONS-total,2011,wealth tenth,tenth 4,financial,GBP million,13754
+ONS-total,2013,wealth tenth,tenth 4,financial,GBP million,15214
+ONS-total,2015,wealth tenth,tenth 4,financial,GBP million,14922
+ONS-total,2017,wealth tenth,tenth 4,financial,GBP million,18285
+ONS-total,2019,wealth tenth,tenth 4,financial,GBP million,20304
+ONS-total,2021,wealth tenth,tenth 4,financial,GBP million,22298
+ONS-total,2007,wealth tenth,tenth 5,financial,GBP million,25261
+ONS-total,2009,wealth tenth,tenth 5,financial,GBP million,26651
+ONS-total,2011,wealth tenth,tenth 5,financial,GBP million,26095
+ONS-total,2013,wealth tenth,tenth 5,financial,GBP million,29563
+ONS-total,2015,wealth tenth,tenth 5,financial,GBP million,33129
+ONS-total,2017,wealth tenth,tenth 5,financial,GBP million,36297
+ONS-total,2019,wealth tenth,tenth 5,financial,GBP million,47704
+ONS-total,2021,wealth tenth,tenth 5,financial,GBP million,46184
+ONS-total,2007,wealth tenth,tenth 6,financial,GBP million,43147
+ONS-total,2009,wealth tenth,tenth 6,financial,GBP million,48320
+ONS-total,2011,wealth tenth,tenth 6,financial,GBP million,44524
+ONS-total,2013,wealth tenth,tenth 6,financial,GBP million,49551
+ONS-total,2015,wealth tenth,tenth 6,financial,GBP million,57829
+ONS-total,2017,wealth tenth,tenth 6,financial,GBP million,69823
+ONS-total,2019,wealth tenth,tenth 6,financial,GBP million,72030
+ONS-total,2021,wealth tenth,tenth 6,financial,GBP million,80146
+ONS-total,2007,wealth tenth,tenth 7,financial,GBP million,71762
+ONS-total,2009,wealth tenth,tenth 7,financial,GBP million,80448
+ONS-total,2011,wealth tenth,tenth 7,financial,GBP million,75116
+ONS-total,2013,wealth tenth,tenth 7,financial,GBP million,88951
+ONS-total,2015,wealth tenth,tenth 7,financial,GBP million,101714
+ONS-total,2017,wealth tenth,tenth 7,financial,GBP million,117130
+ONS-total,2019,wealth tenth,tenth 7,financial,GBP million,125912
+ONS-total,2021,wealth tenth,tenth 7,financial,GBP million,132778
+ONS-total,2007,wealth tenth,tenth 8,financial,GBP million,119877
+ONS-total,2009,wealth tenth,tenth 8,financial,GBP million,120440
+ONS-total,2011,wealth tenth,tenth 8,financial,GBP million,125201
+ONS-total,2013,wealth tenth,tenth 8,financial,GBP million,145997
+ONS-total,2015,wealth tenth,tenth 8,financial,GBP million,168546
+ONS-total,2017,wealth tenth,tenth 8,financial,GBP million,185721
+ONS-total,2019,wealth tenth,tenth 8,financial,GBP million,189641
+ONS-total,2021,wealth tenth,tenth 8,financial,GBP million,211840
+ONS-total,2007,wealth tenth,tenth 9,financial,GBP million,197736
+ONS-total,2009,wealth tenth,tenth 9,financial,GBP million,206538
+ONS-total,2011,wealth tenth,tenth 9,financial,GBP million,209910
+ONS-total,2013,wealth tenth,tenth 9,financial,GBP million,235194
+ONS-total,2015,wealth tenth,tenth 9,financial,GBP million,250676
+ONS-total,2017,wealth tenth,tenth 9,financial,GBP million,299521
+ONS-total,2019,wealth tenth,tenth 9,financial,GBP million,344616
+ONS-total,2021,wealth tenth,tenth 9,financial,GBP million,354387
+ONS-total,2007,wealth tenth,tenth 10,financial,GBP million,598182
+ONS-total,2009,wealth tenth,tenth 10,financial,GBP million,603386
+ONS-total,2011,wealth tenth,tenth 10,financial,GBP million,825523
+ONS-total,2013,wealth tenth,tenth 10,financial,GBP million,1005461
+ONS-total,2015,wealth tenth,tenth 10,financial,GBP million,1162645
+ONS-total,2017,wealth tenth,tenth 10,financial,GBP million,1402432
+ONS-total,2019,wealth tenth,tenth 10,financial,GBP million,1134301
+ONS-total,2021,wealth tenth,tenth 10,financial,GBP million,1067140
+ONS-total,2007,wealth tenth,tenth 1,physical,GBP million,16265
+ONS-total,2009,wealth tenth,tenth 1,physical,GBP million,16554
+ONS-total,2011,wealth tenth,tenth 1,physical,GBP million,18223
+ONS-total,2013,wealth tenth,tenth 1,physical,GBP million,17135
+ONS-total,2015,wealth tenth,tenth 1,physical,GBP million,19535
+ONS-total,2017,wealth tenth,tenth 1,physical,GBP million,20702
+ONS-total,2019,wealth tenth,tenth 1,physical,GBP million,21241
+ONS-total,2021,wealth tenth,tenth 1,physical,GBP million,23550
+ONS-total,2007,wealth tenth,tenth 2,physical,GBP million,36944
+ONS-total,2009,wealth tenth,tenth 2,physical,GBP million,42494
+ONS-total,2011,wealth tenth,tenth 2,physical,GBP million,45146
+ONS-total,2013,wealth tenth,tenth 2,physical,GBP million,42661
+ONS-total,2015,wealth tenth,tenth 2,physical,GBP million,48313
+ONS-total,2017,wealth tenth,tenth 2,physical,GBP million,50620
+ONS-total,2019,wealth tenth,tenth 2,physical,GBP million,52912
+ONS-total,2021,wealth tenth,tenth 2,physical,GBP million,52963
+ONS-total,2007,wealth tenth,tenth 3,physical,GBP million,64375
+ONS-total,2009,wealth tenth,tenth 3,physical,GBP million,68584
+ONS-total,2011,wealth tenth,tenth 3,physical,GBP million,72420
+ONS-total,2013,wealth tenth,tenth 3,physical,GBP million,72302
+ONS-total,2015,wealth tenth,tenth 3,physical,GBP million,74244
+ONS-total,2017,wealth tenth,tenth 3,physical,GBP million,77029
+ONS-total,2019,wealth tenth,tenth 3,physical,GBP million,80541
+ONS-total,2021,wealth tenth,tenth 3,physical,GBP million,77760
+ONS-total,2007,wealth tenth,tenth 4,physical,GBP million,70561
+ONS-total,2009,wealth tenth,tenth 4,physical,GBP million,77242
+ONS-total,2011,wealth tenth,tenth 4,physical,GBP million,81582
+ONS-total,2013,wealth tenth,tenth 4,physical,GBP million,83104
+ONS-total,2015,wealth tenth,tenth 4,physical,GBP million,86102
+ONS-total,2017,wealth tenth,tenth 4,physical,GBP million,92835
+ONS-total,2019,wealth tenth,tenth 4,physical,GBP million,95280
+ONS-total,2021,wealth tenth,tenth 4,physical,GBP million,94466
+ONS-total,2007,wealth tenth,tenth 5,physical,GBP million,84196
+ONS-total,2009,wealth tenth,tenth 5,physical,GBP million,88346
+ONS-total,2011,wealth tenth,tenth 5,physical,GBP million,90152
+ONS-total,2013,wealth tenth,tenth 5,physical,GBP million,96902
+ONS-total,2015,wealth tenth,tenth 5,physical,GBP million,101488
+ONS-total,2017,wealth tenth,tenth 5,physical,GBP million,111228
+ONS-total,2019,wealth tenth,tenth 5,physical,GBP million,115520
+ONS-total,2021,wealth tenth,tenth 5,physical,GBP million,110828
+ONS-total,2007,wealth tenth,tenth 6,physical,GBP million,93200
+ONS-total,2009,wealth tenth,tenth 6,physical,GBP million,100618
+ONS-total,2011,wealth tenth,tenth 6,physical,GBP million,110034
+ONS-total,2013,wealth tenth,tenth 6,physical,GBP million,110693
+ONS-total,2015,wealth tenth,tenth 6,physical,GBP million,120041
+ONS-total,2017,wealth tenth,tenth 6,physical,GBP million,127857
+ONS-total,2019,wealth tenth,tenth 6,physical,GBP million,135057
+ONS-total,2021,wealth tenth,tenth 6,physical,GBP million,133240
+ONS-total,2007,wealth tenth,tenth 7,physical,GBP million,108399
+ONS-total,2009,wealth tenth,tenth 7,physical,GBP million,113327
+ONS-total,2011,wealth tenth,tenth 7,physical,GBP million,120666
+ONS-total,2013,wealth tenth,tenth 7,physical,GBP million,127476
+ONS-total,2015,wealth tenth,tenth 7,physical,GBP million,135399
+ONS-total,2017,wealth tenth,tenth 7,physical,GBP million,148833
+ONS-total,2019,wealth tenth,tenth 7,physical,GBP million,150643
+ONS-total,2021,wealth tenth,tenth 7,physical,GBP million,154405
+ONS-total,2007,wealth tenth,tenth 8,physical,GBP million,123092
+ONS-total,2009,wealth tenth,tenth 8,physical,GBP million,131260
+ONS-total,2011,wealth tenth,tenth 8,physical,GBP million,137314
+ONS-total,2013,wealth tenth,tenth 8,physical,GBP million,147806
+ONS-total,2015,wealth tenth,tenth 8,physical,GBP million,158651
+ONS-total,2017,wealth tenth,tenth 8,physical,GBP million,173139
+ONS-total,2019,wealth tenth,tenth 8,physical,GBP million,187596
+ONS-total,2021,wealth tenth,tenth 8,physical,GBP million,184613
+ONS-total,2007,wealth tenth,tenth 9,physical,GBP million,149551
+ONS-total,2009,wealth tenth,tenth 9,physical,GBP million,152212
+ONS-total,2011,wealth tenth,tenth 9,physical,GBP million,162127
+ONS-total,2013,wealth tenth,tenth 9,physical,GBP million,175105
+ONS-total,2015,wealth tenth,tenth 9,physical,GBP million,186792
+ONS-total,2017,wealth tenth,tenth 9,physical,GBP million,208398
+ONS-total,2019,wealth tenth,tenth 9,physical,GBP million,215468
+ONS-total,2021,wealth tenth,tenth 9,physical,GBP million,221072
+ONS-total,2007,wealth tenth,tenth 10,physical,GBP million,214152
+ONS-total,2009,wealth tenth,tenth 10,physical,GBP million,225000
+ONS-total,2011,wealth tenth,tenth 10,physical,GBP million,243640
+ONS-total,2013,wealth tenth,tenth 10,physical,GBP million,256907
+ONS-total,2015,wealth tenth,tenth 10,physical,GBP million,284933
+ONS-total,2017,wealth tenth,tenth 10,physical,GBP million,304508
+ONS-total,2019,wealth tenth,tenth 10,physical,GBP million,330729
+ONS-total,2021,wealth tenth,tenth 10,physical,GBP million,331683
+ONS-total,2007,wealth tenth,tenth 1,pension,GBP million,2442
+ONS-total,2009,wealth tenth,tenth 1,pension,GBP million,1612
+ONS-total,2011,wealth tenth,tenth 1,pension,GBP million,2510
+ONS-total,2013,wealth tenth,tenth 1,pension,GBP million,2117
+ONS-total,2015,wealth tenth,tenth 1,pension,GBP million,3028
+ONS-total,2017,wealth tenth,tenth 1,pension,GBP million,2599
+ONS-total,2019,wealth tenth,tenth 1,pension,GBP million,3982
+ONS-total,2021,wealth tenth,tenth 1,pension,GBP million,5584
+ONS-total,2007,wealth tenth,tenth 2,pension,GBP million,6793
+ONS-total,2009,wealth tenth,tenth 2,pension,GBP million,10594
+ONS-total,2011,wealth tenth,tenth 2,pension,GBP million,10239
+ONS-total,2013,wealth tenth,tenth 2,pension,GBP million,8703
+ONS-total,2015,wealth tenth,tenth 2,pension,GBP million,10315
+ONS-total,2017,wealth tenth,tenth 2,pension,GBP million,14477
+ONS-total,2019,wealth tenth,tenth 2,pension,GBP million,18660
+ONS-total,2021,wealth tenth,tenth 2,pension,GBP million,21469
+ONS-total,2007,wealth tenth,tenth 3,pension,GBP million,26583
+ONS-total,2009,wealth tenth,tenth 3,pension,GBP million,37542
+ONS-total,2011,wealth tenth,tenth 3,pension,GBP million,38383
+ONS-total,2013,wealth tenth,tenth 3,pension,GBP million,37861
+ONS-total,2015,wealth tenth,tenth 3,pension,GBP million,49160
+ONS-total,2017,wealth tenth,tenth 3,pension,GBP million,59225
+ONS-total,2019,wealth tenth,tenth 3,pension,GBP million,64609
+ONS-total,2021,wealth tenth,tenth 3,pension,GBP million,83155
+ONS-total,2007,wealth tenth,tenth 4,pension,GBP million,54109
+ONS-total,2009,wealth tenth,tenth 4,pension,GBP million,71504
+ONS-total,2011,wealth tenth,tenth 4,pension,GBP million,74288
+ONS-total,2013,wealth tenth,tenth 4,pension,GBP million,83908
+ONS-total,2015,wealth tenth,tenth 4,pension,GBP million,111005
+ONS-total,2017,wealth tenth,tenth 4,pension,GBP million,118525
+ONS-total,2019,wealth tenth,tenth 4,pension,GBP million,133185
+ONS-total,2021,wealth tenth,tenth 4,pension,GBP million,141849
+ONS-total,2007,wealth tenth,tenth 5,pension,GBP million,78211
+ONS-total,2009,wealth tenth,tenth 5,pension,GBP million,101674
+ONS-total,2011,wealth tenth,tenth 5,pension,GBP million,111550
+ONS-total,2013,wealth tenth,tenth 5,pension,GBP million,135667
+ONS-total,2015,wealth tenth,tenth 5,pension,GBP million,164723
+ONS-total,2017,wealth tenth,tenth 5,pension,GBP million,189248
+ONS-total,2019,wealth tenth,tenth 5,pension,GBP million,199385
+ONS-total,2021,wealth tenth,tenth 5,pension,GBP million,237604
+ONS-total,2007,wealth tenth,tenth 6,pension,GBP million,121282
+ONS-total,2009,wealth tenth,tenth 6,pension,GBP million,148028
+ONS-total,2011,wealth tenth,tenth 6,pension,GBP million,169641
+ONS-total,2013,wealth tenth,tenth 6,pension,GBP million,204939
+ONS-total,2015,wealth tenth,tenth 6,pension,GBP million,259154
+ONS-total,2017,wealth tenth,tenth 6,pension,GBP million,290359
+ONS-total,2019,wealth tenth,tenth 6,pension,GBP million,308049
+ONS-total,2021,wealth tenth,tenth 6,pension,GBP million,312733
+ONS-total,2007,wealth tenth,tenth 7,pension,GBP million,194178
+ONS-total,2009,wealth tenth,tenth 7,pension,GBP million,231284
+ONS-total,2011,wealth tenth,tenth 7,pension,GBP million,264732
+ONS-total,2013,wealth tenth,tenth 7,pension,GBP million,331157
+ONS-total,2015,wealth tenth,tenth 7,pension,GBP million,415691
+ONS-total,2017,wealth tenth,tenth 7,pension,GBP million,481106
+ONS-total,2019,wealth tenth,tenth 7,pension,GBP million,514231
+ONS-total,2021,wealth tenth,tenth 7,pension,GBP million,427018
+ONS-total,2007,wealth tenth,tenth 8,pension,GBP million,317269
+ONS-total,2009,wealth tenth,tenth 8,pension,GBP million,371028
+ONS-total,2011,wealth tenth,tenth 8,pension,GBP million,426553
+ONS-total,2013,wealth tenth,tenth 8,pension,GBP million,524860
+ONS-total,2015,wealth tenth,tenth 8,pension,GBP million,635719
+ONS-total,2017,wealth tenth,tenth 8,pension,GBP million,771844
+ONS-total,2019,wealth tenth,tenth 8,pension,GBP million,778434
+ONS-total,2021,wealth tenth,tenth 8,pension,GBP million,608578
+ONS-total,2007,wealth tenth,tenth 9,pension,GBP million,542357
+ONS-total,2009,wealth tenth,tenth 9,pension,GBP million,635168
+ONS-total,2011,wealth tenth,tenth 9,pension,GBP million,715166
+ONS-total,2013,wealth tenth,tenth 9,pension,GBP million,937655
+ONS-total,2015,wealth tenth,tenth 9,pension,GBP million,1130790
+ONS-total,2017,wealth tenth,tenth 9,pension,GBP million,1329296
+ONS-total,2019,wealth tenth,tenth 9,pension,GBP million,1346107
+ONS-total,2021,wealth tenth,tenth 9,pension,GBP million,959485
+ONS-total,2007,wealth tenth,tenth 10,pension,GBP million,1549691
+ONS-total,2009,wealth tenth,tenth 10,pension,GBP million,1850255
+ONS-total,2011,wealth tenth,tenth 10,pension,GBP million,1716444
+ONS-total,2013,wealth tenth,tenth 10,pension,GBP million,2118546
+ONS-total,2015,wealth tenth,tenth 10,pension,GBP million,2427609
+ONS-total,2017,wealth tenth,tenth 10,pension,GBP million,2841371
+ONS-total,2019,wealth tenth,tenth 10,pension,GBP million,3078409
+ONS-total,2021,wealth tenth,tenth 10,pension,GBP million,2010229
+ONS-total,2007,wealth tenth,tenth 1,households,households,2460000
+ONS-total,2009,wealth tenth,tenth 1,households,households,2474000
+ONS-total,2011,wealth tenth,tenth 1,households,households,2425000
+ONS-total,2013,wealth tenth,tenth 1,households,households,2519000
+ONS-total,2015,wealth tenth,tenth 1,households,households,2548000
+ONS-total,2017,wealth tenth,tenth 1,households,households,2594000
+ONS-total,2019,wealth tenth,tenth 1,households,households,2644000
+ONS-total,2021,wealth tenth,tenth 1,households,households,2703000
+ONS-total,2007,wealth tenth,tenth 2,households,households,2457000
+ONS-total,2009,wealth tenth,tenth 2,households,households,2473000
+ONS-total,2011,wealth tenth,tenth 2,households,households,2421000
+ONS-total,2013,wealth tenth,tenth 2,households,households,2521000
+ONS-total,2015,wealth tenth,tenth 2,households,households,2551000
+ONS-total,2017,wealth tenth,tenth 2,households,households,2591000
+ONS-total,2019,wealth tenth,tenth 2,households,households,2642000
+ONS-total,2021,wealth tenth,tenth 2,households,households,2695000
+ONS-total,2007,wealth tenth,tenth 3,households,households,2459000
+ONS-total,2009,wealth tenth,tenth 3,households,households,2473000
+ONS-total,2011,wealth tenth,tenth 3,households,households,2423000
+ONS-total,2013,wealth tenth,tenth 3,households,households,2519000
+ONS-total,2015,wealth tenth,tenth 3,households,households,2545000
+ONS-total,2017,wealth tenth,tenth 3,households,households,2591000
+ONS-total,2019,wealth tenth,tenth 3,households,households,2643000
+ONS-total,2021,wealth tenth,tenth 3,households,households,2699000
+ONS-total,2007,wealth tenth,tenth 4,households,households,2458000
+ONS-total,2009,wealth tenth,tenth 4,households,households,2471000
+ONS-total,2011,wealth tenth,tenth 4,households,households,2423000
+ONS-total,2013,wealth tenth,tenth 4,households,households,2520000
+ONS-total,2015,wealth tenth,tenth 4,households,households,2549000
+ONS-total,2017,wealth tenth,tenth 4,households,households,2592000
+ONS-total,2019,wealth tenth,tenth 4,households,households,2643000
+ONS-total,2021,wealth tenth,tenth 4,households,households,2700000
+ONS-total,2007,wealth tenth,tenth 5,households,households,2458000
+ONS-total,2009,wealth tenth,tenth 5,households,households,2471000
+ONS-total,2011,wealth tenth,tenth 5,households,households,2423000
+ONS-total,2013,wealth tenth,tenth 5,households,households,2519000
+ONS-total,2015,wealth tenth,tenth 5,households,households,2547000
+ONS-total,2017,wealth tenth,tenth 5,households,households,2595000
+ONS-total,2019,wealth tenth,tenth 5,households,households,2643000
+ONS-total,2021,wealth tenth,tenth 5,households,households,2698000
+ONS-total,2007,wealth tenth,tenth 6,households,households,2458000
+ONS-total,2009,wealth tenth,tenth 6,households,households,2474000
+ONS-total,2011,wealth tenth,tenth 6,households,households,2422000
+ONS-total,2013,wealth tenth,tenth 6,households,households,2520000
+ONS-total,2015,wealth tenth,tenth 6,households,households,2548000
+ONS-total,2017,wealth tenth,tenth 6,households,households,2591000
+ONS-total,2019,wealth tenth,tenth 6,households,households,2644000
+ONS-total,2021,wealth tenth,tenth 6,households,households,2701000
+ONS-total,2007,wealth tenth,tenth 7,households,households,2459000
+ONS-total,2009,wealth tenth,tenth 7,households,households,2471000
+ONS-total,2011,wealth tenth,tenth 7,households,households,2423000
+ONS-total,2013,wealth tenth,tenth 7,households,households,2519000
+ONS-total,2015,wealth tenth,tenth 7,households,households,2547000
+ONS-total,2017,wealth tenth,tenth 7,households,households,2591000
+ONS-total,2019,wealth tenth,tenth 7,households,households,2644000
+ONS-total,2021,wealth tenth,tenth 7,households,households,2698000
+ONS-total,2007,wealth tenth,tenth 8,households,households,2458000
+ONS-total,2009,wealth tenth,tenth 8,households,households,2472000
+ONS-total,2011,wealth tenth,tenth 8,households,households,2423000
+ONS-total,2013,wealth tenth,tenth 8,households,households,2519000
+ONS-total,2015,wealth tenth,tenth 8,households,households,2548000
+ONS-total,2017,wealth tenth,tenth 8,households,households,2593000
+ONS-total,2019,wealth tenth,tenth 8,households,households,2641000
+ONS-total,2021,wealth tenth,tenth 8,households,households,2699000
+ONS-total,2007,wealth tenth,tenth 9,households,households,2460000
+ONS-total,2009,wealth tenth,tenth 9,households,households,2474000
+ONS-total,2011,wealth tenth,tenth 9,households,households,2423000
+ONS-total,2013,wealth tenth,tenth 9,households,households,2519000
+ONS-total,2015,wealth tenth,tenth 9,households,households,2549000
+ONS-total,2017,wealth tenth,tenth 9,households,households,2590000
+ONS-total,2019,wealth tenth,tenth 9,households,households,2642000
+ONS-total,2021,wealth tenth,tenth 9,households,households,2699000
+ONS-total,2007,wealth tenth,tenth 10,households,households,2457000
+ONS-total,2009,wealth tenth,tenth 10,households,households,2471000
+ONS-total,2011,wealth tenth,tenth 10,households,households,2423000
+ONS-total,2013,wealth tenth,tenth 10,households,households,2520000
+ONS-total,2015,wealth tenth,tenth 10,households,households,2547000
+ONS-total,2017,wealth tenth,tenth 10,households,households,2592000
+ONS-total,2019,wealth tenth,tenth 10,households,households,2642000
+ONS-total,2021,wealth tenth,tenth 10,households,households,2698000
+ONS-total,2007,"percentile point, with pensions",25th,total wealth,GBP,45100
+ONS-total,2009,"percentile point, with pensions",25th,total wealth,GBP,53500
+ONS-total,2011,"percentile point, with pensions",25th,total wealth,GBP,56100
+ONS-total,2013,"percentile point, with pensions",25th,total wealth,GBP,52000
+ONS-total,2015,"percentile point, with pensions",25th,total wealth,GBP,60500
+ONS-total,2017,"percentile point, with pensions",25th,total wealth,GBP,69100
+ONS-total,2019,"percentile point, with pensions",25th,total wealth,GBP,71000
+ONS-total,2021,"percentile point, with pensions",25th,total wealth,GBP,70500
+ONS-total,2007,"percentile point, without pensions",25th,total wealth,GBP,30700
+ONS-total,2009,"percentile point, without pensions",25th,total wealth,GBP,31600
+ONS-total,2011,"percentile point, without pensions",25th,total wealth,GBP,33900
+ONS-total,2013,"percentile point, without pensions",25th,total wealth,GBP,29900
+ONS-total,2015,"percentile point, without pensions",25th,total wealth,GBP,32400
+ONS-total,2017,"percentile point, without pensions",25th,total wealth,GBP,35000
+ONS-total,2019,"percentile point, without pensions",25th,total wealth,GBP,35400
+ONS-total,2021,"percentile point, without pensions",25th,total wealth,GBP,33700
+ONS-total,2007,"percentile point, with pensions",50th,total wealth,GBP,196700
+ONS-total,2009,"percentile point, with pensions",50th,total wealth,GBP,204300
+ONS-total,2011,"percentile point, with pensions",50th,total wealth,GBP,216600
+ONS-total,2013,"percentile point, with pensions",50th,total wealth,GBP,223100
+ONS-total,2015,"percentile point, with pensions",50th,total wealth,GBP,254600
+ONS-total,2017,"percentile point, with pensions",50th,total wealth,GBP,286600
+ONS-total,2019,"percentile point, with pensions",50th,total wealth,GBP,302500
+ONS-total,2021,"percentile point, with pensions",50th,total wealth,GBP,293700
+ONS-total,2007,"percentile point, without pensions",50th,total wealth,GBP,146600
+ONS-total,2009,"percentile point, without pensions",50th,total wealth,GBP,144500
+ONS-total,2011,"percentile point, without pensions",50th,total wealth,GBP,145800
+ONS-total,2013,"percentile point, without pensions",50th,total wealth,GBP,140000
+ONS-total,2015,"percentile point, without pensions",50th,total wealth,GBP,154200
+ONS-total,2017,"percentile point, without pensions",50th,total wealth,GBP,170900
+ONS-total,2019,"percentile point, without pensions",50th,total wealth,GBP,182600
+ONS-total,2021,"percentile point, without pensions",50th,total wealth,GBP,181700
+ONS-total,2007,"percentile point, with pensions",75th,total wealth,GBP,427200
+ONS-total,2009,"percentile point, with pensions",75th,total wealth,GBP,447900
+ONS-total,2011,"percentile point, with pensions",75th,total wealth,GBP,488300
+ONS-total,2013,"percentile point, with pensions",75th,total wealth,GBP,540700
+ONS-total,2015,"percentile point, with pensions",75th,total wealth,GBP,618200
+ONS-total,2017,"percentile point, with pensions",75th,total wealth,GBP,709000
+ONS-total,2019,"percentile point, with pensions",75th,total wealth,GBP,733800
+ONS-total,2021,"percentile point, with pensions",75th,total wealth,GBP,662100
+ONS-total,2007,"percentile point, without pensions",75th,total wealth,GBP,287500
+ONS-total,2009,"percentile point, without pensions",75th,total wealth,GBP,286400
+ONS-total,2011,"percentile point, without pensions",75th,total wealth,GBP,298800
+ONS-total,2013,"percentile point, without pensions",75th,total wealth,GBP,313200
+ONS-total,2015,"percentile point, without pensions",75th,total wealth,GBP,343700
+ONS-total,2017,"percentile point, without pensions",75th,total wealth,GBP,389500
+ONS-total,2019,"percentile point, without pensions",75th,total wealth,GBP,417500
+ONS-total,2021,"percentile point, without pensions",75th,total wealth,GBP,430200
+ONS-total,2007,wealth band,under 20000,households,households,4035000
+ONS-total,2009,wealth band,under 20000,households,households,3613000
+ONS-total,2011,wealth band,under 20000,households,households,3440000
+ONS-total,2013,wealth band,under 20000,households,households,3787000
+ONS-total,2015,wealth band,under 20000,households,households,3594000
+ONS-total,2017,wealth band,under 20000,households,households,3412000
+ONS-total,2019,wealth band,under 20000,households,households,3236000
+ONS-total,2021,wealth band,under 20000,households,households,3132000
+ONS-total,2007,wealth band,20000 to 85000,households,households,3978000
+ONS-total,2009,wealth band,20000 to 85000,households,households,4084000
+ONS-total,2011,wealth band,20000 to 85000,households,households,3932000
+ONS-total,2013,wealth band,20000 to 85000,households,households,3988000
+ONS-total,2015,wealth band,20000 to 85000,households,households,3785000
+ONS-total,2017,wealth band,20000 to 85000,households,households,3636000
+ONS-total,2019,wealth band,20000 to 85000,households,households,3877000
+ONS-total,2021,wealth band,20000 to 85000,households,households,4237000
+ONS-total,2007,wealth band,85000 to 200000,households,households,4398000
+ONS-total,2009,wealth band,85000 to 200000,households,households,4510000
+ONS-total,2011,wealth band,85000 to 200000,households,households,4224000
+ONS-total,2013,wealth band,85000 to 200000,households,households,4115000
+ONS-total,2015,wealth band,85000 to 200000,households,households,3814000
+ONS-total,2017,wealth band,85000 to 200000,households,households,3754000
+ONS-total,2019,wealth band,85000 to 200000,households,households,3628000
+ONS-total,2021,wealth band,85000 to 200000,households,households,3650000
+ONS-total,2007,wealth band,200000 to 300000,households,households,3196000
+ONS-total,2009,wealth band,200000 to 300000,households,households,3166000
+ONS-total,2011,wealth band,200000 to 300000,households,households,2956000
+ONS-total,2013,wealth band,200000 to 300000,households,households,2747000
+ONS-total,2015,wealth band,200000 to 300000,households,households,2675000
+ONS-total,2017,wealth band,200000 to 300000,households,households,2479000
+ONS-total,2019,wealth band,200000 to 300000,households,households,2409000
+ONS-total,2021,wealth band,200000 to 300000,households,households,2655000
+ONS-total,2007,wealth band,300000 to 500000,households,households,3982000
+ONS-total,2009,wealth band,300000 to 500000,households,households,3961000
+ONS-total,2011,wealth band,300000 to 500000,households,households,3795000
+ONS-total,2013,wealth band,300000 to 500000,households,households,3758000
+ONS-total,2015,wealth band,300000 to 500000,households,households,3722000
+ONS-total,2017,wealth band,300000 to 500000,households,households,3534000
+ONS-total,2019,wealth band,300000 to 500000,households,households,3729000
+ONS-total,2021,wealth band,300000 to 500000,households,households,4084000
+ONS-total,2007,wealth band,500000 to 1000000,households,households,3422000
+ONS-total,2009,wealth band,500000 to 1000000,households,households,3637000
+ONS-total,2011,wealth band,500000 to 1000000,households,households,3850000
+ONS-total,2013,wealth band,500000 to 1000000,households,households,4094000
+ONS-total,2015,wealth band,500000 to 1000000,households,households,4478000
+ONS-total,2017,wealth band,500000 to 1000000,households,households,4847000
+ONS-total,2019,wealth band,500000 to 1000000,households,households,4974000
+ONS-total,2021,wealth band,500000 to 1000000,households,households,5416000
+ONS-total,2007,wealth band,1000000 and over,households,households,1573000
+ONS-total,2009,wealth band,1000000 and over,households,households,1754000
+ONS-total,2011,wealth band,1000000 and over,households,households,2030000
+ONS-total,2013,wealth band,1000000 and over,households,households,2705000
+ONS-total,2015,wealth band,1000000 and over,households,households,3409000
+ONS-total,2017,wealth band,1000000 and over,households,households,4259000
+ONS-total,2019,wealth band,1000000 and over,households,households,4575000
+ONS-total,2021,wealth band,1000000 and over,households,households,3816000
+ONS-total,2007,household type,"single, over pension age",25th percentile,GBP,37100
+ONS-total,2009,household type,"single, over pension age",25th percentile,GBP,45200
+ONS-total,2011,household type,"single, over pension age",25th percentile,GBP,45500
+ONS-total,2013,household type,"single, over pension age",25th percentile,GBP,48500
+ONS-total,2015,household type,"single, over pension age",25th percentile,GBP,53900
+ONS-total,2017,household type,"single, over pension age",25th percentile,GBP,82900
+ONS-total,2019,household type,"single, over pension age",25th percentile,GBP,85400
+ONS-total,2021,household type,"single, over pension age",25th percentile,GBP,76000
+ONS-total,2007,household type,"single, under pension age",25th percentile,GBP,15000
+ONS-total,2009,household type,"single, under pension age",25th percentile,GBP,16400
+ONS-total,2011,household type,"single, under pension age",25th percentile,GBP,15100
+ONS-total,2013,household type,"single, under pension age",25th percentile,GBP,14800
+ONS-total,2015,household type,"single, under pension age",25th percentile,GBP,15300
+ONS-total,2017,household type,"single, under pension age",25th percentile,GBP,17200
+ONS-total,2019,household type,"single, under pension age",25th percentile,GBP,22400
+ONS-total,2021,household type,"single, under pension age",25th percentile,GBP,20500
+ONS-total,2007,household type,"couple, both over pension age",25th percentile,GBP,210800
+ONS-total,2009,household type,"couple, both over pension age",25th percentile,GBP,225900
+ONS-total,2011,household type,"couple, both over pension age",25th percentile,GBP,245900
+ONS-total,2013,household type,"couple, both over pension age",25th percentile,GBP,292700
+ONS-total,2015,household type,"couple, both over pension age",25th percentile,GBP,330000
+ONS-total,2017,household type,"couple, both over pension age",25th percentile,GBP,372900
+ONS-total,2019,household type,"couple, both over pension age",25th percentile,GBP,373600
+ONS-total,2021,household type,"couple, both over pension age",25th percentile,GBP,360400
+ONS-total,2007,household type,"couple, both under pension age",25th percentile,GBP,85600
+ONS-total,2009,household type,"couple, both under pension age",25th percentile,GBP,79600
+ONS-total,2011,household type,"couple, both under pension age",25th percentile,GBP,90900
+ONS-total,2013,household type,"couple, both under pension age",25th percentile,GBP,85400
+ONS-total,2015,household type,"couple, both under pension age",25th percentile,GBP,100000
+ONS-total,2017,household type,"couple, both under pension age",25th percentile,GBP,107900
+ONS-total,2019,household type,"couple, both under pension age",25th percentile,GBP,118700
+ONS-total,2021,household type,"couple, both under pension age",25th percentile,GBP,148000
+ONS-total,2007,household type,"couple, one over pension age",25th percentile,GBP,239500
+ONS-total,2009,household type,"couple, one over pension age",25th percentile,GBP,268400
+ONS-total,2011,household type,"couple, one over pension age",25th percentile,GBP,294300
+ONS-total,2013,household type,"couple, one over pension age",25th percentile,GBP,314400
+ONS-total,2015,household type,"couple, one over pension age",25th percentile,GBP,291700
+ONS-total,2017,household type,"couple, one over pension age",25th percentile,GBP,396300
+ONS-total,2019,household type,"couple, one over pension age",25th percentile,GBP,414500
+ONS-total,2021,household type,"couple, one over pension age",25th percentile,GBP,368400
+ONS-total,2007,household type,"couple, dependent children",25th percentile,GBP,80500
+ONS-total,2009,household type,"couple, dependent children",25th percentile,GBP,76100
+ONS-total,2011,household type,"couple, dependent children",25th percentile,GBP,70300
+ONS-total,2013,household type,"couple, dependent children",25th percentile,GBP,59900
+ONS-total,2015,household type,"couple, dependent children",25th percentile,GBP,71800
+ONS-total,2017,household type,"couple, dependent children",25th percentile,GBP,89100
+ONS-total,2019,household type,"couple, dependent children",25th percentile,GBP,91000
+ONS-total,2021,household type,"couple, dependent children",25th percentile,GBP,93800
+ONS-total,2007,household type,"couple, non-dependent children",25th percentile,GBP,215900
+ONS-total,2009,household type,"couple, non-dependent children",25th percentile,GBP,206800
+ONS-total,2011,household type,"couple, non-dependent children",25th percentile,GBP,201400
+ONS-total,2013,household type,"couple, non-dependent children",25th percentile,GBP,202700
+ONS-total,2015,household type,"couple, non-dependent children",25th percentile,GBP,230600
+ONS-total,2017,household type,"couple, non-dependent children",25th percentile,GBP,266800
+ONS-total,2019,household type,"couple, non-dependent children",25th percentile,GBP,291400
+ONS-total,2021,household type,"couple, non-dependent children",25th percentile,GBP,301400
+ONS-total,2007,household type,"lone parent, dependent children",25th percentile,GBP,7200
+ONS-total,2009,household type,"lone parent, dependent children",25th percentile,GBP,8100
+ONS-total,2011,household type,"lone parent, dependent children",25th percentile,GBP,8000
+ONS-total,2013,household type,"lone parent, dependent children",25th percentile,GBP,8600
+ONS-total,2015,household type,"lone parent, dependent children",25th percentile,GBP,8100
+ONS-total,2017,household type,"lone parent, dependent children",25th percentile,GBP,8900
+ONS-total,2019,household type,"lone parent, dependent children",25th percentile,GBP,10200
+ONS-total,2021,household type,"lone parent, dependent children",25th percentile,GBP,14900
+ONS-total,2007,household type,"lone parent, non-dependent children",25th percentile,GBP,22700
+ONS-total,2009,household type,"lone parent, non-dependent children",25th percentile,GBP,34800
+ONS-total,2011,household type,"lone parent, non-dependent children",25th percentile,GBP,33900
+ONS-total,2013,household type,"lone parent, non-dependent children",25th percentile,GBP,26900
+ONS-total,2015,household type,"lone parent, non-dependent children",25th percentile,GBP,35300
+ONS-total,2017,household type,"lone parent, non-dependent children",25th percentile,GBP,33700
+ONS-total,2019,household type,"lone parent, non-dependent children",25th percentile,GBP,36100
+ONS-total,2021,household type,"lone parent, non-dependent children",25th percentile,GBP,29700
+ONS-total,2007,household type,other or two or more households,25th percentile,GBP,22400
+ONS-total,2009,household type,other or two or more households,25th percentile,GBP,33600
+ONS-total,2011,household type,other or two or more households,25th percentile,GBP,32100
+ONS-total,2013,household type,other or two or more households,25th percentile,GBP,29800
+ONS-total,2015,household type,other or two or more households,25th percentile,GBP,26300
+ONS-total,2017,household type,other or two or more households,25th percentile,GBP,39600
+ONS-total,2019,household type,other or two or more households,25th percentile,GBP,48100
+ONS-total,2021,household type,other or two or more households,25th percentile,GBP,68700
+ONS-total,2007,household type,"single, over pension age",50th percentile,GBP,177400
+ONS-total,2009,household type,"single, over pension age",50th percentile,GBP,192100
+ONS-total,2011,household type,"single, over pension age",50th percentile,GBP,194500
+ONS-total,2013,household type,"single, over pension age",50th percentile,GBP,214700
+ONS-total,2015,household type,"single, over pension age",50th percentile,GBP,228800
+ONS-total,2017,household type,"single, over pension age",50th percentile,GBP,273300
+ONS-total,2019,household type,"single, over pension age",50th percentile,GBP,290600
+ONS-total,2021,household type,"single, over pension age",50th percentile,GBP,291800
+ONS-total,2007,household type,"single, under pension age",50th percentile,GBP,87500
+ONS-total,2009,household type,"single, under pension age",50th percentile,GBP,87500
+ONS-total,2011,household type,"single, under pension age",50th percentile,GBP,81500
+ONS-total,2013,household type,"single, under pension age",50th percentile,GBP,76000
+ONS-total,2015,household type,"single, under pension age",50th percentile,GBP,93800
+ONS-total,2017,household type,"single, under pension age",50th percentile,GBP,104100
+ONS-total,2019,household type,"single, under pension age",50th percentile,GBP,110600
+ONS-total,2021,household type,"single, under pension age",50th percentile,GBP,117300
+ONS-total,2007,household type,"couple, both over pension age",50th percentile,GBP,364200
+ONS-total,2009,household type,"couple, both over pension age",50th percentile,GBP,392000
+ONS-total,2011,household type,"couple, both over pension age",50th percentile,GBP,433800
+ONS-total,2013,household type,"couple, both over pension age",50th percentile,GBP,551900
+ONS-total,2015,household type,"couple, both over pension age",50th percentile,GBP,606600
+ONS-total,2017,household type,"couple, both over pension age",50th percentile,GBP,716000
+ONS-total,2019,household type,"couple, both over pension age",50th percentile,GBP,723400
+ONS-total,2021,household type,"couple, both over pension age",50th percentile,GBP,661600
+ONS-total,2007,household type,"couple, both under pension age",50th percentile,GBP,249900
+ONS-total,2009,household type,"couple, both under pension age",50th percentile,GBP,232300
+ONS-total,2011,household type,"couple, both under pension age",50th percentile,GBP,251600
+ONS-total,2013,household type,"couple, both under pension age",50th percentile,GBP,248800
+ONS-total,2015,household type,"couple, both under pension age",50th percentile,GBP,310700
+ONS-total,2017,household type,"couple, both under pension age",50th percentile,GBP,341100
+ONS-total,2019,household type,"couple, both under pension age",50th percentile,GBP,360000
+ONS-total,2021,household type,"couple, both under pension age",50th percentile,GBP,398100
+ONS-total,2007,household type,"couple, one over pension age",50th percentile,GBP,452000
+ONS-total,2009,household type,"couple, one over pension age",50th percentile,GBP,538000
+ONS-total,2011,household type,"couple, one over pension age",50th percentile,GBP,597300
+ONS-total,2013,household type,"couple, one over pension age",50th percentile,GBP,690900
+ONS-total,2015,household type,"couple, one over pension age",50th percentile,GBP,688500
+ONS-total,2017,household type,"couple, one over pension age",50th percentile,GBP,873200
+ONS-total,2019,household type,"couple, one over pension age",50th percentile,GBP,828700
+ONS-total,2021,household type,"couple, one over pension age",50th percentile,GBP,711300
+ONS-total,2007,household type,"couple, dependent children",50th percentile,GBP,214500
+ONS-total,2009,household type,"couple, dependent children",50th percentile,GBP,206000
+ONS-total,2011,household type,"couple, dependent children",50th percentile,GBP,199000
+ONS-total,2013,household type,"couple, dependent children",50th percentile,GBP,190100
+ONS-total,2015,household type,"couple, dependent children",50th percentile,GBP,230600
+ONS-total,2017,household type,"couple, dependent children",50th percentile,GBP,259100
+ONS-total,2019,household type,"couple, dependent children",50th percentile,GBP,274600
+ONS-total,2021,household type,"couple, dependent children",50th percentile,GBP,291500
+ONS-total,2007,household type,"couple, non-dependent children",50th percentile,GBP,389000
+ONS-total,2009,household type,"couple, non-dependent children",50th percentile,GBP,394600
+ONS-total,2011,household type,"couple, non-dependent children",50th percentile,GBP,403500
+ONS-total,2013,household type,"couple, non-dependent children",50th percentile,GBP,456000
+ONS-total,2015,household type,"couple, non-dependent children",50th percentile,GBP,546500
+ONS-total,2017,household type,"couple, non-dependent children",50th percentile,GBP,633000
+ONS-total,2019,household type,"couple, non-dependent children",50th percentile,GBP,631000
+ONS-total,2021,household type,"couple, non-dependent children",50th percentile,GBP,647900
+ONS-total,2007,household type,"lone parent, dependent children",50th percentile,GBP,23900
+ONS-total,2009,household type,"lone parent, dependent children",50th percentile,GBP,26500
+ONS-total,2011,household type,"lone parent, dependent children",50th percentile,GBP,28400
+ONS-total,2013,household type,"lone parent, dependent children",50th percentile,GBP,26700
+ONS-total,2015,household type,"lone parent, dependent children",50th percentile,GBP,28600
+ONS-total,2017,household type,"lone parent, dependent children",50th percentile,GBP,28600
+ONS-total,2019,household type,"lone parent, dependent children",50th percentile,GBP,29400
+ONS-total,2021,household type,"lone parent, dependent children",50th percentile,GBP,35200
+ONS-total,2007,household type,"lone parent, non-dependent children",50th percentile,GBP,110400
+ONS-total,2009,household type,"lone parent, non-dependent children",50th percentile,GBP,145400
+ONS-total,2011,household type,"lone parent, non-dependent children",50th percentile,GBP,164500
+ONS-total,2013,household type,"lone parent, non-dependent children",50th percentile,GBP,161900
+ONS-total,2015,household type,"lone parent, non-dependent children",50th percentile,GBP,163400
+ONS-total,2017,household type,"lone parent, non-dependent children",50th percentile,GBP,181600
+ONS-total,2019,household type,"lone parent, non-dependent children",50th percentile,GBP,194500
+ONS-total,2021,household type,"lone parent, non-dependent children",50th percentile,GBP,145100
+ONS-total,2007,household type,other or two or more households,50th percentile,GBP,99300
+ONS-total,2009,household type,other or two or more households,50th percentile,GBP,163400
+ONS-total,2011,household type,other or two or more households,50th percentile,GBP,165100
+ONS-total,2013,household type,other or two or more households,50th percentile,GBP,167100
+ONS-total,2015,household type,other or two or more households,50th percentile,GBP,159200
+ONS-total,2017,household type,other or two or more households,50th percentile,GBP,198000
+ONS-total,2019,household type,other or two or more households,50th percentile,GBP,208300
+ONS-total,2021,household type,other or two or more households,50th percentile,GBP,235200
+ONS-total,2007,household type,"single, over pension age",75th percentile,GBP,330500
+ONS-total,2009,household type,"single, over pension age",75th percentile,GBP,349900
+ONS-total,2011,household type,"single, over pension age",75th percentile,GBP,376900
+ONS-total,2013,household type,"single, over pension age",75th percentile,GBP,427500
+ONS-total,2015,household type,"single, over pension age",75th percentile,GBP,470000
+ONS-total,2017,household type,"single, over pension age",75th percentile,GBP,588700
+ONS-total,2019,household type,"single, over pension age",75th percentile,GBP,603800
+ONS-total,2021,household type,"single, over pension age",75th percentile,GBP,591300
+ONS-total,2007,household type,"single, under pension age",75th percentile,GBP,246900
+ONS-total,2009,household type,"single, under pension age",75th percentile,GBP,251400
+ONS-total,2011,household type,"single, under pension age",75th percentile,GBP,257200
+ONS-total,2013,household type,"single, under pension age",75th percentile,GBP,248800
+ONS-total,2015,household type,"single, under pension age",75th percentile,GBP,304300
+ONS-total,2017,household type,"single, under pension age",75th percentile,GBP,356400
+ONS-total,2019,household type,"single, under pension age",75th percentile,GBP,392900
+ONS-total,2021,household type,"single, under pension age",75th percentile,GBP,365800
+ONS-total,2007,household type,"couple, both over pension age",75th percentile,GBP,635100
+ONS-total,2009,household type,"couple, both over pension age",75th percentile,GBP,653400
+ONS-total,2011,household type,"couple, both over pension age",75th percentile,GBP,756100
+ONS-total,2013,household type,"couple, both over pension age",75th percentile,GBP,965700
+ONS-total,2015,household type,"couple, both over pension age",75th percentile,GBP,1056100
+ONS-total,2017,household type,"couple, both over pension age",75th percentile,GBP,1233800
+ONS-total,2019,household type,"couple, both over pension age",75th percentile,GBP,1274800
+ONS-total,2021,household type,"couple, both over pension age",75th percentile,GBP,1125400
+ONS-total,2007,household type,"couple, both under pension age",75th percentile,GBP,566300
+ONS-total,2009,household type,"couple, both under pension age",75th percentile,GBP,555800
+ONS-total,2011,household type,"couple, both under pension age",75th percentile,GBP,603400
+ONS-total,2013,household type,"couple, both under pension age",75th percentile,GBP,634200
+ONS-total,2015,household type,"couple, both under pension age",75th percentile,GBP,754300
+ONS-total,2017,household type,"couple, both under pension age",75th percentile,GBP,920900
+ONS-total,2019,household type,"couple, both under pension age",75th percentile,GBP,973000
+ONS-total,2021,household type,"couple, both under pension age",75th percentile,GBP,835800
+ONS-total,2007,household type,"couple, one over pension age",75th percentile,GBP,833700
+ONS-total,2009,household type,"couple, one over pension age",75th percentile,GBP,973900
+ONS-total,2011,household type,"couple, one over pension age",75th percentile,GBP,1074800
+ONS-total,2013,household type,"couple, one over pension age",75th percentile,GBP,1223800
+ONS-total,2015,household type,"couple, one over pension age",75th percentile,GBP,1352800
+ONS-total,2017,household type,"couple, one over pension age",75th percentile,GBP,1451900
+ONS-total,2019,household type,"couple, one over pension age",75th percentile,GBP,1386500
+ONS-total,2021,household type,"couple, one over pension age",75th percentile,GBP,1150800
+ONS-total,2007,household type,"couple, dependent children",75th percentile,GBP,422600
+ONS-total,2009,household type,"couple, dependent children",75th percentile,GBP,428500
+ONS-total,2011,household type,"couple, dependent children",75th percentile,GBP,438600
+ONS-total,2013,household type,"couple, dependent children",75th percentile,GBP,442600
+ONS-total,2015,household type,"couple, dependent children",75th percentile,GBP,515400
+ONS-total,2017,household type,"couple, dependent children",75th percentile,GBP,579600
+ONS-total,2019,household type,"couple, dependent children",75th percentile,GBP,628700
+ONS-total,2021,household type,"couple, dependent children",75th percentile,GBP,600900
+ONS-total,2007,household type,"couple, non-dependent children",75th percentile,GBP,661600
+ONS-total,2009,household type,"couple, non-dependent children",75th percentile,GBP,714400
+ONS-total,2011,household type,"couple, non-dependent children",75th percentile,GBP,748900
+ONS-total,2013,household type,"couple, non-dependent children",75th percentile,GBP,864900
+ONS-total,2015,household type,"couple, non-dependent children",75th percentile,GBP,1064900
+ONS-total,2017,household type,"couple, non-dependent children",75th percentile,GBP,1192700
+ONS-total,2019,household type,"couple, non-dependent children",75th percentile,GBP,1245400
+ONS-total,2021,household type,"couple, non-dependent children",75th percentile,GBP,1116900
+ONS-total,2007,household type,"lone parent, dependent children",75th percentile,GBP,105900
+ONS-total,2009,household type,"lone parent, dependent children",75th percentile,GBP,103300
+ONS-total,2011,household type,"lone parent, dependent children",75th percentile,GBP,104900
+ONS-total,2013,household type,"lone parent, dependent children",75th percentile,GBP,115900
+ONS-total,2015,household type,"lone parent, dependent children",75th percentile,GBP,133400
+ONS-total,2017,household type,"lone parent, dependent children",75th percentile,GBP,152600
+ONS-total,2019,household type,"lone parent, dependent children",75th percentile,GBP,124500
+ONS-total,2021,household type,"lone parent, dependent children",75th percentile,GBP,155700
+ONS-total,2007,household type,"lone parent, non-dependent children",75th percentile,GBP,296200
+ONS-total,2009,household type,"lone parent, non-dependent children",75th percentile,GBP,324400
+ONS-total,2011,household type,"lone parent, non-dependent children",75th percentile,GBP,364100
+ONS-total,2013,household type,"lone parent, non-dependent children",75th percentile,GBP,400200
+ONS-total,2015,household type,"lone parent, non-dependent children",75th percentile,GBP,474600
+ONS-total,2017,household type,"lone parent, non-dependent children",75th percentile,GBP,443100
+ONS-total,2019,household type,"lone parent, non-dependent children",75th percentile,GBP,561400
+ONS-total,2021,household type,"lone parent, non-dependent children",75th percentile,GBP,466700
+ONS-total,2007,household type,other or two or more households,75th percentile,GBP,335100
+ONS-total,2009,household type,other or two or more households,75th percentile,GBP,411500
+ONS-total,2011,household type,other or two or more households,75th percentile,GBP,458300
+ONS-total,2013,household type,other or two or more households,75th percentile,GBP,462000
+ONS-total,2015,household type,other or two or more households,75th percentile,GBP,538400
+ONS-total,2017,household type,other or two or more households,75th percentile,GBP,608400
+ONS-total,2019,household type,other or two or more households,75th percentile,GBP,606700
+ONS-total,2021,household type,other or two or more households,75th percentile,GBP,581200
+ONS-total,2007,household type,"single, over pension age",households,households,3424000
+ONS-total,2009,household type,"single, over pension age",households,households,3651000
+ONS-total,2011,household type,"single, over pension age",households,households,3423000
+ONS-total,2013,household type,"single, over pension age",households,households,3820000
+ONS-total,2015,household type,"single, over pension age",households,households,3675000
+ONS-total,2017,household type,"single, over pension age",households,households,3664000
+ONS-total,2019,household type,"single, over pension age",households,households,3723000
+ONS-total,2021,household type,"single, over pension age",households,households,3724000
+ONS-total,2007,household type,"single, under pension age",households,households,3501000
+ONS-total,2009,household type,"single, under pension age",households,households,3462000
+ONS-total,2011,household type,"single, under pension age",households,households,3099000
+ONS-total,2013,household type,"single, under pension age",households,households,3231000
+ONS-total,2015,household type,"single, under pension age",households,households,3385000
+ONS-total,2017,household type,"single, under pension age",households,households,3587000
+ONS-total,2019,household type,"single, under pension age",households,households,3837000
+ONS-total,2021,household type,"single, under pension age",households,households,4506000
+ONS-total,2007,household type,"couple, both over pension age",households,households,2491000
+ONS-total,2009,household type,"couple, both over pension age",households,households,2490000
+ONS-total,2011,household type,"couple, both over pension age",households,households,2597000
+ONS-total,2013,household type,"couple, both over pension age",households,households,2766000
+ONS-total,2015,household type,"couple, both over pension age",households,households,2790000
+ONS-total,2017,household type,"couple, both over pension age",households,households,2753000
+ONS-total,2019,household type,"couple, both over pension age",households,households,2625000
+ONS-total,2021,household type,"couple, both over pension age",households,households,2408000
+ONS-total,2007,household type,"couple, both under pension age",households,households,3676000
+ONS-total,2009,household type,"couple, both under pension age",households,households,3168000
+ONS-total,2011,household type,"couple, both under pension age",households,households,2981000
+ONS-total,2013,household type,"couple, both under pension age",households,households,2888000
+ONS-total,2015,household type,"couple, both under pension age",households,households,3157000
+ONS-total,2017,household type,"couple, both under pension age",households,households,3414000
+ONS-total,2019,household type,"couple, both under pension age",households,households,3437000
+ONS-total,2021,household type,"couple, both under pension age",households,households,3471000
+ONS-total,2007,household type,"couple, one over pension age",households,households,865000
+ONS-total,2009,household type,"couple, one over pension age",households,households,850000
+ONS-total,2011,household type,"couple, one over pension age",households,households,822000
+ONS-total,2013,household type,"couple, one over pension age",households,households,840000
+ONS-total,2015,household type,"couple, one over pension age",households,households,731000
+ONS-total,2017,household type,"couple, one over pension age",households,households,664000
+ONS-total,2019,household type,"couple, one over pension age",households,households,762000
+ONS-total,2021,household type,"couple, one over pension age",households,households,706000
+ONS-total,2007,household type,"couple, dependent children",households,households,5282000
+ONS-total,2009,household type,"couple, dependent children",households,households,5493000
+ONS-total,2011,household type,"couple, dependent children",households,households,5519000
+ONS-total,2013,household type,"couple, dependent children",households,households,5642000
+ONS-total,2015,household type,"couple, dependent children",households,households,5693000
+ONS-total,2017,household type,"couple, dependent children",households,households,5788000
+ONS-total,2019,household type,"couple, dependent children",households,households,5917000
+ONS-total,2021,household type,"couple, dependent children",households,households,5646000
+ONS-total,2007,household type,"couple, non-dependent children",households,households,1308000
+ONS-total,2009,household type,"couple, non-dependent children",households,households,1724000
+ONS-total,2011,household type,"couple, non-dependent children",households,households,1919000
+ONS-total,2013,household type,"couple, non-dependent children",households,households,2013000
+ONS-total,2015,household type,"couple, non-dependent children",households,households,2052000
+ONS-total,2017,household type,"couple, non-dependent children",households,households,2014000
+ONS-total,2019,household type,"couple, non-dependent children",households,households,1896000
+ONS-total,2021,household type,"couple, non-dependent children",households,households,2044000
+ONS-total,2007,household type,"lone parent, dependent children",households,households,1721000
+ONS-total,2009,household type,"lone parent, dependent children",households,households,1669000
+ONS-total,2011,household type,"lone parent, dependent children",households,households,1444000
+ONS-total,2013,household type,"lone parent, dependent children",households,households,1516000
+ONS-total,2015,household type,"lone parent, dependent children",households,households,1437000
+ONS-total,2017,household type,"lone parent, dependent children",households,households,1361000
+ONS-total,2019,household type,"lone parent, dependent children",households,households,1442000
+ONS-total,2021,household type,"lone parent, dependent children",households,households,1562000
+ONS-total,2007,household type,"lone parent, non-dependent children",households,households,1135000
+ONS-total,2009,household type,"lone parent, non-dependent children",households,households,920000
+ONS-total,2011,household type,"lone parent, non-dependent children",households,households,1006000
+ONS-total,2013,household type,"lone parent, non-dependent children",households,households,1105000
+ONS-total,2015,household type,"lone parent, non-dependent children",households,households,1162000
+ONS-total,2017,household type,"lone parent, non-dependent children",households,households,1180000
+ONS-total,2019,household type,"lone parent, non-dependent children",households,households,1278000
+ONS-total,2021,household type,"lone parent, non-dependent children",households,households,1516000
+ONS-total,2007,household type,other or two or more households,households,households,1182000
+ONS-total,2009,household type,other or two or more households,households,households,1299000
+ONS-total,2011,household type,other or two or more households,households,households,1418000
+ONS-total,2013,household type,other or two or more households,households,households,1374000
+ONS-total,2015,household type,other or two or more households,households,households,1395000
+ONS-total,2017,household type,other or two or more households,households,households,1495000
+ONS-total,2019,household type,other or two or more households,households,households,1510000
+ONS-total,2021,household type,other or two or more households,households,households,1408000
+ONS-total,2007,age by wealth band,16-24,under 20000,per cent,27
+ONS-total,2007,age by wealth band,16-24,20000 to 85000,per cent,20
+ONS-total,2007,age by wealth band,16-24,85000 to 200000,per cent,13
+ONS-total,2007,age by wealth band,16-24,200000 to 300000,per cent,9
+ONS-total,2007,age by wealth band,16-24,300000 to 500000,per cent,13
+ONS-total,2007,age by wealth band,16-24,500000 to 1000000,per cent,12
+ONS-total,2007,age by wealth band,16-24,1000000 and over,per cent,6
+ONS-total,2007,age by wealth band,16-24,all,people,6704000
+ONS-total,2007,age by wealth band,25-34,under 20000,per cent,22
+ONS-total,2007,age by wealth band,25-34,20000 to 85000,per cent,28
+ONS-total,2007,age by wealth band,25-34,85000 to 200000,per cent,26
+ONS-total,2007,age by wealth band,25-34,200000 to 300000,per cent,9
+ONS-total,2007,age by wealth band,25-34,300000 to 500000,per cent,8
+ONS-total,2007,age by wealth band,25-34,500000 to 1000000,per cent,4
+ONS-total,2007,age by wealth band,25-34,1000000 and over,per cent,2
+ONS-total,2007,age by wealth band,25-34,all,people,7509000
+ONS-total,2007,age by wealth band,35-44,under 20000,per cent,13
+ONS-total,2007,age by wealth band,35-44,20000 to 85000,per cent,15
+ONS-total,2007,age by wealth band,35-44,85000 to 200000,per cent,22
+ONS-total,2007,age by wealth band,35-44,200000 to 300000,per cent,16
+ONS-total,2007,age by wealth band,35-44,300000 to 500000,per cent,18
+ONS-total,2007,age by wealth band,35-44,500000 to 1000000,per cent,12
+ONS-total,2007,age by wealth band,35-44,1000000 and over,per cent,4
+ONS-total,2007,age by wealth band,35-44,all,people,8996000
+ONS-total,2007,age by wealth band,45-54,under 20000,per cent,9
+ONS-total,2007,age by wealth band,45-54,20000 to 85000,per cent,11
+ONS-total,2007,age by wealth band,45-54,85000 to 200000,per cent,14
+ONS-total,2007,age by wealth band,45-54,200000 to 300000,per cent,13
+ONS-total,2007,age by wealth band,45-54,300000 to 500000,per cent,21
+ONS-total,2007,age by wealth band,45-54,500000 to 1000000,per cent,21
+ONS-total,2007,age by wealth band,45-54,1000000 and over,per cent,11
+ONS-total,2007,age by wealth band,45-54,all,people,7629000
+ONS-total,2007,age by wealth band,55-64,under 20000,per cent,6
+ONS-total,2007,age by wealth band,55-64,20000 to 85000,per cent,8
+ONS-total,2007,age by wealth band,55-64,85000 to 200000,per cent,12
+ONS-total,2007,age by wealth band,55-64,200000 to 300000,per cent,12
+ONS-total,2007,age by wealth band,55-64,300000 to 500000,per cent,20
+ONS-total,2007,age by wealth band,55-64,500000 to 1000000,per cent,27
+ONS-total,2007,age by wealth band,55-64,1000000 and over,per cent,16
+ONS-total,2007,age by wealth band,55-64,all,people,6844000
+ONS-total,2007,age by wealth band,65+,under 20000,per cent,8
+ONS-total,2007,age by wealth band,65+,20000 to 85000,per cent,12
+ONS-total,2007,age by wealth band,65+,85000 to 200000,per cent,15
+ONS-total,2007,age by wealth band,65+,200000 to 300000,per cent,17
+ONS-total,2007,age by wealth band,65+,300000 to 500000,per cent,22
+ONS-total,2007,age by wealth band,65+,500000 to 1000000,per cent,18
+ONS-total,2007,age by wealth band,65+,1000000 and over,per cent,7
+ONS-total,2007,age by wealth band,65+,all,people,9086000
+ONS-total,2009,age by wealth band,16-24,under 20000,per cent,19
+ONS-total,2009,age by wealth band,16-24,20000 to 85000,per cent,19
+ONS-total,2009,age by wealth band,16-24,85000 to 200000,per cent,15
+ONS-total,2009,age by wealth band,16-24,200000 to 300000,per cent,11
+ONS-total,2009,age by wealth band,16-24,300000 to 500000,per cent,14
+ONS-total,2009,age by wealth band,16-24,500000 to 1000000,per cent,15
+ONS-total,2009,age by wealth band,16-24,1000000 and over,per cent,8
+ONS-total,2009,age by wealth band,16-24,all,people,7126000
+ONS-total,2009,age by wealth band,25-34,under 20000,per cent,20
+ONS-total,2009,age by wealth band,25-34,20000 to 85000,per cent,29
+ONS-total,2009,age by wealth band,25-34,85000 to 200000,per cent,25
+ONS-total,2009,age by wealth band,25-34,200000 to 300000,per cent,10
+ONS-total,2009,age by wealth band,25-34,300000 to 500000,per cent,8
+ONS-total,2009,age by wealth band,25-34,500000 to 1000000,per cent,6
+ONS-total,2009,age by wealth band,25-34,1000000 and over,per cent,2
+ONS-total,2009,age by wealth band,25-34,all,people,7699000
+ONS-total,2009,age by wealth band,35-44,under 20000,per cent,13
+ONS-total,2009,age by wealth band,35-44,20000 to 85000,per cent,16
+ONS-total,2009,age by wealth band,35-44,85000 to 200000,per cent,23
+ONS-total,2009,age by wealth band,35-44,200000 to 300000,per cent,16
+ONS-total,2009,age by wealth band,35-44,300000 to 500000,per cent,17
+ONS-total,2009,age by wealth band,35-44,500000 to 1000000,per cent,13
+ONS-total,2009,age by wealth band,35-44,1000000 and over,per cent,3
+ONS-total,2009,age by wealth band,35-44,all,people,8700000
+ONS-total,2009,age by wealth band,45-54,under 20000,per cent,8
+ONS-total,2009,age by wealth band,45-54,20000 to 85000,per cent,10
+ONS-total,2009,age by wealth band,45-54,85000 to 200000,per cent,15
+ONS-total,2009,age by wealth band,45-54,200000 to 300000,per cent,14
+ONS-total,2009,age by wealth band,45-54,300000 to 500000,per cent,20
+ONS-total,2009,age by wealth band,45-54,500000 to 1000000,per cent,22
+ONS-total,2009,age by wealth band,45-54,1000000 and over,per cent,11
+ONS-total,2009,age by wealth band,45-54,all,people,8062000
+ONS-total,2009,age by wealth band,55-64,under 20000,per cent,6
+ONS-total,2009,age by wealth band,55-64,20000 to 85000,per cent,8
+ONS-total,2009,age by wealth band,55-64,85000 to 200000,per cent,12
+ONS-total,2009,age by wealth band,55-64,200000 to 300000,per cent,11
+ONS-total,2009,age by wealth band,55-64,300000 to 500000,per cent,19
+ONS-total,2009,age by wealth band,55-64,500000 to 1000000,per cent,25
+ONS-total,2009,age by wealth band,55-64,1000000 and over,per cent,19
+ONS-total,2009,age by wealth band,55-64,all,people,7061000
+ONS-total,2009,age by wealth band,65+,under 20000,per cent,7
+ONS-total,2009,age by wealth band,65+,20000 to 85000,per cent,12
+ONS-total,2009,age by wealth band,65+,85000 to 200000,per cent,15
+ONS-total,2009,age by wealth band,65+,200000 to 300000,per cent,15
+ONS-total,2009,age by wealth band,65+,300000 to 500000,per cent,22
+ONS-total,2009,age by wealth band,65+,500000 to 1000000,per cent,20
+ONS-total,2009,age by wealth band,65+,1000000 and over,per cent,9
+ONS-total,2009,age by wealth band,65+,all,people,9405000
+ONS-total,2011,age by wealth band,16-24,under 20000,per cent,19
+ONS-total,2011,age by wealth band,16-24,20000 to 85000,per cent,18
+ONS-total,2011,age by wealth band,16-24,85000 to 200000,per cent,15
+ONS-total,2011,age by wealth band,16-24,200000 to 300000,per cent,9
+ONS-total,2011,age by wealth band,16-24,300000 to 500000,per cent,14
+ONS-total,2011,age by wealth band,16-24,500000 to 1000000,per cent,15
+ONS-total,2011,age by wealth band,16-24,1000000 and over,per cent,9
+ONS-total,2011,age by wealth band,16-24,all,people,6824000
+ONS-total,2011,age by wealth band,25-34,under 20000,per cent,20
+ONS-total,2011,age by wealth band,25-34,20000 to 85000,per cent,27
+ONS-total,2011,age by wealth band,25-34,85000 to 200000,per cent,25
+ONS-total,2011,age by wealth band,25-34,200000 to 300000,per cent,10
+ONS-total,2011,age by wealth band,25-34,300000 to 500000,per cent,8
+ONS-total,2011,age by wealth band,25-34,500000 to 1000000,per cent,7
+ONS-total,2011,age by wealth band,25-34,1000000 and over,per cent,3
+ONS-total,2011,age by wealth band,25-34,all,people,8031000
+ONS-total,2011,age by wealth band,35-44,under 20000,per cent,12
+ONS-total,2011,age by wealth band,35-44,20000 to 85000,per cent,18
+ONS-total,2011,age by wealth band,35-44,85000 to 200000,per cent,22
+ONS-total,2011,age by wealth band,35-44,200000 to 300000,per cent,15
+ONS-total,2011,age by wealth band,35-44,300000 to 500000,per cent,16
+ONS-total,2011,age by wealth band,35-44,500000 to 1000000,per cent,13
+ONS-total,2011,age by wealth band,35-44,1000000 and over,per cent,4
+ONS-total,2011,age by wealth band,35-44,all,people,8360000
+ONS-total,2011,age by wealth band,45-54,under 20000,per cent,9
+ONS-total,2011,age by wealth band,45-54,20000 to 85000,per cent,11
+ONS-total,2011,age by wealth band,45-54,85000 to 200000,per cent,14
+ONS-total,2011,age by wealth band,45-54,200000 to 300000,per cent,13
+ONS-total,2011,age by wealth band,45-54,300000 to 500000,per cent,21
+ONS-total,2011,age by wealth band,45-54,500000 to 1000000,per cent,22
+ONS-total,2011,age by wealth band,45-54,1000000 and over,per cent,11
+ONS-total,2011,age by wealth band,45-54,all,people,8415000
+ONS-total,2011,age by wealth band,55-64,under 20000,per cent,6
+ONS-total,2011,age by wealth band,55-64,20000 to 85000,per cent,7
+ONS-total,2011,age by wealth band,55-64,85000 to 200000,per cent,11
+ONS-total,2011,age by wealth band,55-64,200000 to 300000,per cent,11
+ONS-total,2011,age by wealth band,55-64,300000 to 500000,per cent,17
+ONS-total,2011,age by wealth band,55-64,500000 to 1000000,per cent,26
+ONS-total,2011,age by wealth band,55-64,1000000 and over,per cent,22
+ONS-total,2011,age by wealth band,55-64,all,people,7096000
+ONS-total,2011,age by wealth band,65+,under 20000,per cent,7
+ONS-total,2011,age by wealth band,65+,20000 to 85000,per cent,11
+ONS-total,2011,age by wealth band,65+,85000 to 200000,per cent,14
+ONS-total,2011,age by wealth band,65+,200000 to 300000,per cent,14
+ONS-total,2011,age by wealth band,65+,300000 to 500000,per cent,21
+ONS-total,2011,age by wealth band,65+,500000 to 1000000,per cent,23
+ONS-total,2011,age by wealth band,65+,1000000 and over,per cent,11
+ONS-total,2011,age by wealth band,65+,all,people,9746000
+ONS-total,2013,age by wealth band,16-24,under 20000,per cent,21
+ONS-total,2013,age by wealth band,16-24,20000 to 85000,per cent,18
+ONS-total,2013,age by wealth band,16-24,85000 to 200000,per cent,13
+ONS-total,2013,age by wealth band,16-24,200000 to 300000,per cent,9
+ONS-total,2013,age by wealth band,16-24,300000 to 500000,per cent,13
+ONS-total,2013,age by wealth band,16-24,500000 to 1000000,per cent,15
+ONS-total,2013,age by wealth band,16-24,1000000 and over,per cent,11
+ONS-total,2013,age by wealth band,16-24,all,people,6822000
+ONS-total,2013,age by wealth band,25-34,under 20000,per cent,21
+ONS-total,2013,age by wealth band,25-34,20000 to 85000,per cent,27
+ONS-total,2013,age by wealth band,25-34,85000 to 200000,per cent,23
+ONS-total,2013,age by wealth band,25-34,200000 to 300000,per cent,9
+ONS-total,2013,age by wealth band,25-34,300000 to 500000,per cent,9
+ONS-total,2013,age by wealth band,25-34,500000 to 1000000,per cent,7
+ONS-total,2013,age by wealth band,25-34,1000000 and over,per cent,3
+ONS-total,2013,age by wealth band,25-34,all,people,8320000
+ONS-total,2013,age by wealth band,35-44,under 20000,per cent,13
+ONS-total,2013,age by wealth band,35-44,20000 to 85000,per cent,18
+ONS-total,2013,age by wealth band,35-44,85000 to 200000,per cent,23
+ONS-total,2013,age by wealth band,35-44,200000 to 300000,per cent,13
+ONS-total,2013,age by wealth band,35-44,300000 to 500000,per cent,17
+ONS-total,2013,age by wealth band,35-44,500000 to 1000000,per cent,12
+ONS-total,2013,age by wealth band,35-44,1000000 and over,per cent,5
+ONS-total,2013,age by wealth band,35-44,all,people,8155000
+ONS-total,2013,age by wealth band,45-54,under 20000,per cent,9
+ONS-total,2013,age by wealth band,45-54,20000 to 85000,per cent,11
+ONS-total,2013,age by wealth band,45-54,85000 to 200000,per cent,13
+ONS-total,2013,age by wealth band,45-54,200000 to 300000,per cent,11
+ONS-total,2013,age by wealth band,45-54,300000 to 500000,per cent,19
+ONS-total,2013,age by wealth band,45-54,500000 to 1000000,per cent,22
+ONS-total,2013,age by wealth band,45-54,1000000 and over,per cent,14
+ONS-total,2013,age by wealth band,45-54,all,people,8720000
+ONS-total,2013,age by wealth band,55-64,under 20000,per cent,7
+ONS-total,2013,age by wealth band,55-64,20000 to 85000,per cent,7
+ONS-total,2013,age by wealth band,55-64,85000 to 200000,per cent,10
+ONS-total,2013,age by wealth band,55-64,200000 to 300000,per cent,10
+ONS-total,2013,age by wealth band,55-64,300000 to 500000,per cent,15
+ONS-total,2013,age by wealth band,55-64,500000 to 1000000,per cent,26
+ONS-total,2013,age by wealth band,55-64,1000000 and over,per cent,25
+ONS-total,2013,age by wealth band,55-64,all,people,7051000
+ONS-total,2013,age by wealth band,65+,under 20000,per cent,7
+ONS-total,2013,age by wealth band,65+,20000 to 85000,per cent,10
+ONS-total,2013,age by wealth band,65+,85000 to 200000,per cent,12
+ONS-total,2013,age by wealth band,65+,200000 to 300000,per cent,12
+ONS-total,2013,age by wealth band,65+,300000 to 500000,per cent,19
+ONS-total,2013,age by wealth band,65+,500000 to 1000000,per cent,24
+ONS-total,2013,age by wealth band,65+,1000000 and over,per cent,16
+ONS-total,2013,age by wealth band,65+,all,people,10482000
+ONS-total,2015,age by wealth band,16-24,under 20000,per cent,18
+ONS-total,2015,age by wealth band,16-24,20000 to 85000,per cent,16
+ONS-total,2015,age by wealth band,16-24,85000 to 200000,per cent,13
+ONS-total,2015,age by wealth band,16-24,200000 to 300000,per cent,9
+ONS-total,2015,age by wealth band,16-24,300000 to 500000,per cent,13
+ONS-total,2015,age by wealth band,16-24,500000 to 1000000,per cent,15
+ONS-total,2015,age by wealth band,16-24,1000000 and over,per cent,16
+ONS-total,2015,age by wealth band,16-24,all,people,6774000
+ONS-total,2015,age by wealth band,25-34,under 20000,per cent,20
+ONS-total,2015,age by wealth band,25-34,20000 to 85000,per cent,24
+ONS-total,2015,age by wealth band,25-34,85000 to 200000,per cent,22
+ONS-total,2015,age by wealth band,25-34,200000 to 300000,per cent,10
+ONS-total,2015,age by wealth band,25-34,300000 to 500000,per cent,10
+ONS-total,2015,age by wealth band,25-34,500000 to 1000000,per cent,8
+ONS-total,2015,age by wealth band,25-34,1000000 and over,per cent,6
+ONS-total,2015,age by wealth band,25-34,all,people,8448000
+ONS-total,2015,age by wealth band,35-44,under 20000,per cent,12
+ONS-total,2015,age by wealth band,35-44,20000 to 85000,per cent,16
+ONS-total,2015,age by wealth band,35-44,85000 to 200000,per cent,19
+ONS-total,2015,age by wealth band,35-44,200000 to 300000,per cent,13
+ONS-total,2015,age by wealth band,35-44,300000 to 500000,per cent,18
+ONS-total,2015,age by wealth band,35-44,500000 to 1000000,per cent,15
+ONS-total,2015,age by wealth band,35-44,1000000 and over,per cent,6
+ONS-total,2015,age by wealth band,35-44,all,people,8079000
+ONS-total,2015,age by wealth band,45-54,under 20000,per cent,9
+ONS-total,2015,age by wealth band,45-54,20000 to 85000,per cent,11
+ONS-total,2015,age by wealth band,45-54,85000 to 200000,per cent,13
+ONS-total,2015,age by wealth band,45-54,200000 to 300000,per cent,11
+ONS-total,2015,age by wealth band,45-54,300000 to 500000,per cent,16
+ONS-total,2015,age by wealth band,45-54,500000 to 1000000,per cent,22
+ONS-total,2015,age by wealth band,45-54,1000000 and over,per cent,18
+ONS-total,2015,age by wealth band,45-54,all,people,8858000
+ONS-total,2015,age by wealth band,55-64,under 20000,per cent,7
+ONS-total,2015,age by wealth band,55-64,20000 to 85000,per cent,8
+ONS-total,2015,age by wealth band,55-64,85000 to 200000,per cent,9
+ONS-total,2015,age by wealth band,55-64,200000 to 300000,per cent,7
+ONS-total,2015,age by wealth band,55-64,300000 to 500000,per cent,13
+ONS-total,2015,age by wealth band,55-64,500000 to 1000000,per cent,25
+ONS-total,2015,age by wealth band,55-64,1000000 and over,per cent,32
+ONS-total,2015,age by wealth band,55-64,all,people,7172000
+ONS-total,2015,age by wealth band,65+,under 20000,per cent,6
+ONS-total,2015,age by wealth band,65+,20000 to 85000,per cent,9
+ONS-total,2015,age by wealth band,65+,85000 to 200000,per cent,11
+ONS-total,2015,age by wealth band,65+,200000 to 300000,per cent,11
+ONS-total,2015,age by wealth band,65+,300000 to 500000,per cent,18
+ONS-total,2015,age by wealth band,65+,500000 to 1000000,per cent,25
+ONS-total,2015,age by wealth band,65+,1000000 and over,per cent,19
+ONS-total,2015,age by wealth band,65+,all,people,10889000
+ONS-total,2017,age by wealth band,16-24,under 20000,per cent,20
+ONS-total,2017,age by wealth band,16-24,20000 to 85000,per cent,17
+ONS-total,2017,age by wealth band,16-24,85000 to 200000,per cent,10
+ONS-total,2017,age by wealth band,16-24,200000 to 300000,per cent,8
+ONS-total,2017,age by wealth band,16-24,300000 to 500000,per cent,12
+ONS-total,2017,age by wealth band,16-24,500000 to 1000000,per cent,16
+ONS-total,2017,age by wealth band,16-24,1000000 and over,per cent,17
+ONS-total,2017,age by wealth band,16-24,all,people,6624000
+ONS-total,2017,age by wealth band,25-34,under 20000,per cent,18
+ONS-total,2017,age by wealth band,25-34,20000 to 85000,per cent,24
+ONS-total,2017,age by wealth band,25-34,85000 to 200000,per cent,23
+ONS-total,2017,age by wealth band,25-34,200000 to 300000,per cent,11
+ONS-total,2017,age by wealth band,25-34,300000 to 500000,per cent,10
+ONS-total,2017,age by wealth band,25-34,500000 to 1000000,per cent,9
+ONS-total,2017,age by wealth band,25-34,1000000 and over,per cent,6
+ONS-total,2017,age by wealth band,25-34,all,people,8593000
+ONS-total,2017,age by wealth band,35-44,under 20000,per cent,11
+ONS-total,2017,age by wealth band,35-44,20000 to 85000,per cent,15
+ONS-total,2017,age by wealth band,35-44,85000 to 200000,per cent,20
+ONS-total,2017,age by wealth band,35-44,200000 to 300000,per cent,13
+ONS-total,2017,age by wealth band,35-44,300000 to 500000,per cent,16
+ONS-total,2017,age by wealth band,35-44,500000 to 1000000,per cent,18
+ONS-total,2017,age by wealth band,35-44,1000000 and over,per cent,8
+ONS-total,2017,age by wealth band,35-44,all,people,8045000
+ONS-total,2017,age by wealth band,45-54,under 20000,per cent,9
+ONS-total,2017,age by wealth band,45-54,20000 to 85000,per cent,11
+ONS-total,2017,age by wealth band,45-54,85000 to 200000,per cent,11
+ONS-total,2017,age by wealth band,45-54,200000 to 300000,per cent,9
+ONS-total,2017,age by wealth band,45-54,300000 to 500000,per cent,17
+ONS-total,2017,age by wealth band,45-54,500000 to 1000000,per cent,22
+ONS-total,2017,age by wealth band,45-54,1000000 and over,per cent,21
+ONS-total,2017,age by wealth band,45-54,all,people,8922000
+ONS-total,2017,age by wealth band,55-64,under 20000,per cent,7
+ONS-total,2017,age by wealth band,55-64,20000 to 85000,per cent,8
+ONS-total,2017,age by wealth band,55-64,85000 to 200000,per cent,8
+ONS-total,2017,age by wealth band,55-64,200000 to 300000,per cent,7
+ONS-total,2017,age by wealth band,55-64,300000 to 500000,per cent,11
+ONS-total,2017,age by wealth band,55-64,500000 to 1000000,per cent,24
+ONS-total,2017,age by wealth band,55-64,1000000 and over,per cent,35
+ONS-total,2017,age by wealth band,55-64,all,people,7469000
+ONS-total,2017,age by wealth band,65+,under 20000,per cent,6
+ONS-total,2017,age by wealth band,65+,20000 to 85000,per cent,8
+ONS-total,2017,age by wealth band,65+,85000 to 200000,per cent,10
+ONS-total,2017,age by wealth band,65+,200000 to 300000,per cent,9
+ONS-total,2017,age by wealth band,65+,300000 to 500000,per cent,16
+ONS-total,2017,age by wealth band,65+,500000 to 1000000,per cent,27
+ONS-total,2017,age by wealth band,65+,1000000 and over,per cent,25
+ONS-total,2017,age by wealth band,65+,all,people,11251000
+ONS-total,2019,age by wealth band,16-24,under 20000,per cent,17
+ONS-total,2019,age by wealth band,16-24,20000 to 85000,per cent,18
+ONS-total,2019,age by wealth band,16-24,85000 to 200000,per cent,11
+ONS-total,2019,age by wealth band,16-24,200000 to 300000,per cent,7
+ONS-total,2019,age by wealth band,16-24,300000 to 500000,per cent,12
+ONS-total,2019,age by wealth band,16-24,500000 to 1000000,per cent,17
+ONS-total,2019,age by wealth band,16-24,1000000 and over,per cent,18
+ONS-total,2019,age by wealth band,16-24,all,people,6445000
+ONS-total,2019,age by wealth band,25-34,under 20000,per cent,16
+ONS-total,2019,age by wealth band,25-34,20000 to 85000,per cent,25
+ONS-total,2019,age by wealth band,25-34,85000 to 200000,per cent,22
+ONS-total,2019,age by wealth band,25-34,200000 to 300000,per cent,10
+ONS-total,2019,age by wealth band,25-34,300000 to 500000,per cent,11
+ONS-total,2019,age by wealth band,25-34,500000 to 1000000,per cent,9
+ONS-total,2019,age by wealth band,25-34,1000000 and over,per cent,7
+ONS-total,2019,age by wealth band,25-34,all,people,8691000
+ONS-total,2019,age by wealth band,35-44,under 20000,per cent,11
+ONS-total,2019,age by wealth band,35-44,20000 to 85000,per cent,16
+ONS-total,2019,age by wealth band,35-44,85000 to 200000,per cent,17
+ONS-total,2019,age by wealth band,35-44,200000 to 300000,per cent,13
+ONS-total,2019,age by wealth band,35-44,300000 to 500000,per cent,18
+ONS-total,2019,age by wealth band,35-44,500000 to 1000000,per cent,17
+ONS-total,2019,age by wealth band,35-44,1000000 and over,per cent,9
+ONS-total,2019,age by wealth band,35-44,all,people,8094000
+ONS-total,2019,age by wealth band,45-54,under 20000,per cent,8
+ONS-total,2019,age by wealth band,45-54,20000 to 85000,per cent,12
+ONS-total,2019,age by wealth band,45-54,85000 to 200000,per cent,12
+ONS-total,2019,age by wealth band,45-54,200000 to 300000,per cent,9
+ONS-total,2019,age by wealth band,45-54,300000 to 500000,per cent,15
+ONS-total,2019,age by wealth band,45-54,500000 to 1000000,per cent,24
+ONS-total,2019,age by wealth band,45-54,1000000 and over,per cent,20
+ONS-total,2019,age by wealth band,45-54,all,people,8770000
+ONS-total,2019,age by wealth band,55-64,under 20000,per cent,6
+ONS-total,2019,age by wealth band,55-64,20000 to 85000,per cent,8
+ONS-total,2019,age by wealth band,55-64,85000 to 200000,per cent,9
+ONS-total,2019,age by wealth band,55-64,200000 to 300000,per cent,7
+ONS-total,2019,age by wealth band,55-64,300000 to 500000,per cent,12
+ONS-total,2019,age by wealth band,55-64,500000 to 1000000,per cent,22
+ONS-total,2019,age by wealth band,55-64,1000000 and over,per cent,36
+ONS-total,2019,age by wealth band,55-64,all,people,7830000
+ONS-total,2019,age by wealth band,65+,under 20000,per cent,6
+ONS-total,2019,age by wealth band,65+,20000 to 85000,per cent,8
+ONS-total,2019,age by wealth band,65+,85000 to 200000,per cent,9
+ONS-total,2019,age by wealth band,65+,200000 to 300000,per cent,9
+ONS-total,2019,age by wealth band,65+,300000 to 500000,per cent,16
+ONS-total,2019,age by wealth band,65+,500000 to 1000000,per cent,26
+ONS-total,2019,age by wealth band,65+,1000000 and over,per cent,27
+ONS-total,2019,age by wealth band,65+,all,people,11619000
+ONS-total,2021,age by wealth band,16-24,under 20000,per cent,14
+ONS-total,2021,age by wealth band,16-24,20000 to 85000,per cent,18
+ONS-total,2021,age by wealth band,16-24,85000 to 200000,per cent,11
+ONS-total,2021,age by wealth band,16-24,200000 to 300000,per cent,8
+ONS-total,2021,age by wealth band,16-24,300000 to 500000,per cent,11
+ONS-total,2021,age by wealth band,16-24,500000 to 1000000,per cent,21
+ONS-total,2021,age by wealth band,16-24,1000000 and over,per cent,16
+ONS-total,2021,age by wealth band,16-24,all,people,6475000
+ONS-total,2021,age by wealth band,25-34,under 20000,per cent,14
+ONS-total,2021,age by wealth band,25-34,20000 to 85000,per cent,23
+ONS-total,2021,age by wealth band,25-34,85000 to 200000,per cent,22
+ONS-total,2021,age by wealth band,25-34,200000 to 300000,per cent,10
+ONS-total,2021,age by wealth band,25-34,300000 to 500000,per cent,13
+ONS-total,2021,age by wealth band,25-34,500000 to 1000000,per cent,11
+ONS-total,2021,age by wealth band,25-34,1000000 and over,per cent,6
+ONS-total,2021,age by wealth band,25-34,all,people,8675000
+ONS-total,2021,age by wealth band,35-44,under 20000,per cent,10
+ONS-total,2021,age by wealth band,35-44,20000 to 85000,per cent,17
+ONS-total,2021,age by wealth band,35-44,85000 to 200000,per cent,17
+ONS-total,2021,age by wealth band,35-44,200000 to 300000,per cent,14
+ONS-total,2021,age by wealth band,35-44,300000 to 500000,per cent,18
+ONS-total,2021,age by wealth band,35-44,500000 to 1000000,per cent,18
+ONS-total,2021,age by wealth band,35-44,1000000 and over,per cent,6
+ONS-total,2021,age by wealth band,35-44,all,people,8367000
+ONS-total,2021,age by wealth band,45-54,under 20000,per cent,10
+ONS-total,2021,age by wealth band,45-54,20000 to 85000,per cent,14
+ONS-total,2021,age by wealth band,45-54,85000 to 200000,per cent,10
+ONS-total,2021,age by wealth band,45-54,200000 to 300000,per cent,10
+ONS-total,2021,age by wealth band,45-54,300000 to 500000,per cent,15
+ONS-total,2021,age by wealth band,45-54,500000 to 1000000,per cent,25
+ONS-total,2021,age by wealth band,45-54,1000000 and over,per cent,17
+ONS-total,2021,age by wealth band,45-54,all,people,8580000
+ONS-total,2021,age by wealth band,55-64,under 20000,per cent,8
+ONS-total,2021,age by wealth band,55-64,20000 to 85000,per cent,9
+ONS-total,2021,age by wealth band,55-64,85000 to 200000,per cent,8
+ONS-total,2021,age by wealth band,55-64,200000 to 300000,per cent,6
+ONS-total,2021,age by wealth band,55-64,300000 to 500000,per cent,13
+ONS-total,2021,age by wealth band,55-64,500000 to 1000000,per cent,27
+ONS-total,2021,age by wealth band,55-64,1000000 and over,per cent,29
+ONS-total,2021,age by wealth band,55-64,all,people,8188000
+ONS-total,2021,age by wealth band,65+,under 20000,per cent,5
+ONS-total,2021,age by wealth band,65+,20000 to 85000,per cent,10
+ONS-total,2021,age by wealth band,65+,85000 to 200000,per cent,9
+ONS-total,2021,age by wealth band,65+,200000 to 300000,per cent,9
+ONS-total,2021,age by wealth band,65+,300000 to 500000,per cent,17
+ONS-total,2021,age by wealth band,65+,500000 to 1000000,per cent,27
+ONS-total,2021,age by wealth band,65+,1000000 and over,per cent,22
+ONS-total,2021,age by wealth band,65+,all,people,11758000
+ONS-physical,2007,all households,all,"vehicles, part of physical wealth",per cent,16
+ONS-physical,2009,all households,all,"vehicles, part of physical wealth",per cent,15
+ONS-physical,2011,all households,all,"vehicles, part of physical wealth",per cent,15
+ONS-physical,2013,all households,all,"vehicles, part of physical wealth",per cent,16
+ONS-physical,2015,all households,all,"vehicles, part of physical wealth",per cent,17
+ONS-physical,2017,all households,all,"vehicles, part of physical wealth",per cent,18
+ONS-physical,2019,all households,all,"vehicles, part of physical wealth",per cent,19
+ONS-physical,2021,all households,all,"vehicles, part of physical wealth",per cent,20
+ONS-debt,2011,wealth tenth,tenth 1,property debt,GBP billion,16
+ONS-debt,2011,wealth tenth,tenth 1,financial debt,GBP billion,15
+ONS-debt,2013,wealth tenth,tenth 1,property debt,GBP billion,11
+ONS-debt,2013,wealth tenth,tenth 1,financial debt,GBP billion,12
+ONS-debt,2015,wealth tenth,tenth 1,property debt,GBP billion,8
+ONS-debt,2015,wealth tenth,tenth 1,financial debt,GBP billion,15
+ONS-debt,2017,wealth tenth,tenth 1,property debt,GBP billion,12
+ONS-debt,2017,wealth tenth,tenth 1,financial debt,GBP billion,18
+ONS-debt,2019,wealth tenth,tenth 1,property debt,GBP billion,5
+ONS-debt,2019,wealth tenth,tenth 1,financial debt,GBP billion,16
+ONS-debt,2021,wealth tenth,tenth 1,financial debt,GBP billion,20
+ONS-debt,2011,wealth tenth,tenth 2,property debt,GBP billion,22
+ONS-debt,2011,wealth tenth,tenth 2,financial debt,GBP billion,8
+ONS-debt,2013,wealth tenth,tenth 2,property debt,GBP billion,17
+ONS-debt,2013,wealth tenth,tenth 2,financial debt,GBP billion,7
+ONS-debt,2015,wealth tenth,tenth 2,property debt,GBP billion,10
+ONS-debt,2015,wealth tenth,tenth 2,financial debt,GBP billion,7
+ONS-debt,2017,wealth tenth,tenth 2,property debt,GBP billion,11
+ONS-debt,2017,wealth tenth,tenth 2,financial debt,GBP billion,8
+ONS-debt,2019,wealth tenth,tenth 2,property debt,GBP billion,17
+ONS-debt,2019,wealth tenth,tenth 2,financial debt,GBP billion,10
+ONS-debt,2021,wealth tenth,tenth 2,financial debt,GBP billion,13
+ONS-debt,2011,wealth tenth,tenth 3,property debt,GBP billion,92
+ONS-debt,2011,wealth tenth,tenth 3,financial debt,GBP billion,12
+ONS-debt,2013,wealth tenth,tenth 3,property debt,GBP billion,75
+ONS-debt,2013,wealth tenth,tenth 3,financial debt,GBP billion,11
+ONS-debt,2015,wealth tenth,tenth 3,property debt,GBP billion,78
+ONS-debt,2015,wealth tenth,tenth 3,financial debt,GBP billion,12
+ONS-debt,2017,wealth tenth,tenth 3,property debt,GBP billion,79
+ONS-debt,2017,wealth tenth,tenth 3,financial debt,GBP billion,13
+ONS-debt,2019,wealth tenth,tenth 3,property debt,GBP billion,83
+ONS-debt,2019,wealth tenth,tenth 3,financial debt,GBP billion,14
+ONS-debt,2021,wealth tenth,tenth 3,property debt,GBP billion,57
+ONS-debt,2021,wealth tenth,tenth 3,financial debt,GBP billion,13
+ONS-debt,2011,wealth tenth,tenth 4,property debt,GBP billion,128
+ONS-debt,2011,wealth tenth,tenth 4,financial debt,GBP billion,12
+ONS-debt,2013,wealth tenth,tenth 4,property debt,GBP billion,125
+ONS-debt,2013,wealth tenth,tenth 4,financial debt,GBP billion,11
+ONS-debt,2015,wealth tenth,tenth 4,property debt,GBP billion,113
+ONS-debt,2015,wealth tenth,tenth 4,financial debt,GBP billion,13
+ONS-debt,2017,wealth tenth,tenth 4,property debt,GBP billion,138
+ONS-debt,2017,wealth tenth,tenth 4,financial debt,GBP billion,14
+ONS-debt,2019,wealth tenth,tenth 4,property debt,GBP billion,140
+ONS-debt,2019,wealth tenth,tenth 4,financial debt,GBP billion,15
+ONS-debt,2021,wealth tenth,tenth 4,property debt,GBP billion,146
+ONS-debt,2021,wealth tenth,tenth 4,financial debt,GBP billion,18
+ONS-debt,2011,wealth tenth,tenth 5,property debt,GBP billion,119
+ONS-debt,2011,wealth tenth,tenth 5,financial debt,GBP billion,10
+ONS-debt,2013,wealth tenth,tenth 5,property debt,GBP billion,134
+ONS-debt,2013,wealth tenth,tenth 5,financial debt,GBP billion,10
+ONS-debt,2015,wealth tenth,tenth 5,property debt,GBP billion,138
+ONS-debt,2015,wealth tenth,tenth 5,financial debt,GBP billion,11
+ONS-debt,2017,wealth tenth,tenth 5,property debt,GBP billion,156
+ONS-debt,2017,wealth tenth,tenth 5,financial debt,GBP billion,13
+ONS-debt,2019,wealth tenth,tenth 5,property debt,GBP billion,170
+ONS-debt,2019,wealth tenth,tenth 5,financial debt,GBP billion,14
+ONS-debt,2021,wealth tenth,tenth 5,property debt,GBP billion,149
+ONS-debt,2021,wealth tenth,tenth 5,financial debt,GBP billion,17
+ONS-debt,2011,wealth tenth,tenth 6,property debt,GBP billion,128
+ONS-debt,2011,wealth tenth,tenth 6,financial debt,GBP billion,9
+ONS-debt,2013,wealth tenth,tenth 6,property debt,GBP billion,131
+ONS-debt,2013,wealth tenth,tenth 6,financial debt,GBP billion,9
+ONS-debt,2015,wealth tenth,tenth 6,property debt,GBP billion,133
+ONS-debt,2015,wealth tenth,tenth 6,financial debt,GBP billion,10
+ONS-debt,2017,wealth tenth,tenth 6,property debt,GBP billion,161
+ONS-debt,2017,wealth tenth,tenth 6,financial debt,GBP billion,12
+ONS-debt,2019,wealth tenth,tenth 6,property debt,GBP billion,156
+ONS-debt,2019,wealth tenth,tenth 6,financial debt,GBP billion,13
+ONS-debt,2021,wealth tenth,tenth 6,property debt,GBP billion,165
+ONS-debt,2021,wealth tenth,tenth 6,financial debt,GBP billion,13
+ONS-debt,2011,wealth tenth,tenth 7,property debt,GBP billion,103
+ONS-debt,2011,wealth tenth,tenth 7,financial debt,GBP billion,8
+ONS-debt,2013,wealth tenth,tenth 7,property debt,GBP billion,126
+ONS-debt,2013,wealth tenth,tenth 7,financial debt,GBP billion,9
+ONS-debt,2015,wealth tenth,tenth 7,property debt,GBP billion,138
+ONS-debt,2015,wealth tenth,tenth 7,financial debt,GBP billion,9
+ONS-debt,2017,wealth tenth,tenth 7,property debt,GBP billion,147
+ONS-debt,2017,wealth tenth,tenth 7,financial debt,GBP billion,10
+ONS-debt,2019,wealth tenth,tenth 7,property debt,GBP billion,150
+ONS-debt,2019,wealth tenth,tenth 7,financial debt,GBP billion,11
+ONS-debt,2021,wealth tenth,tenth 7,property debt,GBP billion,192
+ONS-debt,2021,wealth tenth,tenth 7,financial debt,GBP billion,11
+ONS-debt,2011,wealth tenth,tenth 8,property debt,GBP billion,132
+ONS-debt,2011,wealth tenth,tenth 8,financial debt,GBP billion,9
+ONS-debt,2013,wealth tenth,tenth 8,property debt,GBP billion,120
+ONS-debt,2013,wealth tenth,tenth 8,financial debt,GBP billion,8
+ONS-debt,2015,wealth tenth,tenth 8,property debt,GBP billion,143
+ONS-debt,2015,wealth tenth,tenth 8,financial debt,GBP billion,8
+ONS-debt,2017,wealth tenth,tenth 8,property debt,GBP billion,146
+ONS-debt,2017,wealth tenth,tenth 8,financial debt,GBP billion,9
+ONS-debt,2019,wealth tenth,tenth 8,property debt,GBP billion,165
+ONS-debt,2019,wealth tenth,tenth 8,financial debt,GBP billion,12
+ONS-debt,2021,wealth tenth,tenth 8,property debt,GBP billion,155
+ONS-debt,2021,wealth tenth,tenth 8,financial debt,GBP billion,13
+ONS-debt,2011,wealth tenth,tenth 9,property debt,GBP billion,110
+ONS-debt,2011,wealth tenth,tenth 9,financial debt,GBP billion,8
+ONS-debt,2013,wealth tenth,tenth 9,property debt,GBP billion,119
+ONS-debt,2013,wealth tenth,tenth 9,financial debt,GBP billion,8
+ONS-debt,2015,wealth tenth,tenth 9,property debt,GBP billion,139
+ONS-debt,2015,wealth tenth,tenth 9,financial debt,GBP billion,9
+ONS-debt,2017,wealth tenth,tenth 9,property debt,GBP billion,138
+ONS-debt,2017,wealth tenth,tenth 9,financial debt,GBP billion,11
+ONS-debt,2019,wealth tenth,tenth 9,property debt,GBP billion,150
+ONS-debt,2019,wealth tenth,tenth 9,financial debt,GBP billion,10
+ONS-debt,2021,wealth tenth,tenth 9,property debt,GBP billion,160
+ONS-debt,2021,wealth tenth,tenth 9,financial debt,GBP billion,13
+ONS-debt,2011,wealth tenth,tenth 10,property debt,GBP billion,163
+ONS-debt,2011,wealth tenth,tenth 10,financial debt,GBP billion,9
+ONS-debt,2013,wealth tenth,tenth 10,property debt,GBP billion,171
+ONS-debt,2013,wealth tenth,tenth 10,financial debt,GBP billion,8
+ONS-debt,2015,wealth tenth,tenth 10,property debt,GBP billion,198
+ONS-debt,2015,wealth tenth,tenth 10,financial debt,GBP billion,11
+ONS-debt,2017,wealth tenth,tenth 10,property debt,GBP billion,176
+ONS-debt,2017,wealth tenth,tenth 10,financial debt,GBP billion,11
+ONS-debt,2019,wealth tenth,tenth 10,property debt,GBP billion,199
+ONS-debt,2019,wealth tenth,tenth 10,financial debt,GBP billion,11
+ONS-debt,2021,wealth tenth,tenth 10,property debt,GBP billion,232
+ONS-debt,2021,wealth tenth,tenth 10,financial debt,GBP billion,13
+ONS-debt,2021,surveyed,all,"credit, store and charge cards",GBP billion,23
+ONS-debt,2021,surveyed,all,mail order,GBP billion,2
+ONS-debt,2021,surveyed,all,hire purchase,GBP billion,28
+ONS-debt,2021,surveyed,all,loans other than student loans,GBP billion,41
+ONS-debt,2021,surveyed,all,overdrafts,GBP billion,2
+ONS-debt,2021,surveyed,all,student loans,GBP billion,48
+ONS-percentiles,2021,percentile,10,total wealth,GBP,16500
+ONS-percentiles,2021,percentile,20,total wealth,GBP,45100
+ONS-percentiles,2021,percentile,25,total wealth,GBP,70500
+ONS-percentiles,2021,percentile,30,total wealth,GBP,104000
+ONS-percentiles,2021,percentile,40,total wealth,GBP,191800
+ONS-percentiles,2021,percentile,50,total wealth,GBP,293700
+ONS-percentiles,2021,percentile,60,total wealth,GBP,424500
+ONS-percentiles,2021,percentile,70,total wealth,GBP,562600
+ONS-percentiles,2021,percentile,75,total wealth,GBP,662100
+ONS-percentiles,2021,percentile,80,total wealth,GBP,797800
+ONS-percentiles,2021,percentile,90,total wealth,GBP,1200500
+ONS-percentiles,2021,percentile,95,total wealth,GBP,1658100
+ONS-percentiles,2021,percentile,99,total wealth,GBP,3121500
+WTC,2017,all,all,total wealth,GBP,15100000000000
+WTC,2017,all,all,"share of the richest tenth, survey",per cent,51
+WTC,2017,all,all,"share of the richest 1%, survey",per cent,18
+WTC,2017,all,all,"share of the richest tenth, with rich list",per cent,55
+WTC,2017,all,all,"share of the richest 1%, with rich list",per cent,23
+WTC,2017,all,all,"share of the richest tenth, with rich list, without pensions",per cent,61
+WTC,2017,all,all,"share of the richest 1%, with rich list, without pensions",per cent,31
+WTC,2017,balance sheet,survey,"property, net",GBP trillion,5.1
+WTC,2017,balance sheet,national accounts,"property, net",GBP trillion,3.9
+WTC,2017,balance sheet,survey,pension,GBP trillion,6.1
+WTC,2017,balance sheet,national accounts,pension,GBP trillion,3.7
+WTC,2017,balance sheet,survey,"financial, net",GBP trillion,1.7
+WTC,2017,balance sheet,national accounts,"financial, net",GBP trillion,2.4
+WTC,2017,balance sheet,survey,business,GBP trillion,1
+WTC,2017,balance sheet,national accounts,business,GBP trillion,0.04
+AAM,2006,estate method,top 10%,share of all net wealth,per cent,52
+AAM,2006,estate method,top 5%,share of all net wealth,per cent,38.6
+AAM,2006,estate method,top 1%,share of all net wealth,per cent,19.9
+AAM,2009,estate method,top 10%,share of all net wealth,per cent,54
+AAM,2009,estate method,top 5%,share of all net wealth,per cent,40.3
+AAM,2009,estate method,top 1%,share of all net wealth,per cent,20.6
+AAM,2012,estate method,top 10%,share of all net wealth,per cent,51.9
+AAM,2012,estate method,top 5%,share of all net wealth,per cent,39
+AAM,2012,estate method,top 1%,share of all net wealth,per cent,19.9
+Advani-2020,2017,above,250000,individuals,number,15537000
+Advani-2020,2017,above,250000,wealth above it,GBP,8688900000000
+Advani-2020,2017,above,500000,individuals,number,8240000
+Advani-2020,2017,above,500000,wealth above it,GBP,5844400000000
+Advani-2020,2017,above,1000000,individuals,number,3035000
+Advani-2020,2017,above,1000000,wealth above it,GBP,3266700000000
+Advani-2020,2017,above,2000000,individuals,number,631000
+Advani-2020,2017,above,2000000,wealth above it,GBP,1822200000000
+Advani-2020,2017,above,5000000,individuals,number,83000
+Advani-2020,2017,above,5000000,wealth above it,GBP,1177800000000
+Advani-2020,2017,above,10000000,individuals,number,22000
+Advani-2020,2017,above,10000000,wealth above it,GBP,977800000000
+Tippet-Zucman,2026,above,50000000,households,number,1710
+Tippet-Zucman,2026,above,50000000,wealth above it,GBP,610400000000
+Tippet-Zucman,2026,above,100000000,households,number,946
+Tippet-Zucman,2026,above,100000000,wealth above it,GBP,547900000000
+Tippet-Zucman,2026,above,250000000,households,number,444
+Tippet-Zucman,2026,above,250000000,wealth above it,GBP,455200000000
+Tippet-Zucman,2026,above,1000000000,households,number,129
+Tippet-Zucman,2026,above,1000000000,wealth above it,GBP,288500000000
+ONS-households,2021,UK,all,households,million,28.1
+ONS-financial,2021,surveyed,all,financial liabilities,GBP billion,146
+HMRC,2021,UK,all,tax debt balance,GBP billion,57.5
+LocalGov,2021,England,all,council tax outstanding,GBP billion,4.4
+Welsh-Government,2021,Wales,all,council tax outstanding,GBP million,157
+DfE,2021,England,all,Plan 2 lending not expected to be repaid,per cent,53
+BoE,2021,2020-04,UK,consumer credit excluding student loans,GBP million,212619
+BoE,2021,2020-04,UK,consumer credit including student loans,GBP million,371382
+BoE,2021,2020-05,UK,consumer credit excluding student loans,GBP million,207888
+BoE,2021,2020-05,UK,consumer credit including student loans,GBP million,368540
+BoE,2021,2020-06,UK,consumer credit excluding student loans,GBP million,206698
+BoE,2021,2020-06,UK,consumer credit including student loans,GBP million,369139
+BoE,2021,2020-07,UK,consumer credit excluding student loans,GBP million,207595
+BoE,2021,2020-07,UK,consumer credit including student loans,GBP million,371809
+BoE,2021,2020-08,UK,consumer credit excluding student loans,GBP million,207569
+BoE,2021,2020-08,UK,consumer credit including student loans,GBP million,373477
+BoE,2021,2020-09,UK,consumer credit excluding student loans,GBP million,206576
+BoE,2021,2020-09,UK,consumer credit including student loans,GBP million,373923
+BoE,2021,2020-10,UK,consumer credit excluding student loans,GBP million,205633
+BoE,2021,2020-10,UK,consumer credit including student loans,GBP million,377002
+BoE,2021,2020-11,UK,consumer credit excluding student loans,GBP million,203285
+BoE,2021,2020-11,UK,consumer credit including student loans,GBP million,376570
+BoE,2021,2020-12,UK,consumer credit excluding student loans,GBP million,202187
+BoE,2021,2020-12,UK,consumer credit including student loans,GBP million,377106
+BoE,2021,2021-01,UK,consumer credit excluding student loans,GBP million,200051
+BoE,2021,2021-01,UK,consumer credit including student loans,GBP million,377498
+BoE,2021,2021-02,UK,consumer credit excluding student loans,GBP million,198600
+BoE,2021,2021-02,UK,consumer credit including student loans,GBP million,375914
+BoE,2021,2021-03,UK,consumer credit excluding student loans,GBP million,198255
+BoE,2021,2021-03,UK,consumer credit including student loans,GBP million,377274
+BoE,2021,2021-04,UK,consumer credit excluding student loans,GBP million,196732
+BoE,2021,2021-04,UK,consumer credit including student loans,GBP million,377790
+BoE,2021,2021-05,UK,consumer credit excluding student loans,GBP million,197385
+BoE,2021,2021-05,UK,consumer credit including student loans,GBP million,380499
+BoE,2021,2021-06,UK,consumer credit excluding student loans,GBP million,197332
+BoE,2021,2021-06,UK,consumer credit including student loans,GBP million,382230
+BoE,2021,2021-07,UK,consumer credit excluding student loans,GBP million,198051
+BoE,2021,2021-07,UK,consumer credit including student loans,GBP million,384756
+BoE,2021,2021-08,UK,consumer credit excluding student loans,GBP million,198545
+BoE,2021,2021-08,UK,consumer credit including student loans,GBP million,386822
+BoE,2021,2021-09,UK,consumer credit excluding student loans,GBP million,198687
+BoE,2021,2021-09,UK,consumer credit including student loans,GBP million,388744
+BoE,2021,2021-10,UK,consumer credit excluding student loans,GBP million,197373
+BoE,2021,2021-10,UK,consumer credit including student loans,GBP million,389496
+BoE,2021,2021-11,UK,consumer credit excluding student loans,GBP million,198215
+BoE,2021,2021-11,UK,consumer credit including student loans,GBP million,391954
+BoE,2021,2021-12,UK,consumer credit excluding student loans,GBP million,198462
+BoE,2021,2021-12,UK,consumer credit including student loans,GBP million,393921
+BoE,2021,2022-01,UK,consumer credit excluding student loans,GBP million,198519
+BoE,2021,2022-01,UK,consumer credit including student loans,GBP million,396186
+BoE,2021,2022-02,UK,consumer credit excluding student loans,GBP million,199492
+BoE,2021,2022-02,UK,consumer credit including student loans,GBP million,399344
+BoE,2021,2022-03,UK,consumer credit excluding student loans,GBP million,200395
+BoE,2021,2022-03,UK,consumer credit including student loans,GBP million,402161
+WID-recipe,2007,"the survey alone, without businesses or the rich list",poorest tenth,share of all net wealth,per cent,-0.38
+WID-recipe,2007,"the survey alone, without businesses or the rich list",bottom half,share of all net wealth,per cent,10.29
+WID-recipe,2007,"the survey alone, without businesses or the rich list",top 10%,share of all net wealth,per cent,40.86
+WID-recipe,2007,"the survey alone, without businesses or the rich list",top 1%,share of all net wealth,per cent,10.83
+WID-recipe,2007,private pensions put back,poorest tenth,share of all net wealth,per cent,-0.19
+WID-recipe,2007,private pensions put back,bottom half,share of all net wealth,per cent,9.02
+WID-recipe,2007,private pensions put back,top 10%,share of all net wealth,per cent,44.75
+WID-recipe,2007,private pensions put back,top 1%,share of all net wealth,per cent,12.0
+WID-recipe,2007,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.24
+WID-recipe,2007,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,8.6
+WID-recipe,2007,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,45.19
+WID-recipe,2007,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,12.13
+WID-recipe,2007,assets and debts scaled to the national accounts,poorest tenth,share of all net wealth,per cent,-0.39
+WID-recipe,2007,assets and debts scaled to the national accounts,bottom half,share of all net wealth,per cent,8.21
+WID-recipe,2007,assets and debts scaled to the national accounts,top 10%,share of all net wealth,per cent,45.7
+WID-recipe,2007,assets and debts scaled to the national accounts,top 1%,share of all net wealth,per cent,12.28
+WID-recipe,2007,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.39
+WID-recipe,2007,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,5.29
+WID-recipe,2007,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,47.85
+WID-recipe,2007,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,12.83
+WID-recipe,2007,the top 5% taken from estate tax records,poorest tenth,share of all net wealth,per cent,-0.35
+WID-recipe,2007,the top 5% taken from estate tax records,bottom half,share of all net wealth,per cent,4.81
+WID-recipe,2007,the top 5% taken from estate tax records,top 10%,share of all net wealth,per cent,52.59
+WID-recipe,2007,the top 5% taken from estate tax records,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2007,with cars added back,poorest tenth,share of all net wealth,per cent,-0.29
+WID-recipe,2007,with cars added back,bottom half,share of all net wealth,per cent,5.23
+WID-recipe,2007,with cars added back,top 10%,share of all net wealth,per cent,52.35
+WID-recipe,2007,with cars added back,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2009,"the survey alone, without businesses or the rich list",poorest tenth,share of all net wealth,per cent,-0.16
+WID-recipe,2009,"the survey alone, without businesses or the rich list",bottom half,share of all net wealth,per cent,10.78
+WID-recipe,2009,"the survey alone, without businesses or the rich list",top 10%,share of all net wealth,per cent,39.95
+WID-recipe,2009,"the survey alone, without businesses or the rich list",top 1%,share of all net wealth,per cent,10.52
+WID-recipe,2009,private pensions put back,poorest tenth,share of all net wealth,per cent,-0.05
+WID-recipe,2009,private pensions put back,bottom half,share of all net wealth,per cent,9.38
+WID-recipe,2009,private pensions put back,top 10%,share of all net wealth,per cent,44.67
+WID-recipe,2009,private pensions put back,top 1%,share of all net wealth,per cent,12.02
+WID-recipe,2009,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.1
+WID-recipe,2009,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,8.98
+WID-recipe,2009,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,45.08
+WID-recipe,2009,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,12.14
+WID-recipe,2009,assets and debts scaled to the national accounts,poorest tenth,share of all net wealth,per cent,-0.21
+WID-recipe,2009,assets and debts scaled to the national accounts,bottom half,share of all net wealth,per cent,8.6
+WID-recipe,2009,assets and debts scaled to the national accounts,top 10%,share of all net wealth,per cent,45.42
+WID-recipe,2009,assets and debts scaled to the national accounts,top 1%,share of all net wealth,per cent,12.24
+WID-recipe,2009,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.21
+WID-recipe,2009,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,5.19
+WID-recipe,2009,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,48.04
+WID-recipe,2009,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,12.87
+WID-recipe,2009,the top 5% taken from estate tax records,poorest tenth,share of all net wealth,per cent,-0.18
+WID-recipe,2009,the top 5% taken from estate tax records,bottom half,share of all net wealth,per cent,4.6
+WID-recipe,2009,the top 5% taken from estate tax records,top 10%,share of all net wealth,per cent,53.99
+WID-recipe,2009,the top 5% taken from estate tax records,top 1%,share of all net wealth,per cent,20.6
+WID-recipe,2009,with cars added back,poorest tenth,share of all net wealth,per cent,-0.14
+WID-recipe,2009,with cars added back,bottom half,share of all net wealth,per cent,4.98
+WID-recipe,2009,with cars added back,top 10%,share of all net wealth,per cent,53.77
+WID-recipe,2009,with cars added back,top 1%,share of all net wealth,per cent,20.6
+WID-recipe,2011,"the survey alone, without businesses or the rich list",poorest tenth,share of all net wealth,per cent,-0.23
+WID-recipe,2011,"the survey alone, without businesses or the rich list",bottom half,share of all net wealth,per cent,9.57
+WID-recipe,2011,"the survey alone, without businesses or the rich list",top 10%,share of all net wealth,per cent,43.14
+WID-recipe,2011,"the survey alone, without businesses or the rich list",top 1%,share of all net wealth,per cent,11.56
+WID-recipe,2011,private pensions put back,poorest tenth,share of all net wealth,per cent,-0.09
+WID-recipe,2011,private pensions put back,bottom half,share of all net wealth,per cent,8.82
+WID-recipe,2011,private pensions put back,top 10%,share of all net wealth,per cent,45.04
+WID-recipe,2011,private pensions put back,top 1%,share of all net wealth,per cent,12.08
+WID-recipe,2011,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.13
+WID-recipe,2011,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,8.41
+WID-recipe,2011,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,45.45
+WID-recipe,2011,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,12.2
+WID-recipe,2011,assets and debts scaled to the national accounts,poorest tenth,share of all net wealth,per cent,-0.22
+WID-recipe,2011,assets and debts scaled to the national accounts,bottom half,share of all net wealth,per cent,7.29
+WID-recipe,2011,assets and debts scaled to the national accounts,top 10%,share of all net wealth,per cent,47.42
+WID-recipe,2011,assets and debts scaled to the national accounts,top 1%,share of all net wealth,per cent,12.81
+WID-recipe,2011,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.22
+WID-recipe,2011,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,3.89
+WID-recipe,2011,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,50.43
+WID-recipe,2011,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,13.54
+WID-recipe,2011,the top 5% taken from estate tax records,poorest tenth,share of all net wealth,per cent,-0.2
+WID-recipe,2011,the top 5% taken from estate tax records,bottom half,share of all net wealth,per cent,3.6
+WID-recipe,2011,the top 5% taken from estate tax records,top 10%,share of all net wealth,per cent,54.04
+WID-recipe,2011,the top 5% taken from estate tax records,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2011,with cars added back,poorest tenth,share of all net wealth,per cent,-0.15
+WID-recipe,2011,with cars added back,bottom half,share of all net wealth,per cent,4.01
+WID-recipe,2011,with cars added back,top 10%,share of all net wealth,per cent,53.78
+WID-recipe,2011,with cars added back,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2013,"the survey alone, without businesses or the rich list",poorest tenth,share of all net wealth,per cent,-0.15
+WID-recipe,2013,"the survey alone, without businesses or the rich list",bottom half,share of all net wealth,per cent,8.67
+WID-recipe,2013,"the survey alone, without businesses or the rich list",top 10%,share of all net wealth,per cent,44.65
+WID-recipe,2013,"the survey alone, without businesses or the rich list",top 1%,share of all net wealth,per cent,12.02
+WID-recipe,2013,private pensions put back,poorest tenth,share of all net wealth,per cent,-0.05
+WID-recipe,2013,private pensions put back,bottom half,share of all net wealth,per cent,7.98
+WID-recipe,2013,private pensions put back,top 10%,share of all net wealth,per cent,45.99
+WID-recipe,2013,private pensions put back,top 1%,share of all net wealth,per cent,12.33
+WID-recipe,2013,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.09
+WID-recipe,2013,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,7.59
+WID-recipe,2013,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,46.4
+WID-recipe,2013,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,12.44
+WID-recipe,2013,assets and debts scaled to the national accounts,poorest tenth,share of all net wealth,per cent,-0.15
+WID-recipe,2013,assets and debts scaled to the national accounts,bottom half,share of all net wealth,per cent,6.65
+WID-recipe,2013,assets and debts scaled to the national accounts,top 10%,share of all net wealth,per cent,48.46
+WID-recipe,2013,assets and debts scaled to the national accounts,top 1%,share of all net wealth,per cent,13.09
+WID-recipe,2013,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.15
+WID-recipe,2013,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,3.63
+WID-recipe,2013,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,51.21
+WID-recipe,2013,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,13.78
+WID-recipe,2013,the top 5% taken from estate tax records,poorest tenth,share of all net wealth,per cent,-0.14
+WID-recipe,2013,the top 5% taken from estate tax records,bottom half,share of all net wealth,per cent,3.4
+WID-recipe,2013,the top 5% taken from estate tax records,top 10%,share of all net wealth,per cent,54.35
+WID-recipe,2013,the top 5% taken from estate tax records,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2013,with cars added back,poorest tenth,share of all net wealth,per cent,-0.1
+WID-recipe,2013,with cars added back,bottom half,share of all net wealth,per cent,3.78
+WID-recipe,2013,with cars added back,top 10%,share of all net wealth,per cent,54.09
+WID-recipe,2013,with cars added back,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2015,"the survey alone, without businesses or the rich list",poorest tenth,share of all net wealth,per cent,-0.16
+WID-recipe,2015,"the survey alone, without businesses or the rich list",bottom half,share of all net wealth,per cent,8.79
+WID-recipe,2015,"the survey alone, without businesses or the rich list",top 10%,share of all net wealth,per cent,44.64
+WID-recipe,2015,"the survey alone, without businesses or the rich list",top 1%,share of all net wealth,per cent,12.06
+WID-recipe,2015,private pensions put back,poorest tenth,share of all net wealth,per cent,-0.05
+WID-recipe,2015,private pensions put back,bottom half,share of all net wealth,per cent,8.25
+WID-recipe,2015,private pensions put back,top 10%,share of all net wealth,per cent,45.15
+WID-recipe,2015,private pensions put back,top 1%,share of all net wealth,per cent,12.1
+WID-recipe,2015,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.09
+WID-recipe,2015,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,7.89
+WID-recipe,2015,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,45.53
+WID-recipe,2015,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,12.21
+WID-recipe,2015,assets and debts scaled to the national accounts,poorest tenth,share of all net wealth,per cent,-0.13
+WID-recipe,2015,assets and debts scaled to the national accounts,bottom half,share of all net wealth,per cent,7.03
+WID-recipe,2015,assets and debts scaled to the national accounts,top 10%,share of all net wealth,per cent,47.66
+WID-recipe,2015,assets and debts scaled to the national accounts,top 1%,share of all net wealth,per cent,12.9
+WID-recipe,2015,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.13
+WID-recipe,2015,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,3.98
+WID-recipe,2015,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,50.96
+WID-recipe,2015,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,13.71
+WID-recipe,2015,the top 5% taken from estate tax records,poorest tenth,share of all net wealth,per cent,-0.12
+WID-recipe,2015,the top 5% taken from estate tax records,bottom half,share of all net wealth,per cent,3.71
+WID-recipe,2015,the top 5% taken from estate tax records,top 10%,share of all net wealth,per cent,54.25
+WID-recipe,2015,the top 5% taken from estate tax records,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2015,with cars added back,poorest tenth,share of all net wealth,per cent,-0.09
+WID-recipe,2015,with cars added back,bottom half,share of all net wealth,per cent,4.07
+WID-recipe,2015,with cars added back,top 10%,share of all net wealth,per cent,54.01
+WID-recipe,2015,with cars added back,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2017,"the survey alone, without businesses or the rich list",poorest tenth,share of all net wealth,per cent,-0.13
+WID-recipe,2017,"the survey alone, without businesses or the rich list",bottom half,share of all net wealth,per cent,8.75
+WID-recipe,2017,"the survey alone, without businesses or the rich list",top 10%,share of all net wealth,per cent,44.9
+WID-recipe,2017,"the survey alone, without businesses or the rich list",top 1%,share of all net wealth,per cent,12.14
+WID-recipe,2017,private pensions put back,poorest tenth,share of all net wealth,per cent,-0.04
+WID-recipe,2017,private pensions put back,bottom half,share of all net wealth,per cent,8.03
+WID-recipe,2017,private pensions put back,top 10%,share of all net wealth,per cent,45.51
+WID-recipe,2017,private pensions put back,top 1%,share of all net wealth,per cent,12.21
+WID-recipe,2017,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.08
+WID-recipe,2017,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,7.68
+WID-recipe,2017,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,45.89
+WID-recipe,2017,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,12.31
+WID-recipe,2017,assets and debts scaled to the national accounts,poorest tenth,share of all net wealth,per cent,-0.11
+WID-recipe,2017,assets and debts scaled to the national accounts,bottom half,share of all net wealth,per cent,6.85
+WID-recipe,2017,assets and debts scaled to the national accounts,top 10%,share of all net wealth,per cent,48.15
+WID-recipe,2017,assets and debts scaled to the national accounts,top 1%,share of all net wealth,per cent,13.04
+WID-recipe,2017,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.11
+WID-recipe,2017,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,3.99
+WID-recipe,2017,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,50.98
+WID-recipe,2017,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,13.73
+WID-recipe,2017,the top 5% taken from estate tax records,poorest tenth,share of all net wealth,per cent,-0.11
+WID-recipe,2017,the top 5% taken from estate tax records,bottom half,share of all net wealth,per cent,3.72
+WID-recipe,2017,the top 5% taken from estate tax records,top 10%,share of all net wealth,per cent,54.24
+WID-recipe,2017,the top 5% taken from estate tax records,top 1%,share of all net wealth,per cent,19.9
+WID-recipe,2017,with cars added back,poorest tenth,share of all net wealth,per cent,-0.08
+WID-recipe,2017,with cars added back,bottom half,share of all net wealth,per cent,4.07
+WID-recipe,2017,with cars added back,top 10%,share of all net wealth,per cent,53.99
+WID-recipe,2017,with cars added back,top 1%,share of all net wealth,per cent,19.9

@@ -9,7 +9,8 @@ households of each type fall in each quarter of the distribution, the two can be
    below its published median there.
 3. Split each household among its adults, and rank the adults.
 
-Canada publishes no types by quarter, only each type's count, median and mean; place_by_type() does the placing from those.
+Canada publishes no types by quarter, only each type's count, median and mean; place_by_type() does the placing from those. Great Britain publishes
+each type's quarter points over the whole distribution; place_by_quartiles() uses those.
 scripts/test_per_adult.py runs the same steps on household records, where the true answer can be counted, to show how far off they are.
 Needs numpy.
 """
@@ -137,6 +138,32 @@ def place_by_type(wealth, weight, stats, shift):
     return names, x
 
 
+def place_by_quartiles(wealth, weight, stats):
+    """How many households of each type stand at each point, where each type's quarter points over the whole distribution are published
+    (Great Britain).
+
+    stats: {type: (households, 25th percentile, median, 75th percentile)}. Each type is fitted until it has a quarter of its households between
+    each pair of points, and every point its weight. Returns the type names and an array of points by types.
+    """
+    names = list(stats)
+    count = np.array([stats[t][0] for t in names], dtype=float)
+    count *= weight.sum() / count.sum()
+    sides = []  # (type, which points, how many households belong there)
+    for j, name in enumerate(names):
+        limits = [-np.inf, *stats[name][1:], np.inf]
+        sides += [(j, (wealth >= low) & (wealth < high), count[j] / 4) for low, high in zip(limits, limits[1:])]
+    x = np.outer(weight, count / count.sum())
+    for _ in range(3000):
+        for j, mask, target in sides:
+            held = x[mask, j].sum()
+            if held > 0:
+                x[mask, j] *= target / held
+        x *= (weight / x.sum(axis=1))[:, None]
+        if max(abs(x[mask, j].sum() - target) for j, mask, target in sides) < 1e-4 * weight.sum():
+            break
+    return names, x
+
+
 def adults_by_type(base, open_types, counts, total):
     """Adults in a household of each type.
 
@@ -148,10 +175,12 @@ def adults_by_type(base, open_types, counts, total):
 
 
 def adults(wealth, placed, names, per_type):
-    """Every adult's share, poorest first: (values, number of adults at each)."""
-    size = np.array([per_type[t] for t in names], dtype=float)
-    values = (wealth[:, None] / size[None, :]).ravel()
-    number = (placed * size[None, :]).ravel()
+    """Every adult's share, poorest first: (values, number of adults at each).
+
+    per_type: the adults in a household of each type, as {type: number}, or as an array of points by types where it differs along the way."""
+    size = per_type if isinstance(per_type, np.ndarray) else np.array([[per_type[t] for t in names]], dtype=float)
+    values = (wealth[:, None] / size).ravel()
+    number = (placed * size).ravel()
     order = np.argsort(values, kind="stable")
     return values[order], number[order]
 

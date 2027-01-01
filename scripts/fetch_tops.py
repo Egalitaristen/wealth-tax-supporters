@@ -2,7 +2,7 @@
 
 United States: from the country's own top table, which adds the Forbes 400 the survey leaves out.
 Norway: Statistics Norway's top groups (inequality/norway/figures.csv). Netherlands: Statistics Netherlands table 84476NED.
-United Kingdom: the rich-list based figures the calculator already sources (data/united-kingdom/wealth.csv).
+United Kingdom: shares from inequality/united-kingdom (scripts/uk_tenths.py); amounts above set sums from data/united-kingdom/wealth.csv.
 """
 import csv
 import json
@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FORBES_URL = "https://www.forbes.com/sites/forbes-spotlights/2025/09/09/forbes-unveils-2025-forbes-400-ranking-of-richest-americans/"
+UK_URL = "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/totalwealthwealthingreatbritain"
 CBS = "https://opendata.cbs.nl/ODataApi/odata/84476NED/"
 LINES = [1e6, 5e6, 1e7, 5e7, 1e8, 1e9]
 SHARE_FIELDS = ["country", "year", "group", "households", "share_pct", "threshold", "share_without_list_pct", "basis", "source_url"]
@@ -72,10 +73,21 @@ def netherlands():
 
 
 def united_kingdom():
+    """Households, to our standard, with businesses and the very rich added (scripts/uk_tenths.py, from inequality/united-kingdom); the amounts
+    above set sums are the rich-list based figures the calculator uses (data/united-kingdom/wealth.csv)."""
+    import uk_tenths
+    _, top, _ = uk_tenths.results(uk_tenths.read_figures())
+    groups = [r for r in top if r["kind"] == "group" and r["unit"] == "households"]
+    year = max(r["year"] for r in groups)
+    alone = {r["name"]: r["share_pct"] for r in groups if r["year"] == year and r["case"] == "low"}
+    shares = [dict(country="united-kingdom", year=year, group=r["name"].capitalize(), households=r["units_above"], share_pct=round(r["share_pct"], 1),
+                   threshold=r["begins_at"], share_without_list_pct=round(alone[r["name"]], 1),
+                   basis="survey with businesses and rich list added, pensions out, fitted tail", source_url=UK_URL)
+              for r in groups if r["year"] == year and r["case"] == "central" and r["name"] != "top 0.01%"]
     rows = csv.DictReader(open(ROOT / "data" / "united-kingdom" / "wealth.csv", encoding="utf-8"))
-    return [], [dict(country="united-kingdom", year=2026, above=int(float(r["threshold"])), currency="GBP", households=int(r["payers"]),
-                     wealth_above_bn=round(float(r["base_above"]) / 1e9), basis="rich list, extended statistically", source_url=r["source_url"])
-                for r in rows if r["dataset_id"] == "uk-itt-2026"]
+    return shares, [dict(country="united-kingdom", year=2026, above=int(float(r["threshold"])), currency="GBP", households=int(r["payers"]),
+                         wealth_above_bn=round(float(r["base_above"]) / 1e9), basis="rich list, extended statistically", source_url=r["source_url"])
+                    for r in rows if r["dataset_id"] == "uk-itt-2026"]
 
 
 def main():

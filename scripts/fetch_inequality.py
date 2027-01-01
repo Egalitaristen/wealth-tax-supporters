@@ -159,14 +159,13 @@ def canada():
 
 
 def united_kingdom():
-    """Great Britain, April 2020 to March 2022, from the figures taken off the ONS tables (inequality/united-kingdom/figures.csv).
-    The tenths are ranked by the ONS total, which counts private pensions and household goods; standard_basis.py takes those out."""
-    with open(OUT.parent / "united-kingdom" / "figures.csv", encoding="utf-8", newline="") as f:
-        table = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ONS total wealth 2.2"}
-    whole = sum(table[(str(t), "total wealth")] for t in range(1, 11))
-    for t in map(str, range(1, 11)):
-        total, households = table[(t, "total wealth")], table[(t, "households")]
-        yield row("united-kingdom", 2021, int(t), households, total * 1e6 / households, 100 * total / whole, total)
+    """Great Britain, 2006-08 to 2020-22: tenths of adults, converted by scripts/uk_tenths.py from the office's household tables
+    (inequality/united-kingdom/figures.csv, filled by scripts/dossier_uk.py), with pensions and household goods taken out and private businesses
+    and the very rich added. The households column holds the number of adults."""
+    import uk_tenths
+    for year, tenths in uk_tenths.results(uk_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("united-kingdom", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def south_korea():
