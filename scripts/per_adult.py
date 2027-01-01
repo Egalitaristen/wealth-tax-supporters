@@ -10,7 +10,8 @@ households of each type fall in each quarter of the distribution, the two can be
 3. Split each household among its adults, and rank the adults.
 
 Canada publishes no types by quarter, only each type's count, median and mean; place_by_type() does the placing from those. Great Britain publishes
-each type's quarter points over the whole distribution; place_by_quartiles() uses those.
+each type's quarter points over the whole distribution; place_by_quartiles() uses those. Iceland publishes only each type's count and total wealth;
+place_by_total() uses those.
 scripts/test_per_adult.py runs the same steps on household records, where the true answer can be counted, to show how far off they are.
 Needs numpy.
 """
@@ -162,6 +163,54 @@ def place_by_quartiles(wealth, weight, stats):
         if max(abs(x[mask, j].sum() - target) for j, mask, target in sides) < 1e-4 * weight.sum():
             break
     return names, x
+
+
+def place_by_total(wealth, weight, stats):
+    """How many households of each type stand at each point, where only each type's count and total wealth are published (Iceland).
+
+    stats: {type: (households, total wealth)}. Each type's part of the households rises or falls smoothly up the ranking (the softmax of a
+    straight line in the rank), set so that every type has its count and its total. Returns the type names and an array of points by types.
+    """
+    names = list(stats)
+    count = np.array([stats[t][0] for t in names], dtype=float)
+    total = np.array([stats[t][1] for t in names], dtype=float) * weight.sum() / count.sum()
+    count *= weight.sum() / count.sum()
+    scale = (wealth * weight).sum() / weight.sum()
+    rank = (np.cumsum(weight) - weight / 2) / weight.sum() - 0.5
+    value, kinds = wealth / scale, len(names)
+
+    def shares(theta):
+        level = np.concatenate([[0], theta[:kinds - 1]])
+        slope = np.concatenate([[0], theta[kinds - 1:]])
+        z = level[None, :] + np.outer(rank, slope)
+        p = np.exp(z - z.max(axis=1, keepdims=True))
+        p /= p.sum(axis=1, keepdims=True)
+        miss = np.concatenate([(weight[:, None] * p).sum(0)[1:] - count[1:],
+                               (weight[:, None] * p * value[:, None]).sum(0)[1:] - total[1:] / scale]) / weight.sum()
+        return p, miss
+
+    theta = np.concatenate([np.log(count[1:] / count[0]), np.zeros(kinds - 1)])
+    p, miss = shares(theta)
+    for _ in range(200):
+        if np.abs(miss).max() < 1e-10:
+            break
+        jacobian = np.zeros((2 * kinds - 2, 2 * kinds - 2))
+        for i in range(1, kinds):
+            for j in range(1, kinds):
+                d = weight * p[:, i] * ((i == j) - p[:, j]) / weight.sum()
+                jacobian[i - 1, j - 1], jacobian[i - 1, kinds - 2 + j] = d.sum(), (d * rank).sum()
+                jacobian[kinds - 2 + i, j - 1], jacobian[kinds - 2 + i, kinds - 2 + j] = (d * value).sum(), (d * rank * value).sum()
+        step = np.linalg.lstsq(jacobian, -miss, rcond=None)[0]
+        size = 1.0
+        while size > 1e-6:  # a step that overshoots is cut until it helps
+            nearer = shares(theta + size * step)
+            if np.abs(nearer[1]).sum() < np.abs(miss).sum():
+                break
+            size /= 2
+        theta, (p, miss) = theta + size * step, shares(theta + size * step)
+    if np.abs(miss).max() > 1e-6:
+        raise ValueError("no smooth spread of the types gives their numbers and totals")
+    return names, p * weight[:, None]
 
 
 def adults_by_type(base, open_types, counts, total):

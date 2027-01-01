@@ -113,6 +113,38 @@ def emulate(rows):
     return truth, home, modelled, plain, extra
 
 
+ICELAND = {"individual": 1, "single parent": 1, "couple": 2, "couple with children": 2}
+
+
+def emulate_iceland(rows):
+    """The same, from what Statistics Iceland publishes: the mean of each tenth of families, the limits between them and of the richest 1%, and
+    each type of family's number and total wealth. A family here is the head and any spouse, with children under 16."""
+    found = []
+    for w, v, m in rows:
+        couple = any(r == "spouse" for r, _ in m)
+        child = any(r == "child" and a < 16 for r, a in m)
+        found.append((w, v, "couple with children" if couple and child else "couple" if couple else "single parent" if child else "individual"))
+    found.sort(key=lambda r: r[1])
+    weight, wealth = np.array([r[0] for r in found]), np.array([r[1] for r in found])
+    size = np.array([ICELAND[r[2]] for r in found])
+    order = np.argsort(wealth / size, kind="stable")
+    truth = per_adult.summary((wealth / size)[order], (weight * size)[order])
+
+    held, lowest = per_adult.between(wealth, weight, [i / 10 for i in range(11)])
+    means = [h / (weight.sum() / 10) for h in held]
+    top = per_adult.between(wealth, weight, [0.0, 0.99])[1][1]
+    alpha = np.log(10) / np.log(top / lowest[9])
+    richest = top * alpha / (alpha - 1)
+    brackets = [(i / 10, (i + 1) / 10, means[i], lowest[i] if i else None, lowest[i + 1]) for i in range(9)]
+    brackets += [(0.9, 0.99, (means[9] * 0.1 - richest * 0.01) / 0.09, lowest[9], top), (0.99, 1.0, richest, top, None)]
+    points, weights = per_adult.households(brackets, weight.sum())
+    order = np.argsort(points, kind="stable")
+    points, weights = points[order], weights[order]
+    stats = {t: (weight[[r[2] == t for r in found]].sum(), (weight * wealth)[[r[2] == t for r in found]].sum()) for t in ICELAND}
+    names, placed = per_adult.place_by_total(points, weights, stats)
+    return truth, per_adult.summary(*per_adult.adults(points, placed, names, ICELAND))
+
+
 CANADA_AGES = (35, 45, 55, 65, 999)
 
 
@@ -224,6 +256,10 @@ def main():
         print("as for Great Britain (further adults in open types, by band: " + " ".join(f"{e:.1f}" for e in extra) + ")")
         for name, result in (("counted per adult (truth)", truth), ("uk_tenths.py", modelled), ("households, counted", home),
                              ("households, from the tenth means", rebuilt)):
+            print(f"{name:34}" + "".join(f"{result[c][0]:13.2f}" for c in COLUMNS))
+        truth, modelled = emulate_iceland(rows[label]())
+        print("as for Iceland (families of one or two adults, placed from each type's total)")
+        for name, result in (("counted per adult (truth)", truth), ("per_adult.py, by type totals", modelled)):
             print(f"{name:34}" + "".join(f"{result[c][0]:13.2f}" for c in COLUMNS))
 
 

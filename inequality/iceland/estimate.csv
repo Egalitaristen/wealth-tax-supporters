@@ -1,0 +1,1841 @@
+year,unit,group,measure,step,deepest,central,shallowest
+2003,adults,tenth 1,amount,"Tax returns, split between couples",-3058350,-3058350,-3058350
+2003,adults,tenth 1,amount,Shares at their value in the national accounts,46514,46514,46514
+2003,adults,tenth 1,amount,Our estimate,-3011836,-3011836,-3011836
+2003,adults,tenth 1,percent of all net wealth,Our estimate,-6.233,-6.233,-6.233
+2003,adults,tenth 2,amount,"Tax returns, split between couples",-100863,-100863,-100863
+2003,adults,tenth 2,amount,Shares at their value in the national accounts,7672,7672,7672
+2003,adults,tenth 2,amount,Our estimate,-93191,-93191,-93191
+2003,adults,tenth 2,percent of all net wealth,Our estimate,-0.193,-0.193,-0.193
+2003,adults,tenth 3,amount,"Tax returns, split between couples",9282,9282,9282
+2003,adults,tenth 3,amount,Shares at their value in the national accounts,2187,2187,2187
+2003,adults,tenth 3,amount,Our estimate,11469,11469,11469
+2003,adults,tenth 3,percent of all net wealth,Our estimate,0.024,0.024,0.024
+2003,adults,tenth 4,amount,"Tax returns, split between couples",246708,246708,246708
+2003,adults,tenth 4,amount,Shares at their value in the national accounts,15696,15696,15696
+2003,adults,tenth 4,amount,Our estimate,262404,262404,262404
+2003,adults,tenth 4,percent of all net wealth,Our estimate,0.543,0.543,0.543
+2003,adults,tenth 5,amount,"Tax returns, split between couples",1162283,1162283,1162283
+2003,adults,tenth 5,amount,Shares at their value in the national accounts,42583,42583,42583
+2003,adults,tenth 5,amount,Our estimate,1204866,1204866,1204866
+2003,adults,tenth 5,percent of all net wealth,Our estimate,2.493,2.493,2.493
+2003,adults,tenth 6,amount,"Tax returns, split between couples",2678757,2678757,2678757
+2003,adults,tenth 6,amount,Shares at their value in the national accounts,65718,65718,65718
+2003,adults,tenth 6,amount,Our estimate,2744476,2744476,2744476
+2003,adults,tenth 6,percent of all net wealth,Our estimate,5.679,5.679,5.679
+2003,adults,tenth 7,amount,"Tax returns, split between couples",4458914,4458914,4458914
+2003,adults,tenth 7,amount,Shares at their value in the national accounts,93898,93898,93898
+2003,adults,tenth 7,amount,Our estimate,4552812,4552812,4552812
+2003,adults,tenth 7,percent of all net wealth,Our estimate,9.421,9.421,9.421
+2003,adults,tenth 8,amount,"Tax returns, split between couples",6632486,6632486,6632486
+2003,adults,tenth 8,amount,Shares at their value in the national accounts,153349,153349,153349
+2003,adults,tenth 8,amount,Our estimate,6785835,6785835,6785835
+2003,adults,tenth 8,percent of all net wealth,Our estimate,14.042,14.042,14.042
+2003,adults,tenth 9,amount,"Tax returns, split between couples",9969797,9969797,9969797
+2003,adults,tenth 9,amount,Shares at their value in the national accounts,137002,137002,137002
+2003,adults,tenth 9,amount,Our estimate,10106799,10106799,10106799
+2003,adults,tenth 9,percent of all net wealth,Our estimate,20.914,20.914,20.914
+2003,adults,tenth 10,amount,"Tax returns, split between couples",23856341,23856341,23856341
+2003,adults,tenth 10,amount,Shares at their value in the national accounts,1904466,1904466,1904466
+2003,adults,tenth 10,amount,Our estimate,25760807,25760807,25760807
+2003,adults,tenth 10,percent of all net wealth,Our estimate,53.308,53.308,53.308
+2003,families,tenth 1,amount,Tax returns,-4039009,-4039009,-4039009
+2003,families,tenth 1,amount,Shares at their value in the national accounts,60079,60079,60079
+2003,families,tenth 1,amount,Our estimate,-3978931,-3978931,-3978931
+2003,families,tenth 1,percent of all net wealth,Our estimate,-6.004,-6.004,-6.004
+2003,families,tenth 2,amount,Tax returns,-293672,-293672,-293672
+2003,families,tenth 2,amount,Shares at their value in the national accounts,14234,14234,14234
+2003,families,tenth 2,amount,Our estimate,-279438,-279438,-279438
+2003,families,tenth 2,percent of all net wealth,Our estimate,-0.422,-0.422,-0.422
+2003,families,tenth 3,amount,Tax returns,0,0,0
+2003,families,tenth 3,amount,Shares at their value in the national accounts,198,198,198
+2003,families,tenth 3,amount,Our estimate,198,198,198
+2003,families,tenth 3,percent of all net wealth,Our estimate,0.0,0.0,0.0
+2003,families,tenth 4,amount,Tax returns,65477,65477,65477
+2003,families,tenth 4,amount,Shares at their value in the national accounts,5343,5343,5343
+2003,families,tenth 4,amount,Our estimate,70820,70820,70820
+2003,families,tenth 4,percent of all net wealth,Our estimate,0.107,0.107,0.107
+2003,families,tenth 5,amount,Tax returns,681076,681076,681076
+2003,families,tenth 5,amount,Shares at their value in the national accounts,33554,33554,33554
+2003,families,tenth 5,amount,Our estimate,714630,714630,714630
+2003,families,tenth 5,percent of all net wealth,Our estimate,1.078,1.078,1.078
+2003,families,tenth 6,amount,Tax returns,2433514,2433514,2433514
+2003,families,tenth 6,amount,Shares at their value in the national accounts,80196,80196,80196
+2003,families,tenth 6,amount,Our estimate,2513710,2513710,2513710
+2003,families,tenth 6,percent of all net wealth,Our estimate,3.793,3.793,3.793
+2003,families,tenth 7,amount,Tax returns,5177401,5177401,5177401
+2003,families,tenth 7,amount,Shares at their value in the national accounts,113770,113770,113770
+2003,families,tenth 7,amount,Our estimate,5291171,5291171,5291171
+2003,families,tenth 7,percent of all net wealth,Our estimate,7.984,7.984,7.984
+2003,families,tenth 8,amount,Tax returns,8806907,8806907,8806907
+2003,families,tenth 8,amount,Shares at their value in the national accounts,175051,175051,175051
+2003,families,tenth 8,amount,Our estimate,8981958,8981958,8981958
+2003,families,tenth 8,percent of all net wealth,Our estimate,13.553,13.553,13.553
+2003,families,tenth 9,amount,Tax returns,14222270,14222270,14222270
+2003,families,tenth 9,amount,Shares at their value in the national accounts,320053,320053,320053
+2003,families,tenth 9,amount,Our estimate,14542322,14542322,14542322
+2003,families,tenth 9,percent of all net wealth,Our estimate,21.943,21.943,21.943
+2003,families,tenth 10,amount,Tax returns,35834060,35834060,35834060
+2003,families,tenth 10,amount,Shares at their value in the national accounts,2583733,2583733,2583733
+2003,families,tenth 10,amount,Our estimate,38417793,38417793,38417793
+2003,families,tenth 10,percent of all net wealth,Our estimate,57.968,57.968,57.968
+2004,adults,tenth 1,amount,"Tax returns, split between couples",-3478069,-3478069,-3478069
+2004,adults,tenth 1,amount,Shares at their value in the national accounts,37190,37190,37190
+2004,adults,tenth 1,amount,Our estimate,-3440880,-3440880,-3440880
+2004,adults,tenth 1,percent of all net wealth,Our estimate,-6.413,-6.413,-6.413
+2004,adults,tenth 2,amount,"Tax returns, split between couples",-96278,-96278,-96278
+2004,adults,tenth 2,amount,Shares at their value in the national accounts,4938,4938,4938
+2004,adults,tenth 2,amount,Our estimate,-91340,-91340,-91340
+2004,adults,tenth 2,percent of all net wealth,Our estimate,-0.17,-0.17,-0.17
+2004,adults,tenth 3,amount,"Tax returns, split between couples",10106,10106,10106
+2004,adults,tenth 3,amount,Shares at their value in the national accounts,1580,1580,1580
+2004,adults,tenth 3,amount,Our estimate,11686,11686,11686
+2004,adults,tenth 3,percent of all net wealth,Our estimate,0.022,0.022,0.022
+2004,adults,tenth 4,amount,"Tax returns, split between couples",257363,257363,257363
+2004,adults,tenth 4,amount,Shares at their value in the national accounts,9856,9856,9856
+2004,adults,tenth 4,amount,Our estimate,267219,267219,267219
+2004,adults,tenth 4,percent of all net wealth,Our estimate,0.498,0.498,0.498
+2004,adults,tenth 5,amount,"Tax returns, split between couples",1246573,1246573,1246573
+2004,adults,tenth 5,amount,Shares at their value in the national accounts,26187,26187,26187
+2004,adults,tenth 5,amount,Our estimate,1272760,1272760,1272760
+2004,adults,tenth 5,percent of all net wealth,Our estimate,2.372,2.372,2.372
+2004,adults,tenth 6,amount,"Tax returns, split between couples",2967212,2967212,2967212
+2004,adults,tenth 6,amount,Shares at their value in the national accounts,41004,41004,41004
+2004,adults,tenth 6,amount,Our estimate,3008215,3008215,3008215
+2004,adults,tenth 6,percent of all net wealth,Our estimate,5.607,5.607,5.607
+2004,adults,tenth 7,amount,"Tax returns, split between couples",5026888,5026888,5026888
+2004,adults,tenth 7,amount,Shares at their value in the national accounts,59803,59803,59803
+2004,adults,tenth 7,amount,Our estimate,5086692,5086692,5086692
+2004,adults,tenth 7,percent of all net wealth,Our estimate,9.481,9.481,9.481
+2004,adults,tenth 8,amount,"Tax returns, split between couples",7528374,7528374,7528374
+2004,adults,tenth 8,amount,Shares at their value in the national accounts,100560,100560,100560
+2004,adults,tenth 8,amount,Our estimate,7628935,7628935,7628935
+2004,adults,tenth 8,percent of all net wealth,Our estimate,14.22,14.22,14.22
+2004,adults,tenth 9,amount,"Tax returns, split between couples",11374307,11374307,11374307
+2004,adults,tenth 9,amount,Shares at their value in the national accounts,91114,91114,91114
+2004,adults,tenth 9,amount,Our estimate,11465421,11465421,11465421
+2004,adults,tenth 9,percent of all net wealth,Our estimate,21.37,21.37,21.37
+2004,adults,tenth 10,amount,"Tax returns, split between couples",27120762,27120762,27120762
+2004,adults,tenth 10,amount,Shares at their value in the national accounts,1321311,1321311,1321311
+2004,adults,tenth 10,amount,Our estimate,28442074,28442074,28442074
+2004,adults,tenth 10,percent of all net wealth,Our estimate,53.013,53.013,53.013
+2004,families,tenth 1,amount,Tax returns,-4602214,-4602214,-4602214
+2004,families,tenth 1,amount,Shares at their value in the national accounts,48505,48505,48505
+2004,families,tenth 1,amount,Our estimate,-4553709,-4553709,-4553709
+2004,families,tenth 1,percent of all net wealth,Our estimate,-6.207,-6.207,-6.207
+2004,families,tenth 2,amount,Tax returns,-285215,-285215,-285215
+2004,families,tenth 2,amount,Shares at their value in the national accounts,9099,9099,9099
+2004,families,tenth 2,amount,Our estimate,-276116,-276116,-276116
+2004,families,tenth 2,percent of all net wealth,Our estimate,-0.376,-0.376,-0.376
+2004,families,tenth 3,amount,Tax returns,0,0,0
+2004,families,tenth 3,amount,Shares at their value in the national accounts,94,94,94
+2004,families,tenth 3,amount,Our estimate,94,94,94
+2004,families,tenth 3,percent of all net wealth,Our estimate,0.0,0.0,0.0
+2004,families,tenth 4,amount,Tax returns,69589,69589,69589
+2004,families,tenth 4,amount,Shares at their value in the national accounts,3948,3948,3948
+2004,families,tenth 4,amount,Our estimate,73538,73538,73538
+2004,families,tenth 4,percent of all net wealth,Our estimate,0.1,0.1,0.1
+2004,families,tenth 5,amount,Tax returns,701411,701411,701411
+2004,families,tenth 5,amount,Shares at their value in the national accounts,20257,20257,20257
+2004,families,tenth 5,amount,Our estimate,721668,721668,721668
+2004,families,tenth 5,percent of all net wealth,Our estimate,0.984,0.984,0.984
+2004,families,tenth 6,amount,Tax returns,2626531,2626531,2626531
+2004,families,tenth 6,amount,Shares at their value in the national accounts,48955,48955,48955
+2004,families,tenth 6,amount,Our estimate,2675486,2675486,2675486
+2004,families,tenth 6,percent of all net wealth,Our estimate,3.647,3.647,3.647
+2004,families,tenth 7,amount,Tax returns,5748321,5748321,5748321
+2004,families,tenth 7,amount,Shares at their value in the national accounts,72021,72021,72021
+2004,families,tenth 7,amount,Our estimate,5820342,5820342,5820342
+2004,families,tenth 7,percent of all net wealth,Our estimate,7.934,7.934,7.934
+2004,families,tenth 8,amount,Tax returns,9960631,9960631,9960631
+2004,families,tenth 8,amount,Shares at their value in the national accounts,111082,111082,111082
+2004,families,tenth 8,amount,Our estimate,10071713,10071713,10071713
+2004,families,tenth 8,percent of all net wealth,Our estimate,13.729,13.729,13.729
+2004,families,tenth 9,amount,Tax returns,16177497,16177497,16177497
+2004,families,tenth 9,amount,Shares at their value in the national accounts,212395,212395,212395
+2004,families,tenth 9,amount,Our estimate,16389892,16389892,16389892
+2004,families,tenth 9,percent of all net wealth,Our estimate,22.342,22.342,22.342
+2004,families,tenth 10,amount,Tax returns,40647843,40647843,40647843
+2004,families,tenth 10,amount,Shares at their value in the national accounts,1789333,1789333,1789333
+2004,families,tenth 10,amount,Our estimate,42437176,42437176,42437176
+2004,families,tenth 10,percent of all net wealth,Our estimate,57.848,57.848,57.848
+2005,adults,tenth 1,amount,"Tax returns, split between couples",-3701317,-3701317,-3701317
+2005,adults,tenth 1,amount,Shares at their value in the national accounts,13630,13630,13630
+2005,adults,tenth 1,amount,Our estimate,-3687687,-3687687,-3687687
+2005,adults,tenth 1,percent of all net wealth,Our estimate,-5.307,-5.307,-5.307
+2005,adults,tenth 2,amount,"Tax returns, split between couples",-54071,-54071,-54071
+2005,adults,tenth 2,amount,Shares at their value in the national accounts,901,901,901
+2005,adults,tenth 2,amount,Our estimate,-53171,-53171,-53171
+2005,adults,tenth 2,percent of all net wealth,Our estimate,-0.077,-0.077,-0.077
+2005,adults,tenth 3,amount,"Tax returns, split between couples",19255,19255,19255
+2005,adults,tenth 3,amount,Shares at their value in the national accounts,469,469,469
+2005,adults,tenth 3,amount,Our estimate,19724,19724,19724
+2005,adults,tenth 3,percent of all net wealth,Our estimate,0.028,0.028,0.028
+2005,adults,tenth 4,amount,"Tax returns, split between couples",389882,389882,389882
+2005,adults,tenth 4,amount,Shares at their value in the national accounts,3512,3512,3512
+2005,adults,tenth 4,amount,Our estimate,393394,393394,393394
+2005,adults,tenth 4,percent of all net wealth,Our estimate,0.566,0.566,0.566
+2005,adults,tenth 5,amount,"Tax returns, split between couples",1860456,1860456,1860456
+2005,adults,tenth 5,amount,Shares at their value in the national accounts,8326,8326,8326
+2005,adults,tenth 5,amount,Our estimate,1868782,1868782,1868782
+2005,adults,tenth 5,percent of all net wealth,Our estimate,2.689,2.689,2.689
+2005,adults,tenth 6,amount,"Tax returns, split between couples",4157415,4157415,4157415
+2005,adults,tenth 6,amount,Shares at their value in the national accounts,12063,12063,12063
+2005,adults,tenth 6,amount,Our estimate,4169478,4169478,4169478
+2005,adults,tenth 6,percent of all net wealth,Our estimate,6.0,6.0,6.0
+2005,adults,tenth 7,amount,"Tax returns, split between couples",6783915,6783915,6783915
+2005,adults,tenth 7,amount,Shares at their value in the national accounts,16791,16791,16791
+2005,adults,tenth 7,amount,Our estimate,6800706,6800706,6800706
+2005,adults,tenth 7,percent of all net wealth,Our estimate,9.787,9.787,9.787
+2005,adults,tenth 8,amount,"Tax returns, split between couples",9956160,9956160,9956160
+2005,adults,tenth 8,amount,Shares at their value in the national accounts,28710,28710,28710
+2005,adults,tenth 8,amount,Our estimate,9984870,9984870,9984870
+2005,adults,tenth 8,percent of all net wealth,Our estimate,14.369,14.369,14.369
+2005,adults,tenth 9,amount,"Tax returns, split between couples",14928523,14928523,14928523
+2005,adults,tenth 9,amount,Shares at their value in the national accounts,26852,26852,26852
+2005,adults,tenth 9,amount,Our estimate,14955375,14955375,14955375
+2005,adults,tenth 9,percent of all net wealth,Our estimate,21.522,21.522,21.522
+2005,adults,tenth 10,amount,"Tax returns, split between couples",34598066,34598066,34598066
+2005,adults,tenth 10,amount,Shares at their value in the national accounts,438669,438669,438669
+2005,adults,tenth 10,amount,Our estimate,35036735,35036735,35036735
+2005,adults,tenth 10,percent of all net wealth,Our estimate,50.421,50.421,50.421
+2005,families,tenth 1,amount,Tax returns,-4923631,-4923631,-4923631
+2005,families,tenth 1,amount,Shares at their value in the national accounts,18078,18078,18078
+2005,families,tenth 1,amount,Our estimate,-4905553,-4905553,-4905553
+2005,families,tenth 1,percent of all net wealth,Our estimate,-5.196,-5.196,-5.196
+2005,families,tenth 2,amount,Tax returns,-178540,-178540,-178540
+2005,families,tenth 2,amount,Shares at their value in the national accounts,1664,1664,1664
+2005,families,tenth 2,amount,Our estimate,-176876,-176876,-176876
+2005,families,tenth 2,percent of all net wealth,Our estimate,-0.187,-0.187,-0.187
+2005,families,tenth 3,amount,Tax returns,0,0,0
+2005,families,tenth 3,amount,Shares at their value in the national accounts,7,7,7
+2005,families,tenth 3,amount,Our estimate,7,7,7
+2005,families,tenth 3,percent of all net wealth,Our estimate,0.0,0.0,0.0
+2005,families,tenth 4,amount,Tax returns,102125,102125,102125
+2005,families,tenth 4,amount,Shares at their value in the national accounts,1107,1107,1107
+2005,families,tenth 4,amount,Our estimate,103232,103232,103232
+2005,families,tenth 4,percent of all net wealth,Our estimate,0.109,0.109,0.109
+2005,families,tenth 5,amount,Tax returns,951071,951071,951071
+2005,families,tenth 5,amount,Shares at their value in the national accounts,6755,6755,6755
+2005,families,tenth 5,amount,Our estimate,957826,957826,957826
+2005,families,tenth 5,percent of all net wealth,Our estimate,1.015,1.015,1.015
+2005,families,tenth 6,amount,Tax returns,3658702,3658702,3658702
+2005,families,tenth 6,amount,Shares at their value in the national accounts,14519,14519,14519
+2005,families,tenth 6,amount,Our estimate,3673221,3673221,3673221
+2005,families,tenth 6,percent of all net wealth,Our estimate,3.891,3.891,3.891
+2005,families,tenth 7,amount,Tax returns,7712115,7712115,7712115
+2005,families,tenth 7,amount,Shares at their value in the national accounts,20423,20423,20423
+2005,families,tenth 7,amount,Our estimate,7732538,7732538,7732538
+2005,families,tenth 7,percent of all net wealth,Our estimate,8.191,8.191,8.191
+2005,families,tenth 8,amount,Tax returns,13133697,13133697,13133697
+2005,families,tenth 8,amount,Shares at their value in the national accounts,30869,30869,30869
+2005,families,tenth 8,amount,Our estimate,13164566,13164566,13164566
+2005,families,tenth 8,percent of all net wealth,Our estimate,13.944,13.944,13.944
+2005,families,tenth 9,amount,Tax returns,21089269,21089269,21089269
+2005,families,tenth 9,amount,Shares at their value in the national accounts,60013,60013,60013
+2005,families,tenth 9,amount,Our estimate,21149282,21149282,21149282
+2005,families,tenth 9,percent of all net wealth,Our estimate,22.402,22.402,22.402
+2005,families,tenth 10,amount,Tax returns,52116577,52116577,52116577
+2005,families,tenth 10,amount,Shares at their value in the national accounts,593707,593707,593707
+2005,families,tenth 10,amount,Our estimate,52710283,52710283,52710283
+2005,families,tenth 10,percent of all net wealth,Our estimate,55.832,55.832,55.832
+2006,adults,tenth 1,amount,"Tax returns, split between couples",-4895437,-4895437,-4895437
+2006,adults,tenth 1,amount,Shares at their value in the national accounts,174513,174513,174513
+2006,adults,tenth 1,amount,Our estimate,-4720924,-4720924,-4720924
+2006,adults,tenth 1,percent of all net wealth,Our estimate,-5.869,-5.869,-5.869
+2006,adults,tenth 2,amount,"Tax returns, split between couples",-115383,-115383,-115383
+2006,adults,tenth 2,amount,Shares at their value in the national accounts,12014,12014,12014
+2006,adults,tenth 2,amount,Our estimate,-103369,-103369,-103369
+2006,adults,tenth 2,percent of all net wealth,Our estimate,-0.129,-0.129,-0.129
+2006,adults,tenth 3,amount,"Tax returns, split between couples",2779,2779,2779
+2006,adults,tenth 3,amount,Shares at their value in the national accounts,2254,2254,2254
+2006,adults,tenth 3,amount,Our estimate,5033,5033,5033
+2006,adults,tenth 3,percent of all net wealth,Our estimate,0.006,0.006,0.006
+2006,adults,tenth 4,amount,"Tax returns, split between couples",162646,162646,162646
+2006,adults,tenth 4,amount,Shares at their value in the national accounts,18490,18490,18490
+2006,adults,tenth 4,amount,Our estimate,181136,181136,181136
+2006,adults,tenth 4,percent of all net wealth,Our estimate,0.225,0.225,0.225
+2006,adults,tenth 5,amount,"Tax returns, split between couples",1247218,1247218,1247218
+2006,adults,tenth 5,amount,Shares at their value in the national accounts,78613,78613,78613
+2006,adults,tenth 5,amount,Our estimate,1325831,1325831,1325831
+2006,adults,tenth 5,percent of all net wealth,Our estimate,1.648,1.648,1.648
+2006,adults,tenth 6,amount,"Tax returns, split between couples",3671897,3671897,3671897
+2006,adults,tenth 6,amount,Shares at their value in the national accounts,123748,123748,123748
+2006,adults,tenth 6,amount,Our estimate,3795645,3795645,3795645
+2006,adults,tenth 6,percent of all net wealth,Our estimate,4.718,4.718,4.718
+2006,adults,tenth 7,amount,"Tax returns, split between couples",6700987,6700987,6700987
+2006,adults,tenth 7,amount,Shares at their value in the national accounts,174132,174132,174132
+2006,adults,tenth 7,amount,Our estimate,6875119,6875119,6875119
+2006,adults,tenth 7,percent of all net wealth,Our estimate,8.547,8.547,8.547
+2006,adults,tenth 8,amount,"Tax returns, split between couples",10358778,10358778,10358778
+2006,adults,tenth 8,amount,Shares at their value in the national accounts,292469,292469,292469
+2006,adults,tenth 8,amount,Our estimate,10651246,10651246,10651246
+2006,adults,tenth 8,percent of all net wealth,Our estimate,13.241,13.241,13.241
+2006,adults,tenth 9,amount,"Tax returns, split between couples",16121599,16121599,16121599
+2006,adults,tenth 9,amount,Shares at their value in the national accounts,304522,304522,304522
+2006,adults,tenth 9,amount,Our estimate,16426120,16426120,16426120
+2006,adults,tenth 9,percent of all net wealth,Our estimate,20.42,20.42,20.42
+2006,adults,tenth 10,amount,"Tax returns, split between couples",40372639,40372639,40372639
+2006,adults,tenth 10,amount,Shares at their value in the national accounts,5633893,5633893,5633893
+2006,adults,tenth 10,amount,Our estimate,46006532,46006532,46006532
+2006,adults,tenth 10,percent of all net wealth,Our estimate,57.192,57.192,57.192
+2006,families,tenth 1,amount,Tax returns,-6389056,-6389056,-6389056
+2006,families,tenth 1,amount,Shares at their value in the national accounts,227133,227133,227133
+2006,families,tenth 1,amount,Our estimate,-6161923,-6161923,-6161923
+2006,families,tenth 1,percent of all net wealth,Our estimate,-5.696,-5.696,-5.696
+2006,families,tenth 2,amount,Tax returns,-348979,-348979,-348979
+2006,families,tenth 2,amount,Shares at their value in the national accounts,23680,23680,23680
+2006,families,tenth 2,amount,Our estimate,-325299,-325299,-325299
+2006,families,tenth 2,percent of all net wealth,Our estimate,-0.301,-0.301,-0.301
+2006,families,tenth 3,amount,Tax returns,0,0,0
+2006,families,tenth 3,amount,Shares at their value in the national accounts,262,262,262
+2006,families,tenth 3,amount,Our estimate,262,262,262
+2006,families,tenth 3,percent of all net wealth,Our estimate,0.0,0.0,0.0
+2006,families,tenth 4,amount,Tax returns,17536,17536,17536
+2006,families,tenth 4,amount,Shares at their value in the national accounts,4755,4755,4755
+2006,families,tenth 4,amount,Our estimate,22291,22291,22291
+2006,families,tenth 4,percent of all net wealth,Our estimate,0.021,0.021,0.021
+2006,families,tenth 5,amount,Tax returns,473463,473463,473463
+2006,families,tenth 5,amount,Shares at their value in the national accounts,36317,36317,36317
+2006,families,tenth 5,amount,Our estimate,509780,509780,509780
+2006,families,tenth 5,percent of all net wealth,Our estimate,0.471,0.471,0.471
+2006,families,tenth 6,amount,Tax returns,2692739,2692739,2692739
+2006,families,tenth 6,amount,Shares at their value in the national accounts,148564,148564,148564
+2006,families,tenth 6,amount,Our estimate,2841304,2841304,2841304
+2006,families,tenth 6,percent of all net wealth,Our estimate,2.627,2.627,2.627
+2006,families,tenth 7,amount,Tax returns,7096492,7096492,7096492
+2006,families,tenth 7,amount,Shares at their value in the national accounts,206646,206646,206646
+2006,families,tenth 7,amount,Our estimate,7303138,7303138,7303138
+2006,families,tenth 7,percent of all net wealth,Our estimate,6.751,6.751,6.751
+2006,families,tenth 8,amount,Tax returns,13235794,13235794,13235794
+2006,families,tenth 8,amount,Shares at their value in the national accounts,322654,322654,322654
+2006,families,tenth 8,amount,Our estimate,13558449,13558449,13558449
+2006,families,tenth 8,percent of all net wealth,Our estimate,12.534,12.534,12.534
+2006,families,tenth 9,amount,Tax returns,22270248,22270248,22270248
+2006,families,tenth 9,amount,Shares at their value in the national accounts,601050,601050,601050
+2006,families,tenth 9,amount,Our estimate,22871298,22871298,22871298
+2006,families,tenth 9,percent of all net wealth,Our estimate,21.144,21.144,21.144
+2006,families,tenth 10,amount,Tax returns,59958759,59958759,59958759
+2006,families,tenth 10,amount,Shares at their value in the national accounts,7592574,7592574,7592574
+2006,families,tenth 10,amount,Our estimate,67551333,67551333,67551333
+2006,families,tenth 10,percent of all net wealth,Our estimate,62.449,62.449,62.449
+2007,adults,tenth 1,amount,"Tax returns, split between couples",-5678489,-5678489,-5678489
+2007,adults,tenth 1,amount,Shares at their value in the national accounts,30344,30344,30344
+2007,adults,tenth 1,amount,Our estimate,-5648144,-5648144,-5648144
+2007,adults,tenth 1,percent of all net wealth,Our estimate,-6.553,-6.553,-6.553
+2007,adults,tenth 2,amount,"Tax returns, split between couples",-135179,-135179,-135179
+2007,adults,tenth 2,amount,Shares at their value in the national accounts,2709,2709,2709
+2007,adults,tenth 2,amount,Our estimate,-132470,-132470,-132470
+2007,adults,tenth 2,percent of all net wealth,Our estimate,-0.154,-0.154,-0.154
+2007,adults,tenth 3,amount,"Tax returns, split between couples",2847,2847,2847
+2007,adults,tenth 3,amount,Shares at their value in the national accounts,289,289,289
+2007,adults,tenth 3,amount,Our estimate,3137,3137,3137
+2007,adults,tenth 3,percent of all net wealth,Our estimate,0.004,0.004,0.004
+2007,adults,tenth 4,amount,"Tax returns, split between couples",154659,154659,154659
+2007,adults,tenth 4,amount,Shares at their value in the national accounts,2963,2963,2963
+2007,adults,tenth 4,amount,Our estimate,157622,157622,157622
+2007,adults,tenth 4,percent of all net wealth,Our estimate,0.183,0.183,0.183
+2007,adults,tenth 5,amount,"Tax returns, split between couples",1207648,1207648,1207648
+2007,adults,tenth 5,amount,Shares at their value in the national accounts,12701,12701,12701
+2007,adults,tenth 5,amount,Our estimate,1220348,1220348,1220348
+2007,adults,tenth 5,percent of all net wealth,Our estimate,1.416,1.416,1.416
+2007,adults,tenth 6,amount,"Tax returns, split between couples",3829552,3829552,3829552
+2007,adults,tenth 6,amount,Shares at their value in the national accounts,21685,21685,21685
+2007,adults,tenth 6,amount,Our estimate,3851237,3851237,3851237
+2007,adults,tenth 6,percent of all net wealth,Our estimate,4.468,4.468,4.468
+2007,adults,tenth 7,amount,"Tax returns, split between couples",7290091,7290091,7290091
+2007,adults,tenth 7,amount,Shares at their value in the national accounts,31591,31591,31591
+2007,adults,tenth 7,amount,Our estimate,7321681,7321681,7321681
+2007,adults,tenth 7,percent of all net wealth,Our estimate,8.494,8.494,8.494
+2007,adults,tenth 8,amount,"Tax returns, split between couples",11536604,11536604,11536604
+2007,adults,tenth 8,amount,Shares at their value in the national accounts,53275,53275,53275
+2007,adults,tenth 8,amount,Our estimate,11589878,11589878,11589878
+2007,adults,tenth 8,percent of all net wealth,Our estimate,13.446,13.446,13.446
+2007,adults,tenth 9,amount,"Tax returns, split between couples",18318041,18318041,18318041
+2007,adults,tenth 9,amount,Shares at their value in the national accounts,56507,56507,56507
+2007,adults,tenth 9,amount,Our estimate,18374548,18374548,18374548
+2007,adults,tenth 9,percent of all net wealth,Our estimate,21.318,21.318,21.318
+2007,adults,tenth 10,amount,"Tax returns, split between couples",48409272,48409272,48409272
+2007,adults,tenth 10,amount,Shares at their value in the national accounts,1046807,1046807,1046807
+2007,adults,tenth 10,amount,Our estimate,49456079,49456079,49456079
+2007,adults,tenth 10,percent of all net wealth,Our estimate,57.378,57.378,57.378
+2007,families,tenth 1,amount,Tax returns,-7387177,-7387177,-7387177
+2007,families,tenth 1,amount,Shares at their value in the national accounts,39369,39369,39369
+2007,families,tenth 1,amount,Our estimate,-7347807,-7347807,-7347807
+2007,families,tenth 1,percent of all net wealth,Our estimate,-6.362,-6.362,-6.362
+2007,families,tenth 2,amount,Tax returns,-402284,-402284,-402284
+2007,families,tenth 2,amount,Shares at their value in the national accounts,4917,4917,4917
+2007,families,tenth 2,amount,Our estimate,-397367,-397367,-397367
+2007,families,tenth 2,percent of all net wealth,Our estimate,-0.344,-0.344,-0.344
+2007,families,tenth 3,amount,Tax returns,0,0,0
+2007,families,tenth 3,amount,Shares at their value in the national accounts,7,7,7
+2007,families,tenth 3,amount,Our estimate,7,7,7
+2007,families,tenth 3,percent of all net wealth,Our estimate,0.0,0.0,0.0
+2007,families,tenth 4,amount,Tax returns,18183,18183,18183
+2007,families,tenth 4,amount,Shares at their value in the national accounts,670,670,670
+2007,families,tenth 4,amount,Our estimate,18854,18854,18854
+2007,families,tenth 4,percent of all net wealth,Our estimate,0.016,0.016,0.016
+2007,families,tenth 5,amount,Tax returns,447698,447698,447698
+2007,families,tenth 5,amount,Shares at their value in the national accounts,5870,5870,5870
+2007,families,tenth 5,amount,Our estimate,453568,453568,453568
+2007,families,tenth 5,percent of all net wealth,Our estimate,0.393,0.393,0.393
+2007,families,tenth 6,amount,Tax returns,2656117,2656117,2656117
+2007,families,tenth 6,amount,Shares at their value in the national accounts,23702,23702,23702
+2007,families,tenth 6,amount,Our estimate,2679819,2679819,2679819
+2007,families,tenth 6,percent of all net wealth,Our estimate,2.32,2.32,2.32
+2007,families,tenth 7,amount,Tax returns,7500741,7500741,7500741
+2007,families,tenth 7,amount,Shares at their value in the national accounts,37695,37695,37695
+2007,families,tenth 7,amount,Our estimate,7538436,7538436,7538436
+2007,families,tenth 7,percent of all net wealth,Our estimate,6.528,6.528,6.528
+2007,families,tenth 8,amount,Tax returns,14530190,14530190,14530190
+2007,families,tenth 8,amount,Shares at their value in the national accounts,58223,58223,58223
+2007,families,tenth 8,amount,Our estimate,14588413,14588413,14588413
+2007,families,tenth 8,percent of all net wealth,Our estimate,12.632,12.632,12.632
+2007,families,tenth 9,amount,Tax returns,24991481,24991481,24991481
+2007,families,tenth 9,amount,Shares at their value in the national accounts,110272,110272,110272
+2007,families,tenth 9,amount,Our estimate,25101753,25101753,25101753
+2007,families,tenth 9,percent of all net wealth,Our estimate,21.736,21.736,21.736
+2007,families,tenth 10,amount,Tax returns,71445533,71445533,71445533
+2007,families,tenth 10,amount,Shares at their value in the national accounts,1405976,1405976,1405976
+2007,families,tenth 10,amount,Our estimate,72851509,72851509,72851509
+2007,families,tenth 10,percent of all net wealth,Our estimate,63.082,63.082,63.082
+2008,adults,tenth 1,amount,"Tax returns, split between couples",-10686737,-10686737,-10686737
+2008,adults,tenth 1,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 1,amount,Our estimate,-10686737,-10686737,-10686737
+2008,adults,tenth 1,percent of all net wealth,Our estimate,-13.189,-13.189,-13.189
+2008,adults,tenth 2,amount,"Tax returns, split between couples",-703341,-703341,-703341
+2008,adults,tenth 2,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 2,amount,Our estimate,-703341,-703341,-703341
+2008,adults,tenth 2,percent of all net wealth,Our estimate,-0.868,-0.868,-0.868
+2008,adults,tenth 3,amount,"Tax returns, split between couples",37711,37711,37711
+2008,adults,tenth 3,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 3,amount,Our estimate,37711,37711,37711
+2008,adults,tenth 3,percent of all net wealth,Our estimate,0.047,0.047,0.047
+2008,adults,tenth 4,amount,"Tax returns, split between couples",208280,208280,208280
+2008,adults,tenth 4,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 4,amount,Our estimate,208280,208280,208280
+2008,adults,tenth 4,percent of all net wealth,Our estimate,0.257,0.257,0.257
+2008,adults,tenth 5,amount,"Tax returns, split between couples",719958,719958,719958
+2008,adults,tenth 5,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 5,amount,Our estimate,719958,719958,719958
+2008,adults,tenth 5,percent of all net wealth,Our estimate,0.889,0.889,0.889
+2008,adults,tenth 6,amount,"Tax returns, split between couples",2448746,2448746,2448746
+2008,adults,tenth 6,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 6,amount,Our estimate,2448746,2448746,2448746
+2008,adults,tenth 6,percent of all net wealth,Our estimate,3.022,3.022,3.022
+2008,adults,tenth 7,amount,"Tax returns, split between couples",6072319,6072319,6072319
+2008,adults,tenth 7,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 7,amount,Our estimate,6072319,6072319,6072319
+2008,adults,tenth 7,percent of all net wealth,Our estimate,7.494,7.494,7.494
+2008,adults,tenth 8,amount,"Tax returns, split between couples",11116645,11116645,11116645
+2008,adults,tenth 8,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 8,amount,Our estimate,11116645,11116645,11116645
+2008,adults,tenth 8,percent of all net wealth,Our estimate,13.719,13.719,13.719
+2008,adults,tenth 9,amount,"Tax returns, split between couples",18868590,18868590,18868590
+2008,adults,tenth 9,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 9,amount,Our estimate,18868590,18868590,18868590
+2008,adults,tenth 9,percent of all net wealth,Our estimate,23.286,23.286,23.286
+2008,adults,tenth 10,amount,"Tax returns, split between couples",52946906,52946906,52946906
+2008,adults,tenth 10,amount,Shares at their value in the national accounts,0,0,0
+2008,adults,tenth 10,amount,Our estimate,52946906,52946906,52946906
+2008,adults,tenth 10,percent of all net wealth,Our estimate,65.343,65.343,65.343
+2008,families,tenth 1,amount,Tax returns,-13697197,-13697197,-13697197
+2008,families,tenth 1,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 1,amount,Our estimate,-13697197,-13697197,-13697197
+2008,families,tenth 1,percent of all net wealth,Our estimate,-12.647,-12.647,-12.647
+2008,families,tenth 2,amount,Tax returns,-1512791,-1512791,-1512791
+2008,families,tenth 2,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 2,amount,Our estimate,-1512791,-1512791,-1512791
+2008,families,tenth 2,percent of all net wealth,Our estimate,-1.397,-1.397,-1.397
+2008,families,tenth 3,amount,Tax returns,2022,2022,2022
+2008,families,tenth 3,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 3,amount,Our estimate,2022,2022,2022
+2008,families,tenth 3,percent of all net wealth,Our estimate,0.002,0.002,0.002
+2008,families,tenth 4,amount,Tax returns,139567,139567,139567
+2008,families,tenth 4,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 4,amount,Our estimate,139567,139567,139567
+2008,families,tenth 4,percent of all net wealth,Our estimate,0.129,0.129,0.129
+2008,families,tenth 5,amount,Tax returns,484948,484948,484948
+2008,families,tenth 5,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 5,amount,Our estimate,484948,484948,484948
+2008,families,tenth 5,percent of all net wealth,Our estimate,0.448,0.448,0.448
+2008,families,tenth 6,amount,Tax returns,1716131,1716131,1716131
+2008,families,tenth 6,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 6,amount,Our estimate,1716131,1716131,1716131
+2008,families,tenth 6,percent of all net wealth,Our estimate,1.585,1.585,1.585
+2008,families,tenth 7,amount,Tax returns,5761182,5761182,5761182
+2008,families,tenth 7,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 7,amount,Our estimate,5761182,5761182,5761182
+2008,families,tenth 7,percent of all net wealth,Our estimate,5.319,5.319,5.319
+2008,families,tenth 8,amount,Tax returns,13527471,13527471,13527471
+2008,families,tenth 8,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 8,amount,Our estimate,13527471,13527471,13527471
+2008,families,tenth 8,percent of all net wealth,Our estimate,12.49,12.49,12.49
+2008,families,tenth 9,amount,Tax returns,25511459,25511459,25511459
+2008,families,tenth 9,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 9,amount,Our estimate,25511459,25511459,25511459
+2008,families,tenth 9,percent of all net wealth,Our estimate,23.555,23.555,23.555
+2008,families,tenth 10,amount,Tax returns,76373040,76373040,76373040
+2008,families,tenth 10,amount,Shares at their value in the national accounts,0,0,0
+2008,families,tenth 10,amount,Our estimate,76373040,76373040,76373040
+2008,families,tenth 10,percent of all net wealth,Our estimate,70.516,70.516,70.516
+2009,adults,tenth 1,amount,"Tax returns, split between couples",-14440178,-14440178,-14440178
+2009,adults,tenth 1,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 1,amount,Our estimate,-14440178,-14440178,-14440178
+2009,adults,tenth 1,percent of all net wealth,Our estimate,-19.019,-19.019,-19.019
+2009,adults,tenth 2,amount,"Tax returns, split between couples",-2108656,-2108656,-2108656
+2009,adults,tenth 2,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 2,amount,Our estimate,-2108656,-2108656,-2108656
+2009,adults,tenth 2,percent of all net wealth,Our estimate,-2.777,-2.777,-2.777
+2009,adults,tenth 3,amount,"Tax returns, split between couples",-197011,-197011,-197011
+2009,adults,tenth 3,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 3,amount,Our estimate,-197011,-197011,-197011
+2009,adults,tenth 3,percent of all net wealth,Our estimate,-0.259,-0.259,-0.259
+2009,adults,tenth 4,amount,"Tax returns, split between couples",101724,101724,101724
+2009,adults,tenth 4,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 4,amount,Our estimate,101724,101724,101724
+2009,adults,tenth 4,percent of all net wealth,Our estimate,0.134,0.134,0.134
+2009,adults,tenth 5,amount,"Tax returns, split between couples",471455,471455,471455
+2009,adults,tenth 5,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 5,amount,Our estimate,471455,471455,471455
+2009,adults,tenth 5,percent of all net wealth,Our estimate,0.621,0.621,0.621
+2009,adults,tenth 6,amount,"Tax returns, split between couples",1846129,1846129,1846129
+2009,adults,tenth 6,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 6,amount,Our estimate,1846129,1846129,1846129
+2009,adults,tenth 6,percent of all net wealth,Our estimate,2.431,2.431,2.431
+2009,adults,tenth 7,amount,"Tax returns, split between couples",5408101,5408101,5408101
+2009,adults,tenth 7,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 7,amount,Our estimate,5408101,5408101,5408101
+2009,adults,tenth 7,percent of all net wealth,Our estimate,7.123,7.123,7.123
+2009,adults,tenth 8,amount,"Tax returns, split between couples",10807846,10807846,10807846
+2009,adults,tenth 8,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 8,amount,Our estimate,10807846,10807846,10807846
+2009,adults,tenth 8,percent of all net wealth,Our estimate,14.235,14.235,14.235
+2009,adults,tenth 9,amount,"Tax returns, split between couples",18969245,18969245,18969245
+2009,adults,tenth 9,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 9,amount,Our estimate,18969245,18969245,18969245
+2009,adults,tenth 9,percent of all net wealth,Our estimate,24.984,24.984,24.984
+2009,adults,tenth 10,amount,"Tax returns, split between couples",55067496,55067496,55067496
+2009,adults,tenth 10,amount,Shares at their value in the national accounts,0,0,0
+2009,adults,tenth 10,amount,Our estimate,55067496,55067496,55067496
+2009,adults,tenth 10,percent of all net wealth,Our estimate,72.528,72.528,72.528
+2009,families,tenth 1,amount,Tax returns,-18444066,-18444066,-18444066
+2009,families,tenth 1,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 1,amount,Our estimate,-18444066,-18444066,-18444066
+2009,families,tenth 1,percent of all net wealth,Our estimate,-18.059,-18.059,-18.059
+2009,families,tenth 2,amount,Tax returns,-3456675,-3456675,-3456675
+2009,families,tenth 2,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 2,amount,Our estimate,-3456675,-3456675,-3456675
+2009,families,tenth 2,percent of all net wealth,Our estimate,-3.385,-3.385,-3.385
+2009,families,tenth 3,amount,Tax returns,-626995,-626995,-626995
+2009,families,tenth 3,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 3,amount,Our estimate,-626995,-626995,-626995
+2009,families,tenth 3,percent of all net wealth,Our estimate,-0.614,-0.614,-0.614
+2009,families,tenth 4,amount,Tax returns,49521,49521,49521
+2009,families,tenth 4,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 4,amount,Our estimate,49521,49521,49521
+2009,families,tenth 4,percent of all net wealth,Our estimate,0.048,0.048,0.048
+2009,families,tenth 5,amount,Tax returns,337609,337609,337609
+2009,families,tenth 5,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 5,amount,Our estimate,337609,337609,337609
+2009,families,tenth 5,percent of all net wealth,Our estimate,0.331,0.331,0.331
+2009,families,tenth 6,amount,Tax returns,1311359,1311359,1311359
+2009,families,tenth 6,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 6,amount,Our estimate,1311359,1311359,1311359
+2009,families,tenth 6,percent of all net wealth,Our estimate,1.284,1.284,1.284
+2009,families,tenth 7,amount,Tax returns,5115277,5115277,5115277
+2009,families,tenth 7,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 7,amount,Our estimate,5115277,5115277,5115277
+2009,families,tenth 7,percent of all net wealth,Our estimate,5.008,5.008,5.008
+2009,families,tenth 8,amount,Tax returns,13177300,13177300,13177300
+2009,families,tenth 8,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 8,amount,Our estimate,13177300,13177300,13177300
+2009,families,tenth 8,percent of all net wealth,Our estimate,12.902,12.902,12.902
+2009,families,tenth 9,amount,Tax returns,25918706,25918706,25918706
+2009,families,tenth 9,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 9,amount,Our estimate,25918706,25918706,25918706
+2009,families,tenth 9,percent of all net wealth,Our estimate,25.378,25.378,25.378
+2009,families,tenth 10,amount,Tax returns,78750018,78750018,78750018
+2009,families,tenth 10,amount,Shares at their value in the national accounts,0,0,0
+2009,families,tenth 10,amount,Our estimate,78750018,78750018,78750018
+2009,families,tenth 10,percent of all net wealth,Our estimate,77.106,77.106,77.106
+2010,adults,tenth 1,amount,"Tax returns, split between couples",-16795463,-16795463,-16795463
+2010,adults,tenth 1,amount,Shares at their value in the national accounts,77695,77695,77695
+2010,adults,tenth 1,amount,Our estimate,-16717768,-16717768,-16717768
+2010,adults,tenth 1,percent of all net wealth,Our estimate,-25.91,-25.91,-25.91
+2010,adults,tenth 2,amount,"Tax returns, split between couples",-3059801,-3059801,-3059801
+2010,adults,tenth 2,amount,Shares at their value in the national accounts,18610,18610,18610
+2010,adults,tenth 2,amount,Our estimate,-3041191,-3041191,-3041191
+2010,adults,tenth 2,percent of all net wealth,Our estimate,-4.713,-4.713,-4.713
+2010,adults,tenth 3,amount,"Tax returns, split between couples",-529778,-529778,-529778
+2010,adults,tenth 3,amount,Shares at their value in the national accounts,6860,6860,6860
+2010,adults,tenth 3,amount,Our estimate,-522919,-522919,-522919
+2010,adults,tenth 3,percent of all net wealth,Our estimate,-0.81,-0.81,-0.81
+2010,adults,tenth 4,amount,"Tax returns, split between couples",50839,50839,50839
+2010,adults,tenth 4,amount,Shares at their value in the national accounts,1854,1854,1854
+2010,adults,tenth 4,amount,Our estimate,52693,52693,52693
+2010,adults,tenth 4,percent of all net wealth,Our estimate,0.082,0.082,0.082
+2010,adults,tenth 5,amount,"Tax returns, split between couples",322191,322191,322191
+2010,adults,tenth 5,amount,Shares at their value in the national accounts,4284,4284,4284
+2010,adults,tenth 5,amount,Our estimate,326475,326475,326475
+2010,adults,tenth 5,percent of all net wealth,Our estimate,0.506,0.506,0.506
+2010,adults,tenth 6,amount,"Tax returns, split between couples",1229415,1229415,1229415
+2010,adults,tenth 6,amount,Shares at their value in the national accounts,16206,16206,16206
+2010,adults,tenth 6,amount,Our estimate,1245622,1245622,1245622
+2010,adults,tenth 6,percent of all net wealth,Our estimate,1.931,1.931,1.931
+2010,adults,tenth 7,amount,"Tax returns, split between couples",4097386,4097386,4097386
+2010,adults,tenth 7,amount,Shares at their value in the national accounts,36058,36058,36058
+2010,adults,tenth 7,amount,Our estimate,4133444,4133444,4133444
+2010,adults,tenth 7,percent of all net wealth,Our estimate,6.406,6.406,6.406
+2010,adults,tenth 8,amount,"Tax returns, split between couples",9160589,9160589,9160589
+2010,adults,tenth 8,amount,Shares at their value in the national accounts,64573,64573,64573
+2010,adults,tenth 8,amount,Our estimate,9225162,9225162,9225162
+2010,adults,tenth 8,percent of all net wealth,Our estimate,14.298,14.298,14.298
+2010,adults,tenth 9,amount,"Tax returns, split between couples",16969666,16969666,16969666
+2010,adults,tenth 9,amount,Shares at their value in the national accounts,80534,80534,80534
+2010,adults,tenth 9,amount,Our estimate,17050199,17050199,17050199
+2010,adults,tenth 9,percent of all net wealth,Our estimate,26.426,26.426,26.426
+2010,adults,tenth 10,amount,"Tax returns, split between couples",51215388,51215388,51215388
+2010,adults,tenth 10,amount,Shares at their value in the national accounts,1554542,1554542,1554542
+2010,adults,tenth 10,amount,Our estimate,52769930,52769930,52769930
+2010,adults,tenth 10,percent of all net wealth,Our estimate,81.786,81.786,81.786
+2010,families,tenth 1,amount,Tax returns,-21383573,-21383573,-21383573
+2010,families,tenth 1,amount,Shares at their value in the national accounts,103377,103377,103377
+2010,families,tenth 1,amount,Our estimate,-21280196,-21280196,-21280196
+2010,families,tenth 1,percent of all net wealth,Our estimate,-24.548,-24.548,-24.548
+2010,families,tenth 2,amount,Tax returns,-4721369,-4721369,-4721369
+2010,families,tenth 2,amount,Shares at their value in the national accounts,22460,22460,22460
+2010,families,tenth 2,amount,Our estimate,-4698909,-4698909,-4698909
+2010,families,tenth 2,percent of all net wealth,Our estimate,-5.42,-5.42,-5.42
+2010,families,tenth 3,amount,Tax returns,-1231778,-1231778,-1231778
+2010,families,tenth 3,amount,Shares at their value in the national accounts,11943,11943,11943
+2010,families,tenth 3,amount,Our estimate,-1219836,-1219836,-1219836
+2010,families,tenth 3,percent of all net wealth,Our estimate,-1.407,-1.407,-1.407
+2010,families,tenth 4,amount,Tax returns,-34425,-34425,-34425
+2010,families,tenth 4,amount,Shares at their value in the national accounts,2302,2302,2302
+2010,families,tenth 4,amount,Our estimate,-32123,-32123,-32123
+2010,families,tenth 4,percent of all net wealth,Our estimate,-0.037,-0.037,-0.037
+2010,families,tenth 5,amount,Tax returns,244796,244796,244796
+2010,families,tenth 5,amount,Shares at their value in the national accounts,2990,2990,2990
+2010,families,tenth 5,amount,Our estimate,247786,247786,247786
+2010,families,tenth 5,percent of all net wealth,Our estimate,0.286,0.286,0.286
+2010,families,tenth 6,amount,Tax returns,926039,926039,926039
+2010,families,tenth 6,amount,Shares at their value in the national accounts,10649,10649,10649
+2010,families,tenth 6,amount,Our estimate,936688,936688,936688
+2010,families,tenth 6,percent of all net wealth,Our estimate,1.081,1.081,1.081
+2010,families,tenth 7,amount,Tax returns,3751222,3751222,3751222
+2010,families,tenth 7,amount,Shares at their value in the national accounts,41661,41661,41661
+2010,families,tenth 7,amount,Our estimate,3792884,3792884,3792884
+2010,families,tenth 7,percent of all net wealth,Our estimate,4.375,4.375,4.375
+2010,families,tenth 8,amount,Tax returns,10985691,10985691,10985691
+2010,families,tenth 8,amount,Shares at their value in the national accounts,75389,75389,75389
+2010,families,tenth 8,amount,Our estimate,11061080,11061080,11061080
+2010,families,tenth 8,percent of all net wealth,Our estimate,12.76,12.76,12.76
+2010,families,tenth 9,amount,Tax returns,23022212,23022212,23022212
+2010,families,tenth 9,amount,Shares at their value in the national accounts,142572,142572,142572
+2010,families,tenth 9,amount,Our estimate,23164784,23164784,23164784
+2010,families,tenth 9,percent of all net wealth,Our estimate,26.722,26.722,26.722
+2010,families,tenth 10,amount,Tax returns,72628480,72628480,72628480
+2010,families,tenth 10,amount,Shares at their value in the national accounts,2087289,2087289,2087289
+2010,families,tenth 10,amount,Our estimate,74715769,74715769,74715769
+2010,families,tenth 10,percent of all net wealth,Our estimate,86.189,86.189,86.189
+2011,adults,tenth 1,amount,"Tax returns, split between couples",-11828977,-11828977,-11828977
+2011,adults,tenth 1,amount,Shares at their value in the national accounts,7914,7914,7914
+2011,adults,tenth 1,amount,Our estimate,-11821063,-11821063,-11821063
+2011,adults,tenth 1,percent of all net wealth,Our estimate,-15.007,-15.007,-15.007
+2011,adults,tenth 2,amount,"Tax returns, split between couples",-1828137,-1828137,-1828137
+2011,adults,tenth 2,amount,Shares at their value in the national accounts,1771,1771,1771
+2011,adults,tenth 2,amount,Our estimate,-1826366,-1826366,-1826366
+2011,adults,tenth 2,percent of all net wealth,Our estimate,-2.319,-2.319,-2.319
+2011,adults,tenth 3,amount,"Tax returns, split between couples",-155785,-155785,-155785
+2011,adults,tenth 3,amount,Shares at their value in the national accounts,618,618,618
+2011,adults,tenth 3,amount,Our estimate,-155167,-155167,-155167
+2011,adults,tenth 3,percent of all net wealth,Our estimate,-0.197,-0.197,-0.197
+2011,adults,tenth 4,amount,"Tax returns, split between couples",173658,173658,173658
+2011,adults,tenth 4,amount,Shares at their value in the national accounts,334,334,334
+2011,adults,tenth 4,amount,Our estimate,173992,173992,173992
+2011,adults,tenth 4,percent of all net wealth,Our estimate,0.221,0.221,0.221
+2011,adults,tenth 5,amount,"Tax returns, split between couples",676557,676557,676557
+2011,adults,tenth 5,amount,Shares at their value in the national accounts,1219,1219,1219
+2011,adults,tenth 5,amount,Our estimate,677776,677776,677776
+2011,adults,tenth 5,percent of all net wealth,Our estimate,0.86,0.86,0.86
+2011,adults,tenth 6,amount,"Tax returns, split between couples",2335750,2335750,2335750
+2011,adults,tenth 6,amount,Shares at their value in the national accounts,3520,3520,3520
+2011,adults,tenth 6,amount,Our estimate,2339270,2339270,2339270
+2011,adults,tenth 6,percent of all net wealth,Our estimate,2.97,2.97,2.97
+2011,adults,tenth 7,amount,"Tax returns, split between couples",6034578,6034578,6034578
+2011,adults,tenth 7,amount,Shares at their value in the national accounts,6184,6184,6184
+2011,adults,tenth 7,amount,Our estimate,6040762,6040762,6040762
+2011,adults,tenth 7,percent of all net wealth,Our estimate,7.669,7.669,7.669
+2011,adults,tenth 8,amount,"Tax returns, split between couples",11333145,11333145,11333145
+2011,adults,tenth 8,amount,Shares at their value in the national accounts,9837,9837,9837
+2011,adults,tenth 8,amount,Our estimate,11342981,11342981,11342981
+2011,adults,tenth 8,percent of all net wealth,Our estimate,14.4,14.4,14.4
+2011,adults,tenth 9,amount,"Tax returns, split between couples",19377769,19377769,19377769
+2011,adults,tenth 9,amount,Shares at their value in the national accounts,11104,11104,11104
+2011,adults,tenth 9,amount,Our estimate,19388873,19388873,19388873
+2011,adults,tenth 9,percent of all net wealth,Our estimate,24.614,24.614,24.614
+2011,adults,tenth 10,amount,"Tax returns, split between couples",52406967,52406967,52406967
+2011,adults,tenth 10,amount,Shares at their value in the national accounts,202188,202188,202188
+2011,adults,tenth 10,amount,Our estimate,52609155,52609155,52609155
+2011,adults,tenth 10,percent of all net wealth,Our estimate,66.788,66.788,66.788
+2011,families,tenth 1,amount,Tax returns,-15070230,-15070230,-15070230
+2011,families,tenth 1,amount,Shares at their value in the national accounts,10472,10472,10472
+2011,families,tenth 1,amount,Our estimate,-15059758,-15059758,-15059758
+2011,families,tenth 1,percent of all net wealth,Our estimate,-14.075,-14.075,-14.075
+2011,families,tenth 2,amount,Tax returns,-3120109,-3120109,-3120109
+2011,families,tenth 2,amount,Shares at their value in the national accounts,2257,2257,2257
+2011,families,tenth 2,amount,Our estimate,-3117852,-3117852,-3117852
+2011,families,tenth 2,percent of all net wealth,Our estimate,-2.914,-2.914,-2.914
+2011,families,tenth 3,amount,Tax returns,-578971,-578971,-578971
+2011,families,tenth 3,amount,Shares at their value in the national accounts,1159,1159,1159
+2011,families,tenth 3,amount,Our estimate,-577813,-577813,-577813
+2011,families,tenth 3,percent of all net wealth,Our estimate,-0.54,-0.54,-0.54
+2011,families,tenth 4,amount,Tax returns,88177,88177,88177
+2011,families,tenth 4,amount,Shares at their value in the national accounts,261,261,261
+2011,families,tenth 4,amount,Our estimate,88437,88437,88437
+2011,families,tenth 4,percent of all net wealth,Our estimate,0.083,0.083,0.083
+2011,families,tenth 5,amount,Tax returns,477048,477048,477048
+2011,families,tenth 5,amount,Shares at their value in the national accounts,704,704,704
+2011,families,tenth 5,amount,Our estimate,477752,477752,477752
+2011,families,tenth 5,percent of all net wealth,Our estimate,0.447,0.447,0.447
+2011,families,tenth 6,amount,Tax returns,1698204,1698204,1698204
+2011,families,tenth 6,amount,Shares at their value in the national accounts,2726,2726,2726
+2011,families,tenth 6,amount,Our estimate,1700930,1700930,1700930
+2011,families,tenth 6,percent of all net wealth,Our estimate,1.59,1.59,1.59
+2011,families,tenth 7,amount,Tax returns,5855571,5855571,5855571
+2011,families,tenth 7,amount,Shares at their value in the national accounts,7753,7753,7753
+2011,families,tenth 7,amount,Our estimate,5863324,5863324,5863324
+2011,families,tenth 7,percent of all net wealth,Our estimate,5.48,5.48,5.48
+2011,families,tenth 8,amount,Tax returns,14071925,14071925,14071925
+2011,families,tenth 8,amount,Shares at their value in the national accounts,11627,11627,11627
+2011,families,tenth 8,amount,Our estimate,14083552,14083552,14083552
+2011,families,tenth 8,percent of all net wealth,Our estimate,13.163,13.163,13.163
+2011,families,tenth 9,amount,Tax returns,26797611,26797611,26797611
+2011,families,tenth 9,amount,Shares at their value in the national accounts,21083,21083,21083
+2011,families,tenth 9,amount,Our estimate,26818694,26818694,26818694
+2011,families,tenth 9,percent of all net wealth,Our estimate,25.065,25.065,25.065
+2011,families,tenth 10,amount,Tax returns,76444933,76444933,76444933
+2011,families,tenth 10,amount,Shares at their value in the national accounts,274328,274328,274328
+2011,families,tenth 10,amount,Our estimate,76719262,76719262,76719262
+2011,families,tenth 10,percent of all net wealth,Our estimate,71.703,71.703,71.703
+2012,adults,tenth 1,amount,"Tax returns, split between couples",-10970367,-10970367,-10970367
+2012,adults,tenth 1,amount,Shares at their value in the national accounts,74982,74982,74982
+2012,adults,tenth 1,amount,Our estimate,-10895384,-10895384,-10895384
+2012,adults,tenth 1,percent of all net wealth,Our estimate,-12.387,-12.387,-12.387
+2012,adults,tenth 2,amount,"Tax returns, split between couples",-1496326,-1496326,-1496326
+2012,adults,tenth 2,amount,Shares at their value in the national accounts,17873,17873,17873
+2012,adults,tenth 2,amount,Our estimate,-1478454,-1478454,-1478454
+2012,adults,tenth 2,percent of all net wealth,Our estimate,-1.681,-1.681,-1.681
+2012,adults,tenth 3,amount,"Tax returns, split between couples",-78521,-78521,-78521
+2012,adults,tenth 3,amount,Shares at their value in the national accounts,5643,5643,5643
+2012,adults,tenth 3,amount,Our estimate,-72878,-72878,-72878
+2012,adults,tenth 3,percent of all net wealth,Our estimate,-0.083,-0.083,-0.083
+2012,adults,tenth 4,amount,"Tax returns, split between couples",228759,228759,228759
+2012,adults,tenth 4,amount,Shares at their value in the national accounts,4434,4434,4434
+2012,adults,tenth 4,amount,Our estimate,233193,233193,233193
+2012,adults,tenth 4,percent of all net wealth,Our estimate,0.265,0.265,0.265
+2012,adults,tenth 5,amount,"Tax returns, split between couples",832073,832073,832073
+2012,adults,tenth 5,amount,Shares at their value in the national accounts,18518,18518,18518
+2012,adults,tenth 5,amount,Our estimate,850592,850592,850592
+2012,adults,tenth 5,percent of all net wealth,Our estimate,0.967,0.967,0.967
+2012,adults,tenth 6,amount,"Tax returns, split between couples",2714502,2714502,2714502
+2012,adults,tenth 6,amount,Shares at their value in the national accounts,43614,43614,43614
+2012,adults,tenth 6,amount,Our estimate,2758116,2758116,2758116
+2012,adults,tenth 6,percent of all net wealth,Our estimate,3.136,3.136,3.136
+2012,adults,tenth 7,amount,"Tax returns, split between couples",6678704,6678704,6678704
+2012,adults,tenth 7,amount,Shares at their value in the national accounts,68812,68812,68812
+2012,adults,tenth 7,amount,Our estimate,6747516,6747516,6747516
+2012,adults,tenth 7,percent of all net wealth,Our estimate,7.671,7.671,7.671
+2012,adults,tenth 8,amount,"Tax returns, split between couples",12316902,12316902,12316902
+2012,adults,tenth 8,amount,Shares at their value in the national accounts,117849,117849,117849
+2012,adults,tenth 8,amount,Our estimate,12434751,12434751,12434751
+2012,adults,tenth 8,percent of all net wealth,Our estimate,14.137,14.137,14.137
+2012,adults,tenth 9,amount,"Tax returns, split between couples",20821229,20821229,20821229
+2012,adults,tenth 9,amount,Shares at their value in the national accounts,131104,131104,131104
+2012,adults,tenth 9,amount,Our estimate,20952333,20952333,20952333
+2012,adults,tenth 9,percent of all net wealth,Our estimate,23.82,23.82,23.82
+2012,adults,tenth 10,amount,"Tax returns, split between couples",54157036,54157036,54157036
+2012,adults,tenth 10,amount,Shares at their value in the national accounts,2273520,2273520,2273520
+2012,adults,tenth 10,amount,Our estimate,56430555,56430555,56430555
+2012,adults,tenth 10,percent of all net wealth,Our estimate,64.155,64.155,64.155
+2012,families,tenth 1,amount,Tax returns,-13971175,-13971175,-13971175
+2012,families,tenth 1,amount,Shares at their value in the national accounts,97558,97558,97558
+2012,families,tenth 1,amount,Our estimate,-13873618,-13873618,-13873618
+2012,families,tenth 1,percent of all net wealth,Our estimate,-11.637,-11.637,-11.637
+2012,families,tenth 2,amount,Tax returns,-2667049,-2667049,-2667049
+2012,families,tenth 2,amount,Shares at their value in the national accounts,24591,24591,24591
+2012,families,tenth 2,amount,Our estimate,-2642458,-2642458,-2642458
+2012,families,tenth 2,percent of all net wealth,Our estimate,-2.216,-2.216,-2.216
+2012,families,tenth 3,amount,Tax returns,-387872,-387872,-387872
+2012,families,tenth 3,amount,Shares at their value in the national accounts,9859,9859,9859
+2012,families,tenth 3,amount,Our estimate,-378013,-378013,-378013
+2012,families,tenth 3,percent of all net wealth,Our estimate,-0.317,-0.317,-0.317
+2012,families,tenth 4,amount,Tax returns,129912,129912,129912
+2012,families,tenth 4,amount,Shares at their value in the national accounts,3572,3572,3572
+2012,families,tenth 4,amount,Our estimate,133484,133484,133484
+2012,families,tenth 4,percent of all net wealth,Our estimate,0.112,0.112,0.112
+2012,families,tenth 5,amount,Tax returns,582614,582614,582614
+2012,families,tenth 5,amount,Shares at their value in the national accounts,8893,8893,8893
+2012,families,tenth 5,amount,Our estimate,591507,591507,591507
+2012,families,tenth 5,percent of all net wealth,Our estimate,0.496,0.496,0.496
+2012,families,tenth 6,amount,Tax returns,1999366,1999366,1999366
+2012,families,tenth 6,amount,Shares at their value in the national accounts,42177,42177,42177
+2012,families,tenth 6,amount,Our estimate,2041543,2041543,2041543
+2012,families,tenth 6,percent of all net wealth,Our estimate,1.712,1.712,1.712
+2012,families,tenth 7,amount,Tax returns,6464529,6464529,6464529
+2012,families,tenth 7,amount,Shares at their value in the national accounts,84667,84667,84667
+2012,families,tenth 7,amount,Our estimate,6549196,6549196,6549196
+2012,families,tenth 7,percent of all net wealth,Our estimate,5.493,5.493,5.493
+2012,families,tenth 8,amount,Tax returns,15275399,15275399,15275399
+2012,families,tenth 8,amount,Shares at their value in the national accounts,129221,129221,129221
+2012,families,tenth 8,amount,Our estimate,15404620,15404620,15404620
+2012,families,tenth 8,percent of all net wealth,Our estimate,12.921,12.921,12.921
+2012,families,tenth 9,amount,Tax returns,28824517,28824517,28824517
+2012,families,tenth 9,amount,Shares at their value in the national accounts,260918,260918,260918
+2012,families,tenth 9,amount,Our estimate,29085436,29085436,29085436
+2012,families,tenth 9,percent of all net wealth,Our estimate,24.396,24.396,24.396
+2012,families,tenth 10,amount,Tax returns,79237140,79237140,79237140
+2012,families,tenth 10,amount,Shares at their value in the national accounts,3074562,3074562,3074562
+2012,families,tenth 10,amount,Our estimate,82311701,82311701,82311701
+2012,families,tenth 10,percent of all net wealth,Our estimate,69.04,69.04,69.04
+2013,adults,tenth 1,amount,"Tax returns, split between couples",-10253986,-10253986,-10253986
+2013,adults,tenth 1,amount,Shares at their value in the national accounts,44048,44048,44048
+2013,adults,tenth 1,amount,Our estimate,-10209938,-10209938,-10209938
+2013,adults,tenth 1,percent of all net wealth,Our estimate,-11.149,-11.149,-11.149
+2013,adults,tenth 2,amount,"Tax returns, split between couples",-1280811,-1280811,-1280811
+2013,adults,tenth 2,amount,Shares at their value in the national accounts,9379,9379,9379
+2013,adults,tenth 2,amount,Our estimate,-1271433,-1271433,-1271433
+2013,adults,tenth 2,percent of all net wealth,Our estimate,-1.388,-1.388,-1.388
+2013,adults,tenth 3,amount,"Tax returns, split between couples",-33203,-33203,-33203
+2013,adults,tenth 3,amount,Shares at their value in the national accounts,2979,2979,2979
+2013,adults,tenth 3,amount,Our estimate,-30224,-30224,-30224
+2013,adults,tenth 3,percent of all net wealth,Our estimate,-0.033,-0.033,-0.033
+2013,adults,tenth 4,amount,"Tax returns, split between couples",276115,276115,276115
+2013,adults,tenth 4,amount,Shares at their value in the national accounts,3009,3009,3009
+2013,adults,tenth 4,amount,Our estimate,279124,279124,279124
+2013,adults,tenth 4,percent of all net wealth,Our estimate,0.305,0.305,0.305
+2013,adults,tenth 5,amount,"Tax returns, split between couples",930634,930634,930634
+2013,adults,tenth 5,amount,Shares at their value in the national accounts,10573,10573,10573
+2013,adults,tenth 5,amount,Our estimate,941207,941207,941207
+2013,adults,tenth 5,percent of all net wealth,Our estimate,1.028,1.028,1.028
+2013,adults,tenth 6,amount,"Tax returns, split between couples",2934133,2934133,2934133
+2013,adults,tenth 6,amount,Shares at their value in the national accounts,27154,27154,27154
+2013,adults,tenth 6,amount,Our estimate,2961287,2961287,2961287
+2013,adults,tenth 6,percent of all net wealth,Our estimate,3.234,3.234,3.234
+2013,adults,tenth 7,amount,"Tax returns, split between couples",7060374,7060374,7060374
+2013,adults,tenth 7,amount,Shares at their value in the national accounts,47232,47232,47232
+2013,adults,tenth 7,amount,Our estimate,7107606,7107606,7107606
+2013,adults,tenth 7,percent of all net wealth,Our estimate,7.761,7.761,7.761
+2013,adults,tenth 8,amount,"Tax returns, split between couples",12919309,12919309,12919309
+2013,adults,tenth 8,amount,Shares at their value in the national accounts,79513,79513,79513
+2013,adults,tenth 8,amount,Our estimate,12998822,12998822,12998822
+2013,adults,tenth 8,percent of all net wealth,Our estimate,14.194,14.194,14.194
+2013,adults,tenth 9,amount,"Tax returns, split between couples",21718900,21718900,21718900
+2013,adults,tenth 9,amount,Shares at their value in the national accounts,86423,86423,86423
+2013,adults,tenth 9,amount,Our estimate,21805323,21805323,21805323
+2013,adults,tenth 9,percent of all net wealth,Our estimate,23.811,23.811,23.811
+2013,adults,tenth 10,amount,"Tax returns, split between couples",55512151,55512151,55512151
+2013,adults,tenth 10,amount,Shares at their value in the national accounts,1483261,1483261,1483261
+2013,adults,tenth 10,amount,Our estimate,56995412,56995412,56995412
+2013,adults,tenth 10,percent of all net wealth,Our estimate,62.238,62.238,62.238
+2013,families,tenth 1,amount,Tax returns,-13051776,-13051776,-13051776
+2013,families,tenth 1,amount,Shares at their value in the national accounts,57526,57526,57526
+2013,families,tenth 1,amount,Our estimate,-12994250,-12994250,-12994250
+2013,families,tenth 1,percent of all net wealth,Our estimate,-10.492,-10.492,-10.492
+2013,families,tenth 2,amount,Tax returns,-2354355,-2354355,-2354355
+2013,families,tenth 2,amount,Shares at their value in the national accounts,12857,12857,12857
+2013,families,tenth 2,amount,Our estimate,-2341498,-2341498,-2341498
+2013,families,tenth 2,percent of all net wealth,Our estimate,-1.891,-1.891,-1.891
+2013,families,tenth 3,amount,Tax returns,-275478,-275478,-275478
+2013,families,tenth 3,amount,Shares at their value in the national accounts,5001,5001,5001
+2013,families,tenth 3,amount,Our estimate,-270477,-270477,-270477
+2013,families,tenth 3,percent of all net wealth,Our estimate,-0.218,-0.218,-0.218
+2013,families,tenth 4,amount,Tax returns,172322,172322,172322
+2013,families,tenth 4,amount,Shares at their value in the national accounts,2181,2181,2181
+2013,families,tenth 4,amount,Our estimate,174503,174503,174503
+2013,families,tenth 4,percent of all net wealth,Our estimate,0.141,0.141,0.141
+2013,families,tenth 5,amount,Tax returns,658819,658819,658819
+2013,families,tenth 5,amount,Shares at their value in the national accounts,6248,6248,6248
+2013,families,tenth 5,amount,Our estimate,665067,665067,665067
+2013,families,tenth 5,percent of all net wealth,Our estimate,0.537,0.537,0.537
+2013,families,tenth 6,amount,Tax returns,2166562,2166562,2166562
+2013,families,tenth 6,amount,Shares at their value in the national accounts,22293,22293,22293
+2013,families,tenth 6,amount,Our estimate,2188855,2188855,2188855
+2013,families,tenth 6,percent of all net wealth,Our estimate,1.767,1.767,1.767
+2013,families,tenth 7,amount,Tax returns,6822651,6822651,6822651
+2013,families,tenth 7,amount,Shares at their value in the national accounts,56610,56610,56610
+2013,families,tenth 7,amount,Our estimate,6879261,6879261,6879261
+2013,families,tenth 7,percent of all net wealth,Our estimate,5.554,5.554,5.554
+2013,families,tenth 8,amount,Tax returns,15927106,15927106,15927106
+2013,families,tenth 8,amount,Shares at their value in the national accounts,89908,89908,89908
+2013,families,tenth 8,amount,Our estimate,16017015,16017015,16017015
+2013,families,tenth 8,percent of all net wealth,Our estimate,12.932,12.932,12.932
+2013,families,tenth 9,amount,Tax returns,30074582,30074582,30074582
+2013,families,tenth 9,amount,Shares at their value in the national accounts,171814,171814,171814
+2013,families,tenth 9,amount,Our estimate,30246396,30246396,30246396
+2013,families,tenth 9,percent of all net wealth,Our estimate,24.421,24.421,24.421
+2013,families,tenth 10,amount,Tax returns,81288546,81288546,81288546
+2013,families,tenth 10,amount,Shares at their value in the national accounts,2001299,2001299,2001299
+2013,families,tenth 10,amount,Our estimate,83289845,83289845,83289845
+2013,families,tenth 10,percent of all net wealth,Our estimate,67.248,67.248,67.248
+2014,adults,tenth 1,amount,"Tax returns, split between couples",-8951961,-8951961,-8951961
+2014,adults,tenth 1,amount,Shares at their value in the national accounts,40750,40750,40750
+2014,adults,tenth 1,amount,Our estimate,-8911211,-8911211,-8911211
+2014,adults,tenth 1,percent of all net wealth,Our estimate,-8.657,-8.657,-8.657
+2014,adults,tenth 2,amount,"Tax returns, split between couples",-799706,-799706,-799706
+2014,adults,tenth 2,amount,Shares at their value in the national accounts,10932,10932,10932
+2014,adults,tenth 2,amount,Our estimate,-788775,-788775,-788775
+2014,adults,tenth 2,percent of all net wealth,Our estimate,-0.766,-0.766,-0.766
+2014,adults,tenth 3,amount,"Tax returns, split between couples",69149,69149,69149
+2014,adults,tenth 3,amount,Shares at their value in the national accounts,3260,3260,3260
+2014,adults,tenth 3,amount,Our estimate,72410,72410,72410
+2014,adults,tenth 3,percent of all net wealth,Our estimate,0.07,0.07,0.07
+2014,adults,tenth 4,amount,"Tax returns, split between couples",405533,405533,405533
+2014,adults,tenth 4,amount,Shares at their value in the national accounts,5778,5778,5778
+2014,adults,tenth 4,amount,Our estimate,411311,411311,411311
+2014,adults,tenth 4,percent of all net wealth,Our estimate,0.4,0.4,0.4
+2014,adults,tenth 5,amount,"Tax returns, split between couples",1244596,1244596,1244596
+2014,adults,tenth 5,amount,Shares at their value in the national accounts,20432,20432,20432
+2014,adults,tenth 5,amount,Our estimate,1265029,1265029,1265029
+2014,adults,tenth 5,percent of all net wealth,Our estimate,1.229,1.229,1.229
+2014,adults,tenth 6,amount,"Tax returns, split between couples",3634913,3634913,3634913
+2014,adults,tenth 6,amount,Shares at their value in the national accounts,45834,45834,45834
+2014,adults,tenth 6,amount,Our estimate,3680748,3680748,3680748
+2014,adults,tenth 6,percent of all net wealth,Our estimate,3.576,3.576,3.576
+2014,adults,tenth 7,amount,"Tax returns, split between couples",8057671,8057671,8057671
+2014,adults,tenth 7,amount,Shares at their value in the national accounts,73749,73749,73749
+2014,adults,tenth 7,amount,Our estimate,8131420,8131420,8131420
+2014,adults,tenth 7,percent of all net wealth,Our estimate,7.899,7.899,7.899
+2014,adults,tenth 8,amount,"Tax returns, split between couples",14151852,14151852,14151852
+2014,adults,tenth 8,amount,Shares at their value in the national accounts,128012,128012,128012
+2014,adults,tenth 8,amount,Our estimate,14279863,14279863,14279863
+2014,adults,tenth 8,percent of all net wealth,Our estimate,13.872,13.872,13.872
+2014,adults,tenth 9,amount,"Tax returns, split between couples",23294449,23294449,23294449
+2014,adults,tenth 9,amount,Shares at their value in the national accounts,137894,137894,137894
+2014,adults,tenth 9,amount,Our estimate,23432343,23432343,23432343
+2014,adults,tenth 9,percent of all net wealth,Our estimate,22.763,22.763,22.763
+2014,adults,tenth 10,amount,"Tax returns, split between couples",58932565,58932565,58932565
+2014,adults,tenth 10,amount,Shares at their value in the national accounts,2435504,2435504,2435504
+2014,adults,tenth 10,amount,Our estimate,61368069,61368069,61368069
+2014,adults,tenth 10,percent of all net wealth,Our estimate,59.615,59.615,59.615
+2014,families,tenth 1,amount,Tax returns,-11435006,-11435006,-11435006
+2014,families,tenth 1,amount,Shares at their value in the national accounts,51382,51382,51382
+2014,families,tenth 1,amount,Our estimate,-11383624,-11383624,-11383624
+2014,families,tenth 1,percent of all net wealth,Our estimate,-8.205,-8.205,-8.205
+2014,families,tenth 2,amount,Tax returns,-1622950,-1622950,-1622950
+2014,families,tenth 2,amount,Shares at their value in the national accounts,16700,16700,16700
+2014,families,tenth 2,amount,Our estimate,-1606249,-1606249,-1606249
+2014,families,tenth 2,percent of all net wealth,Our estimate,-1.158,-1.158,-1.158
+2014,families,tenth 3,amount,Tax returns,-72694,-72694,-72694
+2014,families,tenth 3,amount,Shares at their value in the national accounts,4105,4105,4105
+2014,families,tenth 3,amount,Our estimate,-68589,-68589,-68589
+2014,families,tenth 3,percent of all net wealth,Our estimate,-0.049,-0.049,-0.049
+2014,families,tenth 4,amount,Tax returns,280013,280013,280013
+2014,families,tenth 4,amount,Shares at their value in the national accounts,4437,4437,4437
+2014,families,tenth 4,amount,Our estimate,284450,284450,284450
+2014,families,tenth 4,percent of all net wealth,Our estimate,0.205,0.205,0.205
+2014,families,tenth 5,amount,Tax returns,870011,870011,870011
+2014,families,tenth 5,amount,Shares at their value in the national accounts,10990,10990,10990
+2014,families,tenth 5,amount,Our estimate,881001,881001,881001
+2014,families,tenth 5,percent of all net wealth,Our estimate,0.635,0.635,0.635
+2014,families,tenth 6,amount,Tax returns,2720482,2720482,2720482
+2014,families,tenth 6,amount,Shares at their value in the national accounts,42197,42197,42197
+2014,families,tenth 6,amount,Our estimate,2762680,2762680,2762680
+2014,families,tenth 6,percent of all net wealth,Our estimate,1.991,1.991,1.991
+2014,families,tenth 7,amount,Tax returns,7922668,7922668,7922668
+2014,families,tenth 7,amount,Shares at their value in the national accounts,88820,88820,88820
+2014,families,tenth 7,amount,Our estimate,8011488,8011488,8011488
+2014,families,tenth 7,percent of all net wealth,Our estimate,5.774,5.774,5.774
+2014,families,tenth 8,amount,Tax returns,17428712,17428712,17428712
+2014,families,tenth 8,amount,Shares at their value in the national accounts,137104,137104,137104
+2014,families,tenth 8,amount,Our estimate,17565816,17565816,17565816
+2014,families,tenth 8,percent of all net wealth,Our estimate,12.661,12.661,12.661
+2014,families,tenth 9,amount,Tax returns,32314783,32314783,32314783
+2014,families,tenth 9,amount,Shares at their value in the national accounts,278465,278465,278465
+2014,families,tenth 9,amount,Our estimate,32593248,32593248,32593248
+2014,families,tenth 9,percent of all net wealth,Our estimate,23.492,23.492,23.492
+2014,families,tenth 10,amount,Tax returns,86421888,86421888,86421888
+2014,families,tenth 10,amount,Shares at their value in the national accounts,3277173,3277173,3277173
+2014,families,tenth 10,amount,Our estimate,89699061,89699061,89699061
+2014,families,tenth 10,percent of all net wealth,Our estimate,64.653,64.653,64.653
+2015,adults,tenth 1,amount,"Tax returns, split between couples",-7638811,-7638811,-7638811
+2015,adults,tenth 1,amount,Shares at their value in the national accounts,42832,42832,42832
+2015,adults,tenth 1,amount,Our estimate,-7595979,-7595979,-7595979
+2015,adults,tenth 1,percent of all net wealth,Our estimate,-6.422,-6.422,-6.422
+2015,adults,tenth 2,amount,"Tax returns, split between couples",-399375,-399375,-399375
+2015,adults,tenth 2,amount,Shares at their value in the national accounts,9173,9173,9173
+2015,adults,tenth 2,amount,Our estimate,-390203,-390203,-390203
+2015,adults,tenth 2,percent of all net wealth,Our estimate,-0.33,-0.33,-0.33
+2015,adults,tenth 3,amount,"Tax returns, split between couples",182586,182586,182586
+2015,adults,tenth 3,amount,Shares at their value in the national accounts,3325,3325,3325
+2015,adults,tenth 3,amount,Our estimate,185911,185911,185911
+2015,adults,tenth 3,percent of all net wealth,Our estimate,0.157,0.157,0.157
+2015,adults,tenth 4,amount,"Tax returns, split between couples",637235,637235,637235
+2015,adults,tenth 4,amount,Shares at their value in the national accounts,8787,8787,8787
+2015,adults,tenth 4,amount,Our estimate,646022,646022,646022
+2015,adults,tenth 4,percent of all net wealth,Our estimate,0.546,0.546,0.546
+2015,adults,tenth 5,amount,"Tax returns, split between couples",1892593,1892593,1892593
+2015,adults,tenth 5,amount,Shares at their value in the national accounts,28997,28997,28997
+2015,adults,tenth 5,amount,Our estimate,1921590,1921590,1921590
+2015,adults,tenth 5,percent of all net wealth,Our estimate,1.625,1.625,1.625
+2015,adults,tenth 6,amount,"Tax returns, split between couples",4986446,4986446,4986446
+2015,adults,tenth 6,amount,Shares at their value in the national accounts,54090,54090,54090
+2015,adults,tenth 6,amount,Our estimate,5040536,5040536,5040536
+2015,adults,tenth 6,percent of all net wealth,Our estimate,4.261,4.261,4.261
+2015,adults,tenth 7,amount,"Tax returns, split between couples",9807016,9807016,9807016
+2015,adults,tenth 7,amount,Shares at their value in the national accounts,82763,82763,82763
+2015,adults,tenth 7,amount,Our estimate,9889778,9889778,9889778
+2015,adults,tenth 7,percent of all net wealth,Our estimate,8.361,8.361,8.361
+2015,adults,tenth 8,amount,"Tax returns, split between couples",16121741,16121741,16121741
+2015,adults,tenth 8,amount,Shares at their value in the national accounts,146971,146971,146971
+2015,adults,tenth 8,amount,Our estimate,16268712,16268712,16268712
+2015,adults,tenth 8,percent of all net wealth,Our estimate,13.754,13.754,13.754
+2015,adults,tenth 9,amount,"Tax returns, split between couples",25744379,25744379,25744379
+2015,adults,tenth 9,amount,Shares at their value in the national accounts,155656,155656,155656
+2015,adults,tenth 9,amount,Our estimate,25900035,25900035,25900035
+2015,adults,tenth 9,percent of all net wealth,Our estimate,21.897,21.897,21.897
+2015,adults,tenth 10,amount,"Tax returns, split between couples",63578270,63578270,63578270
+2015,adults,tenth 10,amount,Shares at their value in the national accounts,2837194,2837194,2837194
+2015,adults,tenth 10,amount,Our estimate,66415465,66415465,66415465
+2015,adults,tenth 10,percent of all net wealth,Our estimate,56.15,56.15,56.15
+2015,families,tenth 1,amount,Tax returns,-9832527,-9832527,-9832527
+2015,families,tenth 1,amount,Shares at their value in the national accounts,54166,54166,54166
+2015,families,tenth 1,amount,Our estimate,-9778361,-9778361,-9778361
+2015,families,tenth 1,percent of all net wealth,Our estimate,-6.146,-6.146,-6.146
+2015,families,tenth 2,amount,Tax returns,-966841,-966841,-966841
+2015,families,tenth 2,amount,Shares at their value in the national accounts,14466,14466,14466
+2015,families,tenth 2,amount,Our estimate,-952375,-952375,-952375
+2015,families,tenth 2,percent of all net wealth,Our estimate,-0.599,-0.599,-0.599
+2015,families,tenth 3,amount,Tax returns,73055,73055,73055
+2015,families,tenth 3,amount,Shares at their value in the national accounts,3378,3378,3378
+2015,families,tenth 3,amount,Our estimate,76433,76433,76433
+2015,families,tenth 3,percent of all net wealth,Our estimate,0.048,0.048,0.048
+2015,families,tenth 4,amount,Tax returns,449638,449638,449638
+2015,families,tenth 4,amount,Shares at their value in the national accounts,5423,5423,5423
+2015,families,tenth 4,amount,Our estimate,455062,455062,455062
+2015,families,tenth 4,percent of all net wealth,Our estimate,0.286,0.286,0.286
+2015,families,tenth 5,amount,Tax returns,1259607,1259607,1259607
+2015,families,tenth 5,amount,Shares at their value in the national accounts,16607,16607,16607
+2015,families,tenth 5,amount,Our estimate,1276215,1276215,1276215
+2015,families,tenth 5,percent of all net wealth,Our estimate,0.802,0.802,0.802
+2015,families,tenth 6,amount,Tax returns,3875305,3875305,3875305
+2015,families,tenth 6,amount,Shares at their value in the national accounts,56222,56222,56222
+2015,families,tenth 6,amount,Our estimate,3931527,3931527,3931527
+2015,families,tenth 6,percent of all net wealth,Our estimate,2.471,2.471,2.471
+2015,families,tenth 7,amount,Tax returns,10049572,10049572,10049572
+2015,families,tenth 7,amount,Shares at their value in the national accounts,98199,98199,98199
+2015,families,tenth 7,amount,Our estimate,10147771,10147771,10147771
+2015,families,tenth 7,percent of all net wealth,Our estimate,6.378,6.378,6.378
+2015,families,tenth 8,amount,Tax returns,20120127,20120127,20120127
+2015,families,tenth 8,amount,Shares at their value in the national accounts,152010,152010,152010
+2015,families,tenth 8,amount,Our estimate,20272137,20272137,20272137
+2015,families,tenth 8,percent of all net wealth,Our estimate,12.742,12.742,12.742
+2015,families,tenth 9,amount,Tax returns,35724679,35724679,35724679
+2015,families,tenth 9,amount,Shares at their value in the national accounts,316783,316783,316783
+2015,families,tenth 9,amount,Our estimate,36041462,36041462,36041462
+2015,families,tenth 9,percent of all net wealth,Our estimate,22.653,22.653,22.653
+2015,families,tenth 10,amount,Tax returns,93817467,93817467,93817467
+2015,families,tenth 10,amount,Shares at their value in the national accounts,3815502,3815502,3815502
+2015,families,tenth 10,amount,Our estimate,97632969,97632969,97632969
+2015,families,tenth 10,percent of all net wealth,Our estimate,61.365,61.365,61.365
+2016,adults,tenth 1,amount,"Tax returns, split between couples",-6701436,-6701436,-6701436
+2016,adults,tenth 1,amount,Shares at their value in the national accounts,33586,33586,33586
+2016,adults,tenth 1,amount,Our estimate,-6667851,-6667851,-6667851
+2016,adults,tenth 1,percent of all net wealth,Our estimate,-5.084,-5.084,-5.084
+2016,adults,tenth 2,amount,"Tax returns, split between couples",-197854,-197854,-197854
+2016,adults,tenth 2,amount,Shares at their value in the national accounts,7735,7735,7735
+2016,adults,tenth 2,amount,Our estimate,-190119,-190119,-190119
+2016,adults,tenth 2,percent of all net wealth,Our estimate,-0.145,-0.145,-0.145
+2016,adults,tenth 3,amount,"Tax returns, split between couples",271115,271115,271115
+2016,adults,tenth 3,amount,Shares at their value in the national accounts,4371,4371,4371
+2016,adults,tenth 3,amount,Our estimate,275486,275486,275486
+2016,adults,tenth 3,percent of all net wealth,Our estimate,0.21,0.21,0.21
+2016,adults,tenth 4,amount,"Tax returns, split between couples",839638,839638,839638
+2016,adults,tenth 4,amount,Shares at their value in the national accounts,11574,11574,11574
+2016,adults,tenth 4,amount,Our estimate,851212,851212,851212
+2016,adults,tenth 4,percent of all net wealth,Our estimate,0.649,0.649,0.649
+2016,adults,tenth 5,amount,"Tax returns, split between couples",2428850,2428850,2428850
+2016,adults,tenth 5,amount,Shares at their value in the national accounts,32943,32943,32943
+2016,adults,tenth 5,amount,Our estimate,2461793,2461793,2461793
+2016,adults,tenth 5,percent of all net wealth,Our estimate,1.877,1.877,1.877
+2016,adults,tenth 6,amount,"Tax returns, split between couples",6010023,6010023,6010023
+2016,adults,tenth 6,amount,Shares at their value in the national accounts,56610,56610,56610
+2016,adults,tenth 6,amount,Our estimate,6066634,6066634,6066634
+2016,adults,tenth 6,percent of all net wealth,Our estimate,4.625,4.625,4.625
+2016,adults,tenth 7,amount,"Tax returns, split between couples",11176075,11176075,11176075
+2016,adults,tenth 7,amount,Shares at their value in the national accounts,81929,81929,81929
+2016,adults,tenth 7,amount,Our estimate,11258004,11258004,11258004
+2016,adults,tenth 7,percent of all net wealth,Our estimate,8.584,8.584,8.584
+2016,adults,tenth 8,amount,"Tax returns, split between couples",17847971,17847971,17847971
+2016,adults,tenth 8,amount,Shares at their value in the national accounts,146807,146807,146807
+2016,adults,tenth 8,amount,Our estimate,17994778,17994778,17994778
+2016,adults,tenth 8,percent of all net wealth,Our estimate,13.72,13.72,13.72
+2016,adults,tenth 9,amount,"Tax returns, split between couples",28045071,28045071,28045071
+2016,adults,tenth 9,amount,Shares at their value in the national accounts,155663,155663,155663
+2016,adults,tenth 9,amount,Our estimate,28200734,28200734,28200734
+2016,adults,tenth 9,percent of all net wealth,Our estimate,21.502,21.502,21.502
+2016,adults,tenth 10,amount,"Tax returns, split between couples",67954447,67954447,67954447
+2016,adults,tenth 10,amount,Shares at their value in the national accounts,2951834,2951834,2951834
+2016,adults,tenth 10,amount,Our estimate,70906280,70906280,70906280
+2016,adults,tenth 10,percent of all net wealth,Our estimate,54.062,54.062,54.062
+2016,families,tenth 1,amount,Tax returns,-8673214,-8673214,-8673214
+2016,families,tenth 1,amount,Shares at their value in the national accounts,42114,42114,42114
+2016,families,tenth 1,amount,Our estimate,-8631100,-8631100,-8631100
+2016,families,tenth 1,percent of all net wealth,Our estimate,-4.911,-4.911,-4.911
+2016,families,tenth 2,amount,Tax returns,-594456,-594456,-594456
+2016,families,tenth 2,amount,Shares at their value in the national accounts,11761,11761,11761
+2016,families,tenth 2,amount,Our estimate,-582696,-582696,-582696
+2016,families,tenth 2,percent of all net wealth,Our estimate,-0.332,-0.332,-0.332
+2016,families,tenth 3,amount,Tax returns,156325,156325,156325
+2016,families,tenth 3,amount,Shares at their value in the national accounts,3917,3917,3917
+2016,families,tenth 3,amount,Our estimate,160241,160241,160241
+2016,families,tenth 3,percent of all net wealth,Our estimate,0.091,0.091,0.091
+2016,families,tenth 4,amount,Tax returns,597749,597749,597749
+2016,families,tenth 4,amount,Shares at their value in the national accounts,7281,7281,7281
+2016,families,tenth 4,amount,Our estimate,605030,605030,605030
+2016,families,tenth 4,percent of all net wealth,Our estimate,0.344,0.344,0.344
+2016,families,tenth 5,amount,Tax returns,1585699,1585699,1585699
+2016,families,tenth 5,amount,Shares at their value in the national accounts,20512,20512,20512
+2016,families,tenth 5,amount,Our estimate,1606212,1606212,1606212
+2016,families,tenth 5,percent of all net wealth,Our estimate,0.914,0.914,0.914
+2016,families,tenth 6,amount,Tax returns,4791336,4791336,4791336
+2016,families,tenth 6,amount,Shares at their value in the national accounts,60942,60942,60942
+2016,families,tenth 6,amount,Our estimate,4852278,4852278,4852278
+2016,families,tenth 6,percent of all net wealth,Our estimate,2.761,2.761,2.761
+2016,families,tenth 7,amount,Tax returns,11638621,11638621,11638621
+2016,families,tenth 7,amount,Shares at their value in the national accounts,99680,99680,99680
+2016,families,tenth 7,amount,Our estimate,11738301,11738301,11738301
+2016,families,tenth 7,percent of all net wealth,Our estimate,6.679,6.679,6.679
+2016,families,tenth 8,amount,Tax returns,22328679,22328679,22328679
+2016,families,tenth 8,amount,Shares at their value in the national accounts,147705,147705,147705
+2016,families,tenth 8,amount,Our estimate,22476383,22476383,22476383
+2016,families,tenth 8,percent of all net wealth,Our estimate,12.789,12.789,12.789
+2016,families,tenth 9,amount,Tax returns,38922284,38922284,38922284
+2016,families,tenth 9,amount,Shares at their value in the national accounts,313651,313651,313651
+2016,families,tenth 9,amount,Our estimate,39235936,39235936,39235936
+2016,families,tenth 9,percent of all net wealth,Our estimate,22.324,22.324,22.324
+2016,families,tenth 10,amount,Tax returns,100332767,100332767,100332767
+2016,families,tenth 10,amount,Shares at their value in the national accounts,3959803,3959803,3959803
+2016,families,tenth 10,amount,Our estimate,104292571,104292571,104292571
+2016,families,tenth 10,percent of all net wealth,Our estimate,59.34,59.34,59.34
+2017,adults,tenth 1,amount,"Tax returns, split between couples",-5717784,-5717784,-5717784
+2017,adults,tenth 1,amount,Shares at their value in the national accounts,74458,74458,74458
+2017,adults,tenth 1,amount,Our estimate,-5643326,-5643326,-5643326
+2017,adults,tenth 1,percent of all net wealth,Our estimate,-3.48,-3.48,-3.48
+2017,adults,tenth 2,amount,"Tax returns, split between couples",-41738,-41738,-41738
+2017,adults,tenth 2,amount,Shares at their value in the national accounts,11524,11524,11524
+2017,adults,tenth 2,amount,Our estimate,-30214,-30214,-30214
+2017,adults,tenth 2,percent of all net wealth,Our estimate,-0.019,-0.019,-0.019
+2017,adults,tenth 3,amount,"Tax returns, split between couples",401489,401489,401489
+2017,adults,tenth 3,amount,Shares at their value in the national accounts,11768,11768,11768
+2017,adults,tenth 3,amount,Our estimate,413257,413257,413257
+2017,adults,tenth 3,percent of all net wealth,Our estimate,0.255,0.255,0.255
+2017,adults,tenth 4,amount,"Tax returns, split between couples",1155571,1155571,1155571
+2017,adults,tenth 4,amount,Shares at their value in the national accounts,36294,36294,36294
+2017,adults,tenth 4,amount,Our estimate,1191866,1191866,1191866
+2017,adults,tenth 4,percent of all net wealth,Our estimate,0.735,0.735,0.735
+2017,adults,tenth 5,amount,"Tax returns, split between couples",3433905,3433905,3433905
+2017,adults,tenth 5,amount,Shares at their value in the national accounts,100458,100458,100458
+2017,adults,tenth 5,amount,Our estimate,3534363,3534363,3534363
+2017,adults,tenth 5,percent of all net wealth,Our estimate,2.18,2.18,2.18
+2017,adults,tenth 6,amount,"Tax returns, split between couples",8083391,8083391,8083391
+2017,adults,tenth 6,amount,Shares at their value in the national accounts,151145,151145,151145
+2017,adults,tenth 6,amount,Our estimate,8234536,8234536,8234536
+2017,adults,tenth 6,percent of all net wealth,Our estimate,5.078,5.078,5.078
+2017,adults,tenth 7,amount,"Tax returns, split between couples",14060861,14060861,14060861
+2017,adults,tenth 7,amount,Shares at their value in the national accounts,205494,205494,205494
+2017,adults,tenth 7,amount,Our estimate,14266355,14266355,14266355
+2017,adults,tenth 7,percent of all net wealth,Our estimate,8.798,8.798,8.798
+2017,adults,tenth 8,amount,"Tax returns, split between couples",21480452,21480452,21480452
+2017,adults,tenth 8,amount,Shares at their value in the national accounts,365265,365265,365265
+2017,adults,tenth 8,amount,Our estimate,21845717,21845717,21845717
+2017,adults,tenth 8,percent of all net wealth,Our estimate,13.471,13.471,13.471
+2017,adults,tenth 9,amount,"Tax returns, split between couples",32992017,32992017,32992017
+2017,adults,tenth 9,amount,Shares at their value in the national accounts,384781,384781,384781
+2017,adults,tenth 9,amount,Our estimate,33376798,33376798,33376798
+2017,adults,tenth 9,percent of all net wealth,Our estimate,20.582,20.582,20.582
+2017,adults,tenth 10,amount,"Tax returns, split between couples",77394673,77394673,77394673
+2017,adults,tenth 10,amount,Shares at their value in the national accounts,7578648,7578648,7578648
+2017,adults,tenth 10,amount,Our estimate,84973321,84973321,84973321
+2017,adults,tenth 10,percent of all net wealth,Our estimate,52.4,52.4,52.4
+2017,families,tenth 1,amount,Tax returns,-7454217,-7454217,-7454217
+2017,families,tenth 1,amount,Shares at their value in the national accounts,95156,95156,95156
+2017,families,tenth 1,amount,Our estimate,-7359061,-7359061,-7359061
+2017,families,tenth 1,percent of all net wealth,Our estimate,-3.398,-3.398,-3.398
+2017,families,tenth 2,amount,Tax returns,-295497,-295497,-295497
+2017,families,tenth 2,amount,Shares at their value in the national accounts,16355,16355,16355
+2017,families,tenth 2,amount,Our estimate,-279142,-279142,-279142
+2017,families,tenth 2,percent of all net wealth,Our estimate,-0.129,-0.129,-0.129
+2017,families,tenth 3,amount,Tax returns,259265,259265,259265
+2017,families,tenth 3,amount,Shares at their value in the national accounts,8519,8519,8519
+2017,families,tenth 3,amount,Our estimate,267784,267784,267784
+2017,families,tenth 3,percent of all net wealth,Our estimate,0.124,0.124,0.124
+2017,families,tenth 4,amount,Tax returns,788634,788634,788634
+2017,families,tenth 4,amount,Shares at their value in the national accounts,19612,19612,19612
+2017,families,tenth 4,amount,Our estimate,808246,808246,808246
+2017,families,tenth 4,percent of all net wealth,Our estimate,0.373,0.373,0.373
+2017,families,tenth 5,amount,Tax returns,2091668,2091668,2091668
+2017,families,tenth 5,amount,Shares at their value in the national accounts,62652,62652,62652
+2017,families,tenth 5,amount,Our estimate,2154321,2154321,2154321
+2017,families,tenth 5,percent of all net wealth,Our estimate,0.995,0.995,0.995
+2017,families,tenth 6,amount,Tax returns,6490914,6490914,6490914
+2017,families,tenth 6,amount,Shares at their value in the national accounts,178522,178522,178522
+2017,families,tenth 6,amount,Our estimate,6669436,6669436,6669436
+2017,families,tenth 6,percent of all net wealth,Our estimate,3.08,3.08,3.08
+2017,families,tenth 7,amount,Tax returns,14965778,14965778,14965778
+2017,families,tenth 7,amount,Shares at their value in the national accounts,248542,248542,248542
+2017,families,tenth 7,amount,Our estimate,15214320,15214320,15214320
+2017,families,tenth 7,percent of all net wealth,Our estimate,7.026,7.026,7.026
+2017,families,tenth 8,amount,Tax returns,27084029,27084029,27084029
+2017,families,tenth 8,amount,Shares at their value in the national accounts,372176,372176,372176
+2017,families,tenth 8,amount,Our estimate,27456205,27456205,27456205
+2017,families,tenth 8,percent of all net wealth,Our estimate,12.679,12.679,12.679
+2017,families,tenth 9,amount,Tax returns,45733555,45733555,45733555
+2017,families,tenth 9,amount,Shares at their value in the national accounts,756146,756146,756146
+2017,families,tenth 9,amount,Our estimate,46489701,46489701,46489701
+2017,families,tenth 9,percent of all net wealth,Our estimate,21.468,21.468,21.468
+2017,families,tenth 10,amount,Tax returns,114979996,114979996,114979996
+2017,families,tenth 10,amount,Shares at their value in the national accounts,10154080,10154080,10154080
+2017,families,tenth 10,amount,Our estimate,125134076,125134076,125134076
+2017,families,tenth 10,percent of all net wealth,Our estimate,57.784,57.784,57.784
+2018,adults,tenth 1,amount,"Tax returns, split between couples",-5103812,-5103812,-5103812
+2018,adults,tenth 1,amount,Shares at their value in the national accounts,79185,79185,79185
+2018,adults,tenth 1,amount,Our estimate,-5024627,-5024627,-5024627
+2018,adults,tenth 1,percent of all net wealth,Our estimate,-2.753,-2.753,-2.753
+2018,adults,tenth 2,amount,"Tax returns, split between couples",40712,40712,40712
+2018,adults,tenth 2,amount,Shares at their value in the national accounts,10491,10491,10491
+2018,adults,tenth 2,amount,Our estimate,51203,51203,51203
+2018,adults,tenth 2,percent of all net wealth,Our estimate,0.028,0.028,0.028
+2018,adults,tenth 3,amount,"Tax returns, split between couples",504518,504518,504518
+2018,adults,tenth 3,amount,Shares at their value in the national accounts,14275,14275,14275
+2018,adults,tenth 3,amount,Our estimate,518793,518793,518793
+2018,adults,tenth 3,percent of all net wealth,Our estimate,0.284,0.284,0.284
+2018,adults,tenth 4,amount,"Tax returns, split between couples",1438065,1438065,1438065
+2018,adults,tenth 4,amount,Shares at their value in the national accounts,47861,47861,47861
+2018,adults,tenth 4,amount,Our estimate,1485926,1485926,1485926
+2018,adults,tenth 4,percent of all net wealth,Our estimate,0.814,0.814,0.814
+2018,adults,tenth 5,amount,"Tax returns, split between couples",4337895,4337895,4337895
+2018,adults,tenth 5,amount,Shares at their value in the national accounts,124923,124923,124923
+2018,adults,tenth 5,amount,Our estimate,4462818,4462818,4462818
+2018,adults,tenth 5,percent of all net wealth,Our estimate,2.445,2.445,2.445
+2018,adults,tenth 6,amount,"Tax returns, split between couples",9782083,9782083,9782083
+2018,adults,tenth 6,amount,Shares at their value in the national accounts,173315,173315,173315
+2018,adults,tenth 6,amount,Our estimate,9955398,9955398,9955398
+2018,adults,tenth 6,percent of all net wealth,Our estimate,5.455,5.455,5.455
+2018,adults,tenth 7,amount,"Tax returns, split between couples",16352451,16352451,16352451
+2018,adults,tenth 7,amount,Shares at their value in the national accounts,236219,236219,236219
+2018,adults,tenth 7,amount,Our estimate,16588670,16588670,16588670
+2018,adults,tenth 7,percent of all net wealth,Our estimate,9.089,9.089,9.089
+2018,adults,tenth 8,amount,"Tax returns, split between couples",24433519,24433519,24433519
+2018,adults,tenth 8,amount,Shares at their value in the national accounts,413412,413412,413412
+2018,adults,tenth 8,amount,Our estimate,24846931,24846931,24846931
+2018,adults,tenth 8,percent of all net wealth,Our estimate,13.614,13.614,13.614
+2018,adults,tenth 9,amount,"Tax returns, split between couples",36901099,36901099,36901099
+2018,adults,tenth 9,amount,Shares at their value in the national accounts,426633,426633,426633
+2018,adults,tenth 9,amount,Our estimate,37327733,37327733,37327733
+2018,adults,tenth 9,percent of all net wealth,Our estimate,20.453,20.453,20.453
+2018,adults,tenth 10,amount,"Tax returns, split between couples",84101388,84101388,84101388
+2018,adults,tenth 10,amount,Shares at their value in the national accounts,8189741,8189741,8189741
+2018,adults,tenth 10,amount,Our estimate,92291129,92291129,92291129
+2018,adults,tenth 10,percent of all net wealth,Our estimate,50.569,50.569,50.569
+2018,families,tenth 1,amount,Tax returns,-6677452,-6677452,-6677452
+2018,families,tenth 1,amount,Shares at their value in the national accounts,101822,101822,101822
+2018,families,tenth 1,amount,Our estimate,-6575630,-6575630,-6575630
+2018,families,tenth 1,percent of all net wealth,Our estimate,-2.704,-2.704,-2.704
+2018,families,tenth 2,amount,Tax returns,-155203,-155203,-155203
+2018,families,tenth 2,amount,Shares at their value in the national accounts,13439,13439,13439
+2018,families,tenth 2,amount,Our estimate,-141764,-141764,-141764
+2018,families,tenth 2,percent of all net wealth,Our estimate,-0.058,-0.058,-0.058
+2018,families,tenth 3,amount,Tax returns,331277,331277,331277
+2018,families,tenth 3,amount,Shares at their value in the national accounts,10668,10668,10668
+2018,families,tenth 3,amount,Our estimate,341945,341945,341945
+2018,families,tenth 3,percent of all net wealth,Our estimate,0.141,0.141,0.141
+2018,families,tenth 4,amount,Tax returns,946476,946476,946476
+2018,families,tenth 4,amount,Shares at their value in the national accounts,21357,21357,21357
+2018,families,tenth 4,amount,Our estimate,967832,967832,967832
+2018,families,tenth 4,percent of all net wealth,Our estimate,0.398,0.398,0.398
+2018,families,tenth 5,amount,Tax returns,2534837,2534837,2534837
+2018,families,tenth 5,amount,Shares at their value in the national accounts,82967,82967,82967
+2018,families,tenth 5,amount,Our estimate,2617805,2617805,2617805
+2018,families,tenth 5,percent of all net wealth,Our estimate,1.076,1.076,1.076
+2018,families,tenth 6,amount,Tax returns,7944518,7944518,7944518
+2018,families,tenth 6,amount,Shares at their value in the national accounts,215693,215693,215693
+2018,families,tenth 6,amount,Our estimate,8160212,8160212,8160212
+2018,families,tenth 6,percent of all net wealth,Our estimate,3.356,3.356,3.356
+2018,families,tenth 7,amount,Tax returns,17631502,17631502,17631502
+2018,families,tenth 7,amount,Shares at their value in the national accounts,269845,269845,269845
+2018,families,tenth 7,amount,Our estimate,17901346,17901346,17901346
+2018,families,tenth 7,percent of all net wealth,Our estimate,7.361,7.361,7.361
+2018,families,tenth 8,amount,Tax returns,30863856,30863856,30863856
+2018,families,tenth 8,amount,Shares at their value in the national accounts,423126,423126,423126
+2018,families,tenth 8,amount,Our estimate,31286982,31286982,31286982
+2018,families,tenth 8,percent of all net wealth,Our estimate,12.866,12.866,12.866
+2018,families,tenth 9,amount,Tax returns,51325753,51325753,51325753
+2018,families,tenth 9,amount,Shares at their value in the national accounts,862703,862703,862703
+2018,families,tenth 9,amount,Our estimate,52188456,52188456,52188456
+2018,families,tenth 9,percent of all net wealth,Our estimate,21.461,21.461,21.461
+2018,families,tenth 10,amount,Tax returns,125488667,125488667,125488667
+2018,families,tenth 10,amount,Shares at their value in the national accounts,10944704,10944704,10944704
+2018,families,tenth 10,amount,Our estimate,136433371,136433371,136433371
+2018,families,tenth 10,percent of all net wealth,Our estimate,56.104,56.104,56.104
+2019,adults,tenth 1,amount,"Tax returns, split between couples",-4959391,-4959391,-4959391
+2019,adults,tenth 1,amount,Shares at their value in the national accounts,97885,97885,97885
+2019,adults,tenth 1,amount,Our estimate,-4861506,-4861506,-4861506
+2019,adults,tenth 1,percent of all net wealth,Our estimate,-2.472,-2.472,-2.472
+2019,adults,tenth 2,amount,"Tax returns, split between couples",80153,80153,80153
+2019,adults,tenth 2,amount,Shares at their value in the national accounts,11867,11867,11867
+2019,adults,tenth 2,amount,Our estimate,92020,92020,92020
+2019,adults,tenth 2,percent of all net wealth,Our estimate,0.047,0.047,0.047
+2019,adults,tenth 3,amount,"Tax returns, split between couples",581899,581899,581899
+2019,adults,tenth 3,amount,Shares at their value in the national accounts,19550,19550,19550
+2019,adults,tenth 3,amount,Our estimate,601448,601448,601448
+2019,adults,tenth 3,percent of all net wealth,Our estimate,0.306,0.306,0.306
+2019,adults,tenth 4,amount,"Tax returns, split between couples",1697125,1697125,1697125
+2019,adults,tenth 4,amount,Shares at their value in the national accounts,67364,67364,67364
+2019,adults,tenth 4,amount,Our estimate,1764489,1764489,1764489
+2019,adults,tenth 4,percent of all net wealth,Our estimate,0.897,0.897,0.897
+2019,adults,tenth 5,amount,"Tax returns, split between couples",5045080,5045080,5045080
+2019,adults,tenth 5,amount,Shares at their value in the national accounts,159227,159227,159227
+2019,adults,tenth 5,amount,Our estimate,5204307,5204307,5204307
+2019,adults,tenth 5,percent of all net wealth,Our estimate,2.646,2.646,2.646
+2019,adults,tenth 6,amount,"Tax returns, split between couples",10861108,10861108,10861108
+2019,adults,tenth 6,amount,Shares at their value in the national accounts,215044,215044,215044
+2019,adults,tenth 6,amount,Our estimate,11076153,11076153,11076153
+2019,adults,tenth 6,percent of all net wealth,Our estimate,5.631,5.631,5.631
+2019,adults,tenth 7,amount,"Tax returns, split between couples",17743729,17743729,17743729
+2019,adults,tenth 7,amount,Shares at their value in the national accounts,290677,290677,290677
+2019,adults,tenth 7,amount,Our estimate,18034406,18034406,18034406
+2019,adults,tenth 7,percent of all net wealth,Our estimate,9.169,9.169,9.169
+2019,adults,tenth 8,amount,"Tax returns, split between couples",26201620,26201620,26201620
+2019,adults,tenth 8,amount,Shares at their value in the national accounts,520197,520197,520197
+2019,adults,tenth 8,amount,Our estimate,26721817,26721817,26721817
+2019,adults,tenth 8,percent of all net wealth,Our estimate,13.586,13.586,13.586
+2019,adults,tenth 9,amount,"Tax returns, split between couples",39232025,39232025,39232025
+2019,adults,tenth 9,amount,Shares at their value in the national accounts,530929,530929,530929
+2019,adults,tenth 9,amount,Our estimate,39762954,39762954,39762954
+2019,adults,tenth 9,percent of all net wealth,Our estimate,20.217,20.217,20.217
+2019,adults,tenth 10,amount,"Tax returns, split between couples",88083856,88083856,88083856
+2019,adults,tenth 10,amount,Shares at their value in the national accounts,10202765,10202765,10202765
+2019,adults,tenth 10,amount,Our estimate,98286621,98286621,98286621
+2019,adults,tenth 10,percent of all net wealth,Our estimate,49.972,49.972,49.972
+2019,families,tenth 1,amount,Tax returns,-6514172,-6514172,-6514172
+2019,families,tenth 1,amount,Shares at their value in the national accounts,126234,126234,126234
+2019,families,tenth 1,amount,Our estimate,-6387938,-6387938,-6387938
+2019,families,tenth 1,percent of all net wealth,Our estimate,-2.435,-2.435,-2.435
+2019,families,tenth 2,amount,Tax returns,-99148,-99148,-99148
+2019,families,tenth 2,amount,Shares at their value in the national accounts,15167,15167,15167
+2019,families,tenth 2,amount,Our estimate,-83981,-83981,-83981
+2019,families,tenth 2,percent of all net wealth,Our estimate,-0.032,-0.032,-0.032
+2019,families,tenth 3,amount,Tax returns,385051,385051,385051
+2019,families,tenth 3,amount,Shares at their value in the national accounts,12651,12651,12651
+2019,families,tenth 3,amount,Our estimate,397701,397701,397701
+2019,families,tenth 3,percent of all net wealth,Our estimate,0.152,0.152,0.152
+2019,families,tenth 4,amount,Tax returns,1090538,1090538,1090538
+2019,families,tenth 4,amount,Shares at their value in the national accounts,31572,31572,31572
+2019,families,tenth 4,amount,Our estimate,1122110,1122110,1122110
+2019,families,tenth 4,percent of all net wealth,Our estimate,0.428,0.428,0.428
+2019,families,tenth 5,amount,Tax returns,3006986,3006986,3006986
+2019,families,tenth 5,amount,Shares at their value in the national accounts,115467,115467,115467
+2019,families,tenth 5,amount,Our estimate,3122453,3122453,3122453
+2019,families,tenth 5,percent of all net wealth,Our estimate,1.19,1.19,1.19
+2019,families,tenth 6,amount,Tax returns,9109481,9109481,9109481
+2019,families,tenth 6,amount,Shares at their value in the national accounts,271856,271856,271856
+2019,families,tenth 6,amount,Our estimate,9381337,9381337,9381337
+2019,families,tenth 6,percent of all net wealth,Our estimate,3.576,3.576,3.576
+2019,families,tenth 7,amount,Tax returns,19383475,19383475,19383475
+2019,families,tenth 7,amount,Shares at their value in the national accounts,332279,332279,332279
+2019,families,tenth 7,amount,Our estimate,19715754,19715754,19715754
+2019,families,tenth 7,percent of all net wealth,Our estimate,7.514,7.514,7.514
+2019,families,tenth 8,amount,Tax returns,33265166,33265166,33265166
+2019,families,tenth 8,amount,Shares at their value in the national accounts,508393,508393,508393
+2019,families,tenth 8,amount,Our estimate,33773559,33773559,33773559
+2019,families,tenth 8,percent of all net wealth,Our estimate,12.872,12.872,12.872
+2019,families,tenth 9,amount,Tax returns,54751691,54751691,54751691
+2019,families,tenth 9,amount,Shares at their value in the national accounts,1102293,1102293,1102293
+2019,families,tenth 9,amount,Our estimate,55853985,55853985,55853985
+2019,families,tenth 9,percent of all net wealth,Our estimate,21.288,21.288,21.288
+2019,families,tenth 10,amount,Tax returns,131834657,131834657,131834657
+2019,families,tenth 10,amount,Shares at their value in the national accounts,13646240,13646240,13646240
+2019,families,tenth 10,amount,Our estimate,145480897,145480897,145480897
+2019,families,tenth 10,percent of all net wealth,Our estimate,55.448,55.448,55.448
+2020,adults,tenth 1,amount,"Tax returns, split between couples",-4914234,-4914234,-4914234
+2020,adults,tenth 1,amount,Shares at their value in the national accounts,112433,112433,112433
+2020,adults,tenth 1,amount,Our estimate,-4801801,-4801801,-4801801
+2020,adults,tenth 1,percent of all net wealth,Our estimate,-2.314,-2.314,-2.314
+2020,adults,tenth 2,amount,"Tax returns, split between couples",154611,154611,154611
+2020,adults,tenth 2,amount,Shares at their value in the national accounts,13852,13852,13852
+2020,adults,tenth 2,amount,Our estimate,168463,168463,168463
+2020,adults,tenth 2,percent of all net wealth,Our estimate,0.081,0.081,0.081
+2020,adults,tenth 3,amount,"Tax returns, split between couples",767787,767787,767787
+2020,adults,tenth 3,amount,Shares at their value in the national accounts,26075,26075,26075
+2020,adults,tenth 3,amount,Our estimate,793862,793862,793862
+2020,adults,tenth 3,percent of all net wealth,Our estimate,0.382,0.382,0.382
+2020,adults,tenth 4,amount,"Tax returns, split between couples",2091642,2091642,2091642
+2020,adults,tenth 4,amount,Shares at their value in the national accounts,85251,85251,85251
+2020,adults,tenth 4,amount,Our estimate,2176893,2176893,2176893
+2020,adults,tenth 4,percent of all net wealth,Our estimate,1.049,1.049,1.049
+2020,adults,tenth 5,amount,"Tax returns, split between couples",5547244,5547244,5547244
+2020,adults,tenth 5,amount,Shares at their value in the national accounts,193228,193228,193228
+2020,adults,tenth 5,amount,Our estimate,5740472,5740472,5740472
+2020,adults,tenth 5,percent of all net wealth,Our estimate,2.766,2.766,2.766
+2020,adults,tenth 6,amount,"Tax returns, split between couples",11368036,11368036,11368036
+2020,adults,tenth 6,amount,Shares at their value in the national accounts,263932,263932,263932
+2020,adults,tenth 6,amount,Our estimate,11631968,11631968,11631968
+2020,adults,tenth 6,percent of all net wealth,Our estimate,5.604,5.604,5.604
+2020,adults,tenth 7,amount,"Tax returns, split between couples",18484735,18484735,18484735
+2020,adults,tenth 7,amount,Shares at their value in the national accounts,352010,352010,352010
+2020,adults,tenth 7,amount,Our estimate,18836745,18836745,18836745
+2020,adults,tenth 7,percent of all net wealth,Our estimate,9.076,9.076,9.076
+2020,adults,tenth 8,amount,"Tax returns, split between couples",27254522,27254522,27254522
+2020,adults,tenth 8,amount,Shares at their value in the national accounts,613283,613283,613283
+2020,adults,tenth 8,amount,Our estimate,27867805,27867805,27867805
+2020,adults,tenth 8,percent of all net wealth,Our estimate,13.427,13.427,13.427
+2020,adults,tenth 9,amount,"Tax returns, split between couples",40781013,40781013,40781013
+2020,adults,tenth 9,amount,Shares at their value in the national accounts,619756,619756,619756
+2020,adults,tenth 9,amount,Our estimate,41400769,41400769,41400769
+2020,adults,tenth 9,percent of all net wealth,Our estimate,19.948,19.948,19.948
+2020,adults,tenth 10,amount,"Tax returns, split between couples",92051185,92051185,92051185
+2020,adults,tenth 10,amount,Shares at their value in the national accounts,11681343,11681343,11681343
+2020,adults,tenth 10,amount,Our estimate,103732528,103732528,103732528
+2020,adults,tenth 10,percent of all net wealth,Our estimate,49.98,49.98,49.98
+2020,families,tenth 1,amount,Tax returns,-6482505,-6482505,-6482505
+2020,families,tenth 1,amount,Shares at their value in the national accounts,145221,145221,145221
+2020,families,tenth 1,amount,Our estimate,-6337284,-6337284,-6337284
+2020,families,tenth 1,percent of all net wealth,Our estimate,-2.287,-2.287,-2.287
+2020,families,tenth 2,amount,Tax returns,-19432,-19432,-19432
+2020,families,tenth 2,amount,Shares at their value in the national accounts,16660,16660,16660
+2020,families,tenth 2,amount,Our estimate,-2773,-2773,-2773
+2020,families,tenth 2,percent of all net wealth,Our estimate,-0.001,-0.001,-0.001
+2020,families,tenth 3,amount,Tax returns,533075,533075,533075
+2020,families,tenth 3,amount,Shares at their value in the national accounts,17529,17529,17529
+2020,families,tenth 3,amount,Our estimate,550604,550604,550604
+2020,families,tenth 3,percent of all net wealth,Our estimate,0.199,0.199,0.199
+2020,families,tenth 4,amount,Tax returns,1424832,1424832,1424832
+2020,families,tenth 4,amount,Shares at their value in the national accounts,41637,41637,41637
+2020,families,tenth 4,amount,Our estimate,1466469,1466469,1466469
+2020,families,tenth 4,percent of all net wealth,Our estimate,0.529,0.529,0.529
+2020,families,tenth 5,amount,Tax returns,3657183,3657183,3657183
+2020,families,tenth 5,amount,Shares at their value in the national accounts,147526,147526,147526
+2020,families,tenth 5,amount,Our estimate,3804709,3804709,3804709
+2020,families,tenth 5,percent of all net wealth,Our estimate,1.373,1.373,1.373
+2020,families,tenth 6,amount,Tax returns,9862417,9862417,9862417
+2020,families,tenth 6,amount,Shares at their value in the national accounts,332898,332898,332898
+2020,families,tenth 6,amount,Our estimate,10195315,10195315,10195315
+2020,families,tenth 6,percent of all net wealth,Our estimate,3.679,3.679,3.679
+2020,families,tenth 7,amount,Tax returns,20273577,20273577,20273577
+2020,families,tenth 7,amount,Shares at their value in the national accounts,408329,408329,408329
+2020,families,tenth 7,amount,Our estimate,20681906,20681906,20681906
+2020,families,tenth 7,percent of all net wealth,Our estimate,7.463,7.463,7.463
+2020,families,tenth 8,amount,Tax returns,34745625,34745625,34745625
+2020,families,tenth 8,amount,Shares at their value in the national accounts,615605,615605,615605
+2020,families,tenth 8,amount,Our estimate,35361229,35361229,35361229
+2020,families,tenth 8,percent of all net wealth,Our estimate,12.76,12.76,12.76
+2020,families,tenth 9,amount,Tax returns,56968882,56968882,56968882
+2020,families,tenth 9,amount,Shares at their value in the national accounts,1287592,1287592,1287592
+2020,families,tenth 9,amount,Our estimate,58256474,58256474,58256474
+2020,families,tenth 9,percent of all net wealth,Our estimate,21.022,21.022,21.022
+2020,families,tenth 10,amount,Tax returns,137514805,137514805,137514805
+2020,families,tenth 10,amount,Shares at their value in the national accounts,15628073,15628073,15628073
+2020,families,tenth 10,amount,Our estimate,153142878,153142878,153142878
+2020,families,tenth 10,percent of all net wealth,Our estimate,55.262,55.262,55.262
+2021,adults,tenth 1,amount,"Tax returns, split between couples",-5102505,-5102505,-5102505
+2021,adults,tenth 1,amount,Shares at their value in the national accounts,160336,160336,160336
+2021,adults,tenth 1,amount,Our estimate,-4942170,-4942170,-4942170
+2021,adults,tenth 1,percent of all net wealth,Our estimate,-2.111,-2.111,-2.111
+2021,adults,tenth 2,amount,"Tax returns, split between couples",185572,185572,185572
+2021,adults,tenth 2,amount,Shares at their value in the national accounts,21708,21708,21708
+2021,adults,tenth 2,amount,Our estimate,207280,207280,207280
+2021,adults,tenth 2,percent of all net wealth,Our estimate,0.089,0.089,0.089
+2021,adults,tenth 3,amount,"Tax returns, split between couples",857210,857210,857210
+2021,adults,tenth 3,amount,Shares at their value in the national accounts,48551,48551,48551
+2021,adults,tenth 3,amount,Our estimate,905761,905761,905761
+2021,adults,tenth 3,percent of all net wealth,Our estimate,0.387,0.387,0.387
+2021,adults,tenth 4,amount,"Tax returns, split between couples",2374336,2374336,2374336
+2021,adults,tenth 4,amount,Shares at their value in the national accounts,156752,156752,156752
+2021,adults,tenth 4,amount,Our estimate,2531088,2531088,2531088
+2021,adults,tenth 4,percent of all net wealth,Our estimate,1.081,1.081,1.081
+2021,adults,tenth 5,amount,"Tax returns, split between couples",6266532,6266532,6266532
+2021,adults,tenth 5,amount,Shares at their value in the national accounts,312490,312490,312490
+2021,adults,tenth 5,amount,Our estimate,6579022,6579022,6579022
+2021,adults,tenth 5,percent of all net wealth,Our estimate,2.81,2.81,2.81
+2021,adults,tenth 6,amount,"Tax returns, split between couples",12517197,12517197,12517197
+2021,adults,tenth 6,amount,Shares at their value in the national accounts,413442,413442,413442
+2021,adults,tenth 6,amount,Our estimate,12930639,12930639,12930639
+2021,adults,tenth 6,percent of all net wealth,Our estimate,5.523,5.523,5.523
+2021,adults,tenth 7,amount,"Tax returns, split between couples",20120669,20120669,20120669
+2021,adults,tenth 7,amount,Shares at their value in the national accounts,556485,556485,556485
+2021,adults,tenth 7,amount,Our estimate,20677154,20677154,20677154
+2021,adults,tenth 7,percent of all net wealth,Our estimate,8.832,8.832,8.832
+2021,adults,tenth 8,amount,"Tax returns, split between couples",29606190,29606190,29606190
+2021,adults,tenth 8,amount,Shares at their value in the national accounts,958935,958935,958935
+2021,adults,tenth 8,amount,Our estimate,30565125,30565125,30565125
+2021,adults,tenth 8,percent of all net wealth,Our estimate,13.056,13.056,13.056
+2021,adults,tenth 9,amount,"Tax returns, split between couples",44286369,44286369,44286369
+2021,adults,tenth 9,amount,Shares at their value in the national accounts,992214,992214,992214
+2021,adults,tenth 9,amount,Our estimate,45278583,45278583,45278583
+2021,adults,tenth 9,percent of all net wealth,Our estimate,19.341,19.341,19.341
+2021,adults,tenth 10,amount,"Tax returns, split between couples",100131875,100131875,100131875
+2021,adults,tenth 10,amount,Shares at their value in the national accounts,19245968,19245968,19245968
+2021,adults,tenth 10,amount,Our estimate,119377843,119377843,119377843
+2021,adults,tenth 10,percent of all net wealth,Our estimate,50.992,50.992,50.992
+2021,families,tenth 1,amount,Tax returns,-6733165,-6733165,-6733165
+2021,families,tenth 1,amount,Shares at their value in the national accounts,206602,206602,206602
+2021,families,tenth 1,amount,Our estimate,-6526564,-6526564,-6526564
+2021,families,tenth 1,percent of all net wealth,Our estimate,-2.088,-2.088,-2.088
+2021,families,tenth 2,amount,Tax returns,-618,-618,-618
+2021,families,tenth 2,amount,Shares at their value in the national accounts,23919,23919,23919
+2021,families,tenth 2,amount,Our estimate,23301,23301,23301
+2021,families,tenth 2,percent of all net wealth,Our estimate,0.007,0.007,0.007
+2021,families,tenth 3,amount,Tax returns,593680,593680,593680
+2021,families,tenth 3,amount,Shares at their value in the national accounts,32410,32410,32410
+2021,families,tenth 3,amount,Our estimate,626090,626090,626090
+2021,families,tenth 3,percent of all net wealth,Our estimate,0.2,0.2,0.2
+2021,families,tenth 4,amount,Tax returns,1580831,1580831,1580831
+2021,families,tenth 4,amount,Shares at their value in the national accounts,77220,77220,77220
+2021,families,tenth 4,amount,Our estimate,1658050,1658050,1658050
+2021,families,tenth 4,percent of all net wealth,Our estimate,0.53,0.53,0.53
+2021,families,tenth 5,amount,Tax returns,4150137,4150137,4150137
+2021,families,tenth 5,amount,Shares at their value in the national accounts,271683,271683,271683
+2021,families,tenth 5,amount,Our estimate,4421819,4421819,4421819
+2021,families,tenth 5,percent of all net wealth,Our estimate,1.415,1.415,1.415
+2021,families,tenth 6,amount,Tax returns,11015799,11015799,11015799
+2021,families,tenth 6,amount,Shares at their value in the national accounts,519160,519160,519160
+2021,families,tenth 6,amount,Our estimate,11534959,11534959,11534959
+2021,families,tenth 6,percent of all net wealth,Our estimate,3.69,3.69,3.69
+2021,families,tenth 7,amount,Tax returns,22116546,22116546,22116546
+2021,families,tenth 7,amount,Shares at their value in the national accounts,627515,627515,627515
+2021,families,tenth 7,amount,Our estimate,22744060,22744060,22744060
+2021,families,tenth 7,percent of all net wealth,Our estimate,7.276,7.276,7.276
+2021,families,tenth 8,amount,Tax returns,37689286,37689286,37689286
+2021,families,tenth 8,amount,Shares at their value in the national accounts,986218,986218,986218
+2021,families,tenth 8,amount,Our estimate,38675504,38675504,38675504
+2021,families,tenth 8,percent of all net wealth,Our estimate,12.373,12.373,12.373
+2021,families,tenth 9,amount,Tax returns,61831241,61831241,61831241
+2021,families,tenth 9,amount,Shares at their value in the national accounts,2001697,2001697,2001697
+2021,families,tenth 9,amount,Our estimate,63832937,63832937,63832937
+2021,families,tenth 9,percent of all net wealth,Our estimate,20.421,20.421,20.421
+2021,families,tenth 10,amount,Tax returns,149808602,149808602,149808602
+2021,families,tenth 10,amount,Shares at their value in the national accounts,25785445,25785445,25785445
+2021,families,tenth 10,amount,Our estimate,175594047,175594047,175594047
+2021,families,tenth 10,percent of all net wealth,Our estimate,56.175,56.175,56.175
+2022,adults,tenth 1,amount,"Tax returns, split between couples",-4579695,-4579695,-4579695
+2022,adults,tenth 1,amount,Shares at their value in the national accounts,160095,160095,160095
+2022,adults,tenth 1,amount,Our estimate,-4419600,-4419600,-4419600
+2022,adults,tenth 1,percent of all net wealth,Our estimate,-1.576,-1.576,-1.576
+2022,adults,tenth 2,amount,"Tax returns, split between couples",275576,275576,275576
+2022,adults,tenth 2,amount,Shares at their value in the national accounts,19288,19288,19288
+2022,adults,tenth 2,amount,Our estimate,294865,294865,294865
+2022,adults,tenth 2,percent of all net wealth,Our estimate,0.105,0.105,0.105
+2022,adults,tenth 3,amount,"Tax returns, split between couples",1038457,1038457,1038457
+2022,adults,tenth 3,amount,Shares at their value in the national accounts,58172,58172,58172
+2022,adults,tenth 3,amount,Our estimate,1096629,1096629,1096629
+2022,adults,tenth 3,percent of all net wealth,Our estimate,0.391,0.391,0.391
+2022,adults,tenth 4,amount,"Tax returns, split between couples",2952827,2952827,2952827
+2022,adults,tenth 4,amount,Shares at their value in the national accounts,199517,199517,199517
+2022,adults,tenth 4,amount,Our estimate,3152344,3152344,3152344
+2022,adults,tenth 4,percent of all net wealth,Our estimate,1.124,1.124,1.124
+2022,adults,tenth 5,amount,"Tax returns, split between couples",8571805,8571805,8571805
+2022,adults,tenth 5,amount,Shares at their value in the national accounts,346421,346421,346421
+2022,adults,tenth 5,amount,Our estimate,8918226,8918226,8918226
+2022,adults,tenth 5,percent of all net wealth,Our estimate,3.18,3.18,3.18
+2022,adults,tenth 6,amount,"Tax returns, split between couples",16816092,16816092,16816092
+2022,adults,tenth 6,amount,Shares at their value in the national accounts,433996,433996,433996
+2022,adults,tenth 6,amount,Our estimate,17250088,17250088,17250088
+2022,adults,tenth 6,percent of all net wealth,Our estimate,6.15,6.15,6.15
+2022,adults,tenth 7,amount,"Tax returns, split between couples",25866174,25866174,25866174
+2022,adults,tenth 7,amount,Shares at their value in the national accounts,592441,592441,592441
+2022,adults,tenth 7,amount,Our estimate,26458615,26458615,26458615
+2022,adults,tenth 7,percent of all net wealth,Our estimate,9.433,9.433,9.433
+2022,adults,tenth 8,amount,"Tax returns, split between couples",37022341,37022341,37022341
+2022,adults,tenth 8,amount,Shares at their value in the national accounts,978279,978279,978279
+2022,adults,tenth 8,amount,Our estimate,38000620,38000620,38000620
+2022,adults,tenth 8,percent of all net wealth,Our estimate,13.548,13.548,13.548
+2022,adults,tenth 9,amount,"Tax returns, split between couples",54001871,54001871,54001871
+2022,adults,tenth 9,amount,Shares at their value in the national accounts,986950,986950,986950
+2022,adults,tenth 9,amount,Our estimate,54988821,54988821,54988821
+2022,adults,tenth 9,percent of all net wealth,Our estimate,19.605,19.605,19.605
+2022,adults,tenth 10,amount,"Tax returns, split between couples",115746106,115746106,115746106
+2022,adults,tenth 10,amount,Shares at their value in the national accounts,18995950,18995950,18995950
+2022,adults,tenth 10,amount,Our estimate,134742055,134742055,134742055
+2022,adults,tenth 10,percent of all net wealth,Our estimate,48.039,48.039,48.039
+2022,families,tenth 1,amount,Tax returns,-6046492,-6046492,-6046492
+2022,families,tenth 1,amount,Shares at their value in the national accounts,206085,206085,206085
+2022,families,tenth 1,amount,Our estimate,-5840408,-5840408,-5840408
+2022,families,tenth 1,percent of all net wealth,Our estimate,-1.566,-1.566,-1.566
+2022,families,tenth 2,amount,Tax returns,97241,97241,97241
+2022,families,tenth 2,amount,Shares at their value in the national accounts,19085,19085,19085
+2022,families,tenth 2,amount,Our estimate,116326,116326,116326
+2022,families,tenth 2,percent of all net wealth,Our estimate,0.031,0.031,0.031
+2022,families,tenth 3,amount,Tax returns,707866,707866,707866
+2022,families,tenth 3,amount,Shares at their value in the national accounts,31984,31984,31984
+2022,families,tenth 3,amount,Our estimate,739850,739850,739850
+2022,families,tenth 3,percent of all net wealth,Our estimate,0.198,0.198,0.198
+2022,families,tenth 4,amount,Tax returns,1803779,1803779,1803779
+2022,families,tenth 4,amount,Shares at their value in the national accounts,91867,91867,91867
+2022,families,tenth 4,amount,Our estimate,1895646,1895646,1895646
+2022,families,tenth 4,percent of all net wealth,Our estimate,0.508,0.508,0.508
+2022,families,tenth 5,amount,Tax returns,5011255,5011255,5011255
+2022,families,tenth 5,amount,Shares at their value in the national accounts,331858,331858,331858
+2022,families,tenth 5,amount,Our estimate,5343112,5343112,5343112
+2022,families,tenth 5,percent of all net wealth,Our estimate,1.432,1.432,1.432
+2022,families,tenth 6,amount,Tax returns,14757332,14757332,14757332
+2022,families,tenth 6,amount,Shares at their value in the national accounts,545509,545509,545509
+2022,families,tenth 6,amount,Our estimate,15302842,15302842,15302842
+2022,families,tenth 6,percent of all net wealth,Our estimate,4.102,4.102,4.102
+2022,families,tenth 7,amount,Tax returns,28879604,28879604,28879604
+2022,families,tenth 7,amount,Shares at their value in the national accounts,651647,651647,651647
+2022,families,tenth 7,amount,Our estimate,29531251,29531251,29531251
+2022,families,tenth 7,percent of all net wealth,Our estimate,7.916,7.916,7.916
+2022,families,tenth 8,amount,Tax returns,47289706,47289706,47289706
+2022,families,tenth 8,amount,Shares at their value in the national accounts,992774,992774,992774
+2022,families,tenth 8,amount,Our estimate,48282480,48282480,48282480
+2022,families,tenth 8,percent of all net wealth,Our estimate,12.943,12.943,12.943
+2022,families,tenth 9,amount,Tax returns,75857128,75857128,75857128
+2022,families,tenth 9,amount,Shares at their value in the national accounts,2067411,2067411,2067411
+2022,families,tenth 9,amount,Our estimate,77924539,77924539,77924539
+2022,families,tenth 9,percent of all net wealth,Our estimate,20.889,20.889,20.889
+2022,families,tenth 10,amount,Tax returns,174392379,174392379,174392379
+2022,families,tenth 10,amount,Shares at their value in the national accounts,25346777,25346777,25346777
+2022,families,tenth 10,amount,Our estimate,199739156,199739156,199739156
+2022,families,tenth 10,percent of all net wealth,Our estimate,53.544,53.544,53.544
+2023,adults,tenth 1,amount,"Tax returns, split between couples",-4236617,-4236617,-4236617
+2023,adults,tenth 1,amount,Shares at their value in the national accounts,134048,134048,134048
+2023,adults,tenth 1,amount,Our estimate,-4102568,-4102568,-4102568
+2023,adults,tenth 1,percent of all net wealth,Our estimate,-1.29,-1.29,-1.29
+2023,adults,tenth 2,amount,"Tax returns, split between couples",344211,344211,344211
+2023,adults,tenth 2,amount,Shares at their value in the national accounts,17435,17435,17435
+2023,adults,tenth 2,amount,Our estimate,361646,361646,361646
+2023,adults,tenth 2,percent of all net wealth,Our estimate,0.114,0.114,0.114
+2023,adults,tenth 3,amount,"Tax returns, split between couples",1225063,1225063,1225063
+2023,adults,tenth 3,amount,Shares at their value in the national accounts,53075,53075,53075
+2023,adults,tenth 3,amount,Our estimate,1278138,1278138,1278138
+2023,adults,tenth 3,percent of all net wealth,Our estimate,0.402,0.402,0.402
+2023,adults,tenth 4,amount,"Tax returns, split between couples",3459916,3459916,3459916
+2023,adults,tenth 4,amount,Shares at their value in the national accounts,192184,192184,192184
+2023,adults,tenth 4,amount,Our estimate,3652100,3652100,3652100
+2023,adults,tenth 4,percent of all net wealth,Our estimate,1.148,1.148,1.148
+2023,adults,tenth 5,amount,"Tax returns, split between couples",10228107,10228107,10228107
+2023,adults,tenth 5,amount,Shares at their value in the national accounts,345536,345536,345536
+2023,adults,tenth 5,amount,Our estimate,10573643,10573643,10573643
+2023,adults,tenth 5,percent of all net wealth,Our estimate,3.324,3.324,3.324
+2023,adults,tenth 6,amount,"Tax returns, split between couples",19931860,19931860,19931860
+2023,adults,tenth 6,amount,Shares at their value in the national accounts,416609,416609,416609
+2023,adults,tenth 6,amount,Our estimate,20348468,20348468,20348468
+2023,adults,tenth 6,percent of all net wealth,Our estimate,6.397,6.397,6.397
+2023,adults,tenth 7,amount,"Tax returns, split between couples",30224727,30224727,30224727
+2023,adults,tenth 7,amount,Shares at their value in the national accounts,551807,551807,551807
+2023,adults,tenth 7,amount,Our estimate,30776535,30776535,30776535
+2023,adults,tenth 7,percent of all net wealth,Our estimate,9.676,9.676,9.676
+2023,adults,tenth 8,amount,"Tax returns, split between couples",42716511,42716511,42716511
+2023,adults,tenth 8,amount,Shares at their value in the national accounts,880627,880627,880627
+2023,adults,tenth 8,amount,Our estimate,43597138,43597138,43597138
+2023,adults,tenth 8,percent of all net wealth,Our estimate,13.707,13.707,13.707
+2023,adults,tenth 9,amount,"Tax returns, split between couples",61606730,61606730,61606730
+2023,adults,tenth 9,amount,Shares at their value in the national accounts,922751,922751,922751
+2023,adults,tenth 9,amount,Our estimate,62529482,62529482,62529482
+2023,adults,tenth 9,percent of all net wealth,Our estimate,19.659,19.659,19.659
+2023,adults,tenth 10,amount,"Tax returns, split between couples",130723344,130723344,130723344
+2023,adults,tenth 10,amount,Shares at their value in the national accounts,18332075,18332075,18332075
+2023,adults,tenth 10,amount,Our estimate,149055418,149055418,149055418
+2023,adults,tenth 10,percent of all net wealth,Our estimate,46.862,46.862,46.862
+2023,families,tenth 1,amount,Tax returns,-5612933,-5612933,-5612933
+2023,families,tenth 1,amount,Shares at their value in the national accounts,172640,172640,172640
+2023,families,tenth 1,amount,Our estimate,-5440293,-5440293,-5440293
+2023,families,tenth 1,percent of all net wealth,Our estimate,-1.291,-1.291,-1.291
+2023,families,tenth 2,amount,Tax returns,177968,177968,177968
+2023,families,tenth 2,amount,Shares at their value in the national accounts,14213,14213,14213
+2023,families,tenth 2,amount,Our estimate,192181,192181,192181
+2023,families,tenth 2,percent of all net wealth,Our estimate,0.046,0.046,0.046
+2023,families,tenth 3,amount,Tax returns,829999,829999,829999
+2023,families,tenth 3,amount,Shares at their value in the national accounts,31641,31641,31641
+2023,families,tenth 3,amount,Our estimate,861640,861640,861640
+2023,families,tenth 3,percent of all net wealth,Our estimate,0.204,0.204,0.204
+2023,families,tenth 4,amount,Tax returns,2064666,2064666,2064666
+2023,families,tenth 4,amount,Shares at their value in the national accounts,76930,76930,76930
+2023,families,tenth 4,amount,Our estimate,2141596,2141596,2141596
+2023,families,tenth 4,percent of all net wealth,Our estimate,0.508,0.508,0.508
+2023,families,tenth 5,amount,Tax returns,5689693,5689693,5689693
+2023,families,tenth 5,amount,Shares at their value in the national accounts,314360,314360,314360
+2023,families,tenth 5,amount,Our estimate,6004053,6004053,6004053
+2023,families,tenth 5,percent of all net wealth,Our estimate,1.425,1.425,1.425
+2023,families,tenth 6,amount,Tax returns,17283216,17283216,17283216
+2023,families,tenth 6,amount,Shares at their value in the national accounts,564167,564167,564167
+2023,families,tenth 6,amount,Our estimate,17847383,17847383,17847383
+2023,families,tenth 6,percent of all net wealth,Our estimate,4.235,4.235,4.235
+2023,families,tenth 7,amount,Tax returns,33749966,33749966,33749966
+2023,families,tenth 7,amount,Shares at their value in the national accounts,556995,556995,556995
+2023,families,tenth 7,amount,Our estimate,34306960,34306960,34306960
+2023,families,tenth 7,percent of all net wealth,Our estimate,8.14,8.14,8.14
+2023,families,tenth 8,amount,Tax returns,54620693,54620693,54620693
+2023,families,tenth 8,amount,Shares at their value in the national accounts,942260,942260,942260
+2023,families,tenth 8,amount,Our estimate,55562953,55562953,55562953
+2023,families,tenth 8,percent of all net wealth,Our estimate,13.184,13.184,13.184
+2023,families,tenth 9,amount,Tax returns,86591653,86591653,86591653
+2023,families,tenth 9,amount,Shares at their value in the national accounts,1864488,1864488,1864488
+2023,families,tenth 9,amount,Our estimate,88456141,88456141,88456141
+2023,families,tenth 9,percent of all net wealth,Our estimate,20.989,20.989,20.989
+2023,families,tenth 10,amount,Tax returns,197102734,197102734,197102734
+2023,families,tenth 10,amount,Shares at their value in the national accounts,24408528,24408528,24408528
+2023,families,tenth 10,amount,Our estimate,221511262,221511262,221511262
+2023,families,tenth 10,percent of all net wealth,Our estimate,52.56,52.56,52.56
+2024,adults,tenth 1,amount,"Tax returns, split between couples",-4597670,-4597670,-4597670
+2024,adults,tenth 1,amount,Shares at their value in the national accounts,96851,96851,96851
+2024,adults,tenth 1,amount,Our estimate,-4500818,-4500818,-4500818
+2024,adults,tenth 1,percent of all net wealth,Our estimate,-1.346,-1.346,-1.346
+2024,adults,tenth 2,amount,"Tax returns, split between couples",383642,383642,383642
+2024,adults,tenth 2,amount,Shares at their value in the national accounts,19022,19022,19022
+2024,adults,tenth 2,amount,Our estimate,402664,402664,402664
+2024,adults,tenth 2,percent of all net wealth,Our estimate,0.12,0.12,0.12
+2024,adults,tenth 3,amount,"Tax returns, split between couples",1380384,1380384,1380384
+2024,adults,tenth 3,amount,Shares at their value in the national accounts,56586,56586,56586
+2024,adults,tenth 3,amount,Our estimate,1436970,1436970,1436970
+2024,adults,tenth 3,percent of all net wealth,Our estimate,0.43,0.43,0.43
+2024,adults,tenth 4,amount,"Tax returns, split between couples",3818055,3818055,3818055
+2024,adults,tenth 4,amount,Shares at their value in the national accounts,184175,184175,184175
+2024,adults,tenth 4,amount,Our estimate,4002229,4002229,4002229
+2024,adults,tenth 4,percent of all net wealth,Our estimate,1.197,1.197,1.197
+2024,adults,tenth 5,amount,"Tax returns, split between couples",10573684,10573684,10573684
+2024,adults,tenth 5,amount,Shares at their value in the national accounts,349157,349157,349157
+2024,adults,tenth 5,amount,Our estimate,10922841,10922841,10922841
+2024,adults,tenth 5,percent of all net wealth,Our estimate,3.268,3.268,3.268
+2024,adults,tenth 6,amount,"Tax returns, split between couples",20516663,20516663,20516663
+2024,adults,tenth 6,amount,Shares at their value in the national accounts,433536,433536,433536
+2024,adults,tenth 6,amount,Our estimate,20950199,20950199,20950199
+2024,adults,tenth 6,percent of all net wealth,Our estimate,6.267,6.267,6.267
+2024,adults,tenth 7,amount,"Tax returns, split between couples",31362143,31362143,31362143
+2024,adults,tenth 7,amount,Shares at their value in the national accounts,578096,578096,578096
+2024,adults,tenth 7,amount,Our estimate,31940238,31940238,31940238
+2024,adults,tenth 7,percent of all net wealth,Our estimate,9.555,9.555,9.555
+2024,adults,tenth 8,amount,"Tax returns, split between couples",44535295,44535295,44535295
+2024,adults,tenth 8,amount,Shares at their value in the national accounts,942198,942198,942198
+2024,adults,tenth 8,amount,Our estimate,45477493,45477493,45477493
+2024,adults,tenth 8,percent of all net wealth,Our estimate,13.605,13.605,13.605
+2024,adults,tenth 9,amount,"Tax returns, split between couples",64562653,64562653,64562653
+2024,adults,tenth 9,amount,Shares at their value in the national accounts,965125,965125,965125
+2024,adults,tenth 9,amount,Our estimate,65527778,65527778,65527778
+2024,adults,tenth 9,percent of all net wealth,Our estimate,19.603,19.603,19.603
+2024,adults,tenth 10,amount,"Tax returns, split between couples",139058212,139058212,139058212
+2024,adults,tenth 10,amount,Shares at their value in the national accounts,19060219,19060219,19060219
+2024,adults,tenth 10,amount,Our estimate,158118431,158118431,158118431
+2024,adults,tenth 10,percent of all net wealth,Our estimate,47.301,47.301,47.301
+2024,families,tenth 1,amount,Tax returns,-6089925,-6089925,-6089925
+2024,families,tenth 1,amount,Shares at their value in the national accounts,123925,123925,123925
+2024,families,tenth 1,amount,Our estimate,-5966000,-5966000,-5966000
+2024,families,tenth 1,percent of all net wealth,Our estimate,-1.347,-1.347,-1.347
+2024,families,tenth 2,amount,Tax returns,198271,198271,198271
+2024,families,tenth 2,amount,Shares at their value in the national accounts,14828,14828,14828
+2024,families,tenth 2,amount,Our estimate,213099,213099,213099
+2024,families,tenth 2,percent of all net wealth,Our estimate,0.048,0.048,0.048
+2024,families,tenth 3,amount,Tax returns,935088,935088,935088
+2024,families,tenth 3,amount,Shares at their value in the national accounts,34534,34534,34534
+2024,families,tenth 3,amount,Our estimate,969622,969622,969622
+2024,families,tenth 3,percent of all net wealth,Our estimate,0.219,0.219,0.219
+2024,families,tenth 4,amount,Tax returns,2362362,2362362,2362362
+2024,families,tenth 4,amount,Shares at their value in the national accounts,84077,84077,84077
+2024,families,tenth 4,amount,Our estimate,2446439,2446439,2446439
+2024,families,tenth 4,percent of all net wealth,Our estimate,0.552,0.552,0.552
+2024,families,tenth 5,amount,Tax returns,6264490,6264490,6264490
+2024,families,tenth 5,amount,Shares at their value in the national accounts,297300,297300,297300
+2024,families,tenth 5,amount,Our estimate,6561790,6561790,6561790
+2024,families,tenth 5,percent of all net wealth,Our estimate,1.481,1.481,1.481
+2024,families,tenth 6,amount,Tax returns,17823117,17823117,17823117
+2024,families,tenth 6,amount,Shares at their value in the national accounts,573070,573070,573070
+2024,families,tenth 6,amount,Our estimate,18396187,18396187,18396187
+2024,families,tenth 6,percent of all net wealth,Our estimate,4.152,4.152,4.152
+2024,families,tenth 7,amount,Tax returns,34947659,34947659,34947659
+2024,families,tenth 7,amount,Shares at their value in the national accounts,617250,617250,617250
+2024,families,tenth 7,amount,Our estimate,35564909,35564909,35564909
+2024,families,tenth 7,percent of all net wealth,Our estimate,8.027,8.027,8.027
+2024,families,tenth 8,amount,Tax returns,56851752,56851752,56851752
+2024,families,tenth 8,amount,Shares at their value in the national accounts,957148,957148,957148
+2024,families,tenth 8,amount,Our estimate,57808900,57808900,57808900
+2024,families,tenth 8,percent of all net wealth,Our estimate,13.047,13.047,13.047
+2024,families,tenth 9,amount,Tax returns,90582101,90582101,90582101
+2024,families,tenth 9,amount,Shares at their value in the national accounts,2001341,2001341,2001341
+2024,families,tenth 9,amount,Our estimate,92583442,92583442,92583442
+2024,families,tenth 9,percent of all net wealth,Our estimate,20.896,20.896,20.896
+2024,families,tenth 10,amount,Tax returns,209131431,209131431,209131431
+2024,families,tenth 10,amount,Shares at their value in the national accounts,25364700,25364700,25364700
+2024,families,tenth 10,amount,Our estimate,234496131,234496131,234496131
+2024,families,tenth 10,percent of all net wealth,Our estimate,52.925,52.925,52.925
+2025,adults,tenth 1,amount,"Tax returns, split between couples",-4478756,-4478756,-4478756
+2025,adults,tenth 1,amount,Shares at their value in the national accounts,102000,102000,102000
+2025,adults,tenth 1,amount,Our estimate,-4376757,-4376757,-4376757
+2025,adults,tenth 1,percent of all net wealth,Our estimate,-1.184,-1.184,-1.184
+2025,adults,tenth 2,amount,"Tax returns, split between couples",444626,444626,444626
+2025,adults,tenth 2,amount,Shares at their value in the national accounts,20132,20132,20132
+2025,adults,tenth 2,amount,Our estimate,464759,464759,464759
+2025,adults,tenth 2,percent of all net wealth,Our estimate,0.126,0.126,0.126
+2025,adults,tenth 3,amount,"Tax returns, split between couples",1573311,1573311,1573311
+2025,adults,tenth 3,amount,Shares at their value in the national accounts,63093,63093,63093
+2025,adults,tenth 3,amount,Our estimate,1636404,1636404,1636404
+2025,adults,tenth 3,percent of all net wealth,Our estimate,0.443,0.443,0.443
+2025,adults,tenth 4,amount,"Tax returns, split between couples",4408925,4408925,4408925
+2025,adults,tenth 4,amount,Shares at their value in the national accounts,221016,221016,221016
+2025,adults,tenth 4,amount,Our estimate,4629941,4629941,4629941
+2025,adults,tenth 4,percent of all net wealth,Our estimate,1.252,1.252,1.252
+2025,adults,tenth 5,amount,"Tax returns, split between couples",12137034,12137034,12137034
+2025,adults,tenth 5,amount,Shares at their value in the national accounts,388781,388781,388781
+2025,adults,tenth 5,amount,Our estimate,12525815,12525815,12525815
+2025,adults,tenth 5,percent of all net wealth,Our estimate,3.388,3.388,3.388
+2025,adults,tenth 6,amount,"Tax returns, split between couples",23182821,23182821,23182821
+2025,adults,tenth 6,amount,Shares at their value in the national accounts,479276,479276,479276
+2025,adults,tenth 6,amount,Our estimate,23662097,23662097,23662097
+2025,adults,tenth 6,percent of all net wealth,Our estimate,6.401,6.401,6.401
+2025,adults,tenth 7,amount,"Tax returns, split between couples",35118665,35118665,35118665
+2025,adults,tenth 7,amount,Shares at their value in the national accounts,655207,655207,655207
+2025,adults,tenth 7,amount,Our estimate,35773872,35773872,35773872
+2025,adults,tenth 7,percent of all net wealth,Our estimate,9.677,9.677,9.677
+2025,adults,tenth 8,amount,"Tax returns, split between couples",49495463,49495463,49495463
+2025,adults,tenth 8,amount,Shares at their value in the national accounts,1050024,1050024,1050024
+2025,adults,tenth 8,amount,Our estimate,50545487,50545487,50545487
+2025,adults,tenth 8,percent of all net wealth,Our estimate,13.673,13.673,13.673
+2025,adults,tenth 9,amount,"Tax returns, split between couples",71391423,71391423,71391423
+2025,adults,tenth 9,amount,Shares at their value in the national accounts,1062324,1062324,1062324
+2025,adults,tenth 9,amount,Our estimate,72453747,72453747,72453747
+2025,adults,tenth 9,percent of all net wealth,Our estimate,19.6,19.6,19.6
+2025,adults,tenth 10,amount,"Tax returns, split between couples",151930975,151930975,151930975
+2025,adults,tenth 10,amount,Shares at their value in the national accounts,20416776,20416776,20416776
+2025,adults,tenth 10,amount,Our estimate,172347752,172347752,172347752
+2025,adults,tenth 10,percent of all net wealth,Our estimate,46.623,46.623,46.623
+2025,families,tenth 1,amount,Tax returns,-5938387,-5938387,-5938387
+2025,families,tenth 1,amount,Shares at their value in the national accounts,130643,130643,130643
+2025,families,tenth 1,amount,Our estimate,-5807744,-5807744,-5807744
+2025,families,tenth 1,percent of all net wealth,Our estimate,-1.187,-1.187,-1.187
+2025,families,tenth 2,amount,Tax returns,246066,246066,246066
+2025,families,tenth 2,amount,Shares at their value in the national accounts,14182,14182,14182
+2025,families,tenth 2,amount,Our estimate,260248,260248,260248
+2025,families,tenth 2,percent of all net wealth,Our estimate,0.053,0.053,0.053
+2025,families,tenth 3,amount,Tax returns,1063363,1063363,1063363
+2025,families,tenth 3,amount,Shares at their value in the national accounts,38389,38389,38389
+2025,families,tenth 3,amount,Our estimate,1101752,1101752,1101752
+2025,families,tenth 3,percent of all net wealth,Our estimate,0.225,0.225,0.225
+2025,families,tenth 4,amount,Tax returns,2666238,2666238,2666238
+2025,families,tenth 4,amount,Shares at their value in the national accounts,91265,91265,91265
+2025,families,tenth 4,amount,Our estimate,2757503,2757503,2757503
+2025,families,tenth 4,percent of all net wealth,Our estimate,0.564,0.564,0.564
+2025,families,tenth 5,amount,Tax returns,7200604,7200604,7200604
+2025,families,tenth 5,amount,Shares at their value in the national accounts,363129,363129,363129
+2025,families,tenth 5,amount,Our estimate,7563733,7563733,7563733
+2025,families,tenth 5,percent of all net wealth,Our estimate,1.547,1.547,1.547
+2025,families,tenth 6,amount,Tax returns,20237385,20237385,20237385
+2025,families,tenth 6,amount,Shares at their value in the national accounts,616642,616642,616642
+2025,families,tenth 6,amount,Our estimate,20854028,20854028,20854028
+2025,families,tenth 6,percent of all net wealth,Our estimate,4.264,4.264,4.264
+2025,families,tenth 7,amount,Tax returns,39240549,39240549,39240549
+2025,families,tenth 7,amount,Shares at their value in the national accounts,679900,679900,679900
+2025,families,tenth 7,amount,Our estimate,39920450,39920450,39920450
+2025,families,tenth 7,percent of all net wealth,Our estimate,8.162,8.162,8.162
+2025,families,tenth 8,amount,Tax returns,63360508,63360508,63360508
+2025,families,tenth 8,amount,Shares at their value in the national accounts,1091116,1091116,1091116
+2025,families,tenth 8,amount,Our estimate,64451624,64451624,64451624
+2025,families,tenth 8,percent of all net wealth,Our estimate,13.178,13.178,13.178
+2025,families,tenth 9,amount,Tax returns,100132194,100132194,100132194
+2025,families,tenth 9,amount,Shares at their value in the national accounts,2229842,2229842,2229842
+2025,families,tenth 9,amount,Our estimate,102362036,102362036,102362036
+2025,families,tenth 9,percent of all net wealth,Our estimate,20.929,20.929,20.929
+2025,families,tenth 10,amount,Tax returns,228517369,228517369,228517369
+2025,families,tenth 10,amount,Shares at their value in the national accounts,27105101,27105101,27105101
+2025,families,tenth 10,amount,Our estimate,255622470,255622470,255622470
+2025,families,tenth 10,percent of all net wealth,Our estimate,52.265,52.265,52.265

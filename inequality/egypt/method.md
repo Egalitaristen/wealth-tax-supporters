@@ -5,7 +5,7 @@ money. `scripts/egypt_borrowed.py` rebuilds our figures; `check.py` verifies the
 
 | Percent of an average household's wealth, 2023 | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -11.9 | **-5.0** | -2.8 |
+| Poorest tenth | -11.7 | **-5.0** | -2.8 |
 | Second tenth | +0.3 | **+1.4** | +5.6 |
 
 As a share of all net wealth the poorest tenth holds **-0.50%** (-1.22% to -0.29%).

@@ -117,20 +117,13 @@ def denmark():
 
 
 def iceland():
-    url = "https://px.hagstofa.is/pxen/api/v1/en/Samfelag/lifskjor/5_skuldastada_heimili/1_skuldir_eignir/THJ09005.px"
-    meta = get(url)
-    kind = next(v["code"] for v in meta["variables"] if "Total Net Worth" in v["valueTexts"])
-    data = px(url, lambda c, v, t: only(t, v, ["Total Net Worth", "Number in Group"]) if c == kind else None)
-    group = next(v["code"] for v in meta["variables"] if "1st decile" in v["valueTexts"])
-    year_code = next(v["code"] for v in meta["variables"] if "2025" in v["valueTexts"])
-    cells = {}
-    for k, value in data:
-        cells.setdefault((int(k[year_code]), k[group]), {})[k[kind]] = value
-    for (year, name), c in sorted(cells.items()):
-        if name == "Total" or c.get("Total Net Worth") is None:
-            continue
-        tenth, n, total = int(name.split()[0][:-2]), c["Number in Group"], c["Total Net Worth"]
-        yield row("iceland", year, tenth, n, total * 1e6 / n, 100 * total / cells[(year, "Total")]["Total Net Worth"], total)
+    """Iceland, 2003-2025: tenths of adults, couples split, shares at their value in the national accounts, from Statistics Iceland's tables of
+    every family's tax return by scripts/iceland_tenths.py (inequality/iceland/figures.csv, filled by scripts/dossier_iceland.py). The households
+    column holds the number of adults."""
+    import iceland_tenths
+    for year, tenths in iceland_tenths.results(iceland_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("iceland", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def finland():

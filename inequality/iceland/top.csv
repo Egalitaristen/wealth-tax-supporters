@@ -1,0 +1,739 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2003,adults,group,top 10%,central,21762,,53.31,12830904,,curve through the tenths and the 99th percentile
+2003,adults,group,top 5%,central,10881,,37.65,18154067,,curve through the tenths and the 99th percentile
+2003,adults,group,top 1%,central,2176,,17.06,41293085,,curve through the tenths and the 99th percentile
+2003,adults,group,top 0.1%,central,218,,5.28,131852101,,curve through the tenths and the 99th percentile
+2003,adults,group,top 0.01%,central,22,,1.59,400199578,,curve through the tenths and the 99th percentile
+2003,adults,group,top 10%,low,21762,,52.03,12626918,,curve through the tenths and the 99th percentile
+2003,adults,group,top 5%,low,10881,,35.84,17770966,,curve through the tenths and the 99th percentile
+2003,adults,group,top 1%,low,2176,,15.08,36803221,,curve through the tenths and the 99th percentile
+2003,adults,group,top 0.1%,low,218,,4.5,108210399,,curve through the tenths and the 99th percentile
+2003,adults,group,top 0.01%,low,22,,1.35,323556662,,curve through the tenths and the 99th percentile
+2003,adults,group,top 10%,list,21762,,53.16,13068879,,curve through the tenths and the 99th percentile
+2003,adults,group,top 5%,list,10881,,37.12,18603944,,curve through the tenths and the 99th percentile
+2003,adults,group,top 1%,list,2176,,16.04,40481135,,curve through the tenths and the 99th percentile
+2003,adults,group,top 0.1%,list,218,,4.86,122381046,,curve through the tenths and the 99th percentile
+2003,adults,group,top 0.01%,list,22,,1.46,368412889,,curve through the tenths and the 99th percentile
+2003,families,group,top 10%,central,15868,,57.97,18442625,,published tenth
+2003,families,group,top 5%,central,7934,,41.15,27499441,,curve through the tenths and the 99th percentile
+2003,families,group,top 1%,central,1587,,19.02,64148688,,curve through the tenths and the 99th percentile
+2003,families,group,top 0.1%,central,159,,5.83,201237105,,curve through the tenths and the 99th percentile
+2003,families,group,top 0.01%,central,16,,1.76,611746056,,curve through the tenths and the 99th percentile
+2003,families,group,top 10%,low,15868,,56.98,18279374,,published tenth
+2003,families,group,top 5%,low,7934,,39.4,27087280,,curve through the tenths and the 99th percentile
+2003,families,group,top 1%,low,1587,,16.61,54941012,,curve through the tenths and the 99th percentile
+2003,families,group,top 0.1%,low,159,,4.97,164519934,,curve through the tenths and the 99th percentile
+2003,families,group,top 0.01%,low,16,,1.49,492652165,,curve through the tenths and the 99th percentile
+2003,families,group,top 10%,list,15868,,57.97,18459731,,published tenth
+2003,families,group,top 5%,list,7934,,40.86,28383678,,curve through the tenths and the 99th percentile
+2003,families,group,top 1%,list,1587,,17.67,60329920,,curve through the tenths and the 99th percentile
+2003,families,group,top 0.1%,list,159,,5.37,186009118,,curve through the tenths and the 99th percentile
+2003,families,group,top 0.01%,list,16,,1.62,562353357,,curve through the tenths and the 99th percentile
+2004,adults,group,top 10%,central,21986,,53.01,14508802,,curve through the tenths and the 99th percentile
+2004,adults,group,top 5%,central,10993,,37.07,20506803,,curve through the tenths and the 99th percentile
+2004,adults,group,top 1%,central,2199,,16.3,44899676,,curve through the tenths and the 99th percentile
+2004,adults,group,top 0.1%,central,220,,4.95,139078457,,curve through the tenths and the 99th percentile
+2004,adults,group,top 0.01%,central,22,,1.48,416987082,,curve through the tenths and the 99th percentile
+2004,adults,group,top 10%,low,21986,,52.2,14364181,,curve through the tenths and the 99th percentile
+2004,adults,group,top 5%,low,10993,,35.93,20225131,,curve through the tenths and the 99th percentile
+2004,adults,group,top 1%,low,2199,,15.07,41936940,,curve through the tenths and the 99th percentile
+2004,adults,group,top 0.1%,low,220,,4.47,122189381,,curve through the tenths and the 99th percentile
+2004,adults,group,top 0.01%,low,22,,1.33,363554138,,curve through the tenths and the 99th percentile
+2004,adults,group,top 10%,list,21986,,52.92,14683631,,curve through the tenths and the 99th percentile
+2004,adults,group,top 5%,list,10993,,36.73,20881363,,curve through the tenths and the 99th percentile
+2004,adults,group,top 1%,list,2199,,15.67,44426391,,curve through the tenths and the 99th percentile
+2004,adults,group,top 0.1%,list,220,,4.69,131950626,,curve through the tenths and the 99th percentile
+2004,adults,group,top 0.01%,list,22,,1.4,394542180,,curve through the tenths and the 99th percentile
+2004,families,group,top 10%,central,16079,,57.85,20973930,,published tenth
+2004,families,group,top 5%,central,8040,,40.6,30987712,,curve through the tenths and the 99th percentile
+2004,families,group,top 1%,central,1608,,18.12,62862095,,curve through the tenths and the 99th percentile
+2004,families,group,top 0.1%,central,161,,5.48,209083616,,curve through the tenths and the 99th percentile
+2004,families,group,top 0.01%,central,16,,1.64,628458083,,curve through the tenths and the 99th percentile
+2004,families,group,top 10%,low,16079,,57.21,20854050,,published tenth
+2004,families,group,top 5%,low,8040,,39.49,30704752,,curve through the tenths and the 99th percentile
+2004,families,group,top 1%,low,1608,,16.6,61687739,,curve through the tenths and the 99th percentile
+2004,families,group,top 0.1%,low,161,,4.94,183911686,,curve through the tenths and the 99th percentile
+2004,families,group,top 0.01%,low,16,,1.47,547198567,,curve through the tenths and the 99th percentile
+2004,families,group,top 10%,list,16079,,57.85,20973930,,published tenth
+2004,families,group,top 5%,list,8040,,40.41,31594110,,curve through the tenths and the 99th percentile
+2004,families,group,top 1%,list,1608,,17.27,65378806,,curve through the tenths and the 99th percentile
+2004,families,group,top 0.1%,list,161,,5.19,198655140,,curve through the tenths and the 99th percentile
+2004,families,group,top 0.01%,list,16,,1.55,594793085,,curve through the tenths and the 99th percentile
+2005,adults,group,top 10%,central,22630,,50.42,18913928,,curve through the tenths and the 99th percentile
+2005,adults,group,top 5%,central,11315,,34.43,26553928,,curve through the tenths and the 99th percentile
+2005,adults,group,top 1%,central,2263,,14.17,54128714,,curve through the tenths and the 99th percentile
+2005,adults,group,top 0.1%,central,226,,4.07,153292412,,curve through the tenths and the 99th percentile
+2005,adults,group,top 0.01%,central,23,,1.17,441081285,,curve through the tenths and the 99th percentile
+2005,adults,group,top 10%,low,22630,,50.19,18875607,,curve through the tenths and the 99th percentile
+2005,adults,group,top 5%,low,11315,,34.11,26460699,,curve through the tenths and the 99th percentile
+2005,adults,group,top 1%,low,2263,,13.85,53254704,,curve through the tenths and the 99th percentile
+2005,adults,group,top 0.1%,low,226,,3.94,147578736,,curve through the tenths and the 99th percentile
+2005,adults,group,top 0.01%,low,23,,1.13,423598039,,curve through the tenths and the 99th percentile
+2005,adults,group,top 10%,list,22630,,50.39,18958337,,curve through the tenths and the 99th percentile
+2005,adults,group,top 5%,list,11315,,34.33,26666769,,curve through the tenths and the 99th percentile
+2005,adults,group,top 1%,list,2263,,14.0,53942260,,curve through the tenths and the 99th percentile
+2005,adults,group,top 0.1%,list,226,,4.0,150766745,,curve through the tenths and the 99th percentile
+2005,adults,group,top 0.01%,list,23,,1.15,433353009,,curve through the tenths and the 99th percentile
+2005,families,group,top 10%,central,16657,,55.83,27203454,,published tenth
+2005,families,group,top 5%,central,8328,,38.34,40584823,,curve through the tenths and the 99th percentile
+2005,families,group,top 1%,central,1666,,15.76,80492354,,curve through the tenths and the 99th percentile
+2005,families,group,top 0.1%,central,167,,4.55,233205076,,curve through the tenths and the 99th percentile
+2005,families,group,top 0.01%,central,17,,1.31,671539290,,curve through the tenths and the 99th percentile
+2005,families,group,top 10%,low,16657,,55.64,27187330,,published tenth
+2005,families,group,top 5%,low,8328,,38.03,40488367,,curve through the tenths and the 99th percentile
+2005,families,group,top 1%,low,1666,,15.36,78311403,,curve through the tenths and the 99th percentile
+2005,families,group,top 0.1%,low,167,,4.41,224778702,,curve through the tenths and the 99th percentile
+2005,families,group,top 0.01%,low,17,,1.27,645186562,,curve through the tenths and the 99th percentile
+2005,families,group,top 10%,list,16657,,55.83,27203454,,published tenth
+2005,families,group,top 5%,list,8328,,38.29,40805380,,curve through the tenths and the 99th percentile
+2005,families,group,top 1%,list,1666,,15.53,79528289,,curve through the tenths and the 99th percentile
+2005,families,group,top 0.1%,list,167,,4.47,229480291,,curve through the tenths and the 99th percentile
+2005,families,group,top 0.01%,list,17,,1.28,659890358,,curve through the tenths and the 99th percentile
+2006,adults,group,top 10%,central,23690,,57.19,21355373,,curve through the tenths and the 99th percentile
+2006,adults,group,top 5%,central,11845,,41.34,30914235,,curve through the tenths and the 99th percentile
+2006,adults,group,top 1%,central,2369,,19.72,75504851,,curve through the tenths and the 99th percentile
+2006,adults,group,top 0.1%,central,237,,6.37,256668965,,curve through the tenths and the 99th percentile
+2006,adults,group,top 0.01%,central,24,,1.99,812327819,,curve through the tenths and the 99th percentile
+2006,adults,group,top 10%,low,23690,,54.83,20857001,,curve through the tenths and the 99th percentile
+2006,adults,group,top 5%,low,11845,,37.99,29992506,,curve through the tenths and the 99th percentile
+2006,adults,group,top 1%,low,2369,,16.13,62702947,,curve through the tenths and the 99th percentile
+2006,adults,group,top 0.1%,low,237,,4.94,186226860,,curve through the tenths and the 99th percentile
+2006,adults,group,top 0.01%,low,24,,1.53,571565818,,curve through the tenths and the 99th percentile
+2006,adults,group,top 10%,list,23690,,56.93,22043895,,curve through the tenths and the 99th percentile
+2006,adults,group,top 5%,list,11845,,40.35,32878191,,curve through the tenths and the 99th percentile
+2006,adults,group,top 1%,list,2369,,17.78,73004369,,curve through the tenths and the 99th percentile
+2006,adults,group,top 0.1%,list,237,,5.58,226845695,,curve through the tenths and the 99th percentile
+2006,adults,group,top 0.01%,list,24,,1.74,708459999,,curve through the tenths and the 99th percentile
+2006,families,group,top 10%,central,17617,,62.45,29424492,,published tenth
+2006,families,group,top 5%,central,8809,,45.45,46487454,,curve through the tenths and the 99th percentile
+2006,families,group,top 1%,central,1762,,22.17,94011654,,curve through the tenths and the 99th percentile
+2006,families,group,top 0.1%,central,176,,7.09,383296076,,curve through the tenths and the 99th percentile
+2006,families,group,top 0.01%,central,18,,2.22,1210721436,,curve through the tenths and the 99th percentile
+2006,families,group,top 10%,low,17617,,60.56,29058770,,published tenth
+2006,families,group,top 5%,low,8809,,42.27,45257323,,curve through the tenths and the 99th percentile
+2006,families,group,top 1%,low,1762,,17.8,89422819,,curve through the tenths and the 99th percentile
+2006,families,group,top 0.1%,low,176,,5.5,276398652,,curve through the tenths and the 99th percentile
+2006,families,group,top 0.01%,low,18,,1.7,854117529,,curve through the tenths and the 99th percentile
+2006,families,group,top 10%,list,17617,,62.45,29437124,,published tenth
+2006,families,group,top 5%,list,8809,,44.89,49232649,,curve through the tenths and the 99th percentile
+2006,families,group,top 1%,list,1762,,19.63,104252235,,curve through the tenths and the 99th percentile
+2006,families,group,top 0.1%,list,176,,6.2,337179154,,curve through the tenths and the 99th percentile
+2006,families,group,top 0.01%,list,18,,1.93,1056877929,,curve through the tenths and the 99th percentile
+2007,adults,group,top 10%,central,24387,,57.38,24127509,,curve through the tenths and the 99th percentile
+2007,adults,group,top 5%,central,12193,,40.57,35443871,,curve through the tenths and the 99th percentile
+2007,adults,group,top 1%,central,2439,,18.11,77548729,,curve through the tenths and the 99th percentile
+2007,adults,group,top 0.1%,central,244,,5.9,248484043,,curve through the tenths and the 99th percentile
+2007,adults,group,top 0.01%,central,24,,1.92,810591197,,curve through the tenths and the 99th percentile
+2007,adults,group,top 10%,low,24387,,57.0,24021870,,curve through the tenths and the 99th percentile
+2007,adults,group,top 5%,low,12193,,40.01,35229205,,curve through the tenths and the 99th percentile
+2007,adults,group,top 1%,low,2439,,17.52,75043790,,curve through the tenths and the 99th percentile
+2007,adults,group,top 0.1%,low,244,,5.65,234686034,,curve through the tenths and the 99th percentile
+2007,adults,group,top 0.01%,low,24,,1.84,763369222,,curve through the tenths and the 99th percentile
+2007,adults,group,top 10%,list,24387,,57.33,24256392,,curve through the tenths and the 99th percentile
+2007,adults,group,top 5%,list,12193,,40.4,35770306,,curve through the tenths and the 99th percentile
+2007,adults,group,top 1%,list,2439,,17.8,77179833,,curve through the tenths and the 99th percentile
+2007,adults,group,top 0.1%,list,244,,5.76,242640481,,curve through the tenths and the 99th percentile
+2007,adults,group,top 0.01%,list,24,,1.88,790592329,,curve through the tenths and the 99th percentile
+2007,families,group,top 10%,central,18201,,63.08,32908505,,published tenth
+2007,families,group,top 5%,central,9101,,44.98,53130653,,curve through the tenths and the 99th percentile
+2007,families,group,top 1%,central,1820,,20.0,107246180,,curve through the tenths and the 99th percentile
+2007,families,group,top 0.1%,central,182,,6.55,365889959,,curve through the tenths and the 99th percentile
+2007,families,group,top 0.01%,central,18,,2.13,1194821242,,curve through the tenths and the 99th percentile
+2007,families,group,top 10%,low,18201,,62.78,32845795,,published tenth
+2007,families,group,top 5%,low,9101,,44.45,52901865,,curve through the tenths and the 99th percentile
+2007,families,group,top 1%,low,1820,,19.26,106406232,,curve through the tenths and the 99th percentile
+2007,families,group,top 0.1%,low,182,,6.27,346088098,,curve through the tenths and the 99th percentile
+2007,families,group,top 0.01%,low,18,,2.04,1125729543,,curve through the tenths and the 99th percentile
+2007,families,group,top 10%,list,18201,,63.08,32909399,,published tenth
+2007,families,group,top 5%,list,9101,,44.88,53631869,,curve through the tenths and the 99th percentile
+2007,families,group,top 1%,list,1820,,19.57,109086284,,curve through the tenths and the 99th percentile
+2007,families,group,top 0.1%,list,182,,6.39,357503719,,curve through the tenths and the 99th percentile
+2007,families,group,top 0.01%,list,18,,2.08,1165560379,,curve through the tenths and the 99th percentile
+2008,adults,group,top 10%,central,25130,,65.34,25178162,,curve through the tenths and the 99th percentile
+2008,adults,group,top 5%,central,12565,,46.54,37526617,,curve through the tenths and the 99th percentile
+2008,adults,group,top 1%,central,2513,,20.95,82825790,,curve through the tenths and the 99th percentile
+2008,adults,group,top 0.1%,central,251,,7.0,269161567,,curve through the tenths and the 99th percentile
+2008,adults,group,top 0.01%,central,25,,2.36,900917030,,curve through the tenths and the 99th percentile
+2008,adults,group,top 10%,low,25130,,65.34,25178162,,curve through the tenths and the 99th percentile
+2008,adults,group,top 5%,low,12565,,46.54,37526617,,curve through the tenths and the 99th percentile
+2008,adults,group,top 1%,low,2513,,20.95,82825790,,curve through the tenths and the 99th percentile
+2008,adults,group,top 0.1%,low,251,,7.0,269161567,,curve through the tenths and the 99th percentile
+2008,adults,group,top 0.01%,low,25,,2.36,900917030,,curve through the tenths and the 99th percentile
+2008,adults,group,top 10%,list,25130,,65.34,25178162,,curve through the tenths and the 99th percentile
+2008,adults,group,top 5%,list,12565,,46.54,37526617,,curve through the tenths and the 99th percentile
+2008,adults,group,top 1%,list,2513,,20.95,82825790,,curve through the tenths and the 99th percentile
+2008,adults,group,top 0.1%,list,251,,7.0,269161567,,curve through the tenths and the 99th percentile
+2008,adults,group,top 0.01%,list,25,,2.36,900917030,,curve through the tenths and the 99th percentile
+2008,families,group,top 10%,central,18801,,70.52,34345529,,published tenth
+2008,families,group,top 5%,central,9401,,50.42,55172132,,curve through the tenths and the 99th percentile
+2008,families,group,top 1%,central,1880,,22.58,115026017,,curve through the tenths and the 99th percentile
+2008,families,group,top 0.1%,central,188,,7.6,387370147,,curve through the tenths and the 99th percentile
+2008,families,group,top 0.01%,central,19,,2.56,1303676432,,curve through the tenths and the 99th percentile
+2008,families,group,top 10%,low,18801,,70.52,34345529,,published tenth
+2008,families,group,top 5%,low,9401,,50.42,55172132,,curve through the tenths and the 99th percentile
+2008,families,group,top 1%,low,1880,,22.58,115026017,,curve through the tenths and the 99th percentile
+2008,families,group,top 0.1%,low,188,,7.6,387370147,,curve through the tenths and the 99th percentile
+2008,families,group,top 0.01%,low,19,,2.56,1303676432,,curve through the tenths and the 99th percentile
+2008,families,group,top 10%,list,18801,,70.52,34345529,,published tenth
+2008,families,group,top 5%,list,9401,,50.42,55172132,,curve through the tenths and the 99th percentile
+2008,families,group,top 1%,list,1880,,22.58,115026017,,curve through the tenths and the 99th percentile
+2008,families,group,top 0.1%,list,188,,7.6,387370147,,curve through the tenths and the 99th percentile
+2008,families,group,top 0.01%,list,19,,2.56,1303676432,,curve through the tenths and the 99th percentile
+2009,adults,group,top 10%,central,24854,,72.53,25321354,,curve through the tenths and the 99th percentile
+2009,adults,group,top 5%,central,12427,,52.29,37980301,,curve through the tenths and the 99th percentile
+2009,adults,group,top 1%,central,2485,,24.31,86315143,,curve through the tenths and the 99th percentile
+2009,adults,group,top 0.1%,central,249,,8.39,292491045,,curve through the tenths and the 99th percentile
+2009,adults,group,top 0.01%,central,25,,2.9,1011406424,,curve through the tenths and the 99th percentile
+2009,adults,group,top 10%,low,24854,,72.53,25321354,,curve through the tenths and the 99th percentile
+2009,adults,group,top 5%,low,12427,,52.29,37980301,,curve through the tenths and the 99th percentile
+2009,adults,group,top 1%,low,2485,,24.31,86315143,,curve through the tenths and the 99th percentile
+2009,adults,group,top 0.1%,low,249,,8.39,292491045,,curve through the tenths and the 99th percentile
+2009,adults,group,top 0.01%,low,25,,2.9,1011406424,,curve through the tenths and the 99th percentile
+2009,adults,group,top 10%,list,24854,,72.53,25321354,,curve through the tenths and the 99th percentile
+2009,adults,group,top 5%,list,12427,,52.29,37980301,,curve through the tenths and the 99th percentile
+2009,adults,group,top 1%,list,2485,,24.31,86315143,,curve through the tenths and the 99th percentile
+2009,adults,group,top 0.1%,list,249,,8.39,292491045,,curve through the tenths and the 99th percentile
+2009,adults,group,top 0.01%,list,25,,2.9,1011406424,,curve through the tenths and the 99th percentile
+2009,families,group,top 10%,central,18477,,77.11,35344199,,published tenth
+2009,families,group,top 5%,central,9238,,55.56,55306797,,curve through the tenths and the 99th percentile
+2009,families,group,top 1%,central,1848,,25.92,122727922,,curve through the tenths and the 99th percentile
+2009,families,group,top 0.1%,central,185,,8.96,424381569,,curve through the tenths and the 99th percentile
+2009,families,group,top 0.01%,central,18,,3.1,1467471407,,curve through the tenths and the 99th percentile
+2009,families,group,top 10%,low,18477,,77.11,35344199,,published tenth
+2009,families,group,top 5%,low,9238,,55.56,55306797,,curve through the tenths and the 99th percentile
+2009,families,group,top 1%,low,1848,,25.92,122727922,,curve through the tenths and the 99th percentile
+2009,families,group,top 0.1%,low,185,,8.96,424381569,,curve through the tenths and the 99th percentile
+2009,families,group,top 0.01%,low,18,,3.1,1467471407,,curve through the tenths and the 99th percentile
+2009,families,group,top 10%,list,18477,,77.11,35344199,,published tenth
+2009,families,group,top 5%,list,9238,,55.56,55306797,,curve through the tenths and the 99th percentile
+2009,families,group,top 1%,list,1848,,25.92,122727922,,curve through the tenths and the 99th percentile
+2009,families,group,top 0.1%,list,185,,8.96,424381569,,curve through the tenths and the 99th percentile
+2009,families,group,top 0.01%,list,18,,3.1,1467471407,,curve through the tenths and the 99th percentile
+2010,adults,group,top 10%,central,24978,,81.79,23252812,,curve through the tenths and the 99th percentile
+2010,adults,group,top 5%,central,12489,,59.72,35539802,,curve through the tenths and the 99th percentile
+2010,adults,group,top 1%,central,2498,,28.49,83379902,,curve through the tenths and the 99th percentile
+2010,adults,group,top 0.1%,central,250,,10.06,294936418,,curve through the tenths and the 99th percentile
+2010,adults,group,top 0.01%,central,25,,3.52,1034816365,,curve through the tenths and the 99th percentile
+2010,adults,group,top 10%,low,24978,,81.73,23119314,,curve through the tenths and the 99th percentile
+2010,adults,group,top 5%,low,12489,,59.15,35205737,,curve through the tenths and the 99th percentile
+2010,adults,group,top 1%,low,2498,,27.53,80557872,,curve through the tenths and the 99th percentile
+2010,adults,group,top 0.1%,low,250,,9.6,274932987,,curve through the tenths and the 99th percentile
+2010,adults,group,top 0.01%,low,25,,3.36,957339583,,curve through the tenths and the 99th percentile
+2010,adults,group,top 10%,list,24978,,81.72,23378850,,curve through the tenths and the 99th percentile
+2010,adults,group,top 5%,list,12489,,59.45,35941905,,curve through the tenths and the 99th percentile
+2010,adults,group,top 1%,list,2498,,27.92,83177533,,curve through the tenths and the 99th percentile
+2010,adults,group,top 0.1%,list,250,,9.78,287380905,,curve through the tenths and the 99th percentile
+2010,adults,group,top 0.01%,list,25,,3.42,1005552545,,curve through the tenths and the 99th percentile
+2010,families,group,top 10%,central,18591,,86.19,31978640,,published tenth
+2010,families,group,top 5%,central,9296,,62.89,51410385,,curve through the tenths and the 99th percentile
+2010,families,group,top 1%,central,1859,,30.21,112083497,,curve through the tenths and the 99th percentile
+2010,families,group,top 0.1%,central,186,,10.64,417247313,,curve through the tenths and the 99th percentile
+2010,families,group,top 0.01%,central,19,,3.73,1465971890,,curve through the tenths and the 99th percentile
+2010,families,group,top 10%,low,18591,,86.27,31909698,,published tenth
+2010,families,group,top 5%,low,9296,,62.37,50934275,,curve through the tenths and the 99th percentile
+2010,families,group,top 1%,low,1859,,29.03,110716552,,curve through the tenths and the 99th percentile
+2010,families,group,top 0.1%,low,186,,10.15,387943208,,curve through the tenths and the 99th percentile
+2010,families,group,top 0.01%,low,19,,3.55,1356921453,,curve through the tenths and the 99th percentile
+2010,families,group,top 10%,list,18591,,86.19,31982053,,published tenth
+2010,families,group,top 5%,list,9296,,62.73,52060847,,curve through the tenths and the 99th percentile
+2010,families,group,top 1%,list,1859,,29.45,114754286,,curve through the tenths and the 99th percentile
+2010,families,group,top 0.1%,list,186,,10.35,406178835,,curve through the tenths and the 99th percentile
+2010,families,group,top 0.01%,list,19,,3.62,1424782358,,curve through the tenths and the 99th percentile
+2011,adults,group,top 10%,central,23229,,66.79,25742197,,curve through the tenths and the 99th percentile
+2011,adults,group,top 5%,central,11615,,47.06,38109877,,curve through the tenths and the 99th percentile
+2011,adults,group,top 1%,central,2323,,20.58,82316299,,curve through the tenths and the 99th percentile
+2011,adults,group,top 0.1%,central,232,,6.55,255963598,,curve through the tenths and the 99th percentile
+2011,adults,group,top 0.01%,central,23,,2.09,818420643,,curve through the tenths and the 99th percentile
+2011,adults,group,top 10%,low,23229,,66.74,25725677,,curve through the tenths and the 99th percentile
+2011,adults,group,top 5%,low,11615,,46.97,38105761,,curve through the tenths and the 99th percentile
+2011,adults,group,top 1%,low,2323,,20.46,82084582,,curve through the tenths and the 99th percentile
+2011,adults,group,top 0.1%,low,232,,6.49,253224358,,curve through the tenths and the 99th percentile
+2011,adults,group,top 0.01%,low,23,,2.07,809204055,,curve through the tenths and the 99th percentile
+2011,adults,group,top 10%,list,23229,,66.78,25777644,,curve through the tenths and the 99th percentile
+2011,adults,group,top 5%,list,11615,,47.03,38118710,,curve through the tenths and the 99th percentile
+2011,adults,group,top 1%,list,2323,,20.51,82397359,,curve through the tenths and the 99th percentile
+2011,adults,group,top 0.1%,list,232,,6.52,254827311,,curve through the tenths and the 99th percentile
+2011,adults,group,top 0.01%,list,23,,2.08,814597435,,curve through the tenths and the 99th percentile
+2011,families,group,top 10%,central,17101,,71.7,36242513,,published tenth
+2011,families,group,top 5%,central,8551,,50.59,56734396,,curve through the tenths and the 99th percentile
+2011,families,group,top 1%,central,1710,,22.04,117194068,,curve through the tenths and the 99th percentile
+2011,families,group,top 0.1%,central,171,,7.05,375431642,,curve through the tenths and the 99th percentile
+2011,families,group,top 0.01%,central,17,,2.25,1200655935,,curve through the tenths and the 99th percentile
+2011,families,group,top 10%,low,17101,,71.67,36242435,,published tenth
+2011,families,group,top 5%,low,8551,,50.5,56690004,,curve through the tenths and the 99th percentile
+2011,families,group,top 1%,low,1710,,21.89,116261401,,curve through the tenths and the 99th percentile
+2011,families,group,top 0.1%,low,171,,7.0,371525068,,curve through the tenths and the 99th percentile
+2011,families,group,top 0.01%,low,17,,2.24,1187245942,,curve through the tenths and the 99th percentile
+2011,families,group,top 10%,list,17101,,71.7,36242680,,published tenth
+2011,families,group,top 5%,list,8551,,50.57,56829652,,curve through the tenths and the 99th percentile
+2011,families,group,top 1%,list,1710,,21.95,116807181,,curve through the tenths and the 99th percentile
+2011,families,group,top 0.1%,list,171,,7.02,373811124,,curve through the tenths and the 99th percentile
+2011,families,group,top 0.01%,list,17,,2.24,1195093226,,curve through the tenths and the 99th percentile
+2012,adults,group,top 10%,central,23559,,64.15,27591422,,curve through the tenths and the 99th percentile
+2012,adults,group,top 5%,central,11780,,45.31,40445073,,curve through the tenths and the 99th percentile
+2012,adults,group,top 1%,central,2356,,20.03,89278472,,curve through the tenths and the 99th percentile
+2012,adults,group,top 0.1%,central,236,,6.26,280059865,,curve through the tenths and the 99th percentile
+2012,adults,group,top 0.01%,central,24,,1.93,871696442,,curve through the tenths and the 99th percentile
+2012,adults,group,top 10%,low,23559,,63.56,27379157,,curve through the tenths and the 99th percentile
+2012,adults,group,top 5%,low,11780,,44.28,40115383,,curve through the tenths and the 99th percentile
+2012,adults,group,top 1%,low,2356,,18.82,84391795,,curve through the tenths and the 99th percentile
+2012,adults,group,top 0.1%,low,236,,5.74,251747510,,curve through the tenths and the 99th percentile
+2012,adults,group,top 0.01%,low,24,,1.77,773969976,,curve through the tenths and the 99th percentile
+2012,adults,group,top 10%,list,23559,,64.07,27868474,,curve through the tenths and the 99th percentile
+2012,adults,group,top 5%,list,11780,,44.96,41179094,,curve through the tenths and the 99th percentile
+2012,adults,group,top 1%,list,2356,,19.37,88674957,,curve through the tenths and the 99th percentile
+2012,adults,group,top 0.1%,list,236,,5.97,268131751,,curve through the tenths and the 99th percentile
+2012,adults,group,top 0.01%,list,24,,1.84,830501144,,curve through the tenths and the 99th percentile
+2012,families,group,top 10%,central,17381,,69.04,39045338,,published tenth
+2012,families,group,top 5%,central,8691,,48.81,60079658,,curve through the tenths and the 99th percentile
+2012,families,group,top 1%,central,1738,,21.76,131012171,,curve through the tenths and the 99th percentile
+2012,families,group,top 0.1%,central,174,,6.78,413465731,,curve through the tenths and the 99th percentile
+2012,families,group,top 0.01%,central,17,,2.09,1281838076,,curve through the tenths and the 99th percentile
+2012,families,group,top 10%,low,17381,,68.61,38899187,,published tenth
+2012,families,group,top 5%,low,8691,,47.82,59585922,,curve through the tenths and the 99th percentile
+2012,families,group,top 1%,low,1738,,20.23,120254834,,curve through the tenths and the 99th percentile
+2012,families,group,top 0.1%,low,174,,6.22,369710234,,curve through the tenths and the 99th percentile
+2012,families,group,top 0.01%,low,17,,1.91,1136633374,,curve through the tenths and the 99th percentile
+2012,families,group,top 10%,list,17381,,69.04,39051091,,published tenth
+2012,families,group,top 5%,list,8691,,48.61,61161110,,curve through the tenths and the 99th percentile
+2012,families,group,top 1%,list,1738,,20.84,126457174,,curve through the tenths and the 99th percentile
+2012,families,group,top 0.1%,list,174,,6.46,394938271,,curve through the tenths and the 99th percentile
+2012,families,group,top 0.01%,list,17,,1.99,1220353818,,curve through the tenths and the 99th percentile
+2013,adults,group,top 10%,central,23954,,62.24,28498022,,curve through the tenths and the 99th percentile
+2013,adults,group,top 5%,central,11977,,43.61,41506451,,curve through the tenths and the 99th percentile
+2013,adults,group,top 1%,central,2395,,18.9,89450008,,curve through the tenths and the 99th percentile
+2013,adults,group,top 0.1%,central,240,,5.79,272947611,,curve through the tenths and the 99th percentile
+2013,adults,group,top 0.01%,central,24,,1.76,834466449,,curve through the tenths and the 99th percentile
+2013,adults,group,top 10%,low,23954,,61.83,28373333,,curve through the tenths and the 99th percentile
+2013,adults,group,top 5%,low,11977,,42.94,41229711,,curve through the tenths and the 99th percentile
+2013,adults,group,top 1%,low,2395,,18.13,86397172,,curve through the tenths and the 99th percentile
+2013,adults,group,top 0.1%,low,240,,5.47,254747310,,curve through the tenths and the 99th percentile
+2013,adults,group,top 0.01%,low,24,,1.66,772266132,,curve through the tenths and the 99th percentile
+2013,adults,group,top 10%,list,23954,,62.18,28701019,,curve through the tenths and the 99th percentile
+2013,adults,group,top 5%,list,11977,,43.39,41885933,,curve through the tenths and the 99th percentile
+2013,adults,group,top 1%,list,2395,,18.49,89319609,,curve through the tenths and the 99th percentile
+2013,adults,group,top 0.1%,list,240,,5.61,265295659,,curve through the tenths and the 99th percentile
+2013,adults,group,top 0.01%,list,24,,1.7,808315571,,curve through the tenths and the 99th percentile
+2013,families,group,top 10%,central,17711,,67.25,40790157,,published tenth
+2013,families,group,top 5%,central,8856,,47.11,61742568,,curve through the tenths and the 99th percentile
+2013,families,group,top 1%,central,1771,,20.56,123868770,,curve through the tenths and the 99th percentile
+2013,families,group,top 0.1%,central,177,,6.29,400292824,,curve through the tenths and the 99th percentile
+2013,families,group,top 0.01%,central,18,,1.91,1220513292,,curve through the tenths and the 99th percentile
+2013,families,group,top 10%,low,17711,,66.94,40715603,,published tenth
+2013,families,group,top 5%,low,8856,,46.47,61420645,,curve through the tenths and the 99th percentile
+2013,families,group,top 1%,low,1771,,19.59,122597337,,curve through the tenths and the 99th percentile
+2013,families,group,top 0.1%,low,177,,5.94,372113888,,curve through the tenths and the 99th percentile
+2013,families,group,top 0.01%,low,18,,1.8,1128062756,,curve through the tenths and the 99th percentile
+2013,families,group,top 10%,list,17711,,67.25,40793844,,published tenth
+2013,families,group,top 5%,list,8856,,46.99,62442692,,curve through the tenths and the 99th percentile
+2013,families,group,top 1%,list,1771,,19.99,126633906,,curve through the tenths and the 99th percentile
+2013,families,group,top 0.1%,list,177,,6.09,388445555,,curve through the tenths and the 99th percentile
+2013,families,group,top 0.01%,list,18,,1.85,1181644315,,curve through the tenths and the 99th percentile
+2014,adults,group,top 10%,central,24417,,59.61,30436874,,curve through the tenths and the 99th percentile
+2014,adults,group,top 5%,central,12209,,41.98,43998393,,curve through the tenths and the 99th percentile
+2014,adults,group,top 1%,central,2442,,18.55,96985421,,curve through the tenths and the 99th percentile
+2014,adults,group,top 0.1%,central,244,,5.75,303798806,,curve through the tenths and the 99th percentile
+2014,adults,group,top 0.01%,central,24,,1.76,930526926,,curve through the tenths and the 99th percentile
+2014,adults,group,top 10%,low,24417,,58.91,30165424,,curve through the tenths and the 99th percentile
+2014,adults,group,top 5%,low,12209,,40.93,43645526,,curve through the tenths and the 99th percentile
+2014,adults,group,top 1%,low,2442,,17.39,91691948,,curve through the tenths and the 99th percentile
+2014,adults,group,top 0.1%,low,244,,5.27,273275250,,curve through the tenths and the 99th percentile
+2014,adults,group,top 0.01%,low,24,,1.6,826343618,,curve through the tenths and the 99th percentile
+2014,adults,group,top 10%,list,24417,,59.53,30732605,,curve through the tenths and the 99th percentile
+2014,adults,group,top 5%,list,12209,,41.66,44755286,,curve through the tenths and the 99th percentile
+2014,adults,group,top 1%,list,2442,,17.95,96106272,,curve through the tenths and the 99th percentile
+2014,adults,group,top 0.1%,list,244,,5.49,290762497,,curve through the tenths and the 99th percentile
+2014,adults,group,top 0.01%,list,24,,1.67,887541311,,curve through the tenths and the 99th percentile
+2014,families,group,top 10%,central,18117,,64.65,43510161,,published tenth
+2014,families,group,top 5%,central,9058,,45.56,65449022,,curve through the tenths and the 99th percentile
+2014,families,group,top 1%,central,1812,,20.39,144090966,,curve through the tenths and the 99th percentile
+2014,families,group,top 0.1%,central,181,,6.29,450096366,,curve through the tenths and the 99th percentile
+2014,families,group,top 0.01%,central,18,,1.92,1381605362,,curve through the tenths and the 99th percentile
+2014,families,group,top 10%,low,18117,,64.1,43377353,,published tenth
+2014,families,group,top 5%,low,9058,,44.54,64925252,,curve through the tenths and the 99th percentile
+2014,families,group,top 1%,low,1812,,18.94,132541727,,curve through the tenths and the 99th percentile
+2014,families,group,top 0.1%,low,181,,5.77,403469386,,curve through the tenths and the 99th percentile
+2014,families,group,top 0.01%,low,18,,1.76,1228198463,,curve through the tenths and the 99th percentile
+2014,families,group,top 10%,list,18117,,64.65,43510161,,published tenth
+2014,families,group,top 5%,list,9058,,45.38,66566900,,curve through the tenths and the 99th percentile
+2014,families,group,top 1%,list,1812,,19.57,139325796,,curve through the tenths and the 99th percentile
+2014,families,group,top 0.1%,list,181,,6.01,430858261,,curve through the tenths and the 99th percentile
+2014,families,group,top 0.01%,list,18,,1.83,1318310291,,curve through the tenths and the 99th percentile
+2015,adults,group,top 10%,central,24746,,56.15,33389587,,curve through the tenths and the 99th percentile
+2015,adults,group,top 5%,central,12373,,39.36,47836627,,curve through the tenths and the 99th percentile
+2015,adults,group,top 1%,central,2475,,17.23,105007210,,curve through the tenths and the 99th percentile
+2015,adults,group,top 0.1%,central,247,,5.26,323479331,,curve through the tenths and the 99th percentile
+2015,adults,group,top 0.01%,central,25,,1.59,980201508,,curve through the tenths and the 99th percentile
+2015,adults,group,top 10%,low,24746,,55.33,33146123,,curve through the tenths and the 99th percentile
+2015,adults,group,top 5%,low,12373,,38.2,47471544,,curve through the tenths and the 99th percentile
+2015,adults,group,top 1%,low,2475,,16.02,98411150,,curve through the tenths and the 99th percentile
+2015,adults,group,top 0.1%,low,247,,4.78,287114431,,curve through the tenths and the 99th percentile
+2015,adults,group,top 0.01%,low,25,,1.43,860972120,,curve through the tenths and the 99th percentile
+2015,adults,group,top 10%,list,24746,,56.06,33758604,,curve through the tenths and the 99th percentile
+2015,adults,group,top 5%,list,12373,,39.02,48767609,,curve through the tenths and the 99th percentile
+2015,adults,group,top 1%,list,2475,,16.61,103583641,,curve through the tenths and the 99th percentile
+2015,adults,group,top 0.1%,list,247,,5.0,308775355,,curve through the tenths and the 99th percentile
+2015,adults,group,top 0.01%,list,25,,1.5,929824814,,curve through the tenths and the 99th percentile
+2015,families,group,top 10%,central,18397,,61.36,47631113,,published tenth
+2015,families,group,top 5%,central,9198,,43.12,71811259,,curve through the tenths and the 99th percentile
+2015,families,group,top 1%,central,1840,,19.1,156471455,,curve through the tenths and the 99th percentile
+2015,families,group,top 0.1%,central,184,,5.81,482711833,,curve through the tenths and the 99th percentile
+2015,families,group,top 0.01%,central,18,,1.75,1461011213,,curve through the tenths and the 99th percentile
+2015,families,group,top 10%,low,18397,,60.7,47471544,,published tenth
+2015,families,group,top 5%,low,9198,,42.0,71197699,,curve through the tenths and the 99th percentile
+2015,families,group,top 1%,low,1840,,17.59,142879043,,curve through the tenths and the 99th percentile
+2015,families,group,top 0.1%,low,184,,5.28,428452419,,curve through the tenths and the 99th percentile
+2015,families,group,top 0.01%,low,18,,1.58,1284803367,,curve through the tenths and the 99th percentile
+2015,families,group,top 10%,list,18397,,61.36,47631113,,published tenth
+2015,families,group,top 5%,list,9198,,42.93,73152269,,curve through the tenths and the 99th percentile
+2015,families,group,top 1%,list,1840,,18.25,150728401,,curve through the tenths and the 99th percentile
+2015,families,group,top 0.1%,list,184,,5.52,459786194,,curve through the tenths and the 99th percentile
+2015,families,group,top 0.01%,list,18,,1.66,1386560032,,curve through the tenths and the 99th percentile
+2016,adults,group,top 10%,central,25244,,54.06,36174942,,curve through the tenths and the 99th percentile
+2016,adults,group,top 5%,central,12622,,37.73,51517372,,curve through the tenths and the 99th percentile
+2016,adults,group,top 1%,central,2524,,16.37,111579105,,curve through the tenths and the 99th percentile
+2016,adults,group,top 0.1%,central,252,,4.93,340421177,,curve through the tenths and the 99th percentile
+2016,adults,group,top 0.01%,central,25,,1.47,1014654443,,curve through the tenths and the 99th percentile
+2016,adults,group,top 10%,low,25244,,53.23,35911148,,curve through the tenths and the 99th percentile
+2016,adults,group,top 5%,low,12622,,36.6,51017332,,curve through the tenths and the 99th percentile
+2016,adults,group,top 1%,low,2524,,15.22,104974188,,curve through the tenths and the 99th percentile
+2016,adults,group,top 0.1%,low,252,,4.48,301624943,,curve through the tenths and the 99th percentile
+2016,adults,group,top 0.01%,low,25,,1.33,892754033,,curve through the tenths and the 99th percentile
+2016,adults,group,top 10%,list,25244,,53.97,36569035,,curve through the tenths and the 99th percentile
+2016,adults,group,top 5%,list,12622,,37.41,52425344,,curve through the tenths and the 99th percentile
+2016,adults,group,top 1%,list,2524,,15.79,110269678,,curve through the tenths and the 99th percentile
+2016,adults,group,top 0.1%,list,252,,4.69,323919067,,curve through the tenths and the 99th percentile
+2016,adults,group,top 0.01%,list,25,,1.39,962803690,,curve through the tenths and the 99th percentile
+2016,families,group,top 10%,central,18839,,59.34,51462335,,published tenth
+2016,families,group,top 5%,central,9419,,41.53,76997839,,curve through the tenths and the 99th percentile
+2016,families,group,top 1%,central,1884,,18.24,153552551,,curve through the tenths and the 99th percentile
+2016,families,group,top 0.1%,central,188,,5.48,503321420,,curve through the tenths and the 99th percentile
+2016,families,group,top 0.01%,central,19,,1.63,1503879758,,curve through the tenths and the 99th percentile
+2016,families,group,top 10%,low,18839,,58.64,51285052,,published tenth
+2016,families,group,top 5%,low,9419,,40.43,76365748,,curve through the tenths and the 99th percentile
+2016,families,group,top 1%,low,1884,,16.79,151035519,,curve through the tenths and the 99th percentile
+2016,families,group,top 0.1%,low,188,,4.97,447609702,,curve through the tenths and the 99th percentile
+2016,families,group,top 0.01%,low,19,,1.47,1324841917,,curve through the tenths and the 99th percentile
+2016,families,group,top 10%,list,18839,,59.34,51469712,,published tenth
+2016,families,group,top 5%,list,9419,,41.35,78388621,,curve through the tenths and the 99th percentile
+2016,families,group,top 1%,list,1884,,17.43,159090737,,curve through the tenths and the 99th percentile
+2016,families,group,top 0.1%,list,188,,5.21,479624252,,curve through the tenths and the 99th percentile
+2016,families,group,top 0.01%,list,19,,1.55,1427725404,,curve through the tenths and the 99th percentile
+2017,adults,group,top 10%,central,25873,,52.4,42573466,,curve through the tenths and the 99th percentile
+2017,adults,group,top 5%,central,12936,,36.9,60216499,,curve through the tenths and the 99th percentile
+2017,adults,group,top 1%,central,2587,,16.5,136899192,,curve through the tenths and the 99th percentile
+2017,adults,group,top 0.1%,central,259,,4.96,426865406,,curve through the tenths and the 99th percentile
+2017,adults,group,top 0.01%,central,26,,1.45,1260967279,,curve through the tenths and the 99th percentile
+2017,adults,group,top 10%,low,25873,,50.5,41849911,,curve through the tenths and the 99th percentile
+2017,adults,group,top 5%,low,12936,,34.43,59001576,,curve through the tenths and the 99th percentile
+2017,adults,group,top 1%,low,2587,,14.04,119212248,,curve through the tenths and the 99th percentile
+2017,adults,group,top 0.1%,low,259,,4.02,331953485,,curve through the tenths and the 99th percentile
+2017,adults,group,top 0.01%,low,26,,1.16,957568859,,curve through the tenths and the 99th percentile
+2017,adults,group,top 10%,list,25873,,52.2,43601944,,curve through the tenths and the 99th percentile
+2017,adults,group,top 5%,list,12936,,36.2,62792358,,curve through the tenths and the 99th percentile
+2017,adults,group,top 1%,list,2587,,15.24,133188244,,curve through the tenths and the 99th percentile
+2017,adults,group,top 0.1%,list,259,,4.45,387367340,,curve through the tenths and the 99th percentile
+2017,adults,group,top 0.01%,list,26,,1.29,1128472206,,curve through the tenths and the 99th percentile
+2017,families,group,top 10%,central,19374,,57.78,60311138,,published tenth
+2017,families,group,top 5%,central,9687,,40.86,90575281,,curve through the tenths and the 99th percentile
+2017,families,group,top 1%,central,1937,,18.7,210672513,,curve through the tenths and the 99th percentile
+2017,families,group,top 0.1%,central,194,,5.57,644629746,,curve through the tenths and the 99th percentile
+2017,families,group,top 0.01%,central,19,,1.62,1896443483,,curve through the tenths and the 99th percentile
+2017,families,group,top 10%,low,19374,,56.19,59936034,,published tenth
+2017,families,group,top 5%,low,9687,,38.45,88933133,,curve through the tenths and the 99th percentile
+2017,families,group,top 1%,low,1937,,15.63,173509412,,curve through the tenths and the 99th percentile
+2017,families,group,top 0.1%,low,194,,4.51,500513527,,curve through the tenths and the 99th percentile
+2017,families,group,top 0.01%,low,19,,1.3,1443805199,,curve through the tenths and the 99th percentile
+2017,families,group,top 10%,list,19374,,57.78,60311138,,published tenth
+2017,families,group,top 5%,list,9687,,40.49,94284885,,curve through the tenths and the 99th percentile
+2017,families,group,top 1%,list,1937,,16.99,194443266,,curve through the tenths and the 99th percentile
+2017,families,group,top 0.1%,list,194,,5.0,581693726,,curve through the tenths and the 99th percentile
+2017,families,group,top 0.01%,list,19,,1.45,1698774878,,curve through the tenths and the 99th percentile
+2018,adults,group,top 10%,central,26563,,50.57,47254597,,curve through the tenths and the 99th percentile
+2018,adults,group,top 5%,central,13281,,35.36,66389667,,curve through the tenths and the 99th percentile
+2018,adults,group,top 1%,central,2656,,15.58,148784681,,curve through the tenths and the 99th percentile
+2018,adults,group,top 0.1%,central,266,,4.57,454073000,,curve through the tenths and the 99th percentile
+2018,adults,group,top 0.01%,central,27,,1.3,1300298250,,curve through the tenths and the 99th percentile
+2018,adults,group,top 10%,low,26563,,48.67,46436775,,curve through the tenths and the 99th percentile
+2018,adults,group,top 5%,low,13281,,32.93,64864724,,curve through the tenths and the 99th percentile
+2018,adults,group,top 1%,low,2656,,13.2,128682099,,curve through the tenths and the 99th percentile
+2018,adults,group,top 0.1%,low,266,,3.69,350944841,,curve through the tenths and the 99th percentile
+2018,adults,group,top 0.01%,low,27,,1.04,986751888,,curve through the tenths and the 99th percentile
+2018,adults,group,top 10%,list,26563,,50.37,48352491,,curve through the tenths and the 99th percentile
+2018,adults,group,top 5%,list,13281,,34.67,68760008,,curve through the tenths and the 99th percentile
+2018,adults,group,top 1%,list,2656,,14.36,143843799,,curve through the tenths and the 99th percentile
+2018,adults,group,top 0.1%,list,266,,4.09,408531245,,curve through the tenths and the 99th percentile
+2018,adults,group,top 0.01%,list,27,,1.16,1159961397,,curve through the tenths and the 99th percentile
+2018,families,group,top 10%,central,19935,,56.1,67244999,,published tenth
+2018,families,group,top 5%,central,9967,,39.4,99557803,,curve through the tenths and the 99th percentile
+2018,families,group,top 1%,central,1993,,17.79,193759395,,curve through the tenths and the 99th percentile
+2018,families,group,top 0.1%,central,199,,5.17,679679281,,curve through the tenths and the 99th percentile
+2018,families,group,top 0.01%,central,20,,1.47,1951540684,,curve through the tenths and the 99th percentile
+2018,families,group,top 10%,low,19935,,54.5,66785743,,published tenth
+2018,families,group,top 5%,low,9967,,37.03,97800608,,curve through the tenths and the 99th percentile
+2018,families,group,top 1%,low,1993,,14.81,186943196,,curve through the tenths and the 99th percentile
+2018,families,group,top 0.1%,low,199,,4.16,526120343,,curve through the tenths and the 99th percentile
+2018,families,group,top 0.01%,low,20,,1.17,1479292986,,curve through the tenths and the 99th percentile
+2018,families,group,top 10%,list,19935,,56.1,67295007,,published tenth
+2018,families,group,top 5%,list,9967,,39.03,103576252,,curve through the tenths and the 99th percentile
+2018,families,group,top 1%,list,1993,,16.13,209347050,,curve through the tenths and the 99th percentile
+2018,families,group,top 0.1%,list,199,,4.63,611792593,,curve through the tenths and the 99th percentile
+2018,families,group,top 0.01%,list,20,,1.31,1742765262,,curve through the tenths and the 99th percentile
+2019,adults,group,top 10%,central,27110,,49.97,50186835,,curve through the tenths and the 99th percentile
+2019,adults,group,top 5%,central,13555,,35.01,70266385,,curve through the tenths and the 99th percentile
+2019,adults,group,top 1%,central,2711,,15.54,159751078,,curve through the tenths and the 99th percentile
+2019,adults,group,top 0.1%,central,271,,4.53,487758621,,curve through the tenths and the 99th percentile
+2019,adults,group,top 0.01%,central,27,,1.27,1386364927,,curve through the tenths and the 99th percentile
+2019,adults,group,top 10%,low,27110,,47.72,49183933,,curve through the tenths and the 99th percentile
+2019,adults,group,top 5%,low,13555,,32.15,68314272,,curve through the tenths and the 99th percentile
+2019,adults,group,top 1%,low,2711,,12.77,134245884,,curve through the tenths and the 99th percentile
+2019,adults,group,top 0.1%,low,271,,3.51,361476700,,curve through the tenths and the 99th percentile
+2019,adults,group,top 0.01%,low,27,,0.97,1002023779,,curve through the tenths and the 99th percentile
+2019,adults,group,top 10%,list,27110,,49.74,51602566,,curve through the tenths and the 99th percentile
+2019,adults,group,top 5%,list,13555,,34.2,73395326,,curve through the tenths and the 99th percentile
+2019,adults,group,top 1%,list,2711,,14.11,153624169,,curve through the tenths and the 99th percentile
+2019,adults,group,top 0.1%,list,271,,3.98,432421154,,curve through the tenths and the 99th percentile
+2019,adults,group,top 0.01%,list,27,,1.11,1212801853,,curve through the tenths and the 99th percentile
+2019,families,group,top 10%,central,20322,,55.45,71585120,,published tenth
+2019,families,group,top 5%,central,10161,,39.01,105545277,,curve through the tenths and the 99th percentile
+2019,families,group,top 1%,central,2032,,17.82,204361607,,curve through the tenths and the 99th percentile
+2019,families,group,top 0.1%,central,203,,5.14,734766053,,curve through the tenths and the 99th percentile
+2019,families,group,top 0.01%,central,20,,1.44,2087747985,,curve through the tenths and the 99th percentile
+2019,families,group,top 10%,low,20322,,53.54,70977155,,published tenth
+2019,families,group,top 5%,low,10161,,36.23,103352462,,curve through the tenths and the 99th percentile
+2019,families,group,top 1%,low,2032,,14.35,195890472,,curve through the tenths and the 99th percentile
+2019,families,group,top 0.1%,low,203,,3.98,543499809,,curve through the tenths and the 99th percentile
+2019,families,group,top 0.01%,low,20,,1.1,1506597060,,curve through the tenths and the 99th percentile
+2019,families,group,top 10%,list,20322,,55.45,71650887,,published tenth
+2019,families,group,top 5%,list,10161,,38.59,110602794,,curve through the tenths and the 99th percentile
+2019,families,group,top 1%,list,2032,,15.88,223899466,,curve through the tenths and the 99th percentile
+2019,families,group,top 0.1%,list,203,,4.51,649486544,,curve through the tenths and the 99th percentile
+2019,families,group,top 0.01%,list,20,,1.26,1828631349,,curve through the tenths and the 99th percentile
+2020,adults,group,top 10%,central,27552,,49.98,52250972,,curve through the tenths and the 99th percentile
+2020,adults,group,top 5%,central,13776,,35.2,73295123,,curve through the tenths and the 99th percentile
+2020,adults,group,top 1%,central,2755,,15.86,169797383,,curve through the tenths and the 99th percentile
+2020,adults,group,top 0.1%,central,276,,4.67,526264945,,curve through the tenths and the 99th percentile
+2020,adults,group,top 0.01%,central,28,,1.32,1512736458,,curve through the tenths and the 99th percentile
+2020,adults,group,top 10%,low,27552,,47.55,51176375,,curve through the tenths and the 99th percentile
+2020,adults,group,top 5%,low,13776,,32.11,71035783,,curve through the tenths and the 99th percentile
+2020,adults,group,top 1%,low,2755,,12.83,140824727,,curve through the tenths and the 99th percentile
+2020,adults,group,top 0.1%,low,276,,3.56,383356675,,curve through the tenths and the 99th percentile
+2020,adults,group,top 0.01%,low,28,,0.99,1062745396,,curve through the tenths and the 99th percentile
+2020,adults,group,top 10%,list,27552,,49.73,53865813,,curve through the tenths and the 99th percentile
+2020,adults,group,top 5%,list,13776,,34.34,76839997,,curve through the tenths and the 99th percentile
+2020,adults,group,top 1%,list,2755,,14.3,162265667,,curve through the tenths and the 99th percentile
+2020,adults,group,top 0.1%,list,276,,4.08,463281617,,curve through the tenths and the 99th percentile
+2020,adults,group,top 0.01%,list,28,,1.15,1313959939,,curve through the tenths and the 99th percentile
+2020,families,group,top 10%,central,20635,,55.26,74415510,,published tenth
+2020,families,group,top 5%,central,10317,,39.09,109837409,,curve through the tenths and the 99th percentile
+2020,families,group,top 1%,central,2063,,18.15,214729136,,curve through the tenths and the 99th percentile
+2020,families,group,top 0.1%,central,206,,5.28,792482577,,curve through the tenths and the 99th percentile
+2020,families,group,top 0.01%,central,21,,1.5,2272679439,,curve through the tenths and the 99th percentile
+2020,families,group,top 10%,low,20635,,53.2,73674354,,published tenth
+2020,families,group,top 5%,low,10317,,36.08,107332577,,curve through the tenths and the 99th percentile
+2020,families,group,top 1%,low,2063,,14.4,204947726,,curve through the tenths and the 99th percentile
+2020,families,group,top 0.1%,low,206,,4.02,573336032,,curve through the tenths and the 99th percentile
+2020,families,group,top 0.01%,low,21,,1.12,1602222975,,curve through the tenths and the 99th percentile
+2020,families,group,top 10%,list,20635,,55.26,74415510,,published tenth
+2020,families,group,top 5%,list,10317,,38.64,115561002,,curve through the tenths and the 99th percentile
+2020,families,group,top 1%,list,2063,,16.07,237079862,,curve through the tenths and the 99th percentile
+2020,families,group,top 0.1%,list,206,,4.61,695678015,,curve through the tenths and the 99th percentile
+2020,families,group,top 0.01%,list,21,,1.3,1976515774,,curve through the tenths and the 99th percentile
+2021,adults,group,top 10%,central,28057,,50.99,57412023,,curve through the tenths and the 99th percentile
+2021,adults,group,top 5%,central,14028,,36.56,80711313,,curve through the tenths and the 99th percentile
+2021,adults,group,top 1%,central,2806,,17.29,201473081,,curve through the tenths and the 99th percentile
+2021,adults,group,top 0.1%,central,281,,5.18,657025826,,curve through the tenths and the 99th percentile
+2021,adults,group,top 0.01%,central,28,,1.48,1903150971,,curve through the tenths and the 99th percentile
+2021,adults,group,top 10%,low,28057,,47.4,55657619,,curve through the tenths and the 99th percentile
+2021,adults,group,top 5%,low,14028,,32.0,77407328,,curve through the tenths and the 99th percentile
+2021,adults,group,top 1%,low,2806,,12.79,153198657,,curve through the tenths and the 99th percentile
+2021,adults,group,top 0.1%,low,281,,3.55,414304509,,curve through the tenths and the 99th percentile
+2021,adults,group,top 0.01%,low,28,,0.99,1159533080,,curve through the tenths and the 99th percentile
+2021,adults,group,top 10%,list,28057,,50.63,60002831,,curve through the tenths and the 99th percentile
+2021,adults,group,top 5%,list,14028,,35.31,87226502,,curve through the tenths and the 99th percentile
+2021,adults,group,top 1%,list,2806,,14.94,188677370,,curve through the tenths and the 99th percentile
+2021,adults,group,top 0.1%,list,281,,4.31,547709751,,curve through the tenths and the 99th percentile
+2021,adults,group,top 0.01%,list,28,,1.22,1573054345,,curve through the tenths and the 99th percentile
+2021,families,group,top 10%,central,21013,,56.17,81154932,,published tenth
+2021,families,group,top 5%,central,10507,,40.47,121158237,,curve through the tenths and the 99th percentile
+2021,families,group,top 1%,central,2101,,19.87,238893973,,curve through the tenths and the 99th percentile
+2021,families,group,top 0.1%,central,210,,5.87,985908319,,curve through the tenths and the 99th percentile
+2021,families,group,top 0.01%,central,21,,1.67,2854953124,,curve through the tenths and the 99th percentile
+2021,families,group,top 10%,low,21013,,53.11,79991860,,published tenth
+2021,families,group,top 5%,low,10507,,36.04,117016096,,curve through the tenths and the 99th percentile
+2021,families,group,top 1%,low,2101,,14.36,222887855,,curve through the tenths and the 99th percentile
+2021,families,group,top 0.1%,low,210,,4.02,624359462,,curve through the tenths and the 99th percentile
+2021,families,group,top 0.01%,low,21,,1.13,1747423535,,curve through the tenths and the 99th percentile
+2021,families,group,top 10%,list,21013,,56.17,81227456,,published tenth
+2021,families,group,top 5%,list,10507,,39.8,130669651,,curve through the tenths and the 99th percentile
+2021,families,group,top 1%,list,2101,,16.8,275648114,,curve through the tenths and the 99th percentile
+2021,families,group,top 0.1%,list,210,,4.87,825414523,,curve through the tenths and the 99th percentile
+2021,families,group,top 0.01%,list,21,,1.38,2363313823,,curve through the tenths and the 99th percentile
+2022,adults,group,top 10%,central,29064,,48.04,68645514,,curve through the tenths and the 99th percentile
+2022,adults,group,top 5%,central,14532,,33.78,94810995,,curve through the tenths and the 99th percentile
+2022,adults,group,top 1%,central,2906,,15.25,223950629,,curve through the tenths and the 99th percentile
+2022,adults,group,top 0.1%,central,291,,4.34,683774583,,curve through the tenths and the 99th percentile
+2022,adults,group,top 0.01%,central,29,,1.17,1879601740,,curve through the tenths and the 99th percentile
+2022,adults,group,top 10%,low,29064,,44.91,66792729,,curve through the tenths and the 99th percentile
+2022,adults,group,top 5%,low,14532,,29.89,91345999,,curve through the tenths and the 99th percentile
+2022,adults,group,top 1%,low,2906,,11.54,175135668,,curve through the tenths and the 99th percentile
+2022,adults,group,top 0.1%,low,291,,3.04,451132288,,curve through the tenths and the 99th percentile
+2022,adults,group,top 0.01%,low,29,,0.81,1196833113,,curve through the tenths and the 99th percentile
+2022,adults,group,top 10%,list,29064,,47.71,71395137,,curve through the tenths and the 99th percentile
+2022,adults,group,top 5%,list,14532,,32.68,100902649,,curve through the tenths and the 99th percentile
+2022,adults,group,top 1%,list,2906,,13.31,210052529,,curve through the tenths and the 99th percentile
+2022,adults,group,top 0.1%,list,291,,3.64,579026354,,curve through the tenths and the 99th percentile
+2022,adults,group,top 0.01%,list,29,,0.98,1575644845,,curve through the tenths and the 99th percentile
+2022,families,group,top 10%,central,21853,,53.54,98783415,,published tenth
+2022,families,group,top 5%,central,10926,,37.78,143246082,,curve through the tenths and the 99th percentile
+2022,families,group,top 1%,central,2185,,17.74,358057405,,curve through the tenths and the 99th percentile
+2022,families,group,top 0.1%,central,219,,4.97,1047269233,,curve through the tenths and the 99th percentile
+2022,families,group,top 0.01%,central,22,,1.34,2875716362,,curve through the tenths and the 99th percentile
+2022,families,group,top 10%,low,21853,,50.88,97703975,,published tenth
+2022,families,group,top 5%,low,10926,,33.99,139148777,,curve through the tenths and the 99th percentile
+2022,families,group,top 1%,low,2185,,13.11,260062994,,curve through the tenths and the 99th percentile
+2022,families,group,top 0.1%,low,219,,3.48,689935105,,curve through the tenths and the 99th percentile
+2022,families,group,top 0.01%,low,22,,0.92,1830365952,,curve through the tenths and the 99th percentile
+2022,families,group,top 10%,list,21853,,53.54,98902594,,published tenth
+2022,families,group,top 5%,list,10926,,37.22,152848408,,curve through the tenths and the 99th percentile
+2022,families,group,top 1%,list,2185,,15.16,313660727,,curve through the tenths and the 99th percentile
+2022,families,group,top 0.1%,list,219,,4.16,885377874,,curve through the tenths and the 99th percentile
+2022,families,group,top 0.01%,list,22,,1.12,2402117047,,curve through the tenths and the 99th percentile
+2023,adults,group,top 10%,central,29937,,46.86,77531950,,curve through the tenths and the 99th percentile
+2023,adults,group,top 5%,central,14968,,32.69,106671004,,curve through the tenths and the 99th percentile
+2023,adults,group,top 1%,central,2994,,14.47,244603672,,curve through the tenths and the 99th percentile
+2023,adults,group,top 0.1%,central,299,,4.08,730360568,,curve through the tenths and the 99th percentile
+2023,adults,group,top 0.01%,central,30,,1.1,1996254674,,curve through the tenths and the 99th percentile
+2023,adults,group,top 10%,low,29937,,44.13,75801349,,curve through the tenths and the 99th percentile
+2023,adults,group,top 5%,low,14968,,29.33,103243525,,curve through the tenths and the 99th percentile
+2023,adults,group,top 1%,low,2994,,11.31,197131204,,curve through the tenths and the 99th percentile
+2023,adults,group,top 0.1%,low,299,,2.97,509178141,,curve through the tenths and the 99th percentile
+2023,adults,group,top 0.01%,low,30,,0.79,1347569474,,curve through the tenths and the 99th percentile
+2023,adults,group,top 10%,list,29937,,46.57,80255840,,curve through the tenths and the 99th percentile
+2023,adults,group,top 5%,list,14968,,31.74,112345768,,curve through the tenths and the 99th percentile
+2023,adults,group,top 1%,list,2994,,12.84,231117018,,curve through the tenths and the 99th percentile
+2023,adults,group,top 0.1%,list,299,,3.49,632174664,,curve through the tenths and the 99th percentile
+2023,adults,group,top 0.01%,list,30,,0.93,1703676747,,curve through the tenths and the 99th percentile
+2023,families,group,top 10%,central,22594,,52.56,111805998,,published tenth
+2023,families,group,top 5%,central,11297,,36.8,161138163,,curve through the tenths and the 99th percentile
+2023,families,group,top 1%,central,2259,,16.9,388956243,,curve through the tenths and the 99th percentile
+2023,families,group,top 0.1%,central,226,,4.7,1123310406,,curve through the tenths and the 99th percentile
+2023,families,group,top 0.01%,central,23,,1.27,3066821275,,curve through the tenths and the 99th percentile
+2023,families,group,top 10%,low,22594,,50.22,110882223,,published tenth
+2023,families,group,top 5%,low,11297,,33.52,157201978,,curve through the tenths and the 99th percentile
+2023,families,group,top 1%,low,2259,,12.94,294429245,,curve through the tenths and the 99th percentile
+2023,families,group,top 0.1%,low,226,,3.42,779224069,,curve through the tenths and the 99th percentile
+2023,families,group,top 0.01%,low,23,,0.91,2062261678,,curve through the tenths and the 99th percentile
+2023,families,group,top 10%,list,22594,,52.56,111957584,,published tenth
+2023,families,group,top 5%,list,11297,,36.33,170318491,,curve through the tenths and the 99th percentile
+2023,families,group,top 1%,list,2259,,14.72,346336636,,curve through the tenths and the 99th percentile
+2023,families,group,top 0.1%,list,226,,4.02,968171400,,curve through the tenths and the 99th percentile
+2023,families,group,top 0.01%,list,23,,1.08,2613893156,,curve through the tenths and the 99th percentile
+2024,adults,group,top 10%,central,30364,,47.3,81446950,,curve through the tenths and the 99th percentile
+2024,adults,group,top 5%,central,15182,,33.13,112388526,,curve through the tenths and the 99th percentile
+2024,adults,group,top 1%,central,3036,,14.79,259708090,,curve through the tenths and the 99th percentile
+2024,adults,group,top 0.1%,central,304,,4.23,787817704,,curve through the tenths and the 99th percentile
+2024,adults,group,top 0.01%,central,30,,1.16,2190240544,,curve through the tenths and the 99th percentile
+2024,adults,group,top 10%,low,30364,,44.63,79622591,,curve through the tenths and the 99th percentile
+2024,adults,group,top 5%,low,15182,,29.83,108649530,,curve through the tenths and the 99th percentile
+2024,adults,group,top 1%,low,3036,,11.67,210315972,,curve through the tenths and the 99th percentile
+2024,adults,group,top 0.1%,low,304,,3.13,556709000,,curve through the tenths and the 99th percentile
+2024,adults,group,top 0.01%,low,30,,0.84,1500746020,,curve through the tenths and the 99th percentile
+2024,adults,group,top 10%,list,30364,,47.02,84096629,,curve through the tenths and the 99th percentile
+2024,adults,group,top 5%,list,15182,,32.21,117994963,,curve through the tenths and the 99th percentile
+2024,adults,group,top 1%,list,3036,,13.21,245876034,,curve through the tenths and the 99th percentile
+2024,adults,group,top 0.1%,list,304,,3.65,687722927,,curve through the tenths and the 99th percentile
+2024,adults,group,top 0.01%,list,30,,0.99,1880845693,,curve through the tenths and the 99th percentile
+2024,families,group,top 10%,central,22908,,52.92,117363473,,published tenth
+2024,families,group,top 5%,central,11454,,37.19,169309713,,curve through the tenths and the 99th percentile
+2024,families,group,top 1%,central,2291,,17.22,411848584,,curve through the tenths and the 99th percentile
+2024,families,group,top 0.1%,central,229,,4.86,1206688453,,curve through the tenths and the 99th percentile
+2024,families,group,top 0.01%,central,23,,1.33,3349374794,,curve through the tenths and the 99th percentile
+2024,families,group,top 10%,low,22908,,50.64,116369437,,published tenth
+2024,families,group,top 5%,low,11454,,33.97,165241009,,curve through the tenths and the 99th percentile
+2024,families,group,top 1%,low,2291,,13.33,314766019,,curve through the tenths and the 99th percentile
+2024,families,group,top 0.1%,low,229,,3.59,848529214,,curve through the tenths and the 99th percentile
+2024,families,group,top 0.01%,low,23,,0.97,2287419176,,curve through the tenths and the 99th percentile
+2024,families,group,top 10%,list,22908,,52.92,117492159,,published tenth
+2024,families,group,top 5%,list,11454,,36.73,178607990,,curve through the tenths and the 99th percentile
+2024,families,group,top 1%,list,2291,,15.1,368958332,,curve through the tenths and the 99th percentile
+2024,families,group,top 0.1%,list,229,,4.19,1048456747,,curve through the tenths and the 99th percentile
+2024,families,group,top 0.01%,list,23,,1.14,2880211833,,curve through the tenths and the 99th percentile
+2025,adults,group,top 10%,central,30944,,46.62,89866024,,curve through the tenths and the 99th percentile
+2025,adults,group,top 5%,central,15472,,32.52,123224215,,curve through the tenths and the 99th percentile
+2025,adults,group,top 1%,central,3094,,14.38,281444456,,curve through the tenths and the 99th percentile
+2025,adults,group,top 0.1%,central,309,,4.06,847181182,,curve through the tenths and the 99th percentile
+2025,adults,group,top 0.01%,central,31,,1.1,2319352333,,curve through the tenths and the 99th percentile
+2025,adults,amount,25000000,central,135372,7178542532522,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,50000000,central,77774,4554693744943,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,75000000,central,42650,3094751241470,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,100000000,central,24854,2271328499541,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,200000000,central,5719,1137124512362,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,500000000,central,988,397000563042,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,1000000000,central,212,163555671643,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,2000000000,central,44,65791425131,,,,curve through the tenths and the 99th percentile
+2025,adults,group,top 10%,low,30944,,44.01,87748642,,curve through the tenths and the 99th percentile
+2025,adults,group,top 5%,low,15472,,29.31,119494226,,curve through the tenths and the 99th percentile
+2025,adults,group,top 1%,low,3094,,11.36,229801234,,curve through the tenths and the 99th percentile
+2025,adults,group,top 0.1%,low,309,,3.01,596788498,,curve through the tenths and the 99th percentile
+2025,adults,group,top 0.01%,low,31,,0.8,1588239229,,curve through the tenths and the 99th percentile
+2025,adults,amount,25000000,low,134202,6454939304790,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,50000000,low,75909,3873471458732,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,75000000,low,41801,2445957294748,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,100000000,low,23462,1655373458887,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,200000000,low,4405,612463512601,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,500000000,low,468,173415561804,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,1000000000,low,91,67849223398,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,2000000000,low,18,26567117803,,,,curve through the tenths and the 99th percentile
+2025,adults,group,top 10%,list,30944,,46.35,92764691,,curve through the tenths and the 99th percentile
+2025,adults,group,top 5%,list,15472,,31.62,129627669,,curve through the tenths and the 99th percentile
+2025,adults,group,top 1%,list,3094,,12.84,267500004,,curve through the tenths and the 99th percentile
+2025,adults,group,top 0.1%,list,309,,3.5,734514276,,curve through the tenths and the 99th percentile
+2025,adults,group,top 0.01%,list,31,,0.94,1998760856,,curve through the tenths and the 99th percentile
+2025,adults,amount,25000000,list,135372,7178542532522,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,50000000,list,77774,4554693744943,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,75000000,list,43800,3088347882344,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,100000000,list,26892,2222278175968,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,200000000,list,5986,932670652086,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,500000000,list,739,286559065636,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,1000000000,list,152,115478100414,,,,curve through the tenths and the 99th percentile
+2025,adults,amount,2000000000,list,30,45908369725,,,,curve through the tenths and the 99th percentile
+2025,families,group,top 10%,central,23388,,52.27,129350431,,published tenth
+2025,families,group,top 5%,central,11694,,36.58,185510545,,curve through the tenths and the 99th percentile
+2025,families,group,top 1%,central,2339,,16.78,356629588,,curve through the tenths and the 99th percentile
+2025,families,group,top 0.1%,central,234,,4.68,1283159871,,curve through the tenths and the 99th percentile
+2025,families,group,top 0.01%,central,23,,1.27,3518803004,,curve through the tenths and the 99th percentile
+2025,families,amount,25000000,central,99576,8489840804238,,,,curve through the tenths and the 99th percentile
+2025,families,amount,50000000,central,70867,6372044972464,,,,curve through the tenths and the 99th percentile
+2025,families,amount,75000000,central,49992,4871821028090,,,,curve through the tenths and the 99th percentile
+2025,families,amount,100000000,central,35492,3808824631481,,,,curve through the tenths and the 99th percentile
+2025,families,amount,200000000,central,9940,1858426996415,,,,curve through the tenths and the 99th percentile
+2025,families,amount,500000000,central,1822,764346148729,,,,curve through the tenths and the 99th percentile
+2025,families,amount,1000000000,central,408,323421348976,,,,curve through the tenths and the 99th percentile
+2025,families,amount,2000000000,central,86,131888955970,,,,curve through the tenths and the 99th percentile
+2025,families,group,top 10%,low,23388,,50.03,128135658,,published tenth
+2025,families,group,top 5%,low,11694,,33.45,181186932,,curve through the tenths and the 99th percentile
+2025,families,group,top 1%,low,2339,,13.0,339389561,,curve through the tenths and the 99th percentile
+2025,families,group,top 0.1%,low,234,,3.46,904496149,,curve through the tenths and the 99th percentile
+2025,families,group,top 0.01%,low,23,,0.92,2407144695,,curve through the tenths and the 99th percentile
+2025,families,amount,25000000,low,98816,7758839124629,,,,curve through the tenths and the 99th percentile
+2025,families,amount,50000000,low,70165,5660204135617,,,,curve through the tenths and the 99th percentile
+2025,families,amount,75000000,low,49232,4182635080214,,,,curve through the tenths and the 99th percentile
+2025,families,amount,100000000,low,34381,3149326789373,,,,curve through the tenths and the 99th percentile
+2025,families,amount,200000000,low,9297,1257482575264,,,,curve through the tenths and the 99th percentile
+2025,families,amount,500000000,low,949,352072910199,,,,curve through the tenths and the 99th percentile
+2025,families,amount,1000000000,low,186,137884496717,,,,curve through the tenths and the 99th percentile
+2025,families,amount,2000000000,low,36,54000554657,,,,curve through the tenths and the 99th percentile
+2025,families,group,top 10%,list,23388,,52.27,129440615,,published tenth
+2025,families,group,top 5%,list,11694,,36.13,195491288,,curve through the tenths and the 99th percentile
+2025,families,group,top 1%,list,2339,,14.71,396426936,,curve through the tenths and the 99th percentile
+2025,families,group,top 0.1%,list,234,,4.03,1114177708,,curve through the tenths and the 99th percentile
+2025,families,group,top 0.01%,list,23,,1.08,3022715275,,curve through the tenths and the 99th percentile
+2025,families,amount,25000000,list,99576,8489840804238,,,,curve through the tenths and the 99th percentile
+2025,families,amount,50000000,list,70867,6372044972464,,,,curve through the tenths and the 99th percentile
+2025,families,amount,75000000,list,49992,4871821028090,,,,curve through the tenths and the 99th percentile
+2025,families,amount,100000000,list,35492,3808824631481,,,,curve through the tenths and the 99th percentile
+2025,families,amount,200000000,list,11226,1795073522778,,,,curve through the tenths and the 99th percentile
+2025,families,amount,500000000,list,1420,564380974330,,,,curve through the tenths and the 99th percentile
+2025,families,amount,1000000000,list,300,231097269937,,,,curve through the tenths and the 99th percentile
+2025,families,amount,2000000000,list,61,92595412719,,,,curve through the tenths and the 99th percentile

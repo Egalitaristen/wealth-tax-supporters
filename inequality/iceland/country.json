@@ -1,0 +1,65 @@
+{
+ "code": "IS",
+ "name": "Iceland",
+ "grade": "B",
+ "script": "iceland_tenths",
+ "currency": "ISK",
+ "unit": "adults",
+ "kind": "Tax returns of every family, split among adults by us",
+ "converted": true,
+ "source_unit": "families",
+ "split_note": "A couple’s wealth is split in two; grown children and other adults count with their own. Shares, which the tax returns list at face value, are raised to their value in the national accounts.",
+ "source": "Statistics Iceland, families’ wealth from tax returns (tables THJ09005, THJ09000 and THJ09007) and the households’ balance sheet (THJ10001), converted by us to adults",
+ "url": "https://px.hagstofa.is/pxen/pxweb/en/Samfelag/Samfelag__lifskjor__5_skuldastada_heimili__1_skuldir_eignir/THJ09005.px/",
+ "licence": "CC BY 4.0",
+ "definitions": {
+  "Homes": "Counted at the official property valuation, foreign property included",
+  "Bank deposits": "Counted, children's deposits included",
+  "Debt": "All family debt, student loans and credit cards included; debt on rent-to-own flats left out",
+  "Cars and household goods": "Cars counted",
+  "Pensions": "Left out",
+  "Business shares": "Face value in the tax returns; we raise them to their value in the national accounts",
+  "Cash": "Not listed",
+  "Source type": "Tax returns and national accounts"
+ },
+ "caveats": [
+  "The tax returns count shares at face value. Raising them to their value in the national accounts takes the richest 1% of adults from 11% to 14% in 2025.",
+  "How the added value is spread inside the richest tenth rests on Denmark's registers, since no Icelandic table says.",
+  "The richest 1% and smaller groups are a curve through published figures, not a count; on records from other countries this method ran up to 4 points high for the richest 1%.",
+  "A family is a person or a couple with children under 16, so adults here include everyone from 16."
+ ],
+ "series": true,
+ "unit_names": {
+  "adults": "Adults, couples split",
+  "families": "Families, as Statistics Iceland counts them"
+ },
+ "unit_note": "WID splits couples too, scales to the national accounts and counts pensions. Ours leaves pensions out and values shares from the national accounts.",
+ "wid_year": 2019,
+ "wid_note": "WID’s Icelandic series is data up to 2019 (later years barely move) and counts occupational pensions, Iceland’s largest asset. Our figures leave pensions out and value shares from the national accounts.",
+ "wid_trace": "WID-recipe",
+ "wid_trace_year": 2019,
+ "wid_year_groups": ["poorest tenth", "bottom half", "top 10%", "top 1%"],
+ "low_head": "Shares at face value",
+ "list_head": "Shares spread more evenly",
+ "top_low_excess": true,
+ "top_excess": "billion",
+ "top_note": "Amounts are in krónur of the year shown, without pensions. The main figures value shares from the national accounts, with the richest 1% of families getting the part of the richest tenth's shares that it holds in Denmark's registers. The other columns keep the tax returns' face value, and spread the added value more evenly inside the richest tenth. Group shares and counts above an amount come from a curve through the tenths and the published limit of the richest 1%.",
+ "mapping": [
+  ["Homes", "Counted at market value", "Official property valuation", "Valuation, not sale price", "Not checked"],
+  ["Deposits", "Counted", "Counted, children's included; 7% short of the national accounts (2025)", "None", ""],
+  ["Shares and securities", "Counted at market value", "Face value", "We raise them to the national accounts' value", "Richest 1% of adults 11% to 14% (2025)"],
+  ["Cars", "Counted at market value", "Counted", "Valuation method not stated", ""],
+  ["Pensions", "Left out of headline", "Not in the tax returns", "None", ""],
+  ["Debts", "All debts", "Mortgages, vehicle, student, construction, overdraft and card debt; within 2% of the national accounts", "Debt on rent-to-own flats left out", ""],
+  ["Unit", "Adults, each with an equal share of their household", "Families: a person or a couple with children under 16", "Only couples split; adult children count alone", ""],
+  ["The very rich", "Included", "All residents' returns", "Shares at face value; wealth of Icelanders abroad not there", "Understates the top"]
+ ],
+ "gaps": [
+  ["Shares by who holds them", "How much of the added value goes to the very top", "Statistics Iceland (custom table from the returns)"],
+  ["Finer groups than tenths, and the top 1% as counted", "The top is a curve", "Statistics Iceland"],
+  ["Pension rights by wealth", "To settle how WID spreads them", "Pension funds, Central Bank"],
+  ["Who lives with whom", "To share wealth with grown children at home", "Statistics Iceland"],
+  ["The wealth tax returns of 2010-2014", "A check on the top", "Skatturinn (Iceland Revenue and Customs)"],
+  ["Unpaid tax of individuals", "A debt the returns may not list", "Skatturinn, State Accounting Office"]
+ ]
+}
