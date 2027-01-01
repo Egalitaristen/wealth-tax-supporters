@@ -3,6 +3,7 @@
  "name": "Brazil",
  "grade": "D",
  "script": "brazil_tenths",
+ "fitted_top": true,
  "currency": "BRL",
  "unit": "adults",
  "kind": "No Brazilian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2024–2025 household budget survey and the central bank's loan data, split among adults",

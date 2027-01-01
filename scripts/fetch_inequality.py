@@ -236,14 +236,13 @@ def brazil():
 
 
 def argentina():
-    """Argentina has no survey of household wealth: tenths of net worth that scripts/argentina_tenths.py models from INDEC's household surveys
-    and the central bank's debt figures (inequality/argentina/figures.csv). The records themselves are not in the repository."""
-    with open(OUT.parent / "argentina" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "EPH-2026T2"}
-    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-    for t in range(1, 11):
-        yield row("argentina", 2026, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
-                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+    """Argentina has no survey of household wealth: tenths of adults that scripts/argentina_tenths.py takes from the model scripts/eph_tenths.py
+    builds on INDEC's household surveys and the central bank's figures (inequality/argentina/figures.csv). The records are not in the
+    repository."""
+    import argentina_tenths
+    for year, tenths in argentina_tenths.results(argentina_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("argentina", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def colombia():

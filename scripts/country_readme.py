@@ -221,7 +221,7 @@ def wid_imputation(folder, country, wid):
     groups = (("poorest tenth", "Poorest tenth", "p0p10"), ("bottom half", "Poorest half", "p0p50"), ("top 10%", "Richest tenth", "p90p100"),
               ("top 1%", "Richest 1%", "p99p100"))
     names = {"ZA": "South Africa", "IN": "India", "RU": "Russia", "US": "United States", "ID": "Indonesia", "CN": "China",
-             "UY": "Uruguay", "GB": "United Kingdom"}
+             "UY": "Uruguay", "GB": "United Kingdom", "ES": "Spain"}
     out = []
     for year in sorted({r["year"] for r in rows if r["breakdown"] == "weighted average"}):
         line = lambda name: [percent(value[year, name, g, "share of all net wealth"], 2) for g, _, _ in groups]
@@ -246,7 +246,8 @@ def blocks(folder):
     estimate, top, sources = read(folder / "estimate.csv"), read(folder / "top.csv"), read(folder / "sources.csv")
     wid = {(r["group"], r["year"]): float(r["share_pct"]) for r in read(ROOT / "wid.csv") if r["country"] == folder.name}
     year = max(r["year"] for r in estimate)
-    wid_year = str(country.get("wid_year", year))  # the latest year WID's own figures are fit to compare
+    # the latest year WID's own figures are fit to compare; WID may also end before our figures do
+    wid_year = str(country.get("wid_year", min(year, max((y for _, y in wid), default=year))))
     label = lambda y: f"{int(y) - 1}-{str(y)[2:]}" if country.get("fiscal_years") else str(y)
     if country.get("coverage") == "bottom":
         return {**bottom(country, estimate, wid, year, wid_year, label), **common(folder, country, top, sources, year, label)}
@@ -261,7 +262,7 @@ def blocks(folder):
         span = f" ({low} to {high})" if low != high else ""
         return percent(r["central"]) + span
 
-    years = [year] + ([wid_year] if wid_year != year else [])
+    years = [year] + ([wid_year] if wid_year != year and (wid_year, "adults", "tenth 1", "percent of all net wealth") in ours else [])
     richest_1 = {r["year"]: percent(r["share_pct"]) for r in top
                  if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%" and r["case"] not in ("low", "list")}
     headline = table(["Share of all net wealth", *(f"Ours, {label(y)}" for y in years), f"WID, {wid_year}"], [

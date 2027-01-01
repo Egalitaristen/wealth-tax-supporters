@@ -65,7 +65,6 @@ WID has no Brazilian wealth data; its figures are averaged from other countries.
 | 50,000,000 | 12,853 | 2,759.2 |  |  |  |  | fitted |
 | 100,000,000 | 5,109 | 2,361.2 |  |  |  |  | fitted |
 | 500,000,000 | 600 | 1,723.7 |  |  |  |  | fitted |
-| 1,000,000,000 | 600 | 1,423.7 |  |  |  |  | fitted |
 
 | Households above, BRL | Households | Wealth in excess of it, billion | Model alone: households | Model alone: excess, billion | Listed fortunes only added: households | Listed fortunes only added: excess, billion | How we know |
 |---|---|---|---|---|---|---|---|
@@ -255,7 +254,7 @@ the most like Brazil's. Without South Africa, WID's method would give Brazil a p
 | [Net personal wealth shares for Brazil](https://wid.world/data/), World Inequality Database | 1980-2025 | checked | Comparison only | The series we compare against |
 | [Global wealth inequality on WID.world: estimates and imputations (December 2026)](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations/), World Inequality Database | 1995-2025 | checked | What WID takes for Brazil | Brazil is on its list of countries imputed from income inequality |
 | [The 2025 list of Brazil's billionaires](https://timesbrasil.com.br/brasil/forbes-ranking-lista-os-dez-maiores-bilionarios-do-brasil-em-2025-veja-quem-sao/), Forbes Brasil (as reported by Times Brasil and Curta Mais) | 2025 | used | Where the fitted top ends | 300 above BRL 1bn; men 1.68tn and women 343.7bn (Curta Mais), market values at 30 June 2025 |
-| [WID's imputation for Brazil, rebuilt from WID's own data (scripts/dossier_brazil.py)](https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/scripts/dossier_brazil.py), This database | 2025 | used | The trace of our difference from WID | Technical note 2026/14: 35 observed countries weighted by income inequality |
+| [WID's imputation for Brazil, rebuilt from WID's own data (scripts/dossier_imputed.py)](https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/scripts/dossier_imputed.py), This database | 2025 | used | The trace of our difference from WID | Technical note 2026/14: 35 observed countries weighted by income inequality |
 
 | Dataset underneath | What it measures | Years | What it misses | Access | Ask |
 |---|---|---|---|---|---|
@@ -271,4 +270,4 @@ the most like Brazil's. Without South Africa, WID's method would give Brazil a p
 ## Rebuild
 
 `python -I scripts/pof_tenths.py <POF records> <SCR file>` builds the model from your own copy of the records, which are not in this repository;
-`python scripts/dossier_brazil.py <WID exports>` rebuilds WID's figure; `python scripts/brazil_tenths.py` writes the estimate.
+`python scripts/dossier_imputed.py brazil <WID exports>` rebuilds WID's figure; `python scripts/brazil_tenths.py` writes the estimate.

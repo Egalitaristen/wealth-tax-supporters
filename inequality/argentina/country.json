@@ -1,0 +1,68 @@
+{
+ "code": "AR",
+ "name": "Argentina",
+ "grade": "D",
+ "script": "argentina_tenths",
+ "fitted_top": true,
+ "currency": "ARS",
+ "unit": "adults",
+ "kind": "No Argentine survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2026 permanent household survey, the central bank's deposit and debt figures and the national accounts' dollar holdings, split among adults",
+ "modelled": true,
+ "computed": true,
+ "split_note": "Every adult of 20 and over in a household holds an equal share of its wealth and debts. The richest 1% is a fitted curve that ends in the people of the Forbes Argentina list.",
+ "source": "INDEC, Permanent Household Survey (EPH), 2nd quarter 2026, and Banco Central de la República Argentina (our model)",
+ "url": "https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos",
+ "licence": "Source: INDEC (Creative Commons), BCRA and ARCA. The model is ours, not theirs",
+ "definitions": {
+  "Homes": "Modelled from the number of rooms and local asking prices",
+  "Bank deposits": "Modelled: the national total spread as individuals' deposits are by size of account",
+  "Debt": "Bank and non-bank household loans shared out from central bank figures",
+  "Cars and household goods": "Vehicles drawn from a similar household in the 2017–18 spending survey; household goods left out",
+  "Pensions": "Not counted",
+  "Business shares": "Listed shares and funds counted; a business of one's own not counted below the top 1%",
+  "Cash": "Dollars in cash and abroad counted, from the national accounts, among the richer half",
+  "Source type": "Model built on household surveys, its top fitted to a rich list"
+ },
+ "caveats": [
+  "This is a model, not a measurement, and our lowest grade. No survey asks what a home or a car is worth, or how much is saved or owed.",
+  "About a quarter of the total is dollars and securities held outside local banks. It is estimated, and who holds it is our assumption.",
+  "The richest 1% is a curve from where the model's richest 1% starts up to the Forbes Argentina list of 2024. The model alone puts it at 26% of wealth, with only the listed fortunes added 30%, fitted 32%.",
+  "The household survey covers 31 urban areas; rural households are not in it."
+ ],
+ "unit_names": {
+  "adults": "Adults, household split among all"
+ },
+ "unit_note": "WID has no Argentine wealth data; its figures are averaged from other countries. Ours are a model of Argentina's own households, per adult, with the top fitted to the Forbes Argentina list. Ranges are deep to shallow.",
+ "wid_note": "WID has no Argentine wealth data: its Argentina is averaged from other countries, with the United States, India and China weighing most. Our figures are a model of Argentina’s own households, per adult.",
+ "wid_imputation": true,
+ "low_head": "Model alone",
+ "list_head": "Listed fortunes only added",
+ "top_low_excess": true,
+ "top_note": "Amounts are in pesos of June 2026. The main figures replace the richest 1% with a curve that starts where the model's does and has as many households above USD 420m as the Forbes Argentina list of December 2024 (50, almost USD 78bn). The other columns keep the model alone, and add only the listed fortunes. Survey figures resting on fewer than 30 household records are not shown. As a floor: wealth-tax returns for 2023, at tax values, count 16,000 filers with more than ARS 1bn of taxable assets and 2,000 with more than ARS 5bn (about USD 1.25m and 6m at the time), against about 60,000 and 8,000 adults above those dollar amounts in our figures.",
+ "mapping": [
+  ["Homes", "Counted at market value", "Asking price a square metre times an area by number of rooms, less a tenth", "Modelled, not asked", "Almost none in the poorest two tenths"],
+  ["Other property: houses, land, shops", "Counted at market value", "Rent received divided by a rental yield of 5%", "Property that earns no rent is missed", "Raises nobody at the bottom"],
+  ["Cars and other vehicles", "Counted", "Taken from a similar household in the 2017-18 spending survey, valued by age", "Drawn, not asked", "ARS 0.5 million an adult in the poorest tenth"],
+  ["Bank deposits, funds, shares", "Counted", "Individuals' total, spread as deposit accounts are by size, adults placed by income", "Shared out, not asked; accounts are not people", "ARS 0.6 million an adult in the poorest tenth"],
+  ["Dollars in cash, accounts abroad, foreign securities", "Counted", "National accounts total given to the richer half, half of it to the richest 0.1%", "Includes what firms hold; shared by assumption", "Lowers every lower group's share"],
+  ["Businesses of one's own", "Counted", "Not measured", "Left out, farms too", "Covered at the top only by the fitted curve"],
+  ["Loans and cards", "Debt", "Bank and non-bank totals, to adults drawn as borrowers, sizes very uneven", "Shared out, not asked", "ARS 3.5 million an adult in the poorest tenth"],
+  ["Home and vehicle loans", "Debt", "Bank totals, to owners and vehicle holders, at most the value of what was bought", "Shared out, not asked", "Little at the bottom"],
+  ["Debts to family and friends, unpaid bills", "Debt", "The survey says whether a household borrowed from family, not how much", "Left out", "The bottom would be deeper"],
+  ["Unpaid tax", "Debt, on record less write-offs", "No total for individuals found", "Left out", "The bottom would be a little deeper"],
+  ["Pensions", "Left out", "Left out", "None", ""],
+  ["Household goods", "Left out", "Left out", "None", ""],
+  ["Unit", "Adults, each with an equal share", "Households", "Split by us among adults of 20 and over", ""],
+  ["The very rich", "Included", "A household survey that barely reaches them", "Fitted to the Forbes Argentina list", "Richest 1% 26% to 32%"]
+ ],
+ "gaps": [
+  ["Measured wealth of any kind", "Everything here is inferred", "INDEC (no wealth survey)"],
+  ["Who holds several accounts", "Deposit sizes are by account, not by person", "Banco Central de la República Argentina"],
+  ["Who holds cash and assets abroad", "A quarter of all wealth is shared out by assumption", "ARCA, INDEC"],
+  ["Businesses of one's own below the top 1%", "The upper tenths are understated", "INDEC, ARCA"],
+  ["A spending survey after 2017-18", "Vehicles are old", "INDEC"],
+  ["Rural households", "The survey covers towns", "INDEC"],
+  ["A rich list after December 2024", "The top rests on two-year-old values", "Forbes Argentina"],
+  ["Unpaid tax owed by individuals", "A debt left out", "ARCA"]
+ ]
+}
