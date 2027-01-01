@@ -1,0 +1,60 @@
+{
+ "code": "US",
+ "name": "United States",
+ "grade": "B",
+ "script": "us_tenths",
+ "currency": "USD",
+ "unit": "adults",
+ "kind": "A sample survey of families, split among adults from its records, with the Forbes 400 added",
+ "computed": true,
+ "source_unit": "families",
+ "split_note": "The adults who share a family’s finances split its wealth and debts equally; others under the same roof are not in the survey. Retirement accounts, the cash value of life insurance and collectibles are left out. Money is in dollars of 2025.",
+ "source": "Federal Reserve, Survey of Consumer Finances 1989-2025 (our tabulation of the public files), with the Forbes 400",
+ "url": "https://www.federalreserve.gov/econres/scfindex.htm",
+ "licence": "US government work",
+ "definitions": {
+  "Homes": "Counted, at the value the family reports",
+  "Bank deposits": "Counted",
+  "Debt": "All debt, including student, car and credit card debt",
+  "Cars and household goods": "Cars counted",
+  "Pensions": "Account-type retirement savings and the cash value of life insurance are in the survey and taken out of our figures",
+  "Business shares": "Counted",
+  "Cash": "Not stated",
+  "Source type": "Sample survey, with a rich list"
+ },
+ "caveats": [
+  "The tenths of adults are counted from the survey's records. About one adult in ten under the same roofs has separate finances and is not in the survey.",
+  "The Forbes 400, whom the survey leaves out, are added to the richest tenth in every year, each entry as a family of two adults.",
+  "It is a sample: 4,360 families in 2025.",
+  "The consumer debt the survey misses is spread as its own. Part is card balances paid off each month, so the deep end is an outer bound."
+ ],
+ "series": true,
+ "unit_names": {
+  "adults": "Adults, family split among those sharing finances",
+  "families": "Families and people on their own",
+  "adults, couples only": "Adults, split between head and spouse only",
+  "adults, couples only, WID's definition": "The same, with pensions in and cars out (WID's definition)"
+ },
+ "unit_note": "WID counts adults with a couple's wealth split equally, counts pensions and leaves out cars. Ours splits a family's wealth among the adults who share its finances, counts cars and leaves out retirement accounts. Ranges are deep to shallow.",
+ "top_note": "Amounts are in dollars of 2025. Every group and amount includes the Forbes 400, whom the survey leaves out by design; each entry counts as one family of two adults, and the list is a magazine's estimate of market value. Without it the richest 1% of adults hold 35.1% rather than 38.3%, and the richest 0.1% 14.3% rather than 18.4%. The low case leaves the list out. Shares here are before the debts added to the bottom, which raise the richest groups' by about 0.1 point. The records column counts the families interviewed above each line; the survey's part of a line with fewer than 30 is weak. The amounts include USD 32 million (Senator Sanders's 2019 proposal), USD 50 million and USD 1 billion (the Ultra-Millionaire Tax Act). The last table is the IRS's estimate from estate tax returns, in dollars of 2019. For that year the survey counts 3.3 to 3.4 times as many people above each line; we have not traced why.",
+ "mapping": [
+  ["Homes and other property", "Counted at market value", "The value the family reports", "Self-reported", "Unknown"],
+  ["Deposits and securities", "Counted at market value", "Counted", "None", ""],
+  ["Business", "Counted at market value", "Net value if the family is active in it, market value if not", "Self-reported", "Unknown"],
+  ["Cars and car loans", "Counted", "Counted, cars at guide-book values", "None", ""],
+  ["Household goods", "Left out of the headline", "Only art, jewellery and other collectibles are recorded", "Those are taken out", ""],
+  ["Pensions", "Left out of the headline", "Retirement accounts and life insurance recorded; defined-benefit pensions not", "Accounts and cash values taken out", "Poorest half's share is higher with them"],
+  ["Debts", "All, never netted or floored", "Mortgages, instalment, card, credit line, pay-later and other", "Below lenders' totals", "Gap added for 2025: none, half or all"],
+  ["Unpaid tax", "A debt", "Not asked", "Added for 2025", "Small"],
+  ["Unit", "Adults, each with an equal share", "Families, with each member's age and whether finances are shared", "Adults with separate finances are not in it", "Their own wealth is missing"],
+  ["The very rich", "Included", "The Forbes 400 are left out by design", "Added from the list", "Richest tenth up by about 1.4 points in 2025"]
+ ],
+ "gaps": [
+  ["How much of the lender-recorded gap is real debt of poorer adults", "Moves the poorest tenth from −0.33% to −0.60%", "New York Fed consumer credit panel; researchers"],
+  ["Wealth of adults with separate finances under the same roof", "About one adult in ten is missing", "Not collected by this survey; the Census Bureau's SIPP asks each adult"],
+  ["Why estate tax returns show far fewer very rich people", "Bears on what a wealth tax could assess", "IRS Statistics of Income"],
+  ["Values of the Forbes 400 beyond the totals", "Per-person amounts above USD 1 billion", "Forbes, which refuses automated reading"],
+  ["Car lease commitments", "To record leasing beside the headline", "The full survey file"],
+  ["Years between the survey's waves", "A yearly series", "The Federal Reserve's distributional accounts give quarters, with pensions"]
+ ]
+}

@@ -118,33 +118,6 @@
    "Nothing is added for unpaid tax: no total for 2007 was found."
   ]
  },
- "united-states": {
-  "name": "United States",
-  "currency": "USD",
-  "unit": "families",
-  "kind": "A sample survey of families, interviewed mostly in 2025",
-  "computed": true,
-  "source": "Federal Reserve, Survey of Consumer Finances 2025 (our tabulation of the public file)",
-  "url": "https://www.federalreserve.gov/econres/scfindex.htm",
-  "licence": "US government work",
-  "definitions": {
-   "Homes": "Counted, at the value the family reports",
-   "Bank deposits": "Counted",
-   "Debt": "All debt, including student, car and credit card debt",
-   "Cars and household goods": "Cars counted",
-   "Pensions": "Account-type retirement savings and life insurance counted by the survey; taken out of our figures",
-   "Business shares": "Counted",
-   "Cash": "Not stated",
-   "Source type": "Sample survey"
-  },
-  "caveats": [
-   "The survey leaves out the Forbes 400, so the richest tenth below is understated; see The very top, where they are added.",
-   "It is a sample: 4,360 families in the public file, about 360 of them below zero.",
-   "Retirement accounts are taken out of assets and families are ranked again; life insurance and collectibles are then taken out without ranking again. Cars and car loans stay."
-  ],
-  "removed": "retirement accounts, the cash value of life insurance, and art, jewellery and other collectibles",
-  "ranking": "Families are ranked again without retirement accounts; the smaller items are taken out without ranking again."
- },
  "united-kingdom": {
   "name": "United Kingdom",
   "currency": "GBP",

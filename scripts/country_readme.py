@@ -45,7 +45,8 @@ ABOVE = {"households": ("Households above, {cur}", "Households"), "adults": ("Ad
          "taxpayers": ("Taxpayers above, {cur}", "Taxpayers"), "families": ("Families above, {cur}", "Families"),
          "families, pensions included": ("Families above, {cur}, pensions included (the PBO's own figures)", "Families"), "individuals, taxable values": ("People above, {cur} of taxable value", "People"),
          "rich-list entries": ("Rich-list entries above, {cur}", "Entries"),
-         "individuals, investable wealth only": ("People above, {cur} of investable wealth", "People")}
+         "individuals, investable wealth only": ("People above, {cur} of investable wealth", "People"),
+         "individuals, estate-tax estimate": ("People above, {cur} (IRS, from estate tax returns)", "People")}
 NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%"}
 
 
@@ -132,6 +133,18 @@ def bottom(country, estimate, wid, year, wid_year, label):
     return {"headline": headline + "\n\n" + country["unit_note"], "tenths": ten, "steps": steps_table}
 
 
+def series(folder, country, top, label):
+    """Every year we have, on one basis: the source's tenths, before any debt added to the newest year."""
+    tenth = {}
+    for r in read(ROOT / "tenths.csv"):
+        if r["country"] == folder.name and not r["basis"]:
+            tenth.setdefault(r["year"], {})[int(r["tenth"])] = r
+    richest = {r["year"]: percent(r["share_pct"]) for r in top if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%"}
+    rows = [[label(y), number(t[1]["mean"]), percent(t[1]["share_pct"]), percent(sum(float(t[i]["share_pct"]) for i in range(1, 6))),
+             percent(t[10]["share_pct"]), richest.get(y, "not measured")] for y, t in sorted(tenth.items())]
+    return table(["Year", f"Poorest tenth, {country['currency']} per adult", "its share", "Poorest half", "Richest tenth", "Richest 1%"], rows)
+
+
 def blocks(folder):
     """{block name: markdown} for one country."""
     country = json.load(open(folder / "country.json", encoding="utf-8"))
@@ -181,7 +194,10 @@ def blocks(folder):
     steps_table = table([f"{cur} per adult", "Poorest tenth: deep", "central", "shallow", "Second tenth: deep", "central", "shallow"],
                         [[s] + [signed(s, by[s, g][c]) for g in tenths[:2] for c in ("deepest", "central", "shallowest")] for s in names])
 
-    return {"headline": headline, "tenths": ten, "units": units, "steps": steps_table, **common(folder, country, top, sources, year, label)}
+    made = {"headline": headline, "tenths": ten, "units": units, "steps": steps_table, **common(folder, country, top, sources, year, label)}
+    if country.get("series"):
+        made["series"] = series(folder, country, top, label)
+    return made
 
 
 def render(folder, text):

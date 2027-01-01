@@ -1,6 +1,6 @@
 # Second pass over the country folders
 
-The five pilot countries are done, Pakistan, Norway, Switzerland, Canada and Kenya; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
+The five pilot countries, Pakistan, Norway, Switzerland, Canada and Kenya, and then the United States are done; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
 
 ## Why
 
@@ -18,7 +18,10 @@ The five pilot countries are done, Pakistan, Norway, Switzerland, Canada and Ken
 | Amounts | Round numbers in each country's own money |
 | Sources | Traced to primary data, with frequency, blind spots and access |
 | Unit | Adults aged 20 and over, each with an equal share of their household's wealth and debts |
-| Revenue | The calculator will use our own figures, including modelled ones. The data comes first |
+| Revenue | The calculator will use our own figures, including modelled ones. The data comes first, and the calculator waits |
+| Order | One country at a time, each researched as the pilots were. The countries with all ten tenths come first, starting with the United States and the United Kingdom. No folder is moved to the new layout without its research |
+| Bottom-only countries | Per adult as well. One still counted by household says so until it is converted |
+| README | As in the pilots, sources included |
 
 ## Proposed
 

@@ -2346,7 +2346,7 @@ function wiCountry(index, c, here) {
       <div class="wx-legend">${WI_PARTS.map(([, l, col]) => `<span><i class="wx-sw" style="background:${col}"></i>${l}</span>`).join('')}<span><i class="wx-sw" style="background:var(--signal)"></i>Debts</span><span><i class="wx-widkey"></i>Net wealth</span>
         <span class="wx-seg" role="group"><button type="button" class="chip on" data-parts="5" aria-pressed="true">Poorest five</button><button type="button" class="chip" data-parts="10" aria-pressed="false">All ten</button></span></div>
       <div class="wx-box"><div id="wx-parts"></div></div></section>` : ''}
-    ${c.history.length > 1 ? `<section class="wx-block"><h2>Over time</h2><p>${c.kind === 'converted' ? `The source’s ${c.source_unit || 'households'}, converted to adults` : `Figures as the source counts them${c.removed ? ', to our standard' : ''}`}. Each chart has its own scale.</p>
+    ${c.history.length > 1 ? `<section class="wx-block"><h2>Over time</h2><p>${c.kind === 'converted' ? `The source’s ${c.source_unit || 'households'}, converted to adults` : c.kind === 'tabulated' && c.unit === 'adults' ? 'Our count of the records, per adult, before any debt we add to the newest year' : `Figures as the source counts them${c.removed ? ', to our standard' : ''}`}. Each chart has its own scale.</p>
       <div class="wx-two"><div class="wx-box"><span class="kicker">Poorest tenth’s share</span><div id="wx-h1"></div></div><div class="wx-box"><span class="kicker">Richest tenth’s share</span><div id="wx-h2"></div></div></div></section>` : ''}
     ${c.steps.length ? `<section class="wx-block">${wiHow(c)}${wiStepTable(c)}</section>` : ''}
     <section class="wx-block"><h2>Against the World Inequality Database</h2>

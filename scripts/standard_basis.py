@@ -22,19 +22,6 @@ def finland():
         yield "finland", year, tenth, removed, "individual pensions and savings insurance"
 
 
-def united_states():
-    # retirement accounts are already out of the tenths marked basis=narrow; take out cash-value life insurance and collectibles too
-    rows = [r for r in read("united-states/figures.csv") if r["basis"] == "standard" and r["breakdown"] == "tenth"]
-    families = {(r["year"], r["group"]): float(r["value"]) for r in rows if r["item"] == "net wealth" and r["measure"] == "families"}
-    totals = {}
-    for r in rows:
-        if r["item"] in ("CASHLI", "OTHNFIN") and r["measure"] == "total_bn_usd":
-            key = (r["year"], r["group"])
-            totals[key] = totals.get(key, 0) + float(r["value"])
-    for (year, tenth), total in totals.items():
-        yield "united-states", year, tenth, total * 1e9 / families[(year, tenth)], "life insurance, art, jewellery and other collectibles"
-
-
 def united_kingdom():
     # pensions are given by tenth; household goods are part of "physical wealth", which is not split by tenth: we take vehicles to be the
     # same part of it as among all households, and take out the rest
@@ -69,7 +56,7 @@ def japan():
 
 def main():
     rows = [dict(country=c, year=y, tenth=t, removed_per_household=round(v), what=w)
-            for source in (finland, united_states, united_kingdom, south_korea, japan) for c, y, t, v, w in source()]
+            for source in (finland, united_kingdom, south_korea, japan) for c, y, t, v, w in source()]
     with open(ROOT / "standard_basis.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()
