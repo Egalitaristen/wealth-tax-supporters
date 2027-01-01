@@ -1,0 +1,68 @@
+{
+ "code": "CO",
+ "name": "Colombia",
+ "grade": "D",
+ "script": "colombia_tenths",
+ "fitted_top": true,
+ "currency": "COP",
+ "unit": "adults",
+ "kind": "No Colombian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2025 quality-of-life survey, which asks owners what they would sell their home for, and national totals for debt and deposits, split among adults",
+ "modelled": true,
+ "computed": true,
+ "split_note": "Every adult of 20 and over in a household holds an equal share of its wealth and debts. The richest 1% is a fitted curve that ends in the people of the Forbes billionaire list.",
+ "source": "DANE, National Quality of Life Survey (ECV) 2025, and national credit and deposit totals (our model)",
+ "url": "https://microdatos.dane.gov.co/index.php/catalog/905",
+ "licence": "Source: Departamento Administrativo Nacional de Estadística, www.dane.gov.co; Superintendencia Financiera; DIAN. The model is ours, not theirs",
+ "definitions": {
+  "Homes": "The owner's lowest asking price; homes let or lent are worked out from rents",
+  "Bank deposits": "Modelled: individuals' totals spread as deposits are by size",
+  "Debt": "All household credit shared out among home-loan payers and drawn borrowers",
+  "Cars and household goods": "Cars and motorcycles at a set value; household goods left out",
+  "Pensions": "Not counted",
+  "Business shares": "A business of one's own, shares and funds not counted below the top 1%",
+  "Cash": "Not counted",
+  "Source type": "Model built on a household survey, its top fitted to a rich list"
+ },
+ "caveats": [
+  "This is a model, not a measurement, and our lowest grade. Home prices are what owners say; debts, deposits and vehicle values are shared out or assumed.",
+  "The richest 1% is a curve up to Forbes' billionaires. The model alone puts it at 24% of wealth, with only the listed fortunes added 27%, fitted 39%. Declarations to the tax office, at tax values, are near what the model alone gives.",
+  "Who owns the homes that others rent is mostly our assumption, and it moves the top a great deal.",
+  "Debts to family and moneylenders, unpaid bills and unpaid tax are not counted."
+ ],
+ "unit_names": {
+  "adults": "Adults, household split among all"
+ },
+ "unit_note": "WID has no Colombian wealth data; its figures are averaged from other countries. Ours are a model of Colombia's own households, per adult, with the top fitted to the Forbes list. Ranges are deep to shallow.",
+ "wid_note": "WID has no Colombian wealth data: its Colombia is averaged from other countries, with South Africa and India weighing most. Our figures are a model of Colombia’s own households, per adult.",
+ "wid_imputation": true,
+ "low_head": "Model alone",
+ "list_head": "Listed fortunes only added",
+ "top_low_excess": true,
+ "top_note": "Amounts are in pesos of September 2025. The main figures replace the richest 1% with a curve that starts where the model's does and has as many households above USD 1bn as Forbes' 2025 list (six Colombians, USD 38.1bn). The other columns keep the model alone, and add only the listed fortunes. Survey figures resting on fewer than 30 household records are not shown. The last table is measured: what people declared to the wealth tax, net and at tax values, on 1 January 2025. As many income-tax filers as 1% of adults declared COP 702tn net for 2023, against 742tn for the model's richest 1% and 1,512tn with the curve.",
+ "mapping": [
+  ["Homes", "Counted at market value", "The lowest price the owner says they would sell for; worked out from rent where unknown", "Reported, not appraised", "COP 1.2 million an adult in the poorest tenth"],
+  ["Second homes", "Counted at market value", "Whether the household has one; valued at 0.6 of its own or a typical home", "Value assumed", "Little at the bottom"],
+  ["Homes let or lent to others, farms, lots", "Counted at market value", "Value worked out from rents tenants pay, held by those who report rent and others drawn", "Mostly shared out by assumption", "Moves the top a great deal"],
+  ["Cars and motorcycles", "Counted", "Whether the household has them; a set value", "Value assumed", "COP 1.4 million an adult in the poorest tenth"],
+  ["Bank deposits", "Counted", "Individuals' totals, spread as deposits are by size, adults placed by income", "Shared out, not asked; customers are counted bank by bank", "COP 0.4 million an adult in the poorest tenth"],
+  ["Shares and funds", "Counted", "Not measured", "Left out", "Covered at the top only by the fitted curve"],
+  ["Businesses of one's own, land farmed by its owner", "Counted", "Not measured", "Left out", "The countryside is understated"],
+  ["Home loans", "Debt", "National total shared by monthly payment, the rest to other owners", "Shared out, not asked", "COP 0.8 million an adult in the poorest tenth"],
+  ["Other household debt", "Debt", "National total to adults drawn as borrowers, sizes very uneven", "Shared out, not asked", "COP 15 million an adult in the poorest tenth"],
+  ["Debts to family and moneylenders, unpaid bills", "Debt", "Not measured", "Left out", "The bottom would be deeper"],
+  ["Unpaid tax", "Debt, on record less write-offs", "No total for individuals found", "Left out", "The bottom would be a little deeper"],
+  ["Pensions", "Left out", "Left out", "None", ""],
+  ["Household goods", "Left out", "Left out", "None", ""],
+  ["Unit", "Adults, each with an equal share", "Households", "Split by us among adults of 20 and over", ""],
+  ["The very rich", "Included", "A household survey that barely reaches them", "Fitted to the Forbes list", "Richest 1% 24% to 39%"]
+ ],
+ "gaps": [
+  ["Debts asked household by household", "Who owes how much is drawn, and it decides the bottom", "DANE"],
+  ["Deposits by size for individuals alone", "The banks' brackets mix people and firms", "Superintendencia Financiera"],
+  ["Who owns the rented homes", "Rents reported are a fifth of rents paid", "DANE, DIAN"],
+  ["What vehicles are worth", "Values are assumed", "DANE, RUNT"],
+  ["Businesses, farmed land and shares", "The upper tenths are understated", "DANE, DIAN"],
+  ["Declared wealth for 2024 and later by thousandth", "The tax check is two years older than the model", "DIAN"],
+  ["Unpaid tax owed by individuals", "A debt left out", "DIAN"]
+ ]
+}

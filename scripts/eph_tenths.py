@@ -166,28 +166,6 @@ def deposits(folder):
     return result
 
 
-def deposit_curve(accounts, adults):
-    """What the richest share x of adults holds if each holds at most one account of each kind and the largest of each go together: (x, pesos).
-    Accounts beyond one an adult, the smallest, are left out."""
-    series = []
-    for brackets in accounts.values():
-        largest = brackets[::-1]
-        series.append((np.concatenate([[0], np.cumsum([n for _, n, _ in largest])]) / adults,
-                       np.concatenate([[0], np.cumsum([v for _, _, v in largest])])))
-    x = np.unique(np.concatenate([[0.0, 1.0], *[a[a < 1] for a, _ in series]]))
-    return x, sum(np.interp(x, a, v) for a, v in series)
-
-
-def by_deposits(curve, key, w, adults):
-    """Each household's savings when adults, lined up by `key`, hold what the deposit curve gives their places."""
-    order = np.argsort(-key, kind="stable")
-    stood = np.cumsum((w * adults)[order])
-    held = np.interp(stood / stood[-1], *curve)
-    each = np.empty(len(key))
-    each[order] = np.diff(held, prepend=0) / w[order]
-    return SAVINGS * each / (each * w).sum()
-
-
 def tax_returns(folder):
     """The wealth tax's returns by bracket of taxable assets: {regime: [(from, returns, assets, abroad)]}, pesos of end-2023."""
     out = {}
@@ -346,7 +324,7 @@ def run(homes, adults, cells, curve, declared):
         shares = declared if c["shares"] == "declared" else c["shares"]
         borrowed = np.where(short, BORROWER_SAVINGS, 1.0)
         if c["savings"] == "deposits":
-            saved = by_deposits(curve, income / sizes["adults"] * borrowed ** (1 / SAVINGS_BY_INCOME), w, sizes["adults"])
+            saved = per_adult.by_deposits(curve, income / sizes["adults"] * borrowed ** (1 / SAVINGS_BY_INCOME), w, sizes["adults"], SAVINGS)
         else:
             weight = income ** SAVINGS_BY_INCOME * borrowed
             saved = SAVINGS * weight / (weight * w).sum()
@@ -417,7 +395,7 @@ def main():
     total_w = homes.w.sum()
     n20 = adults_20(homes, adults)
     accounts, returns = deposits(folder), tax_returns(folder)
-    curve = deposit_curve(accounts, float((homes.w.to_numpy() * n20).sum()))
+    curve = per_adult.deposit_curve(accounts, float((homes.w.to_numpy() * n20).sum()))
     declared = declared_abroad(returns, total_w)
     cases = run(homes, adults, donors(folder, homes), curve, declared)
 

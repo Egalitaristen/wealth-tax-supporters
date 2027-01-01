@@ -291,3 +291,27 @@ def tally(sums, value, weight, w, net, owner, parts, tops, lines):
         sums[f"above {line}"] += weight[over].sum()
         sums[f"excess {line}"] += ((value - line) * weight)[over].sum()
         sums[f"records {line}"] += over.sum()
+
+
+def deposit_curve(accounts, adults):
+    """What the richest share x of adults holds in deposits if each holds at most one account of each kind and the largest of each go
+    together: (x, amounts). `accounts` is {kind: [(bracket, accounts, balance)]}, smallest first. Accounts beyond one an adult, the
+    smallest, are left out."""
+    series = []
+    for brackets in accounts.values():
+        largest = brackets[::-1]
+        series.append((np.concatenate([[0], np.cumsum([n for _, n, _ in largest])]) / adults,
+                       np.concatenate([[0], np.cumsum([v for _, _, v in largest])])))
+    x = np.unique(np.concatenate([[0.0, 1.0], *[a[a < 1] for a, _ in series]]))
+    return x, sum(np.interp(x, a, v) for a, v in series)
+
+
+def by_deposits(curve, key, w, adults, total):
+    """Each household's savings, `total` in all, when adults lined up by `key` hold what the deposit curve gives their places."""
+    order = np.argsort(-key, kind="stable")
+    stood = np.cumsum((w * adults)[order])
+    held = np.interp(stood / stood[-1], *curve)
+    each = np.empty(len(key))
+    each[order] = np.diff(held, prepend=0) / w[order]
+    return total * each / (each * w).sum()
+
