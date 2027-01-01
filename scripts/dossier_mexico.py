@@ -218,19 +218,25 @@ def wid_export(path):
 
 def wid_imputation(folder):
     wealth, income = wid_export(Path(folder) / "wid_wealth.zip"), wid_export(Path(folder) / "wid_income.zip")
+    yield from impute(wealth, income, "MX", YEARS)
+
+
+def impute(wealth, income, country, years):
+    """WID's imputation for one country without wealth data, rebuilt: `wealth` and `income` as wid_export() gives them, `wealth` holding the
+    country's own WID figures."""
     incomes = {(c, y): v for (c, _, y), v in income.items() if 1980 <= y <= 2025}
     ordered = sorted(incomes.values())
     rank = lambda v: (bisect.bisect_left(ordered, v) + bisect.bisect_right(ordered, v)) / 2 / len(ordered)
     observed = [(c, y) for c, (first, last) in OBSERVED.items() for y in range(first, last + 1)
                 if (c, y) in incomes and all((c, g, y) in wealth for g in WID_GROUPS.values())]
-    for year in YEARS:
-        here = rank(incomes["MX", year])
+    for year in years:
+        here = rank(incomes[country, year])
         kernel = {p: math.exp(-0.5 * ((here - rank(incomes[p])) / BANDWIDTH) ** 2) for p in observed}
 
         def average(pairs, group):
             return 100 * sum(kernel[p] * wealth[p[0], WID_GROUPS[group], p[1]] for p in pairs) / sum(kernel[p] for p in pairs)
 
-        theirs = {g: 100 * wealth["MX", code, year] for g, code in WID_GROUPS.items()}
+        theirs = {g: 100 * wealth[country, code, year] for g, code in WID_GROUPS.items()}
         imputed = {g: average(observed, g) for g in WID_GROUPS}
         added = max(0.0, (theirs["top 1%"] - imputed["top 1%"]) / (100 - imputed["top 1%"]))  # what the billionaire correction moved to the top
         corrected = {g: imputed[g] * (1 - added) + (100 * added if g.startswith("top") else 0) for g in WID_GROUPS}
@@ -250,15 +256,15 @@ def wid_imputation(folder):
                 yield "WID-imputation", year, "country", c, g, "per cent", round(average([p for p in observed if p[0] == c], g), 2)
     gaps = collections.defaultdict(list)  # how close the rebuilding comes in every year
     for year in range(1980, 2026):
-        if ("MX", year) not in incomes or any(("MX", g, year) not in wealth for g in WID_GROUPS.values()):
+        if (country, year) not in incomes or any((country, g, year) not in wealth for g in WID_GROUPS.values()):
             continue
-        here = rank(incomes["MX", year])
+        here = rank(incomes[country, year])
         k = [math.exp(-0.5 * ((here - rank(incomes[p])) / BANDWIDTH) ** 2) for p in observed]
         m = {g: sum(w * wealth[c, code, y] for w, (c, y) in zip(k, observed)) / sum(k) for g, code in WID_GROUPS.items()}
-        added = max(0.0, (wealth["MX", "p99p100", year] - m["top 1%"]) / (1 - m["top 1%"]))
+        added = max(0.0, (wealth[country, "p99p100", year] - m["top 1%"]) / (1 - m["top 1%"]))
         for g, code in WID_GROUPS.items():
             if g != "top 1%":  # the correction is read from the top 1%, so that group fits by construction
-                gaps[g].append(abs(100 * (m[g] * (1 - added) + (added if g.startswith("top") else 0) - wealth["MX", code, year])))
+                gaps[g].append(abs(100 * (m[g] * (1 - added) + (added if g.startswith("top") else 0) - wealth[country, code, year])))
     for g, values in gaps.items():
         yield "WID-imputation", 2025, "fit, 1980-2025", g, "mean gap to WID", "points", round(sum(values) / len(values), 2)
         yield "WID-imputation", 2025, "fit, 1980-2025", g, "largest gap to WID", "points", round(max(values), 2)

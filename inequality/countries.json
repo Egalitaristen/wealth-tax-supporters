@@ -159,33 +159,6 @@
    "The very rich are not added."
   ]
  },
- "brazil": {
-  "name": "Brazil",
-  "currency": "BRL",
-  "unit": "households",
-  "kind": "No Brazilian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2024–2025 household budget survey and the central bank's loan data",
-  "computed": true,
-  "modelled": true,
-  "source": "IBGE, Household Budget Survey (POF) 2024–2025, and Banco Central do Brasil, SCR.data (our model)",
-  "url": "https://ftp.ibge.gov.br/Orcamentos_Familiares/Pesquisa_de_Orcamentos_Familiares_2024_2025/",
-  "licence": "Source: IBGE; Banco Central do Brasil (Open Database Licence). The model is ours, not theirs",
-  "definitions": {
-   "Homes": "Modelled from the estimated rent; other property from rent received",
-   "Bank deposits": "Modelled: the national total shared among households that save or withdraw",
-   "Debt": "Bank loans shared out from the central bank data, and overdue debts on credit bureau records",
-   "Cars and household goods": "Vehicles modelled from vehicle tax paid; household goods left out",
-   "Pensions": "Private pensions and severance fund accounts (FGTS) not counted",
-   "Business shares": "Listed shares and funds in the savings total; a business of one's own not counted",
-   "Cash": "Not counted",
-   "Source type": "Model built on a budget survey"
-  },
-  "caveats": [
-   "This is a model, not a measurement, and our lowest grade. The survey records spending and income; it asks nobody what a home or a car is worth or how much they owe.",
-   "Businesses of one's own and the very rich are largely missing, so the top share is a floor.",
-   "Farm and other business loans are left out, as the farms and firms behind them are.",
-   "The survey records just 7.5% of households paying a home loan, and 31.5% buying by card."
-  ]
- },
  "argentina": {
   "name": "Argentina",
   "currency": "ARS",

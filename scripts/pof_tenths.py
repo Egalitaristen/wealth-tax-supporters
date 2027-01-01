@@ -16,6 +16,7 @@ What each household owns:
   savings   the national total held by individuals, private pensions out, shared among households that paid into or drew on an investment,
             in proportion to what they moved.
   Businesses of one's own, severance fund accounts (FGTS), pensions and household goods are left out.
+Every tenth and top group is tabulated twice: households, and adults of 20 and over, each with an equal share of their household's net worth.
 What it owes:
   bank debt being repaid   individuals' loans at banks and other regulated lenders, by the borrower's income band and kind of loan, given to
                            the households in that band that record paying (or buying on a card) in proportion to what they paid, with a
@@ -37,8 +38,15 @@ sys.path.append(site.getusersitepackages())
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # with -I the script's own folder is not on the path
+import per_adult  # noqa: E402
+
 OUT = Path(__file__).resolve().parent.parent / "inequality" / "brazil" / "figures.csv"
 YEAR, DRAWS, SEED = 2025, 40, 20261227
+TOPS = {"top 10%": 0.1, "top 5%": 0.05, "top 1%": 0.01, "top 0.1%": 0.001, "top 0.01%": 0.0001}
+LINES = (500_000, 1_000_000, 2_000_000, 5_000_000, 10_000_000, 50_000_000, 100_000_000, 500_000_000, 1_000_000_000)
+# the Forbes Brasil list of August 2025, as the press gave it: 300 people and families above BRL 1bn, men BRL 1.68tn and women BRL 343.7bn
+FORBES_ENTRIES, FORBES_WEALTH = 300, 2023.7
 
 MINIMUM_WAGE = 1518  # reais a month, 2025
 OWNERS_AMONG_NON_TENANTS = (60.2 + 6.8) / (60.2 + 6.8 + 8.9 + 0.3)  # PNAD Continua 2025: paid off + paying, over those + lent + other
@@ -259,6 +267,8 @@ def run(homes, persons, holders, table, default):
     """Every case, over the same draws of who owns and who is in default."""
     w = homes.w.to_numpy()
     n, total_w = len(homes), w.sum()
+    grown = np.bincount(homes.index.get_indexer(persons.uc[persons.age >= 20]), minlength=n)
+    sizes = {"households": np.ones(n), "adults": np.maximum(grown, 1)}  # a household of the under-twenties counts as one
     adults = persons[persons.age >= 18]
     home_of = homes.index.get_indexer(adults.uc)
     tenant = (homes.rent == 0).to_numpy()
@@ -287,7 +297,7 @@ def run(homes, persons, holders, table, default):
         bank = (sum(by_kind.values()) if by_kind else
                 share_bank_debt(homes, persons, holders, table, c["sharing"], limits).reindex(homes.index).fillna(0).to_numpy())
         income = persons.groupby("uc").income.sum().reindex(homes.index).to_numpy() * 12
-        sums = defaultdict(float)
+        sums = {unit: defaultdict(float) for unit in sizes}
         for u_own, u_default in draws:
             owner = mortgaged | (~tenant & (u_own < owner_share))
             part = dict()
@@ -302,25 +312,40 @@ def run(homes, persons, holders, table, default):
             in_default = u_default < np.where(owner[home_of], chance, chance * c["odds"])
             part["overdue debt"] = np.bincount(home_of, weights=in_default * each, minlength=n)
             net = sum(part[a] for a in ASSETS) - sum(part[d] for d in DEBTS)
-
-            order = np.argsort(net, kind="stable")
-            below = np.cumsum(w[order]) - w[order] / 2
-            tenth = np.empty(n, dtype=int)
-            tenth[order] = np.minimum((10 * below / total_w).astype(int), 9)
-            count = lambda x: np.bincount(tenth, weights=x, minlength=10)
-            for key, value in {**part, **by_kind, "yearly income": income}.items():
-                sums[key] += count(w * value)
-            sums["owners"] += count(w * owner)
-            richest = order[below >= 0.99 * total_w]
-            sums["top 1%"] += (w[richest] * net[richest]).sum()
-            sums["net worth"] += count(w * net)
-            sums["households"] += count(w)
-            sums["records"] += count(np.ones(n))
-            sums["below zero"] += count(w * (net < 0))
-            sums["median"] += net[order][np.searchsorted(below, total_w / 2)]
-            sums["in default"] += (w[home_of] * in_default).sum()
-        out[name] = {k: v / DRAWS for k, v in sums.items()}
+            for unit, size in sizes.items():
+                tally(sums[unit], net / size, w * size, w, net, owner, {**part, **by_kind, "yearly income": income})
+            sums["households"]["in default"] += (w[home_of] * in_default).sum()
+        out[name] = {unit: {k: v / DRAWS for k, v in s.items()} for unit, s in sums.items()}
     return out, total_w
+
+
+def tally(sums, value, weight, w, net, owner, parts):
+    """Add one draw to the sums of one unit: `value` is each unit's net worth and `weight` the units standing at each household record."""
+    order = np.argsort(value, kind="stable")
+    below = np.cumsum(weight[order]) - weight[order] / 2
+    total = weight.sum()
+    tenth = np.empty(len(value), dtype=int)
+    tenth[order] = np.minimum((10 * below / total).astype(int), 9)
+    count = lambda x: np.bincount(tenth, weights=x, minlength=10)
+    for key, held in parts.items():
+        sums[key] += count(w * held)
+    sums["owners"] += count(weight * owner)
+    sums["net worth"] += count(w * net)
+    sums["units"] += count(weight)
+    sums["records"] += count(np.ones(len(value)))
+    sums["below zero"] += count(weight * (net < 0))
+    sums["median"] += value[order][np.searchsorted(below, total / 2)]
+    ranked, standing = value[order], weight[order]
+    for name, part in TOPS.items():
+        held, lowest = per_adult.between(ranked, standing, [1 - part, 1.0])
+        sums[f"held {name}"] += held[0]
+        sums[f"begins {name}"] += lowest[0]
+        sums[f"records {name}"] += (value >= lowest[0]).sum()
+    for line in LINES:
+        over = value > line
+        sums[f"above {line}"] += weight[over].sum()
+        sums[f"excess {line}"] += ((value - line) * weight)[over].sum()
+        sums[f"records {line}"] += over.sum()
 
 
 def main():
@@ -331,63 +356,78 @@ def main():
     cases, total_w = run(homes, persons, holders, table, default)
 
     rows = []
-    add = lambda t, group, item, measure, value: rows.append([t, YEAR, group, item, measure, value])
+    add = lambda t, breakdown, group, item, measure, value: rows.append([t, YEAR, breakdown, group, item, measure, value])
     real = lambda x: round(float(x))
+    mn = lambda x: round(float(x) / 1e6, 1)
     bn = lambda x: round(float(x) / 1e9, 1)
-    central = cases["central"]
+    central = cases["central"]["households"]
     pof = f"POF-{YEAR}"
-    add(pof, "all", "households", "number", real(total_w))
-    add(pof, "all", "household records", "number", len(homes))
-    add(pof, "all", "adults", "number", real(homes.w.reindex(persons[persons.age >= 18].uc).sum()))
-    add(pof, "all", "households that are not tenants", "percent", round(100 * float(homes.w[homes.rent > 0].sum() / total_w), 1))
+    add(pof, "", "all", "households", "number", real(total_w))
+    add(pof, "", "all", "household records", "number", len(homes))
+    add(pof, "", "all", "adults", "number", real(homes.w.reindex(persons[persons.age >= 18].uc).sum()))
+    add(pof, "", "all", "households that are not tenants", "percent", round(100 * float(homes.w[homes.rent > 0].sum() / total_w), 1))
     for product in PRODUCTS:
         who = holders[product].uc.unique()
-        add(pof, "all", f"households recording {product}", "percent", round(100 * float(homes.w.reindex(who).sum() / total_w), 1))
-    add(pof, "all", "households that paid into or drew on an investment", "percent", round(100 * float(homes.w[homes.saving > 0].sum() / total_w), 1))
-    add(pof, "all", "households that paid vehicle tax", "percent", round(100 * float(homes.w[homes["vehicle tax"] > 0].sum() / total_w), 1))
+        add(pof, "", "all", f"households recording {product}", "percent", round(100 * float(homes.w.reindex(who).sum() / total_w), 1))
+    add(pof, "", "all", "households that paid into or drew on an investment", "percent", round(100 * float(homes.w[homes.saving > 0].sum() / total_w), 1))
+    add(pof, "", "all", "households that paid vehicle tax", "percent", round(100 * float(homes.w[homes["vehicle tax"] > 0].sum() / total_w), 1))
+    add(pof, "", "all", "adults drawn as in default", "number", real(central["in default"]))
     for k, product in enumerate(PRODUCTS):
-        add("SCR-2025-05", "all", product, "real bn", bn(table[:, k].sum()))
+        add("SCR-2025-05", "", "all", product, "real bn", bn(table[:, k].sum()))
     for b, name in enumerate(BANDS):
-        add("SCR-2025-05", name, "repaid, household kinds", "real bn", bn(table[b].sum()))
-    add("SCR-2025-05", "all", "in default, household kinds", "real bn", bn(default))
-    add("SCR-2025-05", "all", "left out as business borrowing", "real bn", bn(left_out))
+        add("SCR-2025-05", "", name, "repaid, household kinds", "real bn", bn(table[b].sum()))
+    add("SCR-2025-05", "", "all", "in default, household kinds", "real bn", bn(default))
+    add("SCR-2025-05", "", "all", "left out as business borrowing", "real bn", bn(left_out))
+    add("Forbes-Brasil-2025", "", "all", "entries", "number", FORBES_ENTRIES)
+    add("Forbes-Brasil-2025", "", "all", "net worth", "real bn", FORBES_WEALTH)
 
     for name, c in cases.items():
-        t = pof if name == "central" else f"{pof} {name}"
-        for k in range(10):
-            g, hh = f"tenth {k + 1}", c["households"][k]
-            add(t, g, "households", "number", real(hh))
-            add(t, g, "net worth, all households of the tenth", "real mn", round(float(c["net worth"][k]) / 1e6, 1))
-            add(t, g, "net worth", "real", real(c["net worth"][k] / hh))
-            if name == "central":
-                add(t, g, "household records", "number", real(c["records"][k]))
-                add(t, g, "households below zero", "percent", round(100 * float(c["below zero"][k] / hh), 2))
-                add(t, g, "households that own their home", "percent", round(100 * float(c["owners"][k] / hh), 1))
-                for item in ASSETS + DEBTS + PRODUCTS + ("yearly income",):
-                    add(t, g, item, "real", real(c[item][k] / hh))
-        add(t, "all", "households below zero", "percent", round(100 * float(c["below zero"].sum() / total_w), 2))
-        add(t, "all", "net worth, mean", "real", real(c["net worth"].sum() / total_w))
-        add(t, "all", "net worth, median", "real", real(c["median"]))
-    for item in ASSETS + DEBTS + ("net worth",):
-        add(pof, "all", f"{item}, total", "real bn", bn(central[item].sum()))
-    add(pof, "all", "adults drawn as in default", "number", real(central["in default"]))
-
-    share = lambda ks: round(100 * float(central["net worth"][ks].sum() / central["net worth"].sum()), 2)
-    add(pof, "bottom half", "share of net worth", "percent", share(slice(0, 5)))
-    add(pof, "top tenth", "share of net worth", "percent", share(slice(9, 10)))
-    add(pof, "top 1%", "share of net worth", "percent", round(100 * float(central["top 1%"] / central["net worth"].sum()), 2))
+        for unit, s in c.items():
+            breakdown = unit if name == "central" else f"{unit}, {name}"
+            units = s["units"]
+            for k in range(10):
+                g = f"tenth {k + 1}"
+                add(pof, breakdown, g, unit, "number", real(units[k]))
+                add(pof, breakdown, g, "net worth, all of the tenth", "real mn", mn(s["net worth"][k]))
+                add(pof, breakdown, g, "net worth", "real", real(s["net worth"][k] / units[k]))
+                if name == "central":
+                    add(pof, breakdown, g, "household records", "number", real(s["records"][k]))
+                    add(pof, breakdown, g, f"{unit} below zero", "percent", round(100 * float(s["below zero"][k] / units[k]), 2))
+                    add(pof, breakdown, g, "share owning their home", "percent", round(100 * float(s["owners"][k] / units[k]), 1))
+                    for item in ASSETS + DEBTS + PRODUCTS + ("yearly income",):
+                        add(pof, breakdown, g, item, "real", real(s[item][k] / units[k]))
+            add(pof, breakdown, "all", unit, "number", real(units.sum()))
+            add(pof, breakdown, "all", "net worth, total", "real mn", mn(s["net worth"].sum()))
+            add(pof, breakdown, "all", f"{unit} below zero", "percent", round(100 * float(s["below zero"].sum() / units.sum()), 2))
+            add(pof, breakdown, "all", "net worth, mean", "real", real(s["net worth"].sum() / units.sum()))
+            add(pof, breakdown, "all", "net worth, median", "real", real(s["median"]))
+            if name != "central":
+                continue
+            for item in ASSETS + DEBTS:
+                add(pof, breakdown, "all", f"{item}, total", "real bn", bn(s[item].sum()))
+            for top in TOPS:
+                add(pof, breakdown, top, "net worth held", "real mn", mn(s[f"held {top}"]))
+                add(pof, breakdown, top, "begins at", "real", real(s[f"begins {top}"]))
+                add(pof, breakdown, top, "household records", "number", real(s[f"records {top}"]))
+            for line in LINES:
+                add(pof, breakdown, f"above {line}", unit, "number", real(s[f"above {line}"]))
+                add(pof, breakdown, f"above {line}", "excess", "real mn", mn(s[f"excess {line}"]))
+                add(pof, breakdown, f"above {line}", "household records", "number", real(s[f"records {line}"]))
 
     OUT.parent.mkdir(exist_ok=True)
     # rows other than the model's (published figures we read elsewhere) are kept
     kept = []
     if OUT.exists():
-        kept = [r for r in csv.reader(open(OUT, encoding="utf-8", newline="")) if r and r[0] != "table" and not r[0].startswith(("POF", "SCR"))]
+        for r in list(csv.reader(open(OUT, encoding="utf-8", newline="")))[1:]:
+            if r and not r[0].startswith(("POF", "SCR", "Forbes")):
+                kept.append(r if len(r) == 7 else [r[0], r[1], "", *r[2:]])
     with open(OUT, "w", encoding="utf-8", newline="") as f:
-        csv.writer(f, lineterminator="\n").writerows([["table", "year", "group", "item", "measure", "value"], *rows, *kept])
+        csv.writer(f, lineterminator="\n").writerows([["table", "year", "breakdown", "group", "item", "measure", "value"], *rows, *kept])
     print(f"wrote {len(rows)} model rows to {OUT}")
     for name, c in cases.items():
-        means = c["net worth"] / c["households"]
-        print(f"{name:18s} tenths 1-5: " + " ".join(f"{m:>10,.0f}" for m in means[:5]) + f"  below zero {100 * c['below zero'].sum() / total_w:.1f}%")
+        for unit, s in c.items():
+            means = s["net worth"] / s["units"]
+            print(f"{name[:18]:18s} {unit:10s} tenths 1-5: " + " ".join(f"{m:>10,.0f}" for m in means[:5]) + f"  below zero {100 * s['below zero'].sum() / s['units'].sum():.1f}%")
 
 
 if __name__ == "__main__":

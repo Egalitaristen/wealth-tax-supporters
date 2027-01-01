@@ -1,410 +1,934 @@
-table,year,group,item,measure,value
-POF-2025,2025,all,households,number,79561637
-POF-2025,2025,all,household records,number,77292
-POF-2025,2025,all,adults,number,162326684
-POF-2025,2025,all,households that are not tenants,percent,76.5
-POF-2025,2025,all,households recording housing,percent,7.5
-POF-2025,2025,all,households recording payroll loans,percent,17.0
-POF-2025,2025,all,households recording personal loans,percent,17.8
-POF-2025,2025,all,households recording card purchases,percent,31.5
-POF-2025,2025,all,households recording card debt carrying interest,percent,6.3
-POF-2025,2025,all,households recording vehicle loans,percent,6.5
-POF-2025,2025,all,households that paid into or drew on an investment,percent,18.7
-POF-2025,2025,all,households that paid vehicle tax,percent,39.2
-SCR-2025-05,2025,all,housing,real bn,1233.0
-SCR-2025-05,2025,all,payroll loans,real bn,704.9
-SCR-2025-05,2025,all,personal loans,real bn,462.8
-SCR-2025-05,2025,all,card purchases,real bn,479.6
-SCR-2025-05,2025,all,card debt carrying interest,real bn,119.0
-SCR-2025-05,2025,all,vehicle loans,real bn,350.1
-SCR-2025-05,2025,Sem rendimento,"repaid, household kinds",real bn,9.3
-SCR-2025-05,2025,Até 1 salário mínimo,"repaid, household kinds",real bn,340.5
-SCR-2025-05,2025,Mais de 1 a 2 salários mínimos,"repaid, household kinds",real bn,671.3
-SCR-2025-05,2025,Mais de 2 a 3 salários mínimos,"repaid, household kinds",real bn,418.5
-SCR-2025-05,2025,Mais de 3 a 5 salários mínimos,"repaid, household kinds",real bn,521.7
-SCR-2025-05,2025,Mais de 5 a 10 salários mínimos,"repaid, household kinds",real bn,611.4
-SCR-2025-05,2025,Mais de 10 a 20 salários mínimos,"repaid, household kinds",real bn,424.1
-SCR-2025-05,2025,Acima de 20 salários mínimos,"repaid, household kinds",real bn,352.8
-SCR-2025-05,2025,all,"in default, household kinds",real bn,164.4
-SCR-2025-05,2025,all,left out as business borrowing,real bn,707.4
-POF-2025,2025,tenth 1,households,number,7956038
-POF-2025,2025,tenth 1,"net worth, all households of the tenth",real mn,-421208.0
-POF-2025,2025,tenth 1,net worth,real,-52942
-POF-2025,2025,tenth 1,household records,number,7250
-POF-2025,2025,tenth 1,households below zero,percent,100.0
-POF-2025,2025,tenth 1,households that own their home,percent,12.0
-POF-2025,2025,tenth 1,home,real,20266
-POF-2025,2025,tenth 1,other property,real,431
-POF-2025,2025,tenth 1,vehicles,real,13953
-POF-2025,2025,tenth 1,savings,real,2554
-POF-2025,2025,tenth 1,bank debt,real,82811
-POF-2025,2025,tenth 1,overdue debt,real,7334
-POF-2025,2025,tenth 1,housing,real,10701
-POF-2025,2025,tenth 1,payroll loans,real,30733
-POF-2025,2025,tenth 1,personal loans,real,17917
-POF-2025,2025,tenth 1,card purchases,real,10837
-POF-2025,2025,tenth 1,card debt carrying interest,real,6063
-POF-2025,2025,tenth 1,vehicle loans,real,6559
-POF-2025,2025,tenth 1,yearly income,real,82935
-POF-2025,2025,tenth 2,households,number,7956219
-POF-2025,2025,tenth 2,"net worth, all households of the tenth",real mn,-41950.0
-POF-2025,2025,tenth 2,net worth,real,-5273
-POF-2025,2025,tenth 2,household records,number,7696
-POF-2025,2025,tenth 2,households below zero,percent,86.71
-POF-2025,2025,tenth 2,households that own their home,percent,4.7
-POF-2025,2025,tenth 2,home,real,5064
-POF-2025,2025,tenth 2,other property,real,28
-POF-2025,2025,tenth 2,vehicles,real,4363
-POF-2025,2025,tenth 2,savings,real,546
-POF-2025,2025,tenth 2,bank debt,real,9953
-POF-2025,2025,tenth 2,overdue debt,real,5321
-POF-2025,2025,tenth 2,housing,real,2487
-POF-2025,2025,tenth 2,payroll loans,real,2021
-POF-2025,2025,tenth 2,personal loans,real,1599
-POF-2025,2025,tenth 2,card purchases,real,1684
-POF-2025,2025,tenth 2,card debt carrying interest,real,369
-POF-2025,2025,tenth 2,vehicle loans,real,1793
-POF-2025,2025,tenth 2,yearly income,real,43823
-POF-2025,2025,tenth 3,households,number,7956149
-POF-2025,2025,tenth 3,"net worth, all households of the tenth",real mn,80883.8
-POF-2025,2025,tenth 3,net worth,real,10166
-POF-2025,2025,tenth 3,household records,number,7187
-POF-2025,2025,tenth 3,households below zero,percent,0.0
-POF-2025,2025,tenth 3,households that own their home,percent,30.6
-POF-2025,2025,tenth 3,home,real,28744
-POF-2025,2025,tenth 3,other property,real,185
-POF-2025,2025,tenth 3,vehicles,real,11767
-POF-2025,2025,tenth 3,savings,real,2551
-POF-2025,2025,tenth 3,bank debt,real,28734
-POF-2025,2025,tenth 3,overdue debt,real,4345
-POF-2025,2025,tenth 3,housing,real,14209
-POF-2025,2025,tenth 3,payroll loans,real,5589
-POF-2025,2025,tenth 3,personal loans,real,3287
-POF-2025,2025,tenth 3,card purchases,real,3064
-POF-2025,2025,tenth 3,card debt carrying interest,real,794
-POF-2025,2025,tenth 3,vehicle loans,real,1792
-POF-2025,2025,tenth 3,yearly income,real,55141
-POF-2025,2025,tenth 4,households,number,7956405
-POF-2025,2025,tenth 4,"net worth, all households of the tenth",real mn,362321.4
-POF-2025,2025,tenth 4,net worth,real,45538
-POF-2025,2025,tenth 4,household records,number,8976
-POF-2025,2025,tenth 4,households below zero,percent,0.0
-POF-2025,2025,tenth 4,households that own their home,percent,83.3
-POF-2025,2025,tenth 4,home,real,72514
-POF-2025,2025,tenth 4,other property,real,458
-POF-2025,2025,tenth 4,vehicles,real,13763
-POF-2025,2025,tenth 4,savings,real,3381
-POF-2025,2025,tenth 4,bank debt,real,38914
-POF-2025,2025,tenth 4,overdue debt,real,5664
-POF-2025,2025,tenth 4,housing,real,22415
-POF-2025,2025,tenth 4,payroll loans,real,6718
-POF-2025,2025,tenth 4,personal loans,real,3632
-POF-2025,2025,tenth 4,card purchases,real,3213
-POF-2025,2025,tenth 4,card debt carrying interest,real,930
-POF-2025,2025,tenth 4,vehicle loans,real,2005
-POF-2025,2025,tenth 4,yearly income,real,51380
-POF-2025,2025,tenth 5,households,number,7955972
-POF-2025,2025,tenth 5,"net worth, all households of the tenth",real mn,637335.2
-POF-2025,2025,tenth 5,net worth,real,80108
-POF-2025,2025,tenth 5,household records,number,8973
-POF-2025,2025,tenth 5,households below zero,percent,0.0
-POF-2025,2025,tenth 5,households that own their home,percent,89.7
-POF-2025,2025,tenth 5,home,real,97079
-POF-2025,2025,tenth 5,other property,real,1019
-POF-2025,2025,tenth 5,vehicles,real,14605
-POF-2025,2025,tenth 5,savings,real,4822
-POF-2025,2025,tenth 5,bank debt,real,31454
-POF-2025,2025,tenth 5,overdue debt,real,5963
-POF-2025,2025,tenth 5,housing,real,16165
-POF-2025,2025,tenth 5,payroll loans,real,5705
-POF-2025,2025,tenth 5,personal loans,real,3446
-POF-2025,2025,tenth 5,card purchases,real,3256
-POF-2025,2025,tenth 5,card debt carrying interest,real,799
-POF-2025,2025,tenth 5,vehicle loans,real,2083
-POF-2025,2025,tenth 5,yearly income,real,52685
-POF-2025,2025,tenth 6,households,number,7956159
-POF-2025,2025,tenth 6,"net worth, all households of the tenth",real mn,929424.6
-POF-2025,2025,tenth 6,net worth,real,116818
-POF-2025,2025,tenth 6,household records,number,8630
-POF-2025,2025,tenth 6,households below zero,percent,0.0
-POF-2025,2025,tenth 6,households that own their home,percent,91.7
-POF-2025,2025,tenth 6,home,real,124002
-POF-2025,2025,tenth 6,other property,real,1689
-POF-2025,2025,tenth 6,vehicles,real,17909
-POF-2025,2025,tenth 6,savings,real,6836
-POF-2025,2025,tenth 6,bank debt,real,28060
-POF-2025,2025,tenth 6,overdue debt,real,5558
-POF-2025,2025,tenth 6,housing,real,12820
-POF-2025,2025,tenth 6,payroll loans,real,5372
-POF-2025,2025,tenth 6,personal loans,real,3344
-POF-2025,2025,tenth 6,card purchases,real,3432
-POF-2025,2025,tenth 6,card debt carrying interest,real,831
-POF-2025,2025,tenth 6,vehicle loans,real,2261
-POF-2025,2025,tenth 6,yearly income,real,57195
-POF-2025,2025,tenth 7,households,number,7956382
-POF-2025,2025,tenth 7,"net worth, all households of the tenth",real mn,1327524.2
-POF-2025,2025,tenth 7,net worth,real,166850
-POF-2025,2025,tenth 7,household records,number,7710
-POF-2025,2025,tenth 7,households below zero,percent,0.0
-POF-2025,2025,tenth 7,households that own their home,percent,93.0
-POF-2025,2025,tenth 7,home,real,165778
-POF-2025,2025,tenth 7,other property,real,3000
-POF-2025,2025,tenth 7,vehicles,real,23751
-POF-2025,2025,tenth 7,savings,real,11626
-POF-2025,2025,tenth 7,bank debt,real,31357
-POF-2025,2025,tenth 7,overdue debt,real,5948
-POF-2025,2025,tenth 7,housing,real,14475
-POF-2025,2025,tenth 7,payroll loans,real,6542
-POF-2025,2025,tenth 7,personal loans,real,3174
-POF-2025,2025,tenth 7,card purchases,real,3873
-POF-2025,2025,tenth 7,card debt carrying interest,real,771
-POF-2025,2025,tenth 7,vehicle loans,real,2521
-POF-2025,2025,tenth 7,yearly income,real,67283
-POF-2025,2025,tenth 8,households,number,7956118
-POF-2025,2025,tenth 8,"net worth, all households of the tenth",real mn,1938646.5
-POF-2025,2025,tenth 8,net worth,real,243667
-POF-2025,2025,tenth 8,household records,number,7451
-POF-2025,2025,tenth 8,households below zero,percent,0.0
-POF-2025,2025,tenth 8,households that own their home,percent,91.9
-POF-2025,2025,tenth 8,home,real,215017
-POF-2025,2025,tenth 8,other property,real,6860
-POF-2025,2025,tenth 8,vehicles,real,43805
-POF-2025,2025,tenth 8,savings,real,21472
-POF-2025,2025,tenth 8,bank debt,real,37519
-POF-2025,2025,tenth 8,overdue debt,real,5968
-POF-2025,2025,tenth 8,housing,real,15459
-POF-2025,2025,tenth 8,payroll loans,real,6714
-POF-2025,2025,tenth 8,personal loans,real,4426
-POF-2025,2025,tenth 8,card purchases,real,5286
-POF-2025,2025,tenth 8,card debt carrying interest,real,1241
-POF-2025,2025,tenth 8,vehicle loans,real,4392
-POF-2025,2025,tenth 8,yearly income,real,85857
-POF-2025,2025,tenth 9,households,number,7955937
-POF-2025,2025,tenth 9,"net worth, all households of the tenth",real mn,3208115.4
-POF-2025,2025,tenth 9,net worth,real,403235
-POF-2025,2025,tenth 9,household records,number,6930
-POF-2025,2025,tenth 9,households below zero,percent,0.0
-POF-2025,2025,tenth 9,households that own their home,percent,89.5
-POF-2025,2025,tenth 9,home,real,297608
-POF-2025,2025,tenth 9,other property,real,20814
-POF-2025,2025,tenth 9,vehicles,real,89278
-POF-2025,2025,tenth 9,savings,real,51394
-POF-2025,2025,tenth 9,bank debt,real,49773
-POF-2025,2025,tenth 9,overdue debt,real,6086
-POF-2025,2025,tenth 9,housing,real,19142
-POF-2025,2025,tenth 9,payroll loans,real,8334
-POF-2025,2025,tenth 9,personal loans,real,5996
-POF-2025,2025,tenth 9,card purchases,real,7433
-POF-2025,2025,tenth 9,card debt carrying interest,real,1240
-POF-2025,2025,tenth 9,vehicle loans,real,7626
-POF-2025,2025,tenth 9,yearly income,real,120748
-POF-2025,2025,tenth 10,households,number,7956258
-POF-2025,2025,tenth 10,"net worth, all households of the tenth",real mn,12725864.7
-POF-2025,2025,tenth 10,net worth,real,1599479
-POF-2025,2025,tenth 10,household records,number,6490
-POF-2025,2025,tenth 10,households below zero,percent,0.0
-POF-2025,2025,tenth 10,households that own their home,percent,86.0
-POF-2025,2025,tenth 10,home,real,522393
-POF-2025,2025,tenth 10,other property,real,171959
-POF-2025,2025,tenth 10,vehicles,real,288301
-POF-2025,2025,tenth 10,savings,real,705502
-POF-2025,2025,tenth 10,bank debt,real,82422
-POF-2025,2025,tenth 10,overdue debt,real,6255
-POF-2025,2025,tenth 10,housing,real,27096
-POF-2025,2025,tenth 10,payroll loans,real,10875
-POF-2025,2025,tenth 10,personal loans,real,11352
-POF-2025,2025,tenth 10,card purchases,real,18200
-POF-2025,2025,tenth 10,card debt carrying interest,real,1925
-POF-2025,2025,tenth 10,vehicle loans,real,12973
-POF-2025,2025,tenth 10,yearly income,real,227703
-POF-2025,2025,all,households below zero,percent,18.67
-POF-2025,2025,all,"net worth, mean",real,260766
-POF-2025,2025,all,"net worth, median",real,97138
-POF-2025 homes and vehicles worth more,2025,tenth 1,households,number,7956585
-POF-2025 homes and vehicles worth more,2025,tenth 1,"net worth, all households of the tenth",real mn,-386053.8
-POF-2025 homes and vehicles worth more,2025,tenth 1,net worth,real,-48520
-POF-2025 homes and vehicles worth more,2025,tenth 2,households,number,7955853
-POF-2025 homes and vehicles worth more,2025,tenth 2,"net worth, all households of the tenth",real mn,-30969.5
-POF-2025 homes and vehicles worth more,2025,tenth 2,net worth,real,-3893
-POF-2025 homes and vehicles worth more,2025,tenth 3,households,number,7955642
-POF-2025 homes and vehicles worth more,2025,tenth 3,"net worth, all households of the tenth",real mn,144299.5
-POF-2025 homes and vehicles worth more,2025,tenth 3,net worth,real,18138
-POF-2025 homes and vehicles worth more,2025,tenth 4,households,number,7956577
-POF-2025 homes and vehicles worth more,2025,tenth 4,"net worth, all households of the tenth",real mn,480330.9
-POF-2025 homes and vehicles worth more,2025,tenth 4,net worth,real,60369
-POF-2025 homes and vehicles worth more,2025,tenth 5,households,number,7956390
-POF-2025 homes and vehicles worth more,2025,tenth 5,"net worth, all households of the tenth",real mn,807604.8
-POF-2025 homes and vehicles worth more,2025,tenth 5,net worth,real,101504
-POF-2025 homes and vehicles worth more,2025,tenth 6,households,number,7956285
-POF-2025 homes and vehicles worth more,2025,tenth 6,"net worth, all households of the tenth",real mn,1153945.5
-POF-2025 homes and vehicles worth more,2025,tenth 6,net worth,real,145036
-POF-2025 homes and vehicles worth more,2025,tenth 7,households,number,7955951
-POF-2025 homes and vehicles worth more,2025,tenth 7,"net worth, all households of the tenth",real mn,1623692.2
-POF-2025 homes and vehicles worth more,2025,tenth 7,net worth,real,204085
-POF-2025 homes and vehicles worth more,2025,tenth 8,households,number,7956142
-POF-2025 homes and vehicles worth more,2025,tenth 8,"net worth, all households of the tenth",real mn,2354758.9
-POF-2025 homes and vehicles worth more,2025,tenth 8,net worth,real,295967
-POF-2025 homes and vehicles worth more,2025,tenth 9,households,number,7955769
-POF-2025 homes and vehicles worth more,2025,tenth 9,"net worth, all households of the tenth",real mn,3848370.2
-POF-2025 homes and vehicles worth more,2025,tenth 9,net worth,real,483721
-POF-2025 homes and vehicles worth more,2025,tenth 10,households,number,7956441
-POF-2025 homes and vehicles worth more,2025,tenth 10,"net worth, all households of the tenth",real mn,14254980.1
-POF-2025 homes and vehicles worth more,2025,tenth 10,net worth,real,1791628
-POF-2025 homes and vehicles worth more,2025,all,households below zero,percent,17.07
-POF-2025 homes and vehicles worth more,2025,all,"net worth, mean",real,304807
-POF-2025 homes and vehicles worth more,2025,all,"net worth, median",real,120033
-POF-2025 homes and vehicles worth less,2025,tenth 1,households,number,7956444
-POF-2025 homes and vehicles worth less,2025,tenth 1,"net worth, all households of the tenth",real mn,-515192.4
-POF-2025 homes and vehicles worth less,2025,tenth 1,net worth,real,-64752
-POF-2025 homes and vehicles worth less,2025,tenth 2,households,number,7955943
-POF-2025 homes and vehicles worth less,2025,tenth 2,"net worth, all households of the tenth",real mn,-68831.6
-POF-2025 homes and vehicles worth less,2025,tenth 2,net worth,real,-8652
-POF-2025 homes and vehicles worth less,2025,tenth 3,households,number,7956128
-POF-2025 homes and vehicles worth less,2025,tenth 3,"net worth, all households of the tenth",real mn,10180.1
-POF-2025 homes and vehicles worth less,2025,tenth 3,net worth,real,1280
-POF-2025 homes and vehicles worth less,2025,tenth 4,households,number,7956261
-POF-2025 homes and vehicles worth less,2025,tenth 4,"net worth, all households of the tenth",real mn,198204.7
-POF-2025 homes and vehicles worth less,2025,tenth 4,net worth,real,24912
-POF-2025 homes and vehicles worth less,2025,tenth 5,households,number,7956148
-POF-2025 homes and vehicles worth less,2025,tenth 5,"net worth, all households of the tenth",real mn,415189.5
-POF-2025 homes and vehicles worth less,2025,tenth 5,net worth,real,52185
-POF-2025 homes and vehicles worth less,2025,tenth 6,households,number,7955980
-POF-2025 homes and vehicles worth less,2025,tenth 6,"net worth, all households of the tenth",real mn,638968.3
-POF-2025 homes and vehicles worth less,2025,tenth 6,net worth,real,80313
-POF-2025 homes and vehicles worth less,2025,tenth 7,households,number,7956201
-POF-2025 homes and vehicles worth less,2025,tenth 7,"net worth, all households of the tenth",real mn,933346.0
-POF-2025 homes and vehicles worth less,2025,tenth 7,net worth,real,117311
-POF-2025 homes and vehicles worth less,2025,tenth 8,households,number,7956257
-POF-2025 homes and vehicles worth less,2025,tenth 8,"net worth, all households of the tenth",real mn,1392964.6
-POF-2025 homes and vehicles worth less,2025,tenth 8,net worth,real,175078
-POF-2025 homes and vehicles worth less,2025,tenth 9,households,number,7956164
-POF-2025 homes and vehicles worth less,2025,tenth 9,"net worth, all households of the tenth",real mn,2367528.5
-POF-2025 homes and vehicles worth less,2025,tenth 9,net worth,real,297572
-POF-2025 homes and vehicles worth less,2025,tenth 10,households,number,7956110
-POF-2025 homes and vehicles worth less,2025,tenth 10,"net worth, all households of the tenth",real mn,10712735.4
-POF-2025 homes and vehicles worth less,2025,tenth 10,net worth,real,1346479
-POF-2025 homes and vehicles worth less,2025,all,households below zero,percent,22.98
-POF-2025 homes and vehicles worth less,2025,all,"net worth, mean",real,202171
-POF-2025 homes and vehicles worth less,2025,all,"net worth, median",real,66241
-POF-2025 bank debt shared by income,2025,tenth 1,households,number,7956201
-POF-2025 bank debt shared by income,2025,tenth 1,"net worth, all households of the tenth",real mn,-421210.7
-POF-2025 bank debt shared by income,2025,tenth 1,net worth,real,-52941
-POF-2025 bank debt shared by income,2025,tenth 2,households,number,7955854
-POF-2025 bank debt shared by income,2025,tenth 2,"net worth, all households of the tenth",real mn,-152786.5
-POF-2025 bank debt shared by income,2025,tenth 2,net worth,real,-19204
-POF-2025 bank debt shared by income,2025,tenth 3,households,number,7956344
-POF-2025 bank debt shared by income,2025,tenth 3,"net worth, all households of the tenth",real mn,32128.1
-POF-2025 bank debt shared by income,2025,tenth 3,net worth,real,4038
-POF-2025 bank debt shared by income,2025,tenth 4,households,number,7956184
-POF-2025 bank debt shared by income,2025,tenth 4,"net worth, all households of the tenth",real mn,359003.0
-POF-2025 bank debt shared by income,2025,tenth 4,net worth,real,45123
-POF-2025 bank debt shared by income,2025,tenth 5,households,number,7956372
-POF-2025 bank debt shared by income,2025,tenth 5,"net worth, all households of the tenth",real mn,634536.1
-POF-2025 bank debt shared by income,2025,tenth 5,net worth,real,79752
-POF-2025 bank debt shared by income,2025,tenth 6,households,number,7956263
-POF-2025 bank debt shared by income,2025,tenth 6,"net worth, all households of the tenth",real mn,937566.3
-POF-2025 bank debt shared by income,2025,tenth 6,net worth,real,117840
-POF-2025 bank debt shared by income,2025,tenth 7,households,number,7955982
-POF-2025 bank debt shared by income,2025,tenth 7,"net worth, all households of the tenth",real mn,1335240.3
-POF-2025 bank debt shared by income,2025,tenth 7,net worth,real,167828
-POF-2025 bank debt shared by income,2025,tenth 8,households,number,7955996
-POF-2025 bank debt shared by income,2025,tenth 8,"net worth, all households of the tenth",real mn,1985187.3
-POF-2025 bank debt shared by income,2025,tenth 8,net worth,real,249521
-POF-2025 bank debt shared by income,2025,tenth 9,households,number,7956415
-POF-2025 bank debt shared by income,2025,tenth 9,"net worth, all households of the tenth",real mn,3283247.6
-POF-2025 bank debt shared by income,2025,tenth 9,net worth,real,412654
-POF-2025 bank debt shared by income,2025,tenth 10,households,number,7956025
-POF-2025 bank debt shared by income,2025,tenth 10,"net worth, all households of the tenth",real mn,12754046.2
-POF-2025 bank debt shared by income,2025,tenth 10,net worth,real,1603068
-POF-2025 bank debt shared by income,2025,all,households below zero,percent,24.75
-POF-2025 bank debt shared by income,2025,all,"net worth, mean",real,260766
-POF-2025 bank debt shared by income,2025,all,"net worth, median",real,96998
-POF-2025 only overdue debts banks report,2025,tenth 1,households,number,7956800
-POF-2025 only overdue debts banks report,2025,tenth 1,"net worth, all households of the tenth",real mn,-386318.4
-POF-2025 only overdue debts banks report,2025,tenth 1,net worth,real,-48552
-POF-2025 only overdue debts banks report,2025,tenth 2,households,number,7955864
-POF-2025 only overdue debts banks report,2025,tenth 2,"net worth, all households of the tenth",real mn,-15671.8
-POF-2025 only overdue debts banks report,2025,tenth 2,net worth,real,-1970
-POF-2025 only overdue debts banks report,2025,tenth 3,households,number,7955888
-POF-2025 only overdue debts banks report,2025,tenth 3,"net worth, all households of the tenth",real mn,105929.2
-POF-2025 only overdue debts banks report,2025,tenth 3,net worth,real,13315
-POF-2025 only overdue debts banks report,2025,tenth 4,households,number,7956055
-POF-2025 only overdue debts banks report,2025,tenth 4,"net worth, all households of the tenth",real mn,391514.5
-POF-2025 only overdue debts banks report,2025,tenth 4,net worth,real,49210
-POF-2025 only overdue debts banks report,2025,tenth 5,households,number,7956373
-POF-2025 only overdue debts banks report,2025,tenth 5,"net worth, all households of the tenth",real mn,668308.5
-POF-2025 only overdue debts banks report,2025,tenth 5,net worth,real,83997
-POF-2025 only overdue debts banks report,2025,tenth 6,households,number,7955911
-POF-2025 only overdue debts banks report,2025,tenth 6,"net worth, all households of the tenth",real mn,957848.3
-POF-2025 only overdue debts banks report,2025,tenth 6,net worth,real,120395
-POF-2025 only overdue debts banks report,2025,tenth 7,households,number,7956299
-POF-2025 only overdue debts banks report,2025,tenth 7,"net worth, all households of the tenth",real mn,1358454.3
-POF-2025 only overdue debts banks report,2025,tenth 7,net worth,real,170739
-POF-2025 only overdue debts banks report,2025,tenth 8,households,number,7956026
-POF-2025 only overdue debts banks report,2025,tenth 8,"net worth, all households of the tenth",real mn,1969424.8
-POF-2025 only overdue debts banks report,2025,tenth 8,net worth,real,247539
-POF-2025 only overdue debts banks report,2025,tenth 9,households,number,7956310
-POF-2025 only overdue debts banks report,2025,tenth 9,"net worth, all households of the tenth",real mn,3239990.7
-POF-2025 only overdue debts banks report,2025,tenth 9,net worth,real,407223
-POF-2025 only overdue debts banks report,2025,tenth 10,households,number,7956111
-POF-2025 only overdue debts banks report,2025,tenth 10,"net worth, all households of the tenth",real mn,12758041.3
-POF-2025 only overdue debts banks report,2025,tenth 10,net worth,real,1603552
-POF-2025 only overdue debts banks report,2025,all,households below zero,percent,17.36
-POF-2025 only overdue debts banks report,2025,all,"net worth, mean",real,264544
-POF-2025 only overdue debts banks report,2025,all,"net worth, median",real,100521
-POF-2025 tenants twice as often in default,2025,tenth 1,households,number,7956208
-POF-2025 tenants twice as often in default,2025,tenth 1,"net worth, all households of the tenth",real mn,-441702.7
-POF-2025 tenants twice as often in default,2025,tenth 1,net worth,real,-55517
-POF-2025 tenants twice as often in default,2025,tenth 2,households,number,7955973
-POF-2025 tenants twice as often in default,2025,tenth 2,"net worth, all households of the tenth",real mn,-64012.0
-POF-2025 tenants twice as often in default,2025,tenth 2,net worth,real,-8046
-POF-2025 tenants twice as often in default,2025,tenth 3,households,number,7956173
-POF-2025 tenants twice as often in default,2025,tenth 3,"net worth, all households of the tenth",real mn,71278.0
-POF-2025 tenants twice as often in default,2025,tenth 3,net worth,real,8959
-POF-2025 tenants twice as often in default,2025,tenth 4,households,number,7955903
-POF-2025 tenants twice as often in default,2025,tenth 4,"net worth, all households of the tenth",real mn,367257.2
-POF-2025 tenants twice as often in default,2025,tenth 4,net worth,real,46162
-POF-2025 tenants twice as often in default,2025,tenth 5,households,number,7956682
-POF-2025 tenants twice as often in default,2025,tenth 5,"net worth, all households of the tenth",real mn,644660.7
-POF-2025 tenants twice as often in default,2025,tenth 5,net worth,real,81021
-POF-2025 tenants twice as often in default,2025,tenth 6,households,number,7956085
-POF-2025 tenants twice as often in default,2025,tenth 6,"net worth, all households of the tenth",real mn,937538.4
-POF-2025 tenants twice as often in default,2025,tenth 6,net worth,real,117839
-POF-2025 tenants twice as often in default,2025,tenth 7,households,number,7956230
-POF-2025 tenants twice as often in default,2025,tenth 7,"net worth, all households of the tenth",real mn,1336037.0
-POF-2025 tenants twice as often in default,2025,tenth 7,net worth,real,167923
-POF-2025 tenants twice as often in default,2025,tenth 8,households,number,7955813
-POF-2025 tenants twice as often in default,2025,tenth 8,"net worth, all households of the tenth",real mn,1947187.0
-POF-2025 tenants twice as often in default,2025,tenth 8,net worth,real,244750
-POF-2025 tenants twice as often in default,2025,tenth 9,households,number,7956173
-POF-2025 tenants twice as often in default,2025,tenth 9,"net worth, all households of the tenth",real mn,3216102.2
-POF-2025 tenants twice as often in default,2025,tenth 9,net worth,real,404227
-POF-2025 tenants twice as often in default,2025,tenth 10,households,number,7956396
-POF-2025 tenants twice as often in default,2025,tenth 10,"net worth, all households of the tenth",real mn,12732751.5
-POF-2025 tenants twice as often in default,2025,tenth 10,net worth,real,1600316
-POF-2025 tenants twice as often in default,2025,all,households below zero,percent,21.42
-POF-2025 tenants twice as often in default,2025,all,"net worth, mean",real,260768
-POF-2025 tenants twice as often in default,2025,all,"net worth, median",real,98390
-POF-2025,2025,all,"home, total",real bn,12319.8
-POF-2025,2025,all,"other property, total",real bn,1642.5
-POF-2025,2025,all,"vehicles, total",real bn,4149.1
-POF-2025,2025,all,"savings, total",real bn,6450.0
-POF-2025,2025,all,"bank debt, total",real bn,3349.5
-POF-2025,2025,all,"overdue debt, total",real bn,465.0
-POF-2025,2025,all,"net worth, total",real bn,20747.0
-POF-2025,2025,all,adults drawn as in default,number,76998390
-POF-2025,2025,bottom half,share of net worth,percent,2.98
-POF-2025,2025,top tenth,share of net worth,percent,61.34
-POF-2025,2025,top 1%,share of net worth,percent,25.03
-BIS-TC,2025,all,"household credit, 30 June 2025",real bn,4472.0
-Serasa,2025,all,"people in default, May 2025",million,77
-Serasa,2025,all,"debts on record, May 2025",real bn,465
-ANBIMA,2025,all,"individuals' investments, June 2025",real bn,7900
-ANBIMA,2025,all,private pensions among them,real bn,1450
-PNADC,2025,all,homes owned and paid off,percent,60.2
-PNADC,2025,all,"homes owned, still being paid",percent,6.8
-PNADC,2025,all,homes rented,percent,23.8
-PNADC,2025,all,homes lent,percent,8.9
-FipeZap,2025,all,"gross yield on letting a home, September 2025",percent,5.94
-Bhering-Castro,2021,top 1% of adults,share of wealth,percent,46.8
-Unicamp,2021,income-tax filers,filers with debts above assets (reported as almost 11 million),million,11
+table,year,breakdown,group,item,measure,value
+POF-2025,2025,,all,households,number,79561637
+POF-2025,2025,,all,household records,number,77292
+POF-2025,2025,,all,adults,number,162326684
+POF-2025,2025,,all,households that are not tenants,percent,76.5
+POF-2025,2025,,all,households recording housing,percent,7.5
+POF-2025,2025,,all,households recording payroll loans,percent,17.0
+POF-2025,2025,,all,households recording personal loans,percent,17.8
+POF-2025,2025,,all,households recording card purchases,percent,31.5
+POF-2025,2025,,all,households recording card debt carrying interest,percent,6.3
+POF-2025,2025,,all,households recording vehicle loans,percent,6.5
+POF-2025,2025,,all,households that paid into or drew on an investment,percent,18.7
+POF-2025,2025,,all,households that paid vehicle tax,percent,39.2
+POF-2025,2025,,all,adults drawn as in default,number,76998390
+SCR-2025-05,2025,,all,housing,real bn,1233.0
+SCR-2025-05,2025,,all,payroll loans,real bn,704.9
+SCR-2025-05,2025,,all,personal loans,real bn,462.8
+SCR-2025-05,2025,,all,card purchases,real bn,479.6
+SCR-2025-05,2025,,all,card debt carrying interest,real bn,119.0
+SCR-2025-05,2025,,all,vehicle loans,real bn,350.1
+SCR-2025-05,2025,,Sem rendimento,"repaid, household kinds",real bn,9.3
+SCR-2025-05,2025,,Até 1 salário mínimo,"repaid, household kinds",real bn,340.5
+SCR-2025-05,2025,,Mais de 1 a 2 salários mínimos,"repaid, household kinds",real bn,671.3
+SCR-2025-05,2025,,Mais de 2 a 3 salários mínimos,"repaid, household kinds",real bn,418.5
+SCR-2025-05,2025,,Mais de 3 a 5 salários mínimos,"repaid, household kinds",real bn,521.7
+SCR-2025-05,2025,,Mais de 5 a 10 salários mínimos,"repaid, household kinds",real bn,611.4
+SCR-2025-05,2025,,Mais de 10 a 20 salários mínimos,"repaid, household kinds",real bn,424.1
+SCR-2025-05,2025,,Acima de 20 salários mínimos,"repaid, household kinds",real bn,352.8
+SCR-2025-05,2025,,all,"in default, household kinds",real bn,164.4
+SCR-2025-05,2025,,all,left out as business borrowing,real bn,707.4
+Forbes-Brasil-2025,2025,,all,entries,number,300
+Forbes-Brasil-2025,2025,,all,net worth,real bn,2023.7
+POF-2025,2025,households,tenth 1,households,number,7956038
+POF-2025,2025,households,tenth 1,"net worth, all of the tenth",real mn,-421208.0
+POF-2025,2025,households,tenth 1,net worth,real,-52942
+POF-2025,2025,households,tenth 1,household records,number,7250
+POF-2025,2025,households,tenth 1,households below zero,percent,100.0
+POF-2025,2025,households,tenth 1,share owning their home,percent,12.0
+POF-2025,2025,households,tenth 1,home,real,20266
+POF-2025,2025,households,tenth 1,other property,real,431
+POF-2025,2025,households,tenth 1,vehicles,real,13953
+POF-2025,2025,households,tenth 1,savings,real,2554
+POF-2025,2025,households,tenth 1,bank debt,real,82811
+POF-2025,2025,households,tenth 1,overdue debt,real,7334
+POF-2025,2025,households,tenth 1,housing,real,10701
+POF-2025,2025,households,tenth 1,payroll loans,real,30733
+POF-2025,2025,households,tenth 1,personal loans,real,17917
+POF-2025,2025,households,tenth 1,card purchases,real,10837
+POF-2025,2025,households,tenth 1,card debt carrying interest,real,6063
+POF-2025,2025,households,tenth 1,vehicle loans,real,6559
+POF-2025,2025,households,tenth 1,yearly income,real,82935
+POF-2025,2025,households,tenth 2,households,number,7956219
+POF-2025,2025,households,tenth 2,"net worth, all of the tenth",real mn,-41950.0
+POF-2025,2025,households,tenth 2,net worth,real,-5273
+POF-2025,2025,households,tenth 2,household records,number,7696
+POF-2025,2025,households,tenth 2,households below zero,percent,86.71
+POF-2025,2025,households,tenth 2,share owning their home,percent,4.7
+POF-2025,2025,households,tenth 2,home,real,5064
+POF-2025,2025,households,tenth 2,other property,real,28
+POF-2025,2025,households,tenth 2,vehicles,real,4363
+POF-2025,2025,households,tenth 2,savings,real,546
+POF-2025,2025,households,tenth 2,bank debt,real,9953
+POF-2025,2025,households,tenth 2,overdue debt,real,5321
+POF-2025,2025,households,tenth 2,housing,real,2487
+POF-2025,2025,households,tenth 2,payroll loans,real,2021
+POF-2025,2025,households,tenth 2,personal loans,real,1599
+POF-2025,2025,households,tenth 2,card purchases,real,1684
+POF-2025,2025,households,tenth 2,card debt carrying interest,real,369
+POF-2025,2025,households,tenth 2,vehicle loans,real,1793
+POF-2025,2025,households,tenth 2,yearly income,real,43823
+POF-2025,2025,households,tenth 3,households,number,7956149
+POF-2025,2025,households,tenth 3,"net worth, all of the tenth",real mn,80883.8
+POF-2025,2025,households,tenth 3,net worth,real,10166
+POF-2025,2025,households,tenth 3,household records,number,7187
+POF-2025,2025,households,tenth 3,households below zero,percent,0.0
+POF-2025,2025,households,tenth 3,share owning their home,percent,30.6
+POF-2025,2025,households,tenth 3,home,real,28744
+POF-2025,2025,households,tenth 3,other property,real,185
+POF-2025,2025,households,tenth 3,vehicles,real,11767
+POF-2025,2025,households,tenth 3,savings,real,2551
+POF-2025,2025,households,tenth 3,bank debt,real,28734
+POF-2025,2025,households,tenth 3,overdue debt,real,4345
+POF-2025,2025,households,tenth 3,housing,real,14209
+POF-2025,2025,households,tenth 3,payroll loans,real,5589
+POF-2025,2025,households,tenth 3,personal loans,real,3287
+POF-2025,2025,households,tenth 3,card purchases,real,3064
+POF-2025,2025,households,tenth 3,card debt carrying interest,real,794
+POF-2025,2025,households,tenth 3,vehicle loans,real,1792
+POF-2025,2025,households,tenth 3,yearly income,real,55141
+POF-2025,2025,households,tenth 4,households,number,7956405
+POF-2025,2025,households,tenth 4,"net worth, all of the tenth",real mn,362321.4
+POF-2025,2025,households,tenth 4,net worth,real,45538
+POF-2025,2025,households,tenth 4,household records,number,8976
+POF-2025,2025,households,tenth 4,households below zero,percent,0.0
+POF-2025,2025,households,tenth 4,share owning their home,percent,83.3
+POF-2025,2025,households,tenth 4,home,real,72514
+POF-2025,2025,households,tenth 4,other property,real,458
+POF-2025,2025,households,tenth 4,vehicles,real,13763
+POF-2025,2025,households,tenth 4,savings,real,3381
+POF-2025,2025,households,tenth 4,bank debt,real,38914
+POF-2025,2025,households,tenth 4,overdue debt,real,5664
+POF-2025,2025,households,tenth 4,housing,real,22415
+POF-2025,2025,households,tenth 4,payroll loans,real,6718
+POF-2025,2025,households,tenth 4,personal loans,real,3632
+POF-2025,2025,households,tenth 4,card purchases,real,3213
+POF-2025,2025,households,tenth 4,card debt carrying interest,real,930
+POF-2025,2025,households,tenth 4,vehicle loans,real,2005
+POF-2025,2025,households,tenth 4,yearly income,real,51380
+POF-2025,2025,households,tenth 5,households,number,7955972
+POF-2025,2025,households,tenth 5,"net worth, all of the tenth",real mn,637335.2
+POF-2025,2025,households,tenth 5,net worth,real,80108
+POF-2025,2025,households,tenth 5,household records,number,8973
+POF-2025,2025,households,tenth 5,households below zero,percent,0.0
+POF-2025,2025,households,tenth 5,share owning their home,percent,89.7
+POF-2025,2025,households,tenth 5,home,real,97079
+POF-2025,2025,households,tenth 5,other property,real,1019
+POF-2025,2025,households,tenth 5,vehicles,real,14605
+POF-2025,2025,households,tenth 5,savings,real,4822
+POF-2025,2025,households,tenth 5,bank debt,real,31454
+POF-2025,2025,households,tenth 5,overdue debt,real,5963
+POF-2025,2025,households,tenth 5,housing,real,16165
+POF-2025,2025,households,tenth 5,payroll loans,real,5705
+POF-2025,2025,households,tenth 5,personal loans,real,3446
+POF-2025,2025,households,tenth 5,card purchases,real,3256
+POF-2025,2025,households,tenth 5,card debt carrying interest,real,799
+POF-2025,2025,households,tenth 5,vehicle loans,real,2083
+POF-2025,2025,households,tenth 5,yearly income,real,52685
+POF-2025,2025,households,tenth 6,households,number,7956159
+POF-2025,2025,households,tenth 6,"net worth, all of the tenth",real mn,929424.6
+POF-2025,2025,households,tenth 6,net worth,real,116818
+POF-2025,2025,households,tenth 6,household records,number,8630
+POF-2025,2025,households,tenth 6,households below zero,percent,0.0
+POF-2025,2025,households,tenth 6,share owning their home,percent,91.7
+POF-2025,2025,households,tenth 6,home,real,124002
+POF-2025,2025,households,tenth 6,other property,real,1689
+POF-2025,2025,households,tenth 6,vehicles,real,17909
+POF-2025,2025,households,tenth 6,savings,real,6836
+POF-2025,2025,households,tenth 6,bank debt,real,28060
+POF-2025,2025,households,tenth 6,overdue debt,real,5558
+POF-2025,2025,households,tenth 6,housing,real,12820
+POF-2025,2025,households,tenth 6,payroll loans,real,5372
+POF-2025,2025,households,tenth 6,personal loans,real,3344
+POF-2025,2025,households,tenth 6,card purchases,real,3432
+POF-2025,2025,households,tenth 6,card debt carrying interest,real,831
+POF-2025,2025,households,tenth 6,vehicle loans,real,2261
+POF-2025,2025,households,tenth 6,yearly income,real,57195
+POF-2025,2025,households,tenth 7,households,number,7956382
+POF-2025,2025,households,tenth 7,"net worth, all of the tenth",real mn,1327524.2
+POF-2025,2025,households,tenth 7,net worth,real,166850
+POF-2025,2025,households,tenth 7,household records,number,7710
+POF-2025,2025,households,tenth 7,households below zero,percent,0.0
+POF-2025,2025,households,tenth 7,share owning their home,percent,93.0
+POF-2025,2025,households,tenth 7,home,real,165778
+POF-2025,2025,households,tenth 7,other property,real,3000
+POF-2025,2025,households,tenth 7,vehicles,real,23751
+POF-2025,2025,households,tenth 7,savings,real,11626
+POF-2025,2025,households,tenth 7,bank debt,real,31357
+POF-2025,2025,households,tenth 7,overdue debt,real,5948
+POF-2025,2025,households,tenth 7,housing,real,14475
+POF-2025,2025,households,tenth 7,payroll loans,real,6542
+POF-2025,2025,households,tenth 7,personal loans,real,3174
+POF-2025,2025,households,tenth 7,card purchases,real,3873
+POF-2025,2025,households,tenth 7,card debt carrying interest,real,771
+POF-2025,2025,households,tenth 7,vehicle loans,real,2521
+POF-2025,2025,households,tenth 7,yearly income,real,67283
+POF-2025,2025,households,tenth 8,households,number,7956118
+POF-2025,2025,households,tenth 8,"net worth, all of the tenth",real mn,1938646.5
+POF-2025,2025,households,tenth 8,net worth,real,243667
+POF-2025,2025,households,tenth 8,household records,number,7451
+POF-2025,2025,households,tenth 8,households below zero,percent,0.0
+POF-2025,2025,households,tenth 8,share owning their home,percent,91.9
+POF-2025,2025,households,tenth 8,home,real,215017
+POF-2025,2025,households,tenth 8,other property,real,6860
+POF-2025,2025,households,tenth 8,vehicles,real,43805
+POF-2025,2025,households,tenth 8,savings,real,21472
+POF-2025,2025,households,tenth 8,bank debt,real,37519
+POF-2025,2025,households,tenth 8,overdue debt,real,5968
+POF-2025,2025,households,tenth 8,housing,real,15459
+POF-2025,2025,households,tenth 8,payroll loans,real,6714
+POF-2025,2025,households,tenth 8,personal loans,real,4426
+POF-2025,2025,households,tenth 8,card purchases,real,5286
+POF-2025,2025,households,tenth 8,card debt carrying interest,real,1241
+POF-2025,2025,households,tenth 8,vehicle loans,real,4392
+POF-2025,2025,households,tenth 8,yearly income,real,85857
+POF-2025,2025,households,tenth 9,households,number,7955937
+POF-2025,2025,households,tenth 9,"net worth, all of the tenth",real mn,3208115.4
+POF-2025,2025,households,tenth 9,net worth,real,403235
+POF-2025,2025,households,tenth 9,household records,number,6930
+POF-2025,2025,households,tenth 9,households below zero,percent,0.0
+POF-2025,2025,households,tenth 9,share owning their home,percent,89.5
+POF-2025,2025,households,tenth 9,home,real,297608
+POF-2025,2025,households,tenth 9,other property,real,20814
+POF-2025,2025,households,tenth 9,vehicles,real,89278
+POF-2025,2025,households,tenth 9,savings,real,51394
+POF-2025,2025,households,tenth 9,bank debt,real,49773
+POF-2025,2025,households,tenth 9,overdue debt,real,6086
+POF-2025,2025,households,tenth 9,housing,real,19142
+POF-2025,2025,households,tenth 9,payroll loans,real,8334
+POF-2025,2025,households,tenth 9,personal loans,real,5996
+POF-2025,2025,households,tenth 9,card purchases,real,7433
+POF-2025,2025,households,tenth 9,card debt carrying interest,real,1240
+POF-2025,2025,households,tenth 9,vehicle loans,real,7626
+POF-2025,2025,households,tenth 9,yearly income,real,120748
+POF-2025,2025,households,tenth 10,households,number,7956258
+POF-2025,2025,households,tenth 10,"net worth, all of the tenth",real mn,12725864.7
+POF-2025,2025,households,tenth 10,net worth,real,1599479
+POF-2025,2025,households,tenth 10,household records,number,6490
+POF-2025,2025,households,tenth 10,households below zero,percent,0.0
+POF-2025,2025,households,tenth 10,share owning their home,percent,86.0
+POF-2025,2025,households,tenth 10,home,real,522393
+POF-2025,2025,households,tenth 10,other property,real,171959
+POF-2025,2025,households,tenth 10,vehicles,real,288301
+POF-2025,2025,households,tenth 10,savings,real,705502
+POF-2025,2025,households,tenth 10,bank debt,real,82422
+POF-2025,2025,households,tenth 10,overdue debt,real,6255
+POF-2025,2025,households,tenth 10,housing,real,27096
+POF-2025,2025,households,tenth 10,payroll loans,real,10875
+POF-2025,2025,households,tenth 10,personal loans,real,11352
+POF-2025,2025,households,tenth 10,card purchases,real,18200
+POF-2025,2025,households,tenth 10,card debt carrying interest,real,1925
+POF-2025,2025,households,tenth 10,vehicle loans,real,12973
+POF-2025,2025,households,tenth 10,yearly income,real,227703
+POF-2025,2025,households,all,households,number,79561637
+POF-2025,2025,households,all,"net worth, total",real mn,20746957.7
+POF-2025,2025,households,all,households below zero,percent,18.67
+POF-2025,2025,households,all,"net worth, mean",real,260766
+POF-2025,2025,households,all,"net worth, median",real,97138
+POF-2025,2025,households,all,"home, total",real bn,12319.8
+POF-2025,2025,households,all,"other property, total",real bn,1642.5
+POF-2025,2025,households,all,"vehicles, total",real bn,4149.1
+POF-2025,2025,households,all,"savings, total",real bn,6450.0
+POF-2025,2025,households,all,"bank debt, total",real bn,3349.5
+POF-2025,2025,households,all,"overdue debt, total",real bn,465.0
+POF-2025,2025,households,top 10%,net worth held,real mn,12725812.8
+POF-2025,2025,households,top 10%,begins at,real,553062
+POF-2025,2025,households,top 10%,household records,number,6491
+POF-2025,2025,households,top 5%,net worth held,real mn,9878455.9
+POF-2025,2025,households,top 5%,begins at,real,952718
+POF-2025,2025,households,top 5%,household records,number,3092
+POF-2025,2025,households,top 1%,net worth held,real mn,5192276.8
+POF-2025,2025,households,top 1%,begins at,real,2679868
+POF-2025,2025,households,top 1%,household records,number,583
+POF-2025,2025,households,top 0.1%,net worth held,real mn,1892327.3
+POF-2025,2025,households,top 0.1%,begins at,real,10291441
+POF-2025,2025,households,top 0.1%,household records,number,61
+POF-2025,2025,households,top 0.01%,net worth held,real mn,409147.9
+POF-2025,2025,households,top 0.01%,begins at,real,47583033
+POF-2025,2025,households,top 0.01%,household records,number,6
+POF-2025,2025,households,above 500000,households,number,9028340
+POF-2025,2025,households,above 500000,excess,real mn,8774236.6
+POF-2025,2025,households,above 500000,household records,number,7390
+POF-2025,2025,households,above 1000000,households,number,3668701
+POF-2025,2025,households,above 1000000,excess,real mn,5907568.7
+POF-2025,2025,households,above 1000000,household records,number,2871
+POF-2025,2025,households,above 2000000,households,number,1301663
+POF-2025,2025,households,above 2000000,excess,real mn,3738556.5
+POF-2025,2025,households,above 2000000,household records,number,968
+POF-2025,2025,households,above 5000000,households,number,305084
+POF-2025,2025,households,above 5000000,excess,real mn,1939082.2
+POF-2025,2025,households,above 5000000,household records,number,218
+POF-2025,2025,households,above 10000000,households,number,84365
+POF-2025,2025,households,above 10000000,excess,real mn,1097540.5
+POF-2025,2025,households,above 10000000,household records,number,64
+POF-2025,2025,households,above 50000000,households,number,5422
+POF-2025,2025,households,above 50000000,excess,real mn,15507.6
+POF-2025,2025,households,above 50000000,household records,number,4
+POF-2025,2025,households,above 100000000,households,number,0
+POF-2025,2025,households,above 100000000,excess,real mn,0.0
+POF-2025,2025,households,above 100000000,household records,number,0
+POF-2025,2025,households,above 500000000,households,number,0
+POF-2025,2025,households,above 500000000,excess,real mn,0.0
+POF-2025,2025,households,above 500000000,household records,number,0
+POF-2025,2025,households,above 1000000000,households,number,0
+POF-2025,2025,households,above 1000000000,excess,real mn,0.0
+POF-2025,2025,households,above 1000000000,household records,number,0
+POF-2025,2025,adults,tenth 1,adults,number,15665248
+POF-2025,2025,adults,tenth 1,"net worth, all of the tenth",real mn,-421247.5
+POF-2025,2025,adults,tenth 1,net worth,real,-26891
+POF-2025,2025,adults,tenth 1,household records,number,8126
+POF-2025,2025,adults,tenth 1,adults below zero,percent,100.0
+POF-2025,2025,adults,tenth 1,share owning their home,percent,12.9
+POF-2025,2025,adults,tenth 1,home,real,10256
+POF-2025,2025,adults,tenth 1,other property,real,215
+POF-2025,2025,adults,tenth 1,vehicles,real,7005
+POF-2025,2025,adults,tenth 1,savings,real,1298
+POF-2025,2025,adults,tenth 1,bank debt,real,42029
+POF-2025,2025,adults,tenth 1,overdue debt,real,3635
+POF-2025,2025,adults,tenth 1,housing,real,5434
+POF-2025,2025,adults,tenth 1,payroll loans,real,15585
+POF-2025,2025,adults,tenth 1,personal loans,real,9110
+POF-2025,2025,adults,tenth 1,card purchases,real,5540
+POF-2025,2025,adults,tenth 1,card debt carrying interest,real,3081
+POF-2025,2025,adults,tenth 1,vehicle loans,real,3280
+POF-2025,2025,adults,tenth 1,yearly income,real,41662
+POF-2025,2025,adults,tenth 2,adults,number,15665474
+POF-2025,2025,adults,tenth 2,"net worth, all of the tenth",real mn,-41910.6
+POF-2025,2025,adults,tenth 2,net worth,real,-2675
+POF-2025,2025,adults,tenth 2,household records,number,7537
+POF-2025,2025,adults,tenth 2,adults below zero,percent,81.2
+POF-2025,2025,adults,tenth 2,share owning their home,percent,5.4
+POF-2025,2025,adults,tenth 2,home,real,2609
+POF-2025,2025,adults,tenth 2,other property,real,18
+POF-2025,2025,adults,tenth 2,vehicles,real,2470
+POF-2025,2025,adults,tenth 2,savings,real,277
+POF-2025,2025,adults,tenth 2,bank debt,real,5256
+POF-2025,2025,adults,tenth 2,overdue debt,real,2792
+POF-2025,2025,adults,tenth 2,housing,real,1264
+POF-2025,2025,adults,tenth 2,payroll loans,real,1050
+POF-2025,2025,adults,tenth 2,personal loans,real,802
+POF-2025,2025,adults,tenth 2,card purchases,real,820
+POF-2025,2025,adults,tenth 2,card debt carrying interest,real,186
+POF-2025,2025,adults,tenth 2,vehicle loans,real,1135
+POF-2025,2025,adults,tenth 2,yearly income,real,25290
+POF-2025,2025,adults,tenth 3,adults,number,15665045
+POF-2025,2025,adults,tenth 3,"net worth, all of the tenth",real mn,109965.8
+POF-2025,2025,adults,tenth 3,net worth,real,7020
+POF-2025,2025,adults,tenth 3,household records,number,7000
+POF-2025,2025,adults,tenth 3,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 3,share owning their home,percent,47.1
+POF-2025,2025,adults,tenth 3,home,real,17650
+POF-2025,2025,adults,tenth 3,other property,real,101
+POF-2025,2025,adults,tenth 3,vehicles,real,6508
+POF-2025,2025,adults,tenth 3,savings,real,1407
+POF-2025,2025,adults,tenth 3,bank debt,real,15855
+POF-2025,2025,adults,tenth 3,overdue debt,real,2791
+POF-2025,2025,adults,tenth 3,housing,real,7589
+POF-2025,2025,adults,tenth 3,payroll loans,real,3289
+POF-2025,2025,adults,tenth 3,personal loans,real,1908
+POF-2025,2025,adults,tenth 3,card purchases,real,1745
+POF-2025,2025,adults,tenth 3,card debt carrying interest,real,455
+POF-2025,2025,adults,tenth 3,vehicle loans,real,868
+POF-2025,2025,adults,tenth 3,yearly income,real,29017
+POF-2025,2025,adults,tenth 4,adults,number,15665777
+POF-2025,2025,adults,tenth 4,"net worth, all of the tenth",real mn,361195.8
+POF-2025,2025,adults,tenth 4,net worth,real,23056
+POF-2025,2025,adults,tenth 4,household records,number,7370
+POF-2025,2025,adults,tenth 4,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 4,share owning their home,percent,84.7
+POF-2025,2025,adults,tenth 4,home,real,34978
+POF-2025,2025,adults,tenth 4,other property,real,276
+POF-2025,2025,adults,tenth 4,vehicles,real,7033
+POF-2025,2025,adults,tenth 4,savings,real,1673
+POF-2025,2025,adults,tenth 4,bank debt,real,17961
+POF-2025,2025,adults,tenth 4,overdue debt,real,2942
+POF-2025,2025,adults,tenth 4,housing,real,9719
+POF-2025,2025,adults,tenth 4,payroll loans,real,3457
+POF-2025,2025,adults,tenth 4,personal loans,real,1720
+POF-2025,2025,adults,tenth 4,card purchases,real,1592
+POF-2025,2025,adults,tenth 4,card debt carrying interest,real,471
+POF-2025,2025,adults,tenth 4,vehicle loans,real,1002
+POF-2025,2025,adults,tenth 4,yearly income,real,26281
+POF-2025,2025,adults,tenth 5,adults,number,15665365
+POF-2025,2025,adults,tenth 5,"net worth, all of the tenth",real mn,617164.5
+POF-2025,2025,adults,tenth 5,net worth,real,39397
+POF-2025,2025,adults,tenth 5,household records,number,7861
+POF-2025,2025,adults,tenth 5,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 5,share owning their home,percent,90.0
+POF-2025,2025,adults,tenth 5,home,real,46473
+POF-2025,2025,adults,tenth 5,other property,real,638
+POF-2025,2025,adults,tenth 5,vehicles,real,7731
+POF-2025,2025,adults,tenth 5,savings,real,2516
+POF-2025,2025,adults,tenth 5,bank debt,real,14992
+POF-2025,2025,adults,tenth 5,overdue debt,real,2970
+POF-2025,2025,adults,tenth 5,housing,real,7295
+POF-2025,2025,adults,tenth 5,payroll loans,real,2777
+POF-2025,2025,adults,tenth 5,personal loans,real,1712
+POF-2025,2025,adults,tenth 5,card purchases,real,1527
+POF-2025,2025,adults,tenth 5,card debt carrying interest,real,522
+POF-2025,2025,adults,tenth 5,vehicle loans,real,1159
+POF-2025,2025,adults,tenth 5,yearly income,real,27606
+POF-2025,2025,adults,tenth 6,adults,number,15665800
+POF-2025,2025,adults,tenth 6,"net worth, all of the tenth",real mn,911879.5
+POF-2025,2025,adults,tenth 6,net worth,real,58208
+POF-2025,2025,adults,tenth 6,household records,number,8155
+POF-2025,2025,adults,tenth 6,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 6,share owning their home,percent,91.8
+POF-2025,2025,adults,tenth 6,home,real,62087
+POF-2025,2025,adults,tenth 6,other property,real,904
+POF-2025,2025,adults,tenth 6,vehicles,real,10292
+POF-2025,2025,adults,tenth 6,savings,real,3649
+POF-2025,2025,adults,tenth 6,bank debt,real,15834
+POF-2025,2025,adults,tenth 6,overdue debt,real,2890
+POF-2025,2025,adults,tenth 6,housing,real,7736
+POF-2025,2025,adults,tenth 6,payroll loans,real,2781
+POF-2025,2025,adults,tenth 6,personal loans,real,1855
+POF-2025,2025,adults,tenth 6,card purchases,real,1800
+POF-2025,2025,adults,tenth 6,card debt carrying interest,real,434
+POF-2025,2025,adults,tenth 6,vehicle loans,real,1228
+POF-2025,2025,adults,tenth 6,yearly income,real,30318
+POF-2025,2025,adults,tenth 7,adults,number,15664579
+POF-2025,2025,adults,tenth 7,"net worth, all of the tenth",real mn,1321740.6
+POF-2025,2025,adults,tenth 7,net worth,real,84378
+POF-2025,2025,adults,tenth 7,household records,number,8130
+POF-2025,2025,adults,tenth 7,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 7,share owning their home,percent,92.6
+POF-2025,2025,adults,tenth 7,home,real,82148
+POF-2025,2025,adults,tenth 7,other property,real,1599
+POF-2025,2025,adults,tenth 7,vehicles,real,14404
+POF-2025,2025,adults,tenth 7,savings,real,6324
+POF-2025,2025,adults,tenth 7,bank debt,real,17104
+POF-2025,2025,adults,tenth 7,overdue debt,real,2993
+POF-2025,2025,adults,tenth 7,housing,real,7938
+POF-2025,2025,adults,tenth 7,payroll loans,real,2959
+POF-2025,2025,adults,tenth 7,personal loans,real,1931
+POF-2025,2025,adults,tenth 7,card purchases,real,2182
+POF-2025,2025,adults,tenth 7,card debt carrying interest,real,432
+POF-2025,2025,adults,tenth 7,vehicle loans,real,1661
+POF-2025,2025,adults,tenth 7,yearly income,real,35638
+POF-2025,2025,adults,tenth 8,adults,number,15665029
+POF-2025,2025,adults,tenth 8,"net worth, all of the tenth",real mn,1939267.8
+POF-2025,2025,adults,tenth 8,net worth,real,123796
+POF-2025,2025,adults,tenth 8,household records,number,7934
+POF-2025,2025,adults,tenth 8,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 8,share owning their home,percent,92.0
+POF-2025,2025,adults,tenth 8,home,real,107259
+POF-2025,2025,adults,tenth 8,other property,real,3513
+POF-2025,2025,adults,tenth 8,vehicles,real,23837
+POF-2025,2025,adults,tenth 8,savings,real,11936
+POF-2025,2025,adults,tenth 8,bank debt,real,19922
+POF-2025,2025,adults,tenth 8,overdue debt,real,2828
+POF-2025,2025,adults,tenth 8,housing,real,9063
+POF-2025,2025,adults,tenth 8,payroll loans,real,3528
+POF-2025,2025,adults,tenth 8,personal loans,real,2155
+POF-2025,2025,adults,tenth 8,card purchases,real,2527
+POF-2025,2025,adults,tenth 8,card debt carrying interest,real,561
+POF-2025,2025,adults,tenth 8,vehicle loans,real,2089
+POF-2025,2025,adults,tenth 8,yearly income,real,43237
+POF-2025,2025,adults,tenth 9,adults,number,15665941
+POF-2025,2025,adults,tenth 9,"net worth, all of the tenth",real mn,3192836.0
+POF-2025,2025,adults,tenth 9,net worth,real,203807
+POF-2025,2025,adults,tenth 9,household records,number,7849
+POF-2025,2025,adults,tenth 9,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 9,share owning their home,percent,90.3
+POF-2025,2025,adults,tenth 9,home,real,150544
+POF-2025,2025,adults,tenth 9,other property,real,9520
+POF-2025,2025,adults,tenth 9,vehicles,real,44848
+POF-2025,2025,adults,tenth 9,savings,real,25610
+POF-2025,2025,adults,tenth 9,bank debt,real,23801
+POF-2025,2025,adults,tenth 9,overdue debt,real,2914
+POF-2025,2025,adults,tenth 9,housing,real,8748
+POF-2025,2025,adults,tenth 9,payroll loans,real,4598
+POF-2025,2025,adults,tenth 9,personal loans,real,2755
+POF-2025,2025,adults,tenth 9,card purchases,real,3933
+POF-2025,2025,adults,tenth 9,card debt carrying interest,real,583
+POF-2025,2025,adults,tenth 9,vehicle loans,real,3183
+POF-2025,2025,adults,tenth 9,yearly income,real,59182
+POF-2025,2025,adults,tenth 10,adults,number,15665177
+POF-2025,2025,adults,tenth 10,"net worth, all of the tenth",real mn,12756065.8
+POF-2025,2025,adults,tenth 10,net worth,real,814294
+POF-2025,2025,adults,tenth 10,household records,number,7331
+POF-2025,2025,adults,tenth 10,adults below zero,percent,0.0
+POF-2025,2025,adults,tenth 10,share owning their home,percent,86.0
+POF-2025,2025,adults,tenth 10,home,real,272436
+POF-2025,2025,adults,tenth 10,other property,real,88067
+POF-2025,2025,adults,tenth 10,vehicles,real,140732
+POF-2025,2025,adults,tenth 10,savings,real,357050
+POF-2025,2025,adults,tenth 10,bank debt,real,41064
+POF-2025,2025,adults,tenth 10,overdue debt,real,2926
+POF-2025,2025,adults,tenth 10,housing,real,13921
+POF-2025,2025,adults,tenth 10,payroll loans,real,4977
+POF-2025,2025,adults,tenth 10,personal loans,real,5598
+POF-2025,2025,adults,tenth 10,card purchases,real,8949
+POF-2025,2025,adults,tenth 10,card debt carrying interest,real,873
+POF-2025,2025,adults,tenth 10,vehicle loans,real,6746
+POF-2025,2025,adults,tenth 10,yearly income,real,110804
+POF-2025,2025,adults,all,adults,number,156653433
+POF-2025,2025,adults,all,"net worth, total",real mn,20746957.7
+POF-2025,2025,adults,all,adults below zero,percent,18.12
+POF-2025,2025,adults,all,"net worth, mean",real,132439
+POF-2025,2025,adults,all,"net worth, median",real,48004
+POF-2025,2025,adults,all,"home, total",real bn,12319.8
+POF-2025,2025,adults,all,"other property, total",real bn,1642.5
+POF-2025,2025,adults,all,"vehicles, total",real bn,4149.1
+POF-2025,2025,adults,all,"savings, total",real bn,6450.0
+POF-2025,2025,adults,all,"bank debt, total",real bn,3349.5
+POF-2025,2025,adults,all,"overdue debt, total",real bn,465.0
+POF-2025,2025,adults,top 10%,net worth held,real mn,12756112.6
+POF-2025,2025,adults,top 10%,begins at,real,281830
+POF-2025,2025,adults,top 10%,household records,number,7332
+POF-2025,2025,adults,top 5%,net worth held,real mn,9910185.4
+POF-2025,2025,adults,top 5%,begins at,real,482583
+POF-2025,2025,adults,top 5%,household records,number,3514
+POF-2025,2025,adults,top 1%,net worth held,real mn,5255507.2
+POF-2025,2025,adults,top 1%,begins at,real,1353387
+POF-2025,2025,adults,top 1%,household records,number,691
+POF-2025,2025,adults,top 0.1%,net worth held,real mn,1896512.7
+POF-2025,2025,adults,top 0.1%,begins at,real,5833058
+POF-2025,2025,adults,top 0.1%,household records,number,66
+POF-2025,2025,adults,top 0.01%,net worth held,real mn,411286.8
+POF-2025,2025,adults,top 0.01%,begins at,real,23791517
+POF-2025,2025,adults,top 0.01%,household records,number,7
+POF-2025,2025,adults,above 500000,adults,number,7397885
+POF-2025,2025,adults,above 500000,excess,real mn,5997336.6
+POF-2025,2025,adults,above 500000,household records,number,3338
+POF-2025,2025,adults,above 1000000,adults,number,2596285
+POF-2025,2025,adults,above 1000000,excess,real mn,3839257.0
+POF-2025,2025,adults,above 1000000,household records,number,1126
+POF-2025,2025,adults,above 2000000,adults,number,864696
+POF-2025,2025,adults,above 2000000,excess,real mn,2385630.1
+POF-2025,2025,adults,above 2000000,household records,number,368
+POF-2025,2025,adults,above 5000000,adults,number,187616
+POF-2025,2025,adults,above 5000000,excess,real mn,1124911.7
+POF-2025,2025,adults,above 5000000,household records,number,81
+POF-2025,2025,adults,above 10000000,adults,number,56181
+POF-2025,2025,adults,above 10000000,excess,real mn,576970.0
+POF-2025,2025,adults,above 10000000,household records,number,24
+POF-2025,2025,adults,above 50000000,adults,number,323
+POF-2025,2025,adults,above 50000000,excess,real mn,553.7
+POF-2025,2025,adults,above 50000000,household records,number,1
+POF-2025,2025,adults,above 100000000,adults,number,0
+POF-2025,2025,adults,above 100000000,excess,real mn,0.0
+POF-2025,2025,adults,above 100000000,household records,number,0
+POF-2025,2025,adults,above 500000000,adults,number,0
+POF-2025,2025,adults,above 500000000,excess,real mn,0.0
+POF-2025,2025,adults,above 500000000,household records,number,0
+POF-2025,2025,adults,above 1000000000,adults,number,0
+POF-2025,2025,adults,above 1000000000,excess,real mn,0.0
+POF-2025,2025,adults,above 1000000000,household records,number,0
+POF-2025,2025,"households, homes and vehicles worth more",tenth 1,households,number,7956585
+POF-2025,2025,"households, homes and vehicles worth more",tenth 1,"net worth, all of the tenth",real mn,-386053.8
+POF-2025,2025,"households, homes and vehicles worth more",tenth 1,net worth,real,-48520
+POF-2025,2025,"households, homes and vehicles worth more",tenth 2,households,number,7955853
+POF-2025,2025,"households, homes and vehicles worth more",tenth 2,"net worth, all of the tenth",real mn,-30969.5
+POF-2025,2025,"households, homes and vehicles worth more",tenth 2,net worth,real,-3893
+POF-2025,2025,"households, homes and vehicles worth more",tenth 3,households,number,7955642
+POF-2025,2025,"households, homes and vehicles worth more",tenth 3,"net worth, all of the tenth",real mn,144299.5
+POF-2025,2025,"households, homes and vehicles worth more",tenth 3,net worth,real,18138
+POF-2025,2025,"households, homes and vehicles worth more",tenth 4,households,number,7956577
+POF-2025,2025,"households, homes and vehicles worth more",tenth 4,"net worth, all of the tenth",real mn,480330.9
+POF-2025,2025,"households, homes and vehicles worth more",tenth 4,net worth,real,60369
+POF-2025,2025,"households, homes and vehicles worth more",tenth 5,households,number,7956390
+POF-2025,2025,"households, homes and vehicles worth more",tenth 5,"net worth, all of the tenth",real mn,807604.8
+POF-2025,2025,"households, homes and vehicles worth more",tenth 5,net worth,real,101504
+POF-2025,2025,"households, homes and vehicles worth more",tenth 6,households,number,7956285
+POF-2025,2025,"households, homes and vehicles worth more",tenth 6,"net worth, all of the tenth",real mn,1153945.5
+POF-2025,2025,"households, homes and vehicles worth more",tenth 6,net worth,real,145036
+POF-2025,2025,"households, homes and vehicles worth more",tenth 7,households,number,7955951
+POF-2025,2025,"households, homes and vehicles worth more",tenth 7,"net worth, all of the tenth",real mn,1623692.2
+POF-2025,2025,"households, homes and vehicles worth more",tenth 7,net worth,real,204085
+POF-2025,2025,"households, homes and vehicles worth more",tenth 8,households,number,7956142
+POF-2025,2025,"households, homes and vehicles worth more",tenth 8,"net worth, all of the tenth",real mn,2354758.9
+POF-2025,2025,"households, homes and vehicles worth more",tenth 8,net worth,real,295967
+POF-2025,2025,"households, homes and vehicles worth more",tenth 9,households,number,7955769
+POF-2025,2025,"households, homes and vehicles worth more",tenth 9,"net worth, all of the tenth",real mn,3848370.2
+POF-2025,2025,"households, homes and vehicles worth more",tenth 9,net worth,real,483721
+POF-2025,2025,"households, homes and vehicles worth more",tenth 10,households,number,7956441
+POF-2025,2025,"households, homes and vehicles worth more",tenth 10,"net worth, all of the tenth",real mn,14254980.1
+POF-2025,2025,"households, homes and vehicles worth more",tenth 10,net worth,real,1791628
+POF-2025,2025,"households, homes and vehicles worth more",all,households,number,79561637
+POF-2025,2025,"households, homes and vehicles worth more",all,"net worth, total",real mn,24250958.8
+POF-2025,2025,"households, homes and vehicles worth more",all,households below zero,percent,17.07
+POF-2025,2025,"households, homes and vehicles worth more",all,"net worth, mean",real,304807
+POF-2025,2025,"households, homes and vehicles worth more",all,"net worth, median",real,120033
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 1,adults,number,15665348
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 1,"net worth, all of the tenth",real mn,-386914.5
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 1,net worth,real,-24699
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 2,adults,number,15665311
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 2,"net worth, all of the tenth",real mn,-26545.7
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 2,net worth,real,-1695
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 3,adults,number,15665292
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 3,"net worth, all of the tenth",real mn,181881.3
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 3,net worth,real,11610
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 4,adults,number,15664747
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 4,"net worth, all of the tenth",real mn,476876.5
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 4,net worth,real,30443
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 5,adults,number,15666136
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 5,"net worth, all of the tenth",real mn,780877.3
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 5,net worth,real,49845
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 6,adults,number,15665002
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 6,"net worth, all of the tenth",real mn,1131807.3
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 6,net worth,real,72251
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 7,adults,number,15665245
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 7,"net worth, all of the tenth",real mn,1616974.5
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 7,net worth,real,103221
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 8,adults,number,15665485
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 8,"net worth, all of the tenth",real mn,2358638.2
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 8,net worth,real,150563
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 9,adults,number,15665922
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 9,"net worth, all of the tenth",real mn,3825985.7
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 9,net worth,real,244223
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 10,adults,number,15664945
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 10,"net worth, all of the tenth",real mn,14291378.1
+POF-2025,2025,"adults, homes and vehicles worth more",tenth 10,net worth,real,912316
+POF-2025,2025,"adults, homes and vehicles worth more",all,adults,number,156653433
+POF-2025,2025,"adults, homes and vehicles worth more",all,"net worth, total",real mn,24250958.8
+POF-2025,2025,"adults, homes and vehicles worth more",all,adults below zero,percent,16.34
+POF-2025,2025,"adults, homes and vehicles worth more",all,"net worth, mean",real,154806
+POF-2025,2025,"adults, homes and vehicles worth more",all,"net worth, median",real,59814
+POF-2025,2025,"households, homes and vehicles worth less",tenth 1,households,number,7956444
+POF-2025,2025,"households, homes and vehicles worth less",tenth 1,"net worth, all of the tenth",real mn,-515192.4
+POF-2025,2025,"households, homes and vehicles worth less",tenth 1,net worth,real,-64752
+POF-2025,2025,"households, homes and vehicles worth less",tenth 2,households,number,7955943
+POF-2025,2025,"households, homes and vehicles worth less",tenth 2,"net worth, all of the tenth",real mn,-68831.6
+POF-2025,2025,"households, homes and vehicles worth less",tenth 2,net worth,real,-8652
+POF-2025,2025,"households, homes and vehicles worth less",tenth 3,households,number,7956128
+POF-2025,2025,"households, homes and vehicles worth less",tenth 3,"net worth, all of the tenth",real mn,10180.1
+POF-2025,2025,"households, homes and vehicles worth less",tenth 3,net worth,real,1280
+POF-2025,2025,"households, homes and vehicles worth less",tenth 4,households,number,7956261
+POF-2025,2025,"households, homes and vehicles worth less",tenth 4,"net worth, all of the tenth",real mn,198204.7
+POF-2025,2025,"households, homes and vehicles worth less",tenth 4,net worth,real,24912
+POF-2025,2025,"households, homes and vehicles worth less",tenth 5,households,number,7956148
+POF-2025,2025,"households, homes and vehicles worth less",tenth 5,"net worth, all of the tenth",real mn,415189.5
+POF-2025,2025,"households, homes and vehicles worth less",tenth 5,net worth,real,52185
+POF-2025,2025,"households, homes and vehicles worth less",tenth 6,households,number,7955980
+POF-2025,2025,"households, homes and vehicles worth less",tenth 6,"net worth, all of the tenth",real mn,638968.3
+POF-2025,2025,"households, homes and vehicles worth less",tenth 6,net worth,real,80313
+POF-2025,2025,"households, homes and vehicles worth less",tenth 7,households,number,7956201
+POF-2025,2025,"households, homes and vehicles worth less",tenth 7,"net worth, all of the tenth",real mn,933346.0
+POF-2025,2025,"households, homes and vehicles worth less",tenth 7,net worth,real,117311
+POF-2025,2025,"households, homes and vehicles worth less",tenth 8,households,number,7956257
+POF-2025,2025,"households, homes and vehicles worth less",tenth 8,"net worth, all of the tenth",real mn,1392964.6
+POF-2025,2025,"households, homes and vehicles worth less",tenth 8,net worth,real,175078
+POF-2025,2025,"households, homes and vehicles worth less",tenth 9,households,number,7956164
+POF-2025,2025,"households, homes and vehicles worth less",tenth 9,"net worth, all of the tenth",real mn,2367528.5
+POF-2025,2025,"households, homes and vehicles worth less",tenth 9,net worth,real,297572
+POF-2025,2025,"households, homes and vehicles worth less",tenth 10,households,number,7956110
+POF-2025,2025,"households, homes and vehicles worth less",tenth 10,"net worth, all of the tenth",real mn,10712735.4
+POF-2025,2025,"households, homes and vehicles worth less",tenth 10,net worth,real,1346479
+POF-2025,2025,"households, homes and vehicles worth less",all,households,number,79561637
+POF-2025,2025,"households, homes and vehicles worth less",all,"net worth, total",real mn,16085093.2
+POF-2025,2025,"households, homes and vehicles worth less",all,households below zero,percent,22.98
+POF-2025,2025,"households, homes and vehicles worth less",all,"net worth, mean",real,202171
+POF-2025,2025,"households, homes and vehicles worth less",all,"net worth, median",real,66241
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 1,adults,number,15664752
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 1,"net worth, all of the tenth",real mn,-515410.9
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 1,net worth,real,-32903
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 2,adults,number,15665446
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 2,"net worth, all of the tenth",real mn,-70137.2
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 2,net worth,real,-4477
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 3,adults,number,15665460
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 3,"net worth, all of the tenth",real mn,24516.8
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 3,net worth,real,1565
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 4,adults,number,15665524
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 4,"net worth, all of the tenth",real mn,203663.3
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 4,net worth,real,13001
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 5,adults,number,15665148
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 5,"net worth, all of the tenth",real mn,401291.5
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 5,net worth,real,25617
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 6,adults,number,15665762
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 6,"net worth, all of the tenth",real mn,622574.7
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 6,net worth,real,39741
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 7,adults,number,15665130
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 7,"net worth, all of the tenth",real mn,929115.4
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 7,net worth,real,59311
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 8,adults,number,15664964
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 8,"net worth, all of the tenth",real mn,1396169.2
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 8,net worth,real,89127
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 9,adults,number,15665763
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 9,"net worth, all of the tenth",real mn,2356242.1
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 9,net worth,real,150407
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 10,adults,number,15665485
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 10,"net worth, all of the tenth",real mn,10737068.3
+POF-2025,2025,"adults, homes and vehicles worth less",tenth 10,net worth,real,685397
+POF-2025,2025,"adults, homes and vehicles worth less",all,adults,number,156653433
+POF-2025,2025,"adults, homes and vehicles worth less",all,"net worth, total",real mn,16085093.2
+POF-2025,2025,"adults, homes and vehicles worth less",all,adults below zero,percent,22.49
+POF-2025,2025,"adults, homes and vehicles worth less",all,"net worth, mean",real,102679
+POF-2025,2025,"adults, homes and vehicles worth less",all,"net worth, median",real,32138
+POF-2025,2025,"households, bank debt shared by income",tenth 1,households,number,7956201
+POF-2025,2025,"households, bank debt shared by income",tenth 1,"net worth, all of the tenth",real mn,-421210.7
+POF-2025,2025,"households, bank debt shared by income",tenth 1,net worth,real,-52941
+POF-2025,2025,"households, bank debt shared by income",tenth 2,households,number,7955854
+POF-2025,2025,"households, bank debt shared by income",tenth 2,"net worth, all of the tenth",real mn,-152786.5
+POF-2025,2025,"households, bank debt shared by income",tenth 2,net worth,real,-19204
+POF-2025,2025,"households, bank debt shared by income",tenth 3,households,number,7956344
+POF-2025,2025,"households, bank debt shared by income",tenth 3,"net worth, all of the tenth",real mn,32128.1
+POF-2025,2025,"households, bank debt shared by income",tenth 3,net worth,real,4038
+POF-2025,2025,"households, bank debt shared by income",tenth 4,households,number,7956184
+POF-2025,2025,"households, bank debt shared by income",tenth 4,"net worth, all of the tenth",real mn,359003.0
+POF-2025,2025,"households, bank debt shared by income",tenth 4,net worth,real,45123
+POF-2025,2025,"households, bank debt shared by income",tenth 5,households,number,7956372
+POF-2025,2025,"households, bank debt shared by income",tenth 5,"net worth, all of the tenth",real mn,634536.1
+POF-2025,2025,"households, bank debt shared by income",tenth 5,net worth,real,79752
+POF-2025,2025,"households, bank debt shared by income",tenth 6,households,number,7956263
+POF-2025,2025,"households, bank debt shared by income",tenth 6,"net worth, all of the tenth",real mn,937566.3
+POF-2025,2025,"households, bank debt shared by income",tenth 6,net worth,real,117840
+POF-2025,2025,"households, bank debt shared by income",tenth 7,households,number,7955982
+POF-2025,2025,"households, bank debt shared by income",tenth 7,"net worth, all of the tenth",real mn,1335240.3
+POF-2025,2025,"households, bank debt shared by income",tenth 7,net worth,real,167828
+POF-2025,2025,"households, bank debt shared by income",tenth 8,households,number,7955996
+POF-2025,2025,"households, bank debt shared by income",tenth 8,"net worth, all of the tenth",real mn,1985187.3
+POF-2025,2025,"households, bank debt shared by income",tenth 8,net worth,real,249521
+POF-2025,2025,"households, bank debt shared by income",tenth 9,households,number,7956415
+POF-2025,2025,"households, bank debt shared by income",tenth 9,"net worth, all of the tenth",real mn,3283247.6
+POF-2025,2025,"households, bank debt shared by income",tenth 9,net worth,real,412654
+POF-2025,2025,"households, bank debt shared by income",tenth 10,households,number,7956025
+POF-2025,2025,"households, bank debt shared by income",tenth 10,"net worth, all of the tenth",real mn,12754046.2
+POF-2025,2025,"households, bank debt shared by income",tenth 10,net worth,real,1603068
+POF-2025,2025,"households, bank debt shared by income",all,households,number,79561637
+POF-2025,2025,"households, bank debt shared by income",all,"net worth, total",real mn,20746957.7
+POF-2025,2025,"households, bank debt shared by income",all,households below zero,percent,24.75
+POF-2025,2025,"households, bank debt shared by income",all,"net worth, mean",real,260766
+POF-2025,2025,"households, bank debt shared by income",all,"net worth, median",real,96998
+POF-2025,2025,"adults, bank debt shared by income",tenth 1,adults,number,15665229
+POF-2025,2025,"adults, bank debt shared by income",tenth 1,"net worth, all of the tenth",real mn,-420591.3
+POF-2025,2025,"adults, bank debt shared by income",tenth 1,net worth,real,-26849
+POF-2025,2025,"adults, bank debt shared by income",tenth 2,adults,number,15665605
+POF-2025,2025,"adults, bank debt shared by income",tenth 2,"net worth, all of the tenth",real mn,-165399.5
+POF-2025,2025,"adults, bank debt shared by income",tenth 2,net worth,real,-10558
+POF-2025,2025,"adults, bank debt shared by income",tenth 3,adults,number,15664913
+POF-2025,2025,"adults, bank debt shared by income",tenth 3,"net worth, all of the tenth",real mn,62501.6
+POF-2025,2025,"adults, bank debt shared by income",tenth 3,net worth,real,3990
+POF-2025,2025,"adults, bank debt shared by income",tenth 4,adults,number,15665914
+POF-2025,2025,"adults, bank debt shared by income",tenth 4,"net worth, all of the tenth",real mn,343166.0
+POF-2025,2025,"adults, bank debt shared by income",tenth 4,net worth,real,21905
+POF-2025,2025,"adults, bank debt shared by income",tenth 5,adults,number,15665116
+POF-2025,2025,"adults, bank debt shared by income",tenth 5,"net worth, all of the tenth",real mn,603585.2
+POF-2025,2025,"adults, bank debt shared by income",tenth 5,net worth,real,38531
+POF-2025,2025,"adults, bank debt shared by income",tenth 6,adults,number,15664674
+POF-2025,2025,"adults, bank debt shared by income",tenth 6,"net worth, all of the tenth",real mn,914466.3
+POF-2025,2025,"adults, bank debt shared by income",tenth 6,net worth,real,58378
+POF-2025,2025,"adults, bank debt shared by income",tenth 7,adults,number,15666404
+POF-2025,2025,"adults, bank debt shared by income",tenth 7,"net worth, all of the tenth",real mn,1331297.0
+POF-2025,2025,"adults, bank debt shared by income",tenth 7,net worth,real,84978
+POF-2025,2025,"adults, bank debt shared by income",tenth 8,adults,number,15665541
+POF-2025,2025,"adults, bank debt shared by income",tenth 8,"net worth, all of the tenth",real mn,1986595.8
+POF-2025,2025,"adults, bank debt shared by income",tenth 8,net worth,real,126813
+POF-2025,2025,"adults, bank debt shared by income",tenth 9,adults,number,15664733
+POF-2025,2025,"adults, bank debt shared by income",tenth 9,"net worth, all of the tenth",real mn,3296892.0
+POF-2025,2025,"adults, bank debt shared by income",tenth 9,net worth,real,210466
+POF-2025,2025,"adults, bank debt shared by income",tenth 10,adults,number,15665305
+POF-2025,2025,"adults, bank debt shared by income",tenth 10,"net worth, all of the tenth",real mn,12794444.5
+POF-2025,2025,"adults, bank debt shared by income",tenth 10,net worth,real,816738
+POF-2025,2025,"adults, bank debt shared by income",all,adults,number,156653433
+POF-2025,2025,"adults, bank debt shared by income",all,"net worth, total",real mn,20746957.7
+POF-2025,2025,"adults, bank debt shared by income",all,adults below zero,percent,23.14
+POF-2025,2025,"adults, bank debt shared by income",all,"net worth, mean",real,132439
+POF-2025,2025,"adults, bank debt shared by income",all,"net worth, median",real,47592
+POF-2025,2025,"households, only overdue debts banks report",tenth 1,households,number,7956800
+POF-2025,2025,"households, only overdue debts banks report",tenth 1,"net worth, all of the tenth",real mn,-386318.4
+POF-2025,2025,"households, only overdue debts banks report",tenth 1,net worth,real,-48552
+POF-2025,2025,"households, only overdue debts banks report",tenth 2,households,number,7955864
+POF-2025,2025,"households, only overdue debts banks report",tenth 2,"net worth, all of the tenth",real mn,-15671.8
+POF-2025,2025,"households, only overdue debts banks report",tenth 2,net worth,real,-1970
+POF-2025,2025,"households, only overdue debts banks report",tenth 3,households,number,7955888
+POF-2025,2025,"households, only overdue debts banks report",tenth 3,"net worth, all of the tenth",real mn,105929.2
+POF-2025,2025,"households, only overdue debts banks report",tenth 3,net worth,real,13315
+POF-2025,2025,"households, only overdue debts banks report",tenth 4,households,number,7956055
+POF-2025,2025,"households, only overdue debts banks report",tenth 4,"net worth, all of the tenth",real mn,391514.5
+POF-2025,2025,"households, only overdue debts banks report",tenth 4,net worth,real,49210
+POF-2025,2025,"households, only overdue debts banks report",tenth 5,households,number,7956373
+POF-2025,2025,"households, only overdue debts banks report",tenth 5,"net worth, all of the tenth",real mn,668308.5
+POF-2025,2025,"households, only overdue debts banks report",tenth 5,net worth,real,83997
+POF-2025,2025,"households, only overdue debts banks report",tenth 6,households,number,7955911
+POF-2025,2025,"households, only overdue debts banks report",tenth 6,"net worth, all of the tenth",real mn,957848.3
+POF-2025,2025,"households, only overdue debts banks report",tenth 6,net worth,real,120395
+POF-2025,2025,"households, only overdue debts banks report",tenth 7,households,number,7956299
+POF-2025,2025,"households, only overdue debts banks report",tenth 7,"net worth, all of the tenth",real mn,1358454.3
+POF-2025,2025,"households, only overdue debts banks report",tenth 7,net worth,real,170739
+POF-2025,2025,"households, only overdue debts banks report",tenth 8,households,number,7956026
+POF-2025,2025,"households, only overdue debts banks report",tenth 8,"net worth, all of the tenth",real mn,1969424.8
+POF-2025,2025,"households, only overdue debts banks report",tenth 8,net worth,real,247539
+POF-2025,2025,"households, only overdue debts banks report",tenth 9,households,number,7956310
+POF-2025,2025,"households, only overdue debts banks report",tenth 9,"net worth, all of the tenth",real mn,3239990.7
+POF-2025,2025,"households, only overdue debts banks report",tenth 9,net worth,real,407223
+POF-2025,2025,"households, only overdue debts banks report",tenth 10,households,number,7956111
+POF-2025,2025,"households, only overdue debts banks report",tenth 10,"net worth, all of the tenth",real mn,12758041.3
+POF-2025,2025,"households, only overdue debts banks report",tenth 10,net worth,real,1603552
+POF-2025,2025,"households, only overdue debts banks report",all,households,number,79561637
+POF-2025,2025,"households, only overdue debts banks report",all,"net worth, total",real mn,21047521.3
+POF-2025,2025,"households, only overdue debts banks report",all,households below zero,percent,17.36
+POF-2025,2025,"households, only overdue debts banks report",all,"net worth, mean",real,264544
+POF-2025,2025,"households, only overdue debts banks report",all,"net worth, median",real,100521
+POF-2025,2025,"adults, only overdue debts banks report",tenth 1,adults,number,15665656
+POF-2025,2025,"adults, only overdue debts banks report",tenth 1,"net worth, all of the tenth",real mn,-386843.5
+POF-2025,2025,"adults, only overdue debts banks report",tenth 1,net worth,real,-24694
+POF-2025,2025,"adults, only overdue debts banks report",tenth 2,adults,number,15665703
+POF-2025,2025,"adults, only overdue debts banks report",tenth 2,"net worth, all of the tenth",real mn,-13439.8
+POF-2025,2025,"adults, only overdue debts banks report",tenth 2,net worth,real,-858
+POF-2025,2025,"adults, only overdue debts banks report",tenth 3,adults,number,15664680
+POF-2025,2025,"adults, only overdue debts banks report",tenth 3,"net worth, all of the tenth",real mn,139352.7
+POF-2025,2025,"adults, only overdue debts banks report",tenth 3,net worth,real,8896
+POF-2025,2025,"adults, only overdue debts banks report",tenth 4,adults,number,15665336
+POF-2025,2025,"adults, only overdue debts banks report",tenth 4,"net worth, all of the tenth",real mn,391210.8
+POF-2025,2025,"adults, only overdue debts banks report",tenth 4,net worth,real,24973
+POF-2025,2025,"adults, only overdue debts banks report",tenth 5,adults,number,15664745
+POF-2025,2025,"adults, only overdue debts banks report",tenth 5,"net worth, all of the tenth",real mn,647445.8
+POF-2025,2025,"adults, only overdue debts banks report",tenth 5,net worth,real,41331
+POF-2025,2025,"adults, only overdue debts banks report",tenth 6,adults,number,15665687
+POF-2025,2025,"adults, only overdue debts banks report",tenth 6,"net worth, all of the tenth",real mn,941083.6
+POF-2025,2025,"adults, only overdue debts banks report",tenth 6,net worth,real,60073
+POF-2025,2025,"adults, only overdue debts banks report",tenth 7,adults,number,15664772
+POF-2025,2025,"adults, only overdue debts banks report",tenth 7,"net worth, all of the tenth",real mn,1351974.1
+POF-2025,2025,"adults, only overdue debts banks report",tenth 7,net worth,real,86307
+POF-2025,2025,"adults, only overdue debts banks report",tenth 8,adults,number,15666335
+POF-2025,2025,"adults, only overdue debts banks report",tenth 8,"net worth, all of the tenth",real mn,1968540.4
+POF-2025,2025,"adults, only overdue debts banks report",tenth 8,net worth,real,125654
+POF-2025,2025,"adults, only overdue debts banks report",tenth 9,adults,number,15665509
+POF-2025,2025,"adults, only overdue debts banks report",tenth 9,"net worth, all of the tenth",real mn,3222472.6
+POF-2025,2025,"adults, only overdue debts banks report",tenth 9,net worth,real,205705
+POF-2025,2025,"adults, only overdue debts banks report",tenth 10,adults,number,15665010
+POF-2025,2025,"adults, only overdue debts banks report",tenth 10,"net worth, all of the tenth",real mn,12785724.7
+POF-2025,2025,"adults, only overdue debts banks report",tenth 10,net worth,real,816196
+POF-2025,2025,"adults, only overdue debts banks report",all,adults,number,156653433
+POF-2025,2025,"adults, only overdue debts banks report",all,"net worth, total",real mn,21047521.3
+POF-2025,2025,"adults, only overdue debts banks report",all,adults below zero,percent,16.61
+POF-2025,2025,"adults, only overdue debts banks report",all,"net worth, mean",real,134357
+POF-2025,2025,"adults, only overdue debts banks report",all,"net worth, median",real,49912
+POF-2025,2025,"households, tenants twice as often in default",tenth 1,households,number,7956208
+POF-2025,2025,"households, tenants twice as often in default",tenth 1,"net worth, all of the tenth",real mn,-441702.7
+POF-2025,2025,"households, tenants twice as often in default",tenth 1,net worth,real,-55517
+POF-2025,2025,"households, tenants twice as often in default",tenth 2,households,number,7955973
+POF-2025,2025,"households, tenants twice as often in default",tenth 2,"net worth, all of the tenth",real mn,-64012.0
+POF-2025,2025,"households, tenants twice as often in default",tenth 2,net worth,real,-8046
+POF-2025,2025,"households, tenants twice as often in default",tenth 3,households,number,7956173
+POF-2025,2025,"households, tenants twice as often in default",tenth 3,"net worth, all of the tenth",real mn,71278.0
+POF-2025,2025,"households, tenants twice as often in default",tenth 3,net worth,real,8959
+POF-2025,2025,"households, tenants twice as often in default",tenth 4,households,number,7955903
+POF-2025,2025,"households, tenants twice as often in default",tenth 4,"net worth, all of the tenth",real mn,367257.2
+POF-2025,2025,"households, tenants twice as often in default",tenth 4,net worth,real,46162
+POF-2025,2025,"households, tenants twice as often in default",tenth 5,households,number,7956682
+POF-2025,2025,"households, tenants twice as often in default",tenth 5,"net worth, all of the tenth",real mn,644660.7
+POF-2025,2025,"households, tenants twice as often in default",tenth 5,net worth,real,81021
+POF-2025,2025,"households, tenants twice as often in default",tenth 6,households,number,7956085
+POF-2025,2025,"households, tenants twice as often in default",tenth 6,"net worth, all of the tenth",real mn,937538.4
+POF-2025,2025,"households, tenants twice as often in default",tenth 6,net worth,real,117839
+POF-2025,2025,"households, tenants twice as often in default",tenth 7,households,number,7956230
+POF-2025,2025,"households, tenants twice as often in default",tenth 7,"net worth, all of the tenth",real mn,1336037.0
+POF-2025,2025,"households, tenants twice as often in default",tenth 7,net worth,real,167923
+POF-2025,2025,"households, tenants twice as often in default",tenth 8,households,number,7955813
+POF-2025,2025,"households, tenants twice as often in default",tenth 8,"net worth, all of the tenth",real mn,1947187.0
+POF-2025,2025,"households, tenants twice as often in default",tenth 8,net worth,real,244750
+POF-2025,2025,"households, tenants twice as often in default",tenth 9,households,number,7956173
+POF-2025,2025,"households, tenants twice as often in default",tenth 9,"net worth, all of the tenth",real mn,3216102.2
+POF-2025,2025,"households, tenants twice as often in default",tenth 9,net worth,real,404227
+POF-2025,2025,"households, tenants twice as often in default",tenth 10,households,number,7956396
+POF-2025,2025,"households, tenants twice as often in default",tenth 10,"net worth, all of the tenth",real mn,12732751.5
+POF-2025,2025,"households, tenants twice as often in default",tenth 10,net worth,real,1600316
+POF-2025,2025,"households, tenants twice as often in default",all,households,number,79561637
+POF-2025,2025,"households, tenants twice as often in default",all,"net worth, total",real mn,20747097.4
+POF-2025,2025,"households, tenants twice as often in default",all,households below zero,percent,21.42
+POF-2025,2025,"households, tenants twice as often in default",all,"net worth, mean",real,260768
+POF-2025,2025,"households, tenants twice as often in default",all,"net worth, median",real,98390
+POF-2025,2025,"adults, tenants twice as often in default",tenth 1,adults,number,15665374
+POF-2025,2025,"adults, tenants twice as often in default",tenth 1,"net worth, all of the tenth",real mn,-440264.0
+POF-2025,2025,"adults, tenants twice as often in default",tenth 1,net worth,real,-28104
+POF-2025,2025,"adults, tenants twice as often in default",tenth 2,adults,number,15665395
+POF-2025,2025,"adults, tenants twice as often in default",tenth 2,"net worth, all of the tenth",real mn,-67141.9
+POF-2025,2025,"adults, tenants twice as often in default",tenth 2,net worth,real,-4286
+POF-2025,2025,"adults, tenants twice as often in default",tenth 3,adults,number,15665600
+POF-2025,2025,"adults, tenants twice as often in default",tenth 3,"net worth, all of the tenth",real mn,103171.0
+POF-2025,2025,"adults, tenants twice as often in default",tenth 3,net worth,real,6586
+POF-2025,2025,"adults, tenants twice as often in default",tenth 4,adults,number,15665503
+POF-2025,2025,"adults, tenants twice as often in default",tenth 4,"net worth, all of the tenth",real mn,367068.5
+POF-2025,2025,"adults, tenants twice as often in default",tenth 4,net worth,real,23432
+POF-2025,2025,"adults, tenants twice as often in default",tenth 5,adults,number,15664924
+POF-2025,2025,"adults, tenants twice as often in default",tenth 5,"net worth, all of the tenth",real mn,624526.5
+POF-2025,2025,"adults, tenants twice as often in default",tenth 5,net worth,real,39868
+POF-2025,2025,"adults, tenants twice as often in default",tenth 6,adults,number,15664515
+POF-2025,2025,"adults, tenants twice as often in default",tenth 6,"net worth, all of the tenth",real mn,919944.8
+POF-2025,2025,"adults, tenants twice as often in default",tenth 6,net worth,real,58728
+POF-2025,2025,"adults, tenants twice as often in default",tenth 7,adults,number,15665689
+POF-2025,2025,"adults, tenants twice as often in default",tenth 7,"net worth, all of the tenth",real mn,1330257.3
+POF-2025,2025,"adults, tenants twice as often in default",tenth 7,net worth,real,84915
+POF-2025,2025,"adults, tenants twice as often in default",tenth 8,adults,number,15665579
+POF-2025,2025,"adults, tenants twice as often in default",tenth 8,"net worth, all of the tenth",real mn,1947252.4
+POF-2025,2025,"adults, tenants twice as often in default",tenth 8,net worth,real,124301
+POF-2025,2025,"adults, tenants twice as often in default",tenth 9,adults,number,15665526
+POF-2025,2025,"adults, tenants twice as often in default",tenth 9,"net worth, all of the tenth",real mn,3200173.9
+POF-2025,2025,"adults, tenants twice as often in default",tenth 9,net worth,real,204281
+POF-2025,2025,"adults, tenants twice as often in default",tenth 10,adults,number,15665329
+POF-2025,2025,"adults, tenants twice as often in default",tenth 10,"net worth, all of the tenth",real mn,12762108.9
+POF-2025,2025,"adults, tenants twice as often in default",tenth 10,net worth,real,814672
+POF-2025,2025,"adults, tenants twice as often in default",all,adults,number,156653433
+POF-2025,2025,"adults, tenants twice as often in default",all,"net worth, total",real mn,20747097.4
+POF-2025,2025,"adults, tenants twice as often in default",all,adults below zero,percent,20.46
+POF-2025,2025,"adults, tenants twice as often in default",all,"net worth, mean",real,132439
+POF-2025,2025,"adults, tenants twice as often in default",all,"net worth, median",real,48618
+BIS-TC,2025,,all,"household credit, 30 June 2025",real bn,4472.0
+Serasa,2025,,all,"people in default, May 2025",million,77
+Serasa,2025,,all,"debts on record, May 2025",real bn,465
+ANBIMA,2025,,all,"individuals' investments, June 2025",real bn,7900
+ANBIMA,2025,,all,private pensions among them,real bn,1450
+PNADC,2025,,all,homes owned and paid off,percent,60.2
+PNADC,2025,,all,"homes owned, still being paid",percent,6.8
+PNADC,2025,,all,homes rented,percent,23.8
+PNADC,2025,,all,homes lent,percent,8.9
+FipeZap,2025,,all,"gross yield on letting a home, September 2025",percent,5.94
+Bhering-Castro,2021,,top 1% of adults,share of wealth,percent,46.8
+Unicamp,2021,,income-tax filers,filers with debts above assets (reported as almost 11 million),million,11
+WID-imputation,2025,billionaire correction,all,share of all wealth moved to the top,per cent,0.08
+WID-imputation,2025,countries,all,observed,number,35
+WID-imputation,2025,weighted average,poorest tenth,share of all net wealth,per cent,-1.67
+WID-imputation,2025,weighted average,bottom half,share of all net wealth,per cent,2.27
+WID-imputation,2025,weighted average,top 10%,share of all net wealth,per cent,70.49
+WID-imputation,2025,weighted average,top 1%,share of all net wealth,per cent,37.76
+WID-imputation,2025,with the billionaire correction,poorest tenth,share of all net wealth,per cent,-1.67
+WID-imputation,2025,with the billionaire correction,bottom half,share of all net wealth,per cent,2.27
+WID-imputation,2025,with the billionaire correction,top 10%,share of all net wealth,per cent,70.52
+WID-imputation,2025,with the billionaire correction,top 1%,share of all net wealth,per cent,37.81
+WID-imputation,2025,without South Africa,poorest tenth,share of all net wealth,per cent,-0.54
+WID-imputation,2025,without South Africa,bottom half,share of all net wealth,per cent,4.95
+WID-imputation,2025,without South Africa,top 10%,share of all net wealth,per cent,62.9
+WID-imputation,2025,without South Africa,top 1%,share of all net wealth,per cent,30.77
+WID-imputation,2025,without South Africa or India,poorest tenth,share of all net wealth,per cent,-0.8
+WID-imputation,2025,without South Africa or India,bottom half,share of all net wealth,per cent,3.95
+WID-imputation,2025,without South Africa or India,top 10%,share of all net wealth,per cent,63.29
+WID-imputation,2025,without South Africa or India,top 1%,share of all net wealth,per cent,29.73
+WID-imputation,2025,weight,ZA,weight,per cent,32.5
+WID-imputation,2025,country,ZA,poorest tenth,per cent,-4.02
+WID-imputation,2025,country,ZA,bottom half,per cent,-3.3
+WID-imputation,2025,country,ZA,top 10%,per cent,86.28
+WID-imputation,2025,country,ZA,top 1%,per cent,52.3
+WID-imputation,2025,weight,IN,weight,per cent,25.6
+WID-imputation,2025,country,IN,poorest tenth,per cent,-0.12
+WID-imputation,2025,country,IN,bottom half,per cent,6.59
+WID-imputation,2025,country,IN,top 10%,per cent,62.26
+WID-imputation,2025,country,IN,top 1%,per cent,32.45
+WID-imputation,2025,weight,RU,weight,per cent,10.0
+WID-imputation,2025,country,RU,poorest tenth,per cent,-0.21
+WID-imputation,2025,country,RU,bottom half,per cent,5.49
+WID-imputation,2025,country,RU,top 10%,per cent,64.82
+WID-imputation,2025,country,RU,top 1%,per cent,37.05
+WID-imputation,2025,weight,US,weight,per cent,9.6
+WID-imputation,2025,country,US,poorest tenth,per cent,-1.11
+WID-imputation,2025,country,US,bottom half,per cent,0.27
+WID-imputation,2025,country,US,top 10%,per cent,69.92
+WID-imputation,2025,country,US,top 1%,per cent,33.98
+WID-imputation,2025,weight,ID,weight,per cent,3.3
+WID-imputation,2025,country,ID,poorest tenth,per cent,-0.47
+WID-imputation,2025,country,ID,bottom half,per cent,3.74
+WID-imputation,2025,country,ID,top 10%,per cent,58.07
+WID-imputation,2025,country,ID,top 1%,per cent,18.59
+WID-imputation,2025,weight,CN,weight,per cent,3.1
+WID-imputation,2025,country,CN,poorest tenth,per cent,0.15
+WID-imputation,2025,country,CN,bottom half,per cent,10.77
+WID-imputation,2025,country,CN,top 10%,per cent,56.49
+WID-imputation,2025,country,CN,top 1%,per cent,25.35
+WID-imputation,2025,"fit, 1980-2025",poorest tenth,mean gap to WID,points,0.03
+WID-imputation,2025,"fit, 1980-2025",poorest tenth,largest gap to WID,points,0.06
+WID-imputation,2025,"fit, 1980-2025",bottom half,mean gap to WID,points,0.19
+WID-imputation,2025,"fit, 1980-2025",bottom half,largest gap to WID,points,0.29
+WID-imputation,2025,"fit, 1980-2025",top 10%,mean gap to WID,points,0.49
+WID-imputation,2025,"fit, 1980-2025",top 10%,largest gap to WID,points,0.75
