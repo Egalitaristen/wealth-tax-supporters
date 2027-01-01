@@ -47,8 +47,8 @@ A country page shows the grade beside each figure.
 ## The files for each country (`inequality/<country>/`)
 
 A converted country has `README.md` (everything in words, its tables written from the data), `country.json` (currency, grade, what the source
-counts), `estimate.csv`, `top.csv`, `sources.csv` and `figures.csv`, with large raw tables in `extracts/`. The others still have the files
-below; see `PLAN.md`.
+counts), `estimate.csv`, `top.csv`, `sources.csv` and `figures.csv`, with large raw tables in `extracts/`. Where only the poorest groups are estimated, `country.json` says `"coverage": "bottom"`. The others
+still have the files below; see `PLAN.md`.
 
 | File | What it holds |
 |---|---|

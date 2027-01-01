@@ -1,0 +1,13 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2016,households,group,top 10%,central,1140000,,69,,,"survey records, tabulated by Simson (2024): farm land, lived-in homes and cattle, no debts"
+2016,households,group,top 1%,central,114000,,30,,,"survey records, tabulated by Simson (2024): farm land, lived-in homes and cattle, no debts"
+2026,"individuals, investable wealth only",amount,129000000,central,6500,2301179231919,,,,fitted to New World Wealth's two counts
+2026,"individuals, investable wealth only",amount,129000000,low,6500,191565000000,,,,the least the two counts allow
+2026,"individuals, investable wealth only",amount,500000000,central,1105,1372264908137,,,,fitted to New World Wealth's two counts
+2026,"individuals, investable wealth only",amount,500000000,low,15,186000000000,,,,the least the two counts allow
+2026,"individuals, investable wealth only",amount,1000000000,central,446,1027496915248,,,,fitted to New World Wealth's two counts
+2026,"individuals, investable wealth only",amount,1000000000,low,15,178500000000,,,,the least the two counts allow
+2026,"individuals, investable wealth only",amount,5000000000,central,54,463411330252,,,,fitted to New World Wealth's two counts
+2026,"individuals, investable wealth only",amount,5000000000,low,15,118500000000,,,,the least the two counts allow
+2026,"individuals, investable wealth only",amount,10000000000,central,21,297258312196,,,,fitted to New World Wealth's two counts
+2026,"individuals, investable wealth only",amount,10000000000,low,15,43500000000,,,,the least the two counts allow

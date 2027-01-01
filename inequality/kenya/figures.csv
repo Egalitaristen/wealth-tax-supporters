@@ -1,5 +1,30 @@
-table,year,group,item,measure,value
-FinAccess-2024,2024,adults,use credit,percent,64.0
-FinAccess-2024,2021,adults,use credit,percent,60.8
-FinAccess-2024,2024,adults,borrow through formal providers,percent,46.3
-FinAccess-2024,2024,adults,"have informal loans, including from family, friends and shops",percent,38.1
+table,year,breakdown,group,item,measure,value
+FinAccess-2024,2024,all,adults,use credit,percent,64.0
+FinAccess-2024,2021,all,adults,use credit,percent,60.8
+FinAccess-2024,2024,all,adults,borrow through formal providers,percent,46.3
+FinAccess-2024,2024,all,adults,"have informal loans, including from family, friends and shops",percent,38.1
+Simson-2024,2016,asset type,"land, lived-in homes and cattle",households,households,11400000
+Simson-2024,2016,asset type,"land, lived-in homes and cattle",value,KES,7832000000000
+Simson-2024,2016,asset type,"land, lived-in homes and cattle",mean,KES a household,680000
+Simson-2024,2016,asset type,"land, lived-in homes and cattle",median,KES a household,101200
+Simson-2024,2016,asset type,"land, lived-in homes and cattle",top 10% share,percent,69
+Simson-2024,2016,asset type,"land, lived-in homes and cattle",top 1% share,percent,30
+Simson-2024,2016,asset type,"land, lived-in homes and cattle",gini,ratio,0.82
+Simson-2024,2016,asset type,farm land,value,KES,3907000000000
+Simson-2024,2016,asset type,farm land,median,KES a household,0
+Simson-2024,2016,asset type,farm land,top 10% share,percent,72
+Simson-2024,2016,asset type,farm land,top 1% share,percent,22
+Simson-2024,2016,asset type,lived-in homes,value,KES,3568000000000
+Simson-2024,2016,asset type,lived-in homes,median,KES a household,15000
+Simson-2024,2016,asset type,lived-in homes,top 10% share,percent,88
+Simson-2024,2016,asset type,lived-in homes,top 1% share,percent,56
+Simson-2024,2016,asset type,cattle,value,KES,357000000000
+Simson-2024,2016,asset type,cattle,median,KES a household,0
+Simson-2024,2016,asset type,cattle,top 10% share,percent,67
+Simson-2024,2016,asset type,cattle,top 1% share,percent,25
+AWR-2026,2026,all,residents,dollar millionaires,people,6500
+AWR-2026,2026,all,residents,centi-millionaires,people,15
+AWR-2026,2026,all,residents,billionaires,people,0
+AWR-2025,2025,all,residents,dollar millionaires,people,6800
+Citizen-2025,2025,all,residents,centi-millionaires,people,16
+Citizen-2025,2025,all,all,shillings per US dollar,KES,129.29

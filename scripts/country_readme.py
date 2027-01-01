@@ -44,20 +44,23 @@ ONE = {"families": "family", "families, pensions included": "family"}  # units w
 ABOVE = {"households": ("Households above, {cur}", "Households"), "adults": ("Adults above, {cur}", "Adults"),
          "taxpayers": ("Taxpayers above, {cur}", "Taxpayers"), "families": ("Families above, {cur}", "Families"),
          "families, pensions included": ("Families above, {cur}, pensions included (the PBO's own figures)", "Families"), "individuals, taxable values": ("People above, {cur} of taxable value", "People"),
-         "rich-list entries": ("Rich-list entries above, {cur}", "Entries")}
+         "rich-list entries": ("Rich-list entries above, {cur}", "Entries"),
+         "individuals, investable wealth only": ("People above, {cur} of investable wealth", "People")}
 NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%"}
 
 
 def top_block(country, top, year, label):
     """The richest groups and the counts above set amounts, each in the unit its figures come in."""
-    cur, out = country["currency"], []
+    cur, out = country.get("top_currency", country["currency"]), []
+    share_head = country.get("top_share_head", "Share of all net wealth")
+    when = f" ({country['top_groups_label']})" if "top_groups_label" in country else ""
     for unit in ("adults", "households", "taxpayers", "families", "families, pensions included"):
-        rows = [r for r in top if r["year"] == year and r["kind"] == "group" and r["unit"] == unit]
+        rows = [r for r in top if r["year"] == country.get("top_groups_year", year) and r["kind"] == "group" and r["unit"] == unit]
         if not rows:
             continue
         counted = any(r["records"] for r in rows)
         last = ("Survey records" if counted else unit.capitalize(), "How we know")
-        head = [f"Group of {unit}", "Share of all net wealth", f"Begins at, {cur} per {ONE.get(unit, unit[:-1])}", last[0]] + ([] if counted else [last[1]])
+        head = [f"Group of {unit}{when}", share_head, f"Begins at, {cur} per {ONE.get(unit, unit[:-1])}", last[0]] + ([] if counted else [last[1]])
         out.append(table(head, [
             [NAMED[r["name"]], percent(r["share_pct"]) if r["share_pct"] else "not measured",
              number(r["begins_at"]) if r["begins_at"] else "not measured", number(r["records"] if counted else r["units_above"])]
@@ -69,17 +72,64 @@ def top_block(country, top, year, label):
         central, low = [r for r in rows if r["case"] == "central"], {r["name"]: r for r in rows if r["case"] == "low"}
         counted = any(r["records"] for r in central)
         first, count = ABOVE[unit]
-        head = [first.format(cur=cur) + (f" ({label(latest)})" if latest != year else ""), count, "Wealth in excess of it, trillion"]
-        head += (["Low case: households"] if low else []) + (["Survey records"] if counted else ["How we know"])
+        word = country.get("top_excess", "trillion")
+        per = {"trillion": 1e12, "billion": 1e9}[word]
+        excess = lambda r: number(float(r["excess"]) / per, 1)
+        also = country.get("top_low_excess")  # where the cases are far apart, the low one's wealth is shown too
+        head = [first.format(cur=cur) + (f" ({label(latest)})" if latest != year else ""), count, f"Wealth in excess of it, {word}"]
+        head += ([f"Low case: {count.lower()}"] if low else []) + ([f"Low case: excess, {word}"] if low and also else [])
+        head += ["Survey records"] if counted else ["How we know"]
         out.append(table(head, [
-            [number(r["name"]), number(r["units_above"]), number(float(r["excess"]) / 1e12, 1)]
+            [number(r["name"]), number(r["units_above"]), excess(r)]
             + ([number(low[r["name"]]["units_above"]) if r["name"] in low else ""] if low else [])
+            + ([excess(low[r["name"]]) if r["name"] in low else ""] if low and also else [])
             + [number(r["records"]) if counted else r["evidence"]] for r in central]))
     out.append(country["top_note"])
     for d in (r for r in top if r["case"] == "declared"):
         out.append(f"**Tax returns show far less.** {number(d['units_above'])} individuals declared more than {cur} "
                    f"{number(float(d['name']) / 1e9)} billion ({d['evidence']}, {country['declared_when']}).")
     return "\n\n".join(out)
+
+
+def common(folder, country, top, sources, year, label):
+    """The blocks every converted country has: the top, the grade, what the source counts, the gaps and the sources."""
+    grade = f"**Grade {country['grade']}:** {GRADES[country['grade']]}."
+    counted = table(["Part", "Our standard", "The source", "Where they differ", "Effect"], country["mapping"])
+    gaps = table(["Missing", "Why it matters", "Who holds it"], country["gaps"])
+
+    link = lambda r: f"[{r['title']}]({r['url']})" if r["url"].startswith("http") else r["title"]
+    used = table(["Source", "Years", "Status", "Used for", "Why"],
+                 [[f"{link(r)}, {r['publisher']}", r["years"], r["status"], r["used_for"], r["why"]] for r in sources])
+    wanted = [i for r in sources for i in (r["dataset_id"], *r["rests_on"].split(";")) if i]
+    datasets = {r["id"]: r for r in read(ROOT / "datasets.csv")}
+    under = table(["Dataset underneath", "What it measures", "Years", "What it misses", "Access", "Ask"],
+                  [[f"[{d['name']}]({d['url']}), {d['holder']}", d["measures"], d["frequency"], d["misses"], d["access"], d["contact"]]
+                   for d in (datasets[i] for i in dict.fromkeys(wanted) if i in datasets)])
+    return {"top": top_block(country, top, year, label), "grade": grade, "counted": counted, "gaps": gaps,
+            "sources": used + "\n\n" + under}
+
+
+def bottom(country, estimate, wid, year, wid_year, label):
+    """The blocks of a country where only the two poorest tenths are estimated, against an average household's wealth."""
+    ours = {(r["group"], r["measure"], r["step"]): r for r in estimate if r["year"] == year}
+    names = ("tenth 1", "tenth 2")
+    span = lambda r, unit: f"{unit(r['deepest'])} to {unit(r['shallowest'])}"
+    of_all = {g: ours[g, "percent of all net wealth", "Our estimate"] for g in names}
+    of_average = {g: ours[g, "percent of average wealth", "Our estimate"] for g in names}
+    shown = [f"{percent(of_all[g]['central'])} ({span(of_all[g], percent)})" for g in names] + ["not estimated"] * 3
+    rows = ["Poorest tenth", "Second tenth", "Poorest half", "Richest tenth", "Richest 1%"]
+    headline = table(["Share of all net wealth", f"Ours, {label(year)}", f"WID, {wid_year}"],
+                     [[name, mine, percent(wid[group, wid_year])]
+                      for name, mine, group in zip(rows, shown, ("p0p10", "p10p20", "p0p50", "p90p100", "p99p100"))])
+    one = lambda v: number(v, 1)
+    ten = table(["Tenth of households", "Percent of an average household's wealth", "Range", "Share of all net wealth"],
+                [[g.split()[1], one(of_average[g]["central"]), span(of_average[g], one), percent(of_all[g]["central"])] for g in names])
+    steps = list(dict.fromkeys(step for g, measure, step in ours if measure == "percent of average wealth"))
+    steps_table = table(["Percent of an average household's wealth", "Poorest tenth: deep", "central", "shallow", "Second tenth: deep",
+                         "central", "shallow"],
+                        [[s] + [one(ours[g, "percent of average wealth", s][c]) for g in names for c in ("deepest", "central", "shallowest")]
+                         for s in steps])
+    return {"headline": headline + "\n\n" + country["unit_note"], "tenths": ten, "steps": steps_table}
 
 
 def blocks(folder):
@@ -91,6 +141,8 @@ def blocks(folder):
     year = max(r["year"] for r in estimate)
     wid_year = str(country.get("wid_year", year))  # the latest year WID's own figures are fit to compare
     label = lambda y: f"{int(y) - 1}-{str(y)[2:]}" if country.get("fiscal_years") else str(y)
+    if country.get("coverage") == "bottom":
+        return {**bottom(country, estimate, wid, year, wid_year, label), **common(folder, country, top, sources, year, label)}
     ours = {(r["year"], r["unit"], r["group"], r["measure"]): r for r in estimate if r["step"] == "Our estimate"}
     share = lambda group, unit="adults", y=year: float(ours[y, unit, group, "percent of all net wealth"]["central"])
     mean = lambda group, unit="adults", case="central": float(ours[year, unit, group, "amount"][case])
@@ -129,20 +181,7 @@ def blocks(folder):
     steps_table = table([f"{cur} per adult", "Poorest tenth: deep", "central", "shallow", "Second tenth: deep", "central", "shallow"],
                         [[s] + [signed(s, by[s, g][c]) for g in tenths[:2] for c in ("deepest", "central", "shallowest")] for s in names])
 
-    grade = f"**Grade {country['grade']}:** {GRADES[country['grade']]}."
-    counted = table(["Part", "Our standard", "The source", "Where they differ", "Effect"], country["mapping"])
-    gaps = table(["Missing", "Why it matters", "Who holds it"], country["gaps"])
-
-    link = lambda r: f"[{r['title']}]({r['url']})" if r["url"].startswith("http") else r["title"]
-    used = table(["Source", "Years", "Status", "Used for", "Why"],
-                 [[f"{link(r)}, {r['publisher']}", r["years"], r["status"], r["used_for"], r["why"]] for r in sources])
-    wanted = [i for r in sources for i in (r["dataset_id"], *r["rests_on"].split(";")) if i]
-    datasets = {r["id"]: r for r in read(ROOT / "datasets.csv")}
-    under = table(["Dataset underneath", "What it measures", "Years", "What it misses", "Access", "Ask"],
-                  [[f"[{d['name']}]({d['url']}), {d['holder']}", d["measures"], d["frequency"], d["misses"], d["access"], d["contact"]]
-                   for d in (datasets[i] for i in dict.fromkeys(wanted) if i in datasets)])
-    return {"headline": headline, "tenths": ten, "top": top_block(country, top, year, label), "units": units, "steps": steps_table,
-            "grade": grade, "counted": counted, "gaps": gaps, "sources": used + "\n\n" + under}
+    return {"headline": headline, "tenths": ten, "units": units, "steps": steps_table, **common(folder, country, top, sources, year, label)}
 
 
 def render(folder, text):

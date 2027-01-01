@@ -479,7 +479,9 @@ def load_inequality():
         return list(csv.DictReader(open(folder / name, encoding="utf-8", newline="")))
     countries = json.load(open(folder / "countries.json", encoding="utf-8"))
     for own in folder.glob("*/country.json"):  # a converted country keeps its entry in its own folder
-        countries[own.parent.name] = json.load(open(own, encoding="utf-8"))
+        entry = json.load(open(own, encoding="utf-8"))
+        if entry.get("coverage") != "bottom":  # one with only its bottom groups is read by load_europe
+            countries[own.parent.name] = entry
     for slug, c in countries.items():
         c["years"], c["estimates"], c["narrow"] = {}, {}, {}
     for r in read("tenths.csv"):
@@ -529,7 +531,7 @@ def load_fifths():
 
 
 # the name each country file gives a group -> (our key, label)
-EUROPE_GROUPS = {"0-10%": "tenth1", "10-20%": "tenth2", "0-20%": "fifth1", "20-40%": "fifth2", "poorest tenth": "tenth1",
+EUROPE_GROUPS = {"tenth 1": "tenth1", "tenth 2": "tenth2", "0-10%": "tenth1", "10-20%": "tenth2", "0-20%": "fifth1", "20-40%": "fifth2", "poorest tenth": "tenth1",
                  "poorest quarter": "quarter1", "1": "tenth1", "2": "tenth2", "3": "tenth3", "4": "tenth4", "5": "tenth5"}
 GROUP_LABELS = dict(tenth1="Poorest tenth", tenth2="Second tenth", tenth3="Third tenth", tenth4="Fourth tenth", tenth5="Fifth tenth",
                     fifth1="Poorest fifth", fifth2="Second fifth", quarter1="Poorest quarter")
@@ -537,16 +539,24 @@ GROUP_LABELS = dict(tenth1="Poorest tenth", tenth2="Second tenth", tenth3="Third
 
 def load_europe():
     """Our estimates of the bottom groups in countries without all ten tenths, from each country file's estimate.csv (inequality/europe.json
-    lists them). Money is in euros unless the entry says otherwise; such an entry also gives its own published fifth.
+    lists them; a converted country has its entry in its own country.json instead). Money is in euros unless the entry says otherwise; such an entry also gives its own published fifth.
     Where a country has its two poorest tenths but no poorest fifth, the fifth is their average, range included."""
     folder = ROOT / "inequality"
     read = lambda path: list(csv.DictReader(open(path, encoding="utf-8", newline="")))
     number = lambda c, x: round(float(x), 2) if c.get("currency") == sp.SHARES_ONLY else int(float(x))
     survey = {r["country"]: int(r["mean"]) for r in read(folder / "fifths.csv") if r["group"] == "Bottom 20%"}
     out = []
-    for c in json.load(open(folder / "europe.json", encoding="utf-8")):
+    entries = json.load(open(folder / "europe.json", encoding="utf-8"))
+    for own in sorted(folder.glob("*/country.json")):
+        entry = json.load(open(own, encoding="utf-8"))
+        if entry.get("coverage") == "bottom":
+            entries.append(dict(entry, folder=own.parent.name))
+    for c in entries:
         groups = {}
+        wanted = "percent of average wealth" if c.get("currency") == sp.SHARES_ONLY else "amount"
         for r in read(folder / c["folder"] / "estimate.csv"):
+            if r.get("measure", wanted) != wanted:  # a converted file also gives shares of all net wealth
+                continue
             key = EUROPE_GROUPS[next(r[k] for k in ("fifth", "tenth", "group") if k in r)]
             g = groups.setdefault(key, dict(key=key, label=GROUP_LABELS[key], modelled=key in c.get("modelled", []), steps=[]))
             values = [number(c, r[k]) for k in ("deepest", "central", "shallowest")]

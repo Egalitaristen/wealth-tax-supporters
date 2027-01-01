@@ -1,5 +1,7 @@
-year,group,step,deepest,central,shallowest
-2024,0-10%,Median of five countries where more than half have debt,-11.6,-5.9,-2.5
-2024,0-10%,Our estimate,-11.6,-5.9,-2.5
-2024,10-20%,Median of five countries where more than half have debt,-0.2,1.2,5.9
-2024,10-20%,Our estimate,-0.2,1.2,5.9
+year,unit,group,measure,step,deepest,central,shallowest
+2024,households,tenth 1,percent of average wealth,Median of five countries where more than half have debt,-11.6,-5.9,-2.5
+2024,households,tenth 1,percent of average wealth,Our estimate,-11.6,-5.9,-2.5
+2024,households,tenth 2,percent of average wealth,Median of five countries where more than half have debt,-0.2,1.2,5.9
+2024,households,tenth 2,percent of average wealth,Our estimate,-0.2,1.2,5.9
+2024,households,tenth 1,percent of all net wealth,Our estimate,-1.16,-0.59,-0.25
+2024,households,tenth 2,percent of all net wealth,Our estimate,-0.02,0.12,0.59

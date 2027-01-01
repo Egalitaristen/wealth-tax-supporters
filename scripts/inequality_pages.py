@@ -163,7 +163,7 @@ def bottom_country(c, fifths):
                    poorest_range=[share(x) for x in estimate] if estimate and average else None,
                    fifth_mean=fifth["estimate"][1] if fifth else c["fifth"][1] if c["fifth"] else None, bottom_half=None, top10=None)
     detail = dict(means=None, shares=None, ranges=None, steps=steps, how_kind="steps", history=[], parts=None,
-                  about=c["survey"], source=c["survey"], url=f"{GITHUB}/{c['slug']}/method.md", licence="", caveats=[], definitions={},
+                  about=c["survey"], source=c["survey"], url=f"{GITHUB}/{c['slug']}/{'README.md' if (ROOT / c['slug'] / 'README.md').exists() else 'method.md'}", licence="", caveats=[], definitions={},
                   groups=c["groups"], fifth=c["fifth"], fifth_from_tenths=c["fifth_from_tenths"], survey_fifth=c["survey_fifth"],
                   source_word=c["source_word"], note=c["note"], grade=c["grade"], poorest_range_money=estimate,
                   average=c["average"], average_basis=c["average_basis"])

@@ -130,24 +130,6 @@
   "note": ""
  },
  {
-  "folder": "kenya",
-  "code": "KE",
-  "name": "Kenya",
-  "survey": "No survey of Kenyan households’ net wealth was found: the two poorest tenths hold the share they hold in five countries here where, as in Kenya, more than half of households borrow, shown against an average household’s wealth rather than in shillings",
-  "grade": "D",
-  "currency": "% of average",
-  "kind": "model",
-  "modelled": [
-   "tenth1",
-   "tenth2"
-  ],
-  "average": 100,
-  "average_basis": "",
-  "survey_fifth": null,
-  "source_word": "survey",
-  "note": ""
- },
- {
   "folder": "sri-lanka",
   "code": "LK",
   "name": "Sri Lanka",
