@@ -42,9 +42,16 @@ def japan():
             yield ("japan", "2024", r["group"], float(r["value"]) * 1000, "life insurance and other insurance savings")
 
 
+def denmark():
+    # each tenth's pensions, taken out so that the tenths are ranked without them (scripts/denmark_tenths.py)
+    import denmark_tenths
+    for country, year, tenth, removed, what in denmark_tenths.standard_rows(denmark_tenths.read_figures()):
+        yield country, str(year), str(tenth), removed, what
+
+
 def main():
     rows = [dict(country=c, year=y, tenth=t, removed_per_household=round(v), what=w)
-            for source in (finland, south_korea, japan) for c, y, t, v, w in source()]
+            for source in (finland, south_korea, japan, denmark) for c, y, t, v, w in source()]
     with open(ROOT / "standard_basis.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()

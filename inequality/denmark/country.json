@@ -1,0 +1,71 @@
+{
+ "code": "DK",
+ "name": "Denmark",
+ "grade": "B",
+ "script": "denmark_tenths",
+ "currency": "DKK",
+ "unit": "adults",
+ "kind": "Registers, everyone aged 18 and over, 31 December",
+ "split_note": "Each adult is counted with what they own and owe themselves; nothing is shared between partners.",
+ "source": "Government answers to parliament, from Statistics Denmark's registers",
+ "url": "https://www.ft.dk/samling/20251/almdel/sau/spm/229/svar/2203595/3137648/index.htm",
+ "licence": "Terms not checked",
+ "removed": "pension savings",
+ "ranking": "The tenths keep the source’s ranking, which counts pensions.",
+ "definitions": {
+  "Homes": "Counted at estimated market value",
+  "Bank deposits": "Counted",
+  "Debt": "Debt reported by lenders, student debt and arrears owed to the state; mortgages at market value; private loans are missing",
+  "Cars and household goods": "Cars counted, household goods left out",
+  "Pensions": "Counted net of tax by the source; we take them out",
+  "Business shares": "Counted; unlisted shares estimated from company equity",
+  "Cash": "Left out",
+  "Source type": "Registers"
+ },
+ "caveats": [
+  "Each adult counts with what they themselves own and owe. Most other countries here share a household's wealth among its adults, so this is not like for like.",
+  "The tenths and top groups are ranked with pensions counted. A poorest tenth picked without pensions would be at least this far below zero.",
+  "2022 is the latest year whose pensions are published tenth by tenth. With pensions counted the poorest tenth was DKK 405,000 below zero per adult in 2024, against 436,000 in 2022.",
+  "Statistics Denmark estimates unlisted shares from company equity and caps the largest fortunes; the cap is added back here.",
+  "Mortgages are counted at the market value of the bonds behind them. When rates rise, as in 2022, that makes the debt smaller."
+ ],
+ "unit_names": {
+  "adults": "Adults, each their own wealth"
+ },
+ "unit_note": "WID's Danish series ends in 2012 and splits a married couple's wealth; its later figures repeat 2012's mix of assets. It counts pensions, which we take out. Ranges are two answers’ measures of each tenth’s pensions.",
+ "wid_year": 2022,
+ "wid_note": "WID’s Danish series ends in 2012 (later years repeat it), splits married couples’ wealth, is scaled to the national accounts and counts pensions. Our figures are each adult’s own wealth, without pensions.",
+ "wid_trace": "WID-recipe",
+ "wid_extra_step": false,
+ "wid_trace_year": 2022,
+ "wid_year_groups": ["poorest tenth", "bottom half", "top 10%", "top 1%"],
+ "wid_rebuilt_head": "registers",
+ "low_head": "Pensions counted",
+ "top_low_excess": true,
+ "top_excess": "billion",
+ "top_note": "Amounts are in kroner of 2022, per adult; a couple's wealth is not added together. The main figures leave pensions out. The other columns count them, net of tax, which is what the government's own wealth-tax estimates do. The groups are ranked with pensions counted in both. Group shares come from published averages of percentiles and per-milles; counts above an amount and the lower limit of each group come from a curve drawn through those averages.",
+ "mapping": [
+  ["Homes", "Counted at market value", "Estimated market value, cooperative and holiday homes included", "From 2024 homes are valued from new public valuations, a break in the series", ""],
+  ["Cars", "Counted at market value", "Counted at estimated value", "None known", ""],
+  ["Deposits and securities", "Counted", "Counted", "None known", ""],
+  ["Cash", "Counted", "Not registered, left out", "Missing", "Small"],
+  ["Unlisted shares", "Counted at market value", "Estimated from company equity", "Uncertain, as the ministry says", "Mostly the top"],
+  ["Mortgages", "Deducted in full", "Deducted at the market value of the bonds behind them", "Not the amount borrowed", "Lowers the debt when rates rise, as in 2022"],
+  ["Debt to the state", "Deducted", "Deducted, debt under collection included", "None", ""],
+  ["Private loans", "Deducted", "Not reported by a third party, left out", "Missing", "Bottom less negative than it is"],
+  ["Pension savings", "Left out", "Counted net of 40% tax", "We take them out, tenth by tenth", "The poorest tenth falls from -436,000 to -562,000"],
+  ["Household goods and jewellery", "Left out", "Left out", "None", ""],
+  ["Unit", "Adults, each with an equal share of their household", "Each adult's own", "Not shared within households", "Debts and savings under one roof are not netted"],
+  ["The very rich", "Included", "All residents are in the registers", "Largest fortunes capped, added back in the top per-mille", "Richest 1% 42% without pensions (2022)"]
+ ],
+ "gaps": [
+  ["Tenths and top groups ranked without pensions", "Our poorest tenth is a ceiling and our richest tenth a floor", "Statistics Denmark, the ministries"],
+  ["Wealth shared by household", "Our unit; the bottom would be less negative", "Statistics Denmark (family tables; its site does not answer from here)"],
+  ["Pensions by tenth after 2022", "To show 2024 without pensions", "Statistics Denmark, the ministries"],
+  ["Market value of unlisted shares", "The largest part of the very richest people's wealth", "No one publishes it"],
+  ["Art, jewellery, yachts, cash, crypto, foundations, wealth hidden abroad", "Missing at the top", "Not recorded"],
+  ["Mortgages at the amount owed", "Market value lowers debt when rates rise", "Mortgage banks, Statistics Denmark"],
+  ["Finer groups than per-milles", "For revenue estimates at high thresholds", "Statistics Denmark microdata (approved researchers)"],
+  ["Reuse terms", "We publish these figures", "Folketinget, the ministries"]
+ ]
+}

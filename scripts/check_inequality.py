@@ -45,6 +45,9 @@ def problems_of(folder):
         out.append("top.csv does not follow from figures.csv")
     if [r for r in rows(ROOT / "adjustments.csv") if r[0] == folder.name] != [[str(c) for c in r] for r in script.adjustment_rows(figures)]:
         out.append("adjustments.csv does not follow from figures.csv")
+    if hasattr(script, "standard_rows"):  # where the source counts something our standard leaves out
+        if [r for r in rows(ROOT / "standard_basis.csv") if r[0] == folder.name] != [[str(c) for c in r] for r in script.standard_rows(figures)]:
+            out.append("standard_basis.csv does not follow from figures.csv")
     bottom = country.get("coverage") == "bottom"  # only its poorest groups are estimated: no rows in tenths.csv
     made = [] if bottom else [[str(r[k]) for k in fetch_inequality.FIELDS] for r in getattr(fetch_inequality, folder.name.replace("-", "_"))()]
     if [r for r in rows(ROOT / "tenths.csv") if r[0] == folder.name] != made:

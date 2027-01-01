@@ -1,0 +1,29 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2022,adults,group,top 10%,central,477700,,71.8,2046241,,published group averages
+2022,adults,group,top 5%,central,238850,,60.89,3600260,,published group averages
+2022,adults,group,top 1%,central,47770,,42.31,11542224,,published group averages
+2022,adults,group,top 0.1%,central,4777,,22.79,121352527,,published group averages
+2022,adults,group,top 0.01%,central,478,,8.86,376151167,,fitted between published group averages
+2022,adults,group,top 100 people,central,100,,6.09,,,published average of the 100 richest
+2022,adults,amount,1000000,central,1226495,4251201162964,,,,curve through published group averages
+2022,adults,amount,5000000,central,148087,2572626922481,,,,curve through published group averages
+2022,adults,amount,10000000,central,60907,2094856141173,,,,curve through published group averages
+2022,adults,amount,15000000,central,39649,1859768075459,,,,curve through published group averages
+2022,adults,amount,25000000,central,21735,1569056821339,,,,curve through published group averages
+2022,adults,amount,35000000,central,14809,1390199081965,,,,curve through published group averages
+2022,adults,amount,50000000,central,9793,1213484083399,,,,curve through published group averages
+2022,adults,amount,100000000,central,4777,904404715916,,,,curve through published group averages
+2022,adults,group,top 10%,low,477700,,59.82,3535700,,published group averages
+2022,adults,group,top 5%,low,238850,,47.76,5687932,,published group averages
+2022,adults,group,top 1%,low,47770,,30.2,14519320,,published group averages
+2022,adults,group,top 0.1%,low,4777,,15.54,127157302,,published group averages
+2022,adults,group,top 0.01%,low,478,,5.95,382632269,,fitted between published group averages
+2022,adults,group,top 100 people,low,100,,4.08,,,published average of the 100 richest
+2022,adults,amount,1000000,low,2013506,6507439894850,,,,curve through published group averages
+2022,adults,amount,5000000,low,298563,3162056138200,,,,curve through published group averages
+2022,adults,amount,10000000,low,95540,2359753730399,,,,curve through published group averages
+2022,adults,amount,15000000,low,47531,2026529767644,,,,curve through published group averages
+2022,adults,amount,25000000,low,25557,1672347203293,,,,curve through published group averages
+2022,adults,amount,35000000,low,16720,1465390593886,,,,curve through published group averages
+2022,adults,amount,50000000,low,10509,1266660353278,,,,curve through published group averages
+2022,adults,amount,100000000,low,5016,933940177780,,,,curve through published group averages
