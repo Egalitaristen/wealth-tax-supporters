@@ -178,10 +178,14 @@ WID-recipe,2019,the billionaires of the Forbes list added,poorest tenth,share of
 WID-recipe,2019,the billionaires of the Forbes list added,bottom half,share of all net wealth,per cent,-0.99
 WID-recipe,2019,the billionaires of the Forbes list added,top 10%,share of all net wealth,per cent,67.78
 WID-recipe,2019,the billionaires of the Forbes list added,top 1%,share of all net wealth,per cent,31.5
-WID-recipe,2019,with cars added back,poorest tenth,share of all net wealth,per cent,-1.5
-WID-recipe,2019,with cars added back,bottom half,share of all net wealth,per cent,-0.27
-WID-recipe,2019,with cars added back,top 10%,share of all net wealth,per cent,66.45
-WID-recipe,2019,with cars added back,top 1%,share of all net wealth,per cent,30.42
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",poorest tenth,share of all net wealth,per cent,-1.6
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",bottom half,share of all net wealth,per cent,-0.81
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",top 10%,share of all net wealth,per cent,73.47
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",top 1%,share of all net wealth,per cent,43.6
+WID-recipe,2019,with cars added back,poorest tenth,share of all net wealth,per cent,-1.24
+WID-recipe,2019,with cars added back,bottom half,share of all net wealth,per cent,-0.22
+WID-recipe,2019,with cars added back,top 10%,share of all net wealth,per cent,72.14
+WID-recipe,2019,with cars added back,top 1%,share of all net wealth,per cent,42.23
 ENFIH-2023,2023,all,all,adults,number,86818065
 ENFIH-2023,2023,all,all,"adults, net worth",million peso,31764333.7
 ENFIH-2023,2023,all,all,"adults, debts to lenders",million peso,2233367.4
@@ -364,10 +368,14 @@ WID-recipe,2023,the billionaires of the Forbes list added,poorest tenth,share of
 WID-recipe,2023,the billionaires of the Forbes list added,bottom half,share of all net wealth,per cent,-0.52
 WID-recipe,2023,the billionaires of the Forbes list added,top 10%,share of all net wealth,per cent,66.55
 WID-recipe,2023,the billionaires of the Forbes list added,top 1%,share of all net wealth,per cent,29.54
-WID-recipe,2023,with cars added back,poorest tenth,share of all net wealth,per cent,-1.21
-WID-recipe,2023,with cars added back,bottom half,share of all net wealth,per cent,0.18
-WID-recipe,2023,with cars added back,top 10%,share of all net wealth,per cent,65.09
-WID-recipe,2023,with cars added back,top 1%,share of all net wealth,per cent,28.36
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",poorest tenth,share of all net wealth,per cent,-1.33
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",bottom half,share of all net wealth,per cent,-0.44
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",top 10%,share of all net wealth,per cent,71.46
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",top 1%,share of all net wealth,per cent,39.88
+WID-recipe,2023,with cars added back,poorest tenth,share of all net wealth,per cent,-1.04
+WID-recipe,2023,with cars added back,bottom half,share of all net wealth,per cent,0.15
+WID-recipe,2023,with cars added back,top 10%,share of all net wealth,per cent,70.09
+WID-recipe,2023,with cars added back,top 1%,share of all net wealth,per cent,38.62
 BIS-TC,2019,all,all,"credit to households and NPISHs, 30 September",million peso,3986350
 BIS-TC,2023,all,all,"credit to households and NPISHs, 31 March",million peso,4849513
 SAT-portfolio,2023,all,all,"unpaid tax classed collectible, March 2023",million peso,503285

@@ -1,7 +1,8 @@
 # Mexico: who owns what
 
-Net wealth from INEGI's and Banco de México's National Survey of Household Finances (ENFIH), 2019 and 2023, tabulated from its public records,
-with the billionaires of the Forbes list added. All figures are for **adults**: everyone aged 20 and over, each with an equal share of their
+Net wealth from INEGI's and Banco de México's National Survey of Household Finances (ENFIH), 2019 and 2023, tabulated from its public records.
+The survey cannot reach the very rich, so the billionaires of the Forbes list are added and a fitted curve stands for the fortunes between; the
+survey alone is shown beside it. All figures are for **adults**: everyone aged 20 and over, each with an equal share of their
 household's wealth and debts. Money is in pesos of the year shown. Source: INEGI. The analysis is ours, not INEGI's.
 
 ## Our figures beside WID's
@@ -9,11 +10,11 @@ household's wealth and debts. Money is in pesos of the year shown. Source: INEGI
 <!-- begin:headline -->
 | Share of all net wealth | Ours, 2023 | WID, 2023 |
 |---|---|---|
-| Poorest tenth | −0.60% (−1.2% to −0.25%) | −1.6% |
-| Second tenth | 0.04% (−0.06% to 0.13%) | 0.21% |
-| Poorest half | 5.2% | 2.0% |
-| Richest tenth | 58.7% | 71.4% |
-| Richest 1% | 26.5% | 38.6% |
+| Poorest tenth | −0.52% (−1.0% to −0.22%) | −1.6% |
+| Second tenth | 0.03% (−0.05% to 0.11%) | 0.21% |
+| Poorest half | 4.5% | 2.0% |
+| Richest tenth | 64.4% | 71.4% |
+| Richest 1% | 36.6% | 38.6% |
 
 WID counts adults with a couple's wealth split equally, counts pensions and leaves out cars. Ours splits a household's wealth among all its adults, counts cars and leaves out retirement accounts. Ranges are deep to shallow.
 <!-- end:headline -->
@@ -25,79 +26,79 @@ WID counts adults with a couple's wealth split equally, counts pensions and leav
 <!-- begin:tenths -->
 | Tenth of adults | MXN per adult | Range | Share of all net wealth |
 |---|---|---|---|
-| 1 | −23,874 | −46,563 to −10,160 | −0.60% |
-| 2 | 1,383 | −2,362 to 5,107 | 0.04% |
-| 3 | 33,508 |  | 0.84% |
-| 4 | 76,260 |  | 1.9% |
-| 5 | 121,993 |  | 3.1% |
-| 6 | 183,112 |  | 4.6% |
-| 7 | 260,310 |  | 6.5% |
-| 8 | 382,015 |  | 9.6% |
-| 9 | 616,701 |  | 15.4% |
-| 10 | 2,347,327 |  | 58.7% |
+| 1 | −23,874 | −46,563 to −10,160 | −0.52% |
+| 2 | 1,383 | −2,362 to 5,107 | 0.03% |
+| 3 | 33,508 |  | 0.72% |
+| 4 | 76,260 |  | 1.6% |
+| 5 | 121,993 |  | 2.6% |
+| 6 | 183,112 |  | 4.0% |
+| 7 | 260,310 |  | 5.6% |
+| 8 | 382,015 |  | 8.2% |
+| 9 | 616,701 |  | 13.3% |
+| 10 | 2,984,067 |  | 64.4% |
 <!-- end:tenths -->
 
 ### The very top
 
 <!-- begin:top -->
-| Group of adults | Share of all net wealth | Survey alone | With a fitted tail | Begins at, MXN per adult | Survey records |
-|---|---|---|---|---|---|
-| Richest 10% | 58.5% | 54.4% | 64.1% | 833,713 | 3,275 |
-| Richest 5% | 46.0% | 40.7% | 53.4% | 1,264,975 | 1,818 |
-| Richest 1% | 26.5% | 19.3% | 36.6% | 3,506,960 | 422 |
-| Richest 0.1% | 13.6% | 5.2% | 23.2% | 13,204,800 | 46 |
-| Richest 0.01% | 9.9% | 1.1% | 15.5% | 25,245,800 | 12 |
+| Group of adults | Share of all net wealth | Survey alone | Billionaires only added | Begins at, MXN per adult | Adults | How we know |
+|---|---|---|---|---|---|---|
+| Richest 10% | 64.1% | 54.4% | 58.5% | 833,713 | 8,681,806 | survey records, with the richest 1% fitted |
+| Richest 5% | 53.4% | 40.7% | 46.0% | 1,264,975 | 4,340,903 | survey records, with the richest 1% fitted |
+| Richest 1% | 36.6% | 19.3% | 26.5% | 3,506,960 | 868,181 | survey records, with the richest 1% fitted |
+| Richest 0.1% | 23.2% | 5.2% | 13.6% | 20,226,229 | 86,818 | fitted |
+| Richest 0.01% | 15.5% | 1.1% | 9.9% | 116,768,693 | 8,682 | fitted |
 
-| Group of households | Share of all net wealth | Survey alone | With a fitted tail | Begins at, MXN per household | Survey records |
-|---|---|---|---|---|---|
-| Richest 10% | 58.2% | 54.1% | 64.2% | 1,881,180 | 2,767 |
-| Richest 5% | 45.5% | 40.2% | 53.3% | 3,000,000 | 1,445 |
-| Richest 1% | 25.2% | 17.9% | 35.9% | 7,795,600 | 319 |
-| Richest 0.1% | 13.0% | 4.5% | 22.8% | 25,070,000 | 40 |
-| Richest 0.01% | not measured | not measured | 15.2% | not measured |  |
+| Group of households | Share of all net wealth | Survey alone | Billionaires only added | Begins at, MXN per household | Households | How we know |
+|---|---|---|---|---|---|---|
+| Richest 10% | 64.2% | 54.1% | 58.2% | 1,881,180 | 3,886,974 | survey records, with the richest 1% fitted |
+| Richest 5% | 53.3% | 40.2% | 45.5% | 3,000,000 | 1,943,487 | survey records, with the richest 1% fitted |
+| Richest 1% | 35.9% | 17.9% | 25.2% | 7,795,600 | 388,697 | survey records, with the richest 1% fitted |
+| Richest 0.1% | 22.8% | 4.5% | 13.0% | 44,776,335 | 38,870 | fitted |
+| Richest 0.01% | 15.2% | not measured | not measured | 256,936,674 | 3,887 | fitted |
 
-| Adults above, MXN | Adults | Wealth in excess of it, trillion | Survey alone: adults | Survey alone: excess, trillion | With a fitted tail: adults | With a fitted tail: excess, trillion | Survey records |
+| Adults above, MXN | Adults | Wealth in excess of it, trillion | Survey alone: adults | Survey alone: excess, trillion | Billionaires only added: adults | Billionaires only added: excess, trillion | How we know |
 |---|---|---|---|---|---|---|---|
-| 500,000 | 16,221,166 | 17.1 | 16,221,138 | 14.0 | 16,221,138 | 22.6 | 5,656 |
-| 1,000,000 | 6,303,915 | 11.9 | 6,303,887 | 8.8 | 6,303,887 | 17.4 | 2,483 |
-| 5,000,000 | 471,193 | 5.3 | 471,165 | 2.2 | 545,123 | 10.7 | 236 |
-| 10,000,000 | 152,789 | 3.9 | 152,761 | 0.8 | 218,839 | 9.0 | 70 |
-| 50,000,000 |  |  |  |  | 26,469 | 6.2 |  |
-| 100,000,000 |  |  |  |  | 10,626 | 5.4 |  |
-| 500,000,000 | 28 | 3.1 |  |  | 1,282 | 4.1 | at least: the Forbes billionaires alone |
-| 1,000,000,000 | 28 | 3.1 |  |  | 516 | 3.7 | at least: the Forbes billionaires alone |
-| 5,000,000,000 | 28 | 3.0 |  |  | 62 | 3.0 | at least: the Forbes billionaires alone |
+| 500,000 | 16,221,138 | 22.6 | 16,221,138 | 14.0 | 16,221,166 | 17.1 | survey records, with the richest 1% fitted |
+| 1,000,000 | 6,303,887 | 17.4 | 6,303,887 | 8.8 | 6,303,915 | 11.9 | survey records, with the richest 1% fitted |
+| 5,000,000 | 545,123 | 10.7 | 471,165 | 2.2 | 471,193 | 5.3 | fitted |
+| 10,000,000 | 218,839 | 9.0 | 152,761 | 0.8 | 152,789 | 3.9 | fitted |
+| 50,000,000 | 26,469 | 6.2 |  |  |  |  | fitted |
+| 100,000,000 | 10,626 | 5.4 |  |  |  |  | fitted |
+| 500,000,000 | 1,282 | 4.1 |  |  | 28 | 3.1 | fitted |
+| 1,000,000,000 | 516 | 3.7 |  |  | 28 | 3.1 | fitted |
+| 5,000,000,000 | 62 | 3.0 |  |  | 28 | 3.0 | fitted |
 
-| Households above, MXN | Households | Wealth in excess of it, trillion | Survey alone: households | Survey alone: excess, trillion | With a fitted tail: households | With a fitted tail: excess, trillion | Survey records |
+| Households above, MXN | Households | Wealth in excess of it, trillion | Survey alone: households | Survey alone: excess, trillion | Billionaires only added: households | Billionaires only added: excess, trillion | How we know |
 |---|---|---|---|---|---|---|---|
-| 500,000 | 15,572,327 | 23.9 | 15,572,313 | 20.8 | 15,572,313 | 29.8 | 10,547 |
-| 1,000,000 | 8,310,501 | 18.1 | 8,310,487 | 15.0 | 8,310,487 | 23.9 | 5,756 |
-| 5,000,000 | 863,673 | 7.5 | 863,659 | 4.4 | 863,659 | 13.3 | 659 |
-| 10,000,000 | 265,787 | 5.1 | 265,773 | 2.0 | 280,169 | 10.9 | 196 |
-| 50,000,000 |  |  |  |  | 33,613 | 7.3 |  |
-| 100,000,000 |  |  |  |  | 13,487 | 6.3 |  |
-| 500,000,000 | 14 | 3.1 |  |  | 1,618 | 4.6 | at least: the Forbes billionaires alone |
-| 1,000,000,000 | 14 | 3.1 |  |  | 648 | 4.1 | at least: the Forbes billionaires alone |
-| 5,000,000,000 | 14 | 3.0 |  |  | 78 | 3.3 | at least: the Forbes billionaires alone |
+| 500,000 | 15,572,313 | 29.8 | 15,572,313 | 20.8 | 15,572,327 | 23.9 | survey records, with the richest 1% fitted |
+| 1,000,000 | 8,310,487 | 23.9 | 8,310,487 | 15.0 | 8,310,501 | 18.1 | survey records, with the richest 1% fitted |
+| 5,000,000 | 863,659 | 13.3 | 863,659 | 4.4 | 863,673 | 7.5 | survey records, with the richest 1% fitted |
+| 10,000,000 | 280,169 | 10.9 | 265,773 | 2.0 | 265,787 | 5.1 | fitted |
+| 50,000,000 | 33,613 | 7.3 |  |  |  |  | fitted |
+| 100,000,000 | 13,487 | 6.3 |  |  |  |  | fitted |
+| 500,000,000 | 1,618 | 4.6 |  |  | 14 | 3.1 | fitted |
+| 1,000,000,000 | 648 | 4.1 |  |  | 14 | 3.1 | fitted |
+| 5,000,000,000 | 78 | 3.3 |  |  | 14 | 3.0 | fitted |
 
-Amounts are in pesos of the year shown. The survey alone is INEGI's records. Our figures add the Mexicans on the Forbes world list (17 with USD 132.5bn in March 2019, 14 with about USD 169bn in April 2023), each family as two adults, at the exchange rate of the survey's fieldwork. The fitted case adds a Pareto tail between the survey's richest 1% and the list: a model, not a measurement. From MXN 500 million up the survey has too few households, so only the list's billionaires are counted there, as a floor. Shares here are before the debts added to the poorest tenths.
+Amounts are in pesos of the year shown. Our figure replaces the survey's richest 1% with a Pareto curve that starts where it starts and has as many adults above a billion dollars as the Forbes world list (17 Mexicans with USD 132.5bn in March 2019, 14 with about USD 169bn in April 2023, each family as two adults). It is a model, not a measurement, and everything above the richest 1% rests on it. The survey alone is INEGI's records; the other column adds only the billionaires. From MXN 500 million up the survey has too few households, so that column counts the billionaires alone, as a floor. Shares here are before the debts added to the poorest tenths.
 <!-- end:top -->
 
 Both years, both units and all cases are in [`top.csv`](top.csv); the 100 percentiles by adult and household are in
 [`extracts/percentiles.csv`](extracts/percentiles.csv).
 
-The fitted case puts the richest 1% of adults at 40% in 2019. WID has 40% for that year, and Miguel del Castillo Negrete's CEPAL book, built
-from other Mexican sources, 41.2% (read only in a press report).
+**Our top is partly a model.** The curve puts the richest 1% of adults at 40% in 2019, where WID has 40% and Miguel del Castillo Negrete's CEPAL
+book, built from other Mexican sources, 41.2% (read only in a press report). Adding only the billionaires to the survey gives 29% for 2019.
 
 ### Over time
 
-Adults, with the billionaires in the richest tenth, before the debts added to the poorest tenths.
+Adults, with the fitted top in the richest tenth, before the debts added to the poorest tenths.
 
 <!-- begin:series -->
 | Year | Poorest tenth, MXN per adult | its share | Poorest half | Richest tenth | Richest 1% |
 |---|---|---|---|---|---|
-| 2019 | −12,340 | −0.39% | 5.2% | 60.0% | 29.1% |
-| 2023 | −10,160 | −0.25% | 5.7% | 58.5% | 26.5% |
+| 2019 | −12,340 | −0.33% | 4.4% | 66.1% | 40.0% |
+| 2023 | −10,160 | −0.22% | 4.9% | 64.1% | 36.6% |
 <!-- end:series -->
 
 ### By unit
@@ -105,8 +106,8 @@ Adults, with the billionaires in the richest tenth, before the debts added to th
 <!-- begin:units -->
 | Share of all net wealth | Poorest tenth | Poorest half | Richest tenth |
 |---|---|---|---|
-| Households | −0.59% | 4.1% | 58.4% |
-| Adults, household split among all | −0.60% | 5.2% | 58.7% |
+| Households | −0.50% | 3.5% | 64.4% |
+| Adults, household split among all | −0.52% | 4.5% | 64.4% |
 | WID, 2023 | −1.6% | 2.0% | 71.4% |
 <!-- end:units -->
 
@@ -132,8 +133,9 @@ richest tenth exactly.
    million in 2023.
 5. **Billionaires.** The survey stops at a few tens of millions of pesos an adult. The Mexicans on the Forbes world list are added, each family as
    two adults.
-6. **A fitted case between them.** No source counts the fortunes between the survey's richest and the list. Beside our figure we show a Pareto tail
-   that starts where the survey's richest 1% starts and has as many adults above a billion dollars as the list.
+6. **The fortunes between.** No source counts them. A Pareto tail takes the place of the survey's richest 1%: it starts where that starts and has
+   as many adults above a billion dollars as the list. This is our figure; the survey alone and the survey with only the billionaires added are
+   shown beside it.
 7. **Debt the survey misses.** Lenders had MXN 4.8tn of household credit out in March 2023 (BIS); the survey's households report 2.2tn owed to
    lenders. Each poorest tenth is given its share of the reported debt times the difference: none, half or all of it. This is the largest step at
    the bottom. 2019 is done the same way (4.0tn against 1.9tn).
@@ -158,6 +160,7 @@ richest tenth exactly.
 - Splitting among all adults is a choice. In Mexico many grown children live at home: split between partners only, with the others holding
   nothing, the poorest half's share falls sharply (see the rebuilding below).
 - The billionaires' values are a magazine's estimates.
+- The top is a curve, not a count: its shape rests on two points, where the survey's richest 1% begins and how many billionaires the list has.
 
 ## What the source counts
 
@@ -174,7 +177,7 @@ richest tenth exactly.
 | Debt the survey misses | Deducted | Lenders report about twice the survey's total | We add none, half or all to the two poorest tenths | The largest step at the bottom |
 | Unpaid tax | A debt | Not asked | Added for 2023 | Small |
 | Unit | Adults, each with an equal share | Households, with each member's age | Split by us from the records | The poorest half's share is higher by adult than by household |
-| The very rich | Included | Thinly covered | Forbes billionaires added; a fitted tail shown beside | Richest 1% from 19% to 27%, or 37% fitted (2023) |
+| The very rich | Included | Thinly covered | A fitted curve up to the Forbes billionaires | Richest 1% from 19% to 37% (2023); 27% with the billionaires alone |
 <!-- end:counted -->
 
 ## From INEGI's own net worth
@@ -239,34 +242,36 @@ And Mexico's own records moved to WID's terms, one step at a time:
 <!-- begin:wid-steps -->
 | Share of all net wealth, 2023 | Poorest tenth | Poorest half | Richest tenth | Richest 1% |
 |---|---|---|---|---|
-| Our figure | −0.60% | 5.2% | 58.7% | 26.5% |
+| Our figure | −0.52% | 4.5% | 64.4% | 36.6% |
 | The survey alone, split among all adults | −0.28% | 6.2% | 54.4% | 19.3% |
 | Retirement accounts and life insurance put back | −0.05% | 9.3% | 50.3% | 17.4% |
 | Cars left out, as WID leaves out all durable goods | −0.16% | 8.6% | 51.2% | 18.0% |
 | Split between partners; other adults at home apart, with nothing | −0.18% | 1.6% | 60.3% | 21.2% |
 | Debts stretched to what lenders report | −1.7% | −0.57% | 63.2% | 22.6% |
 | The billionaires of the Forbes list added | −1.6% | −0.52% | 66.5% | 29.5% |
+| The fortunes between the survey and the list fitted, as in our figure | −1.3% | −0.44% | 71.5% | 39.9% |
 | **WID, 2023** | **−1.6%** | **2.0%** | **71.4%** | **38.6%** |
-| The rebuilt figure with cars added back | −1.2% | 0.18% | 65.1% | 28.4% |
+| The rebuilt figure with cars added back | −1.0% | 0.15% | 70.1% | 38.6% |
 <!-- end:wid-steps -->
 
 The fourth step is a bound: grown children and other adults at home are counted with nothing at all, where WID's method would give each their own
-wealth. WID's figure for the poorest half lies between the third and fourth steps.
+wealth. WID's figure for the poorest half lies between the third and fourth steps. At the top, the seventh step, with the same fitted curve as our
+figure, comes within 0.1 points of WID's richest tenth and 1.3 above its richest 1%.
 
 ### What explains the difference
 
 | Difference | How sure | Why |
 |---|---|---|
 | WID's figures for Mexico are not Mexican | Confirmed | Imputed from other countries by a published method, rebuilt here from WID's data |
-| WID's poorest tenth is deeper (−1.6% against our −0.6% in 2023) | Confirmed | It is borrowed, mostly from South Africa. Mexico's records reach −1.7% only with every missed peso of debt added and other adults counted with nothing |
-| WID's poorest half (2.0%) is below ours (5.2%) | Confirmed | Borrowed. On WID's terms the records give 8.6% shared among all adults and 1.6% split between partners only: the truth lies between |
-| WID's richest 1% (39%) is above our central 27% | Likely | Our central figure has no one between the survey's richest and the billionaires. The fitted case gives 37% |
-| WID's richest tenth (71%) is above ours (59%) | Likely | The same missing fortunes, and South Africa's very unequal distribution in the average |
+| WID's poorest tenth is deeper (−1.6% against our −0.5% in 2023) | Confirmed | It is borrowed, mostly from South Africa. Mexico's records reach −1.7% only with every missed peso of debt added and other adults counted with nothing |
+| WID's poorest half (2.0%) is below ours (4.5%) | Confirmed | Borrowed. On WID's terms the records give 8.6% shared among all adults and 1.6% split between partners only: the truth lies between |
+| WID's richest tenth (71%) is above ours (64%) | Likely | Definition and the split. On WID's terms, with our fitted curve, Mexico's records give 71.5% |
+| WID's richest 1% (39%) is a little above ours (37%) | Likely | The same; two estimates by different routes that nearly meet |
 
 ### What we think WID has wrong
 
 - **A country's wealth cannot be read off another's.** Mexico's own survey has 25,000 households; WID's Mexico has none of them. Its bottom is
-  South Africa's more than anyone's.
+  South Africa's more than anyone's. At the top, Mexico's own records with a fitted curve reach about the same figure; the fault is at the bottom.
 - **The figure carries its lowest quality grade but is drawn like measured ones.** Every year of WID's Mexico has quality 0.
 
 ## What is missing
@@ -274,7 +279,7 @@ wealth. WID's figure for the poorest half lies between the third and fourth step
 <!-- begin:gaps -->
 | Missing | Why it matters | Who holds it |
 |---|---|---|
-| Fortunes between the survey's reach and USD 1bn | Most of what a wealth tax on the very rich would tax | The tax office (SAT); no published tabulation of wealth |
+| A count of the fortunes between the survey's reach and USD 1bn | Our top is a fitted curve there, and it is most of what a wealth tax on the very rich would tax | The tax office (SAT); no published tabulation of wealth |
 | Which adult in a household owns what | Sharing among all adults and among partners only differ widely in Mexico | INEGI asks some accounts and debts person by person; not yet used |
 | Years before 2019 and after 2023 | Two points do not make a trend | Mexican Family Life Survey 2002-2012 (registration); INEGI's next round |
 | Who holds the debt the survey misses | Moves the poorest tenth a lot | Banco de México |

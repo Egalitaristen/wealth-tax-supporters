@@ -229,7 +229,7 @@ def russia():
 
 def mexico():
     """Mexico's household finance survey (ENFIH), 2019 and 2023: tenths of adults, tabulated from INEGI's public records by
-    scripts/dossier_mexico.py, with the Forbes billionaires added to the richest tenth (scripts/mexico_tenths.py). The records themselves are not
+    scripts/dossier_mexico.py, with the richest 1% replaced by a fitted curve up to the Forbes billionaires (scripts/mexico_tenths.py). The records themselves are not
     in the repository. The households column holds the number of adults."""
     import mexico_tenths
     for year, tenths in mexico_tenths.results(mexico_tenths.read_figures())[2].items():

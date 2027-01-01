@@ -2,8 +2,9 @@
 
 Added to the records, each our own step:
 1. The billionaires on the Forbes list, whom no household survey reaches: each family as two adults, at the list's value.
-2. A second, higher case for the top, which no source measures: between the survey's richest 1% and the billionaires, a Pareto tail fitted so
-   that it starts where the survey's richest 1% starts and has as many adults above a billion dollars as the list.
+2. The fortunes between the survey and the list, which no source counts: a Pareto tail, fitted so that it starts where the survey's richest 1%
+   starts and has as many adults above a billion dollars as the list, takes the place of the survey's richest 1%. This is our figure. The survey
+   alone and the survey with only the billionaires added are kept beside it.
 3. Debt the survey misses, balances far above the amount lent, and unpaid tax, for the two poorest tenths.
 
 Run: python scripts/mexico_tenths.py     rewrites inequality/mexico/estimate.csv and top.csv and Mexico's rows of inequality/adjustments.csv
@@ -25,10 +26,10 @@ LIST_ONLY = 500_000_000  # from this line up the survey has too few records, so 
 ESTIMATE_FIELDS = ["year", "unit", "group", "measure", "step", "deepest", "central", "shallowest"]
 TOP_FIELDS = ["year", "unit", "kind", "name", "case", "units_above", "excess", "share_pct", "begins_at", "records", "evidence"]
 SURVEY_STEP = {"adults": "Survey records, split among adults", "households": "Survey records"}
-LIST = "Billionaires on the Forbes list"
+LIST, FITTED = "Billionaires on the Forbes list", "Fortunes between the survey and the list, fitted"
 SLIPS, DEBT, TAX = "Loan balances far above the amount lent", "Debt the survey misses", "Unpaid tax"
-EVIDENCE = {"low": "survey records", "central": "survey records plus the Forbes billionaires",
-            "high": "fitted between the survey's richest 1% and the Forbes list"}
+EVIDENCE = {"low": "survey records", "list": "survey records plus the Forbes billionaires", "central": "fitted"}
+PART_FITTED = "survey records, with the richest 1% fitted"
 
 
 def read_tables(rows):
@@ -50,20 +51,27 @@ def the_list(v, year, unit):
     return families * (2 if unit == "adults" else 1), pesos
 
 
-def fitted(v, year, unit):
-    """The richest 1% with the tail fitted: points (value per unit, units) from poorest up, the billionaires last."""
-    one = UNITS[unit]
-    people = survey(v, year, "all", "all", f"{unit}", "number")
-    start = survey(v, year, f"{one} top", "top 1%", "begins at", "peso")
-    billionaires, wealth = the_list(v, year, unit)
-    everyone = 0.01 * people
-    billion = 1e9 * v["FRED", year, "all", "all", "pesos per US dollar, over the fieldwork", "peso"] / (2 if unit == "adults" else 1)
+def tail(start, everyone, billionaires, wealth, billion):
+    """The richest `everyone` units with the tail fitted: points (value per unit, units) from poorest up, the billionaires last.
+
+    start: the least wealth among them; billionaires and wealth: the list's units and what they hold; billion: the wealth per unit from which a
+    unit counts as one of them. The Pareto tail starts at `start` and has `billionaires` units above `billion`.
+    """
     alpha = math.log(everyone / billionaires) / math.log(billion / start)
     left = np.logspace(0, math.log10((start / billion) ** alpha), 4001)  # the share of the tail above each step
     mass = left[:-1] - left[1:]
     value = start * alpha / (alpha - 1) * (left[:-1] ** (1 - 1 / alpha) - left[1:] ** (1 - 1 / alpha)) / mass
     count = mass / mass.sum() * (everyone - billionaires)
     return np.append(value, wealth / billionaires), np.append(count, billionaires), alpha
+
+
+def fitted(v, year, unit):
+    """The richest 1% of one year and unit with the tail fitted (tail())."""
+    one = UNITS[unit]
+    billionaires, wealth = the_list(v, year, unit)
+    billion = 1e9 * v["FRED", year, "all", "all", "pesos per US dollar, over the fieldwork", "peso"] / (2 if unit == "adults" else 1)
+    return tail(survey(v, year, f"{one} top", "top 1%", "begins at", "peso"), 0.01 * survey(v, year, "all", "all", f"{unit}", "number"),
+                billionaires, wealth, billion)
 
 
 def adjustments(v, year, unit="adults"):
@@ -112,14 +120,18 @@ def _results(rows):
             each = people / 10
             billionaires, wealth = the_list(v, year, unit)
             means = [survey(v, year, f"{one} tenth", t, "net worth", "peso") for t in TENTHS]
-            listed = means[:9] + [means[9] + wealth / each]
+            points, counts, _ = fitted(v, year, unit)
+            held = {name: survey(v, year, f"{one} top", name, "net worth", "million peso") for name in TOPS}
+            richest = held["top 1%"] * 1e6
+            fitted_top = float((points * counts).sum())  # the billionaires among it
+            ours = means[:9] + [means[9] + (fitted_top - richest) / each]
             taken = adjustments(v, year, unit)
 
             def off(t, item, case):
                 return sum(r[4 + case] * r[7] * 1e9 / each for r in taken if r[3] == t and r[2] == item)
 
             items = (SLIPS, DEBT, TAX)
-            deep, central, shallow = [[m - sum(off(t, i, c) for i in items) for t, m in enumerate(listed, 1)] for c in (2, 1, 0)]
+            deep, central, shallow = [[m - sum(off(t, i, c) for i in items) for t, m in enumerate(ours, 1)] for c in (2, 1, 0)]
             for i, g in enumerate(TENTHS):
                 def amount(step, d, c, s):
                     estimate.append((year, unit, g, "amount", step, round(d), round(c), round(s)))
@@ -127,6 +139,8 @@ def _results(rows):
                 amount(SURVEY_STEP[unit], means[i], means[i], means[i])
                 if i == 9:
                     amount(LIST, wealth / each, wealth / each, wealth / each)
+                    between = (fitted_top - richest - wealth) / each
+                    amount(FITTED, between, between, between)
                 if i < 2:
                     for item in items:
                         if any(r[2] == item and r[3] == i + 1 for r in taken):
@@ -135,49 +149,42 @@ def _results(rows):
                 share = lambda value: round(100 * value / (sum(central) + value - central[i]), 3)
                 estimate.append((year, unit, g, "percent of all net wealth", "Our estimate", share(deep[i]), share(central[i]), share(shallow[i])))
             if unit == "adults":
-                tenths[year] = [(each, listed[i], 100 * listed[i] / sum(listed)) for i in range(10)]
+                tenths[year] = [(each, ours[i], 100 * ours[i] / sum(ours)) for i in range(10)]
 
-            def row(kind, name, case, units, excess="", share="", begins="", records=""):
+            def row(kind, name, case, units, excess="", share="", begins="", records="", evidence=""):
                 top.append(dict(year=year, unit=unit, kind=kind, name=name, case=case, units_above=round(float(units)), excess=excess,
-                                share_pct=share, begins_at=begins, records=records,
-                                evidence=EVIDENCE[case] if name != "list only" else ""))
+                                share_pct=share, begins_at=begins, records=records, evidence=evidence or EVIDENCE[case]))
 
-            points, counts, _ = fitted(v, year, unit)
-            held = {name: survey(v, year, f"{one} top", name, "net worth", "million peso") for name in TOPS}
-            richest = held["top 1%"] * 1e6
-            tail = float((points * counts).sum())
+            whole = total - richest + fitted_top
             for name, fraction in TOPS.items():
                 begins = survey(v, year, f"{one} top", name, "begins at", "peso")
                 if held[name] is not None:
                     records = int(survey(v, year, f"{one} top", name, "records", "number"))
                     row("group", name, "low", people * fraction, share=round(100 * held[name] * 1e6 / total, 2), begins=round(begins), records=records)
-                    row("group", name, "central", people * fraction, share=round(100 * (held[name] * 1e6 + wealth) / (total + wealth), 2),
+                    row("group", name, "list", people * fraction, share=round(100 * (held[name] * 1e6 + wealth) / (total + wealth), 2),
                         begins=round(begins), records=records)
                 if fraction >= 0.01:
-                    wide, lowest = held[name] * 1e6 - richest + tail, begins
+                    wide, lowest, how = held[name] * 1e6 - richest + fitted_top, begins, PART_FITTED
                 else:
-                    share_of_tail = fraction / 0.01
-                    part, lows = per_adult.between(points, counts, [1 - share_of_tail, 1.0])
-                    wide, lowest = float(part[0]), float(lows[0])
-                row("group", name, "high", people * fraction, share=round(100 * wide / (total - richest + tail), 2), begins=round(float(lowest)))
+                    part, lows = per_adult.between(points, counts, [1 - fraction / 0.01, 1.0])
+                    wide, lowest, how = float(part[0]), float(lows[0]), ""
+                row("group", name, "central", people * fraction, share=round(100 * wide / whole, 2), begins=round(float(lowest)), evidence=how)
             for line in LINES:
                 count = survey(v, year, f"{unit} above", str(line), f"{unit}", "number")
                 if count is not None:
                     excess = survey(v, year, f"{unit} above", str(line), "excess", "million peso") * 1e6
                     records = int(survey(v, year, f"{unit} above", str(line), "records", "number"))
                     row("amount", str(line), "low", count, excess=round(excess), records=records)
-                    row("amount", str(line), "central", count + billionaires, excess=round(excess + wealth - billionaires * line), records=records)
+                    row("amount", str(line), "list", count + billionaires, excess=round(excess + wealth - billionaires * line), records=records)
                 elif line >= LIST_ONLY:
-                    top.append(dict(year=year, unit=unit, kind="amount", name=str(line), case="central", units_above=round(billionaires),
-                                    excess=round(wealth - billionaires * line), share_pct="", begins_at="", records="",
-                                    evidence="at least: the Forbes billionaires alone"))
-                start = survey(v, year, f"{one} top", "top 1%", "begins at", "peso")
-                if line >= start:
+                    row("amount", str(line), "list", billionaires, excess=round(wealth - billionaires * line),
+                        evidence="at least: the Forbes billionaires alone")
+                if line >= survey(v, year, f"{one} top", "top 1%", "begins at", "peso"):
                     above, excess = per_adult.above(points, counts, line)
-                    row("amount", str(line), "high", above, excess=round(float(excess)))
+                    row("amount", str(line), "central", above, excess=round(float(excess)))
                 elif count is not None:
                     excess = survey(v, year, f"{unit} above", str(line), "excess", "million peso") * 1e6
-                    row("amount", str(line), "high", count, excess=round(excess - richest + tail))
+                    row("amount", str(line), "central", count, excess=round(excess - richest + fitted_top), evidence=PART_FITTED)
     return estimate, top, tenths
 
 

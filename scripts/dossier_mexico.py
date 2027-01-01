@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pandas as pd  # noqa: E402
 
 import enfih_tenths as enfih  # noqa: E402
+import mexico_tenths  # noqa: E402
 import per_adult  # noqa: E402
 from per_adult import np  # noqa: E402
 
@@ -164,19 +165,28 @@ def wid_recipe(t, year):
     stretched = (lenders / float((lent * weight).sum()) - 1) * lent  # every loan raised to the lenders' total
     families, usd = FORBES[year]
     list_wealth, list_adults = usd * PESOS[year], 2 * families
-    steps = [("the survey alone, split among all adults", net, False, False),
-             ("retirement accounts and life insurance put back", net + pensions, False, False),
-             ("cars left out, as WID leaves out all durable goods", net + pensions - cars, False, False),
-             ("split between partners; other adults at home apart, with nothing", net + pensions - cars, True, False),
-             ("debts stretched to what lenders report", net + pensions - cars - stretched, True, False),
-             ("the billionaires of the Forbes list added", net + pensions - cars - stretched, True, True),
-             ("with cars added back", net + pensions - stretched, True, True)]
-    for name, value, apart, billionaires in steps:
+    steps = [("the survey alone, split among all adults", net, False, False, False),
+             ("retirement accounts and life insurance put back", net + pensions, False, False, False),
+             ("cars left out, as WID leaves out all durable goods", net + pensions - cars, False, False, False),
+             ("split between partners; other adults at home apart, with nothing", net + pensions - cars, True, False, False),
+             ("debts stretched to what lenders report", net + pensions - cars - stretched, True, False, False),
+             ("the billionaires of the Forbes list added", net + pensions - cars - stretched, True, True, False),
+             ("the fortunes between the survey and the list fitted, as in our figure", net + pensions - cars - stretched, True, True, True),
+             ("with cars added back", net + pensions - stretched, True, True, True)]
+    for name, value, apart, billionaires, fitted in steps:
         size = partners if apart else adults
         v, n = value / size, weight * size
         if apart:  # the other adults, with nothing
             v, n = np.concatenate([v, np.zeros(len(t))]), np.concatenate([n, weight * (adults - partners)])
-        if billionaires:
+        if fitted:  # the richest 1% give way to the tail, as in mexico_tenths.py; the billionaires are in it
+            order = np.argsort(v, kind="stable")
+            v, n = v[order], n[order]
+            end = np.cumsum(n)
+            below = np.clip(0.99 * end[-1] - (end - n), 0, n)
+            points, counts, _ = mexico_tenths.tail(float(v[np.searchsorted(end, 0.99 * end[-1])]), 0.01 * end[-1], list_adults, list_wealth,
+                                                   1e9 * PESOS[year] / 2)
+            v, n = np.concatenate([v[below > 0], points]), np.concatenate([below[below > 0], counts])
+        elif billionaires:
             v, n = np.append(v, list_wealth / list_adults), np.append(n, list_adults)
         order = np.argsort(v, kind="stable")
         s = per_adult.summary(v[order], n[order])
