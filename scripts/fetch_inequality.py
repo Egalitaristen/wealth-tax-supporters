@@ -97,20 +97,13 @@ def switzerland():
 
 
 def netherlands():
-    base = "https://opendata.cbs.nl/ODataApi/odata/83835NED/"
-    classes = {x["Key"]: x["Title"] for x in get(base + "Vermogensklassen")["value"]}
-    tenth_of = {k: int(t.split()[1].rstrip("e")) for k, t in classes.items() if "10%-groep" in t}
-    everyone = get(base + "KenmerkenVanHuishoudens")["value"][0]["Key"]
-    rows = get(base + "TypedDataSet?$filter=" + urllib.parse.quote(f"KenmerkenVanHuishoudens eq '{everyone}'"))["value"]
-    years = {}
-    for r in rows:
-        if r["Vermogensklassen"] in tenth_of and r["TotaalVermogen_2"] is not None:
-            years.setdefault(int(r["Perioden"][:4]), {})[tenth_of[r["Vermogensklassen"]]] = r
-    for year, tenths in sorted(years.items()):
-        whole = sum(r["TotaalVermogen_2"] for r in tenths.values())
-        for tenth, r in sorted(tenths.items()):
-            yield row("netherlands", year, tenth, r["ParticuliereHuishoudens_1"] * 1000, r["GemiddeldVermogen_3"] * 1000,
-                      100 * r["TotaalVermogen_2"] / whole, r["TotaalVermogen_2"] * 1000)
+    """The Netherlands, 2006-2025: tenths of adults, split from Statistics Netherlands' registers by household type by
+    scripts/netherlands_tenths.py (inequality/netherlands/figures.csv, filled by scripts/dossier_netherlands.py). The households column holds the
+    number of adults."""
+    import netherlands_tenths
+    for year, tenths in netherlands_tenths.results(netherlands_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("netherlands", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def iceland():

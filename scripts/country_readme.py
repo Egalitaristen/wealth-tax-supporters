@@ -175,10 +175,12 @@ def wid_trace(folder, country, ours, top, wid, year):
     headline = {"poorest tenth": mine("tenth 1"), "bottom half": sum(mine(f"tenth {t}") for t in range(1, 6)), "top 10%": mine("tenth 10"),
                 "top 1%": top_share["top 1%"], "top 0.1%": top_share["top 0.1%"]}
     rows = [["Our figure"] + [percent(headline[g]) for g, _, _ in columns]]
-    *chain, cars = steps
-    rows += [[step[0].upper() + step[1:]] + [percent(value[year, step, g]) for g, _, _ in columns] for step in chain]
+    chain, extra = (steps[:-1], steps[-1]) if country.get("wid_extra_step", True) else (steps, None)  # the last step can stand apart
+    shown = lambda y, step, g: percent(value[y, step, g]) if (y, step, g) in value else "not measured"
+    rows += [[step[0].upper() + step[1:]] + [shown(year, step, g) for g, _, _ in columns] for step in chain]
     rows.append([f"**WID, {year}**"] + [f"**{percent(wid[code, year])}**" for _, _, code in columns])
-    rows.append([f"The rebuilt figure {cars}"] + [percent(value[year, cars, g]) for g, _, _ in columns])
+    if extra:
+        rows.append([f"The rebuilt figure {extra}"] + [shown(year, extra, g) for g, _, _ in columns])
     by_step = table([f"Share of all net wealth, {year}", *(name for _, name, _ in columns)], rows)
 
     if country.get("wid_years") is False:  # where the last step is a bound, a year by year table would mislead
@@ -188,7 +190,7 @@ def wid_trace(folder, country, ours, top, wid, year):
     picks = [(g, name, code) for g, name, code in columns
              if g in country.get("wid_year_groups", ("poorest tenth", "top 10%", "top 0.1%"))]
     by_year = table(["Year", *(head for _, name, _ in picks for head in (f"{name}: rebuilt", "WID"))],
-                    [[y] + [cell for g, _, code in picks for cell in (percent(value[y, last, g]), percent(wid[code, y]))] for y in years])
+                    [[y] + [cell for g, _, code in picks for cell in (shown(y, last, g), percent(wid[code, y]))] for y in years])
 
     theirs = [r for r in figures if r["table"] == country["wid_trace"]]
     if not any(r["breakdown"] == "parts" for r in theirs):

@@ -1,26 +1,4 @@
 {
- "netherlands": {
-  "name": "Netherlands",
-  "currency": "EUR",
-  "unit": "households",
-  "kind": "Registers, all households, 1 January",
-  "source": "Statistics Netherlands, table 83835NED",
-  "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83835NED/table",
-  "licence": "Reuse with attribution to CBS",
-  "definitions": {
-   "Homes": "Counted, at tax return or official (WOZ) value",
-   "Bank deposits": "Counted",
-   "Debt": "Includes student debt and consumer credit; credit cards, arrears and web-shop debts are missing",
-   "Cars and household goods": "Left out by Statistics Netherlands; cars added in our estimate",
-   "Pensions": "Left out",
-   "Business shares": "Counted",
-   "Cash": "Counted",
-   "Source type": "Registers"
-  },
-  "caveats": [
-   "The latest year is provisional."
-  ]
- },
  "iceland": {
   "name": "Iceland",
   "currency": "ISK",

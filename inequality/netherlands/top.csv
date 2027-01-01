@@ -1,0 +1,942 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2006,adults,group,top 10%,central,1216492,,57.54,218337,,register classes by household type; fitted within the top class
+2006,adults,group,top 5%,central,608246,,43.36,334487,,register classes by household type; fitted within the top class
+2006,adults,group,top 1%,central,121649,,22.52,856109,,register classes by household type; fitted within the top class
+2006,adults,group,top 0.1%,central,12165,,8.92,3361791,,register classes by household type; fitted within the top class
+2006,adults,group,top 0.01%,central,1216,,3.55,13343343,,register classes by household type; fitted within the top class
+2006,adults,amount,500000,central,307067,222519472844,,,,register classes by household type; fitted within the top class
+2006,adults,amount,1000000,central,93412,138753297514,,,,register classes by household type; fitted within the top class
+2006,adults,amount,2000000,central,29142,86979802032,,,,register classes by household type; fitted within the top class
+2006,adults,amount,5000000,central,6280,47068477405,,,,register classes by household type; fitted within the top class
+2006,adults,amount,10000000,central,1957,29646236345,,,,register classes by household type; fitted within the top class
+2006,adults,amount,50000000,central,134,10202750062,,,,register classes by household type; fitted within the top class
+2006,adults,group,top 10%,list,1216492,,59.4,218337,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,group,top 5%,list,608246,,45.84,334487,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,group,top 1%,list,121649,,25.92,856109,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,group,top 0.1%,list,12165,,12.56,4649912,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,group,top 0.01%,list,1216,,5.09,20015015,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,amount,500000,list,307067,275062669086,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,amount,1000000,list,93412,191296493756,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,amount,2000000,list,29142,139522998274,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,amount,5000000,list,10787,90007141913,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,amount,10000000,list,3881,58263881093,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,adults,amount,50000000,list,263,20006130385,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,group,top 10%,central,702440,,58.49,390062,,register classes by household type; fitted within the top class
+2006,households,group,top 5%,central,351220,,43.99,591365,,register classes by household type; fitted within the top class
+2006,households,group,top 1%,central,70244,,22.99,1506418,,register classes by household type; fitted within the top class
+2006,households,group,top 0.1%,central,7024,,9.17,5974120,,register classes by household type; fitted within the top class
+2006,households,group,top 0.01%,central,702,,3.67,23767541,,register classes by household type; fitted within the top class
+2006,households,amount,500000,central,466100,333651278527,,,,register classes by household type; fitted within the top class
+2006,households,amount,1000000,central,139200,207593780000,,,,register classes by household type; fitted within the top class
+2006,households,amount,2000000,central,43551,130591317368,,,,register classes by household type; fitted within the top class
+2006,households,amount,5000000,central,9370,71019915141,,,,register classes by household type; fitted within the top class
+2006,households,amount,10000000,central,2953,44907891176,,,,register classes by household type; fitted within the top class
+2006,households,amount,50000000,central,204,15598787042,,,,register classes by household type; fitted within the top class
+2006,households,group,top 10%,list,702440,,60.31,390062,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,group,top 5%,list,351220,,46.45,591365,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,group,top 1%,list,70244,,26.37,1506418,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,group,top 0.1%,list,7024,,13.15,8961180,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,group,top 0.01%,list,702,,5.27,35651311,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,amount,500000,list,466100,386194474769,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,amount,1000000,list,139200,260136976242,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,amount,2000000,list,43551,183134513610,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,amount,5000000,list,9370,123563111383,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,amount,10000000,list,5799,88054709114,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,amount,50000000,list,400,30515577238,,,,the richest 0.1% of households raised to the Quote 500's level
+2006,households,amount,100000000,list,126,19385554958,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,group,top 10%,central,1220947,,56.46,233405,,register classes by household type; fitted within the top class
+2007,adults,group,top 5%,central,610473,,42.28,354627,,register classes by household type; fitted within the top class
+2007,adults,group,top 1%,central,122095,,21.64,894205,,register classes by household type; fitted within the top class
+2007,adults,group,top 0.1%,central,12209,,8.4,3463664,,register classes by household type; fitted within the top class
+2007,adults,group,top 0.01%,central,1221,,3.27,13379779,,register classes by household type; fitted within the top class
+2007,adults,amount,500000,central,337127,234845714465,,,,register classes by household type; fitted within the top class
+2007,adults,amount,1000000,central,100499,143801589475,,,,register classes by household type; fitted within the top class
+2007,adults,amount,2000000,central,30904,88643075445,,,,register classes by household type; fitted within the top class
+2007,adults,amount,5000000,central,6505,46873220986,,,,register classes by household type; fitted within the top class
+2007,adults,amount,10000000,central,1997,28992410641,,,,register classes by household type; fitted within the top class
+2007,adults,amount,50000000,central,131,9545552366,,,,register classes by household type; fitted within the top class
+2007,adults,group,top 10%,list,1220947,,58.26,233405,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,group,top 5%,list,610473,,44.66,354627,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,group,top 1%,list,122095,,24.88,894205,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,group,top 0.1%,list,12209,,11.85,4745924,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,group,top 0.01%,list,1221,,4.71,20069668,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,amount,500000,list,337127,287514311426,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,amount,1000000,list,100499,196470186436,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,amount,2000000,list,30904,141311672405,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,amount,5000000,list,11238,90247100353,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,amount,10000000,list,3994,57591026884,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,adults,amount,50000000,list,260,18932536815,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,group,top 10%,central,708150,,57.47,415010,,register classes by household type; fitted within the top class
+2007,households,group,top 5%,central,354075,,42.93,623771,,register classes by household type; fitted within the top class
+2007,households,group,top 1%,central,70815,,22.11,1565898,,register classes by household type; fitted within the top class
+2007,households,group,top 0.1%,central,7082,,8.61,6051531,,register classes by household type; fitted within the top class
+2007,households,group,top 0.01%,central,708,,3.37,23617801,,register classes by household type; fitted within the top class
+2007,households,amount,500000,central,519200,357291261626,,,,register classes by household type; fitted within the top class
+2007,households,amount,1000000,central,152000,217871890000,,,,register classes by household type; fitted within the top class
+2007,households,amount,2000000,central,46508,134482577065,,,,register classes by household type; fitted within the top class
+2007,households,amount,5000000,central,9852,71288379065,,,,register classes by household type; fitted within the top class
+2007,households,amount,10000000,central,3031,44194380461,,,,register classes by household type; fitted within the top class
+2007,households,amount,50000000,central,200,14641095300,,,,register classes by household type; fitted within the top class
+2007,households,group,top 10%,list,708150,,59.23,415010,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,group,top 5%,list,354075,,45.28,623771,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,group,top 1%,list,70815,,25.32,1565898,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,group,top 0.1%,list,7082,,12.39,9077296,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,group,top 0.01%,list,708,,4.85,35426701,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,amount,500000,list,519200,409959858586,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,amount,1000000,list,152000,270540486961,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,amount,2000000,list,46508,187151174026,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,amount,5000000,list,9852,123956976026,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,amount,10000000,list,6057,87668595083,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,amount,50000000,list,397,28991002851,,,,the richest 0.1% of households raised to the Quote 500's level
+2007,households,amount,100000000,list,123,18038556354,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,group,top 10%,central,1227317,,55.84,249540,,register classes by household type; fitted within the top class
+2008,adults,group,top 5%,central,613658,,41.61,378455,,register classes by household type; fitted within the top class
+2008,adults,group,top 1%,central,122732,,21.0,943177,,register classes by household type; fitted within the top class
+2008,adults,group,top 0.1%,central,12273,,7.97,3575102,,register classes by household type; fitted within the top class
+2008,adults,group,top 0.01%,central,1227,,3.04,13566920,,register classes by household type; fitted within the top class
+2008,adults,amount,500000,central,378851,254108473987,,,,register classes by household type; fitted within the top class
+2008,adults,amount,1000000,central,110871,152531044794,,,,register classes by household type; fitted within the top class
+2008,adults,amount,2000000,central,33466,92142827117,,,,register classes by household type; fitted within the top class
+2008,adults,amount,5000000,central,6866,47468430713,,,,register classes by household type; fitted within the top class
+2008,adults,amount,10000000,central,2077,28796647464,,,,register classes by household type; fitted within the top class
+2008,adults,amount,50000000,central,130,9071188450,,,,register classes by household type; fitted within the top class
+2008,adults,group,top 10%,list,1227317,,57.58,249540,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,group,top 5%,list,613658,,43.91,378455,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,group,top 1%,list,122732,,24.1,943177,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,group,top 0.1%,list,12273,,11.26,4922496,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,group,top 0.01%,list,1227,,4.38,20350380,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,amount,500000,list,378851,307711417191,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,amount,1000000,list,110871,206133987998,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,amount,2000000,list,33466,145745770321,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,amount,5000000,list,11932,92076150366,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,amount,10000000,list,4160,57852990930,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,adults,amount,50000000,list,261,18191594998,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,group,top 10%,central,714600,,56.86,439841,,register classes by household type; fitted within the top class
+2008,households,group,top 5%,central,357300,,42.31,661405,,register classes by household type; fitted within the top class
+2008,households,group,top 1%,central,71460,,21.48,1648476,,register classes by household type; fitted within the top class
+2008,households,group,top 0.1%,central,7146,,8.19,6274954,,register classes by household type; fitted within the top class
+2008,households,group,top 0.01%,central,715,,3.13,23885728,,register classes by household type; fitted within the top class
+2008,households,amount,500000,central,578700,391422037367,,,,register classes by household type; fitted within the top class
+2008,households,amount,1000000,central,170800,234888280000,,,,register classes by household type; fitted within the top class
+2008,households,amount,2000000,central,51144,142101024104,,,,register classes by household type; fitted within the top class
+2008,households,amount,5000000,central,10573,73414314467,,,,register classes by household type; fitted within the top class
+2008,households,amount,10000000,central,3210,44656504484,,,,register classes by household type; fitted within the top class
+2008,households,amount,50000000,central,202,14170089395,,,,register classes by household type; fitted within the top class
+2008,households,group,top 10%,list,714600,,58.55,439841,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,group,top 5%,list,357300,,44.58,661405,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,group,top 1%,list,71460,,24.57,1648476,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,group,top 0.1%,list,7146,,11.8,9412431,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,group,top 0.01%,list,715,,4.52,35828592,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,amount,500000,list,578700,445024980571,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,amount,1000000,list,170800,288491223204,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,amount,2000000,list,51144,195703967307,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,amount,5000000,list,10573,127017257671,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,amount,10000000,list,6420,89571132878,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,amount,50000000,list,404,28362102157,,,,the richest 0.1% of households raised to the Quote 500's level
+2008,households,amount,100000000,list,123,17325742856,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,group,top 10%,central,1236023,,56.6,245174,,register classes by household type; fitted within the top class
+2009,adults,group,top 5%,central,618011,,42.13,371749,,register classes by household type; fitted within the top class
+2009,adults,group,top 1%,central,123602,,21.21,922413,,register classes by household type; fitted within the top class
+2009,adults,group,top 0.1%,central,12360,,8.04,3487126,,register classes by household type; fitted within the top class
+2009,adults,group,top 0.01%,central,1236,,3.06,13213222,,register classes by household type; fitted within the top class
+2009,adults,amount,500000,central,369178,246276826200,,,,register classes by household type; fitted within the top class
+2009,adults,amount,1000000,central,107362,147518771783,,,,register classes by household type; fitted within the top class
+2009,adults,amount,2000000,central,32257,89025069551,,,,register classes by household type; fitted within the top class
+2009,adults,amount,5000000,central,6642,45808681258,,,,register classes by household type; fitted within the top class
+2009,adults,amount,10000000,central,1992,27772215812,,,,register classes by household type; fitted within the top class
+2009,adults,amount,50000000,central,125,8744536415,,,,register classes by household type; fitted within the top class
+2009,adults,group,top 10%,list,1236023,,58.33,245174,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,group,top 5%,list,618011,,44.44,371749,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,group,top 1%,list,123602,,24.36,922413,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,group,top 0.1%,list,12360,,11.36,4800701,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,group,top 0.01%,list,1236,,4.41,19819833,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,amount,500000,list,369178,299239302799,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,amount,1000000,list,107362,200481248382,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,amount,2000000,list,32257,141987546150,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,amount,5000000,list,11656,89177443964,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,amount,10000000,list,4057,55813662274,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,adults,amount,50000000,list,253,17535772395,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,group,top 10%,central,721500,,57.64,430127,,register classes by household type; fitted within the top class
+2009,households,group,top 5%,central,360750,,42.9,647816,,register classes by household type; fitted within the top class
+2009,households,group,top 1%,central,72150,,21.78,1611596,,register classes by household type; fitted within the top class
+2009,households,group,top 0.1%,central,7215,,8.31,6117724,,register classes by household type; fitted within the top class
+2009,households,group,top 0.01%,central,722,,3.18,23364697,,register classes by household type; fitted within the top class
+2009,households,amount,500000,central,562600,380145986444,,,,register classes by household type; fitted within the top class
+2009,households,amount,1000000,central,165600,228120130000,,,,register classes by household type; fitted within the top class
+2009,households,amount,2000000,central,49868,138107692858,,,,register classes by household type; fitted within the top class
+2009,households,amount,5000000,central,10236,71407275436,,,,register classes by household type; fitted within the top class
+2009,households,amount,10000000,central,3106,43462135836,,,,register classes by household type; fitted within the top class
+2009,households,amount,50000000,central,197,13817665980,,,,register classes by household type; fitted within the top class
+2009,households,group,top 10%,list,721500,,59.33,430127,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,group,top 5%,list,360750,,45.18,647816,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,group,top 1%,list,72150,,24.9,1611596,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,group,top 0.1%,list,7215,,11.96,6117724,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,group,top 0.01%,list,722,,4.58,35047045,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,amount,500000,list,562600,433108463043,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,amount,1000000,list,165600,281082606599,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,amount,2000000,list,49868,191070169457,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,amount,5000000,list,10236,124369752034,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,amount,10000000,list,6268,87142851988,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,amount,50000000,list,394,27640764945,,,,the richest 0.1% of households raised to the Quote 500's level
+2009,households,amount,100000000,list,120,16902708359,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,group,top 10%,central,1245315,,59.89,237798,,register classes by household type; fitted within the top class
+2010,adults,group,top 5%,central,622658,,45.35,368597,,register classes by household type; fitted within the top class
+2010,adults,group,top 1%,central,124532,,23.67,952722,,register classes by household type; fitted within the top class
+2010,adults,group,top 0.1%,central,12453,,9.41,3783416,,register classes by household type; fitted within the top class
+2010,adults,group,top 0.01%,central,1245,,3.75,15040493,,register classes by household type; fitted within the top class
+2010,adults,amount,500000,central,376203,275273091925,,,,register classes by household type; fitted within the top class
+2010,adults,amount,1000000,central,115130,172208466876,,,,register classes by household type; fitted within the top class
+2010,adults,amount,2000000,central,36219,108250913293,,,,register classes by household type; fitted within the top class
+2010,adults,amount,5000000,central,7786,58735874800,,,,register classes by household type; fitted within the top class
+2010,adults,amount,10000000,central,2468,37043760579,,,,register classes by household type; fitted within the top class
+2010,adults,amount,50000000,central,168,12760892702,,,,register classes by household type; fitted within the top class
+2010,adults,group,top 10%,list,1245315,,61.75,237798,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,group,top 5%,list,622658,,47.88,368597,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,group,top 1%,list,124532,,27.2,952722,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,group,top 0.1%,list,12453,,13.21,5232604,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,group,top 0.01%,list,1245,,5.36,22560740,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,amount,500000,list,376203,336011110484,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,amount,1000000,list,115130,232946485436,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,amount,2000000,list,36219,168988931853,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,amount,5000000,list,13265,111410014638,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,amount,10000000,list,4856,72751794598,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,amount,50000000,list,332,25022671250,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,adults,amount,100000000,list,105,15830964654,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,group,top 10%,central,728140,,60.89,414216,,register classes by household type; fitted within the top class
+2010,households,group,top 5%,central,364070,,46.15,638518,,register classes by household type; fitted within the top class
+2010,households,group,top 1%,central,72814,,24.26,1672354,,register classes by household type; fitted within the top class
+2010,households,group,top 0.1%,central,7281,,9.7,6652647,,register classes by household type; fitted within the top class
+2010,households,group,top 0.01%,central,728,,3.89,26478135,,register classes by household type; fitted within the top class
+2010,households,amount,500000,central,541600,407430639105,,,,register classes by household type; fitted within the top class
+2010,households,amount,1000000,central,171100,256644100000,,,,register classes by household type; fitted within the top class
+2010,households,amount,2000000,central,53561,161826761375,,,,register classes by household type; fitted within the top class
+2010,households,amount,5000000,central,11647,88196706706,,,,register classes by household type; fitted within the top class
+2010,households,amount,10000000,central,3652,55821650801,,,,register classes by household type; fitted within the top class
+2010,households,amount,50000000,central,254,19394135175,,,,register classes by household type; fitted within the top class
+2010,households,group,top 10%,list,728140,,62.7,414216,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,group,top 5%,list,364070,,48.64,638518,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,group,top 1%,list,72814,,27.77,1672354,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,group,top 0.1%,list,7281,,13.87,6652647,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,group,top 0.01%,list,728,,5.56,39717203,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,amount,500000,list,541600,468168657665,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,amount,1000000,list,171100,317382118560,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,amount,2000000,list,53561,222564779935,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,amount,5000000,list,11647,148934725266,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,amount,10000000,list,7220,109400637051,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,amount,50000000,list,498,37947199151,,,,the richest 0.1% of households raised to the Quote 500's level
+2010,households,amount,100000000,list,158,24097007734,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,group,top 10%,central,1253844,,61.65,231868,,register classes by household type; fitted within the top class
+2011,adults,group,top 5%,central,626922,,47.14,363800,,register classes by household type; fitted within the top class
+2011,adults,group,top 1%,central,125384,,25.12,962502,,register classes by household type; fitted within the top class
+2011,adults,group,top 0.1%,central,12538,,10.28,3922332,,register classes by household type; fitted within the top class
+2011,adults,group,top 0.01%,central,1254,,4.22,16153844,,register classes by household type; fitted within the top class
+2011,adults,amount,500000,central,375744,290516803746,,,,register classes by household type; fitted within the top class
+2011,adults,amount,1000000,central,117975,186234064503,,,,register classes by household type; fitted within the top class
+2011,adults,amount,2000000,central,38080,119953285193,,,,register classes by household type; fitted within the top class
+2011,adults,amount,5000000,central,8474,67185767083,,,,register classes by household type; fitted within the top class
+2011,adults,amount,10000000,central,2722,43395143169,,,,register classes by household type; fitted within the top class
+2011,adults,amount,50000000,central,199,15795395014,,,,register classes by household type; fitted within the top class
+2011,adults,group,top 10%,list,1253844,,63.58,231868,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,group,top 5%,list,626922,,49.8,363800,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,group,top 1%,list,125384,,28.88,962502,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,group,top 0.1%,list,12538,,14.39,5413680,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,group,top 0.01%,list,1254,,6.01,24230766,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,amount,500000,list,375744,356202604319,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,amount,1000000,list,117975,251919865076,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,amount,2000000,list,38080,185639085766,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,amount,5000000,list,14022,125615656087,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,amount,10000000,list,5217,84032807828,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,amount,50000000,list,382,30546272814,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,adults,amount,100000000,list,124,19789434086,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,group,top 10%,central,734700,,62.41,402425,,register classes by household type; fitted within the top class
+2011,households,group,top 5%,central,367350,,47.78,624559,,register classes by household type; fitted within the top class
+2011,households,group,top 1%,central,73470,,25.7,1670828,,register classes by household type; fitted within the top class
+2011,households,group,top 0.1%,central,7347,,10.59,6885434,,register classes by household type; fitted within the top class
+2011,households,group,top 0.01%,central,735,,4.38,28371910,,register classes by household type; fitted within the top class
+2011,households,amount,500000,central,523300,417855005854,,,,register classes by household type; fitted within the top class
+2011,households,amount,1000000,central,170200,270627910000,,,,register classes by household type; fitted within the top class
+2011,households,amount,2000000,central,54808,175108454876,,,,register classes by household type; fitted within the top class
+2011,households,amount,5000000,central,12356,98659925176,,,,register classes by household type; fitted within the top class
+2011,households,amount,10000000,central,3990,64004074181,,,,register classes by household type; fitted within the top class
+2011,households,amount,50000000,central,290,23525737247,,,,register classes by household type; fitted within the top class
+2011,households,group,top 10%,list,734700,,64.3,402425,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,group,top 5%,list,367350,,50.41,624559,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,group,top 1%,list,73470,,29.44,1670828,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,group,top 0.1%,list,7347,,15.09,6885434,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,group,top 0.01%,list,735,,6.24,42557864,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,amount,500000,list,523300,483540806427,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,amount,1000000,list,170200,336313710573,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,amount,2000000,list,54808,240794255449,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,amount,5000000,list,12356,164345725749,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,amount,10000000,list,7347,123587401719,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,amount,50000000,list,565,45386389114,,,,the richest 0.1% of households raised to the Quote 500's level
+2011,households,amount,100000000,list,183,29524467403,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,group,top 10%,central,1263331,,64.38,221307,,register classes by household type; fitted within the top class
+2012,adults,group,top 5%,central,631666,,49.53,353009,,register classes by household type; fitted within the top class
+2012,adults,group,top 1%,central,126333,,26.63,951356,,register classes by household type; fitted within the top class
+2012,adults,group,top 0.1%,central,12633,,11.03,3920222,,register classes by household type; fitted within the top class
+2012,adults,group,top 0.01%,central,1263,,4.59,16234428,,register classes by household type; fitted within the top class
+2012,adults,amount,500000,central,364561,288367695795,,,,register classes by household type; fitted within the top class
+2012,adults,amount,1000000,central,116603,186721924109,,,,register classes by household type; fitted within the top class
+2012,adults,amount,2000000,central,37509,121444531979,,,,register classes by household type; fitted within the top class
+2012,adults,amount,5000000,central,8544,68916920124,,,,register classes by household type; fitted within the top class
+2012,adults,amount,10000000,central,2779,44963391142,,,,register classes by household type; fitted within the top class
+2012,adults,amount,50000000,central,205,16760774360,,,,register classes by household type; fitted within the top class
+2012,adults,group,top 10%,list,1263331,,66.3,221307,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,group,top 5%,list,631666,,52.25,353009,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,group,top 1%,list,126333,,30.58,951356,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,group,top 0.1%,list,12633,,15.4,5411514,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,group,top 0.01%,list,1263,,6.51,24351642,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,amount,500000,list,364561,355205962038,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,amount,1000000,list,116603,253560190352,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,amount,2000000,list,37509,188282798221,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,amount,5000000,list,14075,128317212485,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,amount,10000000,list,5293,86564940535,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,amount,50000000,list,394,32217344972,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,adults,amount,100000000,list,129,21089757691,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,group,top 10%,central,741230,,65.15,382186,,register classes by household type; fitted within the top class
+2012,households,group,top 5%,central,370615,,50.25,602693,,register classes by household type; fitted within the top class
+2012,households,group,top 1%,central,74123,,27.29,1643474,,register classes by household type; fitted within the top class
+2012,households,group,top 0.1%,central,7412,,11.38,6819729,,register classes by household type; fitted within the top class
+2012,households,group,top 0.01%,central,741,,4.76,28589511,,register classes by household type; fitted within the top class
+2012,households,amount,500000,central,493400,410838588380,,,,register classes by household type; fitted within the top class
+2012,households,amount,1000000,central,166100,269708340000,,,,register classes by household type; fitted within the top class
+2012,households,amount,2000000,central,54011,176121752209,,,,register classes by household type; fitted within the top class
+2012,households,amount,5000000,central,12273,100479629392,,,,register classes by household type; fitted within the top class
+2012,households,amount,10000000,central,4004,65819706280,,,,register classes by household type; fitted within the top class
+2012,households,amount,50000000,central,298,24761164643,,,,register classes by household type; fitted within the top class
+2012,households,group,top 10%,list,741230,,67.03,382186,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,group,top 5%,list,370615,,52.93,602693,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,group,top 1%,list,74123,,31.2,1643474,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,group,top 0.1%,list,7412,,16.15,10229594,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,group,top 0.01%,list,741,,6.76,42884266,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,amount,500000,list,493400,477676854622,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,amount,1000000,list,166100,336546606243,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,amount,2000000,list,54011,242960018452,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,amount,5000000,list,12273,167317895634,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,amount,10000000,list,7412,126391798728,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,amount,50000000,list,577,47487026427,,,,the richest 0.1% of households raised to the Quote 500's level
+2012,households,amount,100000000,list,189,31206678541,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,group,top 10%,central,1270972,,70.13,206866,,register classes by household type; fitted within the top class
+2013,adults,group,top 5%,central,635486,,55.27,341878,,register classes by household type; fitted within the top class
+2013,adults,group,top 1%,central,127097,,31.25,976121,,register classes by household type; fitted within the top class
+2013,adults,group,top 0.1%,central,12710,,13.86,4322650,,register classes by household type; fitted within the top class
+2013,adults,group,top 0.01%,central,1271,,6.17,19140351,,register classes by household type; fitted within the top class
+2013,adults,amount,500000,central,363406,327627287295,,,,register classes by household type; fitted within the top class
+2013,adults,amount,1000000,central,122702,223759949487,,,,register classes by household type; fitted within the top class
+2013,adults,amount,2000000,central,41648,153177651218,,,,register classes by household type; fitted within the top class
+2013,adults,amount,5000000,central,10089,92991711542,,,,register classes by household type; fitted within the top class
+2013,adults,amount,10000000,central,3437,63837248897,,,,register classes by household type; fitted within the top class
+2013,adults,amount,50000000,central,288,26766816028,,,,register classes by household type; fitted within the top class
+2013,adults,group,top 10%,list,1270972,,72.13,206866,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,group,top 5%,list,635486,,58.26,341878,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,group,top 1%,list,127097,,35.84,976121,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,group,top 0.1%,list,12710,,19.13,5957148,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,group,top 0.01%,list,1271,,8.64,28710526,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,amount,500000,list,363406,407980767826,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,amount,1000000,list,122702,304113430019,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,amount,2000000,list,41648,233531131750,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,amount,5000000,list,15406,167973101144,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,amount,10000000,list,6241,119154153599,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,amount,50000000,list,538,49952030348,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,adults,amount,100000000,list,185,34393411582,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,group,top 10%,central,746750,,70.94,354307,,register classes by household type; fitted within the top class
+2013,households,group,top 5%,central,373375,,56.15,578646,,register classes by household type; fitted within the top class
+2013,households,group,top 1%,central,74675,,32.07,1692773,,register classes by household type; fitted within the top class
+2013,households,group,top 0.1%,central,7468,,14.32,7534302,,register classes by household type; fitted within the top class
+2013,households,group,top 0.01%,central,747,,6.41,33439231,,register classes by household type; fitted within the top class
+2013,households,amount,500000,central,458600,446927694453,,,,register classes by household type; fitted within the top class
+2013,households,amount,1000000,central,168400,310610680000,,,,register classes by household type; fitted within the top class
+2013,households,amount,2000000,central,57878,213437801087,,,,register classes by household type; fitted within the top class
+2013,households,amount,5000000,central,13969,130213066002,,,,register classes by household type; fitted within the top class
+2013,households,amount,10000000,central,4819,89713346578,,,,register classes by household type; fitted within the top class
+2013,households,amount,50000000,central,404,37920086031,,,,register classes by household type; fitted within the top class
+2013,households,amount,100000000,central,140,26210484245,,,,register classes by household type; fitted within the top class
+2013,households,group,top 10%,list,746750,,72.88,354307,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,group,top 5%,list,373375,,59.08,578646,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,group,top 1%,list,74675,,36.6,1692773,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,group,top 0.1%,list,7468,,20.04,7534302,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,group,top 0.01%,list,747,,8.97,50158847,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,amount,500000,list,458600,527281174985,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,amount,1000000,list,168400,390964160531,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,amount,2000000,list,57878,293791281619,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,amount,5000000,list,13969,210566546533,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,amount,10000000,list,7468,166385441594,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,amount,50000000,list,759,70625890889,,,,the richest 0.1% of households raised to the Quote 500's level
+2013,households,amount,100000000,list,261,48791292000,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,group,top 10%,central,1274961,,70.04,207456,,register classes by household type; fitted within the top class
+2014,adults,group,top 5%,central,637481,,55.22,341530,,register classes by household type; fitted within the top class
+2014,adults,group,top 1%,central,127496,,31.37,972405,,register classes by household type; fitted within the top class
+2014,adults,group,top 0.1%,central,12750,,14.06,4350762,,register classes by household type; fitted within the top class
+2014,adults,group,top 0.01%,central,1275,,6.31,19461225,,register classes by household type; fitted within the top class
+2014,adults,amount,500000,central,361541,330886667751,,,,register classes by household type; fitted within the top class
+2014,adults,amount,1000000,central,121728,227327415784,,,,register classes by household type; fitted within the top class
+2014,adults,amount,2000000,central,41865,156851505642,,,,register classes by household type; fitted within the top class
+2014,adults,amount,5000000,central,10323,96086669386,,,,register classes by household type; fitted within the top class
+2014,adults,amount,10000000,central,3553,66346958820,,,,register classes by household type; fitted within the top class
+2014,adults,amount,50000000,central,302,28106982260,,,,register classes by household type; fitted within the top class
+2014,adults,amount,100000000,central,104,19424797762,,,,register classes by household type; fitted within the top class
+2014,adults,group,top 10%,list,1274961,,72.05,207456,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,group,top 5%,list,637481,,58.22,341530,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,group,top 1%,list,127496,,35.97,972405,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,group,top 0.1%,list,12750,,19.37,5972717,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,group,top 0.01%,list,1275,,8.82,29191837,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,amount,500000,list,361541,412272242537,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,amount,1000000,list,121728,308712990570,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,amount,2000000,list,41865,238237080428,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,amount,5000000,list,15437,172424997514,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,amount,10000000,list,6350,123414016542,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,amount,50000000,list,559,52338461989,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,adults,amount,100000000,list,193,36165670726,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,group,top 10%,central,749620,,70.84,354896,,register classes by household type; fitted within the top class
+2014,households,group,top 5%,central,374810,,56.09,579080,,register classes by household type; fitted within the top class
+2014,households,group,top 1%,central,74962,,32.12,1691037,,register classes by household type; fitted within the top class
+2014,households,group,top 0.1%,central,7496,,14.39,7541232,,register classes by household type; fitted within the top class
+2014,households,group,top 0.01%,central,750,,6.46,33947178,,register classes by household type; fitted within the top class
+2014,households,amount,500000,central,461200,450200441840,,,,register classes by household type; fitted within the top class
+2014,households,amount,1000000,central,168000,313345210000,,,,register classes by household type; fitted within the top class
+2014,households,amount,2000000,central,57688,216128385915,,,,register classes by household type; fitted within the top class
+2014,households,amount,5000000,central,14232,132350543548,,,,register classes by household type; fitted within the top class
+2014,households,amount,10000000,central,4892,91366990340,,,,register classes by household type; fitted within the top class
+2014,households,amount,50000000,central,412,38693563851,,,,register classes by household type; fitted within the top class
+2014,households,amount,100000000,central,143,26738845764,,,,register classes by household type; fitted within the top class
+2014,households,group,top 10%,list,749620,,72.8,354896,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,group,top 5%,list,374810,,59.04,579080,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,group,top 1%,list,74962,,36.67,1691037,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,group,top 0.1%,list,7496,,20.14,7541232,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,group,top 0.01%,list,750,,9.03,50920767,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,amount,500000,list,461200,531586016626,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,amount,1000000,list,168000,394730784786,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,amount,2000000,list,57688,297513960701,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,amount,5000000,list,14232,213736118334,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,amount,10000000,list,7496,169194724358,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,amount,50000000,list,770,72056490847,,,,the richest 0.1% of households raised to the Quote 500's level
+2014,households,amount,100000000,list,265,49785681330,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,group,top 10%,central,1284334,,68.92,215498,,register classes by household type; fitted within the top class
+2015,adults,group,top 5%,central,642167,,54.52,353402,,register classes by household type; fitted within the top class
+2015,adults,group,top 1%,central,128433,,31.24,1022546,,register classes by household type; fitted within the top class
+2015,adults,group,top 0.1%,central,12843,,14.14,4576425,,register classes by household type; fitted within the top class
+2015,adults,group,top 0.01%,central,1284,,6.43,20718473,,register classes by household type; fitted within the top class
+2015,adults,amount,500000,central,387053,362197908272,,,,register classes by household type; fitted within the top class
+2015,adults,amount,1000000,central,131868,250861788604,,,,register classes by household type; fitted within the top class
+2015,adults,amount,2000000,central,45958,174167658419,,,,register classes by household type; fitted within the top class
+2015,adults,amount,5000000,central,11247,107774474333,,,,register classes by household type; fitted within the top class
+2015,adults,amount,10000000,central,3881,75087465844,,,,register classes by household type; fitted within the top class
+2015,adults,amount,50000000,central,337,32617732216,,,,register classes by household type; fitted within the top class
+2015,adults,amount,100000000,central,118,22825762133,,,,register classes by household type; fitted within the top class
+2015,adults,group,top 10%,list,1284334,,71.04,215498,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,group,top 5%,list,642167,,57.62,353402,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,group,top 1%,list,128433,,35.93,1022546,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,group,top 0.1%,list,12843,,19.5,6348854,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,group,top 0.01%,list,1284,,8.98,31077710,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,amount,500000,list,387053,451046275879,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,amount,1000000,list,131868,339710156211,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,amount,2000000,list,45958,263016026026,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,amount,5000000,list,16380,192458371056,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,amount,10000000,list,6886,138786357790,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,amount,50000000,list,623,60322924574,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,adults,amount,100000000,list,218,42183000146,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,group,top 10%,central,756840,,69.8,366580,,register classes by household type; fitted within the top class
+2015,households,group,top 5%,central,378420,,55.47,598639,,register classes by household type; fitted within the top class
+2015,households,group,top 1%,central,75684,,32.09,1757805,,register classes by household type; fitted within the top class
+2015,households,group,top 0.1%,central,7568,,14.64,7975578,,register classes by household type; fitted within the top class
+2015,households,group,top 0.01%,central,757,,6.7,36316801,,register classes by household type; fitted within the top class
+2015,households,amount,500000,central,487300,489329824152,,,,register classes by household type; fitted within the top class
+2015,households,amount,1000000,central,179500,344238120000,,,,register classes by household type; fitted within the top class
+2015,households,amount,2000000,central,62379,239998374356,,,,register classes by household type; fitted within the top class
+2015,households,amount,5000000,central,15375,149305895193,,,,register classes by household type; fitted within the top class
+2015,households,amount,10000000,central,5362,104429526298,,,,register classes by household type; fitted within the top class
+2015,households,amount,50000000,central,466,45750643060,,,,register classes by household type; fitted within the top class
+2015,households,amount,100000000,central,163,32126046005,,,,register classes by household type; fitted within the top class
+2015,households,group,top 10%,list,756840,,71.86,366580,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,group,top 5%,list,378420,,58.51,598639,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,group,top 1%,list,75684,,36.73,1757805,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,group,top 0.1%,list,7568,,20.46,7975578,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,group,top 0.01%,list,757,,9.37,54475202,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,amount,500000,list,487300,578178191759,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,amount,1000000,list,179500,433086487607,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,amount,2000000,list,62379,328846741963,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,amount,5000000,list,15375,238154262800,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,amount,10000000,list,7568,190861102821,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,amount,50000000,list,867,84436098786,,,,the richest 0.1% of households raised to the Quote 500's level
+2015,households,amount,100000000,list,300,59252367666,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,group,top 10%,central,1292316,,67.46,223638,,register classes by household type; fitted within the top class
+2016,adults,group,top 5%,central,646158,,53.13,365077,,register classes by household type; fitted within the top class
+2016,adults,group,top 1%,central,129232,,30.17,1038560,,register classes by household type; fitted within the top class
+2016,adults,group,top 0.1%,central,12923,,13.48,4649045,,register classes by household type; fitted within the top class
+2016,adults,group,top 0.01%,central,1292,,6.04,20727930,,register classes by household type; fitted within the top class
+2016,adults,amount,500000,central,404348,370745362832,,,,register classes by household type; fitted within the top class
+2016,adults,amount,1000000,central,137556,254532842614,,,,register classes by household type; fitted within the top class
+2016,adults,amount,2000000,central,46968,175200786334,,,,register classes by household type; fitted within the top class
+2016,adults,amount,5000000,central,11472,107097065318,,,,register classes by household type; fitted within the top class
+2016,adults,amount,10000000,central,3929,73886787162,,,,register classes by household type; fitted within the top class
+2016,adults,amount,50000000,central,331,31319115711,,,,register classes by household type; fitted within the top class
+2016,adults,amount,100000000,central,115,21672895031,,,,register classes by household type; fitted within the top class
+2016,adults,group,top 10%,list,1292316,,69.58,223638,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,group,top 5%,list,646158,,56.18,365077,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,group,top 1%,list,129232,,34.72,1038560,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,group,top 0.1%,list,12923,,18.64,6403696,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,group,top 0.01%,list,1292,,8.48,31091894,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,amount,500000,list,404348,459317979842,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,amount,1000000,list,137556,343105459625,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,amount,2000000,list,46968,263773403344,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,amount,5000000,list,16546,191594287761,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,amount,10000000,list,6985,137292984964,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,amount,50000000,list,623,58292332880,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,adults,amount,100000000,list,214,40317492268,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,group,top 10%,central,762300,,68.38,380219,,register classes by household type; fitted within the top class
+2016,households,group,top 5%,central,381150,,54.1,618114,,register classes by household type; fitted within the top class
+2016,households,group,top 1%,central,76230,,31.0,1795716,,register classes by household type; fitted within the top class
+2016,households,group,top 0.1%,central,7623,,13.93,8058728,,register classes by household type; fitted within the top class
+2016,households,group,top 0.01%,central,762,,6.28,36324361,,register classes by household type; fitted within the top class
+2016,households,amount,500000,central,516100,504610652117,,,,register classes by household type; fitted within the top class
+2016,households,amount,1000000,central,188000,351597840000,,,,register classes by household type; fitted within the top class
+2016,households,amount,2000000,central,64918,242828523845,,,,register classes by household type; fitted within the top class
+2016,households,amount,5000000,central,15807,149093120767,,,,register classes by household type; fitted within the top class
+2016,households,amount,10000000,central,5475,103198449300,,,,register classes by household type; fitted within the top class
+2016,households,amount,50000000,central,465,44069318222,,,,register classes by household type; fitted within the top class
+2016,households,amount,100000000,central,160,30590065227,,,,register classes by household type; fitted within the top class
+2016,households,group,top 10%,list,762300,,70.44,380219,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,group,top 5%,list,381150,,57.09,618114,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,group,top 1%,list,76230,,35.49,1795716,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,group,top 0.1%,list,7623,,19.54,8058728,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,group,top 0.01%,list,762,,8.81,54486542,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,amount,500000,list,516100,593183269127,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,amount,1000000,list,188000,440170457011,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,amount,2000000,list,64918,331401140855,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,amount,5000000,list,15807,237665737777,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,amount,10000000,list,7623,189487851032,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,amount,50000000,list,859,81871847497,,,,the richest 0.1% of households raised to the Quote 500's level
+2016,households,amount,100000000,list,300,56803833651,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,group,top 10%,central,1303939,,65.92,238911,,register classes by household type; fitted within the top class
+2017,adults,group,top 5%,central,651969,,51.98,387565,,register classes by household type; fitted within the top class
+2017,adults,group,top 1%,central,130394,,29.77,1103386,,register classes by household type; fitted within the top class
+2017,adults,group,top 0.1%,central,13039,,13.5,4980273,,register classes by household type; fitted within the top class
+2017,adults,group,top 0.01%,central,1304,,6.16,22479095,,register classes by household type; fitted within the top class
+2017,adults,amount,500000,central,445753,417092403760,,,,register classes by household type; fitted within the top class
+2017,adults,amount,1000000,central,151906,288907853963,,,,register classes by household type; fitted within the top class
+2017,adults,amount,2000000,central,52735,200755136206,,,,register classes by household type; fitted within the top class
+2017,adults,amount,5000000,central,12993,124441125230,,,,register classes by household type; fitted within the top class
+2017,adults,amount,10000000,central,4494,86856292764,,,,register classes by household type; fitted within the top class
+2017,adults,amount,50000000,central,386,37961752918,,,,register classes by household type; fitted within the top class
+2017,adults,amount,100000000,central,136,26661089784,,,,register classes by household type; fitted within the top class
+2017,adults,group,top 10%,list,1303939,,68.14,238911,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,group,top 5%,list,651969,,55.12,387565,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,group,top 1%,list,130394,,34.35,1103386,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,group,top 0.1%,list,13039,,18.68,6879669,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,group,top 0.01%,list,1304,,8.63,33718642,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,amount,500000,list,445753,515116493247,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,amount,1000000,list,151906,386931943450,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,amount,2000000,list,52735,298779225693,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,amount,5000000,list,17067,219780247649,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,amount,10000000,list,7732,159986616203,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,amount,50000000,list,718,70078439305,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,adults,amount,100000000,list,252,49163873847,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,group,top 10%,central,769490,,66.89,405767,,register classes by household type; fitted within the top class
+2017,households,group,top 5%,central,384745,,52.98,656039,,register classes by household type; fitted within the top class
+2017,households,group,top 1%,central,76949,,30.6,1912609,,register classes by household type; fitted within the top class
+2017,households,group,top 0.1%,central,7695,,13.96,8665244,,register classes by household type; fitted within the top class
+2017,households,group,top 0.01%,central,769,,6.4,39606635,,register classes by household type; fitted within the top class
+2017,households,amount,500000,central,570700,565046096719,,,,register classes by household type; fitted within the top class
+2017,households,amount,1000000,central,206800,396185500000,,,,register classes by household type; fitted within the top class
+2017,households,amount,2000000,central,71492,276138075207,,,,register classes by household type; fitted within the top class
+2017,households,amount,5000000,central,17825,171779334162,,,,register classes by household type; fitted within the top class
+2017,households,amount,10000000,central,6189,120177707250,,,,register classes by household type; fitted within the top class
+2017,households,amount,50000000,central,535,52744617000,,,,register classes by household type; fitted within the top class
+2017,households,amount,100000000,central,187,37088996945,,,,register classes by household type; fitted within the top class
+2017,households,group,top 10%,list,769490,,69.05,405767,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,group,top 5%,list,384745,,56.05,656039,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,group,top 1%,list,76949,,35.12,1912609,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,group,top 0.1%,list,7695,,19.57,12997867,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,group,top 0.01%,list,769,,8.97,59409953,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,amount,500000,list,570700,663070186207,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,amount,1000000,list,206800,494209589487,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,amount,2000000,list,71492,374162164694,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,amount,5000000,list,17825,269803423649,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,amount,10000000,list,7695,217123268461,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,amount,50000000,list,993,97282481134,,,,the richest 0.1% of households raised to the Quote 500's level
+2017,households,amount,100000000,list,346,68346741813,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,group,top 10%,central,1314066,,64.12,258276,,register classes by household type; fitted within the top class
+2018,adults,group,top 5%,central,657033,,50.42,418127,,register classes by household type; fitted within the top class
+2018,adults,group,top 1%,central,131407,,28.74,1176095,,register classes by household type; fitted within the top class
+2018,adults,group,top 0.1%,central,13141,,12.94,5265690,,register classes by household type; fitted within the top class
+2018,adults,group,top 0.01%,central,1314,,5.85,23687198,,register classes by household type; fitted within the top class
+2018,adults,amount,500000,central,499829,460883414854,,,,register classes by household type; fitted within the top class
+2018,adults,amount,1000000,central,168913,317646864213,,,,register classes by household type; fitted within the top class
+2018,adults,amount,2000000,central,58466,219674903834,,,,register classes by household type; fitted within the top class
+2018,adults,amount,5000000,central,14384,135202817763,,,,register classes by household type; fitted within the top class
+2018,adults,amount,10000000,central,4953,93808437928,,,,register classes by household type; fitted within the top class
+2018,adults,amount,50000000,central,420,40366710853,,,,register classes by household type; fitted within the top class
+2018,adults,amount,100000000,central,146,28140489000,,,,register classes by household type; fitted within the top class
+2018,adults,group,top 10%,list,1314066,,66.37,258276,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,group,top 5%,list,657033,,53.53,418127,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,group,top 1%,list,131407,,33.2,1176095,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,group,top 0.1%,list,13141,,17.94,7312339,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,group,top 0.01%,list,1314,,8.23,35530797,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,amount,500000,list,499829,564632289978,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,amount,1000000,list,168913,421395739337,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,amount,2000000,list,58466,323423778958,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,amount,5000000,list,17568,237113808880,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,amount,10000000,list,8445,172984712997,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,amount,50000000,list,786,74827665379,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,adults,amount,100000000,list,271,52120425708,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,group,top 10%,central,776060,,65.13,438815,,register classes by household type; fitted within the top class
+2018,households,group,top 5%,central,388030,,51.44,702894,,register classes by household type; fitted within the top class
+2018,households,group,top 1%,central,77606,,29.55,2040695,,register classes by household type; fitted within the top class
+2018,households,group,top 0.1%,central,7761,,13.37,9179872,,register classes by household type; fitted within the top class
+2018,households,group,top 0.01%,central,776,,6.07,41569199,,register classes by household type; fitted within the top class
+2018,households,amount,500000,central,641900,626861234714,,,,register classes by household type; fitted within the top class
+2018,households,amount,1000000,central,231300,437375560000,,,,register classes by household type; fitted within the top class
+2018,households,amount,2000000,central,79630,303332927942,,,,register classes by household type; fitted within the top class
+2018,households,amount,5000000,central,19680,187340677432,,,,register classes by household type; fitted within the top class
+2018,households,amount,10000000,central,6852,130291913495,,,,register classes by household type; fitted within the top class
+2018,households,amount,50000000,central,588,56329223556,,,,register classes by household type; fitted within the top class
+2018,households,amount,100000000,central,203,39332961194,,,,register classes by household type; fitted within the top class
+2018,households,group,top 10%,list,776060,,67.32,438815,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,group,top 5%,list,388030,,54.48,702894,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,group,top 1%,list,77606,,33.97,2040695,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,group,top 0.1%,list,7761,,18.8,9179872,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,group,top 0.01%,list,776,,8.54,62353798,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,amount,500000,list,641900,730610109838,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,amount,1000000,list,231300,541124435124,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,amount,2000000,list,79630,407081803066,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,amount,5000000,list,19680,291089552556,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,amount,10000000,list,7761,233640625372,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,amount,50000000,list,1083,104306235410,,,,the richest 0.1% of households raised to the Quote 500's level
+2018,households,amount,100000000,list,377,72782308085,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,group,top 10%,central,1325981,,61.9,278521,,register classes by household type; fitted within the top class
+2019,adults,group,top 5%,central,662991,,48.37,444011,,register classes by household type; fitted within the top class
+2019,adults,group,top 1%,central,132598,,27.26,1238623,,register classes by household type; fitted within the top class
+2019,adults,group,top 0.1%,central,13260,,12.08,5467462,,register classes by household type; fitted within the top class
+2019,adults,group,top 0.01%,central,1326,,5.37,24238064,,register classes by household type; fitted within the top class
+2019,adults,amount,500000,central,549908,492646608575,,,,register classes by household type; fitted within the top class
+2019,adults,amount,1000000,central,183718,335591609093,,,,register classes by household type; fitted within the top class
+2019,adults,amount,2000000,central,62508,229534764662,,,,register classes by household type; fitted within the top class
+2019,adults,amount,5000000,central,15213,139173808248,,,,register classes by household type; fitted within the top class
+2019,adults,amount,10000000,central,5210,95445654938,,,,register classes by household type; fitted within the top class
+2019,adults,amount,50000000,central,430,39924959056,,,,register classes by household type; fitted within the top class
+2019,adults,amount,100000000,central,148,27477758999,,,,register classes by household type; fitted within the top class
+2019,adults,group,top 10%,list,1325981,,64.15,278521,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,group,top 5%,list,662991,,51.41,444011,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,group,top 1%,list,132598,,31.55,1238623,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,group,top 0.1%,list,13260,,16.82,7525372,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,group,top 0.01%,list,1326,,7.58,36357096,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,amount,500000,list,549908,599025670620,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,amount,1000000,list,183718,441970671138,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,amount,2000000,list,62508,335913826707,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,amount,5000000,list,17985,244136221305,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,amount,10000000,list,8846,176895578746,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,amount,50000000,list,807,74552031678,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,adults,amount,100000000,list,277,51278505306,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,group,top 10%,central,782730,,62.92,473407,,register classes by household type; fitted within the top class
+2019,households,group,top 5%,central,391365,,49.39,747430,,register classes by household type; fitted within the top class
+2019,households,group,top 1%,central,78273,,28.09,2144053,,register classes by household type; fitted within the top class
+2019,households,group,top 0.1%,central,7827,,12.54,9484554,,register classes by household type; fitted within the top class
+2019,households,group,top 0.01%,central,783,,5.61,42367380,,register classes by household type; fitted within the top class
+2019,households,amount,500000,central,720800,677245922965,,,,register classes by household type; fitted within the top class
+2019,households,amount,1000000,central,253300,466876640000,,,,register classes by household type; fitted within the top class
+2019,households,amount,2000000,central,86559,320709127420,,,,register classes by household type; fitted within the top class
+2019,households,amount,5000000,central,20905,195527486097,,,,register classes by household type; fitted within the top class
+2019,households,amount,10000000,central,7244,134633638595,,,,register classes by household type; fitted within the top class
+2019,households,amount,50000000,central,607,56816839411,,,,register classes by household type; fitted within the top class
+2019,households,amount,100000000,central,209,39243604100,,,,register classes by household type; fitted within the top class
+2019,households,group,top 10%,list,782730,,65.11,473407,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,group,top 5%,list,391365,,52.38,747430,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,group,top 1%,list,78273,,32.33,2144053,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,group,top 0.1%,list,7827,,17.7,9484554,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,group,top 0.01%,list,783,,7.92,63551070,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,amount,500000,list,720800,783624985009,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,amount,1000000,list,253300,573255702045,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,amount,2000000,list,86559,427088189464,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,amount,5000000,list,20905,301906548141,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,amount,10000000,list,7827,240864186134,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,amount,50000000,list,1130,105865115450,,,,the richest 0.1% of households raised to the Quote 500's level
+2019,households,amount,100000000,list,389,73083816683,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,group,top 10%,central,1339042,,60.87,299956,,register classes by household type; fitted within the top class
+2020,adults,group,top 5%,central,669521,,47.67,475450,,register classes by household type; fitted within the top class
+2020,adults,group,top 1%,central,133904,,27.09,1336593,,register classes by household type; fitted within the top class
+2020,adults,group,top 0.1%,central,13390,,12.14,5949441,,register classes by household type; fitted within the top class
+2020,adults,group,top 0.01%,central,1339,,5.46,26741841,,register classes by household type; fitted within the top class
+2020,adults,amount,500000,central,620026,565847949008,,,,register classes by household type; fitted within the top class
+2020,adults,amount,1000000,central,208974,388535018844,,,,register classes by household type; fitted within the top class
+2020,adults,amount,2000000,central,71492,267851273242,,,,register classes by household type; fitted within the top class
+2020,adults,amount,5000000,central,17482,164128079769,,,,register classes by household type; fitted within the top class
+2020,adults,amount,10000000,central,6035,113468910517,,,,register classes by household type; fitted within the top class
+2020,adults,amount,50000000,central,514,48369919927,,,,register classes by household type; fitted within the top class
+2020,adults,amount,100000000,central,176,33565266352,,,,register classes by household type; fitted within the top class
+2020,adults,group,top 10%,list,1339042,,63.19,299956,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,group,top 5%,list,669521,,50.77,475450,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,group,top 1%,list,133904,,31.41,1336593,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,group,top 0.1%,list,13390,,16.91,8277394,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,group,top 0.01%,list,1339,,7.71,40112761,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,amount,500000,list,620026,684852404261,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,amount,1000000,list,208974,507539474098,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,amount,2000000,list,71492,386855728495,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,amount,5000000,list,19144,282472114195,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,amount,10000000,list,10016,208524016422,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,amount,50000000,list,951,89890347728,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,adults,amount,100000000,list,328,62337782004,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,group,top 10%,central,789440,,61.89,510204,,register classes by household type; fitted within the top class
+2020,households,group,top 5%,central,394720,,48.71,799750,,register classes by household type; fitted within the top class
+2020,households,group,top 1%,central,78944,,27.92,2302123,,register classes by household type; fitted within the top class
+2020,households,group,top 0.1%,central,7894,,12.61,10369245,,register classes by household type; fitted within the top class
+2020,households,group,top 0.01%,central,789,,5.71,46691756,,register classes by household type; fitted within the top class
+2020,households,amount,500000,central,812000,773898018708,,,,register classes by household type; fitted within the top class
+2020,households,amount,1000000,central,285200,537189520000,,,,register classes by household type; fitted within the top class
+2020,households,amount,2000000,central,98281,372002823070,,,,register classes by household type; fitted within the top class
+2020,households,amount,5000000,central,24152,229255822965,,,,register classes by household type; fitted within the top class
+2020,households,amount,10000000,central,8369,159155472591,,,,register classes by household type; fitted within the top class
+2020,households,amount,50000000,central,715,68465214180,,,,register classes by household type; fitted within the top class
+2020,households,amount,100000000,central,250,47683899516,,,,register classes by household type; fitted within the top class
+2020,households,group,top 10%,list,789440,,64.15,510204,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,group,top 5%,list,394720,,51.75,799750,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,group,top 1%,list,78944,,32.19,2302123,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,group,top 0.1%,list,7894,,17.79,15553867,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,group,top 0.01%,list,789,,8.06,70037634,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,amount,500000,list,812000,892902473961,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,amount,1000000,list,285200,656193975253,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,amount,2000000,list,98281,491007278323,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,amount,5000000,list,24152,348260278218,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,amount,10000000,list,8369,278159927844,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,amount,50000000,list,1329,126952355077,,,,the richest 0.1% of households raised to the Quote 500's level
+2020,households,amount,100000000,list,461,88371585467,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,group,top 10%,central,1348931,,57.1,329224,,register classes by household type; fitted within the top class
+2021,adults,group,top 5%,central,674465,,43.9,509065,,register classes by household type; fitted within the top class
+2021,adults,group,top 1%,central,134893,,23.96,1376746,,register classes by household type; fitted within the top class
+2021,adults,group,top 0.1%,central,13489,,10.15,5801613,,register classes by household type; fitted within the top class
+2021,adults,group,top 0.01%,central,1349,,4.32,24448029,,register classes by household type; fitted within the top class
+2021,adults,amount,500000,central,695141,568829392731,,,,register classes by household type; fitted within the top class
+2021,adults,amount,1000000,central,223714,373873159365,,,,register classes by household type; fitted within the top class
+2021,adults,amount,2000000,central,73685,247069159530,,,,register classes by household type; fitted within the top class
+2021,adults,amount,5000000,central,17060,143283536761,,,,register classes by household type; fitted within the top class
+2021,adults,amount,10000000,central,5607,95078043051,,,,register classes by household type; fitted within the top class
+2021,adults,amount,50000000,central,432,36926421517,,,,register classes by household type; fitted within the top class
+2021,adults,amount,100000000,central,144,24638186689,,,,register classes by household type; fitted within the top class
+2021,adults,group,top 10%,list,1348931,,59.26,329224,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,group,top 5%,list,674465,,46.72,509065,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,group,top 1%,list,134893,,27.78,1376746,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,group,top 0.1%,list,13489,,14.24,7999813,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,group,top 0.01%,list,1349,,6.15,36672043,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,amount,500000,list,695141,677947435689,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,amount,1000000,list,223714,482991202323,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,amount,2000000,list,73685,356187202487,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,amount,5000000,list,19065,251468691742,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,amount,10000000,list,9613,178890299373,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,amount,50000000,list,823,70233120224,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,adults,amount,100000000,list,274,46817893461,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,group,top 10%,central,795120,,58.14,564043,,register classes by household type; fitted within the top class
+2021,households,group,top 5%,central,397560,,44.92,860909,,register classes by household type; fitted within the top class
+2021,households,group,top 1%,central,79512,,24.74,2381987,,register classes by household type; fitted within the top class
+2021,households,group,top 0.1%,central,7951,,10.58,10106961,,register classes by household type; fitted within the top class
+2021,households,group,top 0.01%,central,795,,4.54,43276853,,register classes by household type; fitted within the top class
+2021,households,amount,500000,central,953600,807050993981,,,,register classes by household type; fitted within the top class
+2021,households,amount,1000000,central,316200,535555740000,,,,register classes by household type; fitted within the top class
+2021,households,amount,2000000,central,104830,355976126092,,,,register classes by household type; fitted within the top class
+2021,households,amount,5000000,central,24463,207963491925,,,,register classes by household type; fitted within the top class
+2021,households,amount,10000000,central,8080,138731795452,,,,register classes by household type; fitted within the top class
+2021,households,amount,50000000,central,632,54501830762,,,,register classes by household type; fitted within the top class
+2021,households,amount,100000000,central,211,36531608815,,,,register classes by household type; fitted within the top class
+2021,households,group,top 10%,list,795120,,60.24,564043,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,group,top 5%,list,397560,,47.69,860909,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,group,top 1%,list,79512,,28.52,2381987,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,group,top 0.1%,list,7951,,15.07,10106961,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,group,top 0.01%,list,795,,6.47,64915280,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,amount,500000,list,953600,916169036938,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,amount,1000000,list,316200,644673782958,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,amount,2000000,list,104830,465094169049,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,amount,5000000,list,24463,317081534882,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,amount,10000000,list,8080,247849838410,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,amount,50000000,list,1190,103373716001,,,,the richest 0.1% of households raised to the Quote 500's level
+2021,households,amount,100000000,list,401,69234310536,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,group,top 10%,central,1360821,,54.28,394352,,register classes by household type; fitted within the top class
+2022,adults,group,top 5%,central,680411,,41.62,600716,,register classes by household type; fitted within the top class
+2022,adults,group,top 1%,central,136082,,22.76,1605246,,register classes by household type; fitted within the top class
+2022,adults,group,top 0.1%,central,13608,,9.66,6763374,,register classes by household type; fitted within the top class
+2022,adults,group,top 0.01%,central,1361,,4.12,28814095,,register classes by household type; fitted within the top class
+2022,adults,amount,500000,central,917178,741202573647,,,,register classes by household type; fitted within the top class
+2022,adults,amount,1000000,central,290134,486205258097,,,,register classes by household type; fitted within the top class
+2022,adults,amount,2000000,central,95673,321845265191,,,,register classes by household type; fitted within the top class
+2022,adults,amount,5000000,central,22139,186982941904,,,,register classes by household type; fitted within the top class
+2022,adults,amount,10000000,central,7328,124206231907,,,,register classes by household type; fitted within the top class
+2022,adults,amount,50000000,central,566,48311902654,,,,register classes by household type; fitted within the top class
+2022,adults,amount,100000000,central,187,32244424640,,,,register classes by household type; fitted within the top class
+2022,adults,group,top 10%,list,1360821,,56.47,394352,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,group,top 5%,list,680411,,44.42,600716,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,group,top 1%,list,136082,,26.46,1605246,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,group,top 0.1%,list,13608,,13.59,9382639,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,group,top 0.01%,list,1361,,5.88,43221143,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,amount,500000,list,917178,870700075799,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,amount,1000000,list,290134,615702760249,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,amount,2000000,list,95673,451342767343,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,amount,5000000,list,22602,316447634784,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,amount,10000000,list,12243,231431952912,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,amount,50000000,list,1077,91864282876,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,adults,amount,100000000,list,358,61262209112,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,group,top 10%,central,804170,,55.34,674017,,register classes by household type; fitted within the top class
+2022,households,group,top 5%,central,402085,,42.68,1006271,,register classes by household type; fitted within the top class
+2022,households,group,top 1%,central,80417,,23.53,2777009,,register classes by household type; fitted within the top class
+2022,households,group,top 0.1%,central,8042,,10.07,11830928,,register classes by household type; fitted within the top class
+2022,households,group,top 0.01%,central,804,,4.33,50805557,,register classes by household type; fitted within the top class
+2022,households,amount,500000,central,1305400,1060080247130,,,,register classes by household type; fitted within the top class
+2022,households,amount,1000000,central,409500,695655270000,,,,register classes by household type; fitted within the top class
+2022,households,amount,2000000,central,135927,462898764454,,,,register classes by household type; fitted within the top class
+2022,households,amount,5000000,central,31624,270720588152,,,,register classes by household type; fitted within the top class
+2022,households,amount,10000000,central,10535,180700325939,,,,register classes by household type; fitted within the top class
+2022,households,amount,50000000,central,822,71031894507,,,,register classes by household type; fitted within the top class
+2022,households,amount,100000000,central,273,47610177258,,,,register classes by household type; fitted within the top class
+2022,households,group,top 10%,list,804170,,57.48,674017,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,group,top 5%,list,402085,,45.43,1006271,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,group,top 1%,list,80417,,27.2,2777009,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,group,top 0.1%,list,8042,,14.38,11830928,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,group,top 0.01%,list,804,,6.18,76208336,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,amount,500000,list,1305400,1189577749282,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,amount,1000000,list,409500,825152772152,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,amount,2000000,list,135927,592396266606,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,amount,5000000,list,31624,400218090304,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,amount,10000000,list,10535,310197828091,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,amount,50000000,list,1561,134718786518,,,,the richest 0.1% of households raised to the Quote 500's level
+2022,households,amount,100000000,list,522,90233559508,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,group,top 10%,central,1380247,,55.51,404074,,register classes by household type; fitted within the top class
+2023,adults,group,top 5%,central,690124,,43.02,617899,,register classes by household type; fitted within the top class
+2023,adults,group,top 1%,central,138025,,24.14,1697459,,register classes by household type; fitted within the top class
+2023,adults,group,top 0.1%,central,13802,,10.64,7448484,,register classes by household type; fitted within the top class
+2023,adults,group,top 0.01%,central,1380,,4.7,32720431,,register classes by household type; fitted within the top class
+2023,adults,amount,500000,central,971016,837285010770,,,,register classes by household type; fitted within the top class
+2023,adults,amount,1000000,central,314740,564556925932,,,,register classes by household type; fitted within the top class
+2023,adults,amount,2000000,central,106432,384276411102,,,,register classes by household type; fitted within the top class
+2023,adults,amount,5000000,central,25598,231531502512,,,,register classes by household type; fitted within the top class
+2023,adults,amount,10000000,central,8706,158037055585,,,,register classes by household type; fitted within the top class
+2023,adults,amount,50000000,central,714,65402360781,,,,register classes by household type; fitted within the top class
+2023,adults,amount,100000000,central,245,44810021643,,,,register classes by household type; fitted within the top class
+2023,adults,group,top 10%,list,1380247,,57.85,404074,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,group,top 5%,list,690124,,46.01,617899,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,group,top 1%,list,138025,,28.13,1697459,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,group,top 0.1%,list,13802,,14.91,10271554,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,group,top 0.01%,list,1380,,6.68,49080647,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,amount,500000,list,971016,987936073328,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,amount,1000000,list,314740,715207988490,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,amount,2000000,list,106432,534927473660,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,amount,5000000,list,25598,382182565069,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,amount,10000000,list,14540,289193587067,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,amount,50000000,list,1345,122451788668,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,adults,amount,100000000,list,460,83843095986,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,group,top 10%,central,816290,,56.66,686309,,register classes by household type; fitted within the top class
+2023,households,group,top 5%,central,408145,,44.21,1044033,,register classes by household type; fitted within the top class
+2023,households,group,top 1%,central,81629,,25.01,2937636,,register classes by household type; fitted within the top class
+2023,households,group,top 0.1%,central,8163,,11.1,12997637,,register classes by household type; fitted within the top class
+2023,households,group,top 0.01%,central,816,,4.94,57801470,,register classes by household type; fitted within the top class
+2023,households,amount,500000,central,1357800,1174128156974,,,,register classes by household type; fitted within the top class
+2023,households,amount,1000000,central,434600,791897230000,,,,register classes by household type; fitted within the top class
+2023,households,amount,2000000,central,148826,541616272261,,,,register classes by household type; fitted within the top class
+2023,households,amount,5000000,central,35716,328327538870,,,,register classes by household type; fitted within the top class
+2023,households,amount,10000000,central,12226,225103505648,,,,register classes by household type; fitted within the top class
+2023,households,amount,50000000,central,1013,94061821678,,,,register classes by household type; fitted within the top class
+2023,households,amount,100000000,central,349,64698069424,,,,register classes by household type; fitted within the top class
+2023,households,group,top 10%,list,816290,,58.94,686309,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,group,top 5%,list,408145,,47.14,1044033,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,group,top 1%,list,81629,,28.96,2937636,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,group,top 0.1%,list,8163,,15.78,19496455,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,group,top 0.01%,list,816,,7.03,86702204,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,amount,500000,list,1357800,1324779219532,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,amount,1000000,list,434600,942548292558,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,amount,2000000,list,148826,692267334819,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,amount,5000000,list,35716,478978601428,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,amount,10000000,list,12226,375754568206,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,amount,50000000,list,1903,175696902742,,,,the richest 0.1% of households raised to the Quote 500's level
+2023,households,amount,100000000,list,654,120782085195,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,group,top 10%,central,1393991,,56.13,417860,,register classes by household type; fitted within the top class
+2024,adults,group,top 5%,central,696996,,43.79,641981,,register classes by household type; fitted within the top class
+2024,adults,group,top 1%,central,139399,,24.95,1788439,,register classes by household type; fitted within the top class
+2024,adults,group,top 0.1%,central,13940,,11.23,8019033,,register classes by household type; fitted within the top class
+2024,adults,group,top 0.01%,central,1394,,5.08,36109432,,register classes by household type; fitted within the top class
+2024,adults,amount,500000,central,1038322,932952291146,,,,register classes by household type; fitted within the top class
+2024,adults,amount,1000000,central,342807,638866769081,,,,register classes by household type; fitted within the top class
+2024,adults,amount,2000000,central,116901,441370031715,,,,register classes by household type; fitted within the top class
+2024,adults,amount,5000000,central,28723,271307234628,,,,register classes by household type; fitted within the top class
+2024,adults,amount,10000000,central,9900,188057141707,,,,register classes by household type; fitted within the top class
+2024,adults,amount,50000000,central,851,80709635506,,,,register classes by household type; fitted within the top class
+2024,adults,amount,100000000,central,292,56185287254,,,,register classes by household type; fitted within the top class
+2024,adults,group,top 10%,list,1393991,,58.56,417860,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,group,top 5%,list,696996,,46.91,641981,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,group,top 1%,list,139399,,29.12,1788439,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,group,top 0.1%,list,13940,,15.72,11167119,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,group,top 0.01%,list,1394,,7.19,54164148,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,amount,500000,list,1038322,1101828516767,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,amount,1000000,list,342807,807742994702,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,amount,2000000,list,116901,610246257335,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,amount,5000000,list,28723,440183460248,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,amount,10000000,list,15919,340395127881,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,amount,50000000,list,1572,149722236417,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,adults,amount,100000000,list,544,104151363304,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,group,top 10%,central,826240,,57.33,707301,,register classes by household type; fitted within the top class
+2024,households,group,top 5%,central,413120,,45.03,1084854,,register classes by household type; fitted within the top class
+2024,households,group,top 1%,central,82624,,25.87,3106007,,register classes by household type; fitted within the top class
+2024,households,group,top 0.1%,central,8262,,11.74,13985138,,register classes by household type; fitted within the top class
+2024,households,group,top 0.01%,central,826,,5.35,63364534,,register classes by household type; fitted within the top class
+2024,households,amount,500000,central,1432100,1290816196729,,,,register classes by household type; fitted within the top class
+2024,households,amount,1000000,central,465900,884256190000,,,,register classes by household type; fitted within the top class
+2024,households,amount,2000000,central,162053,614100538263,,,,register classes by household type; fitted within the top class
+2024,households,amount,5000000,central,39851,379963638467,,,,register classes by household type; fitted within the top class
+2024,households,amount,10000000,central,13797,264611592760,,,,register classes by household type; fitted within the top class
+2024,households,amount,50000000,central,1192,114710527132,,,,register classes by household type; fitted within the top class
+2024,households,amount,100000000,central,414,80170245952,,,,register classes by household type; fitted within the top class
+2024,households,group,top 10%,list,826240,,59.69,707301,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,group,top 5%,list,413120,,48.08,1084854,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,group,top 1%,list,82624,,29.98,3106007,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,group,top 0.1%,list,8262,,16.64,13985138,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,group,top 0.01%,list,826,,7.58,95046801,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,amount,500000,list,1432100,1459692422349,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,amount,1000000,list,465900,1053132415621,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,amount,2000000,list,162053,782976763884,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,amount,5000000,list,39851,548839864088,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,amount,10000000,list,13797,433487818380,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,amount,50000000,list,2197,212281443893,,,,the richest 0.1% of households raised to the Quote 500's level
+2024,households,amount,100000000,list,769,148274158035,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,group,top 10%,central,1403695,,53.41,462471,,register classes by household type; fitted within the top class
+2025,adults,group,top 5%,central,701848,,40.93,701124,,register classes by household type; fitted within the top class
+2025,adults,group,top 1%,central,140370,,22.34,1870617,,register classes by household type; fitted within the top class
+2025,adults,group,top 0.1%,central,14037,,9.45,7901128,,register classes by household type; fitted within the top class
+2025,adults,group,top 0.01%,central,1404,,4.01,33298339,,register classes by household type; fitted within the top class
+2025,adults,amount,500000,central,1230426,983453732149,,,,register classes by household type; fitted within the top class
+2025,adults,amount,1000000,central,383528,641952398369,,,,register classes by household type; fitted within the top class
+2025,adults,amount,2000000,central,127271,423509662092,,,,register classes by household type; fitted within the top class
+2025,adults,amount,5000000,central,29131,244982347803,,,,register classes by household type; fitted within the top class
+2025,adults,amount,10000000,central,9630,162210394119,,,,register classes by household type; fitted within the top class
+2025,adults,amount,50000000,central,737,62630802319,,,,register classes by household type; fitted within the top class
+2025,adults,amount,100000000,central,245,41667667810,,,,register classes by household type; fitted within the top class
+2025,adults,group,top 10%,list,1403695,,55.61,462471,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,group,top 5%,list,701848,,43.71,701124,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,group,top 1%,list,140370,,26.0,1870617,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,group,top 0.1%,list,14037,,13.31,10998375,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,group,top 0.01%,list,1404,,5.73,49947509,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,amount,500000,list,1230426,1139494957121,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,amount,1000000,list,383528,797993623341,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,amount,2000000,list,127271,579550887064,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,amount,5000000,list,29131,401023572775,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,amount,10000000,list,15831,300459776588,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,amount,50000000,list,1403,119312595984,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,adults,amount,100000000,list,466,79314481315,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,group,top 10%,central,831810,,54.66,782937,,register classes by household type; fitted within the top class
+2025,households,group,top 5%,central,415905,,42.2,1190857,,register classes by household type; fitted within the top class
+2025,households,group,top 1%,central,83181,,23.22,3251776,,register classes by household type; fitted within the top class
+2025,households,group,top 0.1%,central,8318,,9.91,13906164,,register classes by household type; fitted within the top class
+2025,households,group,top 0.01%,central,832,,4.24,59064051,,register classes by household type; fitted within the top class
+2025,households,amount,500000,central,1728300,1411848290574,,,,register classes by household type; fitted within the top class
+2025,households,amount,1000000,central,547100,924211810000,,,,register classes by household type; fitted within the top class
+2025,households,amount,2000000,central,180097,613570173680,,,,register classes by household type; fitted within the top class
+2025,households,amount,5000000,central,41930,357747341396,,,,register classes by household type; fitted within the top class
+2025,households,amount,10000000,central,13963,238225577743,,,,register classes by household type; fitted within the top class
+2025,households,amount,50000000,central,1082,93103176131,,,,register classes by household type; fitted within the top class
+2025,households,amount,100000000,central,361,62237890674,,,,register classes by household type; fitted within the top class
+2025,households,group,top 10%,list,831810,,56.8,782937,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,group,top 5%,list,415905,,44.92,1190857,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,group,top 1%,list,83181,,26.85,3251776,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,group,top 0.1%,list,8318,,14.16,13906164,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,group,top 0.01%,list,832,,6.06,88596076,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,amount,500000,list,1728300,1567889515547,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,amount,1000000,list,547100,1080253034972,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,amount,2000000,list,180097,769611398653,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,amount,5000000,list,41930,513788566369,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,amount,10000000,list,13963,394266802715,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,amount,50000000,list,2054,176844979143,,,,the richest 0.1% of households raised to the Quote 500's level
+2025,households,amount,100000000,list,686,118141690034,,,,the richest 0.1% of households raised to the Quote 500's level

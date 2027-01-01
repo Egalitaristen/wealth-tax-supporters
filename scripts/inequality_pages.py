@@ -136,7 +136,8 @@ def full_country(slug, c, wid):
                   about=c["kind"], source=c["source"], url=c["url"], licence=c["licence"], caveats=c["caveats"], definitions=c["definitions"],
                   removed=c.get("removed", "") if c["narrow"].get(year) else "", ranking=c.get("ranking", ""), latest=int(latest),
                   modelled_note=c.get("model_note", ""), wid_then=wid_then(slug, c.get("wid_year"), history),
-                  source_unit=c.get("source_unit", ""), split_note=c.get("split_note", ""))
+                  source_unit=c.get("source_unit", ""), split_note=c.get("split_note", ""),
+                  wid_note=c.get("wid_note", ""))
     return summary, detail
 
 
