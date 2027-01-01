@@ -137,7 +137,7 @@ def full_country(slug, c, wid):
                    bottom_half=round(sum(shares[:5]), 2), top10=round(shares[9], 2))
     detail = dict(means=[round(m) for m in means], shares=[round(s, 3) for s in shares], ranges=ranges, steps=steps, how_kind=how_kind,
                   start_total_m=est["1"]["start_total_m"] if "1" in est else None, start=est["1"]["start"] if "1" in est else None,
-                  published=[t[1] for t in c["years"][year]], history=history, parts=parts(slug, means, c["unit"], means[9] - c["years"][year][9][1] if c.get("script") == "brazil_tenths" else 0)
+                  published=[t[1] for t in c["years"][year]], history=history, parts=parts(slug, means, c["unit"], means[9] - c["years"][year][9][1] if c.get("fitted_top") else 0)
                   if kind == "model" else None,
                   about=c["kind"], source=c["source"], url=c["url"], licence=c["licence"], caveats=c["caveats"], definitions=c["definitions"],
                   removed=c.get("removed", "") if c["narrow"].get(year) else "", ranking=c.get("ranking", ""), latest=int(latest),

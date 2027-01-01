@@ -28,7 +28,6 @@ year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
 2025,adults,amount,50000000,central,12853,2759229544951,,,,fitted
 2025,adults,amount,100000000,central,5109,2361239140594,,,,fitted
 2025,adults,amount,500000000,central,600,1723700000000,,,,fitted
-2025,adults,amount,1000000000,central,600,1423700000000,,,,fitted
 2025,households,group,top 10%,low,7956164,,61.34,553062,6491,budget survey model
 2025,households,group,top 10%,list,7956164,,64.77,553062,6491,budget survey model plus the Forbes list
 2025,households,group,top 10%,central,7956164,,67.84,553062,,"model, with the richest 1% fitted"

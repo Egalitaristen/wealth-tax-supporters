@@ -313,39 +313,10 @@ def run(homes, persons, holders, table, default):
             part["overdue debt"] = np.bincount(home_of, weights=in_default * each, minlength=n)
             net = sum(part[a] for a in ASSETS) - sum(part[d] for d in DEBTS)
             for unit, size in sizes.items():
-                tally(sums[unit], net / size, w * size, w, net, owner, {**part, **by_kind, "yearly income": income})
+                per_adult.tally(sums[unit], net / size, w * size, w, net, owner, {**part, **by_kind, "yearly income": income}, TOPS, LINES)
             sums["households"]["in default"] += (w[home_of] * in_default).sum()
         out[name] = {unit: {k: v / DRAWS for k, v in s.items()} for unit, s in sums.items()}
     return out, total_w
-
-
-def tally(sums, value, weight, w, net, owner, parts):
-    """Add one draw to the sums of one unit: `value` is each unit's net worth and `weight` the units standing at each household record."""
-    order = np.argsort(value, kind="stable")
-    below = np.cumsum(weight[order]) - weight[order] / 2
-    total = weight.sum()
-    tenth = np.empty(len(value), dtype=int)
-    tenth[order] = np.minimum((10 * below / total).astype(int), 9)
-    count = lambda x: np.bincount(tenth, weights=x, minlength=10)
-    for key, held in parts.items():
-        sums[key] += count(w * held)
-    sums["owners"] += count(weight * owner)
-    sums["net worth"] += count(w * net)
-    sums["units"] += count(weight)
-    sums["records"] += count(np.ones(len(value)))
-    sums["below zero"] += count(weight * (net < 0))
-    sums["median"] += value[order][np.searchsorted(below, total / 2)]
-    ranked, standing = value[order], weight[order]
-    for name, part in TOPS.items():
-        held, lowest = per_adult.between(ranked, standing, [1 - part, 1.0])
-        sums[f"held {name}"] += held[0]
-        sums[f"begins {name}"] += lowest[0]
-        sums[f"records {name}"] += (value >= lowest[0]).sum()
-    for line in LINES:
-        over = value > line
-        sums[f"above {line}"] += weight[over].sum()
-        sums[f"excess {line}"] += ((value - line) * weight)[over].sum()
-        sums[f"records {line}"] += over.sum()
 
 
 def main():

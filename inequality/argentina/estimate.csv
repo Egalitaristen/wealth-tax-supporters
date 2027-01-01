@@ -1,0 +1,165 @@
+year,unit,group,measure,step,deepest,central,shallowest
+2026,adults,tenth 1,amount,"Household survey model, split among adults",-2429507,-2429507,-2429507
+2026,adults,tenth 1,amount,Homes and vehicles valued higher or lower,-168474,0,110800
+2026,adults,tenth 1,amount,Debts shared out differently,-103260,0,173350
+2026,adults,tenth 1,amount,Only banks' loans,0,0,646475
+2026,adults,tenth 1,amount,"Savings shared by income, not by deposit sizes",0,0,577525
+2026,adults,tenth 1,amount,"Holdings abroad halved, spread wider or as declared",0,0,0
+2026,adults,tenth 1,amount,Our estimate,-2701241,-2429507,-921357
+2026,adults,tenth 1,percent of all net wealth,Our estimate,-0.372,-0.334,-0.127
+2026,adults,tenth 2,amount,"Household survey model, split among adults",1743311,1743311,1743311
+2026,adults,tenth 2,amount,Homes and vehicles valued higher or lower,-501587,0,461485
+2026,adults,tenth 2,amount,Debts shared out differently,-99113,0,81629
+2026,adults,tenth 2,amount,Only banks' loans,0,0,232854
+2026,adults,tenth 2,amount,"Savings shared by income, not by deposit sizes",0,0,904200
+2026,adults,tenth 2,amount,"Holdings abroad halved, spread wider or as declared",0,0,0
+2026,adults,tenth 2,amount,Our estimate,1142611,1743311,3423479
+2026,adults,tenth 2,percent of all net wealth,Our estimate,0.157,0.24,0.47
+2026,adults,tenth 3,amount,"Household survey model, split among adults",12261842,12261842,12261842
+2026,adults,tenth 3,amount,Homes and vehicles valued higher or lower,-3337563,0,3194639
+2026,adults,tenth 3,amount,Debts shared out differently,-43240,0,29012
+2026,adults,tenth 3,amount,Only banks' loans,0,0,367981
+2026,adults,tenth 3,amount,"Savings shared by income, not by deposit sizes",0,0,615919
+2026,adults,tenth 3,amount,"Holdings abroad halved, spread wider or as declared",-49015,0,44102
+2026,adults,tenth 3,amount,Our estimate,8832024,12261842,16513495
+2026,adults,tenth 3,percent of all net wealth,Our estimate,1.223,1.689,2.262
+2026,adults,tenth 4,amount,"Household survey model, split among adults",22509584,22509584,22509584
+2026,adults,tenth 4,amount,Homes and vehicles valued higher or lower,-5831370,0,5701056
+2026,adults,tenth 4,amount,Debts shared out differently,-10827,0,8192
+2026,adults,tenth 4,amount,Only banks' loans,0,0,324448
+2026,adults,tenth 4,amount,"Savings shared by income, not by deposit sizes",0,0,421387
+2026,adults,tenth 4,amount,"Holdings abroad halved, spread wider or as declared",-373151,0,595777
+2026,adults,tenth 4,amount,Our estimate,16294236,22509584,29560444
+2026,adults,tenth 4,percent of all net wealth,Our estimate,2.262,3.097,4.029
+2026,adults,tenth 5,amount,"Household survey model, split among adults",31226073,31226073,31226073
+2026,adults,tenth 5,amount,Homes and vehicles valued higher or lower,-7832820,0,7801698
+2026,adults,tenth 5,amount,Debts shared out differently,-28447,0,7899
+2026,adults,tenth 5,amount,Only banks' loans,0,0,374424
+2026,adults,tenth 5,amount,"Savings shared by income, not by deposit sizes",0,0,771187
+2026,adults,tenth 5,amount,"Holdings abroad halved, spread wider or as declared",-816855,0,1417046
+2026,adults,tenth 5,amount,Our estimate,22547951,31226073,41598327
+2026,adults,tenth 5,percent of all net wealth,Our estimate,3.141,4.298,5.646
+2026,adults,tenth 6,amount,"Household survey model, split among adults",39899106,39899106,39899106
+2026,adults,tenth 6,amount,Homes and vehicles valued higher or lower,-9831639,0,9804284
+2026,adults,tenth 6,amount,Debts shared out differently,-26149,0,34696
+2026,adults,tenth 6,amount,Only banks' loans,0,0,373276
+2026,adults,tenth 6,amount,"Savings shared by income, not by deposit sizes",0,0,1148557
+2026,adults,tenth 6,amount,"Holdings abroad halved, spread wider or as declared",-1180253,0,2356160
+2026,adults,tenth 6,amount,Our estimate,28861065,39899106,53616079
+2026,adults,tenth 6,percent of all net wealth,Our estimate,4.033,5.49,7.241
+2026,adults,tenth 7,amount,"Household survey model, split among adults",50939490,50939490,50939490
+2026,adults,tenth 7,amount,Homes and vehicles valued higher or lower,-12304572,0,12325903
+2026,adults,tenth 7,amount,Debts shared out differently,-17305,0,4801
+2026,adults,tenth 7,amount,Only banks' loans,0,0,430868
+2026,adults,tenth 7,amount,"Savings shared by income, not by deposit sizes",0,0,1663820
+2026,adults,tenth 7,amount,"Holdings abroad halved, spread wider or as declared",-2409569,0,4126269
+2026,adults,tenth 7,amount,Our estimate,36208044,50939490,69491151
+2026,adults,tenth 7,percent of all net wealth,Our estimate,5.088,7.012,9.328
+2026,adults,tenth 8,amount,"Household survey model, split among adults",65705631,65705631,65705631
+2026,adults,tenth 8,amount,Homes and vehicles valued higher or lower,-15684882,0,15650183
+2026,adults,tenth 8,amount,Debts shared out differently,-30553,0,39789
+2026,adults,tenth 8,amount,Only banks' loans,0,0,420868
+2026,adults,tenth 8,amount,"Savings shared by income, not by deposit sizes",0,0,1897855
+2026,adults,tenth 8,amount,"Holdings abroad halved, spread wider or as declared",-3437331,0,5248109
+2026,adults,tenth 8,amount,Our estimate,46552865,65705631,88962435
+2026,adults,tenth 8,percent of all net wealth,Our estimate,6.584,9.047,11.87
+2026,adults,tenth 9,amount,"Household survey model, split among adults",95442569,95442569,95442569
+2026,adults,tenth 9,amount,Homes and vehicles valued higher or lower,-21743582,0,21703289
+2026,adults,tenth 9,amount,Debts shared out differently,-13239,0,93190
+2026,adults,tenth 9,amount,Only banks' loans,0,0,522283
+2026,adults,tenth 9,amount,"Savings shared by income, not by deposit sizes",0,0,1332934
+2026,adults,tenth 9,amount,"Holdings abroad halved, spread wider or as declared",-6307780,0,8633999
+2026,adults,tenth 9,amount,Our estimate,67377968,95442569,127728264
+2026,adults,tenth 9,percent of all net wealth,Our estimate,9.653,13.145,16.842
+2026,adults,tenth 10,amount,"Household survey model, split among adults",355766751,355766751,355766751
+2026,adults,tenth 10,amount,People on the Forbes list,35237720,35237720,35237720
+2026,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",18088742,18088742,18088742
+2026,adults,tenth 10,amount,Homes and vehicles valued higher or lower,-37147117,0,37634631
+2026,adults,tenth 10,amount,Debts shared out differently,-150247,0,89563
+2026,adults,tenth 10,amount,Only banks' loans,0,0,595624
+2026,adults,tenth 10,amount,"Savings shared by income, not by deposit sizes",-9263969,0,0
+2026,adults,tenth 10,amount,"Holdings abroad halved, spread wider or as declared",-81239233,0,14513798
+2026,adults,tenth 10,amount,Our estimate,281292647,409093213,461926829
+2026,adults,tenth 10,percent of all net wealth,Our estimate,46.988,56.314,59.276
+2026,households,tenth 1,amount,Household survey model,-5012306,-5012306,-5012306
+2026,households,tenth 1,amount,Homes and vehicles valued higher or lower,-339964,0,222647
+2026,households,tenth 1,amount,Debts shared out differently,-222349,0,374353
+2026,households,tenth 1,amount,Only banks' loans,0,0,1321758
+2026,households,tenth 1,amount,"Savings shared by income, not by deposit sizes",0,0,1114196
+2026,households,tenth 1,amount,"Holdings abroad halved, spread wider or as declared",0,0,0
+2026,households,tenth 1,amount,Our estimate,-5574619,-5012306,-1979352
+2026,households,tenth 1,percent of all net wealth,Our estimate,-0.376,-0.338,-0.133
+2026,households,tenth 2,amount,Household survey model,1387303,1387303,1387303
+2026,households,tenth 2,amount,Homes and vehicles valued higher or lower,-369698,0,348260
+2026,households,tenth 2,amount,Debts shared out differently,-149498,0,119756
+2026,households,tenth 2,amount,Only banks' loans,0,0,266282
+2026,households,tenth 2,amount,"Savings shared by income, not by deposit sizes",0,0,1149930
+2026,households,tenth 2,amount,"Holdings abroad halved, spread wider or as declared",0,0,0
+2026,households,tenth 2,amount,Our estimate,868107,1387303,3271531
+2026,households,tenth 2,percent of all net wealth,Our estimate,0.059,0.094,0.22
+2026,households,tenth 3,amount,Household survey model,17035761,17035761,17035761
+2026,households,tenth 3,amount,Homes and vehicles valued higher or lower,-4162796,0,3982019
+2026,households,tenth 3,amount,Debts shared out differently,-205351,0,167475
+2026,households,tenth 3,amount,Only banks' loans,0,0,681627
+2026,households,tenth 3,amount,"Savings shared by income, not by deposit sizes",0,0,769714
+2026,households,tenth 3,amount,"Holdings abroad halved, spread wider or as declared",0,0,0
+2026,households,tenth 3,amount,Our estimate,12667614,17035761,22636596
+2026,households,tenth 3,percent of all net wealth,Our estimate,0.856,1.148,1.519
+2026,households,tenth 4,amount,Household survey model,48953631,48953631,48953631
+2026,households,tenth 4,amount,Homes and vehicles valued higher or lower,-12427991,0,11988586
+2026,households,tenth 4,amount,Debts shared out differently,-25931,0,21313
+2026,households,tenth 4,amount,Only banks' loans,0,0,676171
+2026,households,tenth 4,amount,"Savings shared by income, not by deposit sizes",0,0,385848
+2026,households,tenth 4,amount,"Holdings abroad halved, spread wider or as declared",0,0,0
+2026,households,tenth 4,amount,Our estimate,36499709,48953631,62025549
+2026,households,tenth 4,percent of all net wealth,Our estimate,2.482,3.3,4.145
+2026,households,tenth 5,amount,Household survey model,73993868,73993868,73993868
+2026,households,tenth 5,amount,Homes and vehicles valued higher or lower,-18841861,0,18724786
+2026,households,tenth 5,amount,Debts shared out differently,-7907,0,21693
+2026,households,tenth 5,amount,Only banks' loans,0,0,646509
+2026,households,tenth 5,amount,"Savings shared by income, not by deposit sizes",0,0,954916
+2026,households,tenth 5,amount,"Holdings abroad halved, spread wider or as declared",0,0,0
+2026,households,tenth 5,amount,Our estimate,55144100,73993868,94341772
+2026,households,tenth 5,percent of all net wealth,Our estimate,3.762,4.984,6.269
+2026,households,tenth 6,amount,Household survey model,98393625,98393625,98393625
+2026,households,tenth 6,amount,Homes and vehicles valued higher or lower,-23939942,0,23962357
+2026,households,tenth 6,amount,Debts shared out differently,-17291,0,14514
+2026,households,tenth 6,amount,Only banks' loans,0,0,743101
+2026,households,tenth 6,amount,"Savings shared by income, not by deposit sizes",0,0,1253245
+2026,households,tenth 6,amount,"Holdings abroad halved, spread wider or as declared",-4531899,0,8416386
+2026,households,tenth 6,amount,Our estimate,69904493,98393625,132783228
+2026,households,tenth 6,percent of all net wealth,Our estimate,4.805,6.633,8.749
+2026,households,tenth 7,amount,Household survey model,119642347,119642347,119642347
+2026,households,tenth 7,amount,Homes and vehicles valued higher or lower,-29024463,0,28978987
+2026,households,tenth 7,amount,Debts shared out differently,-18904,0,32151
+2026,households,tenth 7,amount,Only banks' loans,0,0,815168
+2026,households,tenth 7,amount,"Savings shared by income, not by deposit sizes",0,0,1546921
+2026,households,tenth 7,amount,"Holdings abroad halved, spread wider or as declared",-5510564,0,10233905
+2026,households,tenth 7,amount,Our estimate,85088416,119642347,161249479
+2026,households,tenth 7,percent of all net wealth,Our estimate,5.868,8.059,10.566
+2026,households,tenth 8,amount,Household survey model,145711051,145711051,145711051
+2026,households,tenth 8,amount,Homes and vehicles valued higher or lower,-34972488,0,35142124
+2026,households,tenth 8,amount,Debts shared out differently,-48626,0,38230
+2026,households,tenth 8,amount,Only banks' loans,0,0,969316
+2026,households,tenth 8,amount,"Savings shared by income, not by deposit sizes",0,0,2451361
+2026,households,tenth 8,amount,"Holdings abroad halved, spread wider or as declared",-6711271,0,12463789
+2026,households,tenth 8,amount,Our estimate,103978666,145711051,196775871
+2026,households,tenth 8,percent of all net wealth,Our estimate,7.21,9.82,12.82
+2026,households,tenth 9,amount,Household survey model,190888074,190888074,190888074
+2026,households,tenth 9,amount,Homes and vehicles valued higher or lower,-44964442,0,44878979
+2026,households,tenth 9,amount,Debts shared out differently,-10065,0,30794
+2026,households,tenth 9,amount,Only banks' loans,0,0,1197330
+2026,households,tenth 9,amount,"Savings shared by income, not by deposit sizes",0,0,3076097
+2026,households,tenth 9,amount,"Holdings abroad halved, spread wider or as declared",-8792038,0,16328071
+2026,households,tenth 9,amount,Our estimate,137121529,190888074,256399345
+2026,households,tenth 9,percent of all net wealth,Our estimate,9.584,12.859,16.542
+2026,households,tenth 10,amount,Household survey model,694733081,694733081,694733081
+2026,households,tenth 10,amount,People on the Forbes list,72525044,72525044,72525044
+2026,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",25498272,25498272,25498272
+2026,households,tenth 10,amount,Homes and vehicles valued higher or lower,-66398340,0,67567598
+2026,households,tenth 10,amount,Debts shared out differently,0,0,350282
+2026,households,tenth 10,amount,Only banks' loans,0,0,1628017
+2026,households,tenth 10,amount,"Savings shared by income, not by deposit sizes",-12396260,0,0
+2026,households,tenth 10,amount,"Holdings abroad halved, spread wider or as declared",-169614678,0,25533393
+2026,households,tenth 10,amount,Our estimate,544347119,792756397,887835687
+2026,households,tenth 10,percent of all net wealth,Our estimate,44.077,53.441,56.246

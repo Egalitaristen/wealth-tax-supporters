@@ -261,3 +261,33 @@ def above(values, number, line):
     """Adults with more than `line`, and how much they hold beyond it."""
     over = values > line
     return number[over].sum(), ((values[over] - line) * number[over]).sum()
+
+
+def tally(sums, value, weight, w, net, owner, parts, tops, lines):
+    """Add one draw of a model to the sums of one unit: `value` is each unit's net worth and `weight` the units standing at each household
+    record, whose household weight is `w`, net worth `net` and holdings `parts`. `tops` are the richest groups and `lines` the round amounts."""
+    order = np.argsort(value, kind="stable")
+    below = np.cumsum(weight[order]) - weight[order] / 2
+    total = weight.sum()
+    tenth = np.empty(len(value), dtype=int)
+    tenth[order] = np.minimum((10 * below / total).astype(int), 9)
+    count = lambda x: np.bincount(tenth, weights=x, minlength=10)
+    for key, held in parts.items():
+        sums[key] += count(w * held)
+    sums["owners"] += count(weight * owner)
+    sums["net worth"] += count(w * net)
+    sums["units"] += count(weight)
+    sums["records"] += count(np.ones(len(value)))
+    sums["below zero"] += count(weight * (net < 0))
+    sums["median"] += value[order][np.searchsorted(below, total / 2)]
+    ranked, standing = value[order], weight[order]
+    for name, part in tops.items():
+        held, lowest = between(ranked, standing, [1 - part, 1.0])
+        sums[f"held {name}"] += held[0]
+        sums[f"begins {name}"] += lowest[0]
+        sums[f"records {name}"] += (value >= lowest[0]).sum()
+    for line in lines:
+        over = value > line
+        sums[f"above {line}"] += weight[over].sum()
+        sums[f"excess {line}"] += ((value - line) * weight)[over].sum()
+        sums[f"records {line}"] += over.sum()
