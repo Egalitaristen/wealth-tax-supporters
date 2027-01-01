@@ -5,7 +5,7 @@ WID ranks adults with a couple's wealth split equally; ours are households, borr
 | Share of all net wealth | Ours, 2024 | WID, 2025 |
 |---|---|---|
 | Poorest tenth | -0.50% (-1.22% to -0.29%) | -1.54% |
-| Second tenth | +0.14% (+0.02% to +0.56%) | +0.21% |
+| Second tenth | +0.14% (+0.03% to +0.56%) | +0.21% |
 | Richest tenth | | 70.2% |
 
 ## WID's series is filled in

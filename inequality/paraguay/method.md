@@ -7,7 +7,7 @@ verifies them.
 | Percent of an average household's wealth, 2024 | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest tenth | -24.3 | **-13.8** | -2.8 |
-| Second tenth | -2.7 | **-0.1** | +2.7 |
+| Second tenth | -2.7 | **+0.2** | +2.7 |
 
 As a share of all net wealth the poorest tenth holds **-1.38%** (-2.43% to -0.28%).
 

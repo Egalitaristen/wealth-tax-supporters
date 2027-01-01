@@ -253,32 +253,6 @@
    "The very rich are not added."
   ]
  },
- "mexico": {
-  "name": "Mexico",
-  "currency": "MXN",
-  "unit": "households",
-  "kind": "A sample survey of households in private dwellings, run in 2019 and 2023",
-  "computed": true,
-  "source": "INEGI and Banco de México, National Survey of Household Finances, ENFIH (our tabulation of the public records)",
-  "url": "https://www.inegi.org.mx/programas/enfih/2023/",
-  "licence": "Source: INEGI. Free to use with the source credited; the analysis is ours, not INEGI's",
-  "definitions": {
-   "Homes": "Counted, at what the household says it would sell for; other property too",
-   "Bank deposits": "Counted, informal savings included",
-   "Debt": "Home, card, payroll, personal, vehicle, business, private and other loans the household reports",
-   "Cars and household goods": "Vehicles counted; household goods left out",
-   "Pensions": "Retirement accounts (Afore) not counted",
-   "Business shares": "Investment funds and a business of one's own counted",
-   "Cash": "Cash kept at home counted as informal savings",
-   "Source type": "Sample survey"
-  },
-  "caveats": [
-   "INEGI's own net worth also counts retirement accounts, life insurance and household goods, which ours leaves out.",
-   "Households report about half of the credit lenders have out. Each tenth is given its share of the debt that is reported.",
-   "A few balances more than ten times the amount lent are replaced by the amount lent; the deep end keeps them.",
-   "The very rich are thinly covered and are not added."
-  ]
- },
  "brazil": {
   "name": "Brazil",
   "currency": "BRL",

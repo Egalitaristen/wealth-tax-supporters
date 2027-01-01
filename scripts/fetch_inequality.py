@@ -228,15 +228,13 @@ def russia():
 
 
 def mexico():
-    """Mexico's household finance survey (ENFIH), 2019 and 2023: tenths of net worth on our standard, ranked from INEGI's public records by
-    scripts/enfih_tenths.py (inequality/mexico/figures.csv). The records themselves are not in the repository."""
-    with open(OUT.parent / "mexico" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(int(r["year"]), r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"].startswith("ENFIH-")}
-    for year in (2019, 2023):
-        totals = [value[(year, f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-        for t in range(1, 11):
-            yield row("mexico", year, t, round(value[(year, f"tenth {t}", "households")]), value[(year, f"tenth {t}", "net worth")],
-                      100 * totals[t - 1] / sum(totals), totals[t - 1])
+    """Mexico's household finance survey (ENFIH), 2019 and 2023: tenths of adults, tabulated from INEGI's public records by
+    scripts/dossier_mexico.py, with the Forbes billionaires added to the richest tenth (scripts/mexico_tenths.py). The records themselves are not
+    in the repository. The households column holds the number of adults."""
+    import mexico_tenths
+    for year, tenths in mexico_tenths.results(mexico_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("mexico", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def brazil():

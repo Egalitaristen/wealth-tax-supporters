@@ -6,7 +6,7 @@ figures; `check.py` verifies them.
 | Percent of an average household's wealth, 2023 | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest tenth | -11.6 | **-5.9** | -2.5 |
-| Second tenth | -0.2 | **+1.2** | +5.9 |
+| Second tenth | 0.0 | **+1.2** | +5.9 |
 
 As a share of all net wealth the poorest tenth holds **-0.59%** (-1.16% to -0.25%).
 
