@@ -2,7 +2,8 @@
 
 On household records both can be had. Here the records are first boiled down to what Statistics Norway publishes (household tenths and top groups;
 households by type in each quarter, with their median wealth), then run through per_adult.py, and the result is set beside the figures counted
-straight from the records. Only totals are printed.
+straight from the records. The same is done for the way Canada's tables are converted, and Great Britain's (scripts/uk_tenths.py). Only totals
+are printed.
 
 Records, not in this repository: Italy, Banca d'Italia SHIW 2022 ("ind22_ascii.zip"); Mexico, INEGI ENFIH 2019 and 2023 (the folder holding the
 2023 and 2019 folders that scripts/enfih_tenths.py reads).
@@ -16,6 +17,7 @@ import zipfile
 from pathlib import Path
 
 import per_adult
+import uk_tenths
 from per_adult import np
 
 ADULT = 20
@@ -156,6 +158,54 @@ def emulate_canada(rows, shift=0.05):
     return truth, per_adult.summary(values, counts), modelled, larger
 
 
+def emulate_britain(rows, pension_age=66):
+    """The same, from what Britain's statistics office publishes: the mean of each household tenth (no medians, no limits), households by type
+    with their quarter points, and households and people by age in money bands of wealth. The bands are set where Britain's stand in 2020-22."""
+    rows = sorted(rows, key=lambda r: r[1])
+    weight = np.array([r[0] for r in rows], dtype=float)
+    wealth = np.array([r[1] for r in rows], dtype=float)
+    size = np.array([max(1, sum(a >= ADULT for _, a in r[2])) for r in rows], dtype=float)
+    number = weight.sum()
+    order = np.argsort(wealth / size, kind="stable")
+    truth = per_adult.summary((wealth / size)[order], (weight * size)[order])
+
+    def kind(members):
+        partners = [a for r, a in members if r in ("head", "spouse")]
+        children = [a for r, a in members if r == "child"]
+        couple = sum(r == "spouse" for r, _ in members) == 1
+        if any(r == "other" for r, _ in members) or sum(r == "spouse" for r, _ in members) > 1:
+            return "other or two or more households"
+        if children:
+            grown = "dependent" if min(children) < 18 else "non-dependent"
+            return f"{'couple' if couple else 'lone parent'}, {grown} children"
+        old = sum(a >= pension_age for a in partners)
+        if not couple:
+            return f"single, {'over' if old else 'under'} pension age"
+        return ("couple, both under pension age", "couple, one over pension age", "couple, both over pension age")[old]
+
+    kinds = np.array([kind(r[2]) for r in rows])
+    end = np.cumsum(weight)
+    means, held = [], []
+    for k in range(10):
+        inside = np.clip(np.minimum(end, number * (k + 1) / 10) - np.maximum(end - weight, number * k / 10), 0, None)
+        means.append((inside * wealth).sum() / inside.sum())
+    types = {t: (weight[kinds == t].sum(), *(quantile(wealth[kinds == t], weight[kinds == t], q) for q in (0.25, 0.5, 0.75)))
+             for t in uk_tenths.TYPES if (kinds == t).any()}
+    limits = [quantile(wealth, weight, q) for q in (0.12, 0.28, 0.42, 0.52, 0.67, 0.87)]
+    band = np.searchsorted(limits, wealth, side="right")
+    people = [0.0] * 7
+    for low, high, part in ((16, 25, 5 / 9), (25, 35, 1), (35, 45, 1), (45, 55, 1), (55, 65, 1), (65, 200, 1)):
+        aged = weight * np.array([sum(low <= a < high for _, a in r[2]) for r in rows])
+        for b in range(7):  # the office prints whole per cents
+            people[b] += round(100 * aged[band == b].sum() / aged.sum()) / 100 * aged.sum() * part
+    per_band = [people[b] / weight[band == b].sum() for b in range(7)]
+    floor = quantile(wealth, weight, 0.9) / means[9]
+    keep, uk_tenths.BANDS = uk_tenths.BANDS, tuple(limits)
+    adults, households, extra = uk_tenths.model(means, means, floor, number, types, per_band)
+    uk_tenths.BANDS = keep
+    return truth, per_adult.summary(*adults), per_adult.summary(wealth, weight), per_adult.summary(*households), extra
+
+
 def main():
     italian, mexican = sys.argv[1], sys.argv[2]
     for label, rows in (("Italy 2022", italy(italian)), ("Mexico 2023", mexico(mexican, 2023)), ("Mexico 2019", mexico(mexican, 2019))):
@@ -169,6 +219,11 @@ def main():
         truth, home, modelled, larger = emulate_canada(rows[label]())
         print(f"as for Canada ({larger:.2f} adults in a household of two or more)")
         for name, result in (("counted per adult (truth)", truth), ("per_adult.py, by type and age", modelled)):
+            print(f"{name:34}" + "".join(f"{result[c][0]:13.2f}" for c in COLUMNS))
+        truth, modelled, home, rebuilt, extra = emulate_britain(rows[label]())
+        print("as for Great Britain (further adults in open types, by band: " + " ".join(f"{e:.1f}" for e in extra) + ")")
+        for name, result in (("counted per adult (truth)", truth), ("uk_tenths.py", modelled), ("households, counted", home),
+                             ("households, from the tenth means", rebuilt)):
             print(f"{name:34}" + "".join(f"{result[c][0]:13.2f}" for c in COLUMNS))
 
 

@@ -1,0 +1,415 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2007,adults,group,top 10%,central,4382542,,51.25,251276,,survey with businesses and rich list added; the tail is fitted
+2007,adults,group,top 5%,central,2191271,,40.21,342065,,survey with businesses and rich list added; the tail is fitted
+2007,adults,group,top 1%,central,438254,,26.25,757080,,survey with businesses and rich list added; the tail is fitted
+2007,adults,group,top 0.1%,central,43825,,16.56,4304536,,survey with businesses and rich list added; the tail is fitted
+2007,adults,group,top 0.01%,central,4383,,10.52,27337173,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,250000,central,4426475,1865814926901,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,500000,central,963506,1348089404838,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,1000000,central,278802,1100168037457,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,2000000,central,113274,927311398534,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,5000000,central,36498,740445168234,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,10000000,central,15391,624540439735,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,50000000,central,2058,420623929290,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,100000000,central,868,354782003063,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,amount,250000000,central,279,283288880073,,,,survey with businesses and rich list added; the tail is fitted
+2007,adults,group,top 10%,low,4382542,,40.86,251275,,survey alone; the tail is fitted
+2007,adults,group,top 5%,low,2191271,,27.47,341291,,survey alone; the tail is fitted
+2007,adults,group,top 1%,low,438254,,10.83,693474,,survey alone; the tail is fitted
+2007,adults,group,top 0.1%,low,43825,,2.82,1797234,,survey alone; the tail is fitted
+2007,adults,group,top 0.01%,low,4383,,0.73,4657779,,survey alone; the tail is fitted
+2007,adults,amount,250000,low,4426475,850779207448,,,,survey alone; the tail is fitted
+2007,adults,amount,500000,low,932216,336976155840,,,,survey alone; the tail is fitted
+2007,adults,amount,1000000,low,174686,126450389135,,,,survey alone; the tail is fitted
+2007,adults,amount,2000000,low,33624,47568703704,,,,survey alone; the tail is fitted
+2007,adults,amount,5000000,low,3700,12973617931,,,,survey alone; the tail is fitted
+2007,adults,amount,10000000,low,689,4855319688,,,,survey alone; the tail is fitted
+2007,households,group,top 10%,central,2458400,,51.9,473517,,survey with businesses and rich list added; the tail is fitted
+2007,households,group,top 5%,central,1229200,,40.29,639637,,survey with businesses and rich list added; the tail is fitted
+2007,households,group,top 1%,central,245840,,26.46,1235913,,survey with businesses and rich list added; the tail is fitted
+2007,households,group,top 0.1%,central,24584,,16.81,7849012,,survey with businesses and rich list added; the tail is fitted
+2007,households,group,top 0.01%,central,2458,,10.67,49847368,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,250000,central,6275066,2679148403418,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,500000,central,2187976,1773351016884,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,1000000,central,374906,1295212769046,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,2000000,central,133041,1088718023061,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,5000000,central,42886,869325384566,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,10000000,central,18085,733246550785,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,50000000,central,2412,493837116511,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,100000000,central,1017,416534828152,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,amount,250000000,central,328,332597558000,,,,survey with businesses and rich list added; the tail is fitted
+2007,households,group,top 10%,low,2458400,,41.65,473517,,survey alone; the tail is fitted
+2007,households,group,top 5%,low,1229200,,27.57,639630,,survey alone; the tail is fitted
+2007,households,group,top 1%,low,245840,,10.79,1231299,,survey alone; the tail is fitted
+2007,households,group,top 0.1%,low,24584,,2.8,3191081,,survey alone; the tail is fitted
+2007,households,group,top 0.01%,low,2458,,0.72,8270125,,survey alone; the tail is fitted
+2007,households,amount,250000,low,6275066,1664110805861,,,,survey alone; the tail is fitted
+2007,households,amount,500000,low,2187976,758313564249,,,,survey alone; the tail is fitted
+2007,households,amount,1000000,low,374906,280187914965,,,,survey alone; the tail is fitted
+2007,households,amount,2000000,low,74815,106287041269,,,,survey alone; the tail is fitted
+2007,households,amount,5000000,low,8235,28988738619,,,,survey alone; the tail is fitted
+2007,households,amount,10000000,low,1551,10848676076,,,,survey alone; the tail is fitted
+2009,adults,group,top 10%,central,4490692,,51.19,232873,,survey with businesses and rich list added; the tail is fitted
+2009,adults,group,top 5%,central,2245346,,40.52,321390,,survey with businesses and rich list added; the tail is fitted
+2009,adults,group,top 1%,central,449069,,26.99,702638,,survey with businesses and rich list added; the tail is fitted
+2009,adults,group,top 0.1%,central,44907,,17.61,4087123,,survey with businesses and rich list added; the tail is fitted
+2009,adults,group,top 0.01%,central,4491,,11.56,26848626,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,250000,central,3852657,1795973873792,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,500000,central,832666,1342468448630,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,1000000,central,253872,1120691420686,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,2000000,central,107016,959804200186,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,5000000,central,35060,782253210840,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,10000000,central,14890,670109836954,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,50000000,central,2095,467857058274,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,100000000,central,898,400785499742,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,amount,250000000,central,290,326646457536,,,,survey with businesses and rich list added; the tail is fitted
+2009,adults,group,top 10%,low,4490692,,39.95,232873,,survey alone; the tail is fitted
+2009,adults,group,top 5%,low,2245346,,26.83,320798,,survey alone; the tail is fitted
+2009,adults,group,top 1%,low,449069,,10.52,640347,,survey alone; the tail is fitted
+2009,adults,group,top 0.1%,low,44907,,2.74,1650941,,survey alone; the tail is fitted
+2009,adults,group,top 0.01%,low,4491,,0.71,4278641,,survey alone; the tail is fitted
+2009,adults,amount,250000,low,3852657,730733699316,,,,survey alone; the tail is fitted
+2009,adults,amount,500000,low,788226,283599801489,,,,survey alone; the tail is fitted
+2009,adults,amount,1000000,low,146233,106374888631,,,,survey alone; the tail is fitted
+2009,adults,amount,2000000,low,28229,39927587762,,,,survey alone; the tail is fitted
+2009,adults,amount,5000000,low,3106,10889614835,,,,survey alone; the tail is fitted
+2009,adults,amount,10000000,low,579,4075383875,,,,survey alone; the tail is fitted
+2009,households,group,top 10%,central,2472400,,51.35,440724,,survey with businesses and rich list added; the tail is fitted
+2009,households,group,top 5%,central,1236200,,40.32,595340,,survey with businesses and rich list added; the tail is fitted
+2009,households,group,top 1%,central,247240,,27.18,1150484,,survey with businesses and rich list added; the tail is fitted
+2009,households,group,top 0.1%,central,24724,,17.85,7439992,,survey with businesses and rich list added; the tail is fitted
+2009,households,group,top 0.01%,central,2472,,11.73,49646584,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,250000,central,6242810,2589563636294,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,500000,central,1879024,1704535960308,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,1000000,central,315231,1303633134601,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,2000000,central,123914,1115494753793,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,5000000,central,40718,909146555852,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,10000000,central,17503,778810938813,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,50000000,central,2425,543749922822,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,100000000,central,1043,465798962697,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,amount,250000000,central,336,379631047116,,,,survey with businesses and rich list added; the tail is fitted
+2009,households,group,top 10%,low,2472400,,40.15,440724,,survey alone; the tail is fitted
+2009,households,group,top 5%,low,1236200,,26.58,595333,,survey alone; the tail is fitted
+2009,households,group,top 1%,low,247240,,10.41,1146027,,survey alone; the tail is fitted
+2009,households,group,top 0.1%,low,24724,,2.7,2946609,,survey alone; the tail is fitted
+2009,households,group,top 0.01%,low,2472,,0.7,7697386,,survey alone; the tail is fitted
+2009,households,amount,250000,low,6242810,1524320318835,,,,survey alone; the tail is fitted
+2009,households,amount,500000,low,1879024,639293403356,,,,survey alone; the tail is fitted
+2009,households,amount,1000000,low,315231,238404250172,,,,survey alone; the tail is fitted
+2009,households,amount,2000000,low,63307,89863541381,,,,survey alone; the tail is fitted
+2009,households,amount,5000000,low,6968,24509284657,,,,survey alone; the tail is fitted
+2009,households,amount,10000000,low,1313,9172265831,,,,survey alone; the tail is fitted
+2011,adults,group,top 10%,central,4547562,,53.59,264269,,survey with businesses and rich list added; the tail is fitted
+2011,adults,group,top 5%,central,2273781,,42.16,361557,,survey with businesses and rich list added; the tail is fitted
+2011,adults,group,top 1%,central,454756,,27.52,818906,,survey with businesses and rich list added; the tail is fitted
+2011,adults,group,top 0.1%,central,45476,,17.36,4611612,,survey with businesses and rich list added; the tail is fitted
+2011,adults,group,top 0.01%,central,4548,,11.03,29314201,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,250000,central,4784970,2146651271434,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,500000,central,1147134,1539962179331,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,1000000,central,326496,1243662586872,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,2000000,central,128868,1047263609809,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,5000000,central,40901,836697050518,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,10000000,central,17248,706027471488,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,50000000,central,2336,475979802923,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,100000000,central,985,401644718773,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,amount,250000000,central,313,320887120576,,,,survey with businesses and rich list added; the tail is fitted
+2011,adults,group,top 10%,low,4547562,,43.14,264269,,survey alone; the tail is fitted
+2011,adults,group,top 5%,low,2273781,,29.14,361557,,survey alone; the tail is fitted
+2011,adults,group,top 1%,low,454756,,11.56,750141,,survey alone; the tail is fitted
+2011,adults,group,top 0.1%,low,45476,,3.0,1936242,,survey alone; the tail is fitted
+2011,adults,group,top 0.01%,low,4548,,0.78,5018038,,survey alone; the tail is fitted
+2011,adults,amount,250000,low,4784970,1021856573330,,,,survey alone; the tail is fitted
+2011,adults,amount,500000,low,1110377,418248720815,,,,survey alone; the tail is fitted
+2011,adults,amount,1000000,low,220256,157318235724,,,,survey alone; the tail is fitted
+2011,adults,amount,2000000,low,41962,59360393437,,,,survey alone; the tail is fitted
+2011,adults,amount,5000000,low,4584,16189889040,,,,survey alone; the tail is fitted
+2011,adults,amount,10000000,low,863,6058943270,,,,survey alone; the tail is fitted
+2011,households,group,top 10%,central,2422900,,54.15,530790,,survey with businesses and rich list added; the tail is fitted
+2011,households,group,top 5%,central,1211450,,42.06,717003,,survey with businesses and rich list added; the tail is fitted
+2011,households,group,top 1%,central,242290,,27.64,1385405,,survey with businesses and rich list added; the tail is fitted
+2011,households,group,top 0.1%,central,24229,,17.57,8806475,,survey with businesses and rich list added; the tail is fitted
+2011,households,group,top 0.01%,central,2423,,11.17,55979295,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,250000,central,6584231,3055582216568,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,500000,central,2465301,2105650590260,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,1000000,central,490637,1485738222585,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,2000000,central,152875,1240386938882,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,5000000,central,48343,990992550419,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,10000000,central,20386,836225987996,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,50000000,central,2771,563754589318,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,100000000,central,1169,475711550142,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,amount,250000000,central,370,380061461702,,,,survey with businesses and rich list added; the tail is fitted
+2011,households,group,top 10%,low,2422900,,43.84,530790,,survey alone; the tail is fitted
+2011,households,group,top 5%,low,1211450,,29.02,716995,,survey alone; the tail is fitted
+2011,households,group,top 1%,low,242290,,11.36,1380228,,survey alone; the tail is fitted
+2011,households,group,top 0.1%,low,24229,,2.94,3577051,,survey alone; the tail is fitted
+2011,households,group,top 0.01%,low,2423,,0.76,9270420,,survey alone; the tail is fitted
+2011,households,amount,250000,low,6584231,1930785391226,,,,survey alone; the tail is fitted
+2011,households,amount,500000,low,2465301,980853764919,,,,survey alone; the tail is fitted
+2011,households,amount,1000000,low,490637,360953421232,,,,survey alone; the tail is fitted
+2011,households,amount,2000000,low,98326,138059629865,,,,survey alone; the tail is fitted
+2011,households,amount,5000000,low,10617,37653720846,,,,survey alone; the tail is fitted
+2011,households,amount,10000000,low,2000,14091846182,,,,survey alone; the tail is fitted
+2013,adults,group,top 10%,central,4651230,,55.35,297582,,survey with businesses and rich list added; the tail is fitted
+2013,adults,group,top 5%,central,2325615,,43.74,401924,,survey with businesses and rich list added; the tail is fitted
+2013,adults,group,top 1%,central,465123,,28.77,925129,,survey with businesses and rich list added; the tail is fitted
+2013,adults,group,top 0.1%,central,46512,,18.28,5243865,,survey with businesses and rich list added; the tail is fitted
+2013,adults,group,top 0.01%,central,4651,,11.7,33564763,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,250000,central,5520620,2666101827288,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,500000,central,1460242,1895929424665,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,1000000,central,408933,1517277153515,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,2000000,central,154259,1278736149046,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,5000000,central,49538,1025981231670,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,10000000,central,20969,868544077219,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,50000000,central,2850,589933074244,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,100000000,central,1202,499407362722,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,amount,250000000,central,387,400694691843,,,,survey with businesses and rich list added; the tail is fitted
+2013,adults,group,top 10%,low,4651230,,44.65,297582,,survey alone; the tail is fitted
+2013,adults,group,top 5%,low,2325615,,30.25,401924,,survey alone; the tail is fitted
+2013,adults,group,top 1%,low,465123,,12.02,844929,,survey alone; the tail is fitted
+2013,adults,group,top 0.1%,low,46512,,3.12,2186947,,survey alone; the tail is fitted
+2013,adults,group,top 0.01%,low,4651,,0.81,5667774,,survey alone; the tail is fitted
+2013,adults,amount,250000,low,5520620,1335451663963,,,,survey alone; the tail is fitted
+2013,adults,amount,500000,low,1440080,565963835311,,,,survey alone; the tail is fitted
+2013,adults,amount,1000000,low,305227,215441398975,,,,survey alone; the tail is fitted
+2013,adults,amount,2000000,low,57813,81390598570,,,,survey alone; the tail is fitted
+2013,adults,amount,5000000,low,6289,22197988700,,,,survey alone; the tail is fitted
+2013,adults,amount,10000000,low,1176,8307549798,,,,survey alone; the tail is fitted
+2013,households,group,top 10%,central,2519500,,56.15,590076,,survey with businesses and rich list added; the tail is fitted
+2013,households,group,top 5%,central,1259750,,43.71,797089,,survey with businesses and rich list added; the tail is fitted
+2013,households,group,top 1%,central,251950,,28.88,1540193,,survey with businesses and rich list added; the tail is fitted
+2013,households,group,top 0.1%,central,25195,,18.48,9858416,,survey with businesses and rich list added; the tail is fitted
+2013,households,group,top 0.01%,central,2520,,11.83,63101426,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,250000,central,7419928,3684916325633,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,500000,central,2632877,2608365771914,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,1000000,central,686564,1814112078255,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,2000000,central,181823,1501893131863,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,5000000,central,57497,1205033366091,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,10000000,central,24716,1020116447676,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,50000000,central,3360,692883836133,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,100000000,central,1417,586561757619,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,amount,250000000,central,457,470620750132,,,,survey with businesses and rich list added; the tail is fitted
+2013,households,group,top 10%,low,2519500,,45.64,590076,,survey alone; the tail is fitted
+2013,households,group,top 5%,low,1259750,,30.22,797080,,survey alone; the tail is fitted
+2013,households,group,top 1%,low,251950,,11.83,1534393,,survey alone; the tail is fitted
+2013,households,group,top 0.1%,low,25195,,3.07,3976590,,survey alone; the tail is fitted
+2013,households,group,top 0.01%,low,2520,,0.79,10305880,,survey alone; the tail is fitted
+2013,households,amount,250000,low,7419928,2354264815277,,,,survey alone; the tail is fitted
+2013,households,amount,500000,low,2632877,1277714261557,,,,survey alone; the tail is fitted
+2013,households,amount,1000000,low,686564,483471808413,,,,survey alone; the tail is fitted
+2013,households,amount,2000000,low,131214,185455009096,,,,survey alone; the tail is fitted
+2013,households,amount,5000000,low,14443,50579655776,,,,survey alone; the tail is fitted
+2013,households,amount,10000000,low,2669,18929258734,,,,survey alone; the tail is fitted
+2015,adults,group,top 10%,central,4718251,,55.39,330023,,survey with businesses and rich list added; the tail is fitted
+2015,adults,group,top 5%,central,2359126,,43.82,452983,,survey with businesses and rich list added; the tail is fitted
+2015,adults,group,top 1%,central,471825,,28.81,1047590,,survey with businesses and rich list added; the tail is fitted
+2015,adults,group,top 0.1%,central,47183,,18.26,5941646,,survey with businesses and rich list added; the tail is fitted
+2015,adults,group,top 0.01%,central,4718,,11.66,37936512,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,250000,central,6150453,3238263287905,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,500000,central,1894067,2288785656133,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,1000000,central,515416,1802151592275,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,2000000,central,183812,1509994974484,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,5000000,central,58358,1209687036272,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,10000000,central,24609,1022872907219,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,50000000,central,3345,692898426425,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,100000000,central,1411,585893112404,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,amount,250000000,central,453,469371575962,,,,survey with businesses and rich list added; the tail is fitted
+2015,adults,group,top 10%,low,4718251,,44.64,330018,,survey alone; the tail is fitted
+2015,adults,group,top 5%,low,2359126,,30.28,452979,,survey alone; the tail is fitted
+2015,adults,group,top 1%,low,471825,,12.06,960825,,survey alone; the tail is fitted
+2015,adults,group,top 0.1%,low,47183,,3.13,2477197,,survey alone; the tail is fitted
+2015,adults,group,top 0.01%,low,4718,,0.81,6419998,,survey alone; the tail is fitted
+2015,adults,amount,250000,low,6150453,1706669089065,,,,survey alone; the tail is fitted
+2015,adults,amount,500000,low,1880438,757432920315,,,,survey alone; the tail is fitted
+2015,adults,amount,1000000,low,422779,295644170088,,,,survey alone; the tail is fitted
+2015,adults,amount,2000000,low,78708,111525287316,,,,survey alone; the tail is fitted
+2015,adults,amount,5000000,low,8651,30417005604,,,,survey alone; the tail is fitted
+2015,adults,amount,10000000,low,1613,11383389662,,,,survey alone; the tail is fitted
+2015,households,group,top 10%,central,2547900,,56.69,677228,,survey with businesses and rich list added; the tail is fitted
+2015,households,group,top 5%,central,1273950,,44.09,914815,,survey with businesses and rich list added; the tail is fitted
+2015,households,group,top 1%,central,254790,,29.08,1767653,,survey with businesses and rich list added; the tail is fitted
+2015,households,group,top 0.1%,central,25479,,18.56,11286200,,survey with businesses and rich list added; the tail is fitted
+2015,households,group,top 0.01%,central,2548,,11.85,72060683,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,250000,central,8115062,4499792616826,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,500000,central,2860018,3213911134196,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,1000000,central,1006420,2216338805797,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,2000000,central,218532,1789022350394,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,5000000,central,69106,1433230416139,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,10000000,central,29142,1211893770334,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,50000000,central,3961,820942233591,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,100000000,central,1671,694162748082,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,amount,250000000,central,538,556108708112,,,,survey with businesses and rich list added; the tail is fitted
+2015,households,group,top 10%,low,2547900,,46.26,677228,,survey alone; the tail is fitted
+2015,households,group,top 5%,low,1273950,,30.62,914805,,survey alone; the tail is fitted
+2015,households,group,top 1%,low,254790,,11.99,1761015,,survey alone; the tail is fitted
+2015,households,group,top 0.1%,low,25479,,3.11,4563914,,survey alone; the tail is fitted
+2015,households,group,top 0.01%,low,2548,,0.81,11828010,,survey alone; the tail is fitted
+2015,households,amount,250000,low,8115062,2968197146481,,,,survey alone; the tail is fitted
+2015,households,amount,500000,low,2860018,1682315663851,,,,survey alone; the tail is fitted
+2015,households,amount,1000000,low,1006420,684751608838,,,,survey alone; the tail is fitted
+2015,households,amount,2000000,low,183872,261670309185,,,,survey alone; the tail is fitted
+2015,households,amount,5000000,low,20239,71368624672,,,,survey alone; the tail is fitted
+2015,households,amount,10000000,low,3812,26709002741,,,,survey alone; the tail is fitted
+2017,adults,group,top 10%,central,4794808,,55.54,383957,,survey with businesses and rich list added; the tail is fitted
+2017,adults,group,top 5%,central,2397404,,43.93,524644,,survey with businesses and rich list added; the tail is fitted
+2017,adults,group,top 1%,central,479481,,28.82,1219002,,survey with businesses and rich list added; the tail is fitted
+2017,adults,group,top 0.1%,central,47948,,18.25,6873449,,survey with businesses and rich list added; the tail is fitted
+2017,adults,group,top 0.01%,central,4795,,11.64,43853066,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,250000,central,8063075,4086974758203,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,500000,central,2688806,2861379668734,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,1000000,central,667913,2201050615994,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,2000000,central,219854,1829012877928,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,5000000,central,70871,1464593174160,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,10000000,central,29886,1237983524103,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,50000000,central,4061,837937311099,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,100000000,central,1713,708287747654,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,amount,250000000,central,552,567161644942,,,,survey with businesses and rich list added; the tail is fitted
+2017,adults,group,top 10%,low,4794808,,44.9,383957,,survey alone; the tail is fitted
+2017,adults,group,top 5%,low,2397404,,30.51,524638,,survey alone; the tail is fitted
+2017,adults,group,top 1%,low,479481,,12.14,1112264,,survey alone; the tail is fitted
+2017,adults,group,top 0.1%,low,47948,,3.16,2878897,,survey alone; the tail is fitted
+2017,adults,group,top 0.01%,low,4795,,0.82,7461058,,survey alone; the tail is fitted
+2017,adults,amount,250000,low,8063075,2304299032463,,,,survey alone; the tail is fitted
+2017,adults,amount,500000,low,2688806,1078711567481,,,,survey alone; the tail is fitted
+2017,adults,amount,1000000,low,622082,433206079864,,,,survey alone; the tail is fitted
+2017,adults,amount,2000000,low,114329,162885642817,,,,survey alone; the tail is fitted
+2017,adults,amount,5000000,low,12584,44426103371,,,,survey alone; the tail is fitted
+2017,adults,amount,10000000,low,2366,16626124562,,,,survey alone; the tail is fitted
+2017,households,group,top 10%,central,2592000,,56.46,776777,,survey with businesses and rich list added; the tail is fitted
+2017,households,group,top 5%,central,1296000,,43.9,1049287,,survey with businesses and rich list added; the tail is fitted
+2017,households,group,top 1%,central,259200,,28.93,2027482,,survey with businesses and rich list added; the tail is fitted
+2017,households,group,top 0.1%,central,25920,,18.46,12935473,,survey with businesses and rich list added; the tail is fitted
+2017,households,group,top 0.01%,central,2592,,11.78,82529192,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,250000,central,9648720,5576218002290,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,500000,central,3654720,3989959645981,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,1000000,central,1458000,2761983754867,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,2000000,central,259200,2153507592694,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,5000000,central,83554,1724431471573,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,10000000,central,35235,1457619090115,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,50000000,central,4790,986597987050,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,100000000,central,2020,833947472864,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,250000000,central,651,667782344501,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,amount,1000000000,central,116,477125942119,,,,survey with businesses and rich list added; the tail is fitted
+2017,households,group,top 10%,low,2592000,,46.04,776777,,survey alone; the tail is fitted
+2017,households,group,top 5%,low,1296000,,30.48,1049276,,survey alone; the tail is fitted
+2017,households,group,top 1%,low,259200,,11.93,2019875,,survey alone; the tail is fitted
+2017,households,group,top 0.1%,low,25920,,3.09,5234783,,survey alone; the tail is fitted
+2017,households,group,top 0.01%,low,2592,,0.8,13566661,,survey alone; the tail is fitted
+2017,households,amount,250000,low,9648720,3793542001799,,,,survey alone; the tail is fitted
+2017,households,amount,500000,low,3654720,2207283645490,,,,survey alone; the tail is fitted
+2017,households,amount,1000000,low,1458000,979312363767,,,,survey alone; the tail is fitted
+2017,households,amount,2000000,low,259200,370857552156,,,,survey alone; the tail is fitted
+2017,households,amount,5000000,low,28530,101151453150,,,,survey alone; the tail is fitted
+2017,households,amount,10000000,low,5374,37855727516,,,,survey alone; the tail is fitted
+2017,households,amount,50000000,low,109,3863933443,,,,survey alone; the tail is fitted
+2019,adults,group,top 10%,central,4860181,,53.43,374776,,survey with businesses and rich list added; the tail is fitted
+2019,adults,group,top 5%,central,2430091,,42.23,514650,,survey with businesses and rich list added; the tail is fitted
+2019,adults,group,top 1%,central,486018,,27.96,1143973,,survey with businesses and rich list added; the tail is fitted
+2019,adults,group,top 0.1%,central,48602,,18.04,6561530,,survey with businesses and rich list added; the tail is fitted
+2019,adults,group,top 0.01%,central,4860,,11.72,42636310,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,250000,central,9152687,4044169455373,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,500000,central,2606471,2783178817287,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,1000000,central,614655,2169619332055,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,2000000,central,211206,1825475054905,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,5000000,central,68083,1478120464464,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,10000000,central,28842,1259983388784,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,50000000,central,3997,869672895005,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,100000000,central,1710,741332150522,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,250000000,central,554,600268956529,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,amount,1000000000,central,100,436173474974,,,,survey with businesses and rich list added; the tail is fitted
+2019,adults,group,top 10%,low,4860181,,42.42,374776,,survey alone; the tail is fitted
+2019,adults,group,top 5%,low,2430091,,28.58,514650,,survey alone; the tail is fitted
+2019,adults,group,top 1%,low,486018,,11.28,1047794,,survey alone; the tail is fitted
+2019,adults,group,top 0.1%,low,48602,,2.93,2715503,,survey alone; the tail is fitted
+2019,adults,group,top 0.01%,low,4860,,0.76,7037600,,survey alone; the tail is fitted
+2019,adults,amount,250000,low,9152687,2235024275459,,,,survey alone; the tail is fitted
+2019,adults,amount,500000,low,2606471,974042571636,,,,survey alone; the tail is fitted
+2019,adults,amount,1000000,low,544663,378788363062,,,,survey alone; the tail is fitted
+2019,adults,amount,2000000,low,100839,142709712890,,,,survey alone; the tail is fitted
+2019,adults,amount,5000000,low,11096,38921915656,,,,survey alone; the tail is fitted
+2019,adults,amount,10000000,low,2067,14566331497,,,,survey alone; the tail is fitted
+2019,households,group,top 10%,central,2642800,,53.7,726899,,survey with businesses and rich list added; the tail is fitted
+2019,households,group,top 5%,central,1321400,,42.01,981912,,survey with businesses and rich list added; the tail is fitted
+2019,households,group,top 1%,central,264280,,28.08,1897440,,survey with businesses and rich list added; the tail is fitted
+2019,households,group,top 0.1%,central,26428,,18.25,12329420,,survey with businesses and rich list added; the tail is fitted
+2019,households,group,top 0.01%,central,2643,,11.86,80115606,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,250000,central,10326741,5662188121073,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,500000,central,4512581,3898615252384,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,1000000,central,1255330,2655621040154,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,2000000,central,244755,2130159787156,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,5000000,central,78898,1724818653080,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,10000000,central,33915,1470286943443,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,50000000,central,4700,1014824277169,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,100000000,central,1982,865062300418,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,250000000,central,651,700452063608,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,amount,1000000000,central,118,508971091837,,,,survey with businesses and rich list added; the tail is fitted
+2019,households,group,top 10%,low,2642800,,42.76,726899,,survey alone; the tail is fitted
+2019,households,group,top 5%,low,1321400,,28.31,981901,,survey alone; the tail is fitted
+2019,households,group,top 1%,low,264280,,11.08,1890176,,survey alone; the tail is fitted
+2019,households,group,top 0.1%,low,26428,,2.87,4898650,,survey alone; the tail is fitted
+2019,households,group,top 0.01%,low,2643,,0.74,12695525,,survey alone; the tail is fitted
+2019,households,amount,250000,low,10326741,3853042254941,,,,survey alone; the tail is fitted
+2019,households,amount,500000,low,4512581,2089469386252,,,,survey alone; the tail is fitted
+2019,households,amount,1000000,low,1255330,846482213084,,,,survey alone; the tail is fitted
+2019,households,amount,2000000,low,226672,322080752987,,,,survey alone; the tail is fitted
+2019,households,amount,5000000,low,24950,87844414560,,,,survey alone; the tail is fitted
+2019,households,amount,10000000,low,4700,32874704824,,,,survey alone; the tail is fitted
+2021,adults,group,top 10%,central,4914174,,51.76,368192,,survey with businesses and rich list added; the tail is fitted
+2021,adults,group,top 5%,central,2457087,,40.25,510240,,survey with businesses and rich list added; the tail is fitted
+2021,adults,group,top 1%,central,491417,,25.55,1122425,,survey with businesses and rich list added; the tail is fitted
+2021,adults,group,top 0.1%,central,49142,,15.63,6130782,,survey with businesses and rich list added; the tail is fitted
+2021,adults,group,top 0.01%,central,4914,,9.64,37804449,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,250000,central,9429997,3733866186486,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,500000,central,2581934,2460454749084,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,1000000,central,602517,1856273722353,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,2000000,central,201153,1522918080220,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,5000000,central,63575,1193750771501,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,10000000,central,26314,992901043667,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,50000000,central,3442,647342969586,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,100000000,central,1424,538425669086,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,amount,250000000,central,450,422048156448,,,,survey with businesses and rich list added; the tail is fitted
+2021,adults,group,top 10%,low,4914174,,42.25,368192,,survey alone; the tail is fitted
+2021,adults,group,top 5%,low,2457087,,28.47,510235,,survey alone; the tail is fitted
+2021,adults,group,top 1%,low,491417,,11.19,1027461,,survey alone; the tail is fitted
+2021,adults,group,top 0.1%,low,49142,,2.91,2659654,,survey alone; the tail is fitted
+2021,adults,group,top 0.01%,low,4914,,0.75,6892859,,survey alone; the tail is fitted
+2021,adults,amount,250000,low,9429997,2224269327408,,,,survey alone; the tail is fitted
+2021,adults,amount,500000,low,2581934,950866046500,,,,survey alone; the tail is fitted
+2021,adults,amount,1000000,low,529097,365264513861,,,,survey alone; the tail is fitted
+2021,adults,amount,2000000,low,97544,137761678291,,,,survey alone; the tail is fitted
+2021,adults,amount,5000000,low,10630,37572909531,,,,survey alone; the tail is fitted
+2021,adults,amount,10000000,low,2002,14061419374,,,,survey alone; the tail is fitted
+2021,households,group,top 10%,central,2699000,,51.93,706321,,survey with businesses and rich list added; the tail is fitted
+2021,households,group,top 5%,central,1349500,,39.95,954113,,survey with businesses and rich list added; the tail is fitted
+2021,households,group,top 1%,central,269900,,25.66,1843321,,survey with businesses and rich list added; the tail is fitted
+2021,households,group,top 0.1%,central,26990,,15.82,11366535,,survey with businesses and rich list added; the tail is fitted
+2021,households,group,top 0.01%,central,2699,,9.76,70089847,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,250000,central,10532848,5374683199267,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,500000,central,4729997,3561792454772,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,1000000,central,1194308,2314567075515,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,2000000,central,240549,1814292747589,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,5000000,central,76068,1422137319972,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,10000000,central,31468,1182866330967,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,50000000,central,4117,771192887591,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,100000000,central,1703,641440185696,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,amount,250000000,central,539,502793201549,,,,survey with businesses and rich list added; the tail is fitted
+2021,households,group,top 10%,low,2699000,,42.45,706321,,survey alone; the tail is fitted
+2021,households,group,top 5%,low,1349500,,28.1,954105,,survey alone; the tail is fitted
+2021,households,group,top 1%,low,269900,,11.0,1836668,,survey alone; the tail is fitted
+2021,households,group,top 0.1%,low,26990,,2.85,4759977,,survey alone; the tail is fitted
+2021,households,group,top 0.01%,low,2699,,0.74,12336134,,survey alone; the tail is fitted
+2021,households,amount,250000,low,10532848,3865085820078,,,,survey alone; the tail is fitted
+2021,households,amount,500000,low,4729997,2052195075584,,,,survey alone; the tail is fitted
+2021,households,amount,1000000,low,1194308,804976436657,,,,survey alone; the tail is fitted
+2021,households,amount,2000000,low,218543,306868308614,,,,survey alone; the tail is fitted
+2021,households,amount,5000000,low,23598,83693768917,,,,survey alone; the tail is fitted
+2021,households,amount,10000000,low,4445,31322267210,,,,survey alone; the tail is fitted
+2017,"individuals, survey and rich list",amount,250000,central,15537000,8688900000000,,,,"published (Wealth Tax Commission), pensions included"
+2017,"individuals, survey and rich list",amount,500000,central,8240000,5844400000000,,,,"published (Wealth Tax Commission), pensions included"
+2017,"individuals, survey and rich list",amount,1000000,central,3035000,3266700000000,,,,"published (Wealth Tax Commission), pensions included"
+2017,"individuals, survey and rich list",amount,2000000,central,631000,1822200000000,,,,"published (Wealth Tax Commission), pensions included"
+2017,"individuals, survey and rich list",amount,5000000,central,83000,1177800000000,,,,"published (Wealth Tax Commission), pensions included"
+2017,"individuals, survey and rich list",amount,10000000,central,22000,977800000000,,,,"published (Wealth Tax Commission), pensions included"
+2026,"households, rich lists",amount,50000000,central,1710,610400000000,,,,published (Tippet and Zucman)
+2026,"households, rich lists",amount,100000000,central,946,547900000000,,,,published (Tippet and Zucman)
+2026,"households, rich lists",amount,250000000,central,444,455200000000,,,,published (Tippet and Zucman)
+2026,"households, rich lists",amount,1000000000,central,129,288500000000,,,,published (Tippet and Zucman)

@@ -1,0 +1,71 @@
+{
+ "code": "GB",
+ "name": "United Kingdom",
+ "grade": "B",
+ "script": "uk_tenths",
+ "currency": "GBP",
+ "unit": "adults",
+ "kind": "A sample survey of households in Great Britain, converted by us to adults, with private businesses and the very rich added",
+ "converted": true,
+ "source_unit": "households",
+ "split_note": "Every adult in a household holds an equal share of its wealth and debts. Private pensions and household goods are left out; private businesses and the very rich are added to the top. Great Britain only.",
+ "source": "Office for National Statistics, Wealth and Assets Survey 2006-08 to 2020-22 (published tables); top corrected with the Wealth Tax Commission's background paper",
+ "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/totalwealthwealthingreatbritain",
+ "licence": "Open Government Licence v3.0",
+ "definitions": {
+  "Homes": "Counted, at the value the household reports",
+  "Bank deposits": "Counted",
+  "Debt": "Debts the household reports, student loans included",
+  "Cars and household goods": "Both counted by the source; we take out the goods",
+  "Pensions": "Private pensions counted by the source; taken out of our figures. State pension rights are not counted",
+  "Business shares": "Left out of the official total; we add them at the top",
+  "Cash": "Informal savings are counted",
+  "Source type": "Sample survey, with a rich list"
+ },
+ "caveats": [
+  "Great Britain only: Northern Ireland is not surveyed.",
+  "The tenths of adults are our conversion from household tables: on Italian and Mexican records the same steps come within 0.2 to 0.5 points of the true share of the poorest half, each time a little high.",
+  "The statistics office ranks households by a total that counts pensions and household goods, and we cannot rank them again from its tables.",
+  "Private businesses and the very rich are added by a factor measured for 2016-18. Other years assume it. Without them the richest 1% of adults hold 11% in 2020-22, not 26%.",
+  "The survey lost its accredited status from the 2020-22 round over response rates, and in December 2026 the office said the tables for 2018-22 will be revised."
+ ],
+ "series": true,
+ "wid_trace": "AAM",
+ "wid_trace_year": 2017,
+ "wid_year_groups": ["poorest tenth", "top 10%", "top 1%"],
+ "wid_year": 2017,
+ "low_head": "Survey alone",
+ "top_excess": "billion",
+ "top_low_excess": true,
+ "unit_names": {
+  "adults": "Adults, household split among all",
+  "households": "Households"
+ },
+ "unit_note": "WID counts adults with a couple's wealth split equally and everyone else on their own, counts funded pensions and leaves out cars. Ours splits a household's wealth among all its adults, counts cars, leaves out pensions and adds private businesses and the very rich. Ranges are deep to shallow.",
+ "top_note": "Amounts are in pounds of the year shown. The survey alone is the office's survey without private businesses or a rich list. Our figures add both by the Wealth Tax Commission paper's 2016-18 factor and fit a curve inside the richest 1%, so everything above the richest 1% is fitted, not measured. Beside the paper's own count of people our curve runs about a third higher above GBP 10 million; beside rich lists (households, 2026) it comes within about a fifth above GBP 250 million but has more than twice as many households above GBP 50 million, where the lists are thin. The two published tables are shown as their authors give them.",
+ "mapping": [
+  ["Homes and other property", "Counted at market value", "The household's own valuation, mortgages netted", "Self-reported", "Unknown"],
+  ["Deposits and securities", "Counted at market value", "Counted, informal savings included", "None", ""],
+  ["Business", "Counted at market value", "Left out of total wealth", "Added to the top with the rich list", "Richest 1% up sharply"],
+  ["Cars and car loans", "Counted", "Inside physical wealth with household goods", "Split by the all-household share, 20% in 2020-22", "About GBP 950 either way for a poorest-tenth adult"],
+  ["Household goods and valuables", "Left out of the headline", "Counted in physical wealth", "Taken out with the same split", "Lowers the bottom"],
+  ["Pensions", "Left out of the headline", "Private pensions counted, state pension not", "Taken out by tenth", "Lowers the middle most"],
+  ["Debts", "All, never netted or floored", "Reported by households; student loans included", "Far below lenders' totals", "Gap added for 2020-22: none, half or all"],
+  ["Unpaid tax and council tax", "A debt", "Not asked", "Added for 2020-22", "About GBP 270 an adult, central"],
+  ["Unit", "Adults, each with an equal share", "Households", "Converted by us from types and age by wealth band", "The poorest half's share is lower by adult than by household"],
+  ["The very rich", "Included", "Under-covered: the sample cannot reach them", "Rich-list factor from the 2016-18 paper", "Survey alone 11%, ours 26% for the richest 1%"],
+  ["Area", "The whole country", "Great Britain", "Northern Ireland missing", "Small"]
+ ],
+ "gaps": [
+  ["Household records", "Tenths ranked on our own standard, and true percentiles", "UK Data Service (registration). Its licence bars online AI tools from the records without written permission"],
+  ["The very rich measured, not fitted", "Everything above the richest 1% rests on rich lists and a curve", "HM Revenue and Customs' tax records; the Sunday Times Rich List"],
+  ["Business wealth by tenth", "We place nearly all of it in the top 1%", "Office for National Statistics"],
+  ["The top correction for years other than 2016-18", "Assumed the same", "The paper's authors"],
+  ["Vehicles by wealth tenth", "The split of physical wealth is an assumption", "Office for National Statistics"],
+  ["Debt by type and wealth tenth", "Student and consumer debt are shared out alike", "Office for National Statistics"],
+  ["Northern Ireland", "Not surveyed", "Office for National Statistics, NISRA"],
+  ["Individuals' part of tax debt, and Scotland's council tax arrears", "Taken from elsewhere, or not counted", "HM Revenue and Customs; Scottish Government"],
+  ["Results for April 2022 to March 2024, and revised 2018-22", "The newest round is from 2020-22", "Office for National Statistics"],
+  ["Why WID's richest tenth is above our rebuilding", "3 points in 2017", "World Inequality Lab; nobody has been contacted"]
+ ]
+}
