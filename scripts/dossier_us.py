@@ -9,6 +9,8 @@ What a family is worth here (our standard): the survey's net worth less account-
 and art, jewellery and other collectibles. Cars and car loans stay. Wealth is split equally among the adults, aged 20 and over, of the
 survey's unit: the family and anyone who shares its finances. Other adults under the same roof are not in the survey and are not counted.
 The summary extract gives every wave's money in dollars of 2025.
+
+It also rebuilds WID's own recipe on the survey's records (wid_recipe), to trace why its figures differ from ours.
 """
 import csv
 import io
@@ -32,7 +34,8 @@ ADULT = 20
 # respondent, and the second place is only ever a spouse or partner
 AGES = ["X8022", "X104", "X110", "X116", "X122", "X128", "X134", "X204", "X210", "X216", "X222", "X228"]
 SHARED = ["X8098", "X107", "X113", "X119", "X125", "X131", "X137", "X207", "X213", "X219", "X225", "X231"]
-SUMMARY = ["WGT", "NETWORTH", "RETQLIQ", "CASHLI", "OTHNFIN", "VEHIC", "INSTALL", "CCBAL", "OTHLOC", "ODEBT", "INCOME"]
+SUMMARY = ["WGT", "NETWORTH", "RETQLIQ", "CASHLI", "OTHNFIN", "VEHIC", "INSTALL", "CCBAL", "OTHLOC", "ODEBT", "INCOME", "HOUSES", "ORESRE",
+           "NNRESRE", "BUS", "STOCKS", "NMMF", "LIQ", "CDS", "BOND", "SAVBND", "OTHMA", "OTHFIN", "MRTHEL", "RESDBT"]
 LINES = (500_000, 1_000_000, 5_000_000, 10_000_000, 32_000_000, 50_000_000, 100_000_000, 500_000_000, 1_000_000_000)
 LINES_YEAR = 2025  # amounts above set sums are tabulated for the newest wave
 ESTATES_YEAR = 2019  # the newest year of the IRS's estimate of wealth from estate tax returns
@@ -52,6 +55,14 @@ OTHERS = [  # table, year, breakdown, group, item, measure, value: read by hand 
     ("IRS-estates", 2019, "size of net worth", "20m to 50m", "net worth", "USD", 2_095_767_000_000),
     ("IRS-estates", 2019, "size of net worth", "50m and over", "individuals", "number", 20209),
     ("IRS-estates", 2019, "size of net worth", "50m and over", "net worth", "USD", 3_058_267_000_000),
+    # the authors' published shares, tables E1, E2, E2b and E2c (2022 vintage), per adult with married couples split
+    *(("SZ-tables", year, "shares", group, "share of all net wealth", "per cent", value)
+      for year, values in ((2016, (-0.40, 72.79, 35.52, 18.53)), (2019, (0.22, 71.42, 34.88, 17.61)))
+      for group, value in zip(("bottom half", "top 10%", "top 1%", "top 0.1%"), values)),
+    *(("SZ-tables", 2019, "parts", group, part, "per cent", value)
+      for group, values in (("bottom half", (0.16, -2.42, 0.66, 0.28, 1.53)), ("top 1%", (12.44, 8.94, 5.75, 3.92, 3.84)),
+                            ("top 0.1%", (8.02, 4.89, 1.76, 2.15, 0.79)))
+      for part, value in zip(("equities", "deposits and bonds, less other debts", "homes, less mortgages", "business", "pensions"), values)),
 ]
 
 
@@ -196,6 +207,108 @@ def tabulate(rows, year):
     return out, fine
 
 
+# WID's recipe, rebuilt. WID takes the United States from Saez and Zucman (2020) and, for recent years, from their Real-time Inequality
+# series: every asset and debt adds up to the national balance sheet, durables (so cars) and unfunded pensions are left out while all debts
+# stay, and only married spouses split. Here the survey's records stand in for their tax records.
+RECIPE_YEARS = [2010, 2013, 2016, 2019, 2022, 2025]
+PARTS_YEAR = 2019  # the newest year of the authors' published parts
+LISTS = {year: value for table, year, _, _, item, _, value in OTHERS if table == "Forbes-400" and item == "net worth"}
+# our name of a part -> (the survey's columns, the national total in the Federal Reserve's accounts)
+ASSETS = {"homes": (["HOUSES"], "Real estate"), "equities": (["STOCKS", "NMMF"], "Corporate equities and mutual fund shares"),
+          "business": (["BUS", "ORESRE", "NNRESRE"], "Unincorporated businesses"), "accounts": (["RETQLIQ"], "DC pension entitlements"),
+          "other": (["LIQ", "CDS", "BOND", "SAVBND", "CASHLI", "OTHMA", "OTHFIN"], "Other assets")}
+DEBTS = {"mortgages": (["MRTHEL", "RESDBT"], "Home mortgages"), "consumer": (["CCBAL", "INSTALL", "OTHLOC"], "Consumer credit"),
+         "other debt": (["ODEBT"], "Other liabilities")}
+# the parts as the authors' tables group them: (assets added, debts taken off)
+GROUPED = {"equities": (["equities"], []), "deposits and bonds, less other debts": (["other"], ["consumer", "other debt"]),
+           "homes, less mortgages": (["homes"], ["mortgages"]), "business": (["business"], []), "pensions": (["accounts"], [])}
+DB_GROUPS = (("Bottom50", 0, 0.5), ("Next40", 0.5, 0.9), ("Next9", 0.9, 0.99), ("RemainingTop1", 0.99, 0.999), ("TopPt1", 0.999, 1.01))
+
+
+def levels(folder, year):
+    """The national household balance sheet in the third quarter of a year, by the Federal Reserve's own groups, in that year's dollars."""
+    with zipfile.ZipFile(folder / "dfa.zip") as z:
+        rows = list(csv.DictReader(io.StringIO(z.read("dfa-networth-levels.csv").decode("utf-8-sig"))))
+    return {r["Category"]: {k: float(v) * 1e6 for k, v in r.items() if k not in ("Date", "Category")} for r in rows if r["Date"] == f"{year}:Q3"}
+
+
+def wid_recipe(folder, rows, year):
+    """Rows of figures.csv: the survey moved to WID's recipe one step at a time."""
+    held = levels(folder, year)
+    factor = rows.attrs["dollars of 2025"]
+    national = {name: sum(group[name] for group in held.values()) * factor for name in held["Bottom50"]}
+    weight = rows.WGT.to_numpy()
+    survey = {name: sum(rows[c] for c in columns) for name, (columns, _) in {**ASSETS, **DEBTS}.items()}
+    listed = LISTS[year] * factor
+    stretch = {name: national[total] / float((survey[name] * weight).sum()) for name, (_, total) in {**ASSETS, **DEBTS}.items()}
+    # the list holds shares and firms: its part leaves those two national totals before the survey is stretched to them
+    both = national[ASSETS["equities"][1]] + national[ASSETS["business"][1]]
+    for name in ("equities", "business"):
+        stretch[name] *= (both - listed) / both
+    # defined-benefit pensions, which the survey does not value: each Federal Reserve group of families shares its total equally
+    order = np.argsort(rows.NETWORTH.to_numpy(), kind="stable")
+    reached = np.cumsum(weight[order]) / weight.sum()
+    pensions = np.zeros(len(rows))
+    for group, low, high in DB_GROUPS:
+        inside = order[(reached > low) & (reached <= high)]
+        pensions[inside] = held[group]["DB pension entitlements"] * factor / weight[inside].sum()
+
+    def net(assets=False, debts=False, db=False):
+        owned = sum(survey[name] * (stretch[name] if assets else 1) for name in ASSETS)
+        owed = sum(survey[name] * (stretch[name] if debts else 1) for name in DEBTS)
+        return (owned - owed).to_numpy() + (pensions if db else 0)
+
+    married = np.concatenate([weight * rows.couple.to_numpy(), weight * (rows.adults - rows.couple).to_numpy()])
+    case = np.concatenate([rows.case, rows.case])
+
+    def split(amount):
+        """Each adult's amount: head and spouse split the family's, its other adults have none."""
+        return np.concatenate([np.asarray(amount) / rows.couple.to_numpy(), np.zeros(len(rows))])
+
+    def shares(amount):
+        ranked = Ranked(split(amount), married, case, np.zeros(len(married)))
+        top = lambda fraction: ranked.between(1 - (fraction - 2 * LIST_ENTRIES / ranked.number), 1)["total"]
+        whole = ranked.total + listed - (ranked.between(0.9, 1)["total"] - top(0.1))  # the list takes the place of as many survey units
+        held_by = {"poorest tenth": ranked.between(0, 0.1)["total"], "second tenth": ranked.between(0.1, 0.2)["total"],
+                   "bottom half": ranked.between(0, 0.5)["total"], "top 10%": top(0.1) + listed, "top 1%": top(0.01) + listed,
+                   "top 0.1%": top(0.001) + listed}
+        return {group: round(float(100 * value / whole), 2) for group, value in held_by.items()}, ranked, whole
+
+    out = []
+
+    def put(breakdown, group, item, value):
+        out.append(("WID-recipe", year, breakdown, group, item, "per cent", value))
+
+    cars = rows.VEHIC.to_numpy()
+    wid_terms = (rows.NETWORTH - rows.VEHIC).to_numpy()
+    steps = (("survey on WID's terms", wid_terms), ("debts stretched to national totals", net(debts=True)),
+             ("assets stretched as well", net(assets=True, debts=True)), ("with defined-benefit pensions", net(True, True, True)),
+             ("with cars put back", net(True, True, True) + cars))
+    for step, amount in steps:
+        for group, value in shares(amount)[0].items():
+            put(step, group, "share of all net wealth", value)
+    put("stretch", "all", "consumer debt, national total over the survey's", round(stretch["consumer"], 2))
+    if year != PARTS_YEAR:
+        return out
+
+    _, ranked, whole = shares(net(True, True, True))
+    order = np.argsort(split(net(True, True, True)), kind="stable")
+    end = np.cumsum(married[order])
+    total = married.sum()
+    spans = {"bottom half": (0, 0.5 * total), "top 1%": (total - (0.01 * total - 2 * LIST_ENTRIES), total),
+             "top 0.1%": (total - (0.001 * total - 2 * LIST_ENTRIES), total)}
+    for group, (low, high) in spans.items():
+        part = np.clip(np.minimum(end, high) - np.maximum(end - married[order], low), 0, None)
+        for label, (added, taken) in GROUPED.items():
+            amount = sum((survey[n] * stretch[n] for n in added), 0 * rows.WGT) - sum((survey[n] * stretch[n] for n in taken), 0 * rows.WGT)
+            amount = amount.to_numpy() + (pensions if label == "pensions" else 0)
+            value = float((split(amount)[order] * part).sum())
+            if group != "bottom half" and label in ("equities", "business"):  # the list's holdings, in the national proportion
+                value += listed * national[ASSETS[label][1]] / both
+            put("parts", group, label, round(100 * value / whole, 2))
+    return out
+
+
 def accounts(folder):
     """The Federal Reserve's distributional accounts: each group's share of net worth, by household, pensions and durables included."""
     with zipfile.ZipFile(folder / "dfa.zip") as z:
@@ -211,6 +324,8 @@ def main(folder):
     for year in WAVES:
         rows = load(folder, year)
         out, fine = tabulate(rows, year)
+        if year in RECIPE_YEARS:
+            out += wid_recipe(folder, rows, year)
         figures += out
         percentiles += fine
         outside = 1 - (rows.WGT * rows.adults).sum() / (rows.WGT * rows["household adults"]).sum()

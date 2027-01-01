@@ -29,6 +29,7 @@
   "The consumer debt the survey misses is spread as its own. Part is card balances paid off each month, so the deep end is an outer bound."
  ],
  "series": true,
+ "wid_trace": "SZ-tables",
  "unit_names": {
   "adults": "Adults, family split among those sharing finances",
   "families": "Families and people on their own",
@@ -52,6 +53,7 @@
  "gaps": [
   ["How much of the lender-recorded gap is real debt of poorer adults", "Moves the poorest tenth from −0.33% to −0.60%", "New York Fed consumer credit panel; researchers"],
   ["Wealth of adults with separate finances under the same roof", "About one adult in ten is missing", "Not collected by this survey; the Census Bureau's SIPP asks each adult"],
+  ["Why WID's current top sits above its authors' 2022 tables", "2 to 3 points at the richest 1% and 0.1%", "The Real-time Inequality authors; their paper has not been read"],
   ["Why estate tax returns show far fewer very rich people", "Bears on what a wealth tax could assess", "IRS Statistics of Income"],
   ["Values of the Forbes 400 beyond the totals", "Per-person amounts above USD 1 billion", "Forbes, which refuses automated reading"],
   ["Car lease commitments", "To record leasing beside the headline", "The full survey file"],

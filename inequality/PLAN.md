@@ -118,7 +118,7 @@ Debt we add from outside a survey (missed loans, unpaid tax) is then spread over
 
 The pilot should show whether the README reads well, how far the figures move on an adult basis, whether the top can be filled for each kind of country, and what one country takes.
 
-A country is done when its folder has the layout above, figures per adult (or marked otherwise), the top filled or the gap named, every source traced to its data, and a passing check.
+A country is done when its folder has the layout above, figures per adult (or marked otherwise), the top filled or the gap named, every source traced to its data, its difference from WID traced to its causes with figures, and a passing check.
 
 ## The 68 folders
 

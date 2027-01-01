@@ -145,6 +145,47 @@ def series(folder, country, top, label):
     return table(["Year", f"Poorest tenth, {country['currency']} per adult", "its share", "Poorest half", "Richest tenth", "Richest 1%"], rows)
 
 
+def wid_trace(folder, country, ours, top, wid, year):
+    """How a country's figures become WID's: WID's recipe rebuilt step by step on our records (figures.csv, table WID-recipe), and the parts
+    of it beside what WID's own authors publish (the table country.json names)."""
+    figures = read(folder / "figures.csv")
+    rebuilt = [r for r in figures if r["table"] == "WID-recipe" and r["item"] == "share of all net wealth"]
+    steps = list(dict.fromkeys(r["breakdown"] for r in rebuilt))
+    value = {(r["year"], r["breakdown"], r["group"]): float(r["value"]) for r in rebuilt}
+    columns = (("poorest tenth", "Poorest tenth", "p0p10"), ("bottom half", "Poorest half", "p0p50"), ("top 10%", "Richest tenth", "p90p100"),
+               ("top 1%", "Richest 1%", "p99p100"), ("top 0.1%", "Richest 0.1%", "p99.9p100"))
+    top_share = {r["name"]: r["share_pct"] for r in top if r["kind"] == "group" and r["unit"] == "adults" and r["year"] == year}
+    mine = lambda g: float(ours[year, "adults", g, "percent of all net wealth"]["central"])
+    headline = [mine("tenth 1"), sum(mine(f"tenth {t}") for t in range(1, 6)), mine("tenth 10"), top_share["top 1%"], top_share["top 0.1%"]]
+    rows = [["Our figure"] + [percent(v) for v in headline]]
+    *chain, cars = steps
+    rows += [[step[0].upper() + step[1:]] + [percent(value[year, step, g]) for g, _, _ in columns] for step in chain]
+    rows.append([f"**WID, {year}**"] + [f"**{percent(wid[code, year])}**" for _, _, code in columns])
+    rows.append([f"The rebuilt figure {cars}"] + [percent(value[year, cars, g]) for g, _, _ in columns])
+    by_step = table([f"Share of all net wealth, {year}", *(name for _, name, _ in columns)], rows)
+
+    years = sorted({r["year"] for r in rebuilt})
+    last = chain[-1]
+    picks = [(g, name, code) for g, name, code in columns if g in ("poorest tenth", "top 10%", "top 0.1%")]
+    by_year = table(["Year", *(head for _, name, _ in picks for head in (f"{name}: rebuilt", "WID"))],
+                    [[y] + [cell for g, _, code in picks for cell in (percent(value[y, last, g]), percent(wid[code, y]))] for y in years])
+
+    theirs = [r for r in figures if r["table"] == country["wid_trace"]]
+    parts_year = next(r["year"] for r in theirs if r["breakdown"] == "parts")
+    part = lambda name, group, item: float(next(r["value"] for r in figures if r["table"] == name and r["year"] == parts_year
+                                                  and r["breakdown"] == "parts" and r["group"] == group and r["item"] == item))
+    items = list(dict.fromkeys(r["item"] for r in theirs if r["breakdown"] == "parts"))
+    groups = ("bottom half", "top 0.1%")
+    parts = [[i[0].upper() + i[1:]] + [percent(part(n, g, i), 2) for g in groups for n in ("WID-recipe", country["wid_trace"])] for i in items]
+    codes = {"bottom half": "p0p50", "top 0.1%": "p99.9p100"}
+    parts.append(["All"] + [percent(sum(part(n, g, i) for i in items), 2) for g in groups for n in ("WID-recipe", country["wid_trace"])])
+    by_part = table([f"Share of all net wealth, {parts_year}", "Poorest half: rebuilt", "Authors' tables", "Richest 0.1%: rebuilt",
+                     "Authors' tables"], parts)
+    by_part += (f"\n\nWID's current figures for {parts_year} are {percent(wid['p0p50', parts_year], 2)} for the poorest half and "
+                f"{percent(wid[codes['top 0.1%'], parts_year], 2)} for the richest 0.1%.")
+    return {"wid-steps": by_step, "wid-years": by_year, "wid-parts": by_part}
+
+
 def blocks(folder):
     """{block name: markdown} for one country."""
     country = json.load(open(folder / "country.json", encoding="utf-8"))
@@ -197,6 +238,8 @@ def blocks(folder):
     made = {"headline": headline, "tenths": ten, "units": units, "steps": steps_table, **common(folder, country, top, sources, year, label)}
     if country.get("series"):
         made["series"] = series(folder, country, top, label)
+    if country.get("wid_trace"):
+        made.update(wid_trace(folder, country, ours, top, wid, year))
     return made
 
 

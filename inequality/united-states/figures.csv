@@ -2327,6 +2327,37 @@ SCF,2010,"WID definition, couples top",top 0.01%,survey,interviews,116
 SCF,2010,"WID definition, couples top",top 0.01%,beside the list,"total, USD",3434121681538
 SCF,2010,"WID definition, couples top",top 0.01%,beside the list,"lowest, USD",78981207
 SCF,2010,"WID definition, couples top",top 0.01%,beside the list,interviews,111
+WID-recipe,2010,survey on WID's terms,poorest tenth,share of all net wealth,per cent,-1.02
+WID-recipe,2010,survey on WID's terms,second tenth,share of all net wealth,per cent,-0.05
+WID-recipe,2010,survey on WID's terms,bottom half,share of all net wealth,per cent,-0.29
+WID-recipe,2010,survey on WID's terms,top 10%,share of all net wealth,per cent,76.96
+WID-recipe,2010,survey on WID's terms,top 1%,share of all net wealth,per cent,36.07
+WID-recipe,2010,survey on WID's terms,top 0.1%,share of all net wealth,per cent,14.47
+WID-recipe,2010,debts stretched to national totals,poorest tenth,share of all net wealth,per cent,-1.95
+WID-recipe,2010,debts stretched to national totals,second tenth,share of all net wealth,per cent,-0.21
+WID-recipe,2010,debts stretched to national totals,bottom half,share of all net wealth,per cent,-1.7
+WID-recipe,2010,debts stretched to national totals,top 10%,share of all net wealth,per cent,78.69
+WID-recipe,2010,debts stretched to national totals,top 1%,share of all net wealth,per cent,36.95
+WID-recipe,2010,debts stretched to national totals,top 0.1%,share of all net wealth,per cent,14.85
+WID-recipe,2010,assets stretched as well,poorest tenth,share of all net wealth,per cent,-3.14
+WID-recipe,2010,assets stretched as well,second tenth,share of all net wealth,per cent,-0.47
+WID-recipe,2010,assets stretched as well,bottom half,share of all net wealth,per cent,-3.35
+WID-recipe,2010,assets stretched as well,top 10%,share of all net wealth,per cent,80.61
+WID-recipe,2010,assets stretched as well,top 1%,share of all net wealth,per cent,38.01
+WID-recipe,2010,assets stretched as well,top 0.1%,share of all net wealth,per cent,15.44
+WID-recipe,2010,with defined-benefit pensions,poorest tenth,share of all net wealth,per cent,-2.23
+WID-recipe,2010,with defined-benefit pensions,second tenth,share of all net wealth,per cent,-0.22
+WID-recipe,2010,with defined-benefit pensions,bottom half,share of all net wealth,per cent,-1.88
+WID-recipe,2010,with defined-benefit pensions,top 10%,share of all net wealth,per cent,74.03
+WID-recipe,2010,with defined-benefit pensions,top 1%,share of all net wealth,per cent,31.46
+WID-recipe,2010,with defined-benefit pensions,top 0.1%,share of all net wealth,per cent,12.43
+WID-recipe,2010,with cars put back,poorest tenth,share of all net wealth,per cent,-1.77
+WID-recipe,2010,with cars put back,second tenth,share of all net wealth,per cent,-0.04
+WID-recipe,2010,with cars put back,bottom half,share of all net wealth,per cent,-0.76
+WID-recipe,2010,with cars put back,top 10%,share of all net wealth,per cent,72.13
+WID-recipe,2010,with cars put back,top 1%,share of all net wealth,per cent,30.48
+WID-recipe,2010,with cars put back,top 0.1%,share of all net wealth,per cent,12.01
+WID-recipe,2010,stretch,all,"consumer debt, national total over the survey's",per cent,1.45
 SCF,2013,all,all,dollars of 2025 for one of the year,ratio,1.39296
 SCF,2013,all,all,families,number,122530070
 SCF,2013,all,all,adults,number,212006170
@@ -2618,6 +2649,37 @@ SCF,2013,"WID definition, couples top",top 0.01%,survey,interviews,102
 SCF,2013,"WID definition, couples top",top 0.01%,beside the list,"total, USD",3770880822078
 SCF,2013,"WID definition, couples top",top 0.01%,beside the list,"lowest, USD",95595433
 SCF,2013,"WID definition, couples top",top 0.01%,beside the list,interviews,97
+WID-recipe,2013,survey on WID's terms,poorest tenth,share of all net wealth,per cent,-0.99
+WID-recipe,2013,survey on WID's terms,second tenth,share of all net wealth,per cent,-0.06
+WID-recipe,2013,survey on WID's terms,bottom half,share of all net wealth,per cent,-0.3
+WID-recipe,2013,survey on WID's terms,top 10%,share of all net wealth,per cent,77.43
+WID-recipe,2013,survey on WID's terms,top 1%,share of all net wealth,per cent,37.99
+WID-recipe,2013,survey on WID's terms,top 0.1%,share of all net wealth,per cent,16.04
+WID-recipe,2013,debts stretched to national totals,poorest tenth,share of all net wealth,per cent,-1.97
+WID-recipe,2013,debts stretched to national totals,second tenth,share of all net wealth,per cent,-0.27
+WID-recipe,2013,debts stretched to national totals,bottom half,share of all net wealth,per cent,-1.74
+WID-recipe,2013,debts stretched to national totals,top 10%,share of all net wealth,per cent,79.11
+WID-recipe,2013,debts stretched to national totals,top 1%,share of all net wealth,per cent,38.86
+WID-recipe,2013,debts stretched to national totals,top 0.1%,share of all net wealth,per cent,16.4
+WID-recipe,2013,assets stretched as well,poorest tenth,share of all net wealth,per cent,-2.57
+WID-recipe,2013,assets stretched as well,second tenth,share of all net wealth,per cent,-0.42
+WID-recipe,2013,assets stretched as well,bottom half,share of all net wealth,per cent,-2.61
+WID-recipe,2013,assets stretched as well,top 10%,share of all net wealth,per cent,80.94
+WID-recipe,2013,assets stretched as well,top 1%,share of all net wealth,per cent,40.83
+WID-recipe,2013,assets stretched as well,top 0.1%,share of all net wealth,per cent,17.92
+WID-recipe,2013,with defined-benefit pensions,poorest tenth,share of all net wealth,per cent,-1.88
+WID-recipe,2013,with defined-benefit pensions,second tenth,share of all net wealth,per cent,-0.21
+WID-recipe,2013,with defined-benefit pensions,bottom half,share of all net wealth,per cent,-1.43
+WID-recipe,2013,with defined-benefit pensions,top 10%,share of all net wealth,per cent,74.01
+WID-recipe,2013,with defined-benefit pensions,top 1%,share of all net wealth,per cent,33.64
+WID-recipe,2013,with defined-benefit pensions,top 0.1%,share of all net wealth,per cent,14.3
+WID-recipe,2013,with cars put back,poorest tenth,share of all net wealth,per cent,-1.49
+WID-recipe,2013,with cars put back,second tenth,share of all net wealth,per cent,-0.04
+WID-recipe,2013,with cars put back,bottom half,share of all net wealth,per cent,-0.42
+WID-recipe,2013,with cars put back,top 10%,share of all net wealth,per cent,72.27
+WID-recipe,2013,with cars put back,top 1%,share of all net wealth,per cent,32.67
+WID-recipe,2013,with cars put back,top 0.1%,share of all net wealth,per cent,13.87
+WID-recipe,2013,stretch,all,"consumer debt, national total over the survey's",per cent,1.67
 SCF,2016,all,all,dollars of 2025 for one of the year,ratio,1.34977
 SCF,2016,all,all,families,number,125981701
 SCF,2016,all,all,adults,number,217359115
@@ -2909,6 +2971,37 @@ SCF,2016,"WID definition, couples top",top 0.01%,survey,interviews,94
 SCF,2016,"WID definition, couples top",top 0.01%,beside the list,"total, USD",5984190873750
 SCF,2016,"WID definition, couples top",top 0.01%,beside the list,"lowest, USD",151081612
 SCF,2016,"WID definition, couples top",top 0.01%,beside the list,interviews,92
+WID-recipe,2016,survey on WID's terms,poorest tenth,share of all net wealth,per cent,-0.75
+WID-recipe,2016,survey on WID's terms,second tenth,share of all net wealth,per cent,-0.04
+WID-recipe,2016,survey on WID's terms,bottom half,share of all net wealth,per cent,0.0
+WID-recipe,2016,survey on WID's terms,top 10%,share of all net wealth,per cent,79.1
+WID-recipe,2016,survey on WID's terms,top 1%,share of all net wealth,per cent,40.87
+WID-recipe,2016,survey on WID's terms,top 0.1%,share of all net wealth,per cent,17.12
+WID-recipe,2016,debts stretched to national totals,poorest tenth,share of all net wealth,per cent,-1.31
+WID-recipe,2016,debts stretched to national totals,second tenth,share of all net wealth,per cent,-0.13
+WID-recipe,2016,debts stretched to national totals,bottom half,share of all net wealth,per cent,-0.86
+WID-recipe,2016,debts stretched to national totals,top 10%,share of all net wealth,per cent,80.16
+WID-recipe,2016,debts stretched to national totals,top 1%,share of all net wealth,per cent,41.36
+WID-recipe,2016,debts stretched to national totals,top 0.1%,share of all net wealth,per cent,17.34
+WID-recipe,2016,assets stretched as well,poorest tenth,share of all net wealth,per cent,-1.86
+WID-recipe,2016,assets stretched as well,second tenth,share of all net wealth,per cent,-0.2
+WID-recipe,2016,assets stretched as well,bottom half,share of all net wealth,per cent,-1.48
+WID-recipe,2016,assets stretched as well,top 10%,share of all net wealth,per cent,79.97
+WID-recipe,2016,assets stretched as well,top 1%,share of all net wealth,per cent,40.82
+WID-recipe,2016,assets stretched as well,top 0.1%,share of all net wealth,per cent,17.24
+WID-recipe,2016,with defined-benefit pensions,poorest tenth,share of all net wealth,per cent,-1.4
+WID-recipe,2016,with defined-benefit pensions,second tenth,share of all net wealth,per cent,-0.09
+WID-recipe,2016,with defined-benefit pensions,bottom half,share of all net wealth,per cent,-0.68
+WID-recipe,2016,with defined-benefit pensions,top 10%,share of all net wealth,per cent,74.18
+WID-recipe,2016,with defined-benefit pensions,top 1%,share of all net wealth,per cent,34.06
+WID-recipe,2016,with defined-benefit pensions,top 0.1%,share of all net wealth,per cent,14.09
+WID-recipe,2016,with cars put back,poorest tenth,share of all net wealth,per cent,-1.06
+WID-recipe,2016,with cars put back,second tenth,share of all net wealth,per cent,-0.0
+WID-recipe,2016,with cars put back,bottom half,share of all net wealth,per cent,0.2
+WID-recipe,2016,with cars put back,top 10%,share of all net wealth,per cent,72.56
+WID-recipe,2016,with cars put back,top 1%,share of all net wealth,per cent,33.18
+WID-recipe,2016,with cars put back,top 0.1%,share of all net wealth,per cent,13.71
+WID-recipe,2016,stretch,all,"consumer debt, national total over the survey's",per cent,1.47
 SCF,2019,all,all,dollars of 2025 for one of the year,ratio,1.26861
 SCF,2019,all,all,families,number,128642431
 SCF,2019,all,all,adults,number,218770553
@@ -3204,6 +3297,52 @@ SCF,2019,"WID definition, couples top",top 0.01%,survey,interviews,95
 SCF,2019,"WID definition, couples top",top 0.01%,beside the list,"total, USD",5893728451249
 SCF,2019,"WID definition, couples top",top 0.01%,beside the list,"lowest, USD",124067450
 SCF,2019,"WID definition, couples top",top 0.01%,beside the list,interviews,93
+WID-recipe,2019,survey on WID's terms,poorest tenth,share of all net wealth,per cent,-0.77
+WID-recipe,2019,survey on WID's terms,second tenth,share of all net wealth,per cent,-0.02
+WID-recipe,2019,survey on WID's terms,bottom half,share of all net wealth,per cent,0.37
+WID-recipe,2019,survey on WID's terms,top 10%,share of all net wealth,per cent,78.15
+WID-recipe,2019,survey on WID's terms,top 1%,share of all net wealth,per cent,38.89
+WID-recipe,2019,survey on WID's terms,top 0.1%,share of all net wealth,per cent,16.71
+WID-recipe,2019,debts stretched to national totals,poorest tenth,share of all net wealth,per cent,-1.47
+WID-recipe,2019,debts stretched to national totals,second tenth,share of all net wealth,per cent,-0.09
+WID-recipe,2019,debts stretched to national totals,bottom half,share of all net wealth,per cent,-0.58
+WID-recipe,2019,debts stretched to national totals,top 10%,share of all net wealth,per cent,79.13
+WID-recipe,2019,debts stretched to national totals,top 1%,share of all net wealth,per cent,39.27
+WID-recipe,2019,debts stretched to national totals,top 0.1%,share of all net wealth,per cent,16.79
+WID-recipe,2019,assets stretched as well,poorest tenth,share of all net wealth,per cent,-1.75
+WID-recipe,2019,assets stretched as well,second tenth,share of all net wealth,per cent,-0.13
+WID-recipe,2019,assets stretched as well,bottom half,share of all net wealth,per cent,-0.93
+WID-recipe,2019,assets stretched as well,top 10%,share of all net wealth,per cent,79.55
+WID-recipe,2019,assets stretched as well,top 1%,share of all net wealth,per cent,40.01
+WID-recipe,2019,assets stretched as well,top 0.1%,share of all net wealth,per cent,15.98
+WID-recipe,2019,with defined-benefit pensions,poorest tenth,share of all net wealth,per cent,-1.37
+WID-recipe,2019,with defined-benefit pensions,second tenth,share of all net wealth,per cent,-0.06
+WID-recipe,2019,with defined-benefit pensions,bottom half,share of all net wealth,per cent,-0.22
+WID-recipe,2019,with defined-benefit pensions,top 10%,share of all net wealth,per cent,73.98
+WID-recipe,2019,with defined-benefit pensions,top 1%,share of all net wealth,per cent,33.98
+WID-recipe,2019,with defined-benefit pensions,top 0.1%,share of all net wealth,per cent,13.3
+WID-recipe,2019,with cars put back,poorest tenth,share of all net wealth,per cent,-1.08
+WID-recipe,2019,with cars put back,second tenth,share of all net wealth,per cent,0.0
+WID-recipe,2019,with cars put back,bottom half,share of all net wealth,per cent,0.6
+WID-recipe,2019,with cars put back,top 10%,share of all net wealth,per cent,72.54
+WID-recipe,2019,with cars put back,top 1%,share of all net wealth,per cent,33.16
+WID-recipe,2019,with cars put back,top 0.1%,share of all net wealth,per cent,12.97
+WID-recipe,2019,stretch,all,"consumer debt, national total over the survey's",per cent,1.54
+WID-recipe,2019,parts,bottom half,equities,per cent,0.06
+WID-recipe,2019,parts,bottom half,"deposits and bonds, less other debts",per cent,-2.12
+WID-recipe,2019,parts,bottom half,"homes, less mortgages",per cent,1.04
+WID-recipe,2019,parts,bottom half,business,per cent,0.12
+WID-recipe,2019,parts,bottom half,pensions,per cent,0.67
+WID-recipe,2019,parts,top 1%,equities,per cent,16.95
+WID-recipe,2019,parts,top 1%,"deposits and bonds, less other debts",per cent,6.71
+WID-recipe,2019,parts,top 1%,"homes, less mortgages",per cent,2.4
+WID-recipe,2019,parts,top 1%,business,per cent,5.84
+WID-recipe,2019,parts,top 1%,pensions,per cent,2.08
+WID-recipe,2019,parts,top 0.1%,equities,per cent,7.58
+WID-recipe,2019,parts,top 0.1%,"deposits and bonds, less other debts",per cent,1.92
+WID-recipe,2019,parts,top 0.1%,"homes, less mortgages",per cent,0.39
+WID-recipe,2019,parts,top 0.1%,business,per cent,3.19
+WID-recipe,2019,parts,top 0.1%,pensions,per cent,0.21
 SCF,2022,all,all,dollars of 2025 for one of the year,ratio,1.09438
 SCF,2022,all,all,families,number,131306389
 SCF,2022,all,all,adults,number,224649159
@@ -3495,6 +3634,37 @@ SCF,2022,"WID definition, couples top",top 0.01%,survey,interviews,84
 SCF,2022,"WID definition, couples top",top 0.01%,beside the list,"total, USD",7866955119171
 SCF,2022,"WID definition, couples top",top 0.01%,beside the list,"lowest, USD",165549908
 SCF,2022,"WID definition, couples top",top 0.01%,beside the list,interviews,84
+WID-recipe,2022,survey on WID's terms,poorest tenth,share of all net wealth,per cent,-0.48
+WID-recipe,2022,survey on WID's terms,second tenth,share of all net wealth,per cent,-0.0
+WID-recipe,2022,survey on WID's terms,bottom half,share of all net wealth,per cent,1.07
+WID-recipe,2022,survey on WID's terms,top 10%,share of all net wealth,per cent,75.17
+WID-recipe,2022,survey on WID's terms,top 1%,share of all net wealth,per cent,37.18
+WID-recipe,2022,survey on WID's terms,top 0.1%,share of all net wealth,per cent,16.97
+WID-recipe,2022,debts stretched to national totals,poorest tenth,share of all net wealth,per cent,-0.87
+WID-recipe,2022,debts stretched to national totals,second tenth,share of all net wealth,per cent,-0.03
+WID-recipe,2022,debts stretched to national totals,bottom half,share of all net wealth,per cent,0.47
+WID-recipe,2022,debts stretched to national totals,top 10%,share of all net wealth,per cent,75.66
+WID-recipe,2022,debts stretched to national totals,top 1%,share of all net wealth,per cent,37.27
+WID-recipe,2022,debts stretched to national totals,top 0.1%,share of all net wealth,per cent,17.04
+WID-recipe,2022,assets stretched as well,poorest tenth,share of all net wealth,per cent,-1.14
+WID-recipe,2022,assets stretched as well,second tenth,share of all net wealth,per cent,-0.05
+WID-recipe,2022,assets stretched as well,bottom half,share of all net wealth,per cent,0.45
+WID-recipe,2022,assets stretched as well,top 10%,share of all net wealth,per cent,74.01
+WID-recipe,2022,assets stretched as well,top 1%,share of all net wealth,per cent,36.29
+WID-recipe,2022,assets stretched as well,top 0.1%,share of all net wealth,per cent,16.5
+WID-recipe,2022,with defined-benefit pensions,poorest tenth,share of all net wealth,per cent,-0.88
+WID-recipe,2022,with defined-benefit pensions,second tenth,share of all net wealth,per cent,-0.01
+WID-recipe,2022,with defined-benefit pensions,bottom half,share of all net wealth,per cent,1.01
+WID-recipe,2022,with defined-benefit pensions,top 10%,share of all net wealth,per cent,69.27
+WID-recipe,2022,with defined-benefit pensions,top 1%,share of all net wealth,per cent,31.96
+WID-recipe,2022,with defined-benefit pensions,top 0.1%,share of all net wealth,per cent,14.28
+WID-recipe,2022,with cars put back,poorest tenth,share of all net wealth,per cent,-0.59
+WID-recipe,2022,with cars put back,second tenth,share of all net wealth,per cent,0.03
+WID-recipe,2022,with cars put back,bottom half,share of all net wealth,per cent,1.94
+WID-recipe,2022,with cars put back,top 10%,share of all net wealth,per cent,67.69
+WID-recipe,2022,with cars put back,top 1%,share of all net wealth,per cent,31.04
+WID-recipe,2022,with cars put back,top 0.1%,share of all net wealth,per cent,13.85
+WID-recipe,2022,stretch,all,"consumer debt, national total over the survey's",per cent,1.49
 SCF,2025,all,all,dollars of 2025 for one of the year,ratio,1.0
 SCF,2025,all,all,families,number,134963691
 SCF,2025,all,all,adults,number,229907604
@@ -3840,6 +4010,37 @@ SCF,2025,"WID definition, couples top",top 0.01%,survey,interviews,72
 SCF,2025,"WID definition, couples top",top 0.01%,beside the list,"total, USD",5826732301085
 SCF,2025,"WID definition, couples top",top 0.01%,beside the list,"lowest, USD",143703000
 SCF,2025,"WID definition, couples top",top 0.01%,beside the list,interviews,72
+WID-recipe,2025,survey on WID's terms,poorest tenth,share of all net wealth,per cent,-0.32
+WID-recipe,2025,survey on WID's terms,second tenth,share of all net wealth,per cent,-0.0
+WID-recipe,2025,survey on WID's terms,bottom half,share of all net wealth,per cent,1.2
+WID-recipe,2025,survey on WID's terms,top 10%,share of all net wealth,per cent,73.33
+WID-recipe,2025,survey on WID's terms,top 1%,share of all net wealth,per cent,33.66
+WID-recipe,2025,survey on WID's terms,top 0.1%,share of all net wealth,per cent,15.43
+WID-recipe,2025,debts stretched to national totals,poorest tenth,share of all net wealth,per cent,-0.65
+WID-recipe,2025,debts stretched to national totals,second tenth,share of all net wealth,per cent,-0.01
+WID-recipe,2025,debts stretched to national totals,bottom half,share of all net wealth,per cent,0.71
+WID-recipe,2025,debts stretched to national totals,top 10%,share of all net wealth,per cent,73.77
+WID-recipe,2025,debts stretched to national totals,top 1%,share of all net wealth,per cent,33.79
+WID-recipe,2025,debts stretched to national totals,top 0.1%,share of all net wealth,per cent,15.56
+WID-recipe,2025,assets stretched as well,poorest tenth,share of all net wealth,per cent,-0.83
+WID-recipe,2025,assets stretched as well,second tenth,share of all net wealth,per cent,-0.02
+WID-recipe,2025,assets stretched as well,bottom half,share of all net wealth,per cent,0.5
+WID-recipe,2025,assets stretched as well,top 10%,share of all net wealth,per cent,75.37
+WID-recipe,2025,assets stretched as well,top 1%,share of all net wealth,per cent,35.73
+WID-recipe,2025,assets stretched as well,top 0.1%,share of all net wealth,per cent,15.78
+WID-recipe,2025,with defined-benefit pensions,poorest tenth,share of all net wealth,per cent,-0.65
+WID-recipe,2025,with defined-benefit pensions,second tenth,share of all net wealth,per cent,-0.0
+WID-recipe,2025,with defined-benefit pensions,bottom half,share of all net wealth,per cent,1.04
+WID-recipe,2025,with defined-benefit pensions,top 10%,share of all net wealth,per cent,70.65
+WID-recipe,2025,with defined-benefit pensions,top 1%,share of all net wealth,per cent,32.07
+WID-recipe,2025,with defined-benefit pensions,top 0.1%,share of all net wealth,per cent,14.04
+WID-recipe,2025,with cars put back,poorest tenth,share of all net wealth,per cent,-0.46
+WID-recipe,2025,with cars put back,second tenth,share of all net wealth,per cent,0.02
+WID-recipe,2025,with cars put back,bottom half,share of all net wealth,per cent,1.73
+WID-recipe,2025,with cars put back,top 10%,share of all net wealth,per cent,69.37
+WID-recipe,2025,with cars put back,top 1%,share of all net wealth,per cent,31.36
+WID-recipe,2025,with cars put back,top 0.1%,share of all net wealth,per cent,13.7
+WID-recipe,2025,stretch,all,"consumer debt, national total over the survey's",per cent,1.61
 DFA,1989,"households, third quarter",top 0.1%,share of net worth,per cent,8.6
 DFA,1989,"households, third quarter",next 0.9%,share of net worth,per cent,14.2
 DFA,1989,"households, third quarter",next 9%,share of net worth,per cent,38
@@ -3870,3 +4071,26 @@ IRS-estates,2019,size of net worth,20m to 50m,individuals,number,72012
 IRS-estates,2019,size of net worth,20m to 50m,net worth,USD,2095767000000
 IRS-estates,2019,size of net worth,50m and over,individuals,number,20209
 IRS-estates,2019,size of net worth,50m and over,net worth,USD,3058267000000
+SZ-tables,2016,shares,bottom half,share of all net wealth,per cent,-0.4
+SZ-tables,2016,shares,top 10%,share of all net wealth,per cent,72.79
+SZ-tables,2016,shares,top 1%,share of all net wealth,per cent,35.52
+SZ-tables,2016,shares,top 0.1%,share of all net wealth,per cent,18.53
+SZ-tables,2019,shares,bottom half,share of all net wealth,per cent,0.22
+SZ-tables,2019,shares,top 10%,share of all net wealth,per cent,71.42
+SZ-tables,2019,shares,top 1%,share of all net wealth,per cent,34.88
+SZ-tables,2019,shares,top 0.1%,share of all net wealth,per cent,17.61
+SZ-tables,2019,parts,bottom half,equities,per cent,0.16
+SZ-tables,2019,parts,bottom half,"deposits and bonds, less other debts",per cent,-2.42
+SZ-tables,2019,parts,bottom half,"homes, less mortgages",per cent,0.66
+SZ-tables,2019,parts,bottom half,business,per cent,0.28
+SZ-tables,2019,parts,bottom half,pensions,per cent,1.53
+SZ-tables,2019,parts,top 1%,equities,per cent,12.44
+SZ-tables,2019,parts,top 1%,"deposits and bonds, less other debts",per cent,8.94
+SZ-tables,2019,parts,top 1%,"homes, less mortgages",per cent,5.75
+SZ-tables,2019,parts,top 1%,business,per cent,3.92
+SZ-tables,2019,parts,top 1%,pensions,per cent,3.84
+SZ-tables,2019,parts,top 0.1%,equities,per cent,8.02
+SZ-tables,2019,parts,top 0.1%,"deposits and bonds, less other debts",per cent,4.89
+SZ-tables,2019,parts,top 0.1%,"homes, less mortgages",per cent,1.76
+SZ-tables,2019,parts,top 0.1%,business,per cent,2.15
+SZ-tables,2019,parts,top 0.1%,pensions,per cent,0.79

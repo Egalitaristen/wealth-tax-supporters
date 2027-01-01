@@ -184,25 +184,72 @@ and leaves the Forbes 400 out. Each family is recorded five times to carry the u
 
 ## Where we differ from WID
 
-Like for like, the survey on WID's definition (pensions in, cars out), split between head and spouse, with the Forbes 400 and no debt added,
-in 2025:
+Traced. WID takes the United States from Saez and Zucman (2020), who rebuild wealth from income tax returns, and for recent years also from
+their Real-time Inequality series. Their rules: every asset and debt adds up to the national balance sheet; cars and other durables and
+unfunded pensions are left out while all debts stay; and only married spouses split. Below, the survey's records stand in for their tax
+records and are moved to those rules one step at a time.
 
-| Share of all net wealth | The survey, on WID's terms | WID |
-|---|---|---|
-| Poorest tenth | −0.32% | −0.64% |
-| Poorest half | 1.2% | 1.1% |
-| Richest tenth | 73.3% | 69.5% |
-| Richest 1% | 33.7% | 36.8% |
-| Richest 0.1% | 15.4% | 21.0% |
+<!-- begin:wid-steps -->
+| Share of all net wealth, 2025 | Poorest tenth | Poorest half | Richest tenth | Richest 1% | Richest 0.1% |
+|---|---|---|---|---|---|
+| Our figure | −0.46% | 2.2% | 74.6% | 38.3% | 18.4% |
+| Survey on WID's terms | −0.32% | 1.2% | 73.3% | 33.7% | 15.4% |
+| Debts stretched to national totals | −0.65% | 0.71% | 73.8% | 33.8% | 15.6% |
+| Assets stretched as well | −0.83% | 0.50% | 75.4% | 35.7% | 15.8% |
+| With defined-benefit pensions | −0.65% | 1.0% | 70.7% | 32.1% | 14.0% |
+| **WID, 2025** | **−0.64%** | **1.1%** | **69.5%** | **36.8%** | **21.0%** |
+| The rebuilt figure with cars put back | −0.46% | 1.7% | 69.4% | 31.4% | 13.7% |
+<!-- end:wid-steps -->
+
+The authors count funded pensions only. The Federal Reserve's file does not separate them, so the fourth step adds every defined-benefit
+pension, and their rule lies between the third and fourth steps. The survey's couples also include unmarried partners, whom they keep apart.
+
+The same rebuilding in each year of WID's that we have:
+
+<!-- begin:wid-years -->
+| Year | Poorest tenth: rebuilt | WID | Richest tenth: rebuilt | WID | Richest 0.1%: rebuilt | WID |
+|---|---|---|---|---|---|---|
+| 2010 | −2.2% | −2.0% | 74.0% | 72.5% | 12.4% | 17.5% |
+| 2013 | −1.9% | −1.6% | 74.0% | 73.1% | 14.3% | 18.8% |
+| 2016 | −1.4% | −1.2% | 74.2% | 72.2% | 14.1% | 19.4% |
+| 2019 | −1.4% | −1.1% | 74.0% | 72.6% | 13.3% | 20.0% |
+| 2022 | −0.88% | −0.69% | 69.3% | 70.0% | 14.3% | 20.9% |
+| 2025 | −0.65% | −0.64% | 70.7% | 69.5% | 14.0% | 21.0% |
+<!-- end:wid-years -->
+
+And part by part, against the authors' own tables:
+
+<!-- begin:wid-parts -->
+| Share of all net wealth, 2019 | Poorest half: rebuilt | Authors' tables | Richest 0.1%: rebuilt | Authors' tables |
+|---|---|---|---|---|
+| Equities | 0.06% | 0.16% | 7.58% | 8.02% |
+| Deposits and bonds, less other debts | −2.12% | −2.42% | 1.92% | 4.89% |
+| Homes, less mortgages | 1.04% | 0.66% | 0.39% | 1.76% |
+| Business | 0.12% | 0.28% | 3.19% | 2.15% |
+| Pensions | 0.67% | 1.53% | 0.21% | 0.79% |
+| All | −0.23% | 0.21% | 13.29% | 17.61% |
+
+WID's current figures for 2019 are 0.03% for the poorest half and 19.96% for the richest 0.1%.
+<!-- end:wid-parts -->
+
+### What explains the difference
 
 | Difference | How sure | Why |
 |---|---|---|
-| Our poorest half is about twice WID's | Confirmed | Definition and unit. On WID's terms the survey gives 1.2% against its 1.1% |
-| WID's poorest tenth is twice as far below zero, even on the same terms | Unknown | On our own basis, adding all the consumer debt lenders record takes the survey to −0.60%, close to it; we have not traced how WID places debts |
-| WID finds more at the very top, 21% for the richest 0.1% against 15% | Unknown | Its US series rests on capitalising income from tax records, not on this survey. The gap has not been traced |
+| WID's poorest tenth is deeper than on our terms | Confirmed | Its debts are stretched to the national totals, consumer credit to 1.6 times what families report. That step alone gives −0.65% against WID's −0.64%; with no defined-benefit pensions it is −0.83% |
+| WID's poorest half is half of ours | Confirmed | Definition, the split and the same debts. Rebuilt: 0.5% to 1.0% against WID's 1.1% |
+| WID's richest tenth is lower | Likely | Pensions paid from an employer's promise go largely to the middle and upper middle. Rebuilt: 70.7% to 75.4% against WID's 69.5% |
+| WID's richest 1% and 0.1% are higher | Likely, most of it | Rebuilt from the survey they are 32–36% and 14–16% against 37% and 21%. In the authors' tables for 2019 interest-bearing assets are 28% of the richest 0.1%'s wealth against 14% rebuilt, and homes 10% against 3%. Estimating wealth from income gives the top more of both than families report |
+| WID's current series is above its own authors' tables | Not traced | 2 to 3 points at the top in 2019. WID names the Real-time Inequality series as a second source; its pages do not say why history moved |
 
-The Federal Reserve's own distributional accounts, which put the survey's shares on national totals, count pensions and household goods, and
-work by household, give the richest 0.1% 12.5%, the richest 1% 28% and the poorest half 2.5% in the third quarter of 2025.
+### What we think WID has wrong
+
+- **It counts car loans but not cars.** Durables are outside national accounts' wealth, but the debts that bought them are not. With cars put
+  back, the rebuilt poorest tenth moves from −0.65% to −0.46% and the poorest half from 1.0% to 1.7% in 2025.
+- **All consumer credit becomes lasting debt.** The national total includes card balances paid off each month, and the whole of it is
+  assigned. This is why our central case adds only half of what the survey misses.
+- **The very top depends on how income is turned into wealth.** Smith, Zidar and Zwick, using the same tax data with higher returns for the
+  rich, find less at the top; Saez and Zucman dispute it. The survey, stretched to the same totals, sits well below WID.
 
 ## What is missing
 
@@ -211,6 +258,7 @@ work by household, give the richest 0.1% 12.5%, the richest 1% 28% and the poore
 |---|---|---|
 | How much of the lender-recorded gap is real debt of poorer adults | Moves the poorest tenth from −0.33% to −0.60% | New York Fed consumer credit panel; researchers |
 | Wealth of adults with separate finances under the same roof | About one adult in ten is missing | Not collected by this survey; the Census Bureau's SIPP asks each adult |
+| Why WID's current top sits above its authors' 2022 tables | 2 to 3 points at the richest 1% and 0.1% | The Real-time Inequality authors; their paper has not been read |
 | Why estate tax returns show far fewer very rich people | Bears on what a wealth tax could assess | IRS Statistics of Income |
 | Values of the Forbes 400 beyond the totals | Per-person amounts above USD 1 billion | Forbes, which refuses automated reading |
 | Car lease commitments | To record leasing beside the headline | The full survey file |
@@ -240,7 +288,12 @@ work by household, give the richest 0.1% 12.5%, the richest 1% 28% and the poore
 | [Household and nonprofit debt (Z.1 via FRED CMDEBT)](https://fred.stlouisfed.org/data/CMDEBT), Federal Reserve | 2025 | checked |  | Total debt: USD 20.6 to 20.8tn against the survey's 18.6tn; includes nonprofits |
 | [Wealth tax revenue estimates (2019 and 2021)](https://eml.berkeley.edu/~saez/saez-zucman-wealthtax-warren-feb21.pdf), Saez and Zucman | 2019-2022 | checked |  | The calculator's present figures |
 | [Distributional National Accounts Guidelines](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/), World Inequality Lab |  | checked |  | What WID counts: its table 3.1 includes life insurance and pension funds |
-| [Net personal wealth shares for the United States](https://wid.world/data/), World Inequality Database | 2019-2025 | checked | Comparison only | The series we compare against |
+| [Net personal wealth shares for the United States](https://wid.world/data/), World Inequality Database | 2010-2025 | checked | Comparison only | The series we compare against |
+| [WID's recipe rebuilt on the survey's records (scripts/dossier_us.py)](https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/scripts/dossier_us.py), This database | 2010-2025 | used | The trace of our difference from WID | Survey records moved to WID's rules one step at a time |
+| [US distributional national accounts, appendix tables II, part E (wealth)](https://gabriel-zucman.eu/usdina/), Piketty, Saez and Zucman | 1913-2019 | used | WID's authors' own shares and parts, to check the rebuilding | Their 2022 vintage |
+| [The rise of income and wealth inequality in America (Journal of Economic Perspectives 34)](https://eml.berkeley.edu/~saez/SaezZucman2020JEP.pdf), Saez and Zucman | 1913-2019 | used | WID's rules: what is counted, the totals and the split | The paper WID names for the United States |
+| [Real-time Inequality: methodology](https://realtimeinequality.org/methodology/), Blanchet, Saez and Zucman | to 2026 | checked |  | WID's second source for recent years; same rules. Its paper was not read |
+| [Global wealth inequality on WID.world: estimates and imputations](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations/), World Inequality Lab | 1913-2025 | used | Which series WID takes for the United States |  |
 
 | Dataset underneath | What it measures | Years | What it misses | Access | Ask |
 |---|---|---|---|---|---|
@@ -251,6 +304,8 @@ work by household, give the richest 0.1% 12.5%, the richest 1% 28% and the poore
 | [Personal wealth statistics from estate tax returns](https://www.irs.gov/statistics/soi-tax-stats-personal-wealth-statistics), IRS Statistics of Income | Assets, debts and net worth of living people above the estate tax filing threshold, estimated from returns | Every three years | Everyone below the threshold; values as filed for estate tax | open download (Excel) |  |
 | [Distributional Financial Accounts](https://www.federalreserve.gov/releases/z1/dataviz/dfa/), Federal Reserve | Net worth by wealth group (top 0.1%, next 0.9%, next 9%, next 40%, bottom half) and by age, income and race | quarterly | Anything finer than those groups; counts pensions and household goods | open download (CSV) |  |
 | [Financial Accounts of the United States (Z.1)](https://www.federalreserve.gov/releases/z1/), Federal Reserve | National totals of household assets and debts | quarterly | No distribution | open download |  |
+| [US distributional national accounts](https://gabriel-zucman.eu/usdina/), Piketty, Saez and Zucman | Income and wealth by group, rebuilt from public tax returns and scaled to national accounts | yearly | Wealth that yields no taxable income is placed by assumption; cars left out | open download (Excel, micro-files) |  |
+| [Real-time Inequality](https://realtimeinequality.org/), Blanchet, Saez and Zucman | Monthly and quarterly income and wealth by group, nowcast to national totals | quarterly | Same gaps as the accounts it extends | open download |  |
 <!-- end:sources -->
 
 ## Rebuild
