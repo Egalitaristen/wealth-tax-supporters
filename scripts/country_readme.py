@@ -59,24 +59,27 @@ def top_block(country, top, year, label):
     when = f" ({country['top_groups_label']})" if "top_groups_label" in country else ""
     for unit in ("adults", "households", "taxpayers", "families", "families, pensions included"):
         groups = [r for r in top if r["year"] == country.get("top_groups_year", year) and r["kind"] == "group" and r["unit"] == unit]
-        rows = [r for r in groups if r["case"] != "low"]
-        low = {r["name"]: r for r in groups if r["case"] == "low"}
+        rows = [r for r in groups if r["case"] not in ("low", "list")]
+        low, listed = ({r["name"]: r for r in groups if r["case"] == case} for case in ("low", "list"))
         if not rows:
             continue
         counted = any(r["records"] for r in rows)
         last = ("Survey records" if counted else unit.capitalize(), "How we know")
         head = [f"Group of {unit}{when}", share_head] + ([country.get("low_head", "Low case")] if low else [])
+        head += [country.get("list_head", "With the rich list")] if listed else []
         head += [f"Begins at, {cur} per {ONE.get(unit, unit[:-1])}", last[0]] + ([] if counted else [last[1]])
+        shown = lambda cases, name: percent(cases[name]["share_pct"]) if name in cases else "not measured"
         out.append(table(head, [
             [NAMED[r["name"]], percent(r["share_pct"]) if r["share_pct"] else "not measured"]
-            + ([percent(low[r["name"]]["share_pct"])] if low else [])
+            + ([shown(low, r["name"])] if low else []) + ([shown(listed, r["name"])] if listed else [])
             + [number(r["begins_at"]) if r["begins_at"] else "not measured", number(r["records"] if counted else r["units_above"])]
             + ([] if counted else [r["evidence"]]) for r in rows]))
     amounts = [r for r in top if r["kind"] == "amount" and r["case"] != "declared"]
     for unit in dict.fromkeys(r["unit"] for r in amounts):
         latest = max(r["year"] for r in amounts if r["unit"] == unit)
         rows = [r for r in amounts if r["unit"] == unit and r["year"] == latest]
-        central, low = [r for r in rows if r["case"] == "central"], {r["name"]: r for r in rows if r["case"] == "low"}
+        central = [r for r in rows if r["case"] == "central"]
+        low, listed = ({r["name"]: r for r in rows if r["case"] == case} for case in ("low", "list"))
         counted = any(r["records"] for r in central)
         first, count = ABOVE[unit]
         word = country.get("top_excess", "trillion")
@@ -84,12 +87,15 @@ def top_block(country, top, year, label):
         excess = lambda r: number(float(r["excess"]) / per, 1)
         also = country.get("top_low_excess")  # where the cases are far apart, the low one's wealth is shown too
         head = [first.format(cur=cur) + (f" ({label(latest)})" if latest != year else ""), count, f"Wealth in excess of it, {word}"]
-        head += ([f"Low case: {count.lower()}"] if low else []) + ([f"Low case: excess, {word}"] if low and also else [])
+        low_head, list_head = country.get("low_head", "Low case"), country.get("list_head", "With the rich list")
+        head += ([f"{low_head}: {count.lower()}"] if low else []) + ([f"{low_head}: excess, {word}"] if low and also else [])
+        head += ([f"{list_head}: {count.lower()}", f"{list_head}: excess, {word}"] if listed else [])
         head += ["Survey records"] if counted else ["How we know"]
+        of = lambda cases, name, what: (number(cases[name]["units_above"]) if what == "units" else excess(cases[name])) if name in cases else ""
         out.append(table(head, [
             [number(r["name"]), number(r["units_above"]), excess(r)]
-            + ([number(low[r["name"]]["units_above"]) if r["name"] in low else ""] if low else [])
-            + ([excess(low[r["name"]]) if r["name"] in low else ""] if low and also else [])
+            + ([of(low, r["name"], "units")] if low else []) + ([of(low, r["name"], "excess")] if low and also else [])
+            + ([of(listed, r["name"], "units"), of(listed, r["name"], "excess")] if listed else [])
             + [number(r["records"]) if counted else r["evidence"]] for r in central]))
     out.append(country["top_note"])
     for d in (r for r in top if r["case"] == "declared"):
@@ -146,7 +152,7 @@ def series(folder, country, top, label):
         if r["country"] == folder.name and not r["basis"]:
             tenth.setdefault(r["year"], {})[int(r["tenth"])] = r
     richest = {r["year"]: percent(r["share_pct"]) for r in top
-               if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%" and r["case"] != "low"}
+               if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%" and r["case"] not in ("low", "list")}
     rows = [[label(y), number(t[1]["mean"]), percent(t[1]["share_pct"]), percent(sum(float(t[i]["share_pct"]) for i in range(1, 6))),
              percent(t[10]["share_pct"]), richest.get(y, "not measured")] for y, t in sorted(tenth.items())]
     return table(["Year", f"Poorest tenth, {country['currency']} per adult", "its share", "Poorest half", "Richest tenth", "Richest 1%"], rows)
@@ -164,7 +170,7 @@ def wid_trace(folder, country, ours, top, wid, year):
                ("top 1%", "Richest 1%", "p99p100"), ("top 0.1%", "Richest 0.1%", "p99.9p100"))
     columns = tuple(c for c in columns if (c[2], year) in wid)
     top_share = {r["name"]: r["share_pct"] for r in top
-                 if r["kind"] == "group" and r["unit"] == "adults" and r["year"] == year and r["case"] != "low"}
+                 if r["kind"] == "group" and r["unit"] == "adults" and r["year"] == year and r["case"] not in ("low", "list")}
     mine = lambda g: float(ours[year, "adults", g, "percent of all net wealth"]["central"])
     headline = {"poorest tenth": mine("tenth 1"), "bottom half": sum(mine(f"tenth {t}") for t in range(1, 6)), "top 10%": mine("tenth 10"),
                 "top 1%": top_share["top 1%"], "top 0.1%": top_share["top 0.1%"]}
@@ -175,6 +181,8 @@ def wid_trace(folder, country, ours, top, wid, year):
     rows.append([f"The rebuilt figure {cars}"] + [percent(value[year, cars, g]) for g, _, _ in columns])
     by_step = table([f"Share of all net wealth, {year}", *(name for _, name, _ in columns)], rows)
 
+    if country.get("wid_years") is False:  # where the last step is a bound, a year by year table would mislead
+        return {"wid-steps": by_step}
     years = sorted({r["year"] for r in rebuilt})
     last = chain[-1]
     picks = [(g, name, code) for g, name, code in columns
@@ -198,6 +206,31 @@ def wid_trace(folder, country, ours, top, wid, year):
     by_part += (f"\n\nWID's current figures for {parts_year} are {percent(wid['p0p50', parts_year], 2)} for the poorest half and "
                 f"{percent(wid[codes['top 0.1%'], parts_year], 2)} for the richest 0.1%.")
     return {"wid-steps": by_step, "wid-years": by_year, "wid-parts": by_part}
+
+
+def wid_imputation(folder, country, wid):
+    """Where WID has no data of the country's own: its figure rebuilt from the countries it averages (figures.csv, table WID-imputation)."""
+    rows = [r for r in read(folder / "figures.csv") if r["table"] == "WID-imputation"]
+    value = {(r["year"], r["breakdown"], r["group"], r["item"]): float(r["value"]) for r in rows}
+    groups = (("poorest tenth", "Poorest tenth", "p0p10"), ("bottom half", "Poorest half", "p0p50"), ("top 10%", "Richest tenth", "p90p100"),
+              ("top 1%", "Richest 1%", "p99p100"))
+    names = {"ZA": "South Africa", "IN": "India", "RU": "Russia", "US": "United States", "ID": "Indonesia", "CN": "China",
+             "UY": "Uruguay", "GB": "United Kingdom"}
+    out = []
+    for year in sorted({r["year"] for r in rows if r["breakdown"] == "weighted average"}):
+        line = lambda name: [percent(value[year, name, g, "share of all net wealth"], 2) for g, _, _ in groups]
+        steps = table([f"Share of all net wealth, {year}", *(head for _, head, _ in groups)], [
+            [f"The weighted average of {number(value[year, 'countries', 'all', 'observed'])} countries"] + line("weighted average"),
+            ["With the billionaire correction"] + line("with the billionaire correction"),
+            [f"**WID, {year}**"] + [f"**{percent(wid[code, year], 2)}**" for _, _, code in groups],
+            ["The same average without South Africa"] + line("without South Africa"),
+            ["Without South Africa or India"] + line("without South Africa or India")])
+        countries = [r["group"] for r in rows if r["year"] == year and r["breakdown"] == "weight"]
+        weights = table([f"Largest weights, {year}", "Weight", *(head for _, head, _ in groups)], [
+            [names.get(c, c), percent(value[year, "weight", c, "weight"])]
+            + [percent(value[year, "country", c, g], 2) for g, _, _ in groups] for c in countries])
+        out += [steps, weights]
+    return "\n\n".join(out)
 
 
 def blocks(folder):
@@ -224,7 +257,7 @@ def blocks(folder):
 
     years = [year] + ([wid_year] if wid_year != year else [])
     richest_1 = {r["year"]: percent(r["share_pct"]) for r in top
-                 if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%" and r["case"] != "low"}
+                 if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%" and r["case"] not in ("low", "list")}
     headline = table(["Share of all net wealth", *(f"Ours, {label(y)}" for y in years), f"WID, {wid_year}"], [
         ["Poorest tenth", *(shown("tenth 1", y) for y in years), percent(wid["p0p10", wid_year])],
         ["Second tenth", *(shown("tenth 2", y) for y in years), percent(wid["p10p20", wid_year])],
@@ -255,6 +288,8 @@ def blocks(folder):
         made["series"] = series(folder, country, top, label)
     if country.get("wid_trace"):
         made.update(wid_trace(folder, country, ours, top, wid, year))
+    if country.get("wid_imputation"):
+        made["wid-imputation"] = wid_imputation(folder, country, wid)
     return made
 
 

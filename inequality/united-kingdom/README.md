@@ -57,7 +57,7 @@ WID's figures after 2018 repeat 2018's, so the comparison uses 2017, the survey 
 | Richest 0.1% | 15.8% | 2.9% | 11,366,535 | 26,990 | survey with businesses and rich list added; the tail is fitted |
 | Richest 0.01% | 9.8% | 0.74% | 70,089,847 | 2,699 | survey with businesses and rich list added; the tail is fitted |
 
-| Adults above, GBP | Adults | Wealth in excess of it, billion | Low case: adults | Low case: excess, billion | How we know |
+| Adults above, GBP | Adults | Wealth in excess of it, billion | Survey alone: adults | Survey alone: excess, billion | How we know |
 |---|---|---|---|---|---|
 | 250,000 | 9,429,997 | 3,733.9 | 9,429,997 | 2,224.3 | survey with businesses and rich list added; the tail is fitted |
 | 500,000 | 2,581,934 | 2,460.5 | 2,581,934 | 950.9 | survey with businesses and rich list added; the tail is fitted |
@@ -69,7 +69,7 @@ WID's figures after 2018 repeat 2018's, so the comparison uses 2017, the survey 
 | 100,000,000 | 1,424 | 538.4 |  |  | survey with businesses and rich list added; the tail is fitted |
 | 250,000,000 | 450 | 422.0 |  |  | survey with businesses and rich list added; the tail is fitted |
 
-| Households above, GBP | Households | Wealth in excess of it, billion | Low case: households | Low case: excess, billion | How we know |
+| Households above, GBP | Households | Wealth in excess of it, billion | Survey alone: households | Survey alone: excess, billion | How we know |
 |---|---|---|---|---|---|
 | 250,000 | 10,532,848 | 5,374.7 | 10,532,848 | 3,865.1 | survey with businesses and rich list added; the tail is fitted |
 | 500,000 | 4,729,997 | 3,561.8 | 4,729,997 | 2,052.2 | survey with businesses and rich list added; the tail is fitted |

@@ -1,0 +1,69 @@
+{
+ "code": "MX",
+ "name": "Mexico",
+ "grade": "B",
+ "script": "mexico_tenths",
+ "currency": "MXN",
+ "unit": "adults",
+ "kind": "A sample survey of households, split among adults from its records, with the very rich added from the Forbes list and a fitted curve",
+ "computed": true,
+ "converted": true,
+ "source_unit": "households",
+ "split_note": "Every adult in a household holds an equal share of its wealth and debts. Retirement accounts, savings life insurance and household goods are left out. The survey cannot reach the very rich: the billionaires of the Forbes list are added, and a fitted curve stands for the fortunes between.",
+ "source": "INEGI and Banco de México, National Survey of Household Finances (ENFIH) 2019 and 2023 (our tabulation of the public records), with the Forbes list",
+ "url": "https://www.inegi.org.mx/programas/enfih/2023/",
+ "licence": "Source: INEGI. Free to use with the source credited; the analysis is ours, not INEGI's",
+ "definitions": {
+  "Homes": "Counted, at what the household says it would sell for; other property too",
+  "Bank deposits": "Counted, informal savings included",
+  "Debt": "Home, card, payroll, personal, vehicle, business, private and other loans the household reports",
+  "Cars and household goods": "Vehicles counted; household goods left out",
+  "Pensions": "Retirement accounts (Afore) not counted",
+  "Business shares": "Investment funds and a business of one's own counted",
+  "Cash": "Cash kept at home counted as informal savings",
+  "Source type": "Sample survey, with a rich list"
+ },
+ "caveats": [
+  "The top is partly a model. The survey reaches little of the very rich (above MXN 20 million an adult it rests on a dozen or so households), so a fitted curve takes the place of its richest 1% and runs up to the Forbes billionaires. It puts the richest 1% at 37% in 2023; the survey with only the billionaires added gives 27%, and the survey alone 19%.",
+  "Households report about half of the credit lenders have out. Each tenth is given its share of the debt that is reported: none, half or all of the difference.",
+  "A few balances more than ten times the amount lent are replaced by the amount lent; the deep end keeps them.",
+  "INEGI's own net worth also counts retirement accounts, life insurance and household goods, which ours leaves out."
+ ],
+ "series": true,
+ "wid_trace": "WID-imputation",
+ "wid_years": false,
+ "wid_imputation": true,
+ "low_head": "Survey alone",
+ "list_head": "Billionaires only added",
+ "top_excess": "trillion",
+ "top_low_excess": true,
+ "unit_names": {
+  "adults": "Adults, household split among all",
+  "households": "Households"
+ },
+ "unit_note": "WID counts adults with a couple's wealth split equally, counts pensions and leaves out cars. Ours splits a household's wealth among all its adults, counts cars and leaves out retirement accounts. Ranges are deep to shallow.",
+ "top_note": "Amounts are in pesos of the year shown. Our figure replaces the survey's richest 1% with a Pareto curve that starts where it starts and has as many adults above a billion dollars as the Forbes world list (17 Mexicans with USD 132.5bn in March 2019, 14 with about USD 169bn in April 2023, each family as two adults). It is a model, not a measurement, and everything above the richest 1% rests on it. The survey alone is INEGI's records; the other column adds only the billionaires. From MXN 500 million up the survey has too few households, so that column counts the billionaires alone, as a floor. Shares here are before the debts added to the poorest tenths.",
+ "mapping": [
+  ["Homes and other property", "Counted at market value", "What the household thinks it would sell for", "Self-reported; INEGI fills a band where no sum is given", "Unknown"],
+  ["Cars and other vehicles", "Counted", "Counted at what they would sell for", "None", ""],
+  ["Businesses, farm and work equipment, animals", "Counted", "Counted at what they would sell for, without the premises", "None", ""],
+  ["Deposits and securities", "Counted", "Accounts, funds and informal savings; shares and bonds held directly are not asked", "Direct shares and bonds missing", "Unknown; matters at the top"],
+  ["Retirement accounts and savings life insurance", "Left out", "Recorded", "Taken out", "Poorest half's share would be higher with them"],
+  ["Household goods and art", "Left out", "Recorded", "Taken out", "Lowers the bottom"],
+  ["Debts", "All, never netted or floored", "Every loan the household reports", "A balance over ten times the amount lent is replaced", "MXN 91bn set aside in 2023"],
+  ["Debt the survey misses", "Deducted", "Lenders report about twice the survey's total", "We add none, half or all to the two poorest tenths", "The largest step at the bottom"],
+  ["Unpaid tax", "A debt", "Not asked", "Added for 2023", "Small"],
+  ["Unit", "Adults, each with an equal share", "Households, with each member's age", "Split by us from the records", "The poorest half's share is higher by adult than by household"],
+  ["The very rich", "Included", "Thinly covered", "A fitted curve up to the Forbes billionaires", "Richest 1% from 19% to 37% (2023); 27% with the billionaires alone"]
+ ],
+ "gaps": [
+  ["A count of the fortunes between the survey's reach and USD 1bn", "Our top is a fitted curve there, and it is most of what a wealth tax on the very rich would tax", "The tax office (SAT); no published tabulation of wealth"],
+  ["Which adult in a household owns what", "Sharing among all adults and among partners only differ widely in Mexico", "INEGI asks some accounts and debts person by person; not yet used"],
+  ["Years before 2019 and after 2023", "Two points do not make a trend", "Mexican Family Life Survey 2002-2012 (registration); INEGI's next round"],
+  ["Who holds the debt the survey misses", "Moves the poorest tenth a lot", "Banco de México"],
+  ["Shares and bonds held directly", "Understates the top", "Not asked in the survey"],
+  ["Unpaid tax for 2019", "Small", "SAT"],
+  ["Households' national balance sheet", "WID scales to it", "Banco de México's financial accounts; not read"],
+  ["Values of each billionaire for 2019", "Only the total and the three largest were read", "Forbes, which refuses automated reading"]
+ ]
+}

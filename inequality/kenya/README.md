@@ -10,8 +10,8 @@ from two partial measures: survey records of land, homes and cattle, and counts 
 <!-- begin:headline -->
 | Share of all net wealth | Ours, 2024 | WID, 2025 |
 |---|---|---|
-| Poorest tenth | −0.59% (−1.2% to −0.25%) | −0.93% |
-| Second tenth | 0.12% (−0.02% to 0.59%) | 0.19% |
+| Poorest tenth | −0.52% (−1.2% to −0.25%) | −0.93% |
+| Second tenth | 0.12% (0.0% to 0.59%) | 0.19% |
 | Poorest half | not estimated | 3.9% |
 | Richest tenth | not estimated | 61.2% |
 | Richest 1% | not estimated | 26.5% |
@@ -24,8 +24,8 @@ WID counts adults with a couple's wealth split equally. Ours are households, bor
 <!-- begin:tenths -->
 | Tenth of households | Percent of an average household's wealth | Range | Share of all net wealth |
 |---|---|---|---|
-| 1 | −5.9 | −11.6 to −2.5 | −0.59% |
-| 2 | 1.2 | −0.2 to 5.9 | 0.12% |
+| 1 | −5.2 | −11.6 to −2.5 | −0.52% |
+| 2 | 1.2 | 0.0 to 5.9 | 0.12% |
 <!-- end:tenths -->
 
 ### The very top
@@ -73,8 +73,8 @@ on parts of wealth only.
 <!-- begin:steps -->
 | Percent of an average household's wealth | Poorest tenth: deep | central | shallow | Second tenth: deep | central | shallow |
 |---|---|---|---|---|---|---|
-| Median of five countries where more than half have debt | −11.6 | −5.9 | −2.5 | −0.2 | 1.2 | 5.9 |
-| Our estimate | −11.6 | −5.9 | −2.5 | −0.2 | 1.2 | 5.9 |
+| Median of five countries where more than half have debt | −11.6 | −5.2 | −2.5 | 0.0 | 1.2 | 5.9 |
+| Our estimate | −11.6 | −5.2 | −2.5 | 0.0 | 1.2 | 5.9 |
 <!-- end:steps -->
 
 **Assumption:** where more than half of households owe money, the poorest tenth holds a similar share. No Kenyan net wealth tests it.
@@ -110,7 +110,7 @@ What such a household is worth is then its savings and goods less its debts.
 | Difference | How sure | Why |
 |---|---|---|
 | WID's Kenyan series is filled in from income inequality, not measured | Confirmed | Its technical note 2026/14 lists Kenya among such countries, and every year on wid.world is flagged as estimated |
-| WID's poorest tenth is deeper than ours (−0.93% against −0.59%) | Unknown | Neither rests on Kenyan net wealth; WID's figure is inside our range |
+| WID's poorest tenth is deeper than ours (−0.93% against −0.52%) | Unknown | Neither rests on Kenyan net wealth; WID's figure is inside our range |
 | WID puts the richest tenth at 61%, below the 69% the survey records give for land, homes and cattle alone | Likely WID is low | The survey leaves out shares, deposits, firms and let property, which Simson expects to be spread more unequally still. But it counts households, takes off no debts and is from 2015/16 |
 | The same for the richest 1%: WID 27%, survey 30% | Likely WID is low | As above |
 

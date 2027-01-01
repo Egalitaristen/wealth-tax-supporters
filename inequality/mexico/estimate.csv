@@ -1,0 +1,147 @@
+year,unit,group,measure,step,deepest,central,shallowest
+2019,adults,tenth 1,amount,"Survey records, split among adults",-12340,-12340,-12340
+2019,adults,tenth 1,amount,Loan balances far above the amount lent,-217,0,0
+2019,adults,tenth 1,amount,Debt the survey misses,-26013,-13007,0
+2019,adults,tenth 1,amount,Our estimate,-38570,-25347,-12340
+2019,adults,tenth 1,percent of all net wealth,Our estimate,-1.032,-0.676,-0.328
+2019,adults,tenth 2,amount,"Survey records, split among adults",2721,2721,2721
+2019,adults,tenth 2,amount,Loan balances far above the amount lent,-18,0,0
+2019,adults,tenth 2,amount,Debt the survey misses,-5248,-2624,0
+2019,adults,tenth 2,amount,Our estimate,-2545,97,2721
+2019,adults,tenth 2,percent of all net wealth,Our estimate,-0.068,0.003,0.072
+2019,adults,tenth 3,amount,"Survey records, split among adults",23495,23495,23495
+2019,adults,tenth 3,amount,Our estimate,23495,23495,23495
+2019,adults,tenth 3,percent of all net wealth,Our estimate,0.626,0.626,0.626
+2019,adults,tenth 4,amount,"Survey records, split among adults",56227,56227,56227
+2019,adults,tenth 4,amount,Our estimate,56227,56227,56227
+2019,adults,tenth 4,percent of all net wealth,Our estimate,1.498,1.498,1.498
+2019,adults,tenth 5,amount,"Survey records, split among adults",95147,95147,95147
+2019,adults,tenth 5,amount,Our estimate,95147,95147,95147
+2019,adults,tenth 5,percent of all net wealth,Our estimate,2.536,2.536,2.536
+2019,adults,tenth 6,amount,"Survey records, split among adults",141253,141253,141253
+2019,adults,tenth 6,amount,Our estimate,141253,141253,141253
+2019,adults,tenth 6,percent of all net wealth,Our estimate,3.765,3.765,3.765
+2019,adults,tenth 7,amount,"Survey records, split among adults",206290,206290,206290
+2019,adults,tenth 7,amount,Our estimate,206290,206290,206290
+2019,adults,tenth 7,percent of all net wealth,Our estimate,5.498,5.498,5.498
+2019,adults,tenth 8,amount,"Survey records, split among adults",294617,294617,294617
+2019,adults,tenth 8,amount,Our estimate,294617,294617,294617
+2019,adults,tenth 8,percent of all net wealth,Our estimate,7.852,7.852,7.852
+2019,adults,tenth 9,amount,"Survey records, split among adults",469096,469096,469096
+2019,adults,tenth 9,amount,Our estimate,469096,469096,469096
+2019,adults,tenth 9,percent of all net wealth,Our estimate,12.502,12.502,12.502
+2019,adults,tenth 10,amount,"Survey records, split among adults",1601745,1601745,1601745
+2019,adults,tenth 10,amount,Billionaires on the Forbes list,311508,311508,311508
+2019,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",578104,578104,578104
+2019,adults,tenth 10,amount,Our estimate,2491356,2491356,2491356
+2019,adults,tenth 10,percent of all net wealth,Our estimate,66.397,66.397,66.397
+2019,households,tenth 1,amount,Survey records,-27826,-27826,-27826
+2019,households,tenth 1,amount,Loan balances far above the amount lent,-491,0,0
+2019,households,tenth 1,amount,Debt the survey misses,-58659,-29330,0
+2019,households,tenth 1,amount,Our estimate,-86977,-57156,-27826
+2019,households,tenth 1,percent of all net wealth,Our estimate,-1.022,-0.669,-0.325
+2019,households,tenth 2,amount,Survey records,1417,1417,1417
+2019,households,tenth 2,amount,Debt the survey misses,-4756,-2378,0
+2019,households,tenth 2,amount,Our estimate,-3339,-961,1417
+2019,households,tenth 2,percent of all net wealth,Our estimate,-0.039,-0.011,0.017
+2019,households,tenth 3,amount,Survey records,31452,31452,31452
+2019,households,tenth 3,amount,Our estimate,31452,31452,31452
+2019,households,tenth 3,percent of all net wealth,Our estimate,0.368,0.368,0.368
+2019,households,tenth 4,amount,Survey records,104861,104861,104861
+2019,households,tenth 4,amount,Our estimate,104861,104861,104861
+2019,households,tenth 4,percent of all net wealth,Our estimate,1.228,1.228,1.228
+2019,households,tenth 5,amount,Survey records,197823,197823,197823
+2019,households,tenth 5,amount,Our estimate,197823,197823,197823
+2019,households,tenth 5,percent of all net wealth,Our estimate,2.316,2.316,2.316
+2019,households,tenth 6,amount,Survey records,304851,304851,304851
+2019,households,tenth 6,amount,Our estimate,304851,304851,304851
+2019,households,tenth 6,percent of all net wealth,Our estimate,3.569,3.569,3.569
+2019,households,tenth 7,amount,Survey records,475856,475856,475856
+2019,households,tenth 7,amount,Our estimate,475856,475856,475856
+2019,households,tenth 7,percent of all net wealth,Our estimate,5.572,5.572,5.572
+2019,households,tenth 8,amount,Survey records,702710,702710,702710
+2019,households,tenth 8,amount,Our estimate,702710,702710,702710
+2019,households,tenth 8,percent of all net wealth,Our estimate,8.228,8.228,8.228
+2019,households,tenth 9,amount,Survey records,1101047,1101047,1101047
+2019,households,tenth 9,amount,Our estimate,1101047,1101047,1101047
+2019,households,tenth 9,percent of all net wealth,Our estimate,12.892,12.892,12.892
+2019,households,tenth 10,amount,Survey records,3598168,3598168,3598168
+2019,households,tenth 10,amount,Billionaires on the Forbes list,702439,702439,702439
+2019,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",1379593,1379593,1379593
+2019,households,tenth 10,amount,Our estimate,5680200,5680200,5680200
+2019,households,tenth 10,percent of all net wealth,Our estimate,66.508,66.508,66.508
+2023,adults,tenth 1,amount,"Survey records, split among adults",-10160,-10160,-10160
+2023,adults,tenth 1,amount,Loan balances far above the amount lent,-8976,0,0
+2023,adults,tenth 1,amount,Debt the survey misses,-26548,-13274,0
+2023,adults,tenth 1,amount,Unpaid tax,-879,-440,0
+2023,adults,tenth 1,amount,Our estimate,-46563,-23874,-10160
+2023,adults,tenth 1,percent of all net wealth,Our estimate,-1.009,-0.515,-0.219
+2023,adults,tenth 2,amount,"Survey records, split among adults",5107,5107,5107
+2023,adults,tenth 2,amount,Loan balances far above the amount lent,-21,0,0
+2023,adults,tenth 2,amount,Debt the survey misses,-6569,-3285,0
+2023,adults,tenth 2,amount,Unpaid tax,-879,-440,0
+2023,adults,tenth 2,amount,Our estimate,-2362,1383,5107
+2023,adults,tenth 2,percent of all net wealth,Our estimate,-0.051,0.03,0.11
+2023,adults,tenth 3,amount,"Survey records, split among adults",33508,33508,33508
+2023,adults,tenth 3,amount,Our estimate,33508,33508,33508
+2023,adults,tenth 3,percent of all net wealth,Our estimate,0.723,0.723,0.723
+2023,adults,tenth 4,amount,"Survey records, split among adults",76260,76260,76260
+2023,adults,tenth 4,amount,Our estimate,76260,76260,76260
+2023,adults,tenth 4,percent of all net wealth,Our estimate,1.645,1.645,1.645
+2023,adults,tenth 5,amount,"Survey records, split among adults",121993,121993,121993
+2023,adults,tenth 5,amount,Our estimate,121993,121993,121993
+2023,adults,tenth 5,percent of all net wealth,Our estimate,2.632,2.632,2.632
+2023,adults,tenth 6,amount,"Survey records, split among adults",183112,183112,183112
+2023,adults,tenth 6,amount,Our estimate,183112,183112,183112
+2023,adults,tenth 6,percent of all net wealth,Our estimate,3.95,3.95,3.95
+2023,adults,tenth 7,amount,"Survey records, split among adults",260310,260310,260310
+2023,adults,tenth 7,amount,Our estimate,260310,260310,260310
+2023,adults,tenth 7,percent of all net wealth,Our estimate,5.616,5.616,5.616
+2023,adults,tenth 8,amount,"Survey records, split among adults",382015,382015,382015
+2023,adults,tenth 8,amount,Our estimate,382015,382015,382015
+2023,adults,tenth 8,percent of all net wealth,Our estimate,8.241,8.241,8.241
+2023,adults,tenth 9,amount,"Survey records, split among adults",616701,616701,616701
+2023,adults,tenth 9,amount,Our estimate,616701,616701,616701
+2023,adults,tenth 9,percent of all net wealth,Our estimate,13.304,13.304,13.304
+2023,adults,tenth 10,amount,"Survey records, split among adults",1989878,1989878,1989878
+2023,adults,tenth 10,amount,Billionaires on the Forbes list,357449,357449,357449
+2023,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",636740,636740,636740
+2023,adults,tenth 10,amount,Our estimate,2984067,2984067,2984067
+2023,adults,tenth 10,percent of all net wealth,Our estimate,64.375,64.375,64.375
+2023,households,tenth 1,amount,Survey records,-22692,-22692,-22692
+2023,households,tenth 1,amount,Loan balances far above the amount lent,-20049,0,0
+2023,households,tenth 1,amount,Debt the survey misses,-57748,-28874,0
+2023,households,tenth 1,amount,Unpaid tax,-1964,-982,0
+2023,households,tenth 1,amount,Our estimate,-102453,-52548,-22692
+2023,households,tenth 1,percent of all net wealth,Our estimate,-0.987,-0.504,-0.217
+2023,households,tenth 2,amount,Survey records,2922,2922,2922
+2023,households,tenth 2,amount,Debt the survey misses,-7067,-3534,0
+2023,households,tenth 2,amount,Unpaid tax,-1964,-982,0
+2023,households,tenth 2,amount,Our estimate,-6109,-1594,2922
+2023,households,tenth 2,percent of all net wealth,Our estimate,-0.059,-0.015,0.028
+2023,households,tenth 3,amount,Survey records,41518,41518,41518
+2023,households,tenth 3,amount,Our estimate,41518,41518,41518
+2023,households,tenth 3,percent of all net wealth,Our estimate,0.398,0.398,0.398
+2023,households,tenth 4,amount,Survey records,140953,140953,140953
+2023,households,tenth 4,amount,Our estimate,140953,140953,140953
+2023,households,tenth 4,percent of all net wealth,Our estimate,1.351,1.351,1.351
+2023,households,tenth 5,amount,Survey records,239236,239236,239236
+2023,households,tenth 5,amount,Our estimate,239236,239236,239236
+2023,households,tenth 5,percent of all net wealth,Our estimate,2.294,2.294,2.294
+2023,households,tenth 6,amount,Survey records,408313,408313,408313
+2023,households,tenth 6,amount,Our estimate,408313,408313,408313
+2023,households,tenth 6,percent of all net wealth,Our estimate,3.915,3.915,3.915
+2023,households,tenth 7,amount,Survey records,608821,608821,608821
+2023,households,tenth 7,amount,Our estimate,608821,608821,608821
+2023,households,tenth 7,percent of all net wealth,Our estimate,5.837,5.837,5.837
+2023,households,tenth 8,amount,Survey records,890995,890995,890995
+2023,households,tenth 8,amount,Our estimate,890995,890995,890995
+2023,households,tenth 8,percent of all net wealth,Our estimate,8.543,8.543,8.543
+2023,households,tenth 9,amount,Survey records,1437749,1437749,1437749
+2023,households,tenth 9,amount,Our estimate,1437749,1437749,1437749
+2023,households,tenth 9,percent of all net wealth,Our estimate,13.785,13.785,13.785
+2023,households,tenth 10,amount,Survey records,4424182,4424182,4424182
+2023,households,tenth 10,amount,Billionaires on the Forbes list,798385,798385,798385
+2023,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",1493747,1493747,1493747
+2023,households,tenth 10,amount,Our estimate,6716314,6716314,6716314
+2023,households,tenth 10,percent of all net wealth,Our estimate,64.396,64.396,64.396

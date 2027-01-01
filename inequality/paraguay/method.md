@@ -7,7 +7,7 @@ verifies them.
 | Percent of an average household's wealth, 2024 | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest tenth | -24.3 | **-13.8** | -2.8 |
-| Second tenth | -2.7 | **-0.1** | +2.7 |
+| Second tenth | -2.7 | **+0.1** | +2.7 |
 
 As a share of all net wealth the poorest tenth holds **-1.38%** (-2.43% to -0.28%).
 
@@ -30,7 +30,7 @@ Paraguayan data tests it.
 ## Why it could be wrong
 
 - The neighbours' figures differ almost ninefold, and most are models themselves.
-- Choosing countries by how many households owe, as for Algeria and Lebanon, would give about -0.6%, inside our range. The share of
+- Choosing countries by how many households owe, as for Algeria and Lebanon, would give about -0.5%, inside our range. The share of
   Paraguayan households with debt is not known; with 2.2 million borrowers it is likely high.
 - Unpaid tax has not been read.
 

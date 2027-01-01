@@ -5,7 +5,7 @@ WID ranks adults with a couple's wealth split equally; ours are households, and 
 | Share of all net wealth, 2016 | Ours | WID |
 |---|---|---|
 | Poorest tenth | -1.38% (-2.44% to +0.16%) | -1.11% |
-| Second tenth | -0.01% | 0.20% |
+| Second tenth | +0.01% | 0.20% |
 
 ## WID's series is filled in, not measured
 

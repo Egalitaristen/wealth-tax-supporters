@@ -7,7 +7,7 @@ rebuilds our figures; `check.py` verifies them.
 | Bolivianos per household, 2016 | Deep | Central | Shallow |
 |---|---|---|---|
 | Poorest tenth | -32,500 | **-18,400** | +2,100 |
-| Second tenth | -3,600 | **-200** | +3,500 |
+| Second tenth | -3,600 | **+200** | +3,500 |
 
 As a share of all net wealth the poorest tenth holds **-1.38%** (-2.44% to +0.16%).
 

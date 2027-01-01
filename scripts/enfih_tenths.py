@@ -1,21 +1,16 @@
-"""Tabulate Mexico's wealth tenths from INEGI's public records of its household finance survey (ENFIH), 2019 and 2023.
+"""Mexico's household balance sheets from INEGI's public records of its household finance survey (ENFIH), 2019 and 2023, on our standard.
+scripts/dossier_mexico.py tabulates them.
 
-The records are not in this repository. Download "enfih_2023_bdi_csv.zip" and "enfih_2019_bdi_csv.zip" from INEGI's ENFIH pages, unpack them
-into folders named 2023 and 2019, and point this at the folder holding both. Only totals and averages of tenths, each of well over a thousand
-household records, are written to inequality/mexico/figures.csv. Source: INEGI, ENFIH 2019 and 2023. The tabulation and everything built on it
-are ours, not INEGI's. Needs pandas.
+The records are not in this repository. Download "enfih_2023_bdi_csv.zip" and "enfih_2019_bdi_csv.zip" from INEGI's ENFIH pages and unpack them
+into folders named 2023 and 2019. Source: INEGI, ENFIH 2019 and 2023. The tabulation and everything built on it are ours, not INEGI's. Needs pandas.
 
 Net worth is what INEGI's household summary holds, on our standard: the main home, other property, businesses, farm and work equipment and
 animals, vehicles, and money in accounts, funds and informal savings; less every debt. Retirement accounts (Afore), savings life insurance and
-household goods are left out. INEGI's own net worth, which counts those three, is tabulated beside ours. INEGI has already filled in missing
-answers.
+household goods are left out (kept as columns of their own). INEGI has already filled in missing answers.
 
 One correction: where a loan's balance is more than SLIP times the amount that was lent, we take it for a slip of the pen and use the amount
-lent. The tenths with those balances as reported are tabulated too, for the deep end of the range.
-
-Run: python scripts/enfih_tenths.py <folder holding the 2023 and 2019 folders>
+lent. Net worth with those balances as reported is kept too, for the deep end of the range.
 """
-import csv
 import site
 import sys
 from pathlib import Path
@@ -23,8 +18,6 @@ from pathlib import Path
 sys.path.append(site.getusersitepackages())
 import pandas as pd  # noqa: E402
 
-OUT = Path(__file__).resolve().parent.parent / "inequality" / "mexico" / "figures.csv"
-YEARS = (2023, 2019)
 ASSETS = {"main home": ("VAL_VPAL",), "other property": ("VAL_VSEC",), "businesses": ("VAL_NGCIO",),
           "work equipment and animals": ("VAL_BPROD",), "vehicles": ("VAL_VEHIC",),
           "savings": ("V_CTACHQS", "V_NOMPEN", "V_CTAGOB", "V_PRVINVR", "V_OTROAF", "V_AHINTER")}
@@ -136,102 +129,3 @@ def household_table(folder, year):
     if (private - out[list(DEBTS)].sum(axis=1) > 1.5).any():
         raise SystemExit(f"{year}: a household owes people more than it owes in all")
     return out
-
-
-def quantile(values, weights, p):
-    run, total = 0.0, sum(weights)
-    for value, w in sorted(zip(values, weights)):
-        run += w
-        if run >= p * total:
-            return value
-
-
-def tenths(net, weight):
-    """Ten equal groups of households from the lowest net worth up; a record on a boundary is split between two groups."""
-    order = sorted(range(len(net)), key=lambda i: net[i])
-    step = sum(weight) / 10
-    groups, i, room = [dict() for _ in range(10)], 0, step
-    for n in order:
-        left = weight[n]
-        while left > 1e-6:
-            share = left if i == 9 else min(left, room)
-            groups[i][n] = share
-            left -= share
-            room -= share
-            if room <= 1e-6 and i < 9:
-                i, room = i + 1, step
-    return groups
-
-
-def tabulate(t):
-    weight = t.weight.tolist()
-    everyone = sum(weight)
-    column = {name: t[name].tolist() for name in (*ASSETS, *DEBTS, *LEFT_OUT, "debt to people and suppliers", "balances set aside",
-                                             "internet accounts")}
-    net, inegi = t.net.tolist(), t.inegi.tolist()
-    debt = [sum(column[name][i] for name in DEBTS) for i in range(len(net))]
-    owed = [d - p for d, p in zip(debt, column["debt to people and suppliers"])]  # owed to lenders
-    total = lambda values: sum(v * w for v, w in zip(values, weight))
-    out = {("all", "households", "number"): everyone, ("all", "household records", "number"): len(weight),
-           ("all", "net worth, mean", "peso"): total(net) / everyone,
-           ("all", "households below zero", "percent"): 100 * sum(w for v, w in zip(net, weight) if v < 0) / everyone,
-           ("all", "households with debt", "percent"): 100 * sum(w for d, w in zip(debt, weight) if d > 0) / everyone,
-           ("all", "households with any debt, as INEGI counts it", "percent"): 100 * total(t["any debt"].tolist()) / everyone,
-           ("all", "households with any asset, as INEGI counts it", "percent"): 100 * total(t["any asset"].tolist()) / everyone,
-           ("all", "net worth", "million peso"): total(net) / 1e6,
-           ("all", "net worth as INEGI counts it", "million peso"): total(inegi) / 1e6,
-           ("all", "net worth as INEGI counts it, mean", "peso"): total(inegi) / everyone,
-           ("all", "debts", "million peso"): total(debt) / 1e6,
-           ("all", "debts to lenders", "million peso"): total(owed) / 1e6}
-    for name, values in column.items():
-        out["all", name, "million peso"] = total(values) / 1e6
-    for p in (10, 50, 90):
-        out["all", f"net worth, p{p}", "peso"] = quantile(net, weight, p / 100)
-    out["all", "net worth as INEGI counts it, p50", "peso"] = quantile(inegi, weight, 0.5)
-    for k, members in enumerate(tenths(net, weight), 1):
-        group, held = f"tenth {k}", sum(members.values())
-        mean = lambda values: sum(values[n] * w for n, w in members.items()) / held
-        out[group, "households", "number"] = held
-        out[group, "household records", "number"] = len(members)
-        out[group, "net worth", "peso"] = mean(net)
-        out[group, "net worth, all households of the tenth", "million peso"] = mean(net) * held / 1e6
-        out[group, "households below zero", "percent"] = 100 * sum(w for n, w in members.items() if net[n] < 0) / held
-        out[group, "households with debt", "percent"] = 100 * sum(w for n, w in members.items() if debt[n] > 0) / held
-        out[group, "households owning their home", "percent"] = 100 * sum(w for n, w in members.items() if column["main home"][n] > 0) / held
-        for name, values in column.items():
-            out[group, name, "peso"] = mean(values)
-        out[group, "share of all debts to lenders", "percent"] = 100 * mean(owed) * held / total(owed)
-    reported = t["net as reported"].tolist()
-    out["all", "households below zero, loans as reported", "percent"] = 100 * sum(w for v, w in zip(reported, weight) if v < 0) / everyone
-    for k, members in enumerate(tenths(reported, weight), 1):
-        held = sum(members.values())
-        mean = sum(reported[n] * w for n, w in members.items()) / held
-        out[f"tenth {k}, loans as reported", "net worth", "peso"] = mean
-        out[f"tenth {k}, loans as reported", "net worth, all households of the tenth", "million peso"] = mean * held / 1e6
-    for k, members in enumerate(tenths(inegi, weight), 1):
-        held = sum(members.values())
-        out[f"tenth {k}, as INEGI counts it", "net worth", "peso"] = sum(inegi[n] * w for n, w in members.items()) / held
-        out[f"tenth {k}, as INEGI counts it", "share of net worth", "percent"] = 100 * sum(inegi[n] * w for n, w in members.items()) / total(inegi)
-    return out
-
-
-def main(folder):
-    rows = []
-    for year in YEARS:
-        table = household_table(Path(folder) / str(year), year)
-        for (group, item, measure), value in tabulate(table).items():
-            digits = 2 if measure == "percent" else 1 if measure == "million peso" else 0
-            rows.append((f"ENFIH-{year}", year, group, item, measure, round(value, digits) if digits else round(value)))
-        print(year, len(table), "household records")
-    kept = []
-    if OUT.exists():  # the figures read from publications stay
-        kept = [r for r in list(csv.reader(open(OUT, encoding="utf-8", newline="")))[1:] if not r[0].startswith("ENFIH-2")]
-    with open(OUT, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(["table", "year", "group", "item", "measure", "value"])
-        w.writerows(rows + kept)
-    print(len(rows), "rows from the records,", len(kept), "kept")
-
-
-if __name__ == "__main__":
-    main(sys.argv[1])

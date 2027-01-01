@@ -1,679 +1,497 @@
-table,year,group,item,measure,value
-ENFIH-2023,2023,all,households,number,38869738
-ENFIH-2023,2023,all,household records,number,24973
-ENFIH-2023,2023,all,"net worth, mean",peso,817200
-ENFIH-2023,2023,all,households below zero,percent,7.04
-ENFIH-2023,2023,all,households with debt,percent,53.43
-ENFIH-2023,2023,all,"households with any debt, as INEGI counts it",percent,54.25
-ENFIH-2023,2023,all,"households with any asset, as INEGI counts it",percent,99.73
-ENFIH-2023,2023,all,net worth,million peso,31764333.7
-ENFIH-2023,2023,all,net worth as INEGI counts it,million peso,37267140.9
-ENFIH-2023,2023,all,"net worth as INEGI counts it, mean",peso,958770
-ENFIH-2023,2023,all,debts,million peso,2409715.8
-ENFIH-2023,2023,all,debts to lenders,million peso,2233367.4
-ENFIH-2023,2023,all,main home,million peso,22270043.3
-ENFIH-2023,2023,all,other property,million peso,6894300.6
-ENFIH-2023,2023,all,businesses,million peso,1986550.1
-ENFIH-2023,2023,all,work equipment and animals,million peso,257262.8
-ENFIH-2023,2023,all,vehicles,million peso,2044965.0
-ENFIH-2023,2023,all,savings,million peso,720927.7
-ENFIH-2023,2023,all,main home loans,million peso,1051543.4
-ENFIH-2023,2023,all,other property loans,million peso,505839.2
-ENFIH-2023,2023,all,card debt,million peso,222400.1
-ENFIH-2023,2023,all,payroll and personal loans,million peso,157570.0
-ENFIH-2023,2023,all,vehicle loans,million peso,212855.7
-ENFIH-2023,2023,all,other debts,million peso,259507.5
-ENFIH-2023,2023,all,retirement accounts,million peso,4230877.8
-ENFIH-2023,2023,all,savings life insurance,million peso,19836.2
-ENFIH-2023,2023,all,household goods,million peso,1346892.7
-ENFIH-2023,2023,all,debt to people and suppliers,million peso,176348.4
-ENFIH-2023,2023,all,balances set aside,million peso,91429.7
-ENFIH-2023,2023,all,internet accounts,million peso,3369.8
-ENFIH-2023,2023,all,"net worth, p10",peso,0
-ENFIH-2023,2023,all,"net worth, p50",peso,305400
-ENFIH-2023,2023,all,"net worth, p90",peso,1881180
-ENFIH-2023,2023,all,"net worth as INEGI counts it, p50",peso,448972
-ENFIH-2023,2023,tenth 1,households,number,3886974
-ENFIH-2023,2023,tenth 1,household records,number,2011
-ENFIH-2023,2023,tenth 1,net worth,peso,-22692
-ENFIH-2023,2023,tenth 1,"net worth, all households of the tenth",million peso,-88204.7
-ENFIH-2023,2023,tenth 1,households below zero,percent,70.43
-ENFIH-2023,2023,tenth 1,households with debt,percent,71.15
-ENFIH-2023,2023,tenth 1,households owning their home,percent,4.65
-ENFIH-2023,2023,tenth 1,main home,peso,16858
-ENFIH-2023,2023,tenth 1,other property,peso,5287
-ENFIH-2023,2023,tenth 1,businesses,peso,1916
-ENFIH-2023,2023,tenth 1,work equipment and animals,peso,358
-ENFIH-2023,2023,tenth 1,vehicles,peso,5710
-ENFIH-2023,2023,tenth 1,savings,peso,2814
-ENFIH-2023,2023,tenth 1,main home loans,peso,18182
-ENFIH-2023,2023,tenth 1,other property loans,peso,9281
-ENFIH-2023,2023,tenth 1,card debt,peso,8759
-ENFIH-2023,2023,tenth 1,payroll and personal loans,peso,5861
-ENFIH-2023,2023,tenth 1,vehicle loans,peso,4441
-ENFIH-2023,2023,tenth 1,other debts,peso,9111
-ENFIH-2023,2023,tenth 1,retirement accounts,peso,80819
-ENFIH-2023,2023,tenth 1,savings life insurance,peso,319
-ENFIH-2023,2023,tenth 1,household goods,peso,22545
-ENFIH-2023,2023,tenth 1,debt to people and suppliers,peso,6348
-ENFIH-2023,2023,tenth 1,balances set aside,peso,417
-ENFIH-2023,2023,tenth 1,internet accounts,peso,11
-ENFIH-2023,2023,tenth 1,share of all debts to lenders,percent,8.58
-ENFIH-2023,2023,tenth 2,households,number,3886974
-ENFIH-2023,2023,tenth 2,household records,number,2056
-ENFIH-2023,2023,tenth 2,net worth,peso,2922
-ENFIH-2023,2023,tenth 2,"net worth, all households of the tenth",million peso,11358.7
-ENFIH-2023,2023,tenth 2,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 2,households with debt,percent,23.68
-ENFIH-2023,2023,tenth 2,households owning their home,percent,1.34
-ENFIH-2023,2023,tenth 2,main home,peso,4313
-ENFIH-2023,2023,tenth 2,other property,peso,84
-ENFIH-2023,2023,tenth 2,businesses,peso,552
-ENFIH-2023,2023,tenth 2,work equipment and animals,peso,224
-ENFIH-2023,2023,tenth 2,vehicles,peso,1731
-ENFIH-2023,2023,tenth 2,savings,peso,2713
-ENFIH-2023,2023,tenth 2,main home loans,peso,4076
-ENFIH-2023,2023,tenth 2,other property loans,peso,34
-ENFIH-2023,2023,tenth 2,card debt,peso,992
-ENFIH-2023,2023,tenth 2,payroll and personal loans,peso,705
-ENFIH-2023,2023,tenth 2,vehicle loans,peso,97
-ENFIH-2023,2023,tenth 2,other debts,peso,791
-ENFIH-2023,2023,tenth 2,retirement accounts,peso,51820
-ENFIH-2023,2023,tenth 2,savings life insurance,peso,83
-ENFIH-2023,2023,tenth 2,household goods,peso,19657
-ENFIH-2023,2023,tenth 2,debt to people and suppliers,peso,662
-ENFIH-2023,2023,tenth 2,balances set aside,peso,0
-ENFIH-2023,2023,tenth 2,internet accounts,peso,5
-ENFIH-2023,2023,tenth 2,share of all debts to lenders,percent,1.05
-ENFIH-2023,2023,tenth 3,households,number,3886974
-ENFIH-2023,2023,tenth 3,household records,number,2352
-ENFIH-2023,2023,tenth 3,net worth,peso,41518
-ENFIH-2023,2023,tenth 3,"net worth, all households of the tenth",million peso,161380.1
-ENFIH-2023,2023,tenth 3,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 3,households with debt,percent,49.85
-ENFIH-2023,2023,tenth 3,households owning their home,percent,19.82
-ENFIH-2023,2023,tenth 3,main home,peso,23499
-ENFIH-2023,2023,tenth 3,other property,peso,6230
-ENFIH-2023,2023,tenth 3,businesses,peso,6022
-ENFIH-2023,2023,tenth 3,work equipment and animals,peso,958
-ENFIH-2023,2023,tenth 3,vehicles,peso,23229
-ENFIH-2023,2023,tenth 3,savings,peso,9402
-ENFIH-2023,2023,tenth 3,main home loans,peso,13840
-ENFIH-2023,2023,tenth 3,other property loans,peso,3622
-ENFIH-2023,2023,tenth 3,card debt,peso,3175
-ENFIH-2023,2023,tenth 3,payroll and personal loans,peso,1597
-ENFIH-2023,2023,tenth 3,vehicle loans,peso,1616
-ENFIH-2023,2023,tenth 3,other debts,peso,3972
-ENFIH-2023,2023,tenth 3,retirement accounts,peso,86416
-ENFIH-2023,2023,tenth 3,savings life insurance,peso,193
-ENFIH-2023,2023,tenth 3,household goods,peso,24948
-ENFIH-2023,2023,tenth 3,debt to people and suppliers,peso,2603
-ENFIH-2023,2023,tenth 3,balances set aside,peso,0
-ENFIH-2023,2023,tenth 3,internet accounts,peso,104
-ENFIH-2023,2023,tenth 3,share of all debts to lenders,percent,4.39
-ENFIH-2023,2023,tenth 4,households,number,3886974
-ENFIH-2023,2023,tenth 4,household records,number,2763
-ENFIH-2023,2023,tenth 4,net worth,peso,140953
-ENFIH-2023,2023,tenth 4,"net worth, all households of the tenth",million peso,547878.7
-ENFIH-2023,2023,tenth 4,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 4,households with debt,percent,56.19
-ENFIH-2023,2023,tenth 4,households owning their home,percent,60.55
-ENFIH-2023,2023,tenth 4,main home,peso,116018
-ENFIH-2023,2023,tenth 4,other property,peso,21708
-ENFIH-2023,2023,tenth 4,businesses,peso,10590
-ENFIH-2023,2023,tenth 4,work equipment and animals,peso,1963
-ENFIH-2023,2023,tenth 4,vehicles,peso,35823
-ENFIH-2023,2023,tenth 4,savings,peso,9302
-ENFIH-2023,2023,tenth 4,main home loans,peso,29885
-ENFIH-2023,2023,tenth 4,other property loans,peso,9854
-ENFIH-2023,2023,tenth 4,card debt,peso,4624
-ENFIH-2023,2023,tenth 4,payroll and personal loans,peso,2575
-ENFIH-2023,2023,tenth 4,vehicle loans,peso,2195
-ENFIH-2023,2023,tenth 4,other debts,peso,5318
-ENFIH-2023,2023,tenth 4,retirement accounts,peso,80565
-ENFIH-2023,2023,tenth 4,savings life insurance,peso,410
-ENFIH-2023,2023,tenth 4,household goods,peso,26422
-ENFIH-2023,2023,tenth 4,debt to people and suppliers,peso,3923
-ENFIH-2023,2023,tenth 4,balances set aside,peso,7
-ENFIH-2023,2023,tenth 4,internet accounts,peso,43
-ENFIH-2023,2023,tenth 4,share of all debts to lenders,percent,8.79
-ENFIH-2023,2023,tenth 5,households,number,3886974
-ENFIH-2023,2023,tenth 5,household records,number,2693
-ENFIH-2023,2023,tenth 5,net worth,peso,239236
-ENFIH-2023,2023,tenth 5,"net worth, all households of the tenth",million peso,929902.9
-ENFIH-2023,2023,tenth 5,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 5,households with debt,percent,41.39
-ENFIH-2023,2023,tenth 5,households owning their home,percent,85.08
-ENFIH-2023,2023,tenth 5,main home,peso,207677
-ENFIH-2023,2023,tenth 5,other property,peso,27347
-ENFIH-2023,2023,tenth 5,businesses,peso,10049
-ENFIH-2023,2023,tenth 5,work equipment and animals,peso,3201
-ENFIH-2023,2023,tenth 5,vehicles,peso,25678
-ENFIH-2023,2023,tenth 5,savings,peso,8647
-ENFIH-2023,2023,tenth 5,main home loans,peso,27237
-ENFIH-2023,2023,tenth 5,other property loans,peso,5991
-ENFIH-2023,2023,tenth 5,card debt,peso,3287
-ENFIH-2023,2023,tenth 5,payroll and personal loans,peso,2072
-ENFIH-2023,2023,tenth 5,vehicle loans,peso,1415
-ENFIH-2023,2023,tenth 5,other debts,peso,3363
-ENFIH-2023,2023,tenth 5,retirement accounts,peso,70788
-ENFIH-2023,2023,tenth 5,savings life insurance,peso,248
-ENFIH-2023,2023,tenth 5,household goods,peso,22524
-ENFIH-2023,2023,tenth 5,debt to people and suppliers,peso,2677
-ENFIH-2023,2023,tenth 5,balances set aside,peso,38
-ENFIH-2023,2023,tenth 5,internet accounts,peso,84
-ENFIH-2023,2023,tenth 5,share of all debts to lenders,percent,7.08
-ENFIH-2023,2023,tenth 6,households,number,3886974
-ENFIH-2023,2023,tenth 6,household records,number,2573
-ENFIH-2023,2023,tenth 6,net worth,peso,408313
-ENFIH-2023,2023,tenth 6,"net worth, all households of the tenth",million peso,1587100.4
-ENFIH-2023,2023,tenth 6,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 6,households with debt,percent,57.72
-ENFIH-2023,2023,tenth 6,households owning their home,percent,85.24
-ENFIH-2023,2023,tenth 6,main home,peso,337969
-ENFIH-2023,2023,tenth 6,other property,peso,66061
-ENFIH-2023,2023,tenth 6,businesses,peso,17671
-ENFIH-2023,2023,tenth 6,work equipment and animals,peso,3938
-ENFIH-2023,2023,tenth 6,vehicles,peso,41336
-ENFIH-2023,2023,tenth 6,savings,peso,11579
-ENFIH-2023,2023,tenth 6,main home loans,peso,42850
-ENFIH-2023,2023,tenth 6,other property loans,peso,9457
-ENFIH-2023,2023,tenth 6,card debt,peso,4749
-ENFIH-2023,2023,tenth 6,payroll and personal loans,peso,3232
-ENFIH-2023,2023,tenth 6,vehicle loans,peso,4059
-ENFIH-2023,2023,tenth 6,other debts,peso,5894
-ENFIH-2023,2023,tenth 6,retirement accounts,peso,107539
-ENFIH-2023,2023,tenth 6,savings life insurance,peso,279
-ENFIH-2023,2023,tenth 6,household goods,peso,31271
-ENFIH-2023,2023,tenth 6,debt to people and suppliers,peso,3826
-ENFIH-2023,2023,tenth 6,balances set aside,peso,0
-ENFIH-2023,2023,tenth 6,internet accounts,peso,95
-ENFIH-2023,2023,tenth 6,share of all debts to lenders,percent,11.56
-ENFIH-2023,2023,tenth 7,households,number,3886974
-ENFIH-2023,2023,tenth 7,household records,number,2628
-ENFIH-2023,2023,tenth 7,net worth,peso,608821
-ENFIH-2023,2023,tenth 7,"net worth, all households of the tenth",million peso,2366472.6
-ENFIH-2023,2023,tenth 7,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 7,households with debt,percent,58.35
-ENFIH-2023,2023,tenth 7,households owning their home,percent,88.32
-ENFIH-2023,2023,tenth 7,main home,peso,476241
-ENFIH-2023,2023,tenth 7,other property,peso,116769
-ENFIH-2023,2023,tenth 7,businesses,peso,23449
-ENFIH-2023,2023,tenth 7,work equipment and animals,peso,5535
-ENFIH-2023,2023,tenth 7,vehicles,peso,52669
-ENFIH-2023,2023,tenth 7,savings,peso,17463
-ENFIH-2023,2023,tenth 7,main home loans,peso,38842
-ENFIH-2023,2023,tenth 7,other property loans,peso,22018
-ENFIH-2023,2023,tenth 7,card debt,peso,5712
-ENFIH-2023,2023,tenth 7,payroll and personal loans,peso,4369
-ENFIH-2023,2023,tenth 7,vehicle loans,peso,4903
-ENFIH-2023,2023,tenth 7,other debts,peso,7461
-ENFIH-2023,2023,tenth 7,retirement accounts,peso,124055
-ENFIH-2023,2023,tenth 7,savings life insurance,peso,384
-ENFIH-2023,2023,tenth 7,household goods,peso,34851
-ENFIH-2023,2023,tenth 7,debt to people and suppliers,peso,5174
-ENFIH-2023,2023,tenth 7,balances set aside,peso,882
-ENFIH-2023,2023,tenth 7,internet accounts,peso,227
-ENFIH-2023,2023,tenth 7,share of all debts to lenders,percent,13.6
-ENFIH-2023,2023,tenth 8,households,number,3886974
-ENFIH-2023,2023,tenth 8,household records,number,2480
-ENFIH-2023,2023,tenth 8,net worth,peso,890995
-ENFIH-2023,2023,tenth 8,"net worth, all households of the tenth",million peso,3463274.7
-ENFIH-2023,2023,tenth 8,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 8,households with debt,percent,54.07
-ENFIH-2023,2023,tenth 8,households owning their home,percent,93.99
-ENFIH-2023,2023,tenth 8,main home,peso,739782
-ENFIH-2023,2023,tenth 8,other property,peso,106118
-ENFIH-2023,2023,tenth 8,businesses,peso,24286
-ENFIH-2023,2023,tenth 8,work equipment and animals,peso,4872
-ENFIH-2023,2023,tenth 8,vehicles,peso,50930
-ENFIH-2023,2023,tenth 8,savings,peso,16170
-ENFIH-2023,2023,tenth 8,main home loans,peso,22018
-ENFIH-2023,2023,tenth 8,other property loans,peso,8530
-ENFIH-2023,2023,tenth 8,card debt,peso,5339
-ENFIH-2023,2023,tenth 8,payroll and personal loans,peso,4682
-ENFIH-2023,2023,tenth 8,vehicle loans,peso,5610
-ENFIH-2023,2023,tenth 8,other debts,peso,4984
-ENFIH-2023,2023,tenth 8,retirement accounts,peso,127145
-ENFIH-2023,2023,tenth 8,savings life insurance,peso,328
-ENFIH-2023,2023,tenth 8,household goods,peso,36450
-ENFIH-2023,2023,tenth 8,debt to people and suppliers,peso,3496
-ENFIH-2023,2023,tenth 8,balances set aside,peso,19505
-ENFIH-2023,2023,tenth 8,internet accounts,peso,42
-ENFIH-2023,2023,tenth 8,share of all debts to lenders,percent,8.3
-ENFIH-2023,2023,tenth 9,households,number,3886974
-ENFIH-2023,2023,tenth 9,household records,number,2659
-ENFIH-2023,2023,tenth 9,net worth,peso,1437749
-ENFIH-2023,2023,tenth 9,"net worth, all households of the tenth",million peso,5588492.2
-ENFIH-2023,2023,tenth 9,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 9,households with debt,percent,57.85
-ENFIH-2023,2023,tenth 9,households owning their home,percent,92.36
-ENFIH-2023,2023,tenth 9,main home,peso,1028668
-ENFIH-2023,2023,tenth 9,other property,peso,294066
-ENFIH-2023,2023,tenth 9,businesses,peso,69316
-ENFIH-2023,2023,tenth 9,work equipment and animals,peso,8014
-ENFIH-2023,2023,tenth 9,vehicles,peso,100290
-ENFIH-2023,2023,tenth 9,savings,peso,29070
-ENFIH-2023,2023,tenth 9,main home loans,peso,31774
-ENFIH-2023,2023,tenth 9,other property loans,peso,25056
-ENFIH-2023,2023,tenth 9,card debt,peso,7846
-ENFIH-2023,2023,tenth 9,payroll and personal loans,peso,6439
-ENFIH-2023,2023,tenth 9,vehicle loans,peso,11624
-ENFIH-2023,2023,tenth 9,other debts,peso,8935
-ENFIH-2023,2023,tenth 9,retirement accounts,peso,154172
-ENFIH-2023,2023,tenth 9,savings life insurance,peso,1024
-ENFIH-2023,2023,tenth 9,household goods,peso,51842
-ENFIH-2023,2023,tenth 9,debt to people and suppliers,peso,6111
-ENFIH-2023,2023,tenth 9,balances set aside,peso,177
-ENFIH-2023,2023,tenth 9,internet accounts,peso,113
-ENFIH-2023,2023,tenth 9,share of all debts to lenders,percent,14.89
-ENFIH-2023,2023,tenth 10,households,number,3886974
-ENFIH-2023,2023,tenth 10,household records,number,2767
-ENFIH-2023,2023,tenth 10,net worth,peso,4424182
-ENFIH-2023,2023,tenth 10,"net worth, all households of the tenth",million peso,17196678.1
-ENFIH-2023,2023,tenth 10,households below zero,percent,0.0
-ENFIH-2023,2023,tenth 10,households with debt,percent,64.09
-ENFIH-2023,2023,tenth 10,households owning their home,percent,94.38
-ENFIH-2023,2023,tenth 10,main home,peso,2778380
-ENFIH-2023,2023,tenth 10,other property,peso,1130023
-ENFIH-2023,2023,tenth 10,businesses,peso,347228
-ENFIH-2023,2023,tenth 10,work equipment and animals,peso,37124
-ENFIH-2023,2023,tenth 10,vehicles,peso,188711
-ENFIH-2023,2023,tenth 10,savings,peso,78312
-ENFIH-2023,2023,tenth 10,main home loans,peso,41826
-ENFIH-2023,2023,tenth 10,other property loans,peso,36295
-ENFIH-2023,2023,tenth 10,card debt,peso,12732
-ENFIH-2023,2023,tenth 10,payroll and personal loans,peso,9006
-ENFIH-2023,2023,tenth 10,vehicle loans,peso,18801
-ENFIH-2023,2023,tenth 10,other debts,peso,16934
-ENFIH-2023,2023,tenth 10,retirement accounts,peso,205157
-ENFIH-2023,2023,tenth 10,savings life insurance,peso,1834
-ENFIH-2023,2023,tenth 10,household goods,peso,76006
-ENFIH-2023,2023,tenth 10,debt to people and suppliers,peso,10549
-ENFIH-2023,2023,tenth 10,balances set aside,peso,2496
-ENFIH-2023,2023,tenth 10,internet accounts,peso,145
-ENFIH-2023,2023,tenth 10,share of all debts to lenders,percent,21.76
-ENFIH-2023,2023,all,"households below zero, loans as reported",percent,7.06
-ENFIH-2023,2023,"tenth 1, loans as reported",net worth,peso,-42742
-ENFIH-2023,2023,"tenth 1, loans as reported","net worth, all households of the tenth",million peso,-166138.3
-ENFIH-2023,2023,"tenth 2, loans as reported",net worth,peso,2907
-ENFIH-2023,2023,"tenth 2, loans as reported","net worth, all households of the tenth",million peso,11299.6
-ENFIH-2023,2023,"tenth 3, loans as reported",net worth,peso,41431
-ENFIH-2023,2023,"tenth 3, loans as reported","net worth, all households of the tenth",million peso,161040.5
-ENFIH-2023,2023,"tenth 4, loans as reported",net worth,peso,140773
-ENFIH-2023,2023,"tenth 4, loans as reported","net worth, all households of the tenth",million peso,547182.0
-ENFIH-2023,2023,"tenth 5, loans as reported",net worth,peso,239084
-ENFIH-2023,2023,"tenth 5, loans as reported","net worth, all households of the tenth",million peso,929311.4
-ENFIH-2023,2023,"tenth 6, loans as reported",net worth,peso,408005
-ENFIH-2023,2023,"tenth 6, loans as reported","net worth, all households of the tenth",million peso,1585903.3
-ENFIH-2023,2023,"tenth 7, loans as reported",net worth,peso,608402
-ENFIH-2023,2023,"tenth 7, loans as reported","net worth, all households of the tenth",million peso,2364841.1
-ENFIH-2023,2023,"tenth 8, loans as reported",net worth,peso,890859
-ENFIH-2023,2023,"tenth 8, loans as reported","net worth, all households of the tenth",million peso,3462744.3
-ENFIH-2023,2023,"tenth 9, loans as reported",net worth,peso,1437015
-ENFIH-2023,2023,"tenth 9, loans as reported","net worth, all households of the tenth",million peso,5585641.5
-ENFIH-2023,2023,"tenth 10, loans as reported",net worth,peso,4422741
-ENFIH-2023,2023,"tenth 10, loans as reported","net worth, all households of the tenth",million peso,17191078.5
-ENFIH-2023,2023,"tenth 1, as INEGI counts it",net worth,peso,-15361
-ENFIH-2023,2023,"tenth 1, as INEGI counts it",share of net worth,percent,-0.16
-ENFIH-2023,2023,"tenth 2, as INEGI counts it",net worth,peso,65360
-ENFIH-2023,2023,"tenth 2, as INEGI counts it",share of net worth,percent,0.68
-ENFIH-2023,2023,"tenth 3, as INEGI counts it",net worth,peso,155119
-ENFIH-2023,2023,"tenth 3, as INEGI counts it",share of net worth,percent,1.62
-ENFIH-2023,2023,"tenth 4, as INEGI counts it",net worth,peso,240413
-ENFIH-2023,2023,"tenth 4, as INEGI counts it",share of net worth,percent,2.51
-ENFIH-2023,2023,"tenth 5, as INEGI counts it",net worth,peso,362094
-ENFIH-2023,2023,"tenth 5, as INEGI counts it",share of net worth,percent,3.78
-ENFIH-2023,2023,"tenth 6, as INEGI counts it",net worth,peso,540521
-ENFIH-2023,2023,"tenth 6, as INEGI counts it",share of net worth,percent,5.64
-ENFIH-2023,2023,"tenth 7, as INEGI counts it",net worth,peso,768073
-ENFIH-2023,2023,"tenth 7, as INEGI counts it",share of net worth,percent,8.01
-ENFIH-2023,2023,"tenth 8, as INEGI counts it",net worth,peso,1071048
-ENFIH-2023,2023,"tenth 8, as INEGI counts it",share of net worth,percent,11.17
-ENFIH-2023,2023,"tenth 9, as INEGI counts it",net worth,peso,1660700
-ENFIH-2023,2023,"tenth 9, as INEGI counts it",share of net worth,percent,17.32
-ENFIH-2023,2023,"tenth 10, as INEGI counts it",net worth,peso,4739733
-ENFIH-2023,2023,"tenth 10, as INEGI counts it",share of net worth,percent,49.44
-ENFIH-2019,2019,all,households,number,36448101
-ENFIH-2019,2019,all,household records,number,17483
-ENFIH-2019,2019,all,"net worth, mean",peso,649036
-ENFIH-2019,2019,all,households below zero,percent,8.08
-ENFIH-2019,2019,all,households with debt,percent,56.43
-ENFIH-2019,2019,all,"households with any debt, as INEGI counts it",percent,57.1
-ENFIH-2019,2019,all,"households with any asset, as INEGI counts it",percent,99.55
-ENFIH-2019,2019,all,net worth,million peso,23656125.6
-ENFIH-2019,2019,all,net worth as INEGI counts it,million peso,28588025.7
-ENFIH-2019,2019,all,"net worth as INEGI counts it, mean",peso,784349
-ENFIH-2019,2019,all,debts,million peso,2079717.2
-ENFIH-2019,2019,all,debts to lenders,million peso,1922615.4
-ENFIH-2019,2019,all,main home,million peso,15723623.4
-ENFIH-2019,2019,all,other property,million peso,5881076.8
-ENFIH-2019,2019,all,businesses,million peso,1917044.4
-ENFIH-2019,2019,all,work equipment and animals,million peso,198856.1
-ENFIH-2019,2019,all,vehicles,million peso,1437862.7
-ENFIH-2019,2019,all,savings,million peso,577379.4
-ENFIH-2019,2019,all,main home loans,million peso,882511.9
-ENFIH-2019,2019,all,other property loans,million peso,416388.3
-ENFIH-2019,2019,all,card debt,million peso,199126.3
-ENFIH-2019,2019,all,payroll and personal loans,million peso,147906.4
-ENFIH-2019,2019,all,vehicle loans,million peso,173401.2
-ENFIH-2019,2019,all,other debts,million peso,260383.2
-ENFIH-2019,2019,all,retirement accounts,million peso,3101884.6
-ENFIH-2019,2019,all,savings life insurance,million peso,15228.2
-ENFIH-2019,2019,all,household goods,million peso,1822257.7
-ENFIH-2019,2019,all,debt to people and suppliers,million peso,157101.8
-ENFIH-2019,2019,all,balances set aside,million peso,7470.4
-ENFIH-2019,2019,all,internet accounts,million peso,0.0
-ENFIH-2019,2019,all,"net worth, p10",peso,0
-ENFIH-2019,2019,all,"net worth, p50",peso,237000
-ENFIH-2019,2019,all,"net worth, p90",peso,1501400
-ENFIH-2019,2019,all,"net worth as INEGI counts it, p50",peso,350000
-ENFIH-2019,2019,tenth 1,households,number,3644810
-ENFIH-2019,2019,tenth 1,household records,number,1709
-ENFIH-2019,2019,tenth 1,net worth,peso,-27826
-ENFIH-2019,2019,tenth 1,"net worth, all households of the tenth",million peso,-101422.2
-ENFIH-2019,2019,tenth 1,households below zero,percent,80.81
-ENFIH-2019,2019,tenth 1,households with debt,percent,81.15
-ENFIH-2019,2019,tenth 1,households owning their home,percent,6.01
-ENFIH-2019,2019,tenth 1,main home,peso,19776
-ENFIH-2019,2019,tenth 1,other property,peso,6417
-ENFIH-2019,2019,tenth 1,businesses,peso,596
-ENFIH-2019,2019,tenth 1,work equipment and animals,peso,81
-ENFIH-2019,2019,tenth 1,vehicles,peso,5237
-ENFIH-2019,2019,tenth 1,savings,peso,1646
-ENFIH-2019,2019,tenth 1,main home loans,peso,27335
-ENFIH-2019,2019,tenth 1,other property loans,peso,6368
-ENFIH-2019,2019,tenth 1,card debt,peso,6774
-ENFIH-2019,2019,tenth 1,payroll and personal loans,peso,6912
-ENFIH-2019,2019,tenth 1,vehicle loans,peso,3037
-ENFIH-2019,2019,tenth 1,other debts,peso,11154
-ENFIH-2019,2019,tenth 1,retirement accounts,peso,66304
-ENFIH-2019,2019,tenth 1,savings life insurance,peso,188
-ENFIH-2019,2019,tenth 1,household goods,peso,24034
-ENFIH-2019,2019,tenth 1,debt to people and suppliers,peso,6948
-ENFIH-2019,2019,tenth 1,balances set aside,peso,126
-ENFIH-2019,2019,tenth 1,internet accounts,peso,0
-ENFIH-2019,2019,tenth 1,share of all debts to lenders,percent,10.36
-ENFIH-2019,2019,tenth 2,households,number,3644810
-ENFIH-2019,2019,tenth 2,household records,number,1457
-ENFIH-2019,2019,tenth 2,net worth,peso,1417
-ENFIH-2019,2019,tenth 2,"net worth, all households of the tenth",million peso,5164.1
-ENFIH-2019,2019,tenth 2,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 2,households with debt,percent,16.78
-ENFIH-2019,2019,tenth 2,households owning their home,percent,0.71
-ENFIH-2019,2019,tenth 2,main home,peso,1693
-ENFIH-2019,2019,tenth 2,other property,peso,1634
-ENFIH-2019,2019,tenth 2,businesses,peso,378
-ENFIH-2019,2019,tenth 2,work equipment and animals,peso,116
-ENFIH-2019,2019,tenth 2,vehicles,peso,1333
-ENFIH-2019,2019,tenth 2,savings,peso,1163
-ENFIH-2019,2019,tenth 2,main home loans,peso,1657
-ENFIH-2019,2019,tenth 2,other property loans,peso,1400
-ENFIH-2019,2019,tenth 2,card debt,peso,607
-ENFIH-2019,2019,tenth 2,payroll and personal loans,peso,466
-ENFIH-2019,2019,tenth 2,vehicle loans,peso,159
-ENFIH-2019,2019,tenth 2,other debts,peso,611
-ENFIH-2019,2019,tenth 2,retirement accounts,peso,37054
-ENFIH-2019,2019,tenth 2,savings life insurance,peso,117
-ENFIH-2019,2019,tenth 2,household goods,peso,22734
-ENFIH-2019,2019,tenth 2,debt to people and suppliers,peso,467
-ENFIH-2019,2019,tenth 2,balances set aside,peso,15
-ENFIH-2019,2019,tenth 2,internet accounts,peso,0
-ENFIH-2019,2019,tenth 2,share of all debts to lenders,percent,0.84
-ENFIH-2019,2019,tenth 3,households,number,3644810
-ENFIH-2019,2019,tenth 3,household records,number,1705
-ENFIH-2019,2019,tenth 3,net worth,peso,31452
-ENFIH-2019,2019,tenth 3,"net worth, all households of the tenth",million peso,114637.2
-ENFIH-2019,2019,tenth 3,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 3,households with debt,percent,48.29
-ENFIH-2019,2019,tenth 3,households owning their home,percent,28.27
-ENFIH-2019,2019,tenth 3,main home,peso,24582
-ENFIH-2019,2019,tenth 3,other property,peso,8004
-ENFIH-2019,2019,tenth 3,businesses,peso,4556
-ENFIH-2019,2019,tenth 3,work equipment and animals,peso,816
-ENFIH-2019,2019,tenth 3,vehicles,peso,16615
-ENFIH-2019,2019,tenth 3,savings,peso,4930
-ENFIH-2019,2019,tenth 3,main home loans,peso,13737
-ENFIH-2019,2019,tenth 3,other property loans,peso,4922
-ENFIH-2019,2019,tenth 3,card debt,peso,2732
-ENFIH-2019,2019,tenth 3,payroll and personal loans,peso,1577
-ENFIH-2019,2019,tenth 3,vehicle loans,peso,2221
-ENFIH-2019,2019,tenth 3,other debts,peso,2862
-ENFIH-2019,2019,tenth 3,retirement accounts,peso,68638
-ENFIH-2019,2019,tenth 3,savings life insurance,peso,72
-ENFIH-2019,2019,tenth 3,household goods,peso,27367
-ENFIH-2019,2019,tenth 3,debt to people and suppliers,peso,2025
-ENFIH-2019,2019,tenth 3,balances set aside,peso,40
-ENFIH-2019,2019,tenth 3,internet accounts,peso,0
-ENFIH-2019,2019,tenth 3,share of all debts to lenders,percent,4.93
-ENFIH-2019,2019,tenth 4,households,number,3644810
-ENFIH-2019,2019,tenth 4,household records,number,1722
-ENFIH-2019,2019,tenth 4,net worth,peso,104861
-ENFIH-2019,2019,tenth 4,"net worth, all households of the tenth",million peso,382197.8
-ENFIH-2019,2019,tenth 4,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 4,households with debt,percent,56.68
-ENFIH-2019,2019,tenth 4,households owning their home,percent,65.45
-ENFIH-2019,2019,tenth 4,main home,peso,94195
-ENFIH-2019,2019,tenth 4,other property,peso,23873
-ENFIH-2019,2019,tenth 4,businesses,peso,6140
-ENFIH-2019,2019,tenth 4,work equipment and animals,peso,1898
-ENFIH-2019,2019,tenth 4,vehicles,peso,24257
-ENFIH-2019,2019,tenth 4,savings,peso,5451
-ENFIH-2019,2019,tenth 4,main home loans,peso,28888
-ENFIH-2019,2019,tenth 4,other property loans,peso,8836
-ENFIH-2019,2019,tenth 4,card debt,peso,3602
-ENFIH-2019,2019,tenth 4,payroll and personal loans,peso,2666
-ENFIH-2019,2019,tenth 4,vehicle loans,peso,2142
-ENFIH-2019,2019,tenth 4,other debts,peso,4819
-ENFIH-2019,2019,tenth 4,retirement accounts,peso,69017
-ENFIH-2019,2019,tenth 4,savings life insurance,peso,131
-ENFIH-2019,2019,tenth 4,household goods,peso,27573
-ENFIH-2019,2019,tenth 4,debt to people and suppliers,peso,2985
-ENFIH-2019,2019,tenth 4,balances set aside,peso,45
-ENFIH-2019,2019,tenth 4,internet accounts,peso,0
-ENFIH-2019,2019,tenth 4,share of all debts to lenders,percent,9.09
-ENFIH-2019,2019,tenth 5,households,number,3644810
-ENFIH-2019,2019,tenth 5,household records,number,1737
-ENFIH-2019,2019,tenth 5,net worth,peso,197823
-ENFIH-2019,2019,tenth 5,"net worth, all households of the tenth",million peso,721026.6
-ENFIH-2019,2019,tenth 5,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 5,households with debt,percent,55.92
-ENFIH-2019,2019,tenth 5,households owning their home,percent,85.08
-ENFIH-2019,2019,tenth 5,main home,peso,186095
-ENFIH-2019,2019,tenth 5,other property,peso,29922
-ENFIH-2019,2019,tenth 5,businesses,peso,5308
-ENFIH-2019,2019,tenth 5,work equipment and animals,peso,1964
-ENFIH-2019,2019,tenth 5,vehicles,peso,21327
-ENFIH-2019,2019,tenth 5,savings,peso,4261
-ENFIH-2019,2019,tenth 5,main home loans,peso,29926
-ENFIH-2019,2019,tenth 5,other property loans,peso,9078
-ENFIH-2019,2019,tenth 5,card debt,peso,3047
-ENFIH-2019,2019,tenth 5,payroll and personal loans,peso,2593
-ENFIH-2019,2019,tenth 5,vehicle loans,peso,2278
-ENFIH-2019,2019,tenth 5,other debts,peso,4133
-ENFIH-2019,2019,tenth 5,retirement accounts,peso,59916
-ENFIH-2019,2019,tenth 5,savings life insurance,peso,223
-ENFIH-2019,2019,tenth 5,household goods,peso,28238
-ENFIH-2019,2019,tenth 5,debt to people and suppliers,peso,2820
-ENFIH-2019,2019,tenth 5,balances set aside,peso,273
-ENFIH-2019,2019,tenth 5,internet accounts,peso,0
-ENFIH-2019,2019,tenth 5,share of all debts to lenders,percent,9.14
-ENFIH-2019,2019,tenth 6,households,number,3644810
-ENFIH-2019,2019,tenth 6,household records,number,1818
-ENFIH-2019,2019,tenth 6,net worth,peso,304851
-ENFIH-2019,2019,tenth 6,"net worth, all households of the tenth",million peso,1111125.6
-ENFIH-2019,2019,tenth 6,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 6,households with debt,percent,61.9
-ENFIH-2019,2019,tenth 6,households owning their home,percent,87.51
-ENFIH-2019,2019,tenth 6,main home,peso,271074
-ENFIH-2019,2019,tenth 6,other property,peso,54715
-ENFIH-2019,2019,tenth 6,businesses,peso,9026
-ENFIH-2019,2019,tenth 6,work equipment and animals,peso,2912
-ENFIH-2019,2019,tenth 6,vehicles,peso,28597
-ENFIH-2019,2019,tenth 6,savings,peso,6957
-ENFIH-2019,2019,tenth 6,main home loans,peso,37824
-ENFIH-2019,2019,tenth 6,other property loans,peso,12713
-ENFIH-2019,2019,tenth 6,card debt,peso,4736
-ENFIH-2019,2019,tenth 6,payroll and personal loans,peso,3514
-ENFIH-2019,2019,tenth 6,vehicle loans,peso,3158
-ENFIH-2019,2019,tenth 6,other debts,peso,6484
-ENFIH-2019,2019,tenth 6,retirement accounts,peso,81735
-ENFIH-2019,2019,tenth 6,savings life insurance,peso,234
-ENFIH-2019,2019,tenth 6,household goods,peso,36419
-ENFIH-2019,2019,tenth 6,debt to people and suppliers,peso,4348
-ENFIH-2019,2019,tenth 6,balances set aside,peso,252
-ENFIH-2019,2019,tenth 6,internet accounts,peso,0
-ENFIH-2019,2019,tenth 6,share of all debts to lenders,percent,12.15
-ENFIH-2019,2019,tenth 7,households,number,3644810
-ENFIH-2019,2019,tenth 7,household records,number,1741
-ENFIH-2019,2019,tenth 7,net worth,peso,475856
-ENFIH-2019,2019,tenth 7,"net worth, all households of the tenth",million peso,1734405.7
-ENFIH-2019,2019,tenth 7,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 7,households with debt,percent,58.23
-ENFIH-2019,2019,tenth 7,households owning their home,percent,90.98
-ENFIH-2019,2019,tenth 7,main home,peso,414705
-ENFIH-2019,2019,tenth 7,other property,peso,70758
-ENFIH-2019,2019,tenth 7,businesses,peso,10887
-ENFIH-2019,2019,tenth 7,work equipment and animals,peso,3586
-ENFIH-2019,2019,tenth 7,vehicles,peso,30981
-ENFIH-2019,2019,tenth 7,savings,peso,8453
-ENFIH-2019,2019,tenth 7,main home loans,peso,32300
-ENFIH-2019,2019,tenth 7,other property loans,peso,12664
-ENFIH-2019,2019,tenth 7,card debt,peso,4920
-ENFIH-2019,2019,tenth 7,payroll and personal loans,peso,3729
-ENFIH-2019,2019,tenth 7,vehicle loans,peso,4198
-ENFIH-2019,2019,tenth 7,other debts,peso,5703
-ENFIH-2019,2019,tenth 7,retirement accounts,peso,97140
-ENFIH-2019,2019,tenth 7,savings life insurance,peso,181
-ENFIH-2019,2019,tenth 7,household goods,peso,64461
-ENFIH-2019,2019,tenth 7,debt to people and suppliers,peso,4234
-ENFIH-2019,2019,tenth 7,balances set aside,peso,96
-ENFIH-2019,2019,tenth 7,internet accounts,peso,0
-ENFIH-2019,2019,tenth 7,share of all debts to lenders,percent,11.24
-ENFIH-2019,2019,tenth 8,households,number,3644810
-ENFIH-2019,2019,tenth 8,household records,number,1782
-ENFIH-2019,2019,tenth 8,net worth,peso,702710
-ENFIH-2019,2019,tenth 8,"net worth, all households of the tenth",million peso,2561243.9
-ENFIH-2019,2019,tenth 8,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 8,households with debt,percent,59.94
-ENFIH-2019,2019,tenth 8,households owning their home,percent,93.99
-ENFIH-2019,2019,tenth 8,main home,peso,578875
-ENFIH-2019,2019,tenth 8,other property,peso,110007
-ENFIH-2019,2019,tenth 8,businesses,peso,18008
-ENFIH-2019,2019,tenth 8,work equipment and animals,peso,3922
-ENFIH-2019,2019,tenth 8,vehicles,peso,41233
-ENFIH-2019,2019,tenth 8,savings,peso,10974
-ENFIH-2019,2019,tenth 8,main home loans,peso,24203
-ENFIH-2019,2019,tenth 8,other property loans,peso,13080
-ENFIH-2019,2019,tenth 8,card debt,peso,5908
-ENFIH-2019,2019,tenth 8,payroll and personal loans,peso,4309
-ENFIH-2019,2019,tenth 8,vehicle loans,peso,5307
-ENFIH-2019,2019,tenth 8,other debts,peso,7504
-ENFIH-2019,2019,tenth 8,retirement accounts,peso,101783
-ENFIH-2019,2019,tenth 8,savings life insurance,peso,439
-ENFIH-2019,2019,tenth 8,household goods,peso,48352
-ENFIH-2019,2019,tenth 8,debt to people and suppliers,peso,5213
-ENFIH-2019,2019,tenth 8,balances set aside,peso,46
-ENFIH-2019,2019,tenth 8,internet accounts,peso,0
-ENFIH-2019,2019,tenth 8,share of all debts to lenders,percent,10.45
-ENFIH-2019,2019,tenth 9,households,number,3644810
-ENFIH-2019,2019,tenth 9,household records,number,1822
-ENFIH-2019,2019,tenth 9,net worth,peso,1101047
-ENFIH-2019,2019,tenth 9,"net worth, all households of the tenth",million peso,4013108.3
-ENFIH-2019,2019,tenth 9,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 9,households with debt,percent,60.72
-ENFIH-2019,2019,tenth 9,households owning their home,percent,94.22
-ENFIH-2019,2019,tenth 9,main home,peso,821969
-ENFIH-2019,2019,tenth 9,other property,peso,209310
-ENFIH-2019,2019,tenth 9,businesses,peso,42226
-ENFIH-2019,2019,tenth 9,work equipment and animals,peso,7177
-ENFIH-2019,2019,tenth 9,vehicles,peso,72583
-ENFIH-2019,2019,tenth 9,savings,peso,20134
-ENFIH-2019,2019,tenth 9,main home loans,peso,22060
-ENFIH-2019,2019,tenth 9,other property loans,peso,18388
-ENFIH-2019,2019,tenth 9,card debt,peso,7388
-ENFIH-2019,2019,tenth 9,payroll and personal loans,peso,6574
-ENFIH-2019,2019,tenth 9,vehicle loans,peso,9913
-ENFIH-2019,2019,tenth 9,other debts,peso,8029
-ENFIH-2019,2019,tenth 9,retirement accounts,peso,122128
-ENFIH-2019,2019,tenth 9,savings life insurance,peso,657
-ENFIH-2019,2019,tenth 9,household goods,peso,67297
-ENFIH-2019,2019,tenth 9,debt to people and suppliers,peso,5717
-ENFIH-2019,2019,tenth 9,balances set aside,peso,738
-ENFIH-2019,2019,tenth 9,internet accounts,peso,0
-ENFIH-2019,2019,tenth 9,share of all debts to lenders,percent,12.63
-ENFIH-2019,2019,tenth 10,households,number,3644810
-ENFIH-2019,2019,tenth 10,household records,number,1999
-ENFIH-2019,2019,tenth 10,net worth,peso,3598168
-ENFIH-2019,2019,tenth 10,"net worth, all households of the tenth",million peso,13114638.5
-ENFIH-2019,2019,tenth 10,households below zero,percent,0.0
-ENFIH-2019,2019,tenth 10,households with debt,percent,64.68
-ENFIH-2019,2019,tenth 10,households owning their home,percent,94.69
-ENFIH-2019,2019,tenth 10,main home,peso,1901010
-ENFIH-2019,2019,tenth 10,other property,peso,1098907
-ENFIH-2019,2019,tenth 10,businesses,peso,428841
-ENFIH-2019,2019,tenth 10,work equipment and animals,peso,32088
-ENFIH-2019,2019,tenth 10,vehicles,peso,152332
-ENFIH-2019,2019,tenth 10,savings,peso,94443
-ENFIH-2019,2019,tenth 10,main home loans,peso,24199
-ENFIH-2019,2019,tenth 10,other property loans,peso,26793
-ENFIH-2019,2019,tenth 10,card debt,peso,14918
-ENFIH-2019,2019,tenth 10,payroll and personal loans,peso,8240
-ENFIH-2019,2019,tenth 10,vehicle loans,peso,15163
-ENFIH-2019,2019,tenth 10,other debts,peso,20140
-ENFIH-2019,2019,tenth 10,retirement accounts,peso,147326
-ENFIH-2019,2019,tenth 10,savings life insurance,peso,1937
-ENFIH-2019,2019,tenth 10,household goods,peso,153484
-ENFIH-2019,2019,tenth 10,debt to people and suppliers,peso,8345
-ENFIH-2019,2019,tenth 10,balances set aside,peso,418
-ENFIH-2019,2019,tenth 10,internet accounts,peso,0
-ENFIH-2019,2019,tenth 10,share of all debts to lenders,percent,19.17
-ENFIH-2019,2019,all,"households below zero, loans as reported",percent,8.1
-ENFIH-2019,2019,"tenth 1, loans as reported",net worth,peso,-28316
-ENFIH-2019,2019,"tenth 1, loans as reported","net worth, all households of the tenth",million peso,-103205.0
-ENFIH-2019,2019,"tenth 2, loans as reported",net worth,peso,1403
-ENFIH-2019,2019,"tenth 2, loans as reported","net worth, all households of the tenth",million peso,5112.0
-ENFIH-2019,2019,"tenth 3, loans as reported",net worth,peso,31351
-ENFIH-2019,2019,"tenth 3, loans as reported","net worth, all households of the tenth",million peso,114267.2
-ENFIH-2019,2019,"tenth 4, loans as reported",net worth,peso,104677
-ENFIH-2019,2019,"tenth 4, loans as reported","net worth, all households of the tenth",million peso,381526.2
-ENFIH-2019,2019,"tenth 5, loans as reported",net worth,peso,197677
-ENFIH-2019,2019,"tenth 5, loans as reported","net worth, all households of the tenth",million peso,720495.9
-ENFIH-2019,2019,"tenth 6, loans as reported",net worth,peso,304648
-ENFIH-2019,2019,"tenth 6, loans as reported","net worth, all households of the tenth",million peso,1110383.4
-ENFIH-2019,2019,"tenth 7, loans as reported",net worth,peso,475733
-ENFIH-2019,2019,"tenth 7, loans as reported","net worth, all households of the tenth",million peso,1733957.5
-ENFIH-2019,2019,"tenth 8, loans as reported",net worth,peso,702448
-ENFIH-2019,2019,"tenth 8, loans as reported","net worth, all households of the tenth",million peso,2560289.1
-ENFIH-2019,2019,"tenth 9, loans as reported",net worth,peso,1100782
-ENFIH-2019,2019,"tenth 9, loans as reported","net worth, all households of the tenth",million peso,4012139.9
-ENFIH-2019,2019,"tenth 10, loans as reported",net worth,peso,3597907
-ENFIH-2019,2019,"tenth 10, loans as reported","net worth, all households of the tenth",million peso,13113688.9
-ENFIH-2019,2019,"tenth 1, as INEGI counts it",net worth,peso,-6200
-ENFIH-2019,2019,"tenth 1, as INEGI counts it",share of net worth,percent,-0.08
-ENFIH-2019,2019,"tenth 2, as INEGI counts it",net worth,peso,50698
-ENFIH-2019,2019,"tenth 2, as INEGI counts it",share of net worth,percent,0.65
-ENFIH-2019,2019,"tenth 3, as INEGI counts it",net worth,peso,117502
-ENFIH-2019,2019,"tenth 3, as INEGI counts it",share of net worth,percent,1.5
-ENFIH-2019,2019,"tenth 4, as INEGI counts it",net worth,peso,202128
-ENFIH-2019,2019,"tenth 4, as INEGI counts it",share of net worth,percent,2.58
-ENFIH-2019,2019,"tenth 5, as INEGI counts it",net worth,peso,292232
-ENFIH-2019,2019,"tenth 5, as INEGI counts it",share of net worth,percent,3.73
-ENFIH-2019,2019,"tenth 6, as INEGI counts it",net worth,peso,433382
-ENFIH-2019,2019,"tenth 6, as INEGI counts it",share of net worth,percent,5.53
-ENFIH-2019,2019,"tenth 7, as INEGI counts it",net worth,peso,609250
-ENFIH-2019,2019,"tenth 7, as INEGI counts it",share of net worth,percent,7.77
-ENFIH-2019,2019,"tenth 8, as INEGI counts it",net worth,peso,869186
-ENFIH-2019,2019,"tenth 8, as INEGI counts it",share of net worth,percent,11.08
-ENFIH-2019,2019,"tenth 9, as INEGI counts it",net worth,peso,1311890
-ENFIH-2019,2019,"tenth 9, as INEGI counts it",share of net worth,percent,16.73
-ENFIH-2019,2019,"tenth 10, as INEGI counts it",net worth,peso,3963421
-ENFIH-2019,2019,"tenth 10, as INEGI counts it",share of net worth,percent,50.53
-BIS-TC,2023,all,"credit to households and NPISHs, 31 March",million peso,4849513
-BIS-TC,2019,all,"credit to households and NPISHs, 30 September",million peso,3986350
-SAT-portfolio,2023,all,"unpaid tax classed collectible, March 2023",million peso,503285
-SAT-portfolio,2023,all,"unpaid tax on record, March 2023",million peso,1849110
-SAT-debtors,2023,all,"unpaid tax on record, end 2023",million peso,2300000
-SAT-debtors,2023,all,"of which owed by individuals, end 2023",million peso,348910
-INEGI-release,2023,all,households with debt,percent,54.3
-INEGI-release,2023,all,households with at least one asset,percent,99.7
+table,year,breakdown,group,item,measure,value
+ENFIH-2019,2019,all,all,adults,number,82189233
+ENFIH-2019,2019,all,all,"adults, net worth",million peso,23656125.6
+ENFIH-2019,2019,all,all,"adults, debts to lenders",million peso,1922615.4
+ENFIH-2019,2019,adult tenth,tenth 1,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 1,records,number,1897
+ENFIH-2019,2019,adult tenth,tenth 1,net worth,peso,-12340
+ENFIH-2019,2019,adult tenth,tenth 1,share of debts to lenders,percent,10.36
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 1,net worth,peso,-12557
+ENFIH-2019,2019,adult tenth,tenth 2,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 2,records,number,1735
+ENFIH-2019,2019,adult tenth,tenth 2,net worth,peso,2721
+ENFIH-2019,2019,adult tenth,tenth 2,share of debts to lenders,percent,2.09
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 2,net worth,peso,2703
+ENFIH-2019,2019,adult tenth,tenth 3,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 3,records,number,1613
+ENFIH-2019,2019,adult tenth,tenth 3,net worth,peso,23495
+ENFIH-2019,2019,adult tenth,tenth 3,share of debts to lenders,percent,5.97
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 3,net worth,peso,23440
+ENFIH-2019,2019,adult tenth,tenth 4,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 4,records,number,1508
+ENFIH-2019,2019,adult tenth,tenth 4,net worth,peso,56227
+ENFIH-2019,2019,adult tenth,tenth 4,share of debts to lenders,percent,7.98
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 4,net worth,peso,56147
+ENFIH-2019,2019,adult tenth,tenth 5,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 5,records,number,1623
+ENFIH-2019,2019,adult tenth,tenth 5,net worth,peso,95147
+ENFIH-2019,2019,adult tenth,tenth 5,share of debts to lenders,percent,9.86
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 5,net worth,peso,95073
+ENFIH-2019,2019,adult tenth,tenth 6,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 6,records,number,1530
+ENFIH-2019,2019,adult tenth,tenth 6,net worth,peso,141253
+ENFIH-2019,2019,adult tenth,tenth 6,share of debts to lenders,percent,10.49
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 6,net worth,peso,141211
+ENFIH-2019,2019,adult tenth,tenth 7,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 7,records,number,1673
+ENFIH-2019,2019,adult tenth,tenth 7,net worth,peso,206290
+ENFIH-2019,2019,adult tenth,tenth 7,share of debts to lenders,percent,12.48
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 7,net worth,peso,206212
+ENFIH-2019,2019,adult tenth,tenth 8,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 8,records,number,1649
+ENFIH-2019,2019,adult tenth,tenth 8,net worth,peso,294617
+ENFIH-2019,2019,adult tenth,tenth 8,share of debts to lenders,percent,9.04
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 8,net worth,peso,294528
+ENFIH-2019,2019,adult tenth,tenth 9,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 9,records,number,1871
+ENFIH-2019,2019,adult tenth,tenth 9,net worth,peso,469096
+ENFIH-2019,2019,adult tenth,tenth 9,share of debts to lenders,percent,13.14
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 9,net worth,peso,469026
+ENFIH-2019,2019,adult tenth,tenth 10,adults,number,8218923
+ENFIH-2019,2019,adult tenth,tenth 10,records,number,2393
+ENFIH-2019,2019,adult tenth,tenth 10,net worth,peso,1601745
+ENFIH-2019,2019,adult tenth,tenth 10,share of debts to lenders,percent,18.58
+ENFIH-2019,2019,"adult tenth, loans as reported",tenth 10,net worth,peso,1601560
+ENFIH-2019,2019,adult top,top 10%,net worth,million peso,13164621.5
+ENFIH-2019,2019,adult top,top 10%,begins at,peso,614888
+ENFIH-2019,2019,adult top,top 10%,records,number,2393
+ENFIH-2019,2019,adult top,top 5%,net worth,million peso,9958994.3
+ENFIH-2019,2019,adult top,top 5%,begins at,peso,1000600
+ENFIH-2019,2019,adult top,top 5%,records,number,1256
+ENFIH-2019,2019,adult top,top 1%,net worth,million peso,5066911.9
+ENFIH-2019,2019,adult top,top 1%,begins at,peso,2629400
+ENFIH-2019,2019,adult top,top 1%,records,number,282
+ENFIH-2019,2019,adult top,top 0.1%,net worth,million peso,1526437.9
+ENFIH-2019,2019,adult top,top 0.1%,begins at,peso,11836000
+ENFIH-2019,2019,adult top,top 0.1%,records,number,27
+ENFIH-2019,2019,adults above,500000,adults,number,11021385
+ENFIH-2019,2019,adults above,500000,excess,million peso,9197135.3
+ENFIH-2019,2019,adults above,500000,records,number,3041
+ENFIH-2019,2019,adults above,1000000,adults,number,4124052
+ENFIH-2019,2019,adults above,1000000,excess,million peso,5849540.2
+ENFIH-2019,2019,adults above,1000000,records,number,1257
+ENFIH-2019,2019,adults above,5000000,adults,number,316720
+ENFIH-2019,2019,adults above,5000000,excess,million peso,1641873.0
+ENFIH-2019,2019,adults above,5000000,records,number,108
+ENFIH-2019,2019,adults above,10000000,adults,number,90813
+ENFIH-2019,2019,adults above,10000000,excess,million peso,715835.0
+ENFIH-2019,2019,adults above,10000000,records,number,33
+ENFIH-2019,2019,all,all,households with debt,percent,56.43
+ENFIH-2019,2019,all,all,households,number,36448101
+ENFIH-2019,2019,all,all,"households, net worth",million peso,23656125.6
+ENFIH-2019,2019,all,all,"households, debts to lenders",million peso,1922615.4
+ENFIH-2019,2019,household tenth,tenth 1,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 1,records,number,1709
+ENFIH-2019,2019,household tenth,tenth 1,net worth,peso,-27826
+ENFIH-2019,2019,household tenth,tenth 1,share of debts to lenders,percent,10.36
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 1,net worth,peso,-28316
+ENFIH-2019,2019,household tenth,tenth 2,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 2,records,number,1457
+ENFIH-2019,2019,household tenth,tenth 2,net worth,peso,1417
+ENFIH-2019,2019,household tenth,tenth 2,share of debts to lenders,percent,0.84
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 2,net worth,peso,1403
+ENFIH-2019,2019,household tenth,tenth 3,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 3,records,number,1705
+ENFIH-2019,2019,household tenth,tenth 3,net worth,peso,31452
+ENFIH-2019,2019,household tenth,tenth 3,share of debts to lenders,percent,4.93
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 3,net worth,peso,31351
+ENFIH-2019,2019,household tenth,tenth 4,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 4,records,number,1722
+ENFIH-2019,2019,household tenth,tenth 4,net worth,peso,104861
+ENFIH-2019,2019,household tenth,tenth 4,share of debts to lenders,percent,9.09
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 4,net worth,peso,104677
+ENFIH-2019,2019,household tenth,tenth 5,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 5,records,number,1737
+ENFIH-2019,2019,household tenth,tenth 5,net worth,peso,197823
+ENFIH-2019,2019,household tenth,tenth 5,share of debts to lenders,percent,9.14
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 5,net worth,peso,197677
+ENFIH-2019,2019,household tenth,tenth 6,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 6,records,number,1818
+ENFIH-2019,2019,household tenth,tenth 6,net worth,peso,304851
+ENFIH-2019,2019,household tenth,tenth 6,share of debts to lenders,percent,12.15
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 6,net worth,peso,304648
+ENFIH-2019,2019,household tenth,tenth 7,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 7,records,number,1741
+ENFIH-2019,2019,household tenth,tenth 7,net worth,peso,475856
+ENFIH-2019,2019,household tenth,tenth 7,share of debts to lenders,percent,11.24
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 7,net worth,peso,475733
+ENFIH-2019,2019,household tenth,tenth 8,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 8,records,number,1782
+ENFIH-2019,2019,household tenth,tenth 8,net worth,peso,702710
+ENFIH-2019,2019,household tenth,tenth 8,share of debts to lenders,percent,10.45
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 8,net worth,peso,702448
+ENFIH-2019,2019,household tenth,tenth 9,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 9,records,number,1822
+ENFIH-2019,2019,household tenth,tenth 9,net worth,peso,1101047
+ENFIH-2019,2019,household tenth,tenth 9,share of debts to lenders,percent,12.63
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 9,net worth,peso,1100782
+ENFIH-2019,2019,household tenth,tenth 10,households,number,3644810
+ENFIH-2019,2019,household tenth,tenth 10,records,number,1999
+ENFIH-2019,2019,household tenth,tenth 10,net worth,peso,3598168
+ENFIH-2019,2019,household tenth,tenth 10,share of debts to lenders,percent,19.17
+ENFIH-2019,2019,"household tenth, loans as reported",tenth 10,net worth,peso,3597907
+ENFIH-2019,2019,household top,top 10%,net worth,million peso,13114638.5
+ENFIH-2019,2019,household top,top 10%,begins at,peso,1501400
+ENFIH-2019,2019,household top,top 10%,records,number,1999
+ENFIH-2019,2019,household top,top 5%,net worth,million peso,9768500.1
+ENFIH-2019,2019,household top,top 5%,begins at,peso,2203590
+ENFIH-2019,2019,household top,top 5%,records,number,1076
+ENFIH-2019,2019,household top,top 1%,net worth,million peso,4922209.7
+ENFIH-2019,2019,household top,top 1%,begins at,peso,6165000
+ENFIH-2019,2019,household top,top 1%,records,number,217
+ENFIH-2019,2019,household top,top 0.1%,net worth,million peso,1529057.7
+ENFIH-2019,2019,household top,top 0.1%,begins at,peso,23900000
+ENFIH-2019,2019,household top,top 0.1%,records,number,21
+ENFIH-2019,2019,households above,500000,households,number,12210198
+ENFIH-2019,2019,households above,500000,excess,million peso,14253117.0
+ENFIH-2019,2019,households above,500000,records,number,6204
+ENFIH-2019,2019,households above,1000000,households,number,5895745
+ENFIH-2019,2019,households above,1000000,excess,million peso,9934602.1
+ENFIH-2019,2019,households above,1000000,records,number,3180
+ENFIH-2019,2019,households above,5000000,households,number,502400
+ENFIH-2019,2019,households above,5000000,excess,million peso,3180073.7
+ENFIH-2019,2019,households above,5000000,records,number,303
+ENFIH-2019,2019,households above,10000000,households,number,164913
+ENFIH-2019,2019,households above,10000000,excess,million peso,1719108.2
+ENFIH-2019,2019,households above,10000000,records,number,102
+WID-recipe,2019,"the survey alone, split among all adults",poorest tenth,share of all net wealth,per cent,-0.43
+WID-recipe,2019,"the survey alone, split among all adults",bottom half,share of all net wealth,per cent,5.74
+WID-recipe,2019,"the survey alone, split among all adults",top 10%,share of all net wealth,per cent,55.65
+WID-recipe,2019,"the survey alone, split among all adults",top 1%,share of all net wealth,per cent,21.42
+WID-recipe,2019,retirement accounts and life insurance put back,poorest tenth,share of all net wealth,per cent,-0.2
+WID-recipe,2019,retirement accounts and life insurance put back,bottom half,share of all net wealth,per cent,8.73
+WID-recipe,2019,retirement accounts and life insurance put back,top 10%,share of all net wealth,per cent,51.55
+WID-recipe,2019,retirement accounts and life insurance put back,top 1%,share of all net wealth,per cent,19.21
+WID-recipe,2019,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.33
+WID-recipe,2019,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,8.13
+WID-recipe,2019,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,52.3
+WID-recipe,2019,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,19.77
+WID-recipe,2019,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.34
+WID-recipe,2019,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,1.38
+WID-recipe,2019,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,60.72
+WID-recipe,2019,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,22.32
+WID-recipe,2019,debts stretched to what lenders report,poorest tenth,share of all net wealth,per cent,-2.16
+WID-recipe,2019,debts stretched to what lenders report,bottom half,share of all net wealth,per cent,-1.1
+WID-recipe,2019,debts stretched to what lenders report,top 10%,share of all net wealth,per cent,64.24
+WID-recipe,2019,debts stretched to what lenders report,top 1%,share of all net wealth,per cent,23.96
+WID-recipe,2019,the billionaires of the Forbes list added,poorest tenth,share of all net wealth,per cent,-1.95
+WID-recipe,2019,the billionaires of the Forbes list added,bottom half,share of all net wealth,per cent,-0.99
+WID-recipe,2019,the billionaires of the Forbes list added,top 10%,share of all net wealth,per cent,67.78
+WID-recipe,2019,the billionaires of the Forbes list added,top 1%,share of all net wealth,per cent,31.5
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",poorest tenth,share of all net wealth,per cent,-1.6
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",bottom half,share of all net wealth,per cent,-0.81
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",top 10%,share of all net wealth,per cent,73.47
+WID-recipe,2019,"the fortunes between the survey and the list fitted, as in our figure",top 1%,share of all net wealth,per cent,43.6
+WID-recipe,2019,with cars added back,poorest tenth,share of all net wealth,per cent,-1.24
+WID-recipe,2019,with cars added back,bottom half,share of all net wealth,per cent,-0.22
+WID-recipe,2019,with cars added back,top 10%,share of all net wealth,per cent,72.14
+WID-recipe,2019,with cars added back,top 1%,share of all net wealth,per cent,42.23
+ENFIH-2023,2023,all,all,adults,number,86818065
+ENFIH-2023,2023,all,all,"adults, net worth",million peso,31764333.7
+ENFIH-2023,2023,all,all,"adults, debts to lenders",million peso,2233367.4
+ENFIH-2023,2023,adult tenth,tenth 1,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 1,records,number,2351
+ENFIH-2023,2023,adult tenth,tenth 1,net worth,peso,-10160
+ENFIH-2023,2023,adult tenth,tenth 1,share of debts to lenders,percent,8.81
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 1,net worth,peso,-19136
+ENFIH-2023,2023,adult tenth,tenth 2,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 2,records,number,2523
+ENFIH-2023,2023,adult tenth,tenth 2,net worth,peso,5107
+ENFIH-2023,2023,adult tenth,tenth 2,share of debts to lenders,percent,2.18
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 2,net worth,peso,5086
+ENFIH-2023,2023,adult tenth,tenth 3,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 3,records,number,2264
+ENFIH-2023,2023,adult tenth,tenth 3,net worth,peso,33508
+ENFIH-2023,2023,adult tenth,tenth 3,share of debts to lenders,percent,6.19
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 3,net worth,peso,33457
+ENFIH-2023,2023,adult tenth,tenth 4,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 4,records,number,2369
+ENFIH-2023,2023,adult tenth,tenth 4,net worth,peso,76260
+ENFIH-2023,2023,adult tenth,tenth 4,share of debts to lenders,percent,6.83
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 4,net worth,peso,76180
+ENFIH-2023,2023,adult tenth,tenth 5,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 5,records,number,2324
+ENFIH-2023,2023,adult tenth,tenth 5,net worth,peso,121993
+ENFIH-2023,2023,adult tenth,tenth 5,share of debts to lenders,percent,8.57
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 5,net worth,peso,121919
+ENFIH-2023,2023,adult tenth,tenth 6,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 6,records,number,2325
+ENFIH-2023,2023,adult tenth,tenth 6,net worth,peso,183112
+ENFIH-2023,2023,adult tenth,tenth 6,share of debts to lenders,percent,10.75
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 6,net worth,peso,183016
+ENFIH-2023,2023,adult tenth,tenth 7,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 7,records,number,2302
+ENFIH-2023,2023,adult tenth,tenth 7,net worth,peso,260310
+ENFIH-2023,2023,adult tenth,tenth 7,share of debts to lenders,percent,9.26
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 7,net worth,peso,260205
+ENFIH-2023,2023,adult tenth,tenth 8,adults,number,8681807
+ENFIH-2023,2023,adult tenth,tenth 8,records,number,2480
+ENFIH-2023,2023,adult tenth,tenth 8,net worth,peso,382015
+ENFIH-2023,2023,adult tenth,tenth 8,share of debts to lenders,percent,12.47
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 8,net worth,peso,381946
+ENFIH-2023,2023,adult tenth,tenth 9,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 9,records,number,2769
+ENFIH-2023,2023,adult tenth,tenth 9,net worth,peso,616701
+ENFIH-2023,2023,adult tenth,tenth 9,share of debts to lenders,percent,13.21
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 9,net worth,peso,616306
+ENFIH-2023,2023,adult tenth,tenth 10,adults,number,8681806
+ENFIH-2023,2023,adult tenth,tenth 10,records,number,3275
+ENFIH-2023,2023,adult tenth,tenth 10,net worth,peso,1989878
+ENFIH-2023,2023,adult tenth,tenth 10,share of debts to lenders,percent,21.72
+ENFIH-2023,2023,"adult tenth, loans as reported",tenth 10,net worth,peso,1989214
+ENFIH-2023,2023,adult top,top 10%,net worth,million peso,17275735.0
+ENFIH-2023,2023,adult top,top 10%,begins at,peso,833713
+ENFIH-2023,2023,adult top,top 10%,records,number,3275
+ENFIH-2023,2023,adult top,top 5%,net worth,million peso,12929412.8
+ENFIH-2023,2023,adult top,top 5%,begins at,peso,1264975
+ENFIH-2023,2023,adult top,top 5%,records,number,1818
+ENFIH-2023,2023,adult top,top 1%,net worth,million peso,6137486.3
+ENFIH-2023,2023,adult top,top 1%,begins at,peso,3506960
+ENFIH-2023,2023,adult top,top 1%,records,number,422
+ENFIH-2023,2023,adult top,top 0.1%,net worth,million peso,1640749.6
+ENFIH-2023,2023,adult top,top 0.1%,begins at,peso,13204800
+ENFIH-2023,2023,adult top,top 0.1%,records,number,46
+ENFIH-2023,2023,adult top,top 0.01%,net worth,million peso,364727.9
+ENFIH-2023,2023,adult top,top 0.01%,begins at,peso,25245800
+ENFIH-2023,2023,adult top,top 0.01%,records,number,12
+ENFIH-2023,2023,adults above,500000,adults,number,16221138
+ENFIH-2023,2023,adults above,500000,excess,million peso,13959781.6
+ENFIH-2023,2023,adults above,500000,records,number,5656
+ENFIH-2023,2023,adults above,1000000,adults,number,6303887
+ENFIH-2023,2023,adults above,1000000,excess,million peso,8801369.6
+ENFIH-2023,2023,adults above,1000000,records,number,2483
+ENFIH-2023,2023,adults above,5000000,adults,number,471165
+ENFIH-2023,2023,adults above,5000000,excess,million peso,2179098.1
+ENFIH-2023,2023,adults above,5000000,records,number,236
+ENFIH-2023,2023,adults above,10000000,adults,number,152761
+ENFIH-2023,2023,adults above,10000000,excess,million peso,833838.7
+ENFIH-2023,2023,adults above,10000000,records,number,70
+ENFIH-2023,2023,all,all,households with debt,percent,53.43
+ENFIH-2023,2023,all,all,households,number,38869738
+ENFIH-2023,2023,all,all,"households, net worth",million peso,31764333.7
+ENFIH-2023,2023,all,all,"households, debts to lenders",million peso,2233367.4
+ENFIH-2023,2023,household tenth,tenth 1,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 1,records,number,2011
+ENFIH-2023,2023,household tenth,tenth 1,net worth,peso,-22692
+ENFIH-2023,2023,household tenth,tenth 1,share of debts to lenders,percent,8.58
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 1,net worth,peso,-42742
+ENFIH-2023,2023,household tenth,tenth 2,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 2,records,number,2056
+ENFIH-2023,2023,household tenth,tenth 2,net worth,peso,2922
+ENFIH-2023,2023,household tenth,tenth 2,share of debts to lenders,percent,1.05
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 2,net worth,peso,2907
+ENFIH-2023,2023,household tenth,tenth 3,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 3,records,number,2352
+ENFIH-2023,2023,household tenth,tenth 3,net worth,peso,41518
+ENFIH-2023,2023,household tenth,tenth 3,share of debts to lenders,percent,4.39
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 3,net worth,peso,41431
+ENFIH-2023,2023,household tenth,tenth 4,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 4,records,number,2763
+ENFIH-2023,2023,household tenth,tenth 4,net worth,peso,140953
+ENFIH-2023,2023,household tenth,tenth 4,share of debts to lenders,percent,8.79
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 4,net worth,peso,140773
+ENFIH-2023,2023,household tenth,tenth 5,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 5,records,number,2693
+ENFIH-2023,2023,household tenth,tenth 5,net worth,peso,239236
+ENFIH-2023,2023,household tenth,tenth 5,share of debts to lenders,percent,7.08
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 5,net worth,peso,239084
+ENFIH-2023,2023,household tenth,tenth 6,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 6,records,number,2573
+ENFIH-2023,2023,household tenth,tenth 6,net worth,peso,408313
+ENFIH-2023,2023,household tenth,tenth 6,share of debts to lenders,percent,11.56
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 6,net worth,peso,408005
+ENFIH-2023,2023,household tenth,tenth 7,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 7,records,number,2628
+ENFIH-2023,2023,household tenth,tenth 7,net worth,peso,608821
+ENFIH-2023,2023,household tenth,tenth 7,share of debts to lenders,percent,13.6
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 7,net worth,peso,608402
+ENFIH-2023,2023,household tenth,tenth 8,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 8,records,number,2480
+ENFIH-2023,2023,household tenth,tenth 8,net worth,peso,890995
+ENFIH-2023,2023,household tenth,tenth 8,share of debts to lenders,percent,8.3
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 8,net worth,peso,890859
+ENFIH-2023,2023,household tenth,tenth 9,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 9,records,number,2659
+ENFIH-2023,2023,household tenth,tenth 9,net worth,peso,1437749
+ENFIH-2023,2023,household tenth,tenth 9,share of debts to lenders,percent,14.89
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 9,net worth,peso,1437015
+ENFIH-2023,2023,household tenth,tenth 10,households,number,3886974
+ENFIH-2023,2023,household tenth,tenth 10,records,number,2767
+ENFIH-2023,2023,household tenth,tenth 10,net worth,peso,4424182
+ENFIH-2023,2023,household tenth,tenth 10,share of debts to lenders,percent,21.76
+ENFIH-2023,2023,"household tenth, loans as reported",tenth 10,net worth,peso,4422741
+ENFIH-2023,2023,household top,top 10%,net worth,million peso,17196678.1
+ENFIH-2023,2023,household top,top 10%,begins at,peso,1881180
+ENFIH-2023,2023,household top,top 10%,records,number,2767
+ENFIH-2023,2023,household top,top 5%,net worth,million peso,12762529.1
+ENFIH-2023,2023,household top,top 5%,begins at,peso,3000000
+ENFIH-2023,2023,household top,top 5%,records,number,1445
+ENFIH-2023,2023,household top,top 1%,net worth,million peso,5696863.1
+ENFIH-2023,2023,household top,top 1%,begins at,peso,7795600
+ENFIH-2023,2023,household top,top 1%,records,number,319
+ENFIH-2023,2023,household top,top 0.1%,net worth,million peso,1434510.2
+ENFIH-2023,2023,household top,top 0.1%,begins at,peso,25070000
+ENFIH-2023,2023,household top,top 0.1%,records,number,40
+ENFIH-2023,2023,households above,500000,households,number,15572313
+ENFIH-2023,2023,households above,500000,excess,million peso,20840978.4
+ENFIH-2023,2023,households above,500000,records,number,10547
+ENFIH-2023,2023,households above,1000000,households,number,8310487
+ENFIH-2023,2023,households above,1000000,excess,million peso,15021429.5
+ENFIH-2023,2023,households above,1000000,records,number,5756
+ENFIH-2023,2023,households above,5000000,households,number,863659
+ENFIH-2023,2023,households above,5000000,excess,million peso,4355457.8
+ENFIH-2023,2023,households above,5000000,records,number,659
+ENFIH-2023,2023,households above,10000000,households,number,265773
+ENFIH-2023,2023,households above,10000000,excess,million peso,1977116.2
+ENFIH-2023,2023,households above,10000000,records,number,196
+WID-recipe,2023,"the survey alone, split among all adults",poorest tenth,share of all net wealth,per cent,-0.28
+WID-recipe,2023,"the survey alone, split among all adults",bottom half,share of all net wealth,per cent,6.2
+WID-recipe,2023,"the survey alone, split among all adults",top 10%,share of all net wealth,per cent,54.39
+WID-recipe,2023,"the survey alone, split among all adults",top 1%,share of all net wealth,per cent,19.32
+WID-recipe,2023,retirement accounts and life insurance put back,poorest tenth,share of all net wealth,per cent,-0.05
+WID-recipe,2023,retirement accounts and life insurance put back,bottom half,share of all net wealth,per cent,9.27
+WID-recipe,2023,retirement accounts and life insurance put back,top 10%,share of all net wealth,per cent,50.26
+WID-recipe,2023,retirement accounts and life insurance put back,top 1%,share of all net wealth,per cent,17.37
+WID-recipe,2023,"cars left out, as WID leaves out all durable goods",poorest tenth,share of all net wealth,per cent,-0.16
+WID-recipe,2023,"cars left out, as WID leaves out all durable goods",bottom half,share of all net wealth,per cent,8.59
+WID-recipe,2023,"cars left out, as WID leaves out all durable goods",top 10%,share of all net wealth,per cent,51.25
+WID-recipe,2023,"cars left out, as WID leaves out all durable goods",top 1%,share of all net wealth,per cent,17.99
+WID-recipe,2023,"split between partners; other adults at home apart, with nothing",poorest tenth,share of all net wealth,per cent,-0.18
+WID-recipe,2023,"split between partners; other adults at home apart, with nothing",bottom half,share of all net wealth,per cent,1.56
+WID-recipe,2023,"split between partners; other adults at home apart, with nothing",top 10%,share of all net wealth,per cent,60.26
+WID-recipe,2023,"split between partners; other adults at home apart, with nothing",top 1%,share of all net wealth,per cent,21.17
+WID-recipe,2023,debts stretched to what lenders report,poorest tenth,share of all net wealth,per cent,-1.71
+WID-recipe,2023,debts stretched to what lenders report,bottom half,share of all net wealth,per cent,-0.57
+WID-recipe,2023,debts stretched to what lenders report,top 10%,share of all net wealth,per cent,63.24
+WID-recipe,2023,debts stretched to what lenders report,top 1%,share of all net wealth,per cent,22.57
+WID-recipe,2023,the billionaires of the Forbes list added,poorest tenth,share of all net wealth,per cent,-1.56
+WID-recipe,2023,the billionaires of the Forbes list added,bottom half,share of all net wealth,per cent,-0.52
+WID-recipe,2023,the billionaires of the Forbes list added,top 10%,share of all net wealth,per cent,66.55
+WID-recipe,2023,the billionaires of the Forbes list added,top 1%,share of all net wealth,per cent,29.54
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",poorest tenth,share of all net wealth,per cent,-1.33
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",bottom half,share of all net wealth,per cent,-0.44
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",top 10%,share of all net wealth,per cent,71.46
+WID-recipe,2023,"the fortunes between the survey and the list fitted, as in our figure",top 1%,share of all net wealth,per cent,39.88
+WID-recipe,2023,with cars added back,poorest tenth,share of all net wealth,per cent,-1.04
+WID-recipe,2023,with cars added back,bottom half,share of all net wealth,per cent,0.15
+WID-recipe,2023,with cars added back,top 10%,share of all net wealth,per cent,70.09
+WID-recipe,2023,with cars added back,top 1%,share of all net wealth,per cent,38.62
+BIS-TC,2019,all,all,"credit to households and NPISHs, 30 September",million peso,3986350
+BIS-TC,2023,all,all,"credit to households and NPISHs, 31 March",million peso,4849513
+SAT-portfolio,2023,all,all,"unpaid tax classed collectible, March 2023",million peso,503285
+SAT-portfolio,2023,all,all,"unpaid tax on record, March 2023",million peso,1849110
+SAT-debtors,2023,all,all,"unpaid tax on record, end 2023",million peso,2300000
+SAT-debtors,2023,all,all,"of which owed by individuals, end 2023",million peso,348910
+Forbes-list,2019,list,all,families,number,17
+Forbes-list,2019,list,all,net worth,USD,132500000000.0
+Forbes-list,2023,list,all,families,number,14
+Forbes-list,2023,list,all,net worth,USD,168900000000.0
+FRED,2019,all,all,"pesos per US dollar, over the fieldwork",peso,19.3227
+FRED,2023,all,all,"pesos per US dollar, over the fieldwork",peso,18.3736
+INEGI-tables,2023,all,all,net worth as INEGI counts it,million peso,37267140.86
+INEGI-tables,2023,all,all,"net worth as INEGI counts it, mean",peso,958770
+INEGI-tables,2023,all,all,"net worth as INEGI counts it, median",peso,448970
+INEGI-tables,2023,wealth group,90 to 95,share of net worth,per cent,10.47
+INEGI-tables,2023,wealth group,95 to 100,share of net worth,per cent,17.69
+WID-imputation,2019,billionaire correction,all,share of all wealth moved to the top,per cent,0.9
+WID-imputation,2019,countries,all,observed,number,35
+WID-imputation,2019,weighted average,poorest tenth,share of all net wealth,per cent,-1.83
+WID-imputation,2019,weighted average,bottom half,share of all net wealth,per cent,1.9
+WID-imputation,2019,weighted average,top 10%,share of all net wealth,per cent,72.0
+WID-imputation,2019,weighted average,top 1%,share of all net wealth,per cent,39.48
+WID-imputation,2019,with the billionaire correction,poorest tenth,share of all net wealth,per cent,-1.82
+WID-imputation,2019,with the billionaire correction,bottom half,share of all net wealth,per cent,1.89
+WID-imputation,2019,with the billionaire correction,top 10%,share of all net wealth,per cent,72.25
+WID-imputation,2019,with the billionaire correction,top 1%,share of all net wealth,per cent,40.03
+WID-imputation,2019,without South Africa,poorest tenth,share of all net wealth,per cent,-0.47
+WID-imputation,2019,without South Africa,bottom half,share of all net wealth,per cent,5.12
+WID-imputation,2019,without South Africa,top 10%,share of all net wealth,per cent,63.2
+WID-imputation,2019,without South Africa,top 1%,share of all net wealth,per cent,31.52
+WID-imputation,2019,without South Africa or India,poorest tenth,share of all net wealth,per cent,-0.76
+WID-imputation,2019,without South Africa or India,bottom half,share of all net wealth,per cent,3.93
+WID-imputation,2019,without South Africa or India,top 10%,share of all net wealth,per cent,63.7
+WID-imputation,2019,without South Africa or India,top 1%,share of all net wealth,per cent,30.3
+WID-imputation,2019,weight,ZA,weight,per cent,37.9
+WID-imputation,2019,country,ZA,poorest tenth,per cent,-4.07
+WID-imputation,2019,country,ZA,bottom half,per cent,-3.35
+WID-imputation,2019,country,ZA,top 10%,per cent,86.39
+WID-imputation,2019,country,ZA,top 1%,per cent,52.53
+WID-imputation,2019,weight,IN,weight,per cent,28.1
+WID-imputation,2019,country,IN,poorest tenth,per cent,-0.11
+WID-imputation,2019,country,IN,bottom half,per cent,6.55
+WID-imputation,2019,country,IN,top 10%,per cent,62.61
+WID-imputation,2019,country,IN,top 1%,per cent,32.99
+WID-imputation,2019,weight,RU,weight,per cent,9.0
+WID-imputation,2019,country,RU,poorest tenth,per cent,-0.21
+WID-imputation,2019,country,RU,bottom half,per cent,5.49
+WID-imputation,2019,country,RU,top 10%,per cent,64.84
+WID-imputation,2019,country,RU,top 1%,per cent,37.11
+WID-imputation,2019,weight,US,weight,per cent,8.0
+WID-imputation,2019,country,US,poorest tenth,per cent,-1.11
+WID-imputation,2019,country,US,bottom half,per cent,0.26
+WID-imputation,2019,country,US,top 10%,per cent,70.01
+WID-imputation,2019,country,US,top 1%,per cent,34.13
+WID-imputation,2019,weight,ID,weight,per cent,2.8
+WID-imputation,2019,country,ID,poorest tenth,per cent,-0.47
+WID-imputation,2019,country,ID,bottom half,per cent,3.72
+WID-imputation,2019,country,ID,top 10%,per cent,58.07
+WID-imputation,2019,country,ID,top 1%,per cent,18.58
+WID-imputation,2019,weight,CN,weight,per cent,2.4
+WID-imputation,2019,country,CN,poorest tenth,per cent,0.14
+WID-imputation,2019,country,CN,bottom half,per cent,10.65
+WID-imputation,2019,country,CN,top 10%,per cent,56.83
+WID-imputation,2019,country,CN,top 1%,per cent,25.57
+WID-imputation,2023,billionaire correction,all,share of all wealth moved to the top,per cent,0.7
+WID-imputation,2023,countries,all,observed,number,35
+WID-imputation,2023,weighted average,poorest tenth,share of all net wealth,per cent,-1.71
+WID-imputation,2023,weighted average,bottom half,share of all net wealth,per cent,2.18
+WID-imputation,2023,weighted average,top 10%,share of all net wealth,per cent,70.85
+WID-imputation,2023,weighted average,top 1%,share of all net wealth,per cent,38.17
+WID-imputation,2023,with the billionaire correction,poorest tenth,share of all net wealth,per cent,-1.7
+WID-imputation,2023,with the billionaire correction,bottom half,share of all net wealth,per cent,2.17
+WID-imputation,2023,with the billionaire correction,top 10%,share of all net wealth,per cent,71.06
+WID-imputation,2023,with the billionaire correction,top 1%,share of all net wealth,per cent,38.61
+WID-imputation,2023,without South Africa,poorest tenth,share of all net wealth,per cent,-0.52
+WID-imputation,2023,without South Africa,bottom half,share of all net wealth,per cent,4.99
+WID-imputation,2023,without South Africa,top 10%,share of all net wealth,per cent,62.98
+WID-imputation,2023,without South Africa,top 1%,share of all net wealth,per cent,30.95
+WID-imputation,2023,without South Africa or India,poorest tenth,share of all net wealth,per cent,-0.79
+WID-imputation,2023,without South Africa or India,bottom half,share of all net wealth,per cent,3.94
+WID-imputation,2023,without South Africa or India,top 10%,share of all net wealth,per cent,63.39
+WID-imputation,2023,without South Africa or India,top 1%,share of all net wealth,per cent,29.87
+WID-imputation,2023,weight,ZA,weight,per cent,33.8
+WID-imputation,2023,country,ZA,poorest tenth,per cent,-4.04
+WID-imputation,2023,country,ZA,bottom half,per cent,-3.31
+WID-imputation,2023,country,ZA,top 10%,per cent,86.31
+WID-imputation,2023,country,ZA,top 1%,per cent,52.35
+WID-imputation,2023,weight,IN,weight,per cent,26.2
+WID-imputation,2023,country,IN,poorest tenth,per cent,-0.12
+WID-imputation,2023,country,IN,bottom half,per cent,6.58
+WID-imputation,2023,country,IN,top 10%,per cent,62.35
+WID-imputation,2023,country,IN,top 1%,per cent,32.59
+WID-imputation,2023,weight,RU,weight,per cent,9.8
+WID-imputation,2023,country,RU,poorest tenth,per cent,-0.21
+WID-imputation,2023,country,RU,bottom half,per cent,5.49
+WID-imputation,2023,country,RU,top 10%,per cent,64.83
+WID-imputation,2023,country,RU,top 1%,per cent,37.06
+WID-imputation,2023,weight,US,weight,per cent,9.2
+WID-imputation,2023,country,US,poorest tenth,per cent,-1.11
+WID-imputation,2023,country,US,bottom half,per cent,0.27
+WID-imputation,2023,country,US,top 10%,per cent,69.94
+WID-imputation,2023,country,US,top 1%,per cent,34.01
+WID-imputation,2023,weight,ID,weight,per cent,3.2
+WID-imputation,2023,country,ID,poorest tenth,per cent,-0.47
+WID-imputation,2023,country,ID,bottom half,per cent,3.73
+WID-imputation,2023,country,ID,top 10%,per cent,58.07
+WID-imputation,2023,country,ID,top 1%,per cent,18.59
+WID-imputation,2023,weight,CN,weight,per cent,2.9
+WID-imputation,2023,country,CN,poorest tenth,per cent,0.14
+WID-imputation,2023,country,CN,bottom half,per cent,10.74
+WID-imputation,2023,country,CN,top 10%,per cent,56.57
+WID-imputation,2023,country,CN,top 1%,per cent,25.4
+WID-imputation,2025,"fit, 1980-2025",poorest tenth,mean gap to WID,points,0.08
+WID-imputation,2025,"fit, 1980-2025",poorest tenth,largest gap to WID,points,0.14
+WID-imputation,2025,"fit, 1980-2025",bottom half,mean gap to WID,points,0.18
+WID-imputation,2025,"fit, 1980-2025",bottom half,largest gap to WID,points,0.29
+WID-imputation,2025,"fit, 1980-2025",top 10%,mean gap to WID,points,0.48
+WID-imputation,2025,"fit, 1980-2025",top 10%,largest gap to WID,points,0.75
