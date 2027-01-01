@@ -10,16 +10,10 @@ read = lambda name: list(csv.DictReader(open(ROOT / name, encoding="utf-8", newl
 
 
 def finland():
-    order = ["I (least wealthy)", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X (wealthiest)"]
-    items = ("7. Individual private pension wealth", "8. Savings and investment insurance policies")
-    means = {}
-    for r in read("finland/figures.csv"):
-        parts = r["labels"].split(" | ")
-        if r["table"] == "151v" and len(parts) == 3 and parts[0] in items and parts[1] in order and parts[2] == "Mean of asset type, in nominal euros":
-            key = (r["year"], str(order.index(parts[1]) + 1))
-            means[key] = means.get(key, 0) + float(r["value"])
-    for (year, tenth), removed in means.items():
-        yield "finland", year, tenth, removed, "individual pensions and savings insurance"
+    # individual pensions and savings insurance, by household tenth, taken out before the split among adults (scripts/finland_tenths.py)
+    import finland_tenths
+    for country, year, tenth, removed, what in finland_tenths.standard_rows(finland_tenths.read_figures()):
+        yield country, str(year), str(tenth), removed, what
 
 
 def south_korea():

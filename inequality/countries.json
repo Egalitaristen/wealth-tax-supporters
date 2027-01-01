@@ -21,30 +21,6 @@
    "The source does not define \"family\" on the table page."
   ]
  },
- "finland": {
-  "name": "Finland",
-  "currency": "EUR",
-  "unit": "households",
-  "kind": "Registers and a household sample, some years",
-  "source": "Statistics Finland, table 152a",
-  "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vtutk/152a.px/",
-  "licence": "CC BY 4.0",
-  "definitions": {
-   "Homes": "Counted, at estimated price",
-   "Bank deposits": "Counted",
-   "Debt": "Housing, consumer, student and other loans",
-   "Cars and household goods": "Vehicles counted",
-   "Pensions": "Job pensions left out; voluntary pensions and savings insurance counted by Statistics Finland, taken out of our figures",
-   "Business shares": "Unlisted companies at tax value",
-   "Cash": "Left out",
-   "Source type": "Registers and interviews"
-  },
-  "caveats": [
-   "The method changed in 2009 and the years are not fully comparable.",
-   "From its 2025 data Statistics Finland sets negative bank balances to zero."
-  ],
-  "removed": "individual private pensions and savings insurance"
- },
  "sweden": {
   "name": "Sweden",
   "currency": "SEK",

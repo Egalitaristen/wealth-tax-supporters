@@ -1,6 +1,6 @@
 # Second pass over the country folders
 
-The five pilot countries, Pakistan, Norway, Switzerland, Canada and Kenya, then the United States, the United Kingdom, Mexico, the Netherlands and Denmark are done; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
+The five pilot countries, Pakistan, Norway, Switzerland, Canada and Kenya, then the United States, the United Kingdom, Mexico, the Netherlands, Denmark and Finland are done; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
 
 ## Why
 
@@ -95,6 +95,7 @@ Where a contact could help, we note whom to ask and for what. Nothing is sent.
 | Published household tables only | An estimated conversion, marked as ours, with the household figure kept beside it |
 | Published family tables with no types by quarter: Canada | Converted using the number, median and mean net worth of single people and families by age |
 | Published household tables with quarter points by type and age by wealth band: United Kingdom | Types placed from their quarter points, adults per household set band by band |
+| Published household tables with quarter points by type: Finland | Types placed from their quarter points, as for the United Kingdom |
 | Published household tables with wealth classes by type: Netherlands | Each type's classes split by its number of adults, grown children and others placed so the total matches the population |
 | Borrowed estimates: Kenya | Kept per household until the countries borrowed from are per adult, and the README says so |
 | Published taxpayer tables: Switzerland | Married couples split, using how many in each wealth class are married. Grown children and cohabiting partners stay on their own for want of a source, and the README says so |

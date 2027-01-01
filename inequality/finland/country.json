@@ -1,0 +1,70 @@
+{
+ "code": "FI",
+ "name": "Finland",
+ "grade": "B",
+ "script": "finland_tenths",
+ "currency": "EUR",
+ "unit": "adults",
+ "kind": "A sample survey joined to registers, split among adults by us",
+ "converted": true,
+ "source_unit": "households",
+ "split_note": "Every adult in a household holds an equal share of its wealth and debts. Voluntary pensions and savings insurance are left out. In 2023 the richest 1% is a fitted curve that ends in the Finnish billionaires of the Forbes list.",
+ "source": "Statistics Finland, household wealth survey (tables 152a, 151v and 151t), converted by us to adults",
+ "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vtutk/151t.px/",
+ "licence": "CC BY 4.0",
+ "removed": "voluntary pensions and savings insurance",
+ "definitions": {
+  "Homes": "Counted, at estimated price",
+  "Bank deposits": "Counted, from interviews",
+  "Debt": "Housing, consumer, student and other loans; a share of a housing company's loan is not listed as the household's debt",
+  "Cars and household goods": "Vehicles counted",
+  "Pensions": "Job pensions left out; voluntary pensions and savings insurance counted by Statistics Finland, taken out of our figures",
+  "Business shares": "Unlisted companies at tax value",
+  "Cash": "Left out",
+  "Source type": "Registers and interviews"
+ },
+ "caveats": [
+  "The richest 1% in 2023 is a model: a curve from where the survey's richest 1% starts up to the billionaires of the Forbes list. With the survey alone the richest 1% of adults hold 17%, with the billionaires only added 18%.",
+  "Statistics Finland publishes by household. The split into adults is ours, by type of household.",
+  "Unlisted companies are valued at tax value, well below what they would sell for.",
+  "The method changed in 2009 and the years are not fully comparable. From its 2025 data Statistics Finland sets negative bank balances to zero."
+ ],
+ "series": true,
+ "series_top_case": "low",
+ "unit_names": {
+  "adults": "Adults, household split among all",
+  "adults, couples only": "Adults, split within couples only (as WID)"
+ },
+ "unit_note": "WID splits wealth within couples only, scales the survey to the national accounts and counts pensions. Ours gives every adult at home an equal share, leaves voluntary pensions out, takes unpaid income tax off the two poorest tenths and adds the top the survey misses. Ranges are deep to shallow.",
+ "wid_year": 2016,
+ "wid_note": "WID’s Finnish series ends with the 2016 survey (later years repeat its mix), splits wealth within couples only, scales each asset to the national accounts and counts pensions. Our figures give every adult at home a share, without voluntary pensions.",
+ "wid_trace": "WID-recipe",
+ "wid_extra_step": false,
+ "wid_trace_year": 2016,
+ "wid_year_groups": ["poorest tenth", "bottom half", "top 10%", "top 1%"],
+ "low_head": "Survey alone",
+ "list_head": "Billionaires only added",
+ "top_low_excess": true,
+ "top_excess": "billion",
+ "top_note": "Amounts are in euros of the year shown, without voluntary pensions. The survey publishes households up to the richest twentieth; inside it the figures are a curve. The main figures for 2023 replace the richest 1% with a curve that starts where the survey's does and has as many households above a billion dollars as the April 2023 Forbes list (seven, USD 14.0bn). The other columns keep the survey alone, and add only the billionaires to it.",
+ "mapping": [
+  ["Homes", "Counted at market value", "Estimated from purchase prices", "Estimate", ""],
+  ["Deposits", "Counted", "From interviews in 2023; from 2025 registers that set negative balances to zero", "Negative balances floored from 2025", "Understates debt at the bottom"],
+  ["Securities", "Counted at market value", "Counted", "None", ""],
+  ["Business", "Counted at market value", "Unlisted companies at tax value", "Below market value", "Understates the top"],
+  ["Cars", "Counted at market value", "Vehicles from registers and asking prices", "None", ""],
+  ["Cash", "Counted", "Left out", "Missing", "Very small"],
+  ["Pensions", "Left out of headline", "Job pensions out; voluntary pensions and savings insurance in", "We take them out, tenth by tenth", "Richest tenth EUR 40,000 an adult lower (2023)"],
+  ["Debts", "All debts", "Housing, consumer, student and other loans", "Housing company loans not listed", ""],
+  ["Unit", "Adults, each with an equal share", "Households, by type", "Converted by us", ""],
+  ["The very rich", "Included", "A sample survey of households", "Missed at the very top; fitted to the Forbes list in 2023", "Richest 1% of adults 17% to 26% (2023)"]
+ ],
+ "gaps": [
+  ["The richest 1% measured", "The largest uncertainty at the top, and what a wealth tax would fall on", "Nobody publishes it since the wealth tax ended in 2006; the tax administration holds the records"],
+  ["Market value of unlisted companies", "Much of the top's wealth", "Statistics Finland, tax authority"],
+  ["Finnish rich lists beyond billionaires", "To pin the curve below the Forbes line", "Newspaper lists (not used)"],
+  ["Effect of flooring negative bank balances", "Would hide debt from 2025", "Statistics Finland"],
+  ["All tax individuals owe, not only income tax", "Our figure is too low", "Tax Administration"],
+  ["Which adult in a household owns what", "We share everything equally", "Statistics Finland microdata (approved researchers)"]
+ ]
+}
