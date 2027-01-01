@@ -1,146 +1,577 @@
-table,year,labels,value
-OEM-229,2020,"Tenth 1 | net wealth per adult, 1,000 DKK",-412
-OEM-229,2021,"Tenth 1 | net wealth per adult, 1,000 DKK",-436
-OEM-229,2022,"Tenth 1 | net wealth per adult, 1,000 DKK",-436
-OEM-229,2023,"Tenth 1 | net wealth per adult, 1,000 DKK",-400
-OEM-229,2024,"Tenth 1 | net wealth per adult, 1,000 DKK",-405
-OEM-229,2020,"Tenth 2 | net wealth per adult, 1,000 DKK",25
-OEM-229,2021,"Tenth 2 | net wealth per adult, 1,000 DKK",29
-OEM-229,2022,"Tenth 2 | net wealth per adult, 1,000 DKK",24
-OEM-229,2023,"Tenth 2 | net wealth per adult, 1,000 DKK",28
-OEM-229,2024,"Tenth 2 | net wealth per adult, 1,000 DKK",33
-OEM-229,2020,"Tenth 3 | net wealth per adult, 1,000 DKK",113
-OEM-229,2021,"Tenth 3 | net wealth per adult, 1,000 DKK",125
-OEM-229,2022,"Tenth 3 | net wealth per adult, 1,000 DKK",109
-OEM-229,2023,"Tenth 3 | net wealth per adult, 1,000 DKK",117
-OEM-229,2024,"Tenth 3 | net wealth per adult, 1,000 DKK",129
-OEM-229,2020,"Tenth 4 | net wealth per adult, 1,000 DKK",272
-OEM-229,2021,"Tenth 4 | net wealth per adult, 1,000 DKK",302
-OEM-229,2022,"Tenth 4 | net wealth per adult, 1,000 DKK",272
-OEM-229,2023,"Tenth 4 | net wealth per adult, 1,000 DKK",287
-OEM-229,2024,"Tenth 4 | net wealth per adult, 1,000 DKK",312
-OEM-229,2020,"Tenth 5 | net wealth per adult, 1,000 DKK",524
-OEM-229,2021,"Tenth 5 | net wealth per adult, 1,000 DKK",585
-OEM-229,2022,"Tenth 5 | net wealth per adult, 1,000 DKK",541
-OEM-229,2023,"Tenth 5 | net wealth per adult, 1,000 DKK",569
-OEM-229,2024,"Tenth 5 | net wealth per adult, 1,000 DKK",616
-OEM-229,2020,"Tenth 6 | net wealth per adult, 1,000 DKK",850
-OEM-229,2021,"Tenth 6 | net wealth per adult, 1,000 DKK",948
-OEM-229,2022,"Tenth 6 | net wealth per adult, 1,000 DKK",888
-OEM-229,2023,"Tenth 6 | net wealth per adult, 1,000 DKK",937
-OEM-229,2024,"Tenth 6 | net wealth per adult, 1,000 DKK",1017
-OEM-229,2020,"Tenth 7 | net wealth per adult, 1,000 DKK",1270
-OEM-229,2021,"Tenth 7 | net wealth per adult, 1,000 DKK",1408
-OEM-229,2022,"Tenth 7 | net wealth per adult, 1,000 DKK",1328
-OEM-229,2023,"Tenth 7 | net wealth per adult, 1,000 DKK",1408
-OEM-229,2024,"Tenth 7 | net wealth per adult, 1,000 DKK",1532
-OEM-229,2020,"Tenth 8 | net wealth per adult, 1,000 DKK",1868
-OEM-229,2021,"Tenth 8 | net wealth per adult, 1,000 DKK",2052
-OEM-229,2022,"Tenth 8 | net wealth per adult, 1,000 DKK",1940
-OEM-229,2023,"Tenth 8 | net wealth per adult, 1,000 DKK",2065
-OEM-229,2024,"Tenth 8 | net wealth per adult, 1,000 DKK",2252
-OEM-229,2020,"Tenth 9 | net wealth per adult, 1,000 DKK",2888
-OEM-229,2021,"Tenth 9 | net wealth per adult, 1,000 DKK",3143
-OEM-229,2022,"Tenth 9 | net wealth per adult, 1,000 DKK",2973
-OEM-229,2023,"Tenth 9 | net wealth per adult, 1,000 DKK",3181
-OEM-229,2024,"Tenth 9 | net wealth per adult, 1,000 DKK",3476
-OEM-229,2020,"Tenth 10 | net wealth per adult, 1,000 DKK",9941
-OEM-229,2021,"Tenth 10 | net wealth per adult, 1,000 DKK",12266
-OEM-229,2022,"Tenth 10 | net wealth per adult, 1,000 DKK",11388
-OEM-229,2023,"Tenth 10 | net wealth per adult, 1,000 DKK",12164
-OEM-229,2024,"Tenth 10 | net wealth per adult, 1,000 DKK",13306
-OEM-229,2020,"All adults | net wealth per adult, 1,000 DKK",1734
-OEM-229,2021,"All adults | net wealth per adult, 1,000 DKK",2042
-OEM-229,2022,"All adults | net wealth per adult, 1,000 DKK",1903
-OEM-229,2023,"All adults | net wealth per adult, 1,000 DKK",2036
-OEM-229,2024,"All adults | net wealth per adult, 1,000 DKK",2227
-OEM-130,2022,"Tenth 1 | net wealth, 1,000 DKK",-436
-OEM-130,2022,"Tenth 1 | homes net of mortgages, 1,000 DKK",-126
-OEM-130,2022,"Tenth 1 | listed shares, 1,000 DKK",2
-OEM-130,2022,"Tenth 1 | unlisted shares, 1,000 DKK",4
-OEM-130,2022,"Tenth 1 | other securities and net deposits, 1,000 DKK",-458
-OEM-130,2022,"Tenth 1 | pensions, 1,000 DKK",126
-OEM-130,2022,"Tenth 1 | other assets (cars), 1,000 DKK",16
-OEM-130,2022,"Tenth 2 | net wealth, 1,000 DKK",24
-OEM-130,2022,"Tenth 2 | homes net of mortgages, 1,000 DKK",-2
-OEM-130,2022,"Tenth 2 | listed shares, 1,000 DKK",1
-OEM-130,2022,"Tenth 2 | unlisted shares, 1,000 DKK",0
-OEM-130,2022,"Tenth 2 | other securities and net deposits, 1,000 DKK",-8
-OEM-130,2022,"Tenth 2 | pensions, 1,000 DKK",27
-OEM-130,2022,"Tenth 2 | other assets (cars), 1,000 DKK",6
-OEM-130,2022,"Tenth 3 | net wealth, 1,000 DKK",109
-OEM-130,2022,"Tenth 3 | homes net of mortgages, 1,000 DKK",3
-OEM-130,2022,"Tenth 3 | listed shares, 1,000 DKK",3
-OEM-130,2022,"Tenth 3 | unlisted shares, 1,000 DKK",1
-OEM-130,2022,"Tenth 3 | other securities and net deposits, 1,000 DKK",9
-OEM-130,2022,"Tenth 3 | pensions, 1,000 DKK",79
-OEM-130,2022,"Tenth 3 | other assets (cars), 1,000 DKK",16
-OEM-130,2022,"Tenth 4 | net wealth, 1,000 DKK",272
-OEM-130,2022,"Tenth 4 | homes net of mortgages, 1,000 DKK",35
-OEM-130,2022,"Tenth 4 | listed shares, 1,000 DKK",5
-OEM-130,2022,"Tenth 4 | unlisted shares, 1,000 DKK",2
-OEM-130,2022,"Tenth 4 | other securities and net deposits, 1,000 DKK",19
-OEM-130,2022,"Tenth 4 | pensions, 1,000 DKK",183
-OEM-130,2022,"Tenth 4 | other assets (cars), 1,000 DKK",28
-OEM-130,2022,"Tenth 5 | net wealth, 1,000 DKK",541
-OEM-130,2022,"Tenth 5 | homes net of mortgages, 1,000 DKK",130
-OEM-130,2022,"Tenth 5 | listed shares, 1,000 DKK",7
-OEM-130,2022,"Tenth 5 | unlisted shares, 1,000 DKK",4
-OEM-130,2022,"Tenth 5 | other securities and net deposits, 1,000 DKK",36
-OEM-130,2022,"Tenth 5 | pensions, 1,000 DKK",327
-OEM-130,2022,"Tenth 5 | other assets (cars), 1,000 DKK",36
-OEM-130,2022,"Tenth 6 | net wealth, 1,000 DKK",888
-OEM-130,2022,"Tenth 6 | homes net of mortgages, 1,000 DKK",270
-OEM-130,2022,"Tenth 6 | listed shares, 1,000 DKK",10
-OEM-130,2022,"Tenth 6 | unlisted shares, 1,000 DKK",6
-OEM-130,2022,"Tenth 6 | other securities and net deposits, 1,000 DKK",71
-OEM-130,2022,"Tenth 6 | pensions, 1,000 DKK",487
-OEM-130,2022,"Tenth 6 | other assets (cars), 1,000 DKK",44
-OEM-130,2022,"Tenth 7 | net wealth, 1,000 DKK",1328
-OEM-130,2022,"Tenth 7 | homes net of mortgages, 1,000 DKK",458
-OEM-130,2022,"Tenth 7 | listed shares, 1,000 DKK",16
-OEM-130,2022,"Tenth 7 | unlisted shares, 1,000 DKK",10
-OEM-130,2022,"Tenth 7 | other securities and net deposits, 1,000 DKK",128
-OEM-130,2022,"Tenth 7 | pensions, 1,000 DKK",665
-OEM-130,2022,"Tenth 7 | other assets (cars), 1,000 DKK",53
-OEM-130,2022,"Tenth 8 | net wealth, 1,000 DKK",1940
-OEM-130,2022,"Tenth 8 | homes net of mortgages, 1,000 DKK",720
-OEM-130,2022,"Tenth 8 | listed shares, 1,000 DKK",27
-OEM-130,2022,"Tenth 8 | unlisted shares, 1,000 DKK",19
-OEM-130,2022,"Tenth 8 | other securities and net deposits, 1,000 DKK",222
-OEM-130,2022,"Tenth 8 | pensions, 1,000 DKK",892
-OEM-130,2022,"Tenth 8 | other assets (cars), 1,000 DKK",60
-OEM-130,2022,"Tenth 9 | net wealth, 1,000 DKK",2973
-OEM-130,2022,"Tenth 9 | homes net of mortgages, 1,000 DKK",1132
-OEM-130,2022,"Tenth 9 | listed shares, 1,000 DKK",60
-OEM-130,2022,"Tenth 9 | unlisted shares, 1,000 DKK",46
-OEM-130,2022,"Tenth 9 | other securities and net deposits, 1,000 DKK",391
-OEM-130,2022,"Tenth 9 | pensions, 1,000 DKK",1274
-OEM-130,2022,"Tenth 9 | other assets (cars), 1,000 DKK",69
-OEM-130,2022,"Tenth 10 | net wealth, 1,000 DKK",10973
-OEM-130,2022,"Tenth 10 | homes net of mortgages, 1,000 DKK",2751
-OEM-130,2022,"Tenth 10 | listed shares, 1,000 DKK",739
-OEM-130,2022,"Tenth 10 | unlisted shares, 1,000 DKK",3653
-OEM-130,2022,"Tenth 10 | other securities and net deposits, 1,000 DKK",1476
-OEM-130,2022,"Tenth 10 | pensions, 1,000 DKK",2258
-OEM-130,2022,"Tenth 10 | other assets (cars), 1,000 DKK",96
-FIM-77,2022,"Tenth 1 | without pensions, average of its groups, million DKK",-0.591
-FIM-77,2022,"Tenth 1 | with pensions, average of its groups, million DKK",-0.457
-FIM-77,2022,"Tenth 2 | without pensions, average of its groups, million DKK",-0.004
-FIM-77,2022,"Tenth 2 | with pensions, average of its groups, million DKK",0.023
-FIM-77,2022,"Tenth 3 | without pensions, average of its groups, million DKK",0.029
-FIM-77,2022,"Tenth 3 | with pensions, average of its groups, million DKK",0.107
-FIM-77,2022,"Tenth 4 | without pensions, average of its groups, million DKK",0.085
-FIM-77,2022,"Tenth 4 | with pensions, average of its groups, million DKK",0.266
-FIM-77,2022,"Tenth 5 | without pensions, average of its groups, million DKK",0.206
-FIM-77,2022,"Tenth 5 | with pensions, average of its groups, million DKK",0.531
-FIM-77,2022,"Tenth 6 | without pensions, average of its groups, million DKK",0.39
-FIM-77,2022,"Tenth 6 | with pensions, average of its groups, million DKK",0.872
-FIM-77,2022,"Tenth 7 | without pensions, average of its groups, million DKK",0.645
-FIM-77,2022,"Tenth 7 | with pensions, average of its groups, million DKK",1.303
-FIM-77,2022,"Tenth 8 | without pensions, average of its groups, million DKK",1.014
-FIM-77,2022,"Tenth 8 | with pensions, average of its groups, million DKK",1.894
-FIM-77,2022,"Tenth 9 | without pensions, average of its groups, million DKK",1.619
-FIM-77,2022,"Tenth 9 | with pensions, average of its groups, million DKK",2.868
-FIM-77,2022,"Tenth 10 | without pensions, average of its groups, million DKK",5.155
-FIM-77,2022,"Tenth 10 | with pensions, average of its groups, million DKK",7.46
+table,year,breakdown,group,item,measure,value
+OEM-229,2020,current prices,tenth 1,net wealth,1000 DKK,-412
+OEM-229,2021,current prices,tenth 1,net wealth,1000 DKK,-436
+OEM-229,2022,current prices,tenth 1,net wealth,1000 DKK,-436
+OEM-229,2023,current prices,tenth 1,net wealth,1000 DKK,-400
+OEM-229,2024,current prices,tenth 1,net wealth,1000 DKK,-405
+OEM-229,2020,current prices,tenth 2,net wealth,1000 DKK,25
+OEM-229,2021,current prices,tenth 2,net wealth,1000 DKK,29
+OEM-229,2022,current prices,tenth 2,net wealth,1000 DKK,24
+OEM-229,2023,current prices,tenth 2,net wealth,1000 DKK,28
+OEM-229,2024,current prices,tenth 2,net wealth,1000 DKK,33
+OEM-229,2020,current prices,tenth 3,net wealth,1000 DKK,113
+OEM-229,2021,current prices,tenth 3,net wealth,1000 DKK,125
+OEM-229,2022,current prices,tenth 3,net wealth,1000 DKK,109
+OEM-229,2023,current prices,tenth 3,net wealth,1000 DKK,117
+OEM-229,2024,current prices,tenth 3,net wealth,1000 DKK,129
+OEM-229,2020,current prices,tenth 4,net wealth,1000 DKK,272
+OEM-229,2021,current prices,tenth 4,net wealth,1000 DKK,302
+OEM-229,2022,current prices,tenth 4,net wealth,1000 DKK,272
+OEM-229,2023,current prices,tenth 4,net wealth,1000 DKK,287
+OEM-229,2024,current prices,tenth 4,net wealth,1000 DKK,312
+OEM-229,2020,current prices,tenth 5,net wealth,1000 DKK,524
+OEM-229,2021,current prices,tenth 5,net wealth,1000 DKK,585
+OEM-229,2022,current prices,tenth 5,net wealth,1000 DKK,541
+OEM-229,2023,current prices,tenth 5,net wealth,1000 DKK,569
+OEM-229,2024,current prices,tenth 5,net wealth,1000 DKK,616
+OEM-229,2020,current prices,tenth 6,net wealth,1000 DKK,850
+OEM-229,2021,current prices,tenth 6,net wealth,1000 DKK,948
+OEM-229,2022,current prices,tenth 6,net wealth,1000 DKK,888
+OEM-229,2023,current prices,tenth 6,net wealth,1000 DKK,937
+OEM-229,2024,current prices,tenth 6,net wealth,1000 DKK,1017
+OEM-229,2020,current prices,tenth 7,net wealth,1000 DKK,1270
+OEM-229,2021,current prices,tenth 7,net wealth,1000 DKK,1408
+OEM-229,2022,current prices,tenth 7,net wealth,1000 DKK,1328
+OEM-229,2023,current prices,tenth 7,net wealth,1000 DKK,1408
+OEM-229,2024,current prices,tenth 7,net wealth,1000 DKK,1532
+OEM-229,2020,current prices,tenth 8,net wealth,1000 DKK,1868
+OEM-229,2021,current prices,tenth 8,net wealth,1000 DKK,2052
+OEM-229,2022,current prices,tenth 8,net wealth,1000 DKK,1940
+OEM-229,2023,current prices,tenth 8,net wealth,1000 DKK,2065
+OEM-229,2024,current prices,tenth 8,net wealth,1000 DKK,2252
+OEM-229,2020,current prices,tenth 9,net wealth,1000 DKK,2888
+OEM-229,2021,current prices,tenth 9,net wealth,1000 DKK,3143
+OEM-229,2022,current prices,tenth 9,net wealth,1000 DKK,2973
+OEM-229,2023,current prices,tenth 9,net wealth,1000 DKK,3181
+OEM-229,2024,current prices,tenth 9,net wealth,1000 DKK,3476
+OEM-229,2020,current prices,tenth 10,net wealth,1000 DKK,9941
+OEM-229,2021,current prices,tenth 10,net wealth,1000 DKK,12266
+OEM-229,2022,current prices,tenth 10,net wealth,1000 DKK,11388
+OEM-229,2023,current prices,tenth 10,net wealth,1000 DKK,12164
+OEM-229,2024,current prices,tenth 10,net wealth,1000 DKK,13306
+OEM-229,2020,current prices,all,net wealth,1000 DKK,1734
+OEM-229,2021,current prices,all,net wealth,1000 DKK,2042
+OEM-229,2022,current prices,all,net wealth,1000 DKK,1903
+OEM-229,2023,current prices,all,net wealth,1000 DKK,2036
+OEM-229,2024,current prices,all,net wealth,1000 DKK,2227
+OEM-229,2020,current prices,top 1%,net wealth,1000 DKK,45807
+OEM-229,2021,current prices,top 1%,net wealth,1000 DKK,63002
+OEM-229,2022,current prices,top 1%,net wealth,1000 DKK,57582
+OEM-229,2023,current prices,top 1%,net wealth,1000 DKK,60750
+OEM-229,2024,current prices,top 1%,net wealth,1000 DKK,66321
+OEM-229,2020,current prices,top 100 people,net wealth,1000 DKK,3576762
+OEM-229,2021,current prices,top 100 people,net wealth,1000 DKK,4226519
+OEM-229,2022,current prices,top 100 people,net wealth,1000 DKK,3701801
+OEM-229,2023,current prices,top 100 people,net wealth,1000 DKK,3928886
+OEM-229,2024,current prices,top 100 people,net wealth,1000 DKK,4372247
+OEM-130,2022,by component,tenth 1,net wealth,1000 DKK,-436
+OEM-130,2022,by component,tenth 2,net wealth,1000 DKK,24
+OEM-130,2022,by component,tenth 3,net wealth,1000 DKK,109
+OEM-130,2022,by component,tenth 4,net wealth,1000 DKK,272
+OEM-130,2022,by component,tenth 5,net wealth,1000 DKK,541
+OEM-130,2022,by component,tenth 6,net wealth,1000 DKK,888
+OEM-130,2022,by component,tenth 7,net wealth,1000 DKK,1328
+OEM-130,2022,by component,tenth 8,net wealth,1000 DKK,1940
+OEM-130,2022,by component,tenth 9,net wealth,1000 DKK,2973
+OEM-130,2022,by component,tenth 10,net wealth,1000 DKK,10973
+OEM-130,2022,by component,tenth 1,homes net of mortgages,1000 DKK,-126
+OEM-130,2022,by component,tenth 2,homes net of mortgages,1000 DKK,-2
+OEM-130,2022,by component,tenth 3,homes net of mortgages,1000 DKK,3
+OEM-130,2022,by component,tenth 4,homes net of mortgages,1000 DKK,35
+OEM-130,2022,by component,tenth 5,homes net of mortgages,1000 DKK,130
+OEM-130,2022,by component,tenth 6,homes net of mortgages,1000 DKK,270
+OEM-130,2022,by component,tenth 7,homes net of mortgages,1000 DKK,458
+OEM-130,2022,by component,tenth 8,homes net of mortgages,1000 DKK,720
+OEM-130,2022,by component,tenth 9,homes net of mortgages,1000 DKK,1132
+OEM-130,2022,by component,tenth 10,homes net of mortgages,1000 DKK,2751
+OEM-130,2022,by component,tenth 1,listed shares,1000 DKK,2
+OEM-130,2022,by component,tenth 2,listed shares,1000 DKK,1
+OEM-130,2022,by component,tenth 3,listed shares,1000 DKK,3
+OEM-130,2022,by component,tenth 4,listed shares,1000 DKK,5
+OEM-130,2022,by component,tenth 5,listed shares,1000 DKK,7
+OEM-130,2022,by component,tenth 6,listed shares,1000 DKK,10
+OEM-130,2022,by component,tenth 7,listed shares,1000 DKK,16
+OEM-130,2022,by component,tenth 8,listed shares,1000 DKK,27
+OEM-130,2022,by component,tenth 9,listed shares,1000 DKK,60
+OEM-130,2022,by component,tenth 10,listed shares,1000 DKK,739
+OEM-130,2022,by component,tenth 1,unlisted shares,1000 DKK,4
+OEM-130,2022,by component,tenth 2,unlisted shares,1000 DKK,0
+OEM-130,2022,by component,tenth 3,unlisted shares,1000 DKK,1
+OEM-130,2022,by component,tenth 4,unlisted shares,1000 DKK,2
+OEM-130,2022,by component,tenth 5,unlisted shares,1000 DKK,4
+OEM-130,2022,by component,tenth 6,unlisted shares,1000 DKK,6
+OEM-130,2022,by component,tenth 7,unlisted shares,1000 DKK,10
+OEM-130,2022,by component,tenth 8,unlisted shares,1000 DKK,19
+OEM-130,2022,by component,tenth 9,unlisted shares,1000 DKK,46
+OEM-130,2022,by component,tenth 10,unlisted shares,1000 DKK,3653
+OEM-130,2022,by component,tenth 1,other securities and net deposits,1000 DKK,-458
+OEM-130,2022,by component,tenth 2,other securities and net deposits,1000 DKK,-8
+OEM-130,2022,by component,tenth 3,other securities and net deposits,1000 DKK,9
+OEM-130,2022,by component,tenth 4,other securities and net deposits,1000 DKK,19
+OEM-130,2022,by component,tenth 5,other securities and net deposits,1000 DKK,36
+OEM-130,2022,by component,tenth 6,other securities and net deposits,1000 DKK,71
+OEM-130,2022,by component,tenth 7,other securities and net deposits,1000 DKK,128
+OEM-130,2022,by component,tenth 8,other securities and net deposits,1000 DKK,222
+OEM-130,2022,by component,tenth 9,other securities and net deposits,1000 DKK,391
+OEM-130,2022,by component,tenth 10,other securities and net deposits,1000 DKK,1476
+OEM-130,2022,by component,tenth 1,pensions,1000 DKK,126
+OEM-130,2022,by component,tenth 2,pensions,1000 DKK,27
+OEM-130,2022,by component,tenth 3,pensions,1000 DKK,79
+OEM-130,2022,by component,tenth 4,pensions,1000 DKK,183
+OEM-130,2022,by component,tenth 5,pensions,1000 DKK,327
+OEM-130,2022,by component,tenth 6,pensions,1000 DKK,487
+OEM-130,2022,by component,tenth 7,pensions,1000 DKK,665
+OEM-130,2022,by component,tenth 8,pensions,1000 DKK,892
+OEM-130,2022,by component,tenth 9,pensions,1000 DKK,1274
+OEM-130,2022,by component,tenth 10,pensions,1000 DKK,2258
+OEM-130,2022,by component,tenth 1,cars,1000 DKK,16
+OEM-130,2022,by component,tenth 2,cars,1000 DKK,6
+OEM-130,2022,by component,tenth 3,cars,1000 DKK,16
+OEM-130,2022,by component,tenth 4,cars,1000 DKK,28
+OEM-130,2022,by component,tenth 5,cars,1000 DKK,36
+OEM-130,2022,by component,tenth 6,cars,1000 DKK,44
+OEM-130,2022,by component,tenth 7,cars,1000 DKK,53
+OEM-130,2022,by component,tenth 8,cars,1000 DKK,60
+OEM-130,2022,by component,tenth 9,cars,1000 DKK,69
+OEM-130,2022,by component,tenth 10,cars,1000 DKK,96
+OEM-130,2022,by component,percentile 91,net wealth,1000 DKK,3932
+OEM-130,2022,by component,percentile 92,net wealth,1000 DKK,4200
+OEM-130,2022,by component,percentile 93,net wealth,1000 DKK,4516
+OEM-130,2022,by component,percentile 94,net wealth,1000 DKK,4896
+OEM-130,2022,by component,percentile 95,net wealth,1000 DKK,5372
+OEM-130,2022,by component,percentile 96,net wealth,1000 DKK,6009
+OEM-130,2022,by component,percentile 97,net wealth,1000 DKK,6925
+OEM-130,2022,by component,percentile 98,net wealth,1000 DKK,8474
+OEM-130,2022,by component,percentile 99,net wealth,1000 DKK,11978
+OEM-130,2022,by component,percentile 100,net wealth,1000 DKK,53432
+OEM-130,2022,by component,percentile 91,homes net of mortgages,1000 DKK,1486
+OEM-130,2022,by component,percentile 92,homes net of mortgages,1000 DKK,1590
+OEM-130,2022,by component,percentile 93,homes net of mortgages,1000 DKK,1697
+OEM-130,2022,by component,percentile 94,homes net of mortgages,1000 DKK,1848
+OEM-130,2022,by component,percentile 95,homes net of mortgages,1000 DKK,2027
+OEM-130,2022,by component,percentile 96,homes net of mortgages,1000 DKK,2250
+OEM-130,2022,by component,percentile 97,homes net of mortgages,1000 DKK,2551
+OEM-130,2022,by component,percentile 98,homes net of mortgages,1000 DKK,3031
+OEM-130,2022,by component,percentile 99,homes net of mortgages,1000 DKK,3896
+OEM-130,2022,by component,percentile 100,homes net of mortgages,1000 DKK,7139
+OEM-130,2022,by component,percentile 91,listed shares,1000 DKK,105
+OEM-130,2022,by component,percentile 92,listed shares,1000 DKK,117
+OEM-130,2022,by component,percentile 93,listed shares,1000 DKK,142
+OEM-130,2022,by component,percentile 94,listed shares,1000 DKK,166
+OEM-130,2022,by component,percentile 95,listed shares,1000 DKK,201
+OEM-130,2022,by component,percentile 96,listed shares,1000 DKK,258
+OEM-130,2022,by component,percentile 97,listed shares,1000 DKK,350
+OEM-130,2022,by component,percentile 98,listed shares,1000 DKK,514
+OEM-130,2022,by component,percentile 99,listed shares,1000 DKK,920
+OEM-130,2022,by component,percentile 100,listed shares,1000 DKK,4615
+OEM-130,2022,by component,percentile 91,unlisted shares,1000 DKK,87
+OEM-130,2022,by component,percentile 92,unlisted shares,1000 DKK,102
+OEM-130,2022,by component,percentile 93,unlisted shares,1000 DKK,124
+OEM-130,2022,by component,percentile 94,unlisted shares,1000 DKK,158
+OEM-130,2022,by component,percentile 95,unlisted shares,1000 DKK,203
+OEM-130,2022,by component,percentile 96,unlisted shares,1000 DKK,294
+OEM-130,2022,by component,percentile 97,unlisted shares,1000 DKK,446
+OEM-130,2022,by component,percentile 98,unlisted shares,1000 DKK,797
+OEM-130,2022,by component,percentile 99,unlisted shares,1000 DKK,2131
+OEM-130,2022,by component,percentile 100,unlisted shares,1000 DKK,32189
+OEM-130,2022,by component,percentile 91,other securities and net deposits,1000 DKK,555
+OEM-130,2022,by component,percentile 92,other securities and net deposits,1000 DKK,607
+OEM-130,2022,by component,percentile 93,other securities and net deposits,1000 DKK,670
+OEM-130,2022,by component,percentile 94,other securities and net deposits,1000 DKK,732
+OEM-130,2022,by component,percentile 95,other securities and net deposits,1000 DKK,838
+OEM-130,2022,by component,percentile 96,other securities and net deposits,1000 DKK,963
+OEM-130,2022,by component,percentile 97,other securities and net deposits,1000 DKK,1152
+OEM-130,2022,by component,percentile 98,other securities and net deposits,1000 DKK,1494
+OEM-130,2022,by component,percentile 99,other securities and net deposits,1000 DKK,2132
+OEM-130,2022,by component,percentile 100,other securities and net deposits,1000 DKK,5620
+OEM-130,2022,by component,percentile 91,pensions,1000 DKK,1623
+OEM-130,2022,by component,percentile 92,pensions,1000 DKK,1707
+OEM-130,2022,by component,percentile 93,pensions,1000 DKK,1804
+OEM-130,2022,by component,percentile 94,pensions,1000 DKK,1909
+OEM-130,2022,by component,percentile 95,pensions,1000 DKK,2019
+OEM-130,2022,by component,percentile 96,pensions,1000 DKK,2154
+OEM-130,2022,by component,percentile 97,pensions,1000 DKK,2331
+OEM-130,2022,by component,percentile 98,pensions,1000 DKK,2538
+OEM-130,2022,by component,percentile 99,pensions,1000 DKK,2783
+OEM-130,2022,by component,percentile 100,pensions,1000 DKK,3710
+OEM-130,2022,by component,percentile 91,cars,1000 DKK,76
+OEM-130,2022,by component,percentile 92,cars,1000 DKK,78
+OEM-130,2022,by component,percentile 93,cars,1000 DKK,80
+OEM-130,2022,by component,percentile 94,cars,1000 DKK,83
+OEM-130,2022,by component,percentile 95,cars,1000 DKK,85
+OEM-130,2022,by component,percentile 96,cars,1000 DKK,89
+OEM-130,2022,by component,percentile 97,cars,1000 DKK,94
+OEM-130,2022,by component,percentile 98,cars,1000 DKK,101
+OEM-130,2022,by component,percentile 99,cars,1000 DKK,115
+OEM-130,2022,by component,percentile 100,cars,1000 DKK,160
+OEM-130,2022,by component,per-mille 991,net wealth,1000 DKK,16176
+OEM-130,2022,by component,per-mille 992,net wealth,1000 DKK,17599
+OEM-130,2022,by component,per-mille 993,net wealth,1000 DKK,19366
+OEM-130,2022,by component,per-mille 994,net wealth,1000 DKK,21632
+OEM-130,2022,by component,per-mille 995,net wealth,1000 DKK,24627
+OEM-130,2022,by component,per-mille 996,net wealth,1000 DKK,28883
+OEM-130,2022,by component,per-mille 997,net wealth,1000 DKK,35294
+OEM-130,2022,by component,per-mille 998,net wealth,1000 DKK,46057
+OEM-130,2022,by component,per-mille 999,net wealth,1000 DKK,69308
+OEM-130,2022,by component,per-mille 1000,net wealth,1000 DKK,255418
+OEM-130,2022,by component,per-mille 991,homes net of mortgages,1000 DKK,4816
+OEM-130,2022,by component,per-mille 992,homes net of mortgages,1000 DKK,4995
+OEM-130,2022,by component,per-mille 993,homes net of mortgages,1000 DKK,5275
+OEM-130,2022,by component,per-mille 994,homes net of mortgages,1000 DKK,5597
+OEM-130,2022,by component,per-mille 995,homes net of mortgages,1000 DKK,5844
+OEM-130,2022,by component,per-mille 996,homes net of mortgages,1000 DKK,6497
+OEM-130,2022,by component,per-mille 997,homes net of mortgages,1000 DKK,6865
+OEM-130,2022,by component,per-mille 998,homes net of mortgages,1000 DKK,7590
+OEM-130,2022,by component,per-mille 999,homes net of mortgages,1000 DKK,9185
+OEM-130,2022,by component,per-mille 1000,homes net of mortgages,1000 DKK,14731
+OEM-130,2022,by component,per-mille 991,listed shares,1000 DKK,1400
+OEM-130,2022,by component,per-mille 992,listed shares,1000 DKK,1459
+OEM-130,2022,by component,per-mille 993,listed shares,1000 DKK,1625
+OEM-130,2022,by component,per-mille 994,listed shares,1000 DKK,1830
+OEM-130,2022,by component,per-mille 995,listed shares,1000 DKK,2010
+OEM-130,2022,by component,per-mille 996,listed shares,1000 DKK,2207
+OEM-130,2022,by component,per-mille 997,listed shares,1000 DKK,2679
+OEM-130,2022,by component,per-mille 998,listed shares,1000 DKK,3239
+OEM-130,2022,by component,per-mille 999,listed shares,1000 DKK,4923
+OEM-130,2022,by component,per-mille 1000,listed shares,1000 DKK,24782
+OEM-130,2022,by component,per-mille 991,unlisted shares,1000 DKK,3992
+OEM-130,2022,by component,per-mille 992,unlisted shares,1000 DKK,4982
+OEM-130,2022,by component,per-mille 993,unlisted shares,1000 DKK,5947
+OEM-130,2022,by component,per-mille 994,unlisted shares,1000 DKK,7195
+OEM-130,2022,by component,per-mille 995,unlisted shares,1000 DKK,9254
+OEM-130,2022,by component,per-mille 996,unlisted shares,1000 DKK,11976
+OEM-130,2022,by component,per-mille 997,unlisted shares,1000 DKK,16690
+OEM-130,2022,by component,per-mille 998,unlisted shares,1000 DKK,24535
+OEM-130,2022,by component,per-mille 999,unlisted shares,1000 DKK,42258
+OEM-130,2022,by component,per-mille 1000,unlisted shares,1000 DKK,195092
+OEM-130,2022,by component,per-mille 991,other securities and net deposits,1000 DKK,2863
+OEM-130,2022,by component,per-mille 992,other securities and net deposits,1000 DKK,3101
+OEM-130,2022,by component,per-mille 993,other securities and net deposits,1000 DKK,3394
+OEM-130,2022,by component,per-mille 994,other securities and net deposits,1000 DKK,3624
+OEM-130,2022,by component,per-mille 995,other securities and net deposits,1000 DKK,4143
+OEM-130,2022,by component,per-mille 996,other securities and net deposits,1000 DKK,4674
+OEM-130,2022,by component,per-mille 997,other securities and net deposits,1000 DKK,5253
+OEM-130,2022,by component,per-mille 998,other securities and net deposits,1000 DKK,6445
+OEM-130,2022,by component,per-mille 999,other securities and net deposits,1000 DKK,8204
+OEM-130,2022,by component,per-mille 1000,other securities and net deposits,1000 DKK,14495
+OEM-130,2022,by component,per-mille 991,pensions,1000 DKK,2977
+OEM-130,2022,by component,per-mille 992,pensions,1000 DKK,2928
+OEM-130,2022,by component,per-mille 993,pensions,1000 DKK,2993
+OEM-130,2022,by component,per-mille 994,pensions,1000 DKK,3246
+OEM-130,2022,by component,per-mille 995,pensions,1000 DKK,3231
+OEM-130,2022,by component,per-mille 996,pensions,1000 DKK,3378
+OEM-130,2022,by component,per-mille 997,pensions,1000 DKK,3652
+OEM-130,2022,by component,per-mille 998,pensions,1000 DKK,4079
+OEM-130,2022,by component,per-mille 999,pensions,1000 DKK,4546
+OEM-130,2022,by component,per-mille 1000,pensions,1000 DKK,6066
+OEM-130,2022,by component,per-mille 991,cars,1000 DKK,127
+OEM-130,2022,by component,per-mille 992,cars,1000 DKK,134
+OEM-130,2022,by component,per-mille 993,cars,1000 DKK,132
+OEM-130,2022,by component,per-mille 994,cars,1000 DKK,140
+OEM-130,2022,by component,per-mille 995,cars,1000 DKK,144
+OEM-130,2022,by component,per-mille 996,cars,1000 DKK,152
+OEM-130,2022,by component,per-mille 997,cars,1000 DKK,155
+OEM-130,2022,by component,per-mille 998,cars,1000 DKK,168
+OEM-130,2022,by component,per-mille 999,cars,1000 DKK,192
+OEM-130,2022,by component,per-mille 1000,cars,1000 DKK,252
+FIM-77,2022,with pensions,tenth 1,"net wealth, unlisted shares left out",1000 DKK,-457
+FIM-77,2022,with pensions,tenth 2,"net wealth, unlisted shares left out",1000 DKK,23
+FIM-77,2022,with pensions,tenth 3,"net wealth, unlisted shares left out",1000 DKK,107
+FIM-77,2022,with pensions,tenth 4,"net wealth, unlisted shares left out",1000 DKK,266
+FIM-77,2022,with pensions,tenth 5,"net wealth, unlisted shares left out",1000 DKK,531
+FIM-77,2022,with pensions,tenth 6,"net wealth, unlisted shares left out",1000 DKK,872
+FIM-77,2022,with pensions,tenth 7,"net wealth, unlisted shares left out",1000 DKK,1303
+FIM-77,2022,with pensions,tenth 8,"net wealth, unlisted shares left out",1000 DKK,1894
+FIM-77,2022,with pensions,tenth 9,"net wealth, unlisted shares left out",1000 DKK,2868
+FIM-77,2022,with pensions,tenth 10,"net wealth, unlisted shares left out",1000 DKK,7460
+FIM-77,2022,without pensions,tenth 1,"net wealth, unlisted shares left out",1000 DKK,-591
+FIM-77,2022,without pensions,tenth 2,"net wealth, unlisted shares left out",1000 DKK,-4
+FIM-77,2022,without pensions,tenth 3,"net wealth, unlisted shares left out",1000 DKK,29
+FIM-77,2022,without pensions,tenth 4,"net wealth, unlisted shares left out",1000 DKK,85
+FIM-77,2022,without pensions,tenth 5,"net wealth, unlisted shares left out",1000 DKK,206
+FIM-77,2022,without pensions,tenth 6,"net wealth, unlisted shares left out",1000 DKK,390
+FIM-77,2022,without pensions,tenth 7,"net wealth, unlisted shares left out",1000 DKK,645
+FIM-77,2022,without pensions,tenth 8,"net wealth, unlisted shares left out",1000 DKK,1014
+FIM-77,2022,without pensions,tenth 9,"net wealth, unlisted shares left out",1000 DKK,1619
+FIM-77,2022,without pensions,tenth 10,"net wealth, unlisted shares left out",1000 DKK,5155
+SAU-243,2024,floor 10 million,all adults,people paying,number,93000
+SAU-243,2024,floor 10 million,all adults,revenue at 0.5%,billion DKK,13.7
+SAU-243,2024,floor 10 million,all adults,revenue at 1%,billion DKK,27.5
+SAU-243,2024,floor 15 million,all adults,people paying,number,47000
+SAU-243,2024,floor 15 million,all adults,revenue at 0.5%,billion DKK,11.5
+SAU-243,2024,floor 15 million,all adults,revenue at 1%,billion DKK,23.1
+SAU-243,2024,floor 20 million,all adults,people paying,number,31000
+SAU-243,2024,floor 20 million,all adults,revenue at 0.5%,billion DKK,10.2
+SAU-243,2024,floor 20 million,all adults,revenue at 1%,billion DKK,20.5
+SAU-243,2024,floor 25 million,all adults,people paying,number,22000
+SAU-243,2024,floor 25 million,all adults,revenue at 0.5%,billion DKK,9.3
+SAU-243,2024,floor 25 million,all adults,revenue at 1%,billion DKK,18.7
+SAU-243,2024,floor 30 million,all adults,people paying,number,17000
+SAU-243,2024,floor 30 million,all adults,revenue at 0.5%,billion DKK,8.6
+SAU-243,2024,floor 30 million,all adults,revenue at 1%,billion DKK,17.3
+SAU-243,2024,floor 35 million,all adults,people paying,number,14000
+SAU-243,2024,floor 35 million,all adults,revenue at 0.5%,billion DKK,8.1
+SAU-243,2024,floor 35 million,all adults,revenue at 1%,billion DKK,16.2
+SAU-243,2024,cap,all adults,wealth left out by the cap,billion DKK,235
+SAU-378,2022,floor 5 million,all adults,people paying,number,245000
+SAU-378,2022,floor 5 million,all adults,revenue at 0.5%,billion DKK,14.3
+SAU-378,2022,floor 10 million,all adults,people paying,number,70000
+SAU-378,2022,floor 10 million,all adults,revenue at 0.5%,billion DKK,10.2
+SAU-378,2022,floor 15 million,all adults,people paying,number,35000
+SAU-378,2022,floor 15 million,all adults,revenue at 0.5%,billion DKK,8.5
+SAU-706,2022,grouped by share wealth,all adults,unlisted shares,billion DKK,1834
+SAU-706,2022,grouped by share wealth,top 1%,unlisted shares,billion DKK,1689
+SAU-706,2022,grouped by share wealth,top 0.1%,unlisted shares,billion DKK,1002
+ugebrev,2025,edition 2025/26,100 richest families,total wealth,billion DKK,1225
+ugebrev,2026,edition 2026/27,100 richest families,total wealth,billion DKK,1293
+wid-data,1980,equal-split adults,p0p10,share of all net wealth,per cent,0.09
+wid-data,1981,equal-split adults,p0p10,share of all net wealth,per cent,0.04
+wid-data,1982,equal-split adults,p0p10,share of all net wealth,per cent,0.1
+wid-data,1983,equal-split adults,p0p10,share of all net wealth,per cent,0.17
+wid-data,1984,equal-split adults,p0p10,share of all net wealth,per cent,0.14
+wid-data,1985,equal-split adults,p0p10,share of all net wealth,per cent,0.12
+wid-data,1986,equal-split adults,p0p10,share of all net wealth,per cent,0.04
+wid-data,1987,equal-split adults,p0p10,share of all net wealth,per cent,0.01
+wid-data,1988,equal-split adults,p0p10,share of all net wealth,per cent,0
+wid-data,1989,equal-split adults,p0p10,share of all net wealth,per cent,-1.58
+wid-data,1990,equal-split adults,p0p10,share of all net wealth,per cent,-1.75
+wid-data,1991,equal-split adults,p0p10,share of all net wealth,per cent,-1.57
+wid-data,1992,equal-split adults,p0p10,share of all net wealth,per cent,-1.6
+wid-data,1993,equal-split adults,p0p10,share of all net wealth,per cent,0.02
+wid-data,1994,equal-split adults,p0p10,share of all net wealth,per cent,0
+wid-data,1995,equal-split adults,p0p10,share of all net wealth,per cent,0.02
+wid-data,1996,equal-split adults,p0p10,share of all net wealth,per cent,0.02
+wid-data,1997,equal-split adults,p0p10,share of all net wealth,per cent,0
+wid-data,1998,equal-split adults,p0p10,share of all net wealth,per cent,0.04
+wid-data,1999,equal-split adults,p0p10,share of all net wealth,per cent,0.02
+wid-data,2000,equal-split adults,p0p10,share of all net wealth,per cent,0.05
+wid-data,2001,equal-split adults,p0p10,share of all net wealth,per cent,0.04
+wid-data,2002,equal-split adults,p0p10,share of all net wealth,per cent,0
+wid-data,2003,equal-split adults,p0p10,share of all net wealth,per cent,0.04
+wid-data,2004,equal-split adults,p0p10,share of all net wealth,per cent,0.07
+wid-data,2005,equal-split adults,p0p10,share of all net wealth,per cent,0.1
+wid-data,2006,equal-split adults,p0p10,share of all net wealth,per cent,0.11
+wid-data,2007,equal-split adults,p0p10,share of all net wealth,per cent,0.1
+wid-data,2008,equal-split adults,p0p10,share of all net wealth,per cent,0.08
+wid-data,2009,equal-split adults,p0p10,share of all net wealth,per cent,0.02
+wid-data,2010,equal-split adults,p0p10,share of all net wealth,per cent,0.04
+wid-data,2011,equal-split adults,p0p10,share of all net wealth,per cent,0.02
+wid-data,2012,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2013,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2014,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2015,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2016,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2017,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2018,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2019,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2020,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2021,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2022,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2023,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2024,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,2025,equal-split adults,p0p10,share of all net wealth,per cent,0.06
+wid-data,1980,equal-split adults,p0p50,share of all net wealth,per cent,5.35
+wid-data,1981,equal-split adults,p0p50,share of all net wealth,per cent,3.99
+wid-data,1982,equal-split adults,p0p50,share of all net wealth,per cent,5.83
+wid-data,1983,equal-split adults,p0p50,share of all net wealth,per cent,7.72
+wid-data,1984,equal-split adults,p0p50,share of all net wealth,per cent,7.06
+wid-data,1985,equal-split adults,p0p50,share of all net wealth,per cent,6.4
+wid-data,1986,equal-split adults,p0p50,share of all net wealth,per cent,3.85
+wid-data,1987,equal-split adults,p0p50,share of all net wealth,per cent,0.65
+wid-data,1988,equal-split adults,p0p50,share of all net wealth,per cent,0.09
+wid-data,1989,equal-split adults,p0p50,share of all net wealth,per cent,-0.16
+wid-data,1990,equal-split adults,p0p50,share of all net wealth,per cent,-1.06
+wid-data,1991,equal-split adults,p0p50,share of all net wealth,per cent,-0.44
+wid-data,1992,equal-split adults,p0p50,share of all net wealth,per cent,-0.84
+wid-data,1993,equal-split adults,p0p50,share of all net wealth,per cent,0.75
+wid-data,1994,equal-split adults,p0p50,share of all net wealth,per cent,1.75
+wid-data,1995,equal-split adults,p0p50,share of all net wealth,per cent,2.67
+wid-data,1996,equal-split adults,p0p50,share of all net wealth,per cent,2.6
+wid-data,1997,equal-split adults,p0p50,share of all net wealth,per cent,1.89
+wid-data,1998,equal-split adults,p0p50,share of all net wealth,per cent,1.83
+wid-data,1999,equal-split adults,p0p50,share of all net wealth,per cent,2.51
+wid-data,2000,equal-split adults,p0p50,share of all net wealth,per cent,3.54
+wid-data,2001,equal-split adults,p0p50,share of all net wealth,per cent,3.21
+wid-data,2002,equal-split adults,p0p50,share of all net wealth,per cent,2.29
+wid-data,2003,equal-split adults,p0p50,share of all net wealth,per cent,3.41
+wid-data,2004,equal-split adults,p0p50,share of all net wealth,per cent,4.18
+wid-data,2005,equal-split adults,p0p50,share of all net wealth,per cent,5.2
+wid-data,2006,equal-split adults,p0p50,share of all net wealth,per cent,5.56
+wid-data,2007,equal-split adults,p0p50,share of all net wealth,per cent,5.35
+wid-data,2008,equal-split adults,p0p50,share of all net wealth,per cent,4.79
+wid-data,2009,equal-split adults,p0p50,share of all net wealth,per cent,2.99
+wid-data,2010,equal-split adults,p0p50,share of all net wealth,per cent,3.46
+wid-data,2011,equal-split adults,p0p50,share of all net wealth,per cent,2.95
+wid-data,2012,equal-split adults,p0p50,share of all net wealth,per cent,4.13
+wid-data,2013,equal-split adults,p0p50,share of all net wealth,per cent,4.1
+wid-data,2014,equal-split adults,p0p50,share of all net wealth,per cent,4.06
+wid-data,2015,equal-split adults,p0p50,share of all net wealth,per cent,4.07
+wid-data,2016,equal-split adults,p0p50,share of all net wealth,per cent,4.07
+wid-data,2017,equal-split adults,p0p50,share of all net wealth,per cent,4.04
+wid-data,2018,equal-split adults,p0p50,share of all net wealth,per cent,4.04
+wid-data,2019,equal-split adults,p0p50,share of all net wealth,per cent,4.06
+wid-data,2020,equal-split adults,p0p50,share of all net wealth,per cent,4.05
+wid-data,2021,equal-split adults,p0p50,share of all net wealth,per cent,3.99
+wid-data,2022,equal-split adults,p0p50,share of all net wealth,per cent,3.98
+wid-data,2023,equal-split adults,p0p50,share of all net wealth,per cent,4.07
+wid-data,2024,equal-split adults,p0p50,share of all net wealth,per cent,4.03
+wid-data,2025,equal-split adults,p0p50,share of all net wealth,per cent,4.05
+wid-data,1980,equal-split adults,p90p100,share of all net wealth,per cent,44.1
+wid-data,1981,equal-split adults,p90p100,share of all net wealth,per cent,45.32
+wid-data,1982,equal-split adults,p90p100,share of all net wealth,per cent,44.54
+wid-data,1983,equal-split adults,p90p100,share of all net wealth,per cent,44.37
+wid-data,1984,equal-split adults,p90p100,share of all net wealth,per cent,42.18
+wid-data,1985,equal-split adults,p90p100,share of all net wealth,per cent,42.19
+wid-data,1986,equal-split adults,p90p100,share of all net wealth,per cent,44.38
+wid-data,1987,equal-split adults,p90p100,share of all net wealth,per cent,48.37
+wid-data,1988,equal-split adults,p90p100,share of all net wealth,per cent,50.65
+wid-data,1989,equal-split adults,p90p100,share of all net wealth,per cent,52.31
+wid-data,1990,equal-split adults,p90p100,share of all net wealth,per cent,52.94
+wid-data,1991,equal-split adults,p90p100,share of all net wealth,per cent,53.75
+wid-data,1992,equal-split adults,p90p100,share of all net wealth,per cent,54.3
+wid-data,1993,equal-split adults,p90p100,share of all net wealth,per cent,54.42
+wid-data,1994,equal-split adults,p90p100,share of all net wealth,per cent,53.27
+wid-data,1995,equal-split adults,p90p100,share of all net wealth,per cent,52.23
+wid-data,1996,equal-split adults,p90p100,share of all net wealth,per cent,52.55
+wid-data,1997,equal-split adults,p90p100,share of all net wealth,per cent,55.07
+wid-data,1998,equal-split adults,p90p100,share of all net wealth,per cent,55.03
+wid-data,1999,equal-split adults,p90p100,share of all net wealth,per cent,55.61
+wid-data,2000,equal-split adults,p90p100,share of all net wealth,per cent,54.23
+wid-data,2001,equal-split adults,p90p100,share of all net wealth,per cent,51.96
+wid-data,2002,equal-split adults,p90p100,share of all net wealth,per cent,51.24
+wid-data,2003,equal-split adults,p90p100,share of all net wealth,per cent,50.62
+wid-data,2004,equal-split adults,p90p100,share of all net wealth,per cent,50.95
+wid-data,2005,equal-split adults,p90p100,share of all net wealth,per cent,51.62
+wid-data,2006,equal-split adults,p90p100,share of all net wealth,per cent,51.16
+wid-data,2007,equal-split adults,p90p100,share of all net wealth,per cent,51.11
+wid-data,2008,equal-split adults,p90p100,share of all net wealth,per cent,48.9
+wid-data,2009,equal-split adults,p90p100,share of all net wealth,per cent,50.92
+wid-data,2010,equal-split adults,p90p100,share of all net wealth,per cent,51.07
+wid-data,2011,equal-split adults,p90p100,share of all net wealth,per cent,50.04
+wid-data,2012,equal-split adults,p90p100,share of all net wealth,per cent,49.36
+wid-data,2013,equal-split adults,p90p100,share of all net wealth,per cent,49.86
+wid-data,2014,equal-split adults,p90p100,share of all net wealth,per cent,50.33
+wid-data,2015,equal-split adults,p90p100,share of all net wealth,per cent,50.21
+wid-data,2016,equal-split adults,p90p100,share of all net wealth,per cent,50.23
+wid-data,2017,equal-split adults,p90p100,share of all net wealth,per cent,50.54
+wid-data,2018,equal-split adults,p90p100,share of all net wealth,per cent,50.62
+wid-data,2019,equal-split adults,p90p100,share of all net wealth,per cent,50.29
+wid-data,2020,equal-split adults,p90p100,share of all net wealth,per cent,50.42
+wid-data,2021,equal-split adults,p90p100,share of all net wealth,per cent,51.32
+wid-data,2022,equal-split adults,p90p100,share of all net wealth,per cent,51.45
+wid-data,2023,equal-split adults,p90p100,share of all net wealth,per cent,50.26
+wid-data,2024,equal-split adults,p90p100,share of all net wealth,per cent,50.78
+wid-data,2025,equal-split adults,p90p100,share of all net wealth,per cent,50.63
+wid-data,1980,equal-split adults,p99p100,share of all net wealth,per cent,13.39
+wid-data,1981,equal-split adults,p99p100,share of all net wealth,per cent,14.19
+wid-data,1982,equal-split adults,p99p100,share of all net wealth,per cent,13.95
+wid-data,1983,equal-split adults,p99p100,share of all net wealth,per cent,15.17
+wid-data,1984,equal-split adults,p99p100,share of all net wealth,per cent,12.44
+wid-data,1985,equal-split adults,p99p100,share of all net wealth,per cent,12.64
+wid-data,1986,equal-split adults,p99p100,share of all net wealth,per cent,13.08
+wid-data,1987,equal-split adults,p99p100,share of all net wealth,per cent,14.57
+wid-data,1988,equal-split adults,p99p100,share of all net wealth,per cent,16.78
+wid-data,1989,equal-split adults,p99p100,share of all net wealth,per cent,19.01
+wid-data,1990,equal-split adults,p99p100,share of all net wealth,per cent,18.96
+wid-data,1991,equal-split adults,p99p100,share of all net wealth,per cent,20.14
+wid-data,1992,equal-split adults,p99p100,share of all net wealth,per cent,19.26
+wid-data,1993,equal-split adults,p99p100,share of all net wealth,per cent,20.74
+wid-data,1994,equal-split adults,p99p100,share of all net wealth,per cent,20.11
+wid-data,1995,equal-split adults,p99p100,share of all net wealth,per cent,19.63
+wid-data,1996,equal-split adults,p99p100,share of all net wealth,per cent,20.03
+wid-data,1997,equal-split adults,p99p100,share of all net wealth,per cent,22.31
+wid-data,1998,equal-split adults,p99p100,share of all net wealth,per cent,22.47
+wid-data,1999,equal-split adults,p99p100,share of all net wealth,per cent,24.04
+wid-data,2000,equal-split adults,p99p100,share of all net wealth,per cent,23.05
+wid-data,2001,equal-split adults,p99p100,share of all net wealth,per cent,19.34
+wid-data,2002,equal-split adults,p99p100,share of all net wealth,per cent,17.92
+wid-data,2003,equal-split adults,p99p100,share of all net wealth,per cent,17.59
+wid-data,2004,equal-split adults,p99p100,share of all net wealth,per cent,19.03
+wid-data,2005,equal-split adults,p99p100,share of all net wealth,per cent,21.48
+wid-data,2006,equal-split adults,p99p100,share of all net wealth,per cent,21.54
+wid-data,2007,equal-split adults,p99p100,share of all net wealth,per cent,21.02
+wid-data,2008,equal-split adults,p99p100,share of all net wealth,per cent,17.43
+wid-data,2009,equal-split adults,p99p100,share of all net wealth,per cent,19.11
+wid-data,2010,equal-split adults,p99p100,share of all net wealth,per cent,20.63
+wid-data,2011,equal-split adults,p99p100,share of all net wealth,per cent,19.06
+wid-data,2012,equal-split adults,p99p100,share of all net wealth,per cent,19.5
+wid-data,2013,equal-split adults,p99p100,share of all net wealth,per cent,20.22
+wid-data,2014,equal-split adults,p99p100,share of all net wealth,per cent,20.88
+wid-data,2015,equal-split adults,p99p100,share of all net wealth,per cent,20.66
+wid-data,2016,equal-split adults,p99p100,share of all net wealth,per cent,20.75
+wid-data,2017,equal-split adults,p99p100,share of all net wealth,per cent,21.24
+wid-data,2018,equal-split adults,p99p100,share of all net wealth,per cent,21.39
+wid-data,2019,equal-split adults,p99p100,share of all net wealth,per cent,20.91
+wid-data,2020,equal-split adults,p99p100,share of all net wealth,per cent,21.04
+wid-data,2021,equal-split adults,p99p100,share of all net wealth,per cent,22.06
+wid-data,2022,equal-split adults,p99p100,share of all net wealth,per cent,22.2
+wid-data,2023,equal-split adults,p99p100,share of all net wealth,per cent,20.73
+wid-data,2024,equal-split adults,p99p100,share of all net wealth,per cent,21.27
+wid-data,2025,equal-split adults,p99p100,share of all net wealth,per cent,21.02
+wid-data,1980,equal-split adults,p99.9p100,share of all net wealth,per cent,4.44
+wid-data,1981,equal-split adults,p99.9p100,share of all net wealth,per cent,5.01
+wid-data,1982,equal-split adults,p99.9p100,share of all net wealth,per cent,5.16
+wid-data,1983,equal-split adults,p99.9p100,share of all net wealth,per cent,6.46
+wid-data,1984,equal-split adults,p99.9p100,share of all net wealth,per cent,4.81
+wid-data,1985,equal-split adults,p99.9p100,share of all net wealth,per cent,5.19
+wid-data,1986,equal-split adults,p99.9p100,share of all net wealth,per cent,5.1
+wid-data,1987,equal-split adults,p99.9p100,share of all net wealth,per cent,5.46
+wid-data,1988,equal-split adults,p99.9p100,share of all net wealth,per cent,6.92
+wid-data,1989,equal-split adults,p99.9p100,share of all net wealth,per cent,8.62
+wid-data,1990,equal-split adults,p99.9p100,share of all net wealth,per cent,8.69
+wid-data,1991,equal-split adults,p99.9p100,share of all net wealth,per cent,9.49
+wid-data,1992,equal-split adults,p99.9p100,share of all net wealth,per cent,8.64
+wid-data,1993,equal-split adults,p99.9p100,share of all net wealth,per cent,9.95
+wid-data,1994,equal-split adults,p99.9p100,share of all net wealth,per cent,9.58
+wid-data,1995,equal-split adults,p99.9p100,share of all net wealth,per cent,9.77
+wid-data,1996,equal-split adults,p99.9p100,share of all net wealth,per cent,9.91
+wid-data,1997,equal-split adults,p99.9p100,share of all net wealth,per cent,11.59
+wid-data,1998,equal-split adults,p99.9p100,share of all net wealth,per cent,11.52
+wid-data,1999,equal-split adults,p99.9p100,share of all net wealth,per cent,12.82
+wid-data,2000,equal-split adults,p99.9p100,share of all net wealth,per cent,12.19
+wid-data,2001,equal-split adults,p99.9p100,share of all net wealth,per cent,9.24
+wid-data,2002,equal-split adults,p99.9p100,share of all net wealth,per cent,8
+wid-data,2003,equal-split adults,p99.9p100,share of all net wealth,per cent,7.74
+wid-data,2004,equal-split adults,p99.9p100,share of all net wealth,per cent,9.01
+wid-data,2005,equal-split adults,p99.9p100,share of all net wealth,per cent,10.75
+wid-data,2006,equal-split adults,p99.9p100,share of all net wealth,per cent,10.24
+wid-data,2007,equal-split adults,p99.9p100,share of all net wealth,per cent,9.81
+wid-data,2008,equal-split adults,p99.9p100,share of all net wealth,per cent,6.98
+wid-data,2009,equal-split adults,p99.9p100,share of all net wealth,per cent,8.06
+wid-data,2010,equal-split adults,p99.9p100,share of all net wealth,per cent,10.17
+wid-data,2011,equal-split adults,p99.9p100,share of all net wealth,per cent,8.77
+wid-data,2012,equal-split adults,p99.9p100,share of all net wealth,per cent,9.27
+wid-data,2013,equal-split adults,p99.9p100,share of all net wealth,per cent,10.03
+wid-data,2014,equal-split adults,p99.9p100,share of all net wealth,per cent,10.72
+wid-data,2015,equal-split adults,p99.9p100,share of all net wealth,per cent,10.46
+wid-data,2016,equal-split adults,p99.9p100,share of all net wealth,per cent,10.59
+wid-data,2017,equal-split adults,p99.9p100,share of all net wealth,per cent,11.15
+wid-data,2018,equal-split adults,p99.9p100,share of all net wealth,per cent,11.33
+wid-data,2019,equal-split adults,p99.9p100,share of all net wealth,per cent,10.82
+wid-data,2020,equal-split adults,p99.9p100,share of all net wealth,per cent,10.92
+wid-data,2021,equal-split adults,p99.9p100,share of all net wealth,per cent,11.82
+wid-data,2022,equal-split adults,p99.9p100,share of all net wealth,per cent,11.93
+wid-data,2023,equal-split adults,p99.9p100,share of all net wealth,per cent,10.53
+wid-data,2024,equal-split adults,p99.9p100,share of all net wealth,per cent,10.96
+wid-data,2025,equal-split adults,p99.9p100,share of all net wealth,per cent,10.68
+WID-recipe,2020,"the registers: each adult's own wealth, pensions counted",poorest tenth,share of all net wealth,per cent,-2.38
+WID-recipe,2020,"the registers: each adult's own wealth, pensions counted",bottom half,share of all net wealth,per cent,3.01
+WID-recipe,2020,"the registers: each adult's own wealth, pensions counted",top 10%,share of all net wealth,per cent,57.33
+WID-recipe,2020,"the registers: each adult's own wealth, pensions counted",top 1%,share of all net wealth,per cent,26.42
+WID-recipe,2021,"the registers: each adult's own wealth, pensions counted",poorest tenth,share of all net wealth,per cent,-2.13
+WID-recipe,2021,"the registers: each adult's own wealth, pensions counted",bottom half,share of all net wealth,per cent,2.96
+WID-recipe,2021,"the registers: each adult's own wealth, pensions counted",top 10%,share of all net wealth,per cent,60.06
+WID-recipe,2021,"the registers: each adult's own wealth, pensions counted",top 1%,share of all net wealth,per cent,30.85
+WID-recipe,2022,"the registers: each adult's own wealth, pensions counted",poorest tenth,share of all net wealth,per cent,-2.29
+WID-recipe,2022,"the registers: each adult's own wealth, pensions counted",bottom half,share of all net wealth,per cent,2.68
+WID-recipe,2022,"the registers: each adult's own wealth, pensions counted",top 10%,share of all net wealth,per cent,59.85
+WID-recipe,2022,"the registers: each adult's own wealth, pensions counted",top 1%,share of all net wealth,per cent,30.26
+WID-recipe,2022,"the registers: each adult's own wealth, pensions counted",top 0.1%,share of all net wealth,per cent,15.61
+WID-recipe,2023,"the registers: each adult's own wealth, pensions counted",poorest tenth,share of all net wealth,per cent,-1.97
+WID-recipe,2023,"the registers: each adult's own wealth, pensions counted",bottom half,share of all net wealth,per cent,2.95
+WID-recipe,2023,"the registers: each adult's own wealth, pensions counted",top 10%,share of all net wealth,per cent,59.76
+WID-recipe,2023,"the registers: each adult's own wealth, pensions counted",top 1%,share of all net wealth,per cent,29.84
+WID-recipe,2024,"the registers: each adult's own wealth, pensions counted",poorest tenth,share of all net wealth,per cent,-1.82
+WID-recipe,2024,"the registers: each adult's own wealth, pensions counted",bottom half,share of all net wealth,per cent,3.08
+WID-recipe,2024,"the registers: each adult's own wealth, pensions counted",top 10%,share of all net wealth,per cent,59.75
+WID-recipe,2024,"the registers: each adult's own wealth, pensions counted",top 1%,share of all net wealth,per cent,29.78

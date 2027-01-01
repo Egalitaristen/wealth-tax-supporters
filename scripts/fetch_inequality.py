@@ -106,6 +106,16 @@ def netherlands():
             yield row("netherlands", year, t, adults, mean, share, adults * mean / 1e6)
 
 
+def denmark():
+    """Denmark, 2022: tenths of adults, each with their own wealth, as the government gives Statistics Denmark's registers to parliament, pensions
+    counted (inequality/denmark/figures.csv, filled by scripts/dossier_denmark.py); standard_basis.csv takes the pensions out. The households
+    column holds the number of adults."""
+    import denmark_tenths
+    for year, tenths in denmark_tenths.results(denmark_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("denmark", year, t, adults, mean, share, adults * mean / 1e6)
+
+
 def iceland():
     url = "https://px.hagstofa.is/pxen/api/v1/en/Samfelag/lifskjor/5_skuldastada_heimili/1_skuldir_eignir/THJ09005.px"
     meta = get(url)

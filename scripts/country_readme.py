@@ -49,7 +49,8 @@ ABOVE = {"households": ("Households above, {cur}", "Households"), "adults": ("Ad
          "individuals, survey and rich list": ("People above, {cur}, pensions included (Wealth Tax Commission)", "People"),
          "households, rich lists": ("Households above, {cur} (Tippet and Zucman, from rich lists)", "Households"),
          "individuals, estate-tax estimate": ("People above, {cur} (IRS, from estate tax returns)", "People")}
-NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%"}
+NAMED = {"top 10%": "Richest 10%", "top 5%": "Richest 5%", "top 1%": "Richest 1%", "top 0.1%": "Richest 0.1%", "top 0.01%": "Richest 0.01%",
+         "top 100 people": "Richest 100 people"}
 
 
 def top_block(country, top, year, label):
@@ -189,7 +190,8 @@ def wid_trace(folder, country, ours, top, wid, year):
     last = chain[-1]
     picks = [(g, name, code) for g, name, code in columns
              if g in country.get("wid_year_groups", ("poorest tenth", "top 10%", "top 0.1%"))]
-    by_year = table(["Year", *(head for _, name, _ in picks for head in (f"{name}: rebuilt", "WID"))],
+    mine_head = country.get("wid_rebuilt_head", "rebuilt")
+    by_year = table(["Year", *(head for _, name, _ in picks for head in (f"{name}: {mine_head}", "WID"))],
                     [[y] + [cell for g, _, code in picks for cell in (shown(y, last, g), percent(wid[code, y]))] for y in years])
 
     theirs = [r for r in figures if r["table"] == country["wid_trace"]]

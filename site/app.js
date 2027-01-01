@@ -2323,7 +2323,7 @@ function wiCountry(index, c, here) {
   const cur = c.currency, money = v => wiShort(v, cur), first = c.ranges && c.ranges[0];
   const tiles = [
     c.poorest_mean != null ? wiStat(`Poorest tenth, ${wiOne(c)}`, money(c.poorest_mean), first ? `Range ${money(Math.min(...first))} to ${money(Math.max(...first))}`
-      : c.poorest_range_money ? `Range ${money(Math.min(...c.poorest_range_money))} to ${money(Math.max(...c.poorest_range_money))}` : 'As the source counts it', c.poorest_mean < 0)
+      : c.poorest_range_money ? `Range ${money(Math.min(...c.poorest_range_money))} to ${money(Math.max(...c.poorest_range_money))}` : c.removed ? `Without ${esc(c.removed)}` : 'As the source counts it', c.poorest_mean < 0)
       : wiStat('Poorest fifth, a household', money(c.fifth_mean), 'No figure by tenth is published.', c.fifth_mean < 0),
     c.poorest != null ? wiStat('Its share of all wealth', wiPct(c.poorest), c.poorest < 0 ? 'Below zero: it owes more than it owns.' : 'Of all net wealth.', c.poorest < 0) : '',
     c.top10 != null ? wiStat('Richest tenth’s share', wiPct(c.top10), c.bottom_half != null ? `The poorest half holds ${wiPct(c.bottom_half)}.` : '') : '',
@@ -2350,8 +2350,8 @@ function wiCountry(index, c, here) {
       <div class="wx-two"><div class="wx-box"><span class="kicker">Poorest tenth’s share</span><div id="wx-h1"></div></div><div class="wx-box"><span class="kicker">Richest tenth’s share</span><div id="wx-h2"></div></div></div></section>` : ''}
     ${c.steps.length ? `<section class="wx-block">${wiHow(c)}${wiStepTable(c)}</section>` : ''}
     <section class="wx-block"><h2>Against the World Inequality Database</h2>
-      <div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Share of all net wealth</th><th scope="col">Ours, ${c.year}</th>${c.wid_then ? `<th scope="col">Ours, ${c.wid_then.year}</th>` : ''}<th scope="col">WID, ${c.wid_then ? c.wid_then.year : 2025}</th></tr></thead><tbody>
-      ${[['Poorest tenth', 'poorest'], ['Richest tenth', 'top10']].map(([label, k]) => `<tr><th scope="row">${label}</th><td>${wiPct(c[k])}</td>${c.wid_then ? `<td>${wiPct(c.wid_then[k])}</td>` : ''}<td>${wiPct((c.wid_then || c)['wid_' + k])}</td></tr>`).join('')}</tbody></table></div>
+      <div class="calc-tw"><table class="calc-t wx-t"><thead><tr><th scope="col">Share of all net wealth</th><th scope="col">Ours, ${c.year}</th>${c.wid_then && +c.wid_then.year !== +c.year ? `<th scope="col">Ours, ${c.wid_then.year}</th>` : ''}<th scope="col">WID, ${c.wid_then ? c.wid_then.year : 2025}</th></tr></thead><tbody>
+      ${[['Poorest tenth', 'poorest'], ['Richest tenth', 'top10']].map(([label, k]) => `<tr><th scope="row">${label}</th><td>${wiPct(c[k])}</td>${c.wid_then && +c.wid_then.year !== +c.year ? `<td>${wiPct(c.wid_then[k])}</td>` : ''}<td>${wiPct((c.wid_then || c)['wid_' + k])}</td></tr>`).join('')}</tbody></table></div>
       <p class="fine">${c.wid_note ? esc(c.wid_note) : `WID ranks adults with a couple’s wealth split; our figures are for ${c.source_unit === 'taxpayers' ? 'adults, with a married couple’s wealth split between the two' : c.unit === 'adults' ? 'adults, with a household’s wealth split among all of them' : 'households'}.`}${c.files.differences ? ` <a href="${c.files.differences}" rel="noopener">What we found about the difference</a>.` : ''}</p></section>
     <section class="wx-block"><h2>Method and sources</h2>
       ${c.caveats.length ? `<ul class="wx-caveats">${c.caveats.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
