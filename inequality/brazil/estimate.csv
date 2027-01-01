@@ -1,0 +1,145 @@
+year,unit,group,measure,step,deepest,central,shallowest
+2025,adults,tenth 1,amount,"Budget survey model, split among adults",-26891,-26891,-26891
+2025,adults,tenth 1,amount,Homes and vehicles valued higher or lower,-6012,0,2192
+2025,adults,tenth 1,amount,Bank debt shared out by income instead,0,0,42
+2025,adults,tenth 1,amount,Only the overdue debts banks report,0,0,2197
+2025,adults,tenth 1,amount,Tenants twice as often in default,-1213,0,0
+2025,adults,tenth 1,amount,Our estimate,-34116,-26891,-22460
+2025,adults,tenth 1,percent of all net wealth,Our estimate,-2.162,-1.696,-1.413
+2025,adults,tenth 2,amount,"Budget survey model, split among adults",-2675,-2675,-2675
+2025,adults,tenth 2,amount,Homes and vehicles valued higher or lower,-1802,0,980
+2025,adults,tenth 2,amount,Bank debt shared out by income instead,-7883,0,0
+2025,adults,tenth 2,amount,Only the overdue debts banks report,0,0,1817
+2025,adults,tenth 2,amount,Tenants twice as often in default,-1611,0,0
+2025,adults,tenth 2,amount,Our estimate,-13971,-2675,122
+2025,adults,tenth 2,percent of all net wealth,Our estimate,-0.887,-0.169,0.008
+2025,adults,tenth 3,amount,"Budget survey model, split among adults",7020,7020,7020
+2025,adults,tenth 3,amount,Homes and vehicles valued higher or lower,-5455,0,4590
+2025,adults,tenth 3,amount,Bank debt shared out by income instead,-3030,0,0
+2025,adults,tenth 3,amount,Only the overdue debts banks report,0,0,1876
+2025,adults,tenth 3,amount,Tenants twice as often in default,-434,0,0
+2025,adults,tenth 3,amount,Our estimate,-1899,7020,13486
+2025,adults,tenth 3,percent of all net wealth,Our estimate,-0.12,0.443,0.847
+2025,adults,tenth 4,amount,"Budget survey model, split among adults",23056,23056,23056
+2025,adults,tenth 4,amount,Homes and vehicles valued higher or lower,-10055,0,7387
+2025,adults,tenth 4,amount,Bank debt shared out by income instead,-1151,0,0
+2025,adults,tenth 4,amount,Only the overdue debts banks report,0,0,1917
+2025,adults,tenth 4,amount,Tenants twice as often in default,0,0,376
+2025,adults,tenth 4,amount,Our estimate,11850,23056,32736
+2025,adults,tenth 4,percent of all net wealth,Our estimate,0.753,1.454,2.052
+2025,adults,tenth 5,amount,"Budget survey model, split among adults",39397,39397,39397
+2025,adults,tenth 5,amount,Homes and vehicles valued higher or lower,-13780,0,10448
+2025,adults,tenth 5,amount,Bank debt shared out by income instead,-866,0,0
+2025,adults,tenth 5,amount,Only the overdue debts banks report,0,0,1934
+2025,adults,tenth 5,amount,Tenants twice as often in default,0,0,471
+2025,adults,tenth 5,amount,Our estimate,24751,39397,52250
+2025,adults,tenth 5,percent of all net wealth,Our estimate,1.576,2.485,3.269
+2025,adults,tenth 6,amount,"Budget survey model, split among adults",58208,58208,58208
+2025,adults,tenth 6,amount,Homes and vehicles valued higher or lower,-18467,0,14043
+2025,adults,tenth 6,amount,Bank debt shared out by income instead,0,0,170
+2025,adults,tenth 6,amount,Only the overdue debts banks report,0,0,1865
+2025,adults,tenth 6,amount,Tenants twice as often in default,0,0,520
+2025,adults,tenth 6,amount,Our estimate,39741,58208,74806
+2025,adults,tenth 6,percent of all net wealth,Our estimate,2.536,3.671,4.669
+2025,adults,tenth 7,amount,"Budget survey model, split among adults",84378,84378,84378
+2025,adults,tenth 7,amount,Homes and vehicles valued higher or lower,-25067,0,18843
+2025,adults,tenth 7,amount,Bank debt shared out by income instead,0,0,600
+2025,adults,tenth 7,amount,Only the overdue debts banks report,0,0,1929
+2025,adults,tenth 7,amount,Tenants twice as often in default,0,0,537
+2025,adults,tenth 7,amount,Our estimate,59311,84378,106287
+2025,adults,tenth 7,percent of all net wealth,Our estimate,3.801,5.321,6.612
+2025,adults,tenth 8,amount,"Budget survey model, split among adults",123796,123796,123796
+2025,adults,tenth 8,amount,Homes and vehicles valued higher or lower,-34669,0,26767
+2025,adults,tenth 8,amount,Bank debt shared out by income instead,0,0,3017
+2025,adults,tenth 8,amount,Only the overdue debts banks report,0,0,1858
+2025,adults,tenth 8,amount,Tenants twice as often in default,0,0,505
+2025,adults,tenth 8,amount,Our estimate,89127,123796,155943
+2025,adults,tenth 8,percent of all net wealth,Our estimate,5.747,7.808,9.64
+2025,adults,tenth 9,amount,"Budget survey model, split among adults",203807,203807,203807
+2025,adults,tenth 9,amount,Homes and vehicles valued higher or lower,-53400,0,40416
+2025,adults,tenth 9,amount,Bank debt shared out by income instead,0,0,6659
+2025,adults,tenth 9,amount,Only the overdue debts banks report,0,0,1898
+2025,adults,tenth 9,amount,Tenants twice as often in default,0,0,474
+2025,adults,tenth 9,amount,Our estimate,150407,203807,253254
+2025,adults,tenth 9,percent of all net wealth,Our estimate,9.817,12.855,15.49
+2025,adults,tenth 10,amount,"Budget survey model, split among adults",814294,814294,814294
+2025,adults,tenth 10,amount,Billionaires on the Forbes list,129185,129185,129185
+2025,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",131980,131980,131980
+2025,adults,tenth 10,amount,Homes and vehicles valued higher or lower,-128897,0,98022
+2025,adults,tenth 10,amount,Bank debt shared out by income instead,0,0,2444
+2025,adults,tenth 10,amount,Only the overdue debts banks report,0,0,1902
+2025,adults,tenth 10,amount,Tenants twice as often in default,0,0,378
+2025,adults,tenth 10,amount,Our estimate,946562,1075459,1178205
+2025,adults,tenth 10,percent of all net wealth,Our estimate,64.981,67.828,69.786
+2025,households,tenth 1,amount,Budget survey model,-52942,-52942,-52942
+2025,households,tenth 1,amount,Homes and vehicles valued higher or lower,-11810,0,4422
+2025,households,tenth 1,amount,Bank debt shared out by income instead,0,0,1
+2025,households,tenth 1,amount,Only the overdue debts banks report,0,0,4390
+2025,households,tenth 1,amount,Tenants twice as often in default,-2575,0,0
+2025,households,tenth 1,amount,Our estimate,-67327,-52942,-44129
+2025,households,tenth 1,percent of all net wealth,Our estimate,-2.157,-1.689,-1.404
+2025,households,tenth 2,amount,Budget survey model,-5273,-5273,-5273
+2025,households,tenth 2,amount,Homes and vehicles valued higher or lower,-3379,0,1380
+2025,households,tenth 2,amount,Bank debt shared out by income instead,-13931,0,0
+2025,households,tenth 2,amount,Only the overdue debts banks report,0,0,3303
+2025,households,tenth 2,amount,Tenants twice as often in default,-2773,0,0
+2025,households,tenth 2,amount,Our estimate,-25356,-5273,-590
+2025,households,tenth 2,percent of all net wealth,Our estimate,-0.814,-0.168,-0.019
+2025,households,tenth 3,amount,Budget survey model,10166,10166,10166
+2025,households,tenth 3,amount,Homes and vehicles valued higher or lower,-8886,0,7972
+2025,households,tenth 3,amount,Bank debt shared out by income instead,-6128,0,0
+2025,households,tenth 3,amount,Only the overdue debts banks report,0,0,3149
+2025,households,tenth 3,amount,Tenants twice as often in default,-1207,0,0
+2025,households,tenth 3,amount,Our estimate,-6055,10166,21287
+2025,households,tenth 3,percent of all net wealth,Our estimate,-0.194,0.324,0.677
+2025,households,tenth 4,amount,Budget survey model,45538,45538,45538
+2025,households,tenth 4,amount,Homes and vehicles valued higher or lower,-20626,0,14831
+2025,households,tenth 4,amount,Bank debt shared out by income instead,-415,0,0
+2025,households,tenth 4,amount,Only the overdue debts banks report,0,0,3672
+2025,households,tenth 4,amount,Tenants twice as often in default,0,0,624
+2025,households,tenth 4,amount,Our estimate,24497,45538,64665
+2025,households,tenth 4,percent of all net wealth,Our estimate,0.787,1.453,2.05
+2025,households,tenth 5,amount,Budget survey model,80108,80108,80108
+2025,households,tenth 5,amount,Homes and vehicles valued higher or lower,-27923,0,21396
+2025,households,tenth 5,amount,Bank debt shared out by income instead,-356,0,0
+2025,households,tenth 5,amount,Only the overdue debts banks report,0,0,3889
+2025,households,tenth 5,amount,Tenants twice as often in default,0,0,913
+2025,households,tenth 5,amount,Our estimate,51829,80108,106306
+2025,households,tenth 5,percent of all net wealth,Our estimate,1.668,2.555,3.363
+2025,households,tenth 6,amount,Budget survey model,116818,116818,116818
+2025,households,tenth 6,amount,Homes and vehicles valued higher or lower,-36505,0,28218
+2025,households,tenth 6,amount,Bank debt shared out by income instead,0,0,1022
+2025,households,tenth 6,amount,Only the overdue debts banks report,0,0,3577
+2025,households,tenth 6,amount,Tenants twice as often in default,0,0,1021
+2025,households,tenth 6,amount,Our estimate,80313,116818,150656
+2025,households,tenth 6,percent of all net wealth,Our estimate,2.592,3.726,4.754
+2025,households,tenth 7,amount,Budget survey model,166850,166850,166850
+2025,households,tenth 7,amount,Homes and vehicles valued higher or lower,-49539,0,37235
+2025,households,tenth 7,amount,Bank debt shared out by income instead,0,0,978
+2025,households,tenth 7,amount,Only the overdue debts banks report,0,0,3889
+2025,households,tenth 7,amount,Tenants twice as often in default,0,0,1073
+2025,households,tenth 7,amount,Our estimate,117311,166850,210025
+2025,households,tenth 7,percent of all net wealth,Our estimate,3.802,5.322,6.608
+2025,households,tenth 8,amount,Budget survey model,243667,243667,243667
+2025,households,tenth 8,amount,Homes and vehicles valued higher or lower,-68589,0,52300
+2025,households,tenth 8,amount,Bank debt shared out by income instead,0,0,5854
+2025,households,tenth 8,amount,Only the overdue debts banks report,0,0,3872
+2025,households,tenth 8,amount,Tenants twice as often in default,0,0,1083
+2025,households,tenth 8,amount,Our estimate,175078,243667,306776
+2025,households,tenth 8,percent of all net wealth,Our estimate,5.709,7.772,9.592
+2025,households,tenth 9,amount,Budget survey model,403235,403235,403235
+2025,households,tenth 9,amount,Homes and vehicles valued higher or lower,-105663,0,80486
+2025,households,tenth 9,amount,Bank debt shared out by income instead,0,0,9419
+2025,households,tenth 9,amount,Only the overdue debts banks report,0,0,3988
+2025,households,tenth 9,amount,Tenants twice as often in default,0,0,992
+2025,households,tenth 9,amount,Our estimate,297572,403235,498120
+2025,households,tenth 9,percent of all net wealth,Our estimate,9.823,12.862,15.421
+2025,households,tenth 10,amount,Budget survey model,1599479,1599479,1599479
+2025,households,tenth 10,amount,Billionaires on the Forbes list,254353,254353,254353
+2025,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",273049,273049,273049
+2025,households,tenth 10,amount,Homes and vehicles valued higher or lower,-253000,0,192149
+2025,households,tenth 10,amount,Bank debt shared out by income instead,0,0,3589
+2025,households,tenth 10,amount,Only the overdue debts banks report,0,0,4073
+2025,households,tenth 10,amount,Tenants twice as often in default,0,0,837
+2025,households,tenth 10,amount,Our estimate,1873881,2126881,2327529
+2025,households,tenth 10,percent of all net wealth,Our estimate,65.02,67.842,69.777

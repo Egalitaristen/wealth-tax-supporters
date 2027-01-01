@@ -1,0 +1,64 @@
+{
+ "code": "BR",
+ "name": "Brazil",
+ "grade": "D",
+ "script": "brazil_tenths",
+ "currency": "BRL",
+ "unit": "adults",
+ "kind": "No Brazilian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2024–2025 household budget survey and the central bank's loan data, split among adults",
+ "modelled": true,
+ "computed": true,
+ "split_note": "Every adult of 20 and over in a household holds an equal share of its wealth and debts. The richest 1% is a fitted curve that ends in the people of the Forbes Brasil list.",
+ "source": "IBGE, Household Budget Survey (POF) 2024–2025, and Banco Central do Brasil, SCR.data (our model)",
+ "url": "https://ftp.ibge.gov.br/Orcamentos_Familiares/Pesquisa_de_Orcamentos_Familiares_2024_2025/",
+ "licence": "Source: IBGE; Banco Central do Brasil (Open Database Licence). The model is ours, not theirs",
+ "definitions": {
+  "Homes": "Modelled from the estimated rent; other property from rent received",
+  "Bank deposits": "Modelled: the national total shared among households that save or withdraw",
+  "Debt": "Bank loans shared out from the central bank data, and overdue debts on credit bureau records",
+  "Cars and household goods": "Vehicles modelled from vehicle tax paid; household goods left out",
+  "Pensions": "Private pensions and severance fund accounts (FGTS) not counted",
+  "Business shares": "Listed shares and funds in the savings total; a business of one's own not counted below the top 1%",
+  "Cash": "Not counted",
+  "Source type": "Model built on a budget survey, its top fitted to a rich list"
+ },
+ "caveats": [
+  "This is a model, not a measurement, and our lowest grade. The survey records spending and income; it asks nobody what a home or a car is worth or how much they owe.",
+  "The richest 1% is a curve from where the model's richest 1% starts up to the Forbes Brasil list. The model alone puts it at 25% of wealth, with only the listed fortunes added 32%, fitted 38%.",
+  "Farm and other business loans are left out, as the farms and firms behind them are.",
+  "The survey records just 7.5% of households paying a home loan, and 31.5% buying by card."
+ ],
+ "unit_names": {
+  "adults": "Adults, household split among all"
+ },
+ "unit_note": "WID has no Brazilian wealth data; its figures are averaged from other countries. Ours are a model of Brazil's own households, per adult, with the top fitted to the Forbes Brasil list. Ranges are deep to shallow.",
+ "wid_note": "WID has no Brazilian wealth data: its Brazil is averaged from other countries, mostly South Africa and India. Our figures are a model of Brazil’s own households, per adult.",
+ "wid_imputation": true,
+ "low_head": "Model alone",
+ "list_head": "Listed fortunes only added",
+ "top_low_excess": true,
+ "top_excess": "billion",
+ "top_note": "Amounts are in reais of 2025. The main figures replace the richest 1% with a curve that starts where the model's does and has as many households above BRL 1bn as the August 2025 Forbes Brasil list (300, BRL 2.0tn). The other columns keep the model alone, and add only the listed fortunes. Survey figures resting on fewer than 30 household records are not shown. Income-tax declarations with non-filers estimated put the richest 1% of adults at 46.8% of wealth in 2021 (Bhering and Castro).",
+ "mapping": [
+  ["Homes", "Counted at market value", "Twelve months of the estimated rent divided by a rental yield; owners drawn among non-tenants", "Modelled, not asked", "BRL 10,000 an adult in the poorest tenth"],
+  ["Other property: houses, land, shops", "Counted at market value", "Rent received in the year divided by the same yield", "Property that earns no rent is missed", "Raises nobody at the bottom much"],
+  ["Cars and other vehicles", "Counted", "Vehicle tax paid divided by a tax rate; a set sum where fuel is bought and no tax paid", "Modelled, not asked", ""],
+  ["Bank deposits, funds, shares", "Counted", "National total shared among households that saved or withdrew, by the sums moved", "Small balances that did not move are missed", ""],
+  ["Businesses of one's own", "Counted", "Not measured", "Left out, with farm and business loans", "Covered at the top only by the fitted curve"],
+  ["Home loans", "Debt", "Central bank total by income band, to households paying instalments, at most 80% of the home's value", "Shared out, not asked", ""],
+  ["Payroll, personal, card and vehicle loans", "Debt", "Central bank totals by income band, to households recording payments or card purchases", "Shared out, not asked", ""],
+  ["Overdue debts", "Debt", "Serasa total, drawn among adults", "Not in the survey at all", ""],
+  ["Unpaid tax", "Debt, on record less write-offs", "No total for individuals found", "Left out", "The bottom would be a little deeper"],
+  ["Pensions and severance funds (FGTS)", "Left out", "Left out", "None", ""],
+  ["Unit", "Adults, each with an equal share", "Households", "Split by us among adults of 20 and over", ""],
+  ["The very rich", "Included", "A budget survey that barely reaches them", "Fitted to the Forbes Brasil list", "Richest 1% 25% to 38%"]
+ ],
+ "gaps": [
+  ["Measured wealth of any kind", "Everything here is inferred", "IBGE (the survey's asset questions, not yet released)"],
+  ["Wealth tax-return tabulations by wealth centile", "A measured check on the top", "Receita Federal and the Ministry of Finance; their sites refuse automated requests"],
+  ["Who records paying debts", "Only 7.5% of households record a home loan instalment", "IBGE"],
+  ["Businesses of one's own below the top 1%", "The upper tenths are understated", "IBGE, Receita Federal"],
+  ["Unpaid tax owed by individuals", "A debt left out", "Receita Federal, PGFN"],
+  ["Forbes Brasil's own table", "Read in press reports", "Forbes Brasil"]
+ ]
+}

@@ -54,10 +54,14 @@ def wid_then(slug, year, history):
     return dict(year=year, poorest=ours[1], top10=ours[2], wid_poorest=theirs["p0p10"], wid_top10=theirs["p90p100"])
 
 
-def parts(slug, net_by_tenth):
-    """What each tenth owns and owes, for the countries we model that record it. The debt rows are chosen so that each tenth adds up."""
+def parts(slug, net_by_tenth, unit="households", beyond=0):
+    """What each tenth owns and owes, for the countries we model that record it. The debt rows are chosen so that each tenth adds up. `beyond`
+    is what a fitted top adds to the richest tenth beyond the model's own households, shown among its other assets."""
+    net_by_tenth = net_by_tenth[:9] + [net_by_tenth[9] - beyond]
     by = {}
     for r in read(ROOT / slug / "figures.csv"):
+        if r.get("breakdown", "") not in ("", unit):  # another unit or a changed case of the model
+            continue
         if " " not in r["table"].strip() and r["group"].startswith("tenth ") and r["measure"] in MONEY_MEASURES:
             by.setdefault(int(r["group"].split()[1]), {})[r["item"]] = float(r["value"])
     if not by:
@@ -77,6 +81,7 @@ def parts(slug, net_by_tenth):
         homes, savings, vehicles = of("home"), of("savings", "abroad"), of("vehicles")
         out.append(dict(homes=round(homes), savings=round(savings), vehicles=round(vehicles), other=round(total - homes - savings - vehicles),
                         debts=round(sum(owed.values()))))
+    out[9]["other"] += round(beyond)
     return out
 
 
@@ -132,7 +137,8 @@ def full_country(slug, c, wid):
                    bottom_half=round(sum(shares[:5]), 2), top10=round(shares[9], 2))
     detail = dict(means=[round(m) for m in means], shares=[round(s, 3) for s in shares], ranges=ranges, steps=steps, how_kind=how_kind,
                   start_total_m=est["1"]["start_total_m"] if "1" in est else None, start=est["1"]["start"] if "1" in est else None,
-                  published=[t[1] for t in c["years"][year]], history=history, parts=parts(slug, means) if kind == "model" else None,
+                  published=[t[1] for t in c["years"][year]], history=history, parts=parts(slug, means, c["unit"], means[9] - c["years"][year][9][1] if c.get("script") == "brazil_tenths" else 0)
+                  if kind == "model" else None,
                   about=c["kind"], source=c["source"], url=c["url"], licence=c["licence"], caveats=c["caveats"], definitions=c["definitions"],
                   removed=c.get("removed", "") if c["narrow"].get(year) else "", ranking=c.get("ranking", ""), latest=int(latest),
                   modelled_note=c.get("model_note", ""), wid_then=wid_then(slug, c.get("wid_year"), history),

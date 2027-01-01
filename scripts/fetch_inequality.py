@@ -226,14 +226,13 @@ def mexico():
 
 
 def brazil():
-    """Brazil has no survey of household wealth: tenths of net worth that scripts/pof_tenths.py models from IBGE's household budget survey
-    (POF 2024-2025) and the central bank's loan tables (inequality/brazil/figures.csv). The records themselves are not in the repository."""
-    with open(OUT.parent / "brazil" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "POF-2025"}
-    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-    for t in range(1, 11):
-        yield row("brazil", 2025, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
-                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+    """Brazil has no survey of household wealth: tenths of adults that scripts/brazil_tenths.py takes from the model scripts/pof_tenths.py
+    builds on IBGE's household budget survey (POF 2024-2025) and the central bank's loan tables (inequality/brazil/figures.csv). The records
+    themselves are not in the repository. The fitted top is in adjustments.csv. The households column holds the number of adults."""
+    import brazil_tenths
+    for year, tenths in brazil_tenths.results(brazil_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("brazil", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def argentina():
