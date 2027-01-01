@@ -246,14 +246,13 @@ def argentina():
 
 
 def colombia():
-    """Colombia has no survey of household wealth: tenths of net worth that scripts/colombia_tenths.py models from DANE's quality-of-life survey
-    (ECV 2025) and national totals for debt and deposits (inequality/colombia/figures.csv). The records themselves are not in the repository."""
-    with open(OUT.parent / "colombia" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ECV-2025"}
-    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-    for t in range(1, 11):
-        yield row("colombia", 2025, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
-                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+    """Colombia has no survey of household wealth: tenths of adults that scripts/colombia_tenths.py takes from the model scripts/ecv_tenths.py
+    builds on DANE's quality-of-life survey (ECV 2025) and national totals (inequality/colombia/figures.csv). The records are not in the
+    repository."""
+    import colombia_tenths
+    for year, tenths in colombia_tenths.results(colombia_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("colombia", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def peru():

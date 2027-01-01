@@ -41,6 +41,9 @@ class FittedTop:
     list_note: str
     fitted_note: str
     list_url: str
+    measured: object = None  # a function of figures.csv's values giving further rows of top.csv, measured ones
+    list_name: str = "Forbes list"
+    measured_tables: tuple = ()  # figures.csv's tables that `measured` reads
 
     def means(self, v, unit, case=None):
         return [self.value(v, unit if case is None else f"{unit}, {case}", t, "net worth") for t in TENTHS]
@@ -121,7 +124,7 @@ class FittedTop:
                 top.append(dict(year=self.year, unit=unit, kind=kind, name=name, case=case, units_above=round(float(number)), excess=excess,
                                 share_pct=share, begins_at=begins, records=records, evidence=evidence))
 
-            listed_too = f"{self.evidence} plus the Forbes list"
+            listed_too = f"{self.evidence} plus the {self.list_name}"
             for name, fraction in TOPS.items():
                 wealth_held, begins = self.value(v, unit, name, "net worth held") * 1e6, self.value(v, unit, name, "begins at")
                 records = int(self.value(v, unit, name, "household records"))
@@ -156,6 +159,8 @@ class FittedTop:
                 else:
                     row("amount", str(line), "central", number, excess=round(excess - top1 + float((points * counts).sum())),
                         evidence="model, with the richest 1% fitted")
+        if self.measured:
+            top.extend(self.measured(v))
         return estimate, top, tenths
 
     @functools.lru_cache(maxsize=4)
@@ -173,7 +178,8 @@ class FittedTop:
 
     def read_figures(self):
         with open(ROOT / self.country / "figures.csv", encoding="utf-8", newline="") as f:
-            return [r for r in list(csv.reader(f))[1:] if r[0] in (self.table, self.list_table)]
+            wanted = (self.table, self.list_table) + self.measured_tables
+            return [r for r in list(csv.reader(f))[1:] if r[0] in wanted]
 
     def write(self):
         """Rewrites the country's estimate.csv and top.csv and its rows of inequality/adjustments.csv."""

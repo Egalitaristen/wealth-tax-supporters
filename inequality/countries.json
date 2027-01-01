@@ -159,33 +159,6 @@
    "The very rich are not added."
   ]
  },
- "colombia": {
-  "name": "Colombia",
-  "currency": "COP",
-  "unit": "households",
-  "kind": "No Colombian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2025 quality-of-life survey, which asks owners what they would sell their home for, and national totals for debt and deposits",
-  "computed": true,
-  "modelled": true,
-  "source": "DANE, National Quality of Life Survey (ECV) 2025, and national credit and deposit totals (our model)",
-  "url": "https://microdatos.dane.gov.co/index.php/catalog/905",
-  "licence": "Source: Departamento Administrativo Nacional de Estadística, www.dane.gov.co. The model is ours, not theirs",
-  "definitions": {
-   "Homes": "The owner's lowest asking price; homes let or lent are worked out from rents",
-   "Bank deposits": "Modelled: individuals' totals shared among households",
-   "Debt": "All household credit shared out among home-loan payers and drawn borrowers",
-   "Cars and household goods": "Cars and motorcycles at a set value; household goods left out",
-   "Pensions": "Not counted",
-   "Business shares": "A business of one's own, shares and funds not counted",
-   "Cash": "Not counted",
-   "Source type": "Model built on a household survey"
-  },
-  "caveats": [
-   "This is a model, not a measurement, and our lowest grade. Home prices are what owners say; debts, deposits and vehicle values are shared out or assumed.",
-   "Who owns the homes that others rent is mostly our assumption, and it moves the top a great deal.",
-   "Businesses, farmed land, shares and the very rich are largely missing, so the top share is a floor.",
-   "Debts to family and moneylenders, unpaid bills and unpaid tax are not counted."
-  ]
- },
  "peru": {
   "name": "Peru",
   "currency": "PEN",
