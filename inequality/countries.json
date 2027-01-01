@@ -1,26 +1,4 @@
 {
- "iceland": {
-  "name": "Iceland",
-  "currency": "ISK",
-  "unit": "families",
-  "kind": "Tax returns, all families",
-  "source": "Statistics Iceland, table THJ09005",
-  "url": "https://px.hagstofa.is/pxen/pxweb/en/Samfelag/Samfelag__lifskjor__5_skuldastada_heimili__1_skuldir_eignir/THJ09005.px/",
-  "licence": "Terms not yet checked",
-  "definitions": {
-   "Homes": "Counted, at property valuation",
-   "Bank deposits": "Counted, children's deposits included",
-   "Debt": "All family debt, including student loans and credit cards; debt on rental apartments is left out",
-   "Cars and household goods": "Cars counted",
-   "Pensions": "No pension item listed",
-   "Business shares": "Counted at face value, well below market value",
-   "Cash": "Not listed",
-   "Source type": "Tax returns"
-  },
-  "caveats": [
-   "The source does not define \"family\" on the table page."
-  ]
- },
  "sweden": {
   "name": "Sweden",
   "currency": "SEK",

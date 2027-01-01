@@ -2323,7 +2323,7 @@ function wiCountry(index, c, here) {
   const cur = c.currency, money = v => wiShort(v, cur), first = c.ranges && c.ranges[0];
   const tiles = [
     c.poorest_mean != null ? wiStat(`Poorest tenth, ${wiOne(c)}`, money(c.poorest_mean), first ? `Range ${money(Math.min(...first))} to ${money(Math.max(...first))}`
-      : c.poorest_range_money ? `Range ${money(Math.min(...c.poorest_range_money))} to ${money(Math.max(...c.poorest_range_money))}` : c.removed ? `Without ${esc(c.removed)}` : 'As the source counts it', c.poorest_mean < 0)
+      : c.poorest_range_money ? `Range ${money(Math.min(...c.poorest_range_money))} to ${money(Math.max(...c.poorest_range_money))}` : c.removed ? `Without ${esc(c.removed)}` : c.kind === 'converted' ? 'Converted to adults by us' : 'As the source counts it', c.poorest_mean < 0)
       : wiStat('Poorest fifth, a household', money(c.fifth_mean), 'No figure by tenth is published.', c.fifth_mean < 0),
     c.poorest != null ? wiStat('Its share of all wealth', wiPct(c.poorest), c.poorest < 0 ? 'Below zero: it owes more than it owns.' : 'Of all net wealth.', c.poorest < 0) : '',
     c.top10 != null ? wiStat('Richest tenth’s share', wiPct(c.top10), c.bottom_half != null ? `The poorest half holds ${wiPct(c.bottom_half)}.` : '') : '',
