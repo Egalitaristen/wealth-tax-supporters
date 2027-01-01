@@ -1,0 +1,252 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+1987,adults,group,top 10%,low,357135,,35.57,58028,,survey group published by Statistics Finland
+1987,adults,group,top 5%,low,178567,,22.93,75678,,survey group published by Statistics Finland
+1987,adults,group,top 1%,low,35713,,8.17,137291,,"survey, fitted within the richest 5%"
+1987,adults,group,top 0.1%,low,3571,,1.84,308757,,"survey, fitted within the richest 5%"
+1987,adults,group,top 0.01%,low,357,,0.41,694371,,"survey, fitted within the richest 5%"
+1987,adults,group,top 10%,central,357135,,35.57,58028,,survey group published by Statistics Finland
+1987,adults,group,top 5%,central,178567,,22.93,75678,,survey group published by Statistics Finland
+1987,adults,group,top 1%,central,35713,,8.17,137291,,"survey, fitted within the richest 5%"
+1987,adults,group,top 0.1%,central,3571,,1.84,308757,,"survey, fitted within the richest 5%"
+1987,adults,group,top 0.01%,central,357,,0.41,694371,,"survey, fitted within the richest 5%"
+1987,households,group,top 10%,low,208646,,36.74,102868,,survey group published by Statistics Finland
+1987,households,group,top 5%,low,104323,,23.53,135452,,survey group published by Statistics Finland
+1987,households,group,top 1%,low,20865,,8.29,238273,,"survey, fitted within the richest 5%"
+1987,households,group,top 0.1%,low,2086,,1.87,535859,,"survey, fitted within the richest 5%"
+1987,households,group,top 0.01%,low,209,,0.42,1205108,,"survey, fitted within the richest 5%"
+1987,households,group,top 10%,central,208646,,36.74,102868,,survey group published by Statistics Finland
+1987,households,group,top 5%,central,104323,,23.53,135452,,survey group published by Statistics Finland
+1987,households,group,top 1%,central,20865,,8.29,238273,,"survey, fitted within the richest 5%"
+1987,households,group,top 0.1%,central,2086,,1.87,535859,,"survey, fitted within the richest 5%"
+1987,households,group,top 0.01%,central,209,,0.42,1205108,,"survey, fitted within the richest 5%"
+1988,adults,group,top 10%,low,359386,,35.9,62613,,survey group published by Statistics Finland
+1988,adults,group,top 5%,low,179693,,23.28,82234,,survey group published by Statistics Finland
+1988,adults,group,top 1%,low,35939,,8.35,151231,,"survey, fitted within the richest 5%"
+1988,adults,group,top 0.1%,low,3594,,1.9,343870,,"survey, fitted within the richest 5%"
+1988,adults,group,top 0.01%,low,359,,0.43,781892,,"survey, fitted within the richest 5%"
+1988,adults,group,top 10%,central,359386,,35.9,62613,,survey group published by Statistics Finland
+1988,adults,group,top 5%,central,179693,,23.28,82234,,survey group published by Statistics Finland
+1988,adults,group,top 1%,central,35939,,8.35,151231,,"survey, fitted within the richest 5%"
+1988,adults,group,top 0.1%,central,3594,,1.9,343870,,"survey, fitted within the richest 5%"
+1988,adults,group,top 0.01%,central,359,,0.43,781892,,"survey, fitted within the richest 5%"
+1988,households,group,top 10%,low,209686,,36.39,110556,,survey group published by Statistics Finland
+1988,households,group,top 5%,low,104843,,23.34,145401,,survey group published by Statistics Finland
+1988,households,group,top 1%,low,20969,,8.29,256638,,"survey, fitted within the richest 5%"
+1988,households,group,top 0.1%,low,2097,,1.88,583544,,"survey, fitted within the richest 5%"
+1988,households,group,top 0.01%,low,210,,0.43,1326863,,"survey, fitted within the richest 5%"
+1988,households,group,top 10%,central,209686,,36.39,110556,,survey group published by Statistics Finland
+1988,households,group,top 5%,central,104843,,23.34,145401,,survey group published by Statistics Finland
+1988,households,group,top 1%,central,20969,,8.29,256638,,"survey, fitted within the richest 5%"
+1988,households,group,top 0.1%,central,2097,,1.88,583544,,"survey, fitted within the richest 5%"
+1988,households,group,top 0.01%,central,210,,0.43,1326863,,"survey, fitted within the richest 5%"
+1994,adults,group,top 10%,low,369934,,38.67,84334,,survey group published by Statistics Finland
+1994,adults,group,top 5%,low,184967,,25.04,113130,,survey group published by Statistics Finland
+1994,adults,group,top 1%,low,36993,,8.83,206411,,"survey, fitted within the richest 5%"
+1994,adults,group,top 0.1%,low,3699,,1.94,453444,,"survey, fitted within the richest 5%"
+1994,adults,group,top 0.01%,low,370,,0.43,996124,,"survey, fitted within the richest 5%"
+1994,adults,group,top 10%,central,369934,,38.67,84334,,survey group published by Statistics Finland
+1994,adults,group,top 5%,central,184967,,25.04,113130,,survey group published by Statistics Finland
+1994,adults,group,top 1%,central,36993,,8.83,206411,,"survey, fitted within the richest 5%"
+1994,adults,group,top 0.1%,central,3699,,1.94,453444,,"survey, fitted within the richest 5%"
+1994,adults,group,top 0.01%,central,370,,0.43,996124,,"survey, fitted within the richest 5%"
+1994,households,group,top 10%,low,227000,,39.24,141908,,survey group published by Statistics Finland
+1994,households,group,top 5%,low,113500,,25.1,192045,,survey group published by Statistics Finland
+1994,households,group,top 1%,low,22700,,8.7,330984,,"survey, fitted within the richest 5%"
+1994,households,group,top 0.1%,low,2270,,1.91,727105,,"survey, fitted within the richest 5%"
+1994,households,group,top 0.01%,low,227,,0.42,1597303,,"survey, fitted within the richest 5%"
+1994,households,group,top 10%,central,227000,,39.24,141908,,survey group published by Statistics Finland
+1994,households,group,top 5%,central,113500,,25.1,192045,,survey group published by Statistics Finland
+1994,households,group,top 1%,central,22700,,8.7,330984,,"survey, fitted within the richest 5%"
+1994,households,group,top 0.1%,central,2270,,1.91,727105,,"survey, fitted within the richest 5%"
+1994,households,group,top 0.01%,central,227,,0.42,1597303,,"survey, fitted within the richest 5%"
+1998,adults,group,top 10%,low,377763,,41.27,112611,,survey group published by Statistics Finland
+1998,adults,group,top 5%,low,188881,,28.25,154665,,survey group published by Statistics Finland
+1998,adults,group,top 1%,low,37776,,11.7,321630,,"survey, fitted within the richest 5%"
+1998,adults,group,top 0.1%,low,3778,,3.3,908656,,"survey, fitted within the richest 5%"
+1998,adults,group,top 0.01%,low,378,,0.93,2567099,,"survey, fitted within the richest 5%"
+1998,adults,group,top 10%,central,377763,,41.27,112611,,survey group published by Statistics Finland
+1998,adults,group,top 5%,central,188881,,28.25,154665,,survey group published by Statistics Finland
+1998,adults,group,top 1%,central,37776,,11.7,321630,,"survey, fitted within the richest 5%"
+1998,adults,group,top 0.1%,central,3778,,3.3,908656,,"survey, fitted within the richest 5%"
+1998,adults,group,top 0.01%,central,378,,0.93,2567099,,"survey, fitted within the richest 5%"
+1998,households,group,top 10%,low,235500,,43.04,185521,,survey group published by Statistics Finland
+1998,households,group,top 5%,low,117750,,29.49,261506,,survey group published by Statistics Finland
+1998,households,group,top 1%,low,23550,,12.19,536356,,"survey, fitted within the richest 5%"
+1998,households,group,top 0.1%,low,2355,,3.44,1515293,,"survey, fitted within the richest 5%"
+1998,households,group,top 0.01%,low,236,,0.97,4280949,,"survey, fitted within the richest 5%"
+1998,households,group,top 10%,central,235500,,43.04,185521,,survey group published by Statistics Finland
+1998,households,group,top 5%,central,117750,,29.49,261506,,survey group published by Statistics Finland
+1998,households,group,top 1%,central,23550,,12.19,536356,,"survey, fitted within the richest 5%"
+1998,households,group,top 0.1%,central,2355,,3.44,1515293,,"survey, fitted within the richest 5%"
+1998,households,group,top 0.01%,central,236,,0.97,4280949,,"survey, fitted within the richest 5%"
+2004,adults,group,top 10%,low,390182,,40.59,176962,,survey group published by Statistics Finland
+2004,adults,group,top 5%,low,195091,,27.59,242967,,survey group published by Statistics Finland
+2004,adults,group,top 1%,low,39018,,11.23,491430,,"survey, fitted within the richest 5%"
+2004,adults,group,top 0.1%,low,3902,,3.11,1360650,,"survey, fitted within the richest 5%"
+2004,adults,group,top 0.01%,low,390,,0.86,3767311,,"survey, fitted within the richest 5%"
+2004,adults,group,top 10%,central,390182,,40.59,176962,,survey group published by Statistics Finland
+2004,adults,group,top 5%,central,195091,,27.59,242967,,survey group published by Statistics Finland
+2004,adults,group,top 1%,central,39018,,11.23,491430,,"survey, fitted within the richest 5%"
+2004,adults,group,top 0.1%,central,3902,,3.11,1360650,,"survey, fitted within the richest 5%"
+2004,adults,group,top 0.01%,central,390,,0.86,3767311,,"survey, fitted within the richest 5%"
+2004,households,group,top 10%,low,241500,,42.09,297628,,survey group published by Statistics Finland
+2004,households,group,top 5%,low,120750,,28.59,406610,,survey group published by Statistics Finland
+2004,households,group,top 1%,low,24150,,11.65,822416,,"survey, fitted within the richest 5%"
+2004,households,group,top 0.1%,low,2415,,3.23,2277070,,"survey, fitted within the richest 5%"
+2004,households,group,top 0.01%,low,242,,0.89,6304658,,"survey, fitted within the richest 5%"
+2004,households,group,top 10%,central,241500,,42.09,297628,,survey group published by Statistics Finland
+2004,households,group,top 5%,central,120750,,28.59,406610,,survey group published by Statistics Finland
+2004,households,group,top 1%,central,24150,,11.65,822416,,"survey, fitted within the richest 5%"
+2004,households,group,top 0.1%,central,2415,,3.23,2277070,,"survey, fitted within the richest 5%"
+2004,households,group,top 0.01%,central,242,,0.89,6304658,,"survey, fitted within the richest 5%"
+2009,adults,group,top 10%,low,401854,,42.21,239282,,survey group published by Statistics Finland
+2009,adults,group,top 5%,low,200927,,28.89,329532,,survey group published by Statistics Finland
+2009,adults,group,top 1%,low,40185,,11.87,687211,,"survey, fitted within the richest 5%"
+2009,adults,group,top 0.1%,low,4019,,3.32,1920811,,"survey, fitted within the richest 5%"
+2009,adults,group,top 0.01%,low,402,,0.93,5368822,,"survey, fitted within the richest 5%"
+2009,adults,group,top 10%,central,401854,,42.21,239282,,survey group published by Statistics Finland
+2009,adults,group,top 5%,central,200927,,28.89,329532,,survey group published by Statistics Finland
+2009,adults,group,top 1%,central,40185,,11.87,687211,,"survey, fitted within the richest 5%"
+2009,adults,group,top 0.1%,central,4019,,3.32,1920811,,"survey, fitted within the richest 5%"
+2009,adults,group,top 0.01%,central,402,,0.93,5368822,,"survey, fitted within the richest 5%"
+2009,households,group,top 10%,low,253150,,43.86,396091,,survey group published by Statistics Finland
+2009,households,group,top 5%,low,126575,,29.87,550011,,survey group published by Statistics Finland
+2009,households,group,top 1%,low,25315,,12.25,1119766,,"survey, fitted within the richest 5%"
+2009,households,group,top 0.1%,low,2532,,3.43,3129838,,"survey, fitted within the richest 5%"
+2009,households,group,top 0.01%,low,253,,0.96,8748154,,"survey, fitted within the richest 5%"
+2009,households,group,top 10%,central,253150,,43.86,396091,,survey group published by Statistics Finland
+2009,households,group,top 5%,central,126575,,29.87,550011,,survey group published by Statistics Finland
+2009,households,group,top 1%,central,25315,,12.25,1119766,,"survey, fitted within the richest 5%"
+2009,households,group,top 0.1%,central,2532,,3.43,3129838,,"survey, fitted within the richest 5%"
+2009,households,group,top 0.01%,central,253,,0.96,8748154,,"survey, fitted within the richest 5%"
+2013,adults,group,top 10%,low,412258,,43.9,275464,,survey group published by Statistics Finland
+2013,adults,group,top 5%,low,206129,,30.62,386631,,survey group published by Statistics Finland
+2013,adults,group,top 1%,low,41226,,13.09,838723,,"survey, fitted within the richest 5%"
+2013,adults,group,top 0.1%,low,4123,,3.87,2478400,,"survey, fitted within the richest 5%"
+2013,adults,group,top 0.01%,low,412,,1.14,7323599,,"survey, fitted within the richest 5%"
+2013,adults,group,top 10%,central,412258,,43.9,275464,,survey group published by Statistics Finland
+2013,adults,group,top 5%,central,206129,,30.62,386631,,survey group published by Statistics Finland
+2013,adults,group,top 1%,central,41226,,13.09,838723,,"survey, fitted within the richest 5%"
+2013,adults,group,top 0.1%,central,4123,,3.87,2478400,,"survey, fitted within the richest 5%"
+2013,adults,group,top 0.01%,central,412,,1.14,7323599,,"survey, fitted within the richest 5%"
+2013,households,group,top 10%,low,262250,,45.56,449077,,survey group published by Statistics Finland
+2013,households,group,top 5%,low,131125,,31.61,639705,,survey group published by Statistics Finland
+2013,households,group,top 1%,low,26225,,13.48,1353462,,"survey, fitted within the richest 5%"
+2013,households,group,top 0.1%,low,2622,,3.98,3999439,,"survey, fitted within the richest 5%"
+2013,households,group,top 0.01%,low,262,,1.18,11818223,,"survey, fitted within the richest 5%"
+2013,households,group,top 10%,central,262250,,45.56,449077,,survey group published by Statistics Finland
+2013,households,group,top 5%,central,131125,,31.61,639705,,survey group published by Statistics Finland
+2013,households,group,top 1%,central,26225,,13.48,1353462,,"survey, fitted within the richest 5%"
+2013,households,group,top 0.1%,central,2622,,3.98,3999439,,"survey, fitted within the richest 5%"
+2013,households,group,top 0.01%,central,262,,1.18,11818223,,"survey, fitted within the richest 5%"
+2016,adults,group,top 10%,low,418359,,45.0,287802,,survey group published by Statistics Finland
+2016,adults,group,top 5%,low,209180,,31.75,405495,,survey group published by Statistics Finland
+2016,adults,group,top 1%,low,41836,,14.1,901489,,"survey, fitted within the richest 5%"
+2016,adults,group,top 0.1%,low,4184,,4.41,2822533,,"survey, fitted within the richest 5%"
+2016,adults,group,top 0.01%,low,418,,1.38,8837254,,"survey, fitted within the richest 5%"
+2016,adults,group,top 10%,central,418359,,45.0,287802,,survey group published by Statistics Finland
+2016,adults,group,top 5%,central,209180,,31.75,405495,,survey group published by Statistics Finland
+2016,adults,group,top 1%,central,41836,,14.1,901489,,"survey, fitted within the richest 5%"
+2016,adults,group,top 0.1%,central,4184,,4.41,2822533,,"survey, fitted within the richest 5%"
+2016,adults,group,top 0.01%,central,418,,1.38,8837254,,"survey, fitted within the richest 5%"
+2016,households,group,top 10%,low,267710,,46.52,464735,,survey group published by Statistics Finland
+2016,households,group,top 5%,low,133855,,32.72,657872,,survey group published by Statistics Finland
+2016,households,group,top 1%,low,26771,,14.53,1448724,,"survey, fitted within the richest 5%"
+2016,households,group,top 0.1%,low,2677,,4.55,4535905,,"survey, fitted within the richest 5%"
+2016,households,group,top 0.01%,low,268,,1.42,14201764,,"survey, fitted within the richest 5%"
+2016,households,group,top 10%,central,267710,,46.52,464735,,survey group published by Statistics Finland
+2016,households,group,top 5%,central,133855,,32.72,657872,,survey group published by Statistics Finland
+2016,households,group,top 1%,central,26771,,14.53,1448724,,"survey, fitted within the richest 5%"
+2016,households,group,top 0.1%,central,2677,,4.55,4535905,,"survey, fitted within the richest 5%"
+2016,households,group,top 0.01%,central,268,,1.42,14201764,,"survey, fitted within the richest 5%"
+2019,adults,group,top 10%,low,423099,,47.41,311855,,survey group published by Statistics Finland
+2019,adults,group,top 5%,low,211550,,33.86,449747,,survey group published by Statistics Finland
+2019,adults,group,top 1%,low,42310,,15.25,1031235,,"survey, fitted within the richest 5%"
+2019,adults,group,top 0.1%,low,4231,,4.86,3282657,,"survey, fitted within the richest 5%"
+2019,adults,group,top 0.01%,low,423,,1.55,10449454,,"survey, fitted within the richest 5%"
+2019,adults,group,top 10%,central,423099,,47.41,311855,,survey group published by Statistics Finland
+2019,adults,group,top 5%,central,211550,,33.86,449747,,survey group published by Statistics Finland
+2019,adults,group,top 1%,central,42310,,15.25,1031235,,"survey, fitted within the richest 5%"
+2019,adults,group,top 0.1%,central,4231,,4.86,3282657,,"survey, fitted within the richest 5%"
+2019,adults,group,top 0.01%,central,423,,1.55,10449454,,"survey, fitted within the richest 5%"
+2019,households,group,top 10%,low,278720,,49.46,480367,,survey group published by Statistics Finland
+2019,households,group,top 5%,low,139360,,35.18,727455,,survey group published by Statistics Finland
+2019,households,group,top 1%,low,27872,,15.81,1620404,,"survey, fitted within the richest 5%"
+2019,households,group,top 0.1%,low,2787,,5.03,5158119,,"survey, fitted within the richest 5%"
+2019,households,group,top 0.01%,low,279,,1.6,16419481,,"survey, fitted within the richest 5%"
+2019,households,group,top 10%,central,278720,,49.46,480367,,survey group published by Statistics Finland
+2019,households,group,top 5%,central,139360,,35.18,727455,,survey group published by Statistics Finland
+2019,households,group,top 1%,central,27872,,15.81,1620404,,"survey, fitted within the richest 5%"
+2019,households,group,top 0.1%,central,2787,,5.03,5158119,,"survey, fitted within the richest 5%"
+2019,households,group,top 0.01%,central,279,,1.6,16419481,,"survey, fitted within the richest 5%"
+2023,adults,group,top 10%,low,433097,,49.18,344332,,survey group published by Statistics Finland
+2023,adults,group,top 5%,low,216548,,35.55,496966,,survey group published by Statistics Finland
+2023,adults,group,top 1%,low,43310,,16.68,1168688,,"survey, fitted within the richest 5%"
+2023,adults,group,top 0.1%,low,4331,,5.66,3964880,,"survey, fitted within the richest 5%"
+2023,adults,group,top 0.01%,low,433,,1.92,13451218,,"survey, fitted within the richest 5%"
+2023,adults,amount,500000,low,214026,121581257369,,,,"survey, fitted within the richest 5%"
+2023,adults,amount,1000000,low,58228,65704810728,,,,"survey, fitted within the richest 5%"
+2023,adults,amount,2000000,low,15793,35580688640,,,,"survey, fitted within the richest 5%"
+2023,adults,amount,5000000,low,2808,15815261578,,,,"survey, fitted within the richest 5%"
+2023,adults,amount,10000000,low,761,8564320165,,,,"survey, fitted within the richest 5%"
+2023,adults,group,top 10%,central,433097,,54.63,344332,,fitted
+2023,adults,group,top 5%,central,216548,,42.46,496966,,fitted
+2023,adults,group,top 1%,central,43310,,25.61,1168688,,fitted
+2023,adults,group,top 0.1%,central,4331,,13.45,6478991,,fitted
+2023,adults,group,top 0.01%,central,433,,6.7,35945218,,fitted
+2023,adults,amount,500000,central,214026,199186034519,,,,fitted
+2023,adults,amount,1000000,central,58228,143309587878,,,,fitted
+2023,adults,amount,2000000,central,21053,110013140009,,,,fitted
+2023,adults,amount,5000000,central,6143,76941338703,,,,fitted
+2023,adults,amount,10000000,central,2418,58004534745,,,,fitted
+2023,adults,amount,50000000,central,278,28100946022,,,,fitted
+2023,adults,amount,100000000,central,110,19521865046,,,,fitted
+2023,adults,amount,500000000,central,14,5947378156,,,,fitted
+2023,adults,group,top 10%,list,433097,,50.18,344332,,survey plus the Forbes billionaires
+2023,adults,group,top 5%,list,216548,,36.82,496966,,survey plus the Forbes billionaires
+2023,adults,group,top 1%,list,43310,,18.32,1168688,,survey plus the Forbes billionaires
+2023,adults,group,top 0.1%,list,4331,,7.5,3968491,,survey plus the Forbes billionaires
+2023,adults,group,top 0.01%,list,433,,3.82,13727891,,survey plus the Forbes billionaires
+2023,adults,amount,500000,list,214040,134521635525,,,,survey plus the Forbes billionaires
+2023,adults,amount,1000000,list,58242,78638188883,,,,survey plus the Forbes billionaires
+2023,adults,amount,2000000,list,15807,48500066796,,,,survey plus the Forbes billionaires
+2023,adults,amount,5000000,list,2822,28692639734,,,,survey plus the Forbes billionaires
+2023,adults,amount,10000000,list,775,21371698321,,,,survey plus the Forbes billionaires
+2023,adults,amount,50000000,list,51,14308819288,,,,survey plus the Forbes billionaires
+2023,adults,amount,100000000,list,24,12663698578,,,,survey plus the Forbes billionaires
+2023,adults,amount,500000000,list,14,6015772504,,,,survey plus the Forbes billionaires
+2023,households,group,top 10%,low,295000,,51.81,526715,,survey group published by Statistics Finland
+2023,households,group,top 5%,low,147500,,37.26,770600,,survey group published by Statistics Finland
+2023,households,group,top 1%,low,29500,,17.5,1793824,,"survey, fitted within the richest 5%"
+2023,households,group,top 0.1%,low,2950,,5.94,6085713,,"survey, fitted within the richest 5%"
+2023,households,group,top 0.01%,low,295,,2.01,20646341,,"survey, fitted within the richest 5%"
+2023,households,amount,500000,low,319338,187744686521,,,,"survey, fitted within the richest 5%"
+2023,households,amount,1000000,low,89562,101023685004,,,,"survey, fitted within the richest 5%"
+2023,households,amount,2000000,low,24292,54706666727,,,,"survey, fitted within the richest 5%"
+2023,households,amount,5000000,low,4320,24316567491,,,,"survey, fitted within the richest 5%"
+2023,households,amount,10000000,low,1172,13167964632,,,,"survey, fitted within the richest 5%"
+2023,households,group,top 10%,central,295000,,57.37,525802,,fitted
+2023,households,group,top 5%,central,147500,,44.5,765941,,fitted
+2023,households,group,top 1%,central,29500,,27.02,1793824,,fitted
+2023,households,group,top 0.1%,central,2950,,14.36,10046814,,fitted
+2023,households,group,top 0.01%,central,295,,7.28,56313948,,fitted
+2023,households,amount,500000,central,319337,272040057189,,,,fitted
+2023,households,amount,1000000,central,89562,185319055672,,,,fitted
+2023,households,amount,2000000,central,25491,138876432329,,,,fitted
+2023,households,amount,5000000,central,7490,98649107152,,,,fitted
+2023,households,amount,10000000,central,2966,75474806493,,,,fitted
+2023,households,amount,50000000,central,346,38580770820,,,,fitted
+2023,households,amount,100000000,central,137,27900274687,,,,fitted
+2023,households,amount,500000000,central,16,10896667694,,,,fitted
+2023,households,group,top 10%,list,295000,,52.75,526715,,survey plus the Forbes billionaires
+2023,households,group,top 5%,list,147500,,38.49,770600,,survey plus the Forbes billionaires
+2023,households,group,top 1%,list,29500,,19.12,1793824,,survey plus the Forbes billionaires
+2023,households,group,top 0.1%,list,2950,,7.78,6147982,,survey plus the Forbes billionaires
+2023,households,group,top 0.01%,list,295,,3.92,21071007,,survey plus the Forbes billionaires
+2023,households,amount,500000,list,319345,200688564676,,,,survey plus the Forbes billionaires
+2023,households,amount,1000000,list,89569,113964063160,,,,survey plus the Forbes billionaires
+2023,households,amount,2000000,list,24299,67640044883,,,,survey plus the Forbes billionaires
+2023,households,amount,5000000,list,4327,37228945647,,,,survey plus the Forbes billionaires
+2023,households,amount,10000000,list,1179,26045342788,,,,survey plus the Forbes billionaires
+2023,households,amount,50000000,list,64,15766918691,,,,survey plus the Forbes billionaires
+2023,households,amount,100000000,list,22,13963750135,,,,survey plus the Forbes billionaires

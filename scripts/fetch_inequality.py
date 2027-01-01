@@ -134,21 +134,13 @@ def iceland():
 
 
 def finland():
-    wanted = ["Households in population", "Wealth share (%)", "Mean, in nominal euros"]
-    data = px("https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vtutk/152a.px",
-              lambda c, v, t: only(t, v, ["Net wealth"]) if c.startswith("vtutk_varlaji") else only(t, v, wanted) if c == "contentscode" else None)
-    roman = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
-    cells = {}
-    for k, value in data:
-        group = next(x for c, x in k.items() if c.startswith("desiilit"))
-        cells.setdefault((int(k["timeperiod_y"]), group.split()[0]), {})[k["contentscode"]] = value
-    for (year, name), c in sorted(cells.items()):
-        if name not in roman or c.get("Mean, in nominal euros") is None:
-            continue
-        tenth = roman.index(name) + 1
-        n = cells[(year, "All")]["Households in population"] / 10
-        mean = c["Mean, in nominal euros"]
-        yield row("finland", year, tenth, n, mean, c["Wealth share (%)"], n * mean / 1e6)
+    """Finland, 1987-2023: tenths of adults, converted by scripts/finland_tenths.py from Statistics Finland's household wealth survey
+    (inequality/finland/figures.csv, filled by scripts/dossier_finland.py), as the office counts wealth; standard_basis.csv takes voluntary
+    pensions out and adjustments.csv adds the fitted top and takes off unpaid tax. The households column holds the number of adults."""
+    import finland_tenths
+    for year, tenths in finland_tenths.results(finland_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("finland", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def canada():

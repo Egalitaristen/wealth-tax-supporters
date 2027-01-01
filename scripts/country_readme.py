@@ -152,8 +152,10 @@ def series(folder, country, top, label):
     for r in read(ROOT / "tenths.csv"):
         if r["country"] == folder.name and not r["basis"]:
             tenth.setdefault(r["year"], {})[int(r["tenth"])] = r
+    one = country.get("series_top_case")  # where only the latest year's top is fitted, the series keeps to one basis
     richest = {r["year"]: percent(r["share_pct"]) for r in top
-               if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%" and r["case"] not in ("low", "list")}
+               if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%"
+               and (r["case"] == one if one else r["case"] not in ("low", "list"))}
     rows = [[label(y), number(t[1]["mean"]), percent(t[1]["share_pct"]), percent(sum(float(t[i]["share_pct"]) for i in range(1, 6))),
              percent(t[10]["share_pct"]), richest.get(y, "not measured")] for y, t in sorted(tenth.items())]
     return table(["Year", f"Poorest tenth, {country['currency']} per adult", "its share", "Poorest half", "Richest tenth", "Richest 1%"], rows)
