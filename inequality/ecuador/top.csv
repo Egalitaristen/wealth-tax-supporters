@@ -1,0 +1,62 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2025,adults,group,top 10%,low,1200307,,49.65,42983,3776,household survey model
+2025,adults,group,top 10%,list,1200307,,50.8,42983,3776,household survey model plus the 2016 levy register
+2025,adults,group,top 10%,central,1200307,,55.14,42983,,"model, with the richest 1% fitted"
+2025,adults,group,top 5%,low,600153,,34.49,69604,1863,household survey model
+2025,adults,group,top 5%,list,600153,,35.99,69604,1863,household survey model plus the 2016 levy register
+2025,adults,group,top 5%,central,600153,,41.63,69604,,"model, with the richest 1% fitted"
+2025,adults,group,top 1%,low,120031,,12.22,155285,448,household survey model
+2025,adults,group,top 1%,list,120031,,14.23,155285,448,household survey model plus the 2016 levy register
+2025,adults,group,top 1%,central,120031,,21.79,155285,,"model, with the richest 1% fitted"
+2025,adults,group,top 0.1%,low,12003,,2.26,308345,68,household survey model
+2025,adults,group,top 0.1%,list,12003,,4.5,308345,68,household survey model plus the 2016 levy register
+2025,adults,group,top 0.1%,central,12003,,9.54,682982,,fitted
+2025,adults,group,top 0.01%,central,1200,,4.15,3002358,,fitted
+2025,adults,amount,50000,low,969308,46482891000,,,3035,household survey model
+2025,adults,amount,50000,list,969493,51457641000,,,3035,household survey model plus the 2016 levy register
+2025,adults,amount,50000,central,969308,72513752682,,,,"model, with the richest 1% fitted"
+2025,adults,amount,100000,low,316835,18267367000,,,1056,household survey model
+2025,adults,amount,100000,list,317020,23232867000,,,1056,household survey model plus the 2016 levy register
+2025,adults,amount,100000,central,316835,44298228682,,,,"model, with the richest 1% fitted"
+2025,adults,amount,200000,low,50430,3925885000,,,205,household survey model
+2025,adults,amount,200000,list,50615,8872885000,,,205,household survey model plus the 2016 levy register
+2025,adults,amount,200000,central,80995,29004032293,,,,fitted
+2025,adults,amount,500000,central,19489,17367854882,,,,fitted
+2025,adults,amount,1000000,central,6631,11760267496,,,,fitted
+2025,adults,amount,2000000,central,2260,7942439466,,,,fitted
+2025,adults,amount,5000000,central,544,4697680631,,,,fitted
+2025,adults,amount,10000000,central,185,3134000000,,,,fitted
+2025,households,group,top 10%,low,546166,,50.68,96412,3360,household survey model
+2025,households,group,top 10%,list,546166,,51.81,96412,3360,household survey model plus the 2016 levy register
+2025,households,group,top 10%,central,546166,,55.24,96412,,"model, with the richest 1% fitted"
+2025,households,group,top 5%,low,273083,,35.45,150776,1685,household survey model
+2025,households,group,top 5%,list,273083,,36.93,150776,1685,household survey model plus the 2016 levy register
+2025,households,group,top 5%,central,273083,,41.43,150776,,"model, with the richest 1% fitted"
+2025,households,group,top 1%,low,54617,,12.18,357305,344,household survey model
+2025,households,group,top 1%,list,54617,,14.19,357305,344,household survey model plus the 2016 levy register
+2025,households,group,top 1%,central,54617,,20.31,357305,,"model, with the richest 1% fitted"
+2025,households,group,top 0.1%,low,5462,,2.14,649195,36,household survey model
+2025,households,group,top 0.1%,list,5462,,4.38,649195,36,household survey model plus the 2016 levy register
+2025,households,group,top 0.1%,central,5462,,7.96,1376821,,fitted
+2025,households,group,top 0.01%,central,546,,3.2,5303161,,fitted
+2025,households,amount,50000,low,1247947,93528190000,,,7707,household survey model
+2025,households,amount,50000,list,1248132,98502940000,,,7707,household survey model plus the 2016 levy register
+2025,households,amount,50000,central,1247947,115239961373,,,,"model, with the richest 1% fitted"
+2025,households,amount,100000,low,518360,53284804000,,,3191,household survey model
+2025,households,amount,100000,list,518545,58250304000,,,3191,household survey model plus the 2016 levy register
+2025,households,amount,100000,central,518360,74996575373,,,,"model, with the richest 1% fitted"
+2025,households,amount,200000,low,172206,23649995000,,,1099,household survey model
+2025,households,amount,200000,list,172391,28596995000,,,1099,household survey model plus the 2016 levy register
+2025,households,amount,200000,central,172206,45361766373,,,,"model, with the richest 1% fitted"
+2025,households,amount,500000,low,13534,2365355000,,,88,household survey model
+2025,households,amount,500000,list,13719,7256855000,,,88,household survey model plus the 2016 levy register
+2025,households,amount,500000,central,30793,22278414101,,,,fitted
+2025,households,amount,1000000,central,9420,13846971949,,,,fitted
+2025,households,amount,2000000,central,2886,8682405429,,,,fitted
+2025,households,amount,5000000,central,604,4788892689,,,,fitted
+2025,households,amount,10000000,central,185,3134000000,,,,fitted
+2016,"individuals, declared to the 2016 levy",amount,1000000,central,5196,10874300000,,,,register of the levy's returns
+2016,"individuals, declared to the 2016 levy",amount,10000000,central,185,3134000000,,,,register of the levy's returns
+2016,"individuals, declared to the 2016 levy",amount,20000000,central,69,2015000000,,,,register of the levy's returns
+2016,"individuals, declared to the 2016 levy",amount,40000000,central,26,1158000000,,,,register of the levy's returns
+2016,"individuals, declared to the 2016 levy",amount,100000000,central,6,329000000,,,,register of the levy's returns

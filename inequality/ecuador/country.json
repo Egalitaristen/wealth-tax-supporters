@@ -1,0 +1,194 @@
+{
+  "code": "EC",
+  "name": "Ecuador",
+  "grade": "D",
+  "script": "ecuador_tenths",
+  "fitted_top": true,
+  "currency": "USD",
+  "unit": "adults",
+  "kind": "No Ecuadorian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2024–25 national income and expenditure survey, which records homes, land, vehicles, accounts and a year of loans, and national banking totals, split among adults",
+  "modelled": true,
+  "computed": true,
+  "split_note": "Every adult of 20 and over in a household holds an equal share of its wealth and debts. The richest 1% is a fitted curve that reaches the fortunes over USD 10 million declared for the 2016 levy on wealth.",
+  "source": "INEC, Household Income and Expenditure Survey (ENIGHUR) 2024–2025, and banking and tax totals (our model)",
+  "url": "https://www.ecuadorencifras.gob.ec/encuesta-nacional-de-ingresos-y-gastos-de-los-hogares-urbanos-y-rurales/",
+  "licence": "Source: Instituto Nacional de Estadística y Censos, CC BY 4.0. The model is ours, not theirs",
+  "definitions": {
+    "Homes": "Modelled from the rent the home would fetch",
+    "Bank deposits": "Modelled: people's totals spread as deposit accounts are by size",
+    "Debt": "National loan totals shared out by the repayments households report",
+    "Cars and household goods": "Vehicles at the typical price paid, less wear; household goods left out",
+    "Pensions": "Not counted, nor severance funds",
+    "Business shares": "A business of one's own, shares and funds not counted below the top 1%",
+    "Cash": "Not counted",
+    "Source type": "Model built on a household survey, its top fitted to a tax register"
+  },
+  "caveats": [
+    "This is a model, not a measurement, and our lowest grade. No survey asks what a home is worth, or how much is saved or owed.",
+    "Home values come from the rents owners estimate, at the ratio a small number of buyers in the survey paid.",
+    "The richest 1% is a curve up to the 185 people who declared over USD 10 million in 2016, at tax values. The model alone puts it at 12% of wealth, fitted 22%; with their holdings abroad, about 25%.",
+    "Debts to family and moneylenders, business loans and unpaid bills are not counted."
+  ],
+  "unit_names": {
+    "adults": "Adults, household split among all"
+  },
+  "unit_note": "WID has no Ecuadorian wealth data; its figures are averaged from other countries. Ours are a model of Ecuador's own households, per adult, with the top fitted to a tax register. Ranges are deep to shallow.",
+  "wid_note": "WID has no Ecuadorian wealth data: its Ecuador is averaged from other countries, mostly India, South Africa, the United States and Russia. Our figures are a model of Ecuador’s own households, per adult.",
+  "wid_imputation": true,
+  "low_head": "Model alone",
+  "list_head": "Register's fortunes only added",
+  "top_low_excess": true,
+  "top_excess": "billion",
+  "top_note": "Amounts are in US dollars, Ecuador's currency. The main figures replace the richest 1% with a curve that starts where the model's does and has as many adults above USD 10 million as the 2016 levy register (185, who declared USD 5.0bn held in Ecuador). The other columns keep the model alone, and add only those fortunes. Survey figures resting on fewer than 30 household records are not shown.",
+  "mapping": [
+    [
+      "Homes",
+      "Counted at market value",
+      "The rent the owner says they would pay, times 17.4, the ratio the survey's buyers paid",
+      "Estimated from rent",
+      "USD 2,130 an adult in the poorest tenth"
+    ],
+    [
+      "Further homes and premises, homes let or lent",
+      "Counted at market value",
+      "Those reported at the typical value nearby, the rest drawn among richer households",
+      "Partly shared out by assumption",
+      "USD 580 an adult in the poorest tenth"
+    ],
+    [
+      "Land, farmed or not",
+      "Counted at market value",
+      "Each plot at the middle price paid for a plot",
+      "One price for all plots",
+      "USD 310 an adult in the poorest tenth"
+    ],
+    [
+      "Cars, motorcycles and business vehicles",
+      "Counted",
+      "The middle price paid for the kind, less a tenth a year",
+      "Typical price, not market value",
+      "USD 840 an adult in the poorest tenth"
+    ],
+    [
+      "Bank and cooperative deposits",
+      "Counted",
+      "Individuals' totals, spread as cooperative accounts are by size",
+      "Shared out, not asked",
+      "USD 620 an adult in the poorest tenth"
+    ],
+    [
+      "Severance funds, pensions",
+      "Left out",
+      "Left out",
+      "None",
+      ""
+    ],
+    [
+      "Shares, bonds and funds",
+      "Counted",
+      "Not measured",
+      "Left out",
+      "Covered at the top only by the fitted curve"
+    ],
+    [
+      "Businesses of one's own, livestock and farm equipment",
+      "Counted",
+      "Not measured",
+      "Left out",
+      "The countryside is understated"
+    ],
+    [
+      "Consumer and social security personal loans",
+      "Debt",
+      "National totals shared by the repayments and loans households report",
+      "Shared out, not asked",
+      "USD 8,420 an adult in the poorest tenth"
+    ],
+    [
+      "Home loans",
+      "Debt",
+      "Banks, cooperatives and the social security bank, to those paying off a home and further owners",
+      "Shared out, partly drawn",
+      "USD 1,070 an adult in the poorest tenth"
+    ],
+    [
+      "Microcredit and business loans",
+      "Debt",
+      "Left out with the businesses they fund; counted in one end of the range",
+      "Left out",
+      "The bottom would be deeper"
+    ],
+    [
+      "Debts to family and moneylenders, unpaid bills",
+      "Debt",
+      "Not measured",
+      "Left out",
+      "The bottom would be deeper"
+    ],
+    [
+      "Unpaid tax",
+      "Debt, on record less write-offs",
+      "No total for individuals found",
+      "Left out",
+      "The bottom would be a little deeper"
+    ],
+    [
+      "Household goods",
+      "Left out",
+      "Left out",
+      "None",
+      ""
+    ],
+    [
+      "Unit",
+      "Adults, each with an equal share",
+      "Households",
+      "Split by us among adults of 20 and over",
+      ""
+    ],
+    [
+      "The very rich",
+      "Included",
+      "A household survey that barely reaches them",
+      "Fitted to the 2016 levy register",
+      "Richest 1% 12% to 22%"
+    ]
+  ],
+  "gaps": [
+    [
+      "Home values from sales",
+      "Values rest on guessed rents and 48 purchases",
+      "INEC, municipal cadastres"
+    ],
+    [
+      "Amounts saved and owed, household by household",
+      "Both are shared out",
+      "INEC"
+    ],
+    [
+      "Bank deposits by size and holder",
+      "The cooperative table stands in for banks; the banking supervisor's site did not load",
+      "Superintendencia de Bancos"
+    ],
+    [
+      "Wealth declarations by size, yearly",
+      "Individuals above a threshold declare their assets every year; no totals are published",
+      "Servicio de Rentas Internas"
+    ],
+    [
+      "The 2016 and 2022 levy returns by size and with holdings abroad",
+      "The top rests on a press account of one of them",
+      "Servicio de Rentas Internas"
+    ],
+    [
+      "Businesses of one's own and shares below the top 1%",
+      "The upper tenths are understated",
+      "INEC, Superintendencia de Compañías"
+    ],
+    [
+      "Unpaid tax owed by individuals",
+      "A debt left out",
+      "Servicio de Rentas Internas"
+    ]
+  ]
+}

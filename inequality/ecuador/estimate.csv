@@ -1,0 +1,225 @@
+year,unit,group,measure,step,deepest,central,shallowest
+2025,adults,tenth 1,amount,"Household survey model, split among adults",-5001,-5001,-5001
+2025,adults,tenth 1,amount,Homes valued higher or lower,-529,0,319
+2025,adults,tenth 1,amount,"Land priced higher or lower, or farm land left out",-265,0,151
+2025,adults,tenth 1,amount,Vehicles valued higher or lower,-269,0,309
+2025,adults,tenth 1,amount,Debts shared out differently,-1096,0,1020
+2025,adults,tenth 1,amount,Which loans count,-2180,0,1066
+2025,adults,tenth 1,amount,"Savings shared by account answers, not deposit sizes",0,0,921
+2025,adults,tenth 1,amount,People's share of bank deposits,-102,0,89
+2025,adults,tenth 1,amount,Rented homes held by fewer or more,-1214,0,438
+2025,adults,tenth 1,amount,Our estimate,-10656,-5001,-688
+2025,adults,tenth 1,percent of all net wealth,Our estimate,-5.512,-2.513,-0.338
+2025,adults,tenth 2,amount,"Household survey model, split among adults",85,85,85
+2025,adults,tenth 2,amount,Homes valued higher or lower,-55,0,12
+2025,adults,tenth 2,amount,"Land priced higher or lower, or farm land left out",-28,0,6
+2025,adults,tenth 2,amount,Vehicles valued higher or lower,-16,0,10
+2025,adults,tenth 2,amount,Debts shared out differently,-138,0,10
+2025,adults,tenth 2,amount,Which loans count,-153,0,17
+2025,adults,tenth 2,amount,"Savings shared by account answers, not deposit sizes",0,0,336
+2025,adults,tenth 2,amount,People's share of bank deposits,-19,0,17
+2025,adults,tenth 2,amount,Rented homes held by fewer or more,-97,0,54
+2025,adults,tenth 2,amount,Our estimate,-421,85,547
+2025,adults,tenth 2,percent of all net wealth,Our estimate,-0.212,0.043,0.274
+2025,adults,tenth 3,amount,"Household survey model, split among adults",1417,1417,1417
+2025,adults,tenth 3,amount,Homes valued higher or lower,-493,0,430
+2025,adults,tenth 3,amount,"Land priced higher or lower, or farm land left out",-386,0,138
+2025,adults,tenth 3,amount,Vehicles valued higher or lower,-203,0,243
+2025,adults,tenth 3,amount,Debts shared out differently,-68,0,220
+2025,adults,tenth 3,amount,Which loans count,-559,0,326
+2025,adults,tenth 3,amount,"Savings shared by account answers, not deposit sizes",0,0,1265
+2025,adults,tenth 3,amount,People's share of bank deposits,-128,0,112
+2025,adults,tenth 3,amount,Rented homes held by fewer or more,-670,0,1015
+2025,adults,tenth 3,amount,Our estimate,-1090,1417,5166
+2025,adults,tenth 3,percent of all net wealth,Our estimate,-0.555,0.712,2.548
+2025,adults,tenth 4,amount,"Household survey model, split among adults",4964,4964,4964
+2025,adults,tenth 4,amount,Homes valued higher or lower,-1254,0,1208
+2025,adults,tenth 4,amount,"Land priced higher or lower, or farm land left out",-707,0,312
+2025,adults,tenth 4,amount,Vehicles valued higher or lower,-206,0,277
+2025,adults,tenth 4,amount,Debts shared out differently,-132,0,178
+2025,adults,tenth 4,amount,Which loans count,-662,0,327
+2025,adults,tenth 4,amount,"Savings shared by account answers, not deposit sizes",0,0,898
+2025,adults,tenth 4,amount,People's share of bank deposits,-144,0,123
+2025,adults,tenth 4,amount,Rented homes held by fewer or more,-919,0,808
+2025,adults,tenth 4,amount,Our estimate,940,4964,9095
+2025,adults,tenth 4,percent of all net wealth,Our estimate,0.482,2.495,4.478
+2025,adults,tenth 5,amount,"Household survey model, split among adults",7941,7941,7941
+2025,adults,tenth 5,amount,Homes valued higher or lower,-1828,0,1862
+2025,adults,tenth 5,amount,"Land priced higher or lower, or farm land left out",-853,0,576
+2025,adults,tenth 5,amount,Vehicles valued higher or lower,-197,0,268
+2025,adults,tenth 5,amount,Debts shared out differently,-112,0,156
+2025,adults,tenth 5,amount,Which loans count,-647,0,348
+2025,adults,tenth 5,amount,"Savings shared by account answers, not deposit sizes",0,0,875
+2025,adults,tenth 5,amount,People's share of bank deposits,-179,0,170
+2025,adults,tenth 5,amount,Rented homes held by fewer or more,-1010,0,804
+2025,adults,tenth 5,amount,Our estimate,3115,7941,13000
+2025,adults,tenth 5,percent of all net wealth,Our estimate,1.604,3.991,6.371
+2025,adults,tenth 6,amount,"Household survey model, split among adults",11064,11064,11064
+2025,adults,tenth 6,amount,Homes valued higher or lower,-2478,0,2478
+2025,adults,tenth 6,amount,"Land priced higher or lower, or farm land left out",-873,0,623
+2025,adults,tenth 6,amount,Vehicles valued higher or lower,-191,0,269
+2025,adults,tenth 6,amount,Debts shared out differently,-80,0,126
+2025,adults,tenth 6,amount,Which loans count,-634,0,309
+2025,adults,tenth 6,amount,"Savings shared by account answers, not deposit sizes",0,0,762
+2025,adults,tenth 6,amount,People's share of bank deposits,-217,0,201
+2025,adults,tenth 6,amount,Rented homes held by fewer or more,-1202,0,750
+2025,adults,tenth 6,amount,Our estimate,5389,11064,16582
+2025,adults,tenth 6,percent of all net wealth,Our estimate,2.788,5.561,8.109
+2025,adults,tenth 7,amount,"Household survey model, split among adults",15193,15193,15193
+2025,adults,tenth 7,amount,Homes valued higher or lower,-3311,0,3267
+2025,adults,tenth 7,amount,"Land priced higher or lower, or farm land left out",-923,0,851
+2025,adults,tenth 7,amount,Vehicles valued higher or lower,-269,0,369
+2025,adults,tenth 7,amount,Debts shared out differently,-59,0,129
+2025,adults,tenth 7,amount,Which loans count,-745,0,384
+2025,adults,tenth 7,amount,"Savings shared by account answers, not deposit sizes",0,0,662
+2025,adults,tenth 7,amount,People's share of bank deposits,-357,0,318
+2025,adults,tenth 7,amount,Rented homes held by fewer or more,-1784,0,801
+2025,adults,tenth 7,amount,Our estimate,7745,15193,21974
+2025,adults,tenth 7,percent of all net wealth,Our estimate,4.043,7.635,10.679
+2025,adults,tenth 8,amount,"Household survey model, split among adults",21066,21066,21066
+2025,adults,tenth 8,amount,Homes valued higher or lower,-4364,0,4326
+2025,adults,tenth 8,amount,"Land priced higher or lower, or farm land left out",-929,0,1067
+2025,adults,tenth 8,amount,Vehicles valued higher or lower,-317,0,437
+2025,adults,tenth 8,amount,Debts shared out differently,-139,0,178
+2025,adults,tenth 8,amount,Which loans count,-912,0,467
+2025,adults,tenth 8,amount,"Savings shared by account answers, not deposit sizes",0,0,396
+2025,adults,tenth 8,amount,People's share of bank deposits,-641,0,582
+2025,adults,tenth 8,amount,Rented homes held by fewer or more,-2601,0,691
+2025,adults,tenth 8,amount,Our estimate,11163,21066,29210
+2025,adults,tenth 8,percent of all net wealth,Our estimate,5.904,10.587,14.103
+2025,adults,tenth 9,amount,"Household survey model, split among adults",32537,32537,32537
+2025,adults,tenth 9,amount,Homes valued higher or lower,-6544,0,6683
+2025,adults,tenth 9,amount,"Land priced higher or lower, or farm land left out",-832,0,1234
+2025,adults,tenth 9,amount,Vehicles valued higher or lower,-429,0,588
+2025,adults,tenth 9,amount,Debts shared out differently,-301,0,234
+2025,adults,tenth 9,amount,Which loans count,-1221,0,614
+2025,adults,tenth 9,amount,"Savings shared by account answers, not deposit sizes",-384,0,0
+2025,adults,tenth 9,amount,People's share of bank deposits,-1016,0,1058
+2025,adults,tenth 9,amount,Rented homes held by fewer or more,-4822,0,0
+2025,adults,tenth 9,amount,Our estimate,16988,32537,42948
+2025,adults,tenth 9,percent of all net wealth,Our estimate,9.261,16.352,20.511
+2025,adults,tenth 10,amount,"Household survey model, split among adults",88024,88024,88024
+2025,adults,tenth 10,amount,Declared fortunes over USD 10 million,4152,4152,4152
+2025,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",17534,17534,17534
+2025,adults,tenth 10,amount,Homes valued higher or lower,-15533,0,16132
+2025,adults,tenth 10,amount,"Land priced higher or lower, or farm land left out",-846,0,1203
+2025,adults,tenth 10,amount,Vehicles valued higher or lower,-644,0,889
+2025,adults,tenth 10,amount,Debts shared out differently,-1538,0,595
+2025,adults,tenth 10,amount,Which loans count,-2058,0,1001
+2025,adults,tenth 10,amount,"Savings shared by account answers, not deposit sizes",-5732,0,0
+2025,adults,tenth 10,amount,People's share of bank deposits,-4189,0,4312
+2025,adults,tenth 10,amount,Rented homes held by fewer or more,-12820,0,8166
+2025,adults,tenth 10,amount,Our estimate,66350,109710,142008
+2025,adults,tenth 10,percent of all net wealth,Our estimate,42.638,55.138,61.403
+2025,households,tenth 1,amount,Household survey model,-10963,-10963,-10963
+2025,households,tenth 1,amount,Homes valued higher or lower,-1137,0,677
+2025,households,tenth 1,amount,"Land priced higher or lower, or farm land left out",-560,0,319
+2025,households,tenth 1,amount,Vehicles valued higher or lower,-574,0,659
+2025,households,tenth 1,amount,Debts shared out differently,-2409,0,2254
+2025,households,tenth 1,amount,Which loans count,-4714,0,2315
+2025,households,tenth 1,amount,"Savings shared by account answers, not deposit sizes",0,0,1996
+2025,households,tenth 1,amount,People's share of bank deposits,-217,0,189
+2025,households,tenth 1,amount,Rented homes held by fewer or more,-2633,0,936
+2025,households,tenth 1,amount,Our estimate,-23207,-10963,-1618
+2025,households,tenth 1,percent of all net wealth,Our estimate,-5.564,-2.553,-0.369
+2025,households,tenth 2,amount,Household survey model,59,59,59
+2025,households,tenth 2,amount,Homes valued higher or lower,-123,0,36
+2025,households,tenth 2,amount,"Land priced higher or lower, or farm land left out",-68,0,18
+2025,households,tenth 2,amount,Vehicles valued higher or lower,-43,0,32
+2025,households,tenth 2,amount,Debts shared out differently,-540,0,22
+2025,households,tenth 2,amount,Which loans count,-374,0,45
+2025,households,tenth 2,amount,"Savings shared by account answers, not deposit sizes",0,0,259
+2025,households,tenth 2,amount,People's share of bank deposits,-30,0,26
+2025,households,tenth 2,amount,Rented homes held by fewer or more,-211,0,71
+2025,households,tenth 2,amount,Our estimate,-1330,59,568
+2025,households,tenth 2,percent of all net wealth,Our estimate,-0.311,0.014,0.132
+2025,households,tenth 3,amount,Household survey model,936,936,936
+2025,households,tenth 3,amount,Homes valued higher or lower,-376,0,374
+2025,households,tenth 3,amount,"Land priced higher or lower, or farm land left out",-351,0,139
+2025,households,tenth 3,amount,Vehicles valued higher or lower,-238,0,315
+2025,households,tenth 3,amount,Debts shared out differently,-131,0,232
+2025,households,tenth 3,amount,Which loans count,-485,0,407
+2025,households,tenth 3,amount,"Savings shared by account answers, not deposit sizes",0,0,2345
+2025,households,tenth 3,amount,People's share of bank deposits,-114,0,108
+2025,households,tenth 3,amount,Rented homes held by fewer or more,-524,0,1902
+2025,households,tenth 3,amount,Our estimate,-1283,936,6758
+2025,households,tenth 3,percent of all net wealth,Our estimate,-0.3,0.218,1.553
+2025,households,tenth 4,amount,Household survey model,8616,8616,8616
+2025,households,tenth 4,amount,Homes valued higher or lower,-2225,0,1980
+2025,households,tenth 4,amount,"Land priced higher or lower, or farm land left out",-1446,0,502
+2025,households,tenth 4,amount,Vehicles valued higher or lower,-560,0,691
+2025,households,tenth 4,amount,Debts shared out differently,-424,0,531
+2025,households,tenth 4,amount,Which loans count,-1520,0,678
+2025,households,tenth 4,amount,"Savings shared by account answers, not deposit sizes",0,0,2092
+2025,households,tenth 4,amount,People's share of bank deposits,-337,0,308
+2025,households,tenth 4,amount,Rented homes held by fewer or more,-2135,0,2219
+2025,households,tenth 4,amount,Our estimate,-31,8616,17617
+2025,households,tenth 4,percent of all net wealth,Our estimate,-0.007,2.007,4.019
+2025,households,tenth 5,amount,Household survey model,16976,16976,16976
+2025,households,tenth 5,amount,Homes valued higher or lower,-4152,0,4102
+2025,households,tenth 5,amount,"Land priced higher or lower, or farm land left out",-2499,0,1311
+2025,households,tenth 5,amount,Vehicles valued higher or lower,-383,0,538
+2025,households,tenth 5,amount,Debts shared out differently,-557,0,501
+2025,households,tenth 5,amount,Which loans count,-1671,0,788
+2025,households,tenth 5,amount,"Savings shared by account answers, not deposit sizes",0,0,1587
+2025,households,tenth 5,amount,People's share of bank deposits,-393,0,288
+2025,households,tenth 5,amount,Rented homes held by fewer or more,-2385,0,1847
+2025,households,tenth 5,amount,Our estimate,4936,16976,27938
+2025,households,tenth 5,percent of all net wealth,Our estimate,1.183,3.953,6.344
+2025,households,tenth 6,amount,Household survey model,23749,23749,23749
+2025,households,tenth 6,amount,Homes valued higher or lower,-5348,0,5590
+2025,households,tenth 6,amount,"Land priced higher or lower, or farm land left out",-1917,0,1870
+2025,households,tenth 6,amount,Vehicles valued higher or lower,-378,0,516
+2025,households,tenth 6,amount,Debts shared out differently,-249,0,413
+2025,households,tenth 6,amount,Which loans count,-1203,0,734
+2025,households,tenth 6,amount,"Savings shared by account answers, not deposit sizes",0,0,1941
+2025,households,tenth 6,amount,People's share of bank deposits,-319,0,377
+2025,households,tenth 6,amount,Rented homes held by fewer or more,-1973,0,2218
+2025,households,tenth 6,amount,Our estimate,12362,23749,37408
+2025,households,tenth 6,percent of all net wealth,Our estimate,2.958,5.531,8.444
+2025,households,tenth 7,amount,Household survey model,33172,33172,33172
+2025,households,tenth 7,amount,Homes valued higher or lower,-7532,0,7576
+2025,households,tenth 7,amount,"Land priced higher or lower, or farm land left out",-2215,0,1999
+2025,households,tenth 7,amount,Vehicles valued higher or lower,-548,0,754
+2025,households,tenth 7,amount,Debts shared out differently,-201,0,263
+2025,households,tenth 7,amount,Which loans count,-1578,0,800
+2025,households,tenth 7,amount,"Savings shared by account answers, not deposit sizes",0,0,1684
+2025,households,tenth 7,amount,People's share of bank deposits,-473,0,431
+2025,households,tenth 7,amount,Rented homes held by fewer or more,-3143,0,2180
+2025,households,tenth 7,amount,Our estimate,17482,33172,48859
+2025,households,tenth 7,percent of all net wealth,Our estimate,4.226,7.725,10.977
+2025,households,tenth 8,amount,Household survey model,46648,46648,46648
+2025,households,tenth 8,amount,Homes valued higher or lower,-10054,0,9723
+2025,households,tenth 8,amount,"Land priced higher or lower, or farm land left out",-1950,0,2249
+2025,households,tenth 8,amount,Vehicles valued higher or lower,-739,0,1020
+2025,households,tenth 8,amount,Debts shared out differently,-322,0,334
+2025,households,tenth 8,amount,Which loans count,-1978,0,997
+2025,households,tenth 8,amount,"Savings shared by account answers, not deposit sizes",0,0,1403
+2025,households,tenth 8,amount,People's share of bank deposits,-1255,0,1150
+2025,households,tenth 8,amount,Rented homes held by fewer or more,-5056,0,2134
+2025,households,tenth 8,amount,Our estimate,25294,46648,65658
+2025,households,tenth 8,percent of all net wealth,Our estimate,6.199,10.864,14.643
+2025,households,tenth 9,amount,Household survey model,72983,72983,72983
+2025,households,tenth 9,amount,Homes valued higher or lower,-15047,0,15118
+2025,households,tenth 9,amount,"Land priced higher or lower, or farm land left out",-1759,0,2662
+2025,households,tenth 9,amount,Vehicles valued higher or lower,-1047,0,1440
+2025,households,tenth 9,amount,Debts shared out differently,-799,0,629
+2025,households,tenth 9,amount,Which loans count,-3070,0,1527
+2025,households,tenth 9,amount,"Savings shared by account answers, not deposit sizes",0,0,165
+2025,households,tenth 9,amount,People's share of bank deposits,-2356,0,2222
+2025,households,tenth 9,amount,Rented homes held by fewer or more,-10461,0,533
+2025,households,tenth 9,amount,Our estimate,38444,72983,97279
+2025,households,tenth 9,percent of all net wealth,Our estimate,9.737,16.998,21.444
+2025,households,tenth 10,amount,Household survey model,197462,197462,197462
+2025,households,tenth 10,amount,Declared fortunes over USD 10 million,9126,9126,9126
+2025,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",30630,30630,30630
+2025,households,tenth 10,amount,Homes valued higher or lower,-33974,0,35502
+2025,households,tenth 10,amount,"Land priced higher or lower, or farm land left out",-1768,0,2470
+2025,households,tenth 10,amount,Vehicles valued higher or lower,-1516,0,2065
+2025,households,tenth 10,amount,Debts shared out differently,-3421,0,1635
+2025,households,tenth 10,amount,Which loans count,-4884,0,2394
+2025,households,tenth 10,amount,"Savings shared by account answers, not deposit sizes",-13482,0,0
+2025,households,tenth 10,amount,People's share of bank deposits,-9861,0,10246
+2025,households,tenth 10,amount,Rented homes held by fewer or more,-31124,0,15107
+2025,households,tenth 10,amount,Our estimate,137188,237218,306637
+2025,households,tenth 10,percent of all net wealth,Our estimate,41.65,55.243,61.471

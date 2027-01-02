@@ -265,14 +265,13 @@ def peru():
 
 
 def ecuador():
-    """Ecuador has no survey of household wealth: tenths of net worth that scripts/ecuador_tenths.py models from INEC's household income and
-    expenditure survey (ENIGHUR 2024-2025) and national banking totals (inequality/ecuador/figures.csv). The records are not in the repository."""
-    with open(OUT.parent / "ecuador" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ENIGHUR-2025"}
-    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-    for t in range(1, 11):
-        yield row("ecuador", 2025, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
-                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+    """Ecuador has no survey of household wealth: tenths of adults that scripts/ecuador_tenths.py takes from the model scripts/enighur_tenths.py
+    builds on INEC's household survey (ENIGHUR 2024-2025), national banking totals and the deposit table (inequality/ecuador/figures.csv). The
+    records are not in the repository."""
+    import ecuador_tenths
+    for year, tenths in ecuador_tenths.results(ecuador_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("ecuador", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def thailand():

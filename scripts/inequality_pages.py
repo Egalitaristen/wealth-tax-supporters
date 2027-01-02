@@ -75,7 +75,8 @@ def parts(slug, net_by_tenth, unit="households", beyond=0):
         # some files give both a total and its parts (bank debt and the loans in it): keep the set that adds up
         options = [debts, {k: v for k, v in debts.items() if k in ("bank debt", "overdue debt")}, {k: v for k, v in debts.items() if k != "bank debt"}]
         owed = min(options, key=lambda d: abs(total - sum(d.values()) - net_by_tenth[t - 1]))
-        if abs(total - sum(owed.values()) - net_by_tenth[t - 1]) > max(abs(net_by_tenth[t - 1]) * 0.05, total * 0.02, 5):
+        # an estimate's mean is rounded to the hundred, which on a tenth that holds next to nothing is more than any share of it
+        if abs(total - sum(owed.values()) - net_by_tenth[t - 1]) > max(abs(net_by_tenth[t - 1]) * 0.05, total * 0.02, 51):
             raise SystemExit(f"inequality: {slug} tenth {t}: assets less debts do not make its net worth")
         of = lambda *names: sum(assets.get(n, 0) for n in names)
         homes, savings, vehicles = of("home"), of("savings", "abroad"), of("vehicles")

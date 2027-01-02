@@ -1,5 +1,6 @@
 """Adds to a country's figures.csv WID's figure for it rebuilt, for countries where WID has no wealth data. The models' own rows are written by
-the other scripts (pof_tenths.py for Brazil, eph_tenths.py for Argentina, ecv_tenths.py for Colombia, efh_tenths.py for Chile, enaho_tenths.py for Peru).
+the other scripts (pof_tenths.py for Brazil, eph_tenths.py for Argentina, ecv_tenths.py for Colombia, efh_tenths.py for Chile, enaho_tenths.py for Peru, enighur_tenths.py for
+Ecuador).
 
 WID averages the countries where it has data, by how close their pre-tax income inequality is to the country's, and moves the top up for
 billionaires (scripts/dossier_mexico.py, impute). The folder holds two exports from wid.world/data, as for Mexico: wid_wealth.zip (net wealth
@@ -15,7 +16,7 @@ from pathlib import Path
 from dossier_mexico import impute, wid_export
 
 ROOT = Path(__file__).resolve().parent.parent / "inequality"
-CODES = {"argentina": "AR", "brazil": "BR", "chile": "CL", "colombia": "CO", "peru": "PE"}
+CODES = {"argentina": "AR", "brazil": "BR", "chile": "CL", "colombia": "CO", "ecuador": "EC", "peru": "PE"}
 YEARS = {"chile": (2024,)}  # the latest year of ours, where it is not 2025
 
 
