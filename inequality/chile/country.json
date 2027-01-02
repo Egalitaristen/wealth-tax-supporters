@@ -1,0 +1,65 @@
+{
+ "code": "CL",
+ "name": "Chile",
+ "grade": "B",
+ "script": "chile_tenths",
+ "currency": "CLP",
+ "unit": "adults",
+ "kind": "A sample survey of urban households, split among adults from its records, with the very rich added from the Forbes list and a fitted curve",
+ "computed": true,
+ "converted": true,
+ "source_unit": "households",
+ "split_note": "Every adult of 20 and over in a household holds an equal share of its wealth and debts. Half of the fixed-income savings of the two poorest tenths is taken out as voluntary pensions, and half the debt the survey misses added. The survey cannot reach the very rich: the Forbes billionaires are added, and a fitted curve stands for the fortunes between.",
+ "source": "Banco Central de Chile, Encuesta Financiera de Hogares 2007 to 2024 (our tabulation of the public records), with the Forbes list",
+ "url": "https://www.bcentral.cl/areas/encuestas-economicas/encuesta-financiera-de-hogares",
+ "licence": "The bank allows the records for research only; only totals and averages are published here",
+ "definitions": {
+  "Homes": "Counted, at the value the household reports",
+  "Bank deposits": "Counted",
+  "Debt": "Home loans, cards, consumer, car, student and other debts the household reports",
+  "Cars and household goods": "Vehicles counted; household goods not asked",
+  "Pensions": "Compulsory pension accounts not counted; voluntary pension savings counted by the source, taken out of our figures by assumption",
+  "Business shares": "Shares, funds and holdings in firms counted; farm and industrial equipment counted from 2014",
+  "Cash": "Money kept in current accounts counted from 2014",
+  "Source type": "Sample survey, with a rich list"
+ },
+ "caveats": [
+  "Urban households only.",
+  "The top is partly a model. In 2024 the survey alone puts the richest 1% of adults at 17%, with the listed billionaires added 22%, and with the fitted curve 35%.",
+  "Voluntary pension savings are not published apart from other fixed-income savings. How much of them to take out is our assumption.",
+  "Lenders' totals and survey answers are not counted the same way, so the deepest case for missed loans is an outer bound."
+ ],
+ "unit_names": {
+  "adults": "Adults, household split among all"
+ },
+ "unit_note": "WID's figures for Chile are averaged from other countries. Ours are Chile's own survey households, per adult, with the top fitted to the Forbes list. Ranges are deep to shallow.",
+ "wid_note": "WID has no Chilean wealth data: its Chile is averaged from other countries, mostly South Africa and India. Our figures are from Chile's own household survey, per adult.",
+ "wid_imputation": true,
+ "series": true,
+ "low_head": "Survey alone",
+ "list_head": "Listed fortunes only added",
+ "top_low_excess": true,
+ "top_note": "Amounts are in pesos of the survey year. The main figures replace the survey's richest 1% with a curve that starts where it does and has as many households above USD 1bn as the Forbes list (for 2024, the April 2025 list: five entries, USD 35.1bn). The other columns keep the survey alone, and add only the listed fortunes. Survey figures resting on fewer than 30 household records are not shown.",
+ "mapping": [
+  ["Homes and other property", "Counted at market value", "Counted as the household reports", "None", ""],
+  ["Cars and other vehicles", "Counted", "Counted", "None", ""],
+  ["Farm and industrial equipment, animals", "Counted", "Counted with art under other real assets from 2014; not in 2007 and 2011", "Art cannot be separated", "Negligible at the bottom"],
+  ["Deposits, shares and funds", "Counted", "Counted; money in current accounts only from 2014", "2007 and 2011 leave current accounts out", "Small"],
+  ["Compulsory pension accounts", "Left out", "Not counted", "None", ""],
+  ["Voluntary pension savings and savings insurance", "Left out", "Counted in fixed-income savings", "We take out an assumed half", "Poorest two tenths only"],
+  ["Household goods", "Left out", "Not asked", "None", ""],
+  ["Debts", "Deducted in full", "As households report them", "Lenders show more", "We add part of the gap, poorest two tenths"],
+  ["Unpaid tax", "Deducted", "Not asked", "No total read", "Not added"],
+  ["Coverage", "All households", "Urban households", "Rural households missing", "Unknown"],
+  ["Unit", "Adults, each with an equal share", "Households", "Split by us from the members' ages", ""],
+  ["The very rich", "Included", "Sampled more heavily, but no billionaire", "Fitted to the Forbes list", "Richest 1% of adults 17% to 35% in 2024"]
+ ],
+ "gaps": [
+  ["Rural households", "Not surveyed", "Banco Central de Chile"],
+  ["Who owes the debt the survey misses", "The largest step in our estimate", "Comisión para el Mercado Financiero, credit registers"],
+  ["Voluntary pension savings apart from other fixed income", "The pension step is assumed", "Banco Central de Chile, Superintendencia de Pensiones"],
+  ["Unpaid tax of individuals", "A debt left out", "Tesorería General de la República"],
+  ["Tax records of wealth", "The top rests on a fitted curve", "Servicio de Impuestos Internos"],
+  ["Forbes' own tables for 2007 to 2017", "Read in press reports, which differ in places", "Forbes"]
+ ]
+}

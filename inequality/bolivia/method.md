@@ -6,15 +6,15 @@ rebuilds our figures; `check.py` verifies them.
 
 | Bolivianos per household, 2016 | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -32,500 | **-17,200** | +2,100 |
+| Poorest tenth | -30,700 | **-17,200** | +2,100 |
 | Second tenth | -4,400 | **+200** | +3,500 |
 
-As a share of all net wealth the poorest tenth holds **-1.29%** (-2.43% to +0.16%).
+As a share of all net wealth the poorest tenth holds **-1.29%** (-2.31% to +0.16%).
 
 ## The steps
 
 1. **The shape, borrowed.** For Argentina, Brazil, Chile, Colombia, Ecuador, Mexico, Peru and Uruguay we take our own estimate of each tenth
-   as a share of all net wealth. The poorest tenth runs from -2.43% (Chile) to -0.33% (Argentina), median -1.29%.
+   as a share of all net wealth. The poorest tenth runs from -2.31% (Ecuador) to -0.33% (Argentina), median -1.29%.
 2. **A ceiling from Bolivia.** The study's poorest tenth has assets of about BOB 3,600 an adult, three quarters of them household goods, which
    our standard leaves out. What is left, about BOB 900, is the most its net wealth can be: +0.16% of all wealth. That is the shallow end.
 3. **The average household.** The study's mean assets are BOB 71,400 an adult; taking out household goods (19% of the total) and counting 2.3
@@ -26,7 +26,7 @@ As a share of all net wealth the poorest tenth holds **-1.29%** (-2.43% to +0.16
 ## Why it could be wrong
 
 - **The money figures are probably too large.** The average counts assets before debts, so net wealth, and with it each tenth, is smaller.
-- The neighbours' own tenths are mostly models, and they differ more than sevenfold.
+- The neighbours' own tenths are mostly models, and they differ about sevenfold.
 - Vehicles are grouped with household goods in the study and left out with them.
 - The study's charts are read to within about BOB 3,000 a percentile, and its figures do not all agree with each other (its chart gives a mean
   about a quarter above its table).
