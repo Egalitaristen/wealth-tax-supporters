@@ -1,0 +1,57 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2024,adults,group,top 10%,low,9383612,,47.41,37924368,,"survey, fitted within its richest 1%"
+2024,adults,group,top 5%,low,4691806,,32.93,58299024,,"survey, fitted within its richest 1%"
+2024,adults,group,top 1%,low,938361,,12.75,125859440,,"survey, fitted within its richest 1%"
+2024,adults,amount,50000000,low,6153744,268174824057837,,,,"survey, fitted within its richest 1%"
+2024,adults,amount,100000000,low,1601116,106113732854470,,,,"survey, fitted within its richest 1%"
+2024,adults,amount,200000000,low,280277,35278241023876,,,,"survey, fitted within its richest 1%"
+2024,adults,amount,500000000,low,26280,8240338791837,,,,"survey, fitted within its richest 1%"
+2024,adults,group,top 10%,central,9383612,,53.76,37924368,,"survey, with the richest 1% fitted"
+2024,adults,group,top 5%,central,4691806,,41.03,58299024,,"survey, with the richest 1% fitted"
+2024,adults,group,top 1%,central,938361,,23.29,125859440,,"survey, with the richest 1% fitted"
+2024,adults,group,top 0.1%,central,93836,,11.85,631019991,,fitted
+2024,adults,group,top 0.01%,central,9384,,6.11,3166272914,,fitted
+2024,adults,amount,50000000,central,6153744,475673025732524,,,,"survey, with the richest 1% fitted"
+2024,adults,amount,100000000,central,1601116,313611934529218,,,,"survey, with the richest 1% fitted"
+2024,adults,amount,200000000,central,484581,232238745757368,,,,fitted
+2024,adults,amount,500000000,central,131014,158791920527938,,,,fitted
+2024,adults,amount,1000000000,central,48675,119514946515660,,,,fitted
+2024,adults,amount,5000000000,central,4889,62873648587584,,,,fitted
+2024,adults,amount,10000000000,central,1821,48200136210152,,,,fitted
+2024,adults,amount,50000000000,central,183,27039490380011,,,,fitted
+2024,adults,amount,100000000000,central,100,21136000000000,,,,fitted
+2024,adults,group,top 10%,list,9383612,,48.47,37924368,,survey plus the Forbes 50
+2024,adults,group,top 5%,list,4691806,,34.28,58299024,,survey plus the Forbes 50
+2024,adults,group,top 1%,list,938361,,14.51,125859440,,survey plus the Forbes 50
+2024,adults,amount,50000000,list,6153844,299305824057837,,,,survey plus the Forbes 50
+2024,adults,amount,100000000,list,1601216,137239732854470,,,,survey plus the Forbes 50
+2024,adults,amount,200000000,list,280377,66394241023876,,,,survey plus the Forbes 50
+2024,adults,amount,500000000,list,26380,39326338791837,,,,survey plus the Forbes 50
+2024,households,group,top 10%,low,5127735,,46.51,72884974,,survey group published by the Statistics Bureau
+2024,households,group,top 5%,low,2563868,,31.68,106161858,,survey group published by the Statistics Bureau
+2024,households,group,top 1%,low,512774,,12.23,221713611,,survey group published by the Statistics Bureau
+2024,households,amount,50000000,low,9037633,484950677244797,,,,"survey, fitted within its richest 1%"
+2024,households,amount,100000000,low,2897170,222844022440353,,,,"survey, fitted within its richest 1%"
+2024,households,amount,200000000,low,628148,83252081839411,,,,"survey, fitted within its richest 1%"
+2024,households,amount,500000000,low,62124,19529077698460,,,,"survey, fitted within its richest 1%"
+2024,households,group,top 10%,central,5127735,,53.02,72884974,,"survey, with the richest 1% fitted"
+2024,households,group,top 5%,central,2563868,,39.99,106161858,,"survey, with the richest 1% fitted"
+2024,households,group,top 1%,central,512774,,22.91,221894724,,"survey, with the richest 1% fitted"
+2024,households,group,top 0.1%,central,51277,,11.83,1130929054,,fitted
+2024,households,group,top 0.01%,central,5128,,6.17,5763997016,,fitted
+2024,households,amount,50000000,central,9037633,694004927178774,,,,"survey, with the richest 1% fitted"
+2024,households,amount,100000000,central,2897170,431898272374150,,,,"survey, with the richest 1% fitted"
+2024,households,amount,200000000,central,628148,292306331772847,,,,"survey, with the richest 1% fitted"
+2024,households,amount,500000000,central,162391,201505435966716,,,,fitted
+2024,households,amount,1000000000,central,61010,152553817004621,,,,fitted
+2024,households,amount,5000000000,central,6276,80876847421544,,,,fitted
+2024,households,amount,10000000000,central,2353,61984010759536,,,,fitted
+2024,households,amount,50000000000,central,242,34320334584186,,,,fitted
+2024,households,amount,100000000000,central,91,27028649692239,,,,fitted
+2024,households,group,top 10%,list,5127735,,47.59,72884974,,survey plus the Forbes 50
+2024,households,group,top 5%,list,2563868,,33.06,106161858,,survey plus the Forbes 50
+2024,households,group,top 1%,list,512774,,14.01,221713611,,survey plus the Forbes 50
+2024,households,amount,50000000,list,9037683,516084177244797,,,,survey plus the Forbes 50
+2024,households,amount,100000000,list,2897220,253975022440353,,,,survey plus the Forbes 50
+2024,households,amount,200000000,list,628198,114378081839411,,,,survey plus the Forbes 50
+2024,households,amount,500000000,list,62174,50640077698460,,,,survey plus the Forbes 50

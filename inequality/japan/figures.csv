@@ -1,165 +1,527 @@
-table,year,group,item,measure,value
-ESTAT-4-21-2,2024,all,net financial assets,"mean per household, thousand yen",10530
-ESTAT-4-21-2,2024,1,net financial assets,"mean per household, thousand yen",-12219
-ESTAT-4-21-2,2024,2,net financial assets,"mean per household, thousand yen",-891
-ESTAT-4-21-2,2024,3,net financial assets,"mean per household, thousand yen",-700
-ESTAT-4-21-2,2024,4,net financial assets,"mean per household, thousand yen",129
-ESTAT-4-21-2,2024,5,net financial assets,"mean per household, thousand yen",2530
-ESTAT-4-21-2,2024,6,net financial assets,"mean per household, thousand yen",5263
-ESTAT-4-21-2,2024,7,net financial assets,"mean per household, thousand yen",9686
-ESTAT-4-21-2,2024,8,net financial assets,"mean per household, thousand yen",15251
-ESTAT-4-21-2,2024,9,net financial assets,"mean per household, thousand yen",25108
-ESTAT-4-21-2,2024,10,net financial assets,"mean per household, thousand yen",61142
-ESTAT-4-21-2,2024,all,financial assets,"mean per household, thousand yen",15272
-ESTAT-4-21-2,2024,1,financial assets,"mean per household, thousand yen",1672
-ESTAT-4-21-2,2024,2,financial assets,"mean per household, thousand yen",974
-ESTAT-4-21-2,2024,3,financial assets,"mean per household, thousand yen",3199
-ESTAT-4-21-2,2024,4,financial assets,"mean per household, thousand yen",5002
-ESTAT-4-21-2,2024,5,financial assets,"mean per household, thousand yen",6732
-ESTAT-4-21-2,2024,6,financial assets,"mean per household, thousand yen",9426
-ESTAT-4-21-2,2024,7,financial assets,"mean per household, thousand yen",13229
-ESTAT-4-21-2,2024,8,financial assets,"mean per household, thousand yen",18640
-ESTAT-4-21-2,2024,9,financial assets,"mean per household, thousand yen",28552
-ESTAT-4-21-2,2024,10,financial assets,"mean per household, thousand yen",65293
-ESTAT-4-21-2,2024,all,deposits,"mean per household, thousand yen",9188
-ESTAT-4-21-2,2024,1,deposits,"mean per household, thousand yen",962
-ESTAT-4-21-2,2024,2,deposits,"mean per household, thousand yen",708
-ESTAT-4-21-2,2024,3,deposits,"mean per household, thousand yen",2228
-ESTAT-4-21-2,2024,4,deposits,"mean per household, thousand yen",3385
-ESTAT-4-21-2,2024,5,deposits,"mean per household, thousand yen",4533
-ESTAT-4-21-2,2024,6,deposits,"mean per household, thousand yen",6548
-ESTAT-4-21-2,2024,7,deposits,"mean per household, thousand yen",8872
-ESTAT-4-21-2,2024,8,deposits,"mean per household, thousand yen",12365
-ESTAT-4-21-2,2024,9,deposits,"mean per household, thousand yen",18080
-ESTAT-4-21-2,2024,10,deposits,"mean per household, thousand yen",34203
-ESTAT-4-21-2,2024,all,life and other insurance,"mean per household, thousand yen",2441
-ESTAT-4-21-2,2024,1,life and other insurance,"mean per household, thousand yen",420
-ESTAT-4-21-2,2024,2,life and other insurance,"mean per household, thousand yen",187
-ESTAT-4-21-2,2024,3,life and other insurance,"mean per household, thousand yen",594
-ESTAT-4-21-2,2024,4,life and other insurance,"mean per household, thousand yen",916
-ESTAT-4-21-2,2024,5,life and other insurance,"mean per household, thousand yen",1276
-ESTAT-4-21-2,2024,6,life and other insurance,"mean per household, thousand yen",1745
-ESTAT-4-21-2,2024,7,life and other insurance,"mean per household, thousand yen",2334
-ESTAT-4-21-2,2024,8,life and other insurance,"mean per household, thousand yen",3150
-ESTAT-4-21-2,2024,9,life and other insurance,"mean per household, thousand yen",4565
-ESTAT-4-21-2,2024,10,life and other insurance,"mean per household, thousand yen",9220
-ESTAT-4-21-2,2024,all,securities,"mean per household, thousand yen",3478
-ESTAT-4-21-2,2024,1,securities,"mean per household, thousand yen",267
-ESTAT-4-21-2,2024,2,securities,"mean per household, thousand yen",73
-ESTAT-4-21-2,2024,3,securities,"mean per household, thousand yen",334
-ESTAT-4-21-2,2024,4,securities,"mean per household, thousand yen",653
-ESTAT-4-21-2,2024,5,securities,"mean per household, thousand yen",770
-ESTAT-4-21-2,2024,6,securities,"mean per household, thousand yen",1047
-ESTAT-4-21-2,2024,7,securities,"mean per household, thousand yen",1838
-ESTAT-4-21-2,2024,8,securities,"mean per household, thousand yen",2892
-ESTAT-4-21-2,2024,9,securities,"mean per household, thousand yen",5551
-ESTAT-4-21-2,2024,10,securities,"mean per household, thousand yen",21353
-ESTAT-4-21-2,2024,all,other financial assets,"mean per household, thousand yen",165
-ESTAT-4-21-2,2024,1,other financial assets,"mean per household, thousand yen",23
-ESTAT-4-21-2,2024,2,other financial assets,"mean per household, thousand yen",7
-ESTAT-4-21-2,2024,3,other financial assets,"mean per household, thousand yen",44
-ESTAT-4-21-2,2024,4,other financial assets,"mean per household, thousand yen",49
-ESTAT-4-21-2,2024,5,other financial assets,"mean per household, thousand yen",153
-ESTAT-4-21-2,2024,6,other financial assets,"mean per household, thousand yen",86
-ESTAT-4-21-2,2024,7,other financial assets,"mean per household, thousand yen",185
-ESTAT-4-21-2,2024,8,other financial assets,"mean per household, thousand yen",234
-ESTAT-4-21-2,2024,9,other financial assets,"mean per household, thousand yen",355
-ESTAT-4-21-2,2024,10,other financial assets,"mean per household, thousand yen",517
-ESTAT-4-21-2,2024,all,"annuity savings, listed again","mean per household, thousand yen",526
-ESTAT-4-21-2,2024,1,"annuity savings, listed again","mean per household, thousand yen",71
-ESTAT-4-21-2,2024,2,"annuity savings, listed again","mean per household, thousand yen",31
-ESTAT-4-21-2,2024,3,"annuity savings, listed again","mean per household, thousand yen",98
-ESTAT-4-21-2,2024,4,"annuity savings, listed again","mean per household, thousand yen",201
-ESTAT-4-21-2,2024,5,"annuity savings, listed again","mean per household, thousand yen",242
-ESTAT-4-21-2,2024,6,"annuity savings, listed again","mean per household, thousand yen",326
-ESTAT-4-21-2,2024,7,"annuity savings, listed again","mean per household, thousand yen",482
-ESTAT-4-21-2,2024,8,"annuity savings, listed again","mean per household, thousand yen",604
-ESTAT-4-21-2,2024,9,"annuity savings, listed again","mean per household, thousand yen",1082
-ESTAT-4-21-2,2024,10,"annuity savings, listed again","mean per household, thousand yen",2122
-ESTAT-4-21-2,2024,all,debt,"mean per household, thousand yen",4742
-ESTAT-4-21-2,2024,1,debt,"mean per household, thousand yen",13891
-ESTAT-4-21-2,2024,2,debt,"mean per household, thousand yen",1865
-ESTAT-4-21-2,2024,3,debt,"mean per household, thousand yen",3899
-ESTAT-4-21-2,2024,4,debt,"mean per household, thousand yen",4873
-ESTAT-4-21-2,2024,5,debt,"mean per household, thousand yen",4202
-ESTAT-4-21-2,2024,6,debt,"mean per household, thousand yen",4163
-ESTAT-4-21-2,2024,7,debt,"mean per household, thousand yen",3544
-ESTAT-4-21-2,2024,8,debt,"mean per household, thousand yen",3389
-ESTAT-4-21-2,2024,9,debt,"mean per household, thousand yen",3443
-ESTAT-4-21-2,2024,10,debt,"mean per household, thousand yen",4152
-ESTAT-4-21-2,2024,all,debt for homes and land,"mean per household, thousand yen",4146
-ESTAT-4-21-2,2024,1,debt for homes and land,"mean per household, thousand yen",11474
-ESTAT-4-21-2,2024,2,debt for homes and land,"mean per household, thousand yen",1632
-ESTAT-4-21-2,2024,3,debt for homes and land,"mean per household, thousand yen",3480
-ESTAT-4-21-2,2024,4,debt for homes and land,"mean per household, thousand yen",4495
-ESTAT-4-21-2,2024,5,debt for homes and land,"mean per household, thousand yen",3880
-ESTAT-4-21-2,2024,6,debt for homes and land,"mean per household, thousand yen",3824
-ESTAT-4-21-2,2024,7,debt for homes and land,"mean per household, thousand yen",3221
-ESTAT-4-21-2,2024,8,debt for homes and land,"mean per household, thousand yen",3134
-ESTAT-4-21-2,2024,9,debt for homes and land,"mean per household, thousand yen",3024
-ESTAT-4-21-2,2024,10,debt for homes and land,"mean per household, thousand yen",3299
-ESTAT-4-21-2,2024,all,other debt,"mean per household, thousand yen",374
-ESTAT-4-21-2,2024,1,other debt,"mean per household, thousand yen",1525
-ESTAT-4-21-2,2024,2,other debt,"mean per household, thousand yen",117
-ESTAT-4-21-2,2024,3,other debt,"mean per household, thousand yen",212
-ESTAT-4-21-2,2024,4,other debt,"mean per household, thousand yen",161
-ESTAT-4-21-2,2024,5,other debt,"mean per household, thousand yen",150
-ESTAT-4-21-2,2024,6,other debt,"mean per household, thousand yen",175
-ESTAT-4-21-2,2024,7,other debt,"mean per household, thousand yen",189
-ESTAT-4-21-2,2024,8,other debt,"mean per household, thousand yen",141
-ESTAT-4-21-2,2024,9,other debt,"mean per household, thousand yen",330
-ESTAT-4-21-2,2024,10,other debt,"mean per household, thousand yen",736
-ESTAT-4-21-2,2024,all,instalment debt,"mean per household, thousand yen",222
-ESTAT-4-21-2,2024,1,instalment debt,"mean per household, thousand yen",892
-ESTAT-4-21-2,2024,2,instalment debt,"mean per household, thousand yen",116
-ESTAT-4-21-2,2024,3,instalment debt,"mean per household, thousand yen",207
-ESTAT-4-21-2,2024,4,instalment debt,"mean per household, thousand yen",217
-ESTAT-4-21-2,2024,5,instalment debt,"mean per household, thousand yen",172
-ESTAT-4-21-2,2024,6,instalment debt,"mean per household, thousand yen",164
-ESTAT-4-21-2,2024,7,instalment debt,"mean per household, thousand yen",133
-ESTAT-4-21-2,2024,8,instalment debt,"mean per household, thousand yen",115
-ESTAT-4-21-2,2024,9,instalment debt,"mean per household, thousand yen",90
-ESTAT-4-21-2,2024,10,instalment debt,"mean per household, thousand yen",116
-ESTAT-4-21-2,2024,all,homes and land,"mean per household, thousand yen",21035
-ESTAT-4-21-2,2024,1,homes and land,"mean per household, thousand yen",7291
-ESTAT-4-21-2,2024,2,homes and land,"mean per household, thousand yen",1555
-ESTAT-4-21-2,2024,3,homes and land,"mean per household, thousand yen",4211
-ESTAT-4-21-2,2024,4,homes and land,"mean per household, thousand yen",7749
-ESTAT-4-21-2,2024,5,homes and land,"mean per household, thousand yen",10642
-ESTAT-4-21-2,2024,6,homes and land,"mean per household, thousand yen",14659
-ESTAT-4-21-2,2024,7,homes and land,"mean per household, thousand yen",18777
-ESTAT-4-21-2,2024,8,homes and land,"mean per household, thousand yen",25265
-ESTAT-4-21-2,2024,9,homes and land,"mean per household, thousand yen",36010
-ESTAT-4-21-2,2024,10,homes and land,"mean per household, thousand yen",84193
-ESTAT-4-21-2,2024,all,net worth,"mean per household, thousand yen",31565
-ESTAT-4-21-2,2024,1,net worth,"mean per household, thousand yen",-4928
-ESTAT-4-21-2,2024,2,net worth,"mean per household, thousand yen",664
-ESTAT-4-21-2,2024,3,net worth,"mean per household, thousand yen",3511
-ESTAT-4-21-2,2024,4,net worth,"mean per household, thousand yen",7877
-ESTAT-4-21-2,2024,5,net worth,"mean per household, thousand yen",13172
-ESTAT-4-21-2,2024,6,net worth,"mean per household, thousand yen",19922
-ESTAT-4-21-2,2024,7,net worth,"mean per household, thousand yen",28462
-ESTAT-4-21-2,2024,8,net worth,"mean per household, thousand yen",40516
-ESTAT-4-21-2,2024,9,net worth,"mean per household, thousand yen",61119
-ESTAT-4-21-2,2024,10,net worth,"mean per household, thousand yen",145334
-ESTAT-4-21-2,2024,all,households,households,52370582
-ESTAT-4-21-2,2024,1,households,households,5237058
-ESTAT-4-21-2,2024,2,households,households,5237058
-ESTAT-4-21-2,2024,3,households,households,5237058
-ESTAT-4-21-2,2024,4,households,households,5237058
-ESTAT-4-21-2,2024,5,households,households,5237058
-ESTAT-4-21-2,2024,6,households,households,5237058
-ESTAT-4-21-2,2024,7,households,households,5237058
-ESTAT-4-21-2,2024,8,households,households,5237058
-ESTAT-4-21-2,2024,9,households,households,5237058
-ESTAT-4-21-2,2024,10,households,households,5237058
-BOJ-FF,2024,all,"housing loans, private lenders",100 million yen,2127119
-BOJ-FF,2024,all,"consumer credit, private lenders",100 million yen,543613
-BOJ-FF,2024,all,instalment credit outside consumer credit,100 million yen,66360
-BOJ-FF,2024,all,"loans for business, private lenders",100 million yen,587278
-BOJ-FF,2024,all,loans by public lenders,100 million yen,359591
-BOJ-FF,2024,all,of which housing loans by public lenders,100 million yen,211428
-BOJ-FF,2024,all,all loans,100 million yen,3737479
-NTA-arrears,2025,all,national tax arrears at 31 March,billion yen,971.4
-Cars,2026,all,"households with a passenger car, Cabinet Office",percent,76.2
-Cars,2026,all,"households with a passenger car, carmakers' association",percent,71.9
+table,year,breakdown,group,item,measure,value
+ESTAT-7-82,2024,,all,net worth,"mean per household, thousand yen",31872
+ESTAT-7-82,2024,,tenth 1,net worth,"mean per household, thousand yen",-4805
+ESTAT-7-82,2024,,tenth 2,net worth,"mean per household, thousand yen",710
+ESTAT-7-82,2024,,tenth 3,net worth,"mean per household, thousand yen",3644
+ESTAT-7-82,2024,,tenth 4,net worth,"mean per household, thousand yen",8053
+ESTAT-7-82,2024,,tenth 5,net worth,"mean per household, thousand yen",13404
+ESTAT-7-82,2024,,tenth 6,net worth,"mean per household, thousand yen",20165
+ESTAT-7-82,2024,,tenth 7,net worth,"mean per household, thousand yen",28741
+ESTAT-7-82,2024,,tenth 8,net worth,"mean per household, thousand yen",40901
+ESTAT-7-82,2024,,tenth 9,net worth,"mean per household, thousand yen",61585
+ESTAT-7-82,2024,,tenth 10,net worth,"mean per household, thousand yen",146326
+ESTAT-7-82,2024,,top 5%,net worth,"mean per household, thousand yen",198618
+ESTAT-7-82,2024,,top 1%,net worth,"mean per household, thousand yen",380740
+ESTAT-7-82,2024,,all,net financial assets,"mean per household, thousand yen",10622
+ESTAT-7-82,2024,,tenth 1,net financial assets,"mean per household, thousand yen",-12179
+ESTAT-7-82,2024,,tenth 2,net financial assets,"mean per household, thousand yen",-1019
+ESTAT-7-82,2024,,tenth 3,net financial assets,"mean per household, thousand yen",-675
+ESTAT-7-82,2024,,tenth 4,net financial assets,"mean per household, thousand yen",49
+ESTAT-7-82,2024,,tenth 5,net financial assets,"mean per household, thousand yen",2663
+ESTAT-7-82,2024,,tenth 6,net financial assets,"mean per household, thousand yen",5437
+ESTAT-7-82,2024,,tenth 7,net financial assets,"mean per household, thousand yen",9733
+ESTAT-7-82,2024,,tenth 8,net financial assets,"mean per household, thousand yen",15293
+ESTAT-7-82,2024,,tenth 9,net financial assets,"mean per household, thousand yen",25503
+ESTAT-7-82,2024,,tenth 10,net financial assets,"mean per household, thousand yen",61417
+ESTAT-7-82,2024,,top 5%,net financial assets,"mean per household, thousand yen",80824
+ESTAT-7-82,2024,,top 1%,net financial assets,"mean per household, thousand yen",149988
+ESTAT-7-82,2024,,all,financial assets,"mean per household, thousand yen",15368
+ESTAT-7-82,2024,,tenth 1,financial assets,"mean per household, thousand yen",1615
+ESTAT-7-82,2024,,tenth 2,financial assets,"mean per household, thousand yen",1033
+ESTAT-7-82,2024,,tenth 3,financial assets,"mean per household, thousand yen",3235
+ESTAT-7-82,2024,,tenth 4,financial assets,"mean per household, thousand yen",5000
+ESTAT-7-82,2024,,tenth 5,financial assets,"mean per household, thousand yen",6798
+ESTAT-7-82,2024,,tenth 6,financial assets,"mean per household, thousand yen",9522
+ESTAT-7-82,2024,,tenth 7,financial assets,"mean per household, thousand yen",13226
+ESTAT-7-82,2024,,tenth 8,financial assets,"mean per household, thousand yen",18771
+ESTAT-7-82,2024,,tenth 9,financial assets,"mean per household, thousand yen",28866
+ESTAT-7-82,2024,,tenth 10,financial assets,"mean per household, thousand yen",65614
+ESTAT-7-82,2024,,top 5%,financial assets,"mean per household, thousand yen",85792
+ESTAT-7-82,2024,,top 1%,financial assets,"mean per household, thousand yen",157914
+ESTAT-7-82,2024,,all,deposits,"mean per household, thousand yen",9245
+ESTAT-7-82,2024,,tenth 1,deposits,"mean per household, thousand yen",949
+ESTAT-7-82,2024,,tenth 2,deposits,"mean per household, thousand yen",736
+ESTAT-7-82,2024,,tenth 3,deposits,"mean per household, thousand yen",2273
+ESTAT-7-82,2024,,tenth 4,deposits,"mean per household, thousand yen",3373
+ESTAT-7-82,2024,,tenth 5,deposits,"mean per household, thousand yen",4602
+ESTAT-7-82,2024,,tenth 6,deposits,"mean per household, thousand yen",6642
+ESTAT-7-82,2024,,tenth 7,deposits,"mean per household, thousand yen",8854
+ESTAT-7-82,2024,,tenth 8,deposits,"mean per household, thousand yen",12454
+ESTAT-7-82,2024,,tenth 9,deposits,"mean per household, thousand yen",18264
+ESTAT-7-82,2024,,tenth 10,deposits,"mean per household, thousand yen",34298
+ESTAT-7-82,2024,,top 5%,deposits,"mean per household, thousand yen",43061
+ESTAT-7-82,2024,,top 1%,deposits,"mean per household, thousand yen",75558
+ESTAT-7-82,2024,,all,life and other insurance,"mean per household, thousand yen",2456
+ESTAT-7-82,2024,,tenth 1,life and other insurance,"mean per household, thousand yen",399
+ESTAT-7-82,2024,,tenth 2,life and other insurance,"mean per household, thousand yen",199
+ESTAT-7-82,2024,,tenth 3,life and other insurance,"mean per household, thousand yen",591
+ESTAT-7-82,2024,,tenth 4,life and other insurance,"mean per household, thousand yen",930
+ESTAT-7-82,2024,,tenth 5,life and other insurance,"mean per household, thousand yen",1265
+ESTAT-7-82,2024,,tenth 6,life and other insurance,"mean per household, thousand yen",1746
+ESTAT-7-82,2024,,tenth 7,life and other insurance,"mean per household, thousand yen",2367
+ESTAT-7-82,2024,,tenth 8,life and other insurance,"mean per household, thousand yen",3164
+ESTAT-7-82,2024,,tenth 9,life and other insurance,"mean per household, thousand yen",4597
+ESTAT-7-82,2024,,tenth 10,life and other insurance,"mean per household, thousand yen",9297
+ESTAT-7-82,2024,,top 5%,life and other insurance,"mean per household, thousand yen",11747
+ESTAT-7-82,2024,,top 1%,life and other insurance,"mean per household, thousand yen",19421
+ESTAT-7-82,2024,,all,securities,"mean per household, thousand yen",3504
+ESTAT-7-82,2024,,tenth 1,securities,"mean per household, thousand yen",246
+ESTAT-7-82,2024,,tenth 2,securities,"mean per household, thousand yen",87
+ESTAT-7-82,2024,,tenth 3,securities,"mean per household, thousand yen",331
+ESTAT-7-82,2024,,tenth 4,securities,"mean per household, thousand yen",651
+ESTAT-7-82,2024,,tenth 5,securities,"mean per household, thousand yen",776
+ESTAT-7-82,2024,,tenth 6,securities,"mean per household, thousand yen",1037
+ESTAT-7-82,2024,,tenth 7,securities,"mean per household, thousand yen",1832
+ESTAT-7-82,2024,,tenth 8,securities,"mean per household, thousand yen",2920
+ESTAT-7-82,2024,,tenth 9,securities,"mean per household, thousand yen",5656
+ESTAT-7-82,2024,,tenth 10,securities,"mean per household, thousand yen",21501
+ESTAT-7-82,2024,,top 5%,securities,"mean per household, thousand yen",30441
+ESTAT-7-82,2024,,top 1%,securities,"mean per household, thousand yen",62465
+ESTAT-7-82,2024,,all,debt,"mean per household, thousand yen",4746
+ESTAT-7-82,2024,,tenth 1,debt,"mean per household, thousand yen",13794
+ESTAT-7-82,2024,,tenth 2,debt,"mean per household, thousand yen",2052
+ESTAT-7-82,2024,,tenth 3,debt,"mean per household, thousand yen",3910
+ESTAT-7-82,2024,,tenth 4,debt,"mean per household, thousand yen",4951
+ESTAT-7-82,2024,,tenth 5,debt,"mean per household, thousand yen",4135
+ESTAT-7-82,2024,,tenth 6,debt,"mean per household, thousand yen",4085
+ESTAT-7-82,2024,,tenth 7,debt,"mean per household, thousand yen",3494
+ESTAT-7-82,2024,,tenth 8,debt,"mean per household, thousand yen",3478
+ESTAT-7-82,2024,,tenth 9,debt,"mean per household, thousand yen",3363
+ESTAT-7-82,2024,,tenth 10,debt,"mean per household, thousand yen",4197
+ESTAT-7-82,2024,,top 5%,debt,"mean per household, thousand yen",4968
+ESTAT-7-82,2024,,top 1%,debt,"mean per household, thousand yen",7926
+ESTAT-7-82,2024,,all,debt for homes and land,"mean per household, thousand yen",4146
+ESTAT-7-82,2024,,tenth 1,debt for homes and land,"mean per household, thousand yen",11382
+ESTAT-7-82,2024,,tenth 2,debt for homes and land,"mean per household, thousand yen",1810
+ESTAT-7-82,2024,,tenth 3,debt for homes and land,"mean per household, thousand yen",3482
+ESTAT-7-82,2024,,tenth 4,debt for homes and land,"mean per household, thousand yen",4575
+ESTAT-7-82,2024,,tenth 5,debt for homes and land,"mean per household, thousand yen",3815
+ESTAT-7-82,2024,,tenth 6,debt for homes and land,"mean per household, thousand yen",3745
+ESTAT-7-82,2024,,tenth 7,debt for homes and land,"mean per household, thousand yen",3168
+ESTAT-7-82,2024,,tenth 8,debt for homes and land,"mean per household, thousand yen",3221
+ESTAT-7-82,2024,,tenth 9,debt for homes and land,"mean per household, thousand yen",2938
+ESTAT-7-82,2024,,tenth 10,debt for homes and land,"mean per household, thousand yen",3330
+ESTAT-7-82,2024,,top 5%,debt for homes and land,"mean per household, thousand yen",3650
+ESTAT-7-82,2024,,top 1%,debt for homes and land,"mean per household, thousand yen",4830
+ESTAT-7-82,2024,,all,other debt,"mean per household, thousand yen",377
+ESTAT-7-82,2024,,tenth 1,other debt,"mean per household, thousand yen",1525
+ESTAT-7-82,2024,,tenth 2,other debt,"mean per household, thousand yen",121
+ESTAT-7-82,2024,,tenth 3,other debt,"mean per household, thousand yen",216
+ESTAT-7-82,2024,,tenth 4,other debt,"mean per household, thousand yen",168
+ESTAT-7-82,2024,,tenth 5,other debt,"mean per household, thousand yen",146
+ESTAT-7-82,2024,,tenth 6,other debt,"mean per household, thousand yen",177
+ESTAT-7-82,2024,,tenth 7,other debt,"mean per household, thousand yen",192
+ESTAT-7-82,2024,,tenth 8,other debt,"mean per household, thousand yen",141
+ESTAT-7-82,2024,,tenth 9,other debt,"mean per household, thousand yen",337
+ESTAT-7-82,2024,,tenth 10,other debt,"mean per household, thousand yen",750
+ESTAT-7-82,2024,,top 5%,other debt,"mean per household, thousand yen",1193
+ESTAT-7-82,2024,,top 1%,other debt,"mean per household, thousand yen",3019
+ESTAT-7-82,2024,,all,instalment debt,"mean per household, thousand yen",222
+ESTAT-7-82,2024,,tenth 1,instalment debt,"mean per household, thousand yen",887
+ESTAT-7-82,2024,,tenth 2,instalment debt,"mean per household, thousand yen",121
+ESTAT-7-82,2024,,tenth 3,instalment debt,"mean per household, thousand yen",213
+ESTAT-7-82,2024,,tenth 4,instalment debt,"mean per household, thousand yen",208
+ESTAT-7-82,2024,,tenth 5,instalment debt,"mean per household, thousand yen",174
+ESTAT-7-82,2024,,tenth 6,instalment debt,"mean per household, thousand yen",164
+ESTAT-7-82,2024,,tenth 7,instalment debt,"mean per household, thousand yen",133
+ESTAT-7-82,2024,,tenth 8,instalment debt,"mean per household, thousand yen",116
+ESTAT-7-82,2024,,tenth 9,instalment debt,"mean per household, thousand yen",89
+ESTAT-7-82,2024,,tenth 10,instalment debt,"mean per household, thousand yen",117
+ESTAT-7-82,2024,,top 5%,instalment debt,"mean per household, thousand yen",125
+ESTAT-7-82,2024,,top 1%,instalment debt,"mean per household, thousand yen",77
+ESTAT-7-82,2024,,all,homes and land,"mean per household, thousand yen",21250
+ESTAT-7-82,2024,,tenth 1,homes and land,"mean per household, thousand yen",7374
+ESTAT-7-82,2024,,tenth 2,homes and land,"mean per household, thousand yen",1729
+ESTAT-7-82,2024,,tenth 3,homes and land,"mean per household, thousand yen",4319
+ESTAT-7-82,2024,,tenth 4,homes and land,"mean per household, thousand yen",8004
+ESTAT-7-82,2024,,tenth 5,homes and land,"mean per household, thousand yen",10740
+ESTAT-7-82,2024,,tenth 6,homes and land,"mean per household, thousand yen",14729
+ESTAT-7-82,2024,,tenth 7,homes and land,"mean per household, thousand yen",19008
+ESTAT-7-82,2024,,tenth 8,homes and land,"mean per household, thousand yen",25608
+ESTAT-7-82,2024,,tenth 9,homes and land,"mean per household, thousand yen",36083
+ESTAT-7-82,2024,,tenth 10,homes and land,"mean per household, thousand yen",84909
+ESTAT-7-82,2024,,top 5%,homes and land,"mean per household, thousand yen",117794
+ESTAT-7-82,2024,,top 1%,homes and land,"mean per household, thousand yen",230752
+ESTAT-7-64,2024,,tenth 1,ends at,ten thousand yen,0
+ESTAT-7-64,2024,,tenth 2,ends at,ten thousand yen,190
+ESTAT-7-64,2024,,tenth 3,ends at,ten thousand yen,565
+ESTAT-7-64,2024,,tenth 4,ends at,ten thousand yen,1055
+ESTAT-7-64,2024,,tenth 5,ends at,ten thousand yen,1652
+ESTAT-7-64,2024,,tenth 6,ends at,ten thousand yen,2406
+ESTAT-7-64,2024,,tenth 7,ends at,ten thousand yen,3395
+ESTAT-7-64,2024,,tenth 8,ends at,ten thousand yen,4910
+ESTAT-7-64,2024,,tenth 9,ends at,ten thousand yen,7844
+ESTAT-7-64,2024,,top 5%,begins at,ten thousand yen,11436
+ESTAT-7-64,2024,,top 1%,begins at,ten thousand yen,23618
+ESTAT-7-61,2024,,tenth 1,households,number,5127735
+ESTAT-7-61,2024,,tenth 1,households of 1,number,2124497
+ESTAT-7-61,2024,,tenth 1,households of 2,number,949745
+ESTAT-7-61,2024,,tenth 1,households of 3,number,845175
+ESTAT-7-61,2024,,tenth 1,households of 4,number,795517
+ESTAT-7-61,2024,,tenth 1,households of 5,number,299520
+ESTAT-7-61,2024,,tenth 1,households of 6 or more,number,113281
+ESTAT-7-61,2024,,tenth 1,"head under 65, living alone",number,1815268
+ESTAT-7-61,2024,,tenth 1,"head under 65, one adult with children",number,128606
+ESTAT-7-61,2024,,tenth 1,"head under 65, two or more adults only",number,1062164
+ESTAT-7-61,2024,,tenth 1,"head under 65, two or more adults with children",number,1532771
+ESTAT-7-61,2024,,tenth 1,"head 65 or over, living alone",number,309229
+ESTAT-7-61,2024,,tenth 1,"head 65 or over, two or more members",number,279698
+ESTAT-7-61,2024,,tenth 2,households,number,5127735
+ESTAT-7-61,2024,,tenth 2,households of 1,number,3280872
+ESTAT-7-61,2024,,tenth 2,households of 2,number,920907
+ESTAT-7-61,2024,,tenth 2,households of 3,number,441777
+ESTAT-7-61,2024,,tenth 2,households of 4,number,338585
+ESTAT-7-61,2024,,tenth 2,households of 5,number,99218
+ESTAT-7-61,2024,,tenth 2,households of 6 or more,number,46376
+ESTAT-7-61,2024,,tenth 2,"head under 65, living alone",number,2787190
+ESTAT-7-61,2024,,tenth 2,"head under 65, one adult with children",number,142771
+ESTAT-7-61,2024,,tenth 2,"head under 65, two or more adults only",number,735039
+ESTAT-7-61,2024,,tenth 2,"head under 65, two or more adults with children",number,599836
+ESTAT-7-61,2024,,tenth 2,"head 65 or over, living alone",number,493682
+ESTAT-7-61,2024,,tenth 2,"head 65 or over, two or more members",number,369217
+ESTAT-7-61,2024,,tenth 3,households,number,5127735
+ESTAT-7-61,2024,,tenth 3,households of 1,number,2617029
+ESTAT-7-61,2024,,tenth 3,households of 2,number,1160020
+ESTAT-7-61,2024,,tenth 3,households of 3,number,639664
+ESTAT-7-61,2024,,tenth 3,households of 4,number,507827
+ESTAT-7-61,2024,,tenth 3,households of 5,number,161316
+ESTAT-7-61,2024,,tenth 3,households of 6 or more,number,41879
+ESTAT-7-61,2024,,tenth 3,"head under 65, living alone",number,2072030
+ESTAT-7-61,2024,,tenth 3,"head under 65, one adult with children",number,68610
+ESTAT-7-61,2024,,tenth 3,"head under 65, two or more adults only",number,982634
+ESTAT-7-61,2024,,tenth 3,"head under 65, two or more adults with children",number,906586
+ESTAT-7-61,2024,,tenth 3,"head 65 or over, living alone",number,544999
+ESTAT-7-61,2024,,tenth 3,"head 65 or over, two or more members",number,552875
+ESTAT-7-61,2024,,tenth 4,households,number,5127735
+ESTAT-7-61,2024,,tenth 4,households of 1,number,2156817
+ESTAT-7-61,2024,,tenth 4,households of 2,number,1277352
+ESTAT-7-61,2024,,tenth 4,households of 3,number,793397
+ESTAT-7-61,2024,,tenth 4,households of 4,number,634263
+ESTAT-7-61,2024,,tenth 4,households of 5,number,197408
+ESTAT-7-61,2024,,tenth 4,households of 6 or more,number,68497
+ESTAT-7-61,2024,,tenth 4,"head under 65, living alone",number,1451717
+ESTAT-7-61,2024,,tenth 4,"head under 65, one adult with children",number,57615
+ESTAT-7-61,2024,,tenth 4,"head under 65, two or more adults only",number,999639
+ESTAT-7-61,2024,,tenth 4,"head under 65, two or more adults with children",number,975510
+ESTAT-7-61,2024,,tenth 4,"head 65 or over, living alone",number,705101
+ESTAT-7-61,2024,,tenth 4,"head 65 or over, two or more members",number,938153
+ESTAT-7-61,2024,,tenth 5,households,number,5127735
+ESTAT-7-61,2024,,tenth 5,households of 1,number,1803902
+ESTAT-7-61,2024,,tenth 5,households of 2,number,1520529
+ESTAT-7-61,2024,,tenth 5,households of 3,number,875841
+ESTAT-7-61,2024,,tenth 5,households of 4,number,641062
+ESTAT-7-61,2024,,tenth 5,households of 5,number,193178
+ESTAT-7-61,2024,,tenth 5,households of 6 or more,number,93224
+ESTAT-7-61,2024,,tenth 5,"head under 65, living alone",number,980248
+ESTAT-7-61,2024,,tenth 5,"head under 65, one adult with children",number,39426
+ESTAT-7-61,2024,,tenth 5,"head under 65, two or more adults only",number,1054946
+ESTAT-7-61,2024,,tenth 5,"head under 65, two or more adults with children",number,893955
+ESTAT-7-61,2024,,tenth 5,"head 65 or over, living alone",number,823654
+ESTAT-7-61,2024,,tenth 5,"head 65 or over, two or more members",number,1335506
+ESTAT-7-61,2024,,tenth 6,households,number,5127735
+ESTAT-7-61,2024,,tenth 6,households of 1,number,1689390
+ESTAT-7-61,2024,,tenth 6,households of 2,number,1607325
+ESTAT-7-61,2024,,tenth 6,households of 3,number,877984
+ESTAT-7-61,2024,,tenth 6,households of 4,number,649755
+ESTAT-7-61,2024,,tenth 6,households of 5,number,223882
+ESTAT-7-61,2024,,tenth 6,households of 6 or more,number,79400
+ESTAT-7-61,2024,,tenth 6,"head under 65, living alone",number,800829
+ESTAT-7-61,2024,,tenth 6,"head under 65, one adult with children",number,33445
+ESTAT-7-61,2024,,tenth 6,"head under 65, two or more adults only",number,1064214
+ESTAT-7-61,2024,,tenth 6,"head under 65, two or more adults with children",number,866515
+ESTAT-7-61,2024,,tenth 6,"head 65 or over, living alone",number,888561
+ESTAT-7-61,2024,,tenth 6,"head 65 or over, two or more members",number,1474171
+ESTAT-7-61,2024,,tenth 7,households,number,5127735
+ESTAT-7-61,2024,,tenth 7,households of 1,number,1638700
+ESTAT-7-61,2024,,tenth 7,households of 2,number,1702315
+ESTAT-7-61,2024,,tenth 7,households of 3,number,914720
+ESTAT-7-61,2024,,tenth 7,households of 4,number,613838
+ESTAT-7-61,2024,,tenth 7,households of 5,number,181701
+ESTAT-7-61,2024,,tenth 7,households of 6 or more,number,76460
+ESTAT-7-61,2024,,tenth 7,"head under 65, living alone",number,759477
+ESTAT-7-61,2024,,tenth 7,"head under 65, one adult with children",number,22774
+ESTAT-7-61,2024,,tenth 7,"head under 65, two or more adults only",number,1017067
+ESTAT-7-61,2024,,tenth 7,"head under 65, two or more adults with children",number,767290
+ESTAT-7-61,2024,,tenth 7,"head 65 or over, living alone",number,879224
+ESTAT-7-61,2024,,tenth 7,"head 65 or over, two or more members",number,1681905
+ESTAT-7-61,2024,,tenth 8,households,number,5127735
+ESTAT-7-61,2024,,tenth 8,households of 1,number,1602070
+ESTAT-7-61,2024,,tenth 8,households of 2,number,1750930
+ESTAT-7-61,2024,,tenth 8,households of 3,number,921178
+ESTAT-7-61,2024,,tenth 8,households of 4,number,609058
+ESTAT-7-61,2024,,tenth 8,households of 5,number,182958
+ESTAT-7-61,2024,,tenth 8,households of 6 or more,number,61543
+ESTAT-7-61,2024,,tenth 8,"head under 65, living alone",number,680167
+ESTAT-7-61,2024,,tenth 8,"head under 65, one adult with children",number,26736
+ESTAT-7-61,2024,,tenth 8,"head under 65, two or more adults only",number,1007888
+ESTAT-7-61,2024,,tenth 8,"head under 65, two or more adults with children",number,766572
+ESTAT-7-61,2024,,tenth 8,"head 65 or over, living alone",number,921903
+ESTAT-7-61,2024,,tenth 8,"head 65 or over, two or more members",number,1724471
+ESTAT-7-61,2024,,tenth 9,households,number,5127735
+ESTAT-7-61,2024,,tenth 9,households of 1,number,1591835
+ESTAT-7-61,2024,,tenth 9,households of 2,number,1807002
+ESTAT-7-61,2024,,tenth 9,households of 3,number,952442
+ESTAT-7-61,2024,,tenth 9,households of 4,number,561690
+ESTAT-7-61,2024,,tenth 9,households of 5,number,145369
+ESTAT-7-61,2024,,tenth 9,households of 6 or more,number,69397
+ESTAT-7-61,2024,,tenth 9,"head under 65, living alone",number,685557
+ESTAT-7-61,2024,,tenth 9,"head under 65, one adult with children",number,15991
+ESTAT-7-61,2024,,tenth 9,"head under 65, two or more adults only",number,999715
+ESTAT-7-61,2024,,tenth 9,"head under 65, two or more adults with children",number,653181
+ESTAT-7-61,2024,,tenth 9,"head 65 or over, living alone",number,906277
+ESTAT-7-61,2024,,tenth 9,"head 65 or over, two or more members",number,1867014
+ESTAT-7-61,2024,,tenth 10,households,number,5127735
+ESTAT-7-61,2024,,tenth 10,households of 1,number,1590223
+ESTAT-7-61,2024,,tenth 10,households of 2,number,1897666
+ESTAT-7-61,2024,,tenth 10,households of 3,number,934083
+ESTAT-7-61,2024,,tenth 10,households of 4,number,485999
+ESTAT-7-61,2024,,tenth 10,households of 5,number,142331
+ESTAT-7-61,2024,,tenth 10,households of 6 or more,number,77433
+ESTAT-7-61,2024,,tenth 10,"head under 65, living alone",number,649289
+ESTAT-7-61,2024,,tenth 10,"head under 65, one adult with children",number,33621
+ESTAT-7-61,2024,,tenth 10,"head under 65, two or more adults only",number,994307
+ESTAT-7-61,2024,,tenth 10,"head under 65, two or more adults with children",number,485309
+ESTAT-7-61,2024,,tenth 10,"head 65 or over, living alone",number,940934
+ESTAT-7-61,2024,,tenth 10,"head 65 or over, two or more members",number,2024275
+ESTAT-7-61,2024,,top 5%,households,number,2563868
+ESTAT-7-61,2024,,top 5%,households of 1,number,797768
+ESTAT-7-61,2024,,top 5%,households of 2,number,952240
+ESTAT-7-61,2024,,top 5%,households of 3,number,455181
+ESTAT-7-61,2024,,top 5%,households of 4,number,265739
+ESTAT-7-61,2024,,top 5%,households of 5,number,65787
+ESTAT-7-61,2024,,top 5%,households of 6 or more,number,27152
+ESTAT-7-61,2024,,top 5%,"head under 65, living alone",number,275585
+ESTAT-7-61,2024,,top 5%,"head under 65, one adult with children",number,19552
+ESTAT-7-61,2024,,top 5%,"head under 65, two or more adults only",number,487034
+ESTAT-7-61,2024,,top 5%,"head under 65, two or more adults with children",number,250919
+ESTAT-7-61,2024,,top 5%,"head 65 or over, living alone",number,522183
+ESTAT-7-61,2024,,top 5%,"head 65 or over, two or more members",number,1008594
+ESTAT-7-61,2024,,top 1%,households,number,512774
+ESTAT-7-61,2024,,top 1%,households of 1,number,129789
+ESTAT-7-61,2024,,top 1%,households of 2,number,219684
+ESTAT-7-61,2024,,top 1%,households of 3,number,88495
+ESTAT-7-61,2024,,top 1%,households of 4,number,57325
+ESTAT-7-61,2024,,top 1%,households of 5,number,9553
+ESTAT-7-61,2024,,top 1%,households of 6 or more,number,7929
+ESTAT-7-61,2024,,top 1%,"head under 65, living alone",number,50429
+ESTAT-7-61,2024,,top 1%,"head under 65, one adult with children",number,0
+ESTAT-7-61,2024,,top 1%,"head under 65, two or more adults only",number,117369
+ESTAT-7-61,2024,,top 1%,"head under 65, two or more adults with children",number,28897
+ESTAT-7-61,2024,,top 1%,"head 65 or over, living alone",number,79359
+ESTAT-7-61,2024,,top 1%,"head 65 or over, two or more members",number,236718
+BOJ-FF-assets,2024,,all,currency and deposits,100 million yen,11166581
+BOJ-FF-assets,2024,,all,debt securities,100 million yen,302158
+BOJ-FF-assets,2024,,all,equity,100 million yen,2931322
+BOJ-FF-assets,2024,,all,"insurance, pension and guarantees",100 million yen,5642359
+BOJ-FF-assets,2024,,all,deposits money,100 million yen,182299
+BOJ-FF-assets,2024,,all,trade credits,100 million yen,28336
+BOJ-FF-assets,2024,,all,others,100 million yen,18815
+BOJ-FF-assets,2024,,all,derivatives and stock options,100 million yen,26829
+BOJ-FF-assets,2024,,all,"financial assets, total",100 million yen,21974108
+Population-2024,2024,,all,population,thousand,123802
+Population-2024,2024,,all,under 15,thousand,13830
+Population-2024,2024,,all,"15 to 19, Japanese nationals",thousand,5325.159
+Forbes-2024,2024,,all,entries,number,50
+Forbes-2024,2024,,all,net worth,billion yen,31136
+Forbes-2024,2024,,all,net worth in dollars,billion dollars,200
+Forbes-2024,2024,,all,smallest entry,million dollars,980
+NRI-2023,2023,,100 to 500 million yen of net financial assets,households,number,1535000
+NRI-2023,2023,,100 to 500 million yen of net financial assets,net financial assets,trillion yen,334
+NRI-2023,2023,,500 million yen or more of net financial assets,households,number,118000
+NRI-2023,2023,,500 million yen or more of net financial assets,net financial assets,trillion yen,135
+UBS-databook,2022,,all adults,adults,number,104511000
+UBS-databook,2022,,all adults,financial assets per adult,dollars,145912
+UBS-databook,2022,,all adults,non-financial assets per adult,dollars,97478
+UBS-databook,2022,,all adults,debt per adult,dollars,27312
+UBS-databook,2022,,all adults,net wealth per adult,dollars,216078
+UBS-databook,2022,,all adults,median net wealth per adult,dollars,103681
+UBS-databook,2022,,tenth 1,share of net wealth,percent,0.1
+UBS-databook,2022,,tenth 2,share of net wealth,percent,0.8
+UBS-databook,2022,,tenth 3,share of net wealth,percent,1.6
+UBS-databook,2022,,tenth 4,share of net wealth,percent,2.7
+UBS-databook,2022,,tenth 5,share of net wealth,percent,3.9
+UBS-databook,2022,,tenth 6,share of net wealth,percent,5.6
+UBS-databook,2022,,tenth 7,share of net wealth,percent,7.5
+UBS-databook,2022,,tenth 8,share of net wealth,percent,11.0
+UBS-databook,2022,,tenth 9,share of net wealth,percent,16.4
+UBS-databook,2022,,tenth 10,share of net wealth,percent,50.4
+UBS-databook,2022,,top 5%,share of net wealth,percent,37.6
+UBS-databook,2022,,top 1%,share of net wealth,percent,18.9
+ESTAT-4-21-2,2024,,all,net financial assets,"mean per household, thousand yen",10530
+ESTAT-4-21-2,2024,,1,net financial assets,"mean per household, thousand yen",-12219
+ESTAT-4-21-2,2024,,2,net financial assets,"mean per household, thousand yen",-891
+ESTAT-4-21-2,2024,,3,net financial assets,"mean per household, thousand yen",-700
+ESTAT-4-21-2,2024,,4,net financial assets,"mean per household, thousand yen",129
+ESTAT-4-21-2,2024,,5,net financial assets,"mean per household, thousand yen",2530
+ESTAT-4-21-2,2024,,6,net financial assets,"mean per household, thousand yen",5263
+ESTAT-4-21-2,2024,,7,net financial assets,"mean per household, thousand yen",9686
+ESTAT-4-21-2,2024,,8,net financial assets,"mean per household, thousand yen",15251
+ESTAT-4-21-2,2024,,9,net financial assets,"mean per household, thousand yen",25108
+ESTAT-4-21-2,2024,,10,net financial assets,"mean per household, thousand yen",61142
+ESTAT-4-21-2,2024,,all,financial assets,"mean per household, thousand yen",15272
+ESTAT-4-21-2,2024,,1,financial assets,"mean per household, thousand yen",1672
+ESTAT-4-21-2,2024,,2,financial assets,"mean per household, thousand yen",974
+ESTAT-4-21-2,2024,,3,financial assets,"mean per household, thousand yen",3199
+ESTAT-4-21-2,2024,,4,financial assets,"mean per household, thousand yen",5002
+ESTAT-4-21-2,2024,,5,financial assets,"mean per household, thousand yen",6732
+ESTAT-4-21-2,2024,,6,financial assets,"mean per household, thousand yen",9426
+ESTAT-4-21-2,2024,,7,financial assets,"mean per household, thousand yen",13229
+ESTAT-4-21-2,2024,,8,financial assets,"mean per household, thousand yen",18640
+ESTAT-4-21-2,2024,,9,financial assets,"mean per household, thousand yen",28552
+ESTAT-4-21-2,2024,,10,financial assets,"mean per household, thousand yen",65293
+ESTAT-4-21-2,2024,,all,deposits,"mean per household, thousand yen",9188
+ESTAT-4-21-2,2024,,1,deposits,"mean per household, thousand yen",962
+ESTAT-4-21-2,2024,,2,deposits,"mean per household, thousand yen",708
+ESTAT-4-21-2,2024,,3,deposits,"mean per household, thousand yen",2228
+ESTAT-4-21-2,2024,,4,deposits,"mean per household, thousand yen",3385
+ESTAT-4-21-2,2024,,5,deposits,"mean per household, thousand yen",4533
+ESTAT-4-21-2,2024,,6,deposits,"mean per household, thousand yen",6548
+ESTAT-4-21-2,2024,,7,deposits,"mean per household, thousand yen",8872
+ESTAT-4-21-2,2024,,8,deposits,"mean per household, thousand yen",12365
+ESTAT-4-21-2,2024,,9,deposits,"mean per household, thousand yen",18080
+ESTAT-4-21-2,2024,,10,deposits,"mean per household, thousand yen",34203
+ESTAT-4-21-2,2024,,all,life and other insurance,"mean per household, thousand yen",2441
+ESTAT-4-21-2,2024,,1,life and other insurance,"mean per household, thousand yen",420
+ESTAT-4-21-2,2024,,2,life and other insurance,"mean per household, thousand yen",187
+ESTAT-4-21-2,2024,,3,life and other insurance,"mean per household, thousand yen",594
+ESTAT-4-21-2,2024,,4,life and other insurance,"mean per household, thousand yen",916
+ESTAT-4-21-2,2024,,5,life and other insurance,"mean per household, thousand yen",1276
+ESTAT-4-21-2,2024,,6,life and other insurance,"mean per household, thousand yen",1745
+ESTAT-4-21-2,2024,,7,life and other insurance,"mean per household, thousand yen",2334
+ESTAT-4-21-2,2024,,8,life and other insurance,"mean per household, thousand yen",3150
+ESTAT-4-21-2,2024,,9,life and other insurance,"mean per household, thousand yen",4565
+ESTAT-4-21-2,2024,,10,life and other insurance,"mean per household, thousand yen",9220
+ESTAT-4-21-2,2024,,all,securities,"mean per household, thousand yen",3478
+ESTAT-4-21-2,2024,,1,securities,"mean per household, thousand yen",267
+ESTAT-4-21-2,2024,,2,securities,"mean per household, thousand yen",73
+ESTAT-4-21-2,2024,,3,securities,"mean per household, thousand yen",334
+ESTAT-4-21-2,2024,,4,securities,"mean per household, thousand yen",653
+ESTAT-4-21-2,2024,,5,securities,"mean per household, thousand yen",770
+ESTAT-4-21-2,2024,,6,securities,"mean per household, thousand yen",1047
+ESTAT-4-21-2,2024,,7,securities,"mean per household, thousand yen",1838
+ESTAT-4-21-2,2024,,8,securities,"mean per household, thousand yen",2892
+ESTAT-4-21-2,2024,,9,securities,"mean per household, thousand yen",5551
+ESTAT-4-21-2,2024,,10,securities,"mean per household, thousand yen",21353
+ESTAT-4-21-2,2024,,all,other financial assets,"mean per household, thousand yen",165
+ESTAT-4-21-2,2024,,1,other financial assets,"mean per household, thousand yen",23
+ESTAT-4-21-2,2024,,2,other financial assets,"mean per household, thousand yen",7
+ESTAT-4-21-2,2024,,3,other financial assets,"mean per household, thousand yen",44
+ESTAT-4-21-2,2024,,4,other financial assets,"mean per household, thousand yen",49
+ESTAT-4-21-2,2024,,5,other financial assets,"mean per household, thousand yen",153
+ESTAT-4-21-2,2024,,6,other financial assets,"mean per household, thousand yen",86
+ESTAT-4-21-2,2024,,7,other financial assets,"mean per household, thousand yen",185
+ESTAT-4-21-2,2024,,8,other financial assets,"mean per household, thousand yen",234
+ESTAT-4-21-2,2024,,9,other financial assets,"mean per household, thousand yen",355
+ESTAT-4-21-2,2024,,10,other financial assets,"mean per household, thousand yen",517
+ESTAT-4-21-2,2024,,all,"annuity savings, listed again","mean per household, thousand yen",526
+ESTAT-4-21-2,2024,,1,"annuity savings, listed again","mean per household, thousand yen",71
+ESTAT-4-21-2,2024,,2,"annuity savings, listed again","mean per household, thousand yen",31
+ESTAT-4-21-2,2024,,3,"annuity savings, listed again","mean per household, thousand yen",98
+ESTAT-4-21-2,2024,,4,"annuity savings, listed again","mean per household, thousand yen",201
+ESTAT-4-21-2,2024,,5,"annuity savings, listed again","mean per household, thousand yen",242
+ESTAT-4-21-2,2024,,6,"annuity savings, listed again","mean per household, thousand yen",326
+ESTAT-4-21-2,2024,,7,"annuity savings, listed again","mean per household, thousand yen",482
+ESTAT-4-21-2,2024,,8,"annuity savings, listed again","mean per household, thousand yen",604
+ESTAT-4-21-2,2024,,9,"annuity savings, listed again","mean per household, thousand yen",1082
+ESTAT-4-21-2,2024,,10,"annuity savings, listed again","mean per household, thousand yen",2122
+ESTAT-4-21-2,2024,,all,debt,"mean per household, thousand yen",4742
+ESTAT-4-21-2,2024,,1,debt,"mean per household, thousand yen",13891
+ESTAT-4-21-2,2024,,2,debt,"mean per household, thousand yen",1865
+ESTAT-4-21-2,2024,,3,debt,"mean per household, thousand yen",3899
+ESTAT-4-21-2,2024,,4,debt,"mean per household, thousand yen",4873
+ESTAT-4-21-2,2024,,5,debt,"mean per household, thousand yen",4202
+ESTAT-4-21-2,2024,,6,debt,"mean per household, thousand yen",4163
+ESTAT-4-21-2,2024,,7,debt,"mean per household, thousand yen",3544
+ESTAT-4-21-2,2024,,8,debt,"mean per household, thousand yen",3389
+ESTAT-4-21-2,2024,,9,debt,"mean per household, thousand yen",3443
+ESTAT-4-21-2,2024,,10,debt,"mean per household, thousand yen",4152
+ESTAT-4-21-2,2024,,all,debt for homes and land,"mean per household, thousand yen",4146
+ESTAT-4-21-2,2024,,1,debt for homes and land,"mean per household, thousand yen",11474
+ESTAT-4-21-2,2024,,2,debt for homes and land,"mean per household, thousand yen",1632
+ESTAT-4-21-2,2024,,3,debt for homes and land,"mean per household, thousand yen",3480
+ESTAT-4-21-2,2024,,4,debt for homes and land,"mean per household, thousand yen",4495
+ESTAT-4-21-2,2024,,5,debt for homes and land,"mean per household, thousand yen",3880
+ESTAT-4-21-2,2024,,6,debt for homes and land,"mean per household, thousand yen",3824
+ESTAT-4-21-2,2024,,7,debt for homes and land,"mean per household, thousand yen",3221
+ESTAT-4-21-2,2024,,8,debt for homes and land,"mean per household, thousand yen",3134
+ESTAT-4-21-2,2024,,9,debt for homes and land,"mean per household, thousand yen",3024
+ESTAT-4-21-2,2024,,10,debt for homes and land,"mean per household, thousand yen",3299
+ESTAT-4-21-2,2024,,all,other debt,"mean per household, thousand yen",374
+ESTAT-4-21-2,2024,,1,other debt,"mean per household, thousand yen",1525
+ESTAT-4-21-2,2024,,2,other debt,"mean per household, thousand yen",117
+ESTAT-4-21-2,2024,,3,other debt,"mean per household, thousand yen",212
+ESTAT-4-21-2,2024,,4,other debt,"mean per household, thousand yen",161
+ESTAT-4-21-2,2024,,5,other debt,"mean per household, thousand yen",150
+ESTAT-4-21-2,2024,,6,other debt,"mean per household, thousand yen",175
+ESTAT-4-21-2,2024,,7,other debt,"mean per household, thousand yen",189
+ESTAT-4-21-2,2024,,8,other debt,"mean per household, thousand yen",141
+ESTAT-4-21-2,2024,,9,other debt,"mean per household, thousand yen",330
+ESTAT-4-21-2,2024,,10,other debt,"mean per household, thousand yen",736
+ESTAT-4-21-2,2024,,all,instalment debt,"mean per household, thousand yen",222
+ESTAT-4-21-2,2024,,1,instalment debt,"mean per household, thousand yen",892
+ESTAT-4-21-2,2024,,2,instalment debt,"mean per household, thousand yen",116
+ESTAT-4-21-2,2024,,3,instalment debt,"mean per household, thousand yen",207
+ESTAT-4-21-2,2024,,4,instalment debt,"mean per household, thousand yen",217
+ESTAT-4-21-2,2024,,5,instalment debt,"mean per household, thousand yen",172
+ESTAT-4-21-2,2024,,6,instalment debt,"mean per household, thousand yen",164
+ESTAT-4-21-2,2024,,7,instalment debt,"mean per household, thousand yen",133
+ESTAT-4-21-2,2024,,8,instalment debt,"mean per household, thousand yen",115
+ESTAT-4-21-2,2024,,9,instalment debt,"mean per household, thousand yen",90
+ESTAT-4-21-2,2024,,10,instalment debt,"mean per household, thousand yen",116
+ESTAT-4-21-2,2024,,all,homes and land,"mean per household, thousand yen",21035
+ESTAT-4-21-2,2024,,1,homes and land,"mean per household, thousand yen",7291
+ESTAT-4-21-2,2024,,2,homes and land,"mean per household, thousand yen",1555
+ESTAT-4-21-2,2024,,3,homes and land,"mean per household, thousand yen",4211
+ESTAT-4-21-2,2024,,4,homes and land,"mean per household, thousand yen",7749
+ESTAT-4-21-2,2024,,5,homes and land,"mean per household, thousand yen",10642
+ESTAT-4-21-2,2024,,6,homes and land,"mean per household, thousand yen",14659
+ESTAT-4-21-2,2024,,7,homes and land,"mean per household, thousand yen",18777
+ESTAT-4-21-2,2024,,8,homes and land,"mean per household, thousand yen",25265
+ESTAT-4-21-2,2024,,9,homes and land,"mean per household, thousand yen",36010
+ESTAT-4-21-2,2024,,10,homes and land,"mean per household, thousand yen",84193
+ESTAT-4-21-2,2024,,all,net worth,"mean per household, thousand yen",31565
+ESTAT-4-21-2,2024,,1,net worth,"mean per household, thousand yen",-4928
+ESTAT-4-21-2,2024,,2,net worth,"mean per household, thousand yen",664
+ESTAT-4-21-2,2024,,3,net worth,"mean per household, thousand yen",3511
+ESTAT-4-21-2,2024,,4,net worth,"mean per household, thousand yen",7877
+ESTAT-4-21-2,2024,,5,net worth,"mean per household, thousand yen",13172
+ESTAT-4-21-2,2024,,6,net worth,"mean per household, thousand yen",19922
+ESTAT-4-21-2,2024,,7,net worth,"mean per household, thousand yen",28462
+ESTAT-4-21-2,2024,,8,net worth,"mean per household, thousand yen",40516
+ESTAT-4-21-2,2024,,9,net worth,"mean per household, thousand yen",61119
+ESTAT-4-21-2,2024,,10,net worth,"mean per household, thousand yen",145334
+ESTAT-4-21-2,2024,,all,households,households,52370582
+ESTAT-4-21-2,2024,,1,households,households,5237058
+ESTAT-4-21-2,2024,,2,households,households,5237058
+ESTAT-4-21-2,2024,,3,households,households,5237058
+ESTAT-4-21-2,2024,,4,households,households,5237058
+ESTAT-4-21-2,2024,,5,households,households,5237058
+ESTAT-4-21-2,2024,,6,households,households,5237058
+ESTAT-4-21-2,2024,,7,households,households,5237058
+ESTAT-4-21-2,2024,,8,households,households,5237058
+ESTAT-4-21-2,2024,,9,households,households,5237058
+ESTAT-4-21-2,2024,,10,households,households,5237058
+BOJ-FF,2024,,all,"housing loans, private lenders",100 million yen,2127119
+BOJ-FF,2024,,all,"consumer credit, private lenders",100 million yen,543613
+BOJ-FF,2024,,all,instalment credit outside consumer credit,100 million yen,66360
+BOJ-FF,2024,,all,"loans for business, private lenders",100 million yen,587278
+BOJ-FF,2024,,all,loans by public lenders,100 million yen,359591
+BOJ-FF,2024,,all,of which housing loans by public lenders,100 million yen,211428
+BOJ-FF,2024,,all,all loans,100 million yen,3737479
+NTA-arrears,2025,,all,national tax arrears at 31 March,billion yen,971.4
+Cars,2026,,all,"households with a passenger car, Cabinet Office",percent,76.2
+Cars,2026,,all,"households with a passenger car, carmakers' association",percent,71.9
+Accounts-check,2024,,all,deposits the flow of funds counts for each yen surveyed,times,2.36
+Accounts-check,2024,,all,securities and shares the flow of funds counts for each yen surveyed,times,2.73
+Accounts-check,2024,ours,all,net wealth,billion yen,1717013
+Accounts-check,2024,ours,tenth 1,share of net wealth,percent,-1.83
+Accounts-check,2024,ours,bottom half,share of net wealth,percent,6.24
+Accounts-check,2024,ours,top 10%,share of net wealth,percent,53.76
+Accounts-check,2024,ours,top 1%,share of net wealth,percent,23.29
+Accounts-check,2024,ours,"top 1%, before the top is fitted",share of net wealth,percent,12.75
+Accounts-check,2024,scaled to the flow of funds,all,net wealth,billion yen,2713669
+Accounts-check,2024,scaled to the flow of funds,tenth 1,share of net wealth,percent,-0.82
+Accounts-check,2024,scaled to the flow of funds,bottom half,share of net wealth,percent,8.01
+Accounts-check,2024,scaled to the flow of funds,top 10%,share of net wealth,percent,51.57
+Accounts-check,2024,scaled to the flow of funds,top 1%,share of net wealth,percent,20.33
+Accounts-check,2024,scaled to the flow of funds,"top 1%, before the top is fitted",share of net wealth,percent,12.23
