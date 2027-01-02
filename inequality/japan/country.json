@@ -1,0 +1,161 @@
+{
+  "code": "JP",
+  "name": "Japan",
+  "grade": "C",
+  "script": "japan_tenths",
+  "currency": "JPY",
+  "unit": "adults",
+  "kind": "A sample survey of households' assets and debts at the end of October 2024, published by tenth and split among adults by us",
+  "converted": true,
+  "source_unit": "households",
+  "split_note": "Every adult in a household holds an equal share of its wealth and debts. Life and other insurance savings are left out and cars added. The richest 1% is a fitted curve that ends in Forbes' 50 richest.",
+  "source": "Statistics Bureau of Japan, National Survey of Family Income, Consumption and Wealth 2024, converted by us to adults",
+  "url": "https://www.e-stat.go.jp/stat-search?page=1&toukei=00200564",
+  "licence": "Government of Japan Standard Terms of Use 2.0 (compatible with CC BY 4.0)",
+  "removed": "life insurance and other insurance savings",
+  "definitions": {
+    "Homes": "Homes and land, at values the statistics office estimates",
+    "Bank deposits": "Counted, as households report them",
+    "Debt": "Loans and instalment debt, plus part of the consumer credit the survey misses and of national tax arrears",
+    "Cars and household goods": "Cars added by assumption; household goods left out",
+    "Pensions": "Public pensions not counted; insurance savings counted by the source and taken out",
+    "Business shares": "Shares counted; equipment of household businesses not",
+    "Cash": "Not stated",
+    "Source type": "Sample survey, its top fitted to a rich list"
+  },
+  "caveats": [
+    "The richest 1% is a model: a curve from where the survey's richest 1% starts to Forbes' 50 richest. With the survey alone the richest 1% of adults hold 13%, with the 50 added 15%, fitted 23%.",
+    "The survey records under half of the deposits and shares the Bank of Japan counts. Scaled up to its totals, the richest 1% would hold 20% instead of 23%.",
+    "The Statistics Bureau publishes households. The split into adults is ours, by the number and type of people in each tenth's households.",
+    "Homes and land are the statistics office's estimates from location, size and age. Who owns a car, and what it is worth, is our assumption."
+  ],
+  "unit_names": {
+    "adults": "Adults, household split among all",
+    "adults, couples only": "Adults, split within couples only (as WID)"
+  },
+  "unit_note": "WID takes only Japan's top from inheritance tax records (its last year of data is 2017) and fills in the rest. Ours is the 2024 survey split among adults, without insurance savings, with cars and missed debts, and the top fitted. Ranges are deep to shallow.",
+  "wid_note": "WID’s Japanese series uses inheritance tax records for the top only and fills in the rest; its last year of data is 2017. Our figures come from the 2024 survey, per adult.",
+  "low_head": "Survey alone",
+  "list_head": "Forbes 50 only added",
+  "top_low_excess": true,
+  "top_note": "Amounts are in yen of 2024, without insurance savings. The survey publishes households by tenth and the richest 5% and 1%; inside them the figures are a curve. The main figures replace the richest 1% with a curve that starts where the survey's does and has as many households above the smallest of Forbes' 50 richest as that list (2024: 50 fortunes, JPY 31.1tn). The other columns keep the survey alone, and add only the 50 to it.",
+  "mapping": [
+    [
+      "Homes and land",
+      "Counted at market value",
+      "Estimated by the statistics office from location, size and age",
+      "Not owners' answers",
+      "Unknown"
+    ],
+    [
+      "Business assets",
+      "Counted at market value",
+      "Land and buildings counted; equipment and stock not",
+      "Left out by the source",
+      "Likely low"
+    ],
+    [
+      "Cars",
+      "Counted",
+      "Not in net worth",
+      "Added by assumption",
+      "JPY 320,000 a household"
+    ],
+    [
+      "Household goods and valuables",
+      "Left out",
+      "Not in net worth",
+      "None",
+      ""
+    ],
+    [
+      "Deposits and securities",
+      "Counted",
+      "As households report them, under half of the Bank of Japan's totals",
+      "Survey shortfall",
+      "Richest 1% 23% or 20% scaled up"
+    ],
+    [
+      "Life and other insurance savings",
+      "Left out",
+      "Counted",
+      "We take them out, group by group",
+      "JPY 230,000 an adult in the poorest tenth"
+    ],
+    [
+      "Public pensions",
+      "Left out",
+      "Not counted",
+      "None",
+      ""
+    ],
+    [
+      "Loans and instalment debt",
+      "Debt",
+      "Counted",
+      "Households report about half of consumer credit; we add half the gap",
+      "JPY 670,000 an adult in the poorest tenth"
+    ],
+    [
+      "Home loans",
+      "Debt",
+      "Counted",
+      "Close to lenders' total",
+      "Not added"
+    ],
+    [
+      "Unpaid tax",
+      "Debt, on record less write-offs",
+      "Not asked",
+      "National tax only, added",
+      "JPY 2,000 an adult"
+    ],
+    [
+      "Unit",
+      "Adults, each with an equal share",
+      "Households",
+      "Split by us among adults of 20 and over",
+      ""
+    ],
+    [
+      "The very rich",
+      "Included",
+      "A sample survey that stops well short of them",
+      "Fitted to Forbes' 50",
+      "Richest 1% 13% to 23%"
+    ]
+  ],
+  "gaps": [
+    [
+      "The richest 1% measured",
+      "What a wealth tax would fall on; the curve stands in",
+      "National Tax Agency (estate and asset reports)"
+    ],
+    [
+      "Deposits and securities the survey misses",
+      "Under half are recorded",
+      "Statistics Bureau, Bank of Japan"
+    ],
+    [
+      "Cars by wealth",
+      "Both the share with a car and its value are assumptions",
+      "Statistics Bureau"
+    ],
+    [
+      "Which household members are children",
+      "Taken from the country's population",
+      "Statistics Bureau (member ages by net worth tenth)"
+    ],
+    [
+      "Local tax arrears and unpaid health premiums",
+      "Debts left out",
+      "Ministry of Internal Affairs, Ministry of Health"
+    ],
+    [
+      "Business equipment and stock of households",
+      "Not in net worth",
+      "Statistics Bureau"
+    ]
+  ],
+  "ranking": "Households keep the source’s order when the savings come out; adults are then ranked by their own share."
+}

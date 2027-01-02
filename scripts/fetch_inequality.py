@@ -169,14 +169,12 @@ def south_korea():
 
 
 def japan():
-    """Japan's 2024 survey: net worth by tenth of households, from the figures taken off e-Stat table 4-21-2 (inequality/japan/figures.csv).
-    Cars are not in the survey's net worth and insurance savings are; standard_basis.py and adjustments.csv deal with both."""
-    with open(OUT.parent / "japan" / "figures.csv", encoding="utf-8", newline="") as f:
-        table = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ESTAT-4-21-2"}
-    whole = sum(table[(str(t), "net worth")] for t in range(1, 11))
-    for t in map(str, range(1, 11)):
-        mean, households = table[(t, "net worth")] * 1000, table[(t, "households")]
-        yield row("japan", 2024, int(t), households, mean, 100 * table[(t, "net worth")] / whole, mean * households / 1e6)
+    """Japan's 2024 survey publishes households: tenths of adults that scripts/japan_tenths.py makes from the Statistics Bureau's tables by
+    household (inequality/japan/figures.csv), as the survey counts wealth."""
+    import japan_tenths
+    for year, tenths in japan_tenths.results(japan_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("japan", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def south_africa():

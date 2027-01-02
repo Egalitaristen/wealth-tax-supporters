@@ -30,10 +30,10 @@ def south_korea():
 
 
 def japan():
-    # life and other insurance savings are published by tenth; household goods are not in the survey's net worth at all
-    for r in read("japan/figures.csv"):
-        if r["table"] == "ESTAT-4-21-2" and r["item"] == "life and other insurance" and r["group"] != "all":
-            yield ("japan", "2024", r["group"], float(r["value"]) * 1000, "life insurance and other insurance savings")
+    # life and other insurance savings, by tenth of adults (scripts/japan_tenths.py)
+    import japan_tenths
+    for country, year, tenth, removed, what in japan_tenths.standard_rows(japan_tenths.read_figures()):
+        yield country, str(year), str(tenth), removed, what
 
 
 def denmark():
