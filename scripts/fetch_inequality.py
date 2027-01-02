@@ -193,14 +193,13 @@ def south_africa():
 
 
 def chile():
-    """Chile's 2024 household finance survey: tenths of net worth, ranked from the household records by scripts/efh_tenths.py
-    (inequality/chile/figures.csv). The records themselves are not in the repository."""
-    with open(OUT.parent / "chile" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "EFH-2024"}
-    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-    for t in range(1, 11):
-        yield row("chile", 2024, t, value[(f"tenth {t}", "households")], value[(f"tenth {t}", "net worth")], 100 * totals[t - 1] / sum(totals),
-                  totals[t - 1])
+    """Chile's household finance survey, six waves: tenths of adults that scripts/chile_tenths.py takes from scripts/efh_tenths.py's tabulation
+    of the central bank's records (inequality/chile/figures.csv), with the top fitted to the Forbes list. The records are not in the repository.
+    The steps for the two poorest tenths are in adjustments.csv. The households column holds the number of adults."""
+    import chile_tenths
+    for year, tenths in chile_tenths.results(chile_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("chile", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def russia():

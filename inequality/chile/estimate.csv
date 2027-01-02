@@ -1,0 +1,457 @@
+year,unit,group,measure,step,deepest,central,shallowest
+2007,adults,tenth 1,amount,"Survey records, split among adults",-1581664,-1581664,-1581664
+2007,adults,tenth 1,amount,Voluntary pension savings and savings insurance,-12192,-6096,0
+2007,adults,tenth 1,amount,Home loans the survey misses,-643365,-321682,0
+2007,adults,tenth 1,amount,Other debt the survey misses,-3023144,-1511572,0
+2007,adults,tenth 1,amount,Our estimate,-5260366,-3421015,-1581664
+2007,adults,tenth 1,percent of all net wealth,Our estimate,-3.736,-2.399,-1.095
+2007,adults,tenth 2,amount,"Survey records, split among adults",-11968,-11968,-11968
+2007,adults,tenth 2,amount,Voluntary pension savings and savings insurance,-853,-432,0
+2007,adults,tenth 2,amount,Home loans the survey misses,-3431,-1716,0
+2007,adults,tenth 2,amount,Other debt the survey misses,-61522,-30761,0
+2007,adults,tenth 2,amount,Our estimate,-77775,-44877,-11968
+2007,adults,tenth 2,percent of all net wealth,Our estimate,-0.055,-0.031,-0.008
+2007,adults,tenth 3,amount,"Survey records, split among adults",688313,688313,688313
+2007,adults,tenth 3,amount,Our estimate,688313,688313,688313
+2007,adults,tenth 3,percent of all net wealth,Our estimate,0.483,0.483,0.483
+2007,adults,tenth 4,amount,"Survey records, split among adults",2102176,2102176,2102176
+2007,adults,tenth 4,amount,Our estimate,2102176,2102176,2102176
+2007,adults,tenth 4,percent of all net wealth,Our estimate,1.474,1.474,1.474
+2007,adults,tenth 5,amount,"Survey records, split among adults",3439136,3439136,3439136
+2007,adults,tenth 5,amount,Our estimate,3439136,3439136,3439136
+2007,adults,tenth 5,percent of all net wealth,Our estimate,2.411,2.411,2.411
+2007,adults,tenth 6,amount,"Survey records, split among adults",4834690,4834690,4834690
+2007,adults,tenth 6,amount,Our estimate,4834690,4834690,4834690
+2007,adults,tenth 6,percent of all net wealth,Our estimate,3.39,3.39,3.39
+2007,adults,tenth 7,amount,"Survey records, split among adults",6907636,6907636,6907636
+2007,adults,tenth 7,amount,Our estimate,6907636,6907636,6907636
+2007,adults,tenth 7,percent of all net wealth,Our estimate,4.843,4.843,4.843
+2007,adults,tenth 8,amount,"Survey records, split among adults",10162186,10162186,10162186
+2007,adults,tenth 8,amount,Our estimate,10162186,10162186,10162186
+2007,adults,tenth 8,percent of all net wealth,Our estimate,7.125,7.125,7.125
+2007,adults,tenth 9,amount,"Survey records, split among adults",16998701,16998701,16998701
+2007,adults,tenth 9,amount,Our estimate,16998701,16998701,16998701
+2007,adults,tenth 9,percent of all net wealth,Our estimate,11.918,11.918,11.918
+2007,adults,tenth 10,amount,"Survey records, split among adults",64578896,64578896,64578896
+2007,adults,tenth 10,amount,Billionaires on the Forbes list,7606189,7606189,7606189
+2007,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",28772989,28772989,28772989
+2007,adults,tenth 10,amount,Our estimate,100958074,100958074,100958074
+2007,adults,tenth 10,percent of all net wealth,Our estimate,70.786,70.786,70.786
+2007,households,tenth 1,amount,Survey records,-3609063,-3609063,-3609063
+2007,households,tenth 1,amount,Voluntary pension savings and savings insurance,-27677,-13852,0
+2007,households,tenth 1,amount,Home loans the survey misses,-1468743,-734371,0
+2007,households,tenth 1,amount,Other debt the survey misses,-6851080,-3425540,0
+2007,households,tenth 1,amount,Our estimate,-11956563,-7782826,-3609063
+2007,households,tenth 1,percent of all net wealth,Our estimate,-3.737,-2.401,-1.099
+2007,households,tenth 2,amount,Survey records,-32711,-32711,-32711
+2007,households,tenth 2,amount,Voluntary pension savings and savings insurance,-1559,-780,0
+2007,households,tenth 2,amount,Home loans the survey misses,-7840,-3920,0
+2007,households,tenth 2,amount,Other debt the survey misses,-183528,-91764,0
+2007,households,tenth 2,amount,Our estimate,-225639,-129175,-32711
+2007,households,tenth 2,percent of all net wealth,Our estimate,-0.07,-0.04,-0.01
+2007,households,tenth 3,amount,Survey records,1032829,1032829,1032829
+2007,households,tenth 3,amount,Our estimate,1032829,1032829,1032829
+2007,households,tenth 3,percent of all net wealth,Our estimate,0.319,0.319,0.319
+2007,households,tenth 4,amount,Survey records,4647658,4647658,4647658
+2007,households,tenth 4,amount,Our estimate,4647658,4647658,4647658
+2007,households,tenth 4,percent of all net wealth,Our estimate,1.434,1.434,1.434
+2007,households,tenth 5,amount,Survey records,8414555,8414555,8414555
+2007,households,tenth 5,amount,Our estimate,8414555,8414555,8414555
+2007,households,tenth 5,percent of all net wealth,Our estimate,2.596,2.596,2.596
+2007,households,tenth 6,amount,Survey records,12239292,12239292,12239292
+2007,households,tenth 6,amount,Our estimate,12239292,12239292,12239292
+2007,households,tenth 6,percent of all net wealth,Our estimate,3.776,3.776,3.776
+2007,households,tenth 7,amount,Survey records,16478077,16478077,16478077
+2007,households,tenth 7,amount,Our estimate,16478077,16478077,16478077
+2007,households,tenth 7,percent of all net wealth,Our estimate,5.084,5.084,5.084
+2007,households,tenth 8,amount,Survey records,23553866,23553866,23553866
+2007,households,tenth 8,amount,Our estimate,23553866,23553866,23553866
+2007,households,tenth 8,percent of all net wealth,Our estimate,7.266,7.266,7.266
+2007,households,tenth 9,amount,Survey records,37642255,37642255,37642255
+2007,households,tenth 9,amount,Our estimate,37642255,37642255,37642255
+2007,households,tenth 9,percent of all net wealth,Our estimate,11.613,11.613,11.613
+2007,households,tenth 10,amount,Survey records,146676495,146676495,146676495
+2007,households,tenth 10,amount,Billionaires on the Forbes list,17379676,17379676,17379676
+2007,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",63992429,63992429,63992429
+2007,households,tenth 10,amount,Our estimate,228048600,228048600,228048600
+2007,households,tenth 10,percent of all net wealth,Our estimate,70.354,70.354,70.354
+2011,adults,tenth 1,amount,"Survey records, split among adults",-1564047,-1564047,-1564047
+2011,adults,tenth 1,amount,Voluntary pension savings and savings insurance,-13015,-6508,0
+2011,adults,tenth 1,amount,Home loans the survey misses,-1047516,-523759,0
+2011,adults,tenth 1,amount,Other debt the survey misses,-4154128,-2077064,0
+2011,adults,tenth 1,amount,Our estimate,-6778707,-4171378,-1564047
+2011,adults,tenth 1,percent of all net wealth,Our estimate,-4.076,-2.47,-0.912
+2011,adults,tenth 2,amount,"Survey records, split among adults",-32627,-32627,-32627
+2011,adults,tenth 2,amount,Voluntary pension savings and savings insurance,-630,-315,0
+2011,adults,tenth 2,amount,Home loans the survey misses,-9422,-4711,0
+2011,adults,tenth 2,amount,Other debt the survey misses,-155431,-77716,0
+2011,adults,tenth 2,amount,Our estimate,-198110,-115369,-32627
+2011,adults,tenth 2,percent of all net wealth,Our estimate,-0.117,-0.068,-0.019
+2011,adults,tenth 3,amount,"Survey records, split among adults",528908,528908,528908
+2011,adults,tenth 3,amount,Our estimate,528908,528908,528908
+2011,adults,tenth 3,percent of all net wealth,Our estimate,0.313,0.313,0.313
+2011,adults,tenth 4,amount,"Survey records, split among adults",2377410,2377410,2377410
+2011,adults,tenth 4,amount,Our estimate,2377410,2377410,2377410
+2011,adults,tenth 4,percent of all net wealth,Our estimate,1.408,1.408,1.408
+2011,adults,tenth 5,amount,"Survey records, split among adults",4062073,4062073,4062073
+2011,adults,tenth 5,amount,Our estimate,4062073,4062073,4062073
+2011,adults,tenth 5,percent of all net wealth,Our estimate,2.405,2.405,2.405
+2011,adults,tenth 6,amount,"Survey records, split among adults",5829197,5829197,5829197
+2011,adults,tenth 6,amount,Our estimate,5829197,5829197,5829197
+2011,adults,tenth 6,percent of all net wealth,Our estimate,3.451,3.451,3.451
+2011,adults,tenth 7,amount,"Survey records, split among adults",8209227,8209227,8209227
+2011,adults,tenth 7,amount,Our estimate,8209227,8209227,8209227
+2011,adults,tenth 7,percent of all net wealth,Our estimate,4.861,4.861,4.861
+2011,adults,tenth 8,amount,"Survey records, split among adults",11826712,11826712,11826712
+2011,adults,tenth 8,amount,Our estimate,11826712,11826712,11826712
+2011,adults,tenth 8,percent of all net wealth,Our estimate,7.002,7.002,7.002
+2011,adults,tenth 9,amount,"Survey records, split among adults",18691573,18691573,18691573
+2011,adults,tenth 9,amount,Our estimate,18691573,18691573,18691573
+2011,adults,tenth 9,percent of all net wealth,Our estimate,11.067,11.067,11.067
+2011,adults,tenth 10,amount,"Survey records, split among adults",67638709,67638709,67638709
+2011,adults,tenth 10,amount,Billionaires on the Forbes list,20311617,20311617,20311617
+2011,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",33707371,33707371,33707371
+2011,adults,tenth 10,amount,Our estimate,121657697,121657697,121657697
+2011,adults,tenth 10,percent of all net wealth,Our estimate,72.031,72.031,72.031
+2011,households,tenth 1,amount,Survey records,-3612763,-3612763,-3612763
+2011,households,tenth 1,amount,Voluntary pension savings and savings insurance,-29975,-14976,0
+2011,households,tenth 1,amount,Home loans the survey misses,-2425453,-1212728,0
+2011,households,tenth 1,amount,Other debt the survey misses,-9573016,-4786508,0
+2011,households,tenth 1,amount,Our estimate,-15641207,-9626975,-3612763
+2011,households,tenth 1,percent of all net wealth,Our estimate,-4.081,-2.473,-0.914
+2011,households,tenth 2,amount,Survey records,-96359,-96359,-96359
+2011,households,tenth 2,amount,Voluntary pension savings and savings insurance,-1724,-850,0
+2011,households,tenth 2,amount,Home loans the survey misses,-29846,-14923,0
+2011,households,tenth 2,amount,Other debt the survey misses,-438223,-219112,0
+2011,households,tenth 2,amount,Our estimate,-566152,-331244,-96359
+2011,households,tenth 2,percent of all net wealth,Our estimate,-0.146,-0.085,-0.025
+2011,households,tenth 3,amount,Survey records,633767,633767,633767
+2011,households,tenth 3,amount,Our estimate,633767,633767,633767
+2011,households,tenth 3,percent of all net wealth,Our estimate,0.163,0.163,0.163
+2011,households,tenth 4,amount,Survey records,5310856,5310856,5310856
+2011,households,tenth 4,amount,Our estimate,5310856,5310856,5310856
+2011,households,tenth 4,percent of all net wealth,Our estimate,1.364,1.364,1.364
+2011,households,tenth 5,amount,Survey records,10522637,10522637,10522637
+2011,households,tenth 5,amount,Our estimate,10522637,10522637,10522637
+2011,households,tenth 5,percent of all net wealth,Our estimate,2.703,2.703,2.703
+2011,households,tenth 6,amount,Survey records,14487269,14487269,14487269
+2011,households,tenth 6,amount,Our estimate,14487269,14487269,14487269
+2011,households,tenth 6,percent of all net wealth,Our estimate,3.722,3.722,3.722
+2011,households,tenth 7,amount,Survey records,19580786,19580786,19580786
+2011,households,tenth 7,amount,Our estimate,19580786,19580786,19580786
+2011,households,tenth 7,percent of all net wealth,Our estimate,5.031,5.031,5.031
+2011,households,tenth 8,amount,Survey records,27389009,27389009,27389009
+2011,households,tenth 8,amount,Our estimate,27389009,27389009,27389009
+2011,households,tenth 8,percent of all net wealth,Our estimate,7.037,7.037,7.037
+2011,households,tenth 9,amount,Survey records,42689143,42689143,42689143
+2011,households,tenth 9,amount,Our estimate,42689143,42689143,42689143
+2011,households,tenth 9,percent of all net wealth,Our estimate,10.967,10.967,10.967
+2011,households,tenth 10,amount,Survey records,156207718,156207718,156207718
+2011,households,tenth 10,amount,Billionaires on the Forbes list,47184508,47184508,47184508
+2011,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",75190489,75190489,75190489
+2011,households,tenth 10,amount,Our estimate,278582715,278582715,278582715
+2011,households,tenth 10,percent of all net wealth,Our estimate,71.571,71.571,71.571
+2014,adults,tenth 1,amount,"Survey records, split among adults",-3265845,-3265845,-3265845
+2014,adults,tenth 1,amount,Voluntary pension savings and savings insurance,-73724,-36862,0
+2014,adults,tenth 1,amount,Home loans the survey misses,-387154,-193578,0
+2014,adults,tenth 1,amount,Other debt the survey misses,-4347230,-2173615,0
+2014,adults,tenth 1,amount,Our estimate,-8073952,-5669899,-3265845
+2014,adults,tenth 1,percent of all net wealth,Our estimate,-3.053,-2.124,-1.213
+2014,adults,tenth 2,amount,"Survey records, split among adults",-11734,-11734,-11734
+2014,adults,tenth 2,amount,Voluntary pension savings and savings insurance,-11671,-5836,0
+2014,adults,tenth 2,amount,Home loans the survey misses,-1193,-597,0
+2014,adults,tenth 2,amount,Other debt the survey misses,-173831,-86915,0
+2014,adults,tenth 2,amount,Our estimate,-198429,-105081,-11734
+2014,adults,tenth 2,percent of all net wealth,Our estimate,-0.074,-0.039,-0.004
+2014,adults,tenth 3,amount,"Survey records, split among adults",1079756,1079756,1079756
+2014,adults,tenth 3,amount,Our estimate,1079756,1079756,1079756
+2014,adults,tenth 3,percent of all net wealth,Our estimate,0.405,0.405,0.405
+2014,adults,tenth 4,amount,"Survey records, split among adults",3452690,3452690,3452690
+2014,adults,tenth 4,amount,Our estimate,3452690,3452690,3452690
+2014,adults,tenth 4,percent of all net wealth,Our estimate,1.294,1.294,1.294
+2014,adults,tenth 5,amount,"Survey records, split among adults",5838257,5838257,5838257
+2014,adults,tenth 5,amount,Our estimate,5838257,5838257,5838257
+2014,adults,tenth 5,percent of all net wealth,Our estimate,2.188,2.188,2.188
+2014,adults,tenth 6,amount,"Survey records, split among adults",8448358,8448358,8448358
+2014,adults,tenth 6,amount,Our estimate,8448358,8448358,8448358
+2014,adults,tenth 6,percent of all net wealth,Our estimate,3.166,3.166,3.166
+2014,adults,tenth 7,amount,"Survey records, split among adults",11860763,11860763,11860763
+2014,adults,tenth 7,amount,Our estimate,11860763,11860763,11860763
+2014,adults,tenth 7,percent of all net wealth,Our estimate,4.444,4.444,4.444
+2014,adults,tenth 8,amount,"Survey records, split among adults",16872632,16872632,16872632
+2014,adults,tenth 8,amount,Our estimate,16872632,16872632,16872632
+2014,adults,tenth 8,percent of all net wealth,Our estimate,6.322,6.322,6.322
+2014,adults,tenth 9,amount,"Survey records, split among adults",28654294,28654294,28654294
+2014,adults,tenth 9,amount,Our estimate,28654294,28654294,28654294
+2014,adults,tenth 9,percent of all net wealth,Our estimate,10.737,10.737,10.737
+2014,adults,tenth 10,amount,"Survey records, split among adults",107805137,107805137,107805137
+2014,adults,tenth 10,amount,Billionaires on the Forbes list,21319575,21319575,21319575
+2014,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",67327620,67327620,67327620
+2014,adults,tenth 10,amount,Our estimate,196452332,196452332,196452332
+2014,adults,tenth 10,percent of all net wealth,Our estimate,73.61,73.61,73.61
+2014,households,tenth 1,amount,Survey records,-7625725,-7625725,-7625725
+2014,households,tenth 1,amount,Voluntary pension savings and savings insurance,-172449,-86214,0
+2014,households,tenth 1,amount,Home loans the survey misses,-908836,-454419,0
+2014,households,tenth 1,amount,Other debt the survey misses,-10091871,-5045935,0
+2014,households,tenth 1,amount,Our estimate,-18798880,-13212293,-7625725
+2014,households,tenth 1,percent of all net wealth,Our estimate,-3.008,-2.096,-1.199
+2014,households,tenth 2,amount,Survey records,-76203,-76203,-76203
+2014,households,tenth 2,amount,Voluntary pension savings and savings insurance,-4935,-2468,0
+2014,households,tenth 2,amount,Home loans the survey misses,-700,-350,0
+2014,households,tenth 2,amount,Other debt the survey misses,-298333,-149166,0
+2014,households,tenth 2,amount,Our estimate,-380171,-228187,-76203
+2014,households,tenth 2,percent of all net wealth,Our estimate,-0.06,-0.036,-0.012
+2014,households,tenth 3,amount,Survey records,1202827,1202827,1202827
+2014,households,tenth 3,amount,Our estimate,1202827,1202827,1202827
+2014,households,tenth 3,percent of all net wealth,Our estimate,0.191,0.191,0.191
+2014,households,tenth 4,amount,Survey records,6745640,6745640,6745640
+2014,households,tenth 4,amount,Our estimate,6745640,6745640,6745640
+2014,households,tenth 4,percent of all net wealth,Our estimate,1.07,1.07,1.07
+2014,households,tenth 5,amount,Survey records,14307450,14307450,14307450
+2014,households,tenth 5,amount,Our estimate,14307450,14307450,14307450
+2014,households,tenth 5,percent of all net wealth,Our estimate,2.269,2.269,2.269
+2014,households,tenth 6,amount,Survey records,21550077,21550077,21550077
+2014,households,tenth 6,amount,Our estimate,21550077,21550077,21550077
+2014,households,tenth 6,percent of all net wealth,Our estimate,3.418,3.418,3.418
+2014,households,tenth 7,amount,Survey records,29786077,29786077,29786077
+2014,households,tenth 7,amount,Our estimate,29786077,29786077,29786077
+2014,households,tenth 7,percent of all net wealth,Our estimate,4.724,4.724,4.724
+2014,households,tenth 8,amount,Survey records,42846373,42846373,42846373
+2014,households,tenth 8,amount,Our estimate,42846373,42846373,42846373
+2014,households,tenth 8,percent of all net wealth,Our estimate,6.796,6.796,6.796
+2014,households,tenth 9,amount,Survey records,70962433,70962433,70962433
+2014,households,tenth 9,amount,Our estimate,70962433,70962433,70962433
+2014,households,tenth 9,percent of all net wealth,Our estimate,11.255,11.255,11.255
+2014,households,tenth 10,amount,Survey records,244571097,244571097,244571097
+2014,households,tenth 10,amount,Billionaires on the Forbes list,50047260,50047260,50047260
+2014,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",161900988,161900988,161900988
+2014,households,tenth 10,amount,Our estimate,456519345,456519345,456519345
+2014,households,tenth 10,percent of all net wealth,Our estimate,72.408,72.408,72.408
+2017,adults,tenth 1,amount,"Survey records, split among adults",-3316568,-3316568,-3316568
+2017,adults,tenth 1,amount,Voluntary pension savings and savings insurance,-78826,-39417,0
+2017,adults,tenth 1,amount,Home loans the survey misses,-87497,-43748,0
+2017,adults,tenth 1,amount,Other debt the survey misses,-5955622,-2977811,0
+2017,adults,tenth 1,amount,Our estimate,-9438513,-6377545,-3316568
+2017,adults,tenth 1,percent of all net wealth,Our estimate,-2.703,-1.811,-0.934
+2017,adults,tenth 2,amount,"Survey records, split among adults",27307,27307,27307
+2017,adults,tenth 2,amount,Voluntary pension savings and savings insurance,-20393,-10196,0
+2017,adults,tenth 2,amount,Home loans the survey misses,-3562,-1781,0
+2017,adults,tenth 2,amount,Other debt the survey misses,-248451,-124225,0
+2017,adults,tenth 2,amount,Our estimate,-245098,-108896,27307
+2017,adults,tenth 2,percent of all net wealth,Our estimate,-0.07,-0.031,0.008
+2017,adults,tenth 3,amount,"Survey records, split among adults",1626586,1626586,1626586
+2017,adults,tenth 3,amount,Our estimate,1626586,1626586,1626586
+2017,adults,tenth 3,percent of all net wealth,Our estimate,0.462,0.462,0.462
+2017,adults,tenth 4,amount,"Survey records, split among adults",5574607,5574607,5574607
+2017,adults,tenth 4,amount,Our estimate,5574607,5574607,5574607
+2017,adults,tenth 4,percent of all net wealth,Our estimate,1.583,1.583,1.583
+2017,adults,tenth 5,amount,"Survey records, split among adults",8832301,8832301,8832301
+2017,adults,tenth 5,amount,Our estimate,8832301,8832301,8832301
+2017,adults,tenth 5,percent of all net wealth,Our estimate,2.508,2.508,2.508
+2017,adults,tenth 6,amount,"Survey records, split among adults",12075380,12075380,12075380
+2017,adults,tenth 6,amount,Our estimate,12075380,12075380,12075380
+2017,adults,tenth 6,percent of all net wealth,Our estimate,3.429,3.429,3.429
+2017,adults,tenth 7,amount,"Survey records, split among adults",16763812,16763812,16763812
+2017,adults,tenth 7,amount,Our estimate,16763812,16763812,16763812
+2017,adults,tenth 7,percent of all net wealth,Our estimate,4.76,4.76,4.76
+2017,adults,tenth 8,amount,"Survey records, split among adults",24999639,24999639,24999639
+2017,adults,tenth 8,amount,Our estimate,24999639,24999639,24999639
+2017,adults,tenth 8,percent of all net wealth,Our estimate,7.098,7.098,7.098
+2017,adults,tenth 9,amount,"Survey records, split among adults",41396877,41396877,41396877
+2017,adults,tenth 9,amount,Our estimate,41396877,41396877,41396877
+2017,adults,tenth 9,percent of all net wealth,Our estimate,11.754,11.754,11.754
+2017,adults,tenth 10,amount,"Survey records, split among adults",142488704,142488704,142488704
+2017,adults,tenth 10,amount,Billionaires on the Forbes list,23743357,23743357,23743357
+2017,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",81190747,81190747,81190747
+2017,adults,tenth 10,amount,Our estimate,247422809,247422809,247422809
+2017,adults,tenth 10,percent of all net wealth,Our estimate,70.25,70.25,70.25
+2017,households,tenth 1,amount,Survey records,-7647673,-7647673,-7647673
+2017,households,tenth 1,amount,Voluntary pension savings and savings insurance,-178268,-89144,0
+2017,households,tenth 1,amount,Home loans the survey misses,-200198,-100098,0
+2017,households,tenth 1,amount,Other debt the survey misses,-13681440,-6840720,0
+2017,households,tenth 1,amount,Our estimate,-21707579,-14677636,-7647673
+2017,households,tenth 1,percent of all net wealth,Our estimate,-2.67,-1.79,-0.925
+2017,households,tenth 2,amount,Survey records,-27526,-27526,-27526
+2017,households,tenth 2,amount,Voluntary pension savings and savings insurance,-18609,-9305,0
+2017,households,tenth 2,amount,Home loans the survey misses,-8953,-4477,0
+2017,households,tenth 2,amount,Other debt the survey misses,-283122,-141561,0
+2017,households,tenth 2,amount,Our estimate,-338210,-182868,-27526
+2017,households,tenth 2,percent of all net wealth,Our estimate,-0.041,-0.022,-0.003
+2017,households,tenth 3,amount,Survey records,2342972,2342972,2342972
+2017,households,tenth 3,amount,Our estimate,2342972,2342972,2342972
+2017,households,tenth 3,percent of all net wealth,Our estimate,0.286,0.286,0.286
+2017,households,tenth 4,amount,Survey records,12075758,12075758,12075758
+2017,households,tenth 4,amount,Our estimate,12075758,12075758,12075758
+2017,households,tenth 4,percent of all net wealth,Our estimate,1.473,1.473,1.473
+2017,households,tenth 5,amount,Survey records,21825566,21825566,21825566
+2017,households,tenth 5,amount,Our estimate,21825566,21825566,21825566
+2017,households,tenth 5,percent of all net wealth,Our estimate,2.662,2.662,2.662
+2017,households,tenth 6,amount,Survey records,30173702,30173702,30173702
+2017,households,tenth 6,amount,Our estimate,30173702,30173702,30173702
+2017,households,tenth 6,percent of all net wealth,Our estimate,3.68,3.68,3.68
+2017,households,tenth 7,amount,Survey records,40753911,40753911,40753911
+2017,households,tenth 7,amount,Our estimate,40753911,40753911,40753911
+2017,households,tenth 7,percent of all net wealth,Our estimate,4.97,4.97,4.97
+2017,households,tenth 8,amount,Survey records,59707451,59707451,59707451
+2017,households,tenth 8,amount,Our estimate,59707451,59707451,59707451
+2017,households,tenth 8,percent of all net wealth,Our estimate,7.281,7.281,7.281
+2017,households,tenth 9,amount,Survey records,97668652,97668652,97668652
+2017,households,tenth 9,amount,Our estimate,97668652,97668652,97668652
+2017,households,tenth 9,percent of all net wealth,Our estimate,11.911,11.911,11.911
+2017,households,tenth 10,amount,Survey records,322363771,322363771,322363771
+2017,households,tenth 10,amount,Billionaires on the Forbes list,54909153,54909153,54909153
+2017,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",193034736,193034736,193034736
+2017,households,tenth 10,amount,Our estimate,570307660,570307660,570307660
+2017,households,tenth 10,percent of all net wealth,Our estimate,69.55,69.55,69.55
+2021,adults,tenth 1,amount,"Survey records, split among adults",-2712024,-2712024,-2712024
+2021,adults,tenth 1,amount,Voluntary pension savings and savings insurance,-154687,-77340,0
+2021,adults,tenth 1,amount,Home loans the survey misses,0,0,0
+2021,adults,tenth 1,amount,Other debt the survey misses,-5678571,-2839286,0
+2021,adults,tenth 1,amount,Our estimate,-8545282,-5628649,-2712024
+2021,adults,tenth 1,percent of all net wealth,Our estimate,-1.931,-1.264,-0.605
+2021,adults,tenth 2,amount,"Survey records, split among adults",159697,159697,159697
+2021,adults,tenth 2,amount,Voluntary pension savings and savings insurance,-41620,-20810,0
+2021,adults,tenth 2,amount,Home loans the survey misses,0,0,0
+2021,adults,tenth 2,amount,Other debt the survey misses,-396879,-198439,0
+2021,adults,tenth 2,amount,Our estimate,-278801,-59552,159697
+2021,adults,tenth 2,percent of all net wealth,Our estimate,-0.063,-0.013,0.036
+2021,adults,tenth 3,amount,"Survey records, split among adults",2078567,2078567,2078567
+2021,adults,tenth 3,amount,Our estimate,2078567,2078567,2078567
+2021,adults,tenth 3,percent of all net wealth,Our estimate,0.467,0.467,0.467
+2021,adults,tenth 4,amount,"Survey records, split among adults",7283301,7283301,7283301
+2021,adults,tenth 4,amount,Our estimate,7283301,7283301,7283301
+2021,adults,tenth 4,percent of all net wealth,Our estimate,1.635,1.635,1.635
+2021,adults,tenth 5,amount,"Survey records, split among adults",12419298,12419298,12419298
+2021,adults,tenth 5,amount,Our estimate,12419298,12419298,12419298
+2021,adults,tenth 5,percent of all net wealth,Our estimate,2.788,2.788,2.788
+2021,adults,tenth 6,amount,"Survey records, split among adults",17648057,17648057,17648057
+2021,adults,tenth 6,amount,Our estimate,17648057,17648057,17648057
+2021,adults,tenth 6,percent of all net wealth,Our estimate,3.962,3.962,3.962
+2021,adults,tenth 7,amount,"Survey records, split among adults",24538358,24538358,24538358
+2021,adults,tenth 7,amount,Our estimate,24538358,24538358,24538358
+2021,adults,tenth 7,percent of all net wealth,Our estimate,5.509,5.509,5.509
+2021,adults,tenth 8,amount,"Survey records, split among adults",34907800,34907800,34907800
+2021,adults,tenth 8,amount,Our estimate,34907800,34907800,34907800
+2021,adults,tenth 8,percent of all net wealth,Our estimate,7.838,7.838,7.838
+2021,adults,tenth 9,amount,"Survey records, split among adults",57124776,57124776,57124776
+2021,adults,tenth 9,amount,Our estimate,57124776,57124776,57124776
+2021,adults,tenth 9,percent of all net wealth,Our estimate,12.826,12.826,12.826
+2021,adults,tenth 10,amount,"Survey records, split among adults",193539663,193539663,193539663
+2021,adults,tenth 10,amount,Billionaires on the Forbes list,23559637,23559637,23559637
+2021,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",77982607,77982607,77982607
+2021,adults,tenth 10,amount,Our estimate,295081907,295081907,295081907
+2021,adults,tenth 10,percent of all net wealth,Our estimate,66.252,66.252,66.252
+2021,households,tenth 1,amount,Survey records,-6266356,-6266356,-6266356
+2021,households,tenth 1,amount,Voluntary pension savings and savings insurance,-352103,-176060,0
+2021,households,tenth 1,amount,Home loans the survey misses,0,0,0
+2021,households,tenth 1,amount,Other debt the survey misses,-13086650,-6543325,0
+2021,households,tenth 1,amount,Our estimate,-19705109,-12985741,-6266356
+2021,households,tenth 1,percent of all net wealth,Our estimate,-1.929,-1.263,-0.606
+2021,households,tenth 2,amount,Survey records,124857,124857,124857
+2021,households,tenth 2,amount,Voluntary pension savings and savings insurance,-58954,-29468,0
+2021,households,tenth 2,amount,Home loans the survey misses,0,0,0
+2021,households,tenth 2,amount,Other debt the survey misses,-681210,-340605,0
+2021,households,tenth 2,amount,Our estimate,-615307,-245216,124857
+2021,households,tenth 2,percent of all net wealth,Our estimate,-0.06,-0.024,0.012
+2021,households,tenth 3,amount,Survey records,3352038,3352038,3352038
+2021,households,tenth 3,amount,Our estimate,3352038,3352038,3352038
+2021,households,tenth 3,percent of all net wealth,Our estimate,0.326,0.326,0.326
+2021,households,tenth 4,amount,Survey records,15719726,15719726,15719726
+2021,households,tenth 4,amount,Our estimate,15719726,15719726,15719726
+2021,households,tenth 4,percent of all net wealth,Our estimate,1.529,1.529,1.529
+2021,households,tenth 5,amount,Survey records,32296281,32296281,32296281
+2021,households,tenth 5,amount,Our estimate,32296281,32296281,32296281
+2021,households,tenth 5,percent of all net wealth,Our estimate,3.141,3.141,3.141
+2021,households,tenth 6,amount,Survey records,45675651,45675651,45675651
+2021,households,tenth 6,amount,Our estimate,45675651,45675651,45675651
+2021,households,tenth 6,percent of all net wealth,Our estimate,4.443,4.443,4.443
+2021,households,tenth 7,amount,Survey records,61902170,61902170,61902170
+2021,households,tenth 7,amount,Our estimate,61902170,61902170,61902170
+2021,households,tenth 7,percent of all net wealth,Our estimate,6.021,6.021,6.021
+2021,households,tenth 8,amount,Survey records,85843551,85843551,85843551
+2021,households,tenth 8,amount,Our estimate,85843551,85843551,85843551
+2021,households,tenth 8,percent of all net wealth,Our estimate,8.35,8.35,8.35
+2021,households,tenth 9,amount,Survey records,134592897,134592897,134592897
+2021,households,tenth 9,amount,Our estimate,134592897,134592897,134592897
+2021,households,tenth 9,percent of all net wealth,Our estimate,13.092,13.092,13.092
+2021,households,tenth 10,amount,Survey records,428963735,428963735,428963735
+2021,households,tenth 10,amount,Billionaires on the Forbes list,54467808,54467808,54467808
+2021,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",178499352,178499352,178499352
+2021,households,tenth 10,amount,Our estimate,661930896,661930896,661930896
+2021,households,tenth 10,percent of all net wealth,Our estimate,64.385,64.385,64.385
+2024,adults,tenth 1,amount,"Survey records, split among adults",-6203760,-6203760,-6203760
+2024,adults,tenth 1,amount,Voluntary pension savings and savings insurance,-215714,-107857,0
+2024,adults,tenth 1,amount,Home loans the survey misses,-340482,-170241,0
+2024,adults,tenth 1,amount,Other debt the survey misses,-7927176,-3963587,0
+2024,adults,tenth 1,amount,Our estimate,-14687132,-10445445,-6203760
+2024,adults,tenth 1,percent of all net wealth,Our estimate,-2.688,-1.897,-1.118
+2024,adults,tenth 2,amount,"Survey records, split among adults",-578,-578,-578
+2024,adults,tenth 2,amount,Voluntary pension savings and savings insurance,-3258,-1625,0
+2024,adults,tenth 2,amount,Home loans the survey misses,0,0,0
+2024,adults,tenth 2,amount,Other debt the survey misses,-16928,-8464,0
+2024,adults,tenth 2,amount,Our estimate,-20764,-10667,-578
+2024,adults,tenth 2,percent of all net wealth,Our estimate,-0.004,-0.002,-0.0
+2024,adults,tenth 3,amount,"Survey records, split among adults",540357,540357,540357
+2024,adults,tenth 3,amount,Our estimate,540357,540357,540357
+2024,adults,tenth 3,percent of all net wealth,Our estimate,0.098,0.098,0.098
+2024,adults,tenth 4,amount,"Survey records, split among adults",3394999,3394999,3394999
+2024,adults,tenth 4,amount,Our estimate,3394999,3394999,3394999
+2024,adults,tenth 4,percent of all net wealth,Our estimate,0.617,0.617,0.617
+2024,adults,tenth 5,amount,"Survey records, split among adults",10694117,10694117,10694117
+2024,adults,tenth 5,amount,Our estimate,10694117,10694117,10694117
+2024,adults,tenth 5,percent of all net wealth,Our estimate,1.942,1.942,1.942
+2024,adults,tenth 6,amount,"Survey records, split among adults",19114623,19114623,19114623
+2024,adults,tenth 6,amount,Our estimate,19114623,19114623,19114623
+2024,adults,tenth 6,percent of all net wealth,Our estimate,3.472,3.472,3.472
+2024,adults,tenth 7,amount,"Survey records, split among adults",27689967,27689967,27689967
+2024,adults,tenth 7,amount,Our estimate,27689967,27689967,27689967
+2024,adults,tenth 7,percent of all net wealth,Our estimate,5.029,5.029,5.029
+2024,adults,tenth 8,amount,"Survey records, split among adults",42043929,42043929,42043929
+2024,adults,tenth 8,amount,Our estimate,42043929,42043929,42043929
+2024,adults,tenth 8,percent of all net wealth,Our estimate,7.636,7.636,7.636
+2024,adults,tenth 9,amount,"Survey records, split among adults",73384137,73384137,73384137
+2024,adults,tenth 9,amount,Our estimate,73384137,73384137,73384137
+2024,adults,tenth 9,percent of all net wealth,Our estimate,13.328,13.328,13.328
+2024,adults,tenth 10,amount,"Survey records, split among adults",262239915,262239915,262239915
+2024,adults,tenth 10,amount,Billionaires on the Forbes list,24362702,24362702,24362702
+2024,adults,tenth 10,amount,"Fortunes between the survey and the list, fitted",97581850,97581850,97581850
+2024,adults,tenth 10,amount,Our estimate,384184467,384184467,384184467
+2024,adults,tenth 10,percent of all net wealth,Our estimate,69.777,69.777,69.777
+2024,households,tenth 1,amount,Survey records,-12593378,-12593378,-12593378
+2024,households,tenth 1,amount,Voluntary pension savings and savings insurance,-437444,-218722,0
+2024,households,tenth 1,amount,Home loans the survey misses,-690968,-345485,0
+2024,households,tenth 1,amount,Other debt the survey misses,-16083256,-8041625,0
+2024,households,tenth 1,amount,Our estimate,-29805046,-21199210,-12593378
+2024,households,tenth 1,percent of all net wealth,Our estimate,-2.679,-1.891,-1.115
+2024,households,tenth 2,amount,Survey records,-10304,-10304,-10304
+2024,households,tenth 2,amount,Voluntary pension savings and savings insurance,-5603,-2809,0
+2024,households,tenth 2,amount,Home loans the survey misses,-672,-336,0
+2024,households,tenth 2,amount,Other debt the survey misses,-44212,-22106,0
+2024,households,tenth 2,amount,Our estimate,-60790,-35555,-10304
+2024,households,tenth 2,percent of all net wealth,Our estimate,-0.005,-0.003,-0.001
+2024,households,tenth 3,amount,Survey records,474551,474551,474551
+2024,households,tenth 3,amount,Our estimate,474551,474551,474551
+2024,households,tenth 3,percent of all net wealth,Our estimate,0.042,0.042,0.042
+2024,households,tenth 4,amount,Survey records,4545364,4545364,4545364
+2024,households,tenth 4,amount,Our estimate,4545364,4545364,4545364
+2024,households,tenth 4,percent of all net wealth,Our estimate,0.405,0.405,0.405
+2024,households,tenth 5,amount,Survey records,18405115,18405115,18405115
+2024,households,tenth 5,amount,Our estimate,18405115,18405115,18405115
+2024,households,tenth 5,percent of all net wealth,Our estimate,1.642,1.642,1.642
+2024,households,tenth 6,amount,Survey records,42110917,42110917,42110917
+2024,households,tenth 6,amount,Our estimate,42110917,42110917,42110917
+2024,households,tenth 6,percent of all net wealth,Our estimate,3.756,3.756,3.756
+2024,households,tenth 7,amount,Survey records,64211530,64211530,64211530
+2024,households,tenth 7,amount,Our estimate,64211530,64211530,64211530
+2024,households,tenth 7,percent of all net wealth,Our estimate,5.727,5.727,5.727
+2024,households,tenth 8,amount,Survey records,90562556,90562556,90562556
+2024,households,tenth 8,amount,Our estimate,90562556,90562556,90562556
+2024,households,tenth 8,percent of all net wealth,Our estimate,8.077,8.077,8.077
+2024,households,tenth 9,amount,Survey records,148739157,148739157,148739157
+2024,households,tenth 9,amount,Our estimate,148739157,148739157,148739157
+2024,households,tenth 9,percent of all net wealth,Our estimate,13.266,13.266,13.266
+2024,households,tenth 10,amount,Survey records,522923268,522923268,522923268
+2024,households,tenth 10,amount,Billionaires on the Forbes list,49489288,49489288,49489288
+2024,households,tenth 10,amount,"Fortunes between the survey and the list, fitted",201002324,201002324,201002324
+2024,households,tenth 10,amount,Our estimate,773414880,773414880,773414880
+2024,households,tenth 10,percent of all net wealth,Our estimate,68.979,68.979,68.979

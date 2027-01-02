@@ -1,0 +1,361 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2007,adults,group,top 10%,low,879234,,59.73,23977652,825,survey records
+2007,adults,group,top 10%,list,879234,,62.38,23977652,825,survey records plus the Forbes billionaires
+2007,adults,group,top 10%,central,879234,,69.87,23977652,,"survey records, with the richest 1% fitted"
+2007,adults,group,top 5%,low,439617,,45.3,42071013,480,survey records
+2007,adults,group,top 5%,list,439617,,48.89,42071013,480,survey records plus the Forbes billionaires
+2007,adults,group,top 5%,central,439617,,59.07,42071013,,"survey records, with the richest 1% fitted"
+2007,adults,group,top 1%,low,87923,,21.28,121359910,136,survey records
+2007,adults,group,top 1%,list,87923,,26.45,121359910,136,survey records plus the Forbes billionaires
+2007,adults,group,top 1%,central,87923,,41.1,121359910,,"survey records, with the richest 1% fitted"
+2007,adults,group,top 0.1%,central,8792,,25.6,766304249,,fitted
+2007,adults,group,top 0.01%,central,879,,15.82,4834045140,,fitted
+2007,adults,amount,100000000,low,114472,11785814800000,,,169,survey records
+2007,adults,amount,100000000,list,114478,18472830800000,,,169,survey records plus the Forbes billionaires
+2007,adults,amount,100000000,central,114472,43771606408169,,,,"survey records, with the richest 1% fitted"
+2007,adults,amount,200000000,low,36806,5021726400000,,,65,survey records
+2007,adults,amount,200000000,list,36812,11708142400000,,,65,survey records plus the Forbes billionaires
+2007,adults,amount,200000000,central,47132,36531506841599,,,,fitted
+2007,adults,amount,500000000,central,14979,28818739758604,,,,fitted
+2007,adults,amount,1000000000,central,6302,24051674392651,,,,fitted
+2007,adults,amount,2000000000,central,2645,20042862845489,,,,fitted
+2007,adults,amount,5000000000,list,6,6657616000000,,,,at least: the Forbes billionaires alone
+2007,adults,amount,5000000000,central,843,15704930621389,,,,fitted
+2007,adults,amount,10000000000,list,6,6627616000000,,,,at least: the Forbes billionaires alone
+2007,adults,amount,10000000000,central,355,13023763631345,,,,fitted
+2007,adults,amount,50000000000,list,6,6387616000000,,,,at least: the Forbes billionaires alone
+2007,adults,amount,50000000000,central,47,8329259765156,,,,fitted
+2007,adults,amount,100000000000,list,6,6087616000000,,,,at least: the Forbes billionaires alone
+2007,adults,amount,100000000000,central,20,6821276242951,,,,fitted
+2007,households,group,top 10%,low,384795,,59.37,50979442,835,survey records
+2007,households,group,top 10%,list,384795,,62.04,50979442,835,survey records plus the Forbes billionaires
+2007,households,group,top 10%,central,384795,,69.44,50979442,,"survey records, with the richest 1% fitted"
+2007,households,group,top 5%,low,192398,,45.75,90798241,493,survey records
+2007,households,group,top 5%,list,192398,,49.32,90798241,493,survey records plus the Forbes billionaires
+2007,households,group,top 5%,central,192398,,59.19,90798241,,"survey records, with the richest 1% fitted"
+2007,households,group,top 1%,low,38480,,21.26,276717114,134,survey records
+2007,households,group,top 1%,list,38480,,26.43,276717114,134,survey records plus the Forbes billionaires
+2007,households,group,top 1%,central,38480,,40.77,276717114,,"survey records, with the richest 1% fitted"
+2007,households,group,top 0.1%,central,3848,,25.26,1735156252,,fitted
+2007,households,group,top 0.01%,central,385,,15.54,10890573726,,fitted
+2007,households,amount,100000000,low,165944,24351720300000,,,445,survey records
+2007,households,amount,100000000,list,165947,31039036300000,,,445,survey records plus the Forbes billionaires
+2007,households,amount,100000000,central,165944,55663315747536,,,,"survey records, with the richest 1% fitted"
+2007,households,amount,200000000,low,65107,13410945300000,,,211,survey records
+2007,households,amount,200000000,list,65110,20097961300000,,,211,survey records plus the Forbes billionaires
+2007,households,amount,200000000,central,65107,44722540747536,,,,"survey records, with the richest 1% fitted"
+2007,households,amount,500000000,low,14160,3879874400000,,,54,survey records
+2007,households,amount,500000000,list,14163,10565990400000,,,54,survey records plus the Forbes billionaires
+2007,households,amount,500000000,central,18312,35022502325055,,,,fitted
+2007,households,amount,1000000000,central,7688,29199282495747,,,,fitted
+2007,households,amount,2000000000,central,3220,24316087770175,,,,fitted
+2007,households,amount,5000000000,list,3,6672616000000,,,,at least: the Forbes billionaires alone
+2007,households,amount,5000000000,central,1020,19049071346676,,,,fitted
+2007,households,amount,10000000000,list,3,6657616000000,,,,at least: the Forbes billionaires alone
+2007,households,amount,10000000000,central,428,15804393891273,,,,fitted
+2007,households,amount,50000000000,list,3,6537616000000,,,,at least: the Forbes billionaires alone
+2007,households,amount,50000000000,central,57,10148731964457,,,,fitted
+2007,households,amount,100000000000,list,3,6387616000000,,,,at least: the Forbes billionaires alone
+2007,households,amount,100000000000,central,24,8340809183350,,,,fitted
+2011,adults,group,top 10%,low,983456,,57.53,24902479,789,survey records
+2011,adults,group,top 10%,list,983456,,63.79,24902479,789,survey records plus the Forbes billionaires
+2011,adults,group,top 10%,central,983456,,70.9,24902479,,"survey records, with the richest 1% fitted"
+2011,adults,group,top 5%,low,491728,,43.39,47189066,453,survey records
+2011,adults,group,top 5%,list,491728,,51.73,47189066,453,survey records plus the Forbes billionaires
+2011,adults,group,top 5%,central,491728,,61.21,47189066,,"survey records, with the richest 1% fitted"
+2011,adults,group,top 1%,low,98346,,19.3,123685047,120,survey records
+2011,adults,group,top 1%,list,98346,,31.19,123685047,120,survey records plus the Forbes billionaires
+2011,adults,group,top 1%,central,98346,,44.71,123685047,,"survey records, with the richest 1% fitted"
+2011,adults,group,top 0.1%,central,9835,,31.06,824805970,,fitted
+2011,adults,group,top 0.01%,central,983,,21.95,5505514184,,fitted
+2011,adults,amount,100000000,low,140472,12928567100000,,,161,survey records
+2011,adults,amount,100000000,list,140482,32903138100000,,,161,survey records plus the Forbes billionaires
+2011,adults,amount,100000000,central,140472,66053837699632,,,,"survey records, with the richest 1% fitted"
+2011,adults,amount,200000000,low,43659,5095773500000,,,55,survey records
+2011,adults,amount,200000000,list,43669,25069344500000,,,55,survey records plus the Forbes billionaires
+2011,adults,amount,200000000,central,54855,57720247075773,,,,fitted
+2011,adults,amount,500000000,central,18075,48581354366731,,,,fitted
+2011,adults,amount,1000000000,central,7794,42761738592710,,,,fitted
+2011,adults,amount,2000000000,central,3361,37741471684232,,,,fitted
+2011,adults,amount,5000000000,list,10,19925571000000,,,,at least: the Forbes billionaires alone
+2011,adults,amount,5000000000,central,1105,32147327143577,,,,fitted
+2011,adults,amount,10000000000,list,10,19875571000000,,,,at least: the Forbes billionaires alone
+2011,adults,amount,10000000000,central,476,28584994348727,,,,fitted
+2011,adults,amount,50000000000,list,10,19475571000000,,,,at least: the Forbes billionaires alone
+2011,adults,amount,50000000000,central,68,22087653065316,,,,fitted
+2011,adults,amount,100000000000,list,10,18975571000000,,,,at least: the Forbes billionaires alone
+2011,adults,amount,100000000000,central,29,19907061444270,,,,fitted
+2011,households,group,top 10%,low,423350,,57.2,58287615,779,survey records
+2011,households,group,top 10%,list,423350,,63.5,58287615,779,survey records plus the Forbes billionaires
+2011,households,group,top 10%,central,423350,,70.44,58287615,,"survey records, with the richest 1% fitted"
+2011,households,group,top 5%,low,211675,,43.05,102789179,460,survey records
+2011,households,group,top 5%,list,211675,,51.44,102789179,460,survey records plus the Forbes billionaires
+2011,households,group,top 5%,central,211675,,60.67,102789179,,"survey records, with the richest 1% fitted"
+2011,households,group,top 1%,low,42335,,19.52,285967620,125,survey records
+2011,households,group,top 1%,list,42335,,31.37,285967620,125,survey records plus the Forbes billionaires
+2011,households,group,top 1%,central,42335,,44.42,285967620,,"survey records, with the richest 1% fitted"
+2011,households,group,top 0.1%,central,4234,,30.76,1898040251,,fitted
+2011,households,group,top 0.01%,central,423,,21.7,12586081392,,fitted
+2011,households,amount,100000000,low,218985,28618515400000,,,474,survey records
+2011,households,amount,100000000,list,218990,48593586400000,,,474,survey records plus the Forbes billionaires
+2011,households,amount,100000000,central,218985,80425994911592,,,,"survey records, with the richest 1% fitted"
+2011,households,amount,200000000,low,78683,15395796100000,,,203,survey records
+2011,households,amount,200000000,list,78688,35370367100000,,,203,survey records plus the Forbes billionaires
+2011,households,amount,200000000,central,78683,67203275611592,,,,"survey records, with the richest 1% fitted"
+2011,households,amount,500000000,low,17370,4806963300000,,,55,survey records
+2011,households,amount,500000000,list,17375,24780034300000,,,55,survey records plus the Forbes billionaires
+2011,households,amount,500000000,central,21436,55897685009151,,,,fitted
+2011,households,amount,1000000000,central,9223,48994364831415,,,,fitted
+2011,households,amount,2000000000,central,3968,43053762872391,,,,fitted
+2011,households,amount,5000000000,list,5,19950571000000,,,,at least: the Forbes billionaires alone
+2011,households,amount,5000000000,central,1302,36452662244068,,,,fitted
+2011,households,amount,10000000000,list,5,19925571000000,,,,at least: the Forbes billionaires alone
+2011,households,amount,10000000000,central,560,32261091954922,,,,fitted
+2011,households,amount,50000000000,list,5,19725571000000,,,,at least: the Forbes billionaires alone
+2011,households,amount,50000000000,central,79,24645998460306,,,,fitted
+2011,households,amount,100000000000,list,5,19475571000000,,,,at least: the Forbes billionaires alone
+2011,households,amount,100000000000,central,34,22100953328088,,,,fitted
+2014,adults,group,top 10%,low,1103576,,59.65,42056090,882,survey records
+2014,adults,group,top 10%,list,1103576,,63.91,42056090,882,survey records plus the Forbes billionaires
+2014,adults,group,top 10%,central,1103576,,72.93,42056090,,"survey records, with the richest 1% fitted"
+2014,adults,group,top 5%,low,551788,,44.51,73764879,519,survey records
+2014,adults,group,top 5%,list,551788,,50.36,73764879,519,survey records plus the Forbes billionaires
+2014,adults,group,top 5%,central,551788,,62.77,73764879,,"survey records, with the richest 1% fitted"
+2014,adults,group,top 1%,low,110358,,18.89,207085284,124,survey records
+2014,adults,group,top 1%,list,110358,,27.45,207085284,124,survey records plus the Forbes billionaires
+2014,adults,group,top 1%,central,110358,,45.58,207085284,,"survey records, with the richest 1% fitted"
+2014,adults,group,top 0.1%,central,11036,,30.5,1491016236,,fitted
+2014,adults,group,top 0.01%,central,1104,,19.65,10725639954,,fitted
+2014,adults,amount,100000000,low,363008,36513817100000,,,373,survey records
+2014,adults,amount,100000000,list,363032,60039179600000,,,373,survey records plus the Forbes billionaires
+2014,adults,amount,100000000,central,363008,134342698589690,,,,"survey records, with the richest 1% fitted"
+2014,adults,amount,200000000,low,117402,15652799000000,,,132,survey records
+2014,adults,amount,200000000,list,117426,39175761500000,,,132,survey records plus the Forbes billionaires
+2014,adults,amount,200000000,central,117402,113481680489690,,,,"survey records, with the richest 1% fitted"
+2014,adults,amount,500000000,central,39443,93920860412068,,,,fitted
+2014,adults,amount,1000000000,central,17590,81007091362122,,,,fitted
+2014,adults,amount,2000000000,central,7828,69503386264981,,,,fitted
+2014,adults,amount,5000000000,list,24,23407762500000,,,,at least: the Forbes billionaires alone
+2014,adults,amount,5000000000,central,2688,56201018859411,,,,fitted
+2014,adults,amount,10000000000,list,24,23287762500000,,,,at least: the Forbes billionaires alone
+2014,adults,amount,10000000000,central,1196,47405879643523,,,,fitted
+2014,adults,amount,50000000000,list,24,22327762500000,,,,at least: the Forbes billionaires alone
+2014,adults,amount,50000000000,central,183,30511277615035,,,,fitted
+2014,adults,amount,100000000000,list,24,21127762500000,,,,at least: the Forbes billionaires alone
+2014,adults,amount,100000000000,central,82,24521202871589,,,,fitted
+2014,households,group,top 10%,low,470111,,57.65,97460269,810,survey records
+2014,households,group,top 10%,list,470111,,62.11,97460269,810,survey records plus the Forbes billionaires
+2014,households,group,top 10%,central,470111,,71.76,97460269,,"survey records, with the richest 1% fitted"
+2014,households,group,top 5%,low,235055,,42.57,170997890,475,survey records
+2014,households,group,top 5%,list,235055,,48.63,170997890,475,survey records plus the Forbes billionaires
+2014,households,group,top 5%,central,235055,,61.71,170997890,,"survey records, with the richest 1% fitted"
+2014,households,group,top 1%,low,47011,,17.45,493970676,100,survey records
+2014,households,group,top 1%,list,47011,,26.16,493970676,100,survey records plus the Forbes billionaires
+2014,households,group,top 1%,central,47011,,44.95,493970676,,"survey records, with the richest 1% fitted"
+2014,households,group,top 0.1%,central,4701,,29.79,3517322127,,fitted
+2014,households,group,top 0.01%,central,470,,19.01,25023058361,,fitted
+2014,households,amount,100000000,low,447585,67993823800000,,,787,survey records
+2014,households,amount,100000000,list,447597,91520386300000,,,787,survey records plus the Forbes billionaires
+2014,households,amount,100000000,central,447585,167633005553196,,,,"survey records, with the richest 1% fitted"
+2014,households,amount,200000000,low,181877,38846489000000,,,387,survey records
+2014,households,amount,200000000,list,181889,62371851500000,,,387,survey records plus the Forbes billionaires
+2014,households,amount,200000000,central,181877,138485670753196,,,,"survey records, with the richest 1% fitted"
+2014,households,amount,500000000,low,47158,11306582200000,,,100,survey records
+2014,households,amount,500000000,list,47170,34828344700000,,,100,survey records plus the Forbes billionaires
+2014,households,amount,500000000,central,46335,110935056223222,,,,fitted
+2014,households,amount,1000000000,central,20554,95799490527842,,,,fitted
+2014,households,amount,2000000000,central,9118,82376602699931,,,,fitted
+2014,households,amount,5000000000,list,12,23467762500000,,,,at least: the Forbes billionaires alone
+2014,households,amount,5000000000,central,3110,66934687373586,,,,fitted
+2014,households,amount,10000000000,list,12,23407762500000,,,,at least: the Forbes billionaires alone
+2014,households,amount,10000000000,central,1380,56778026483061,,,,fitted
+2014,households,amount,50000000000,list,12,22927762500000,,,,at least: the Forbes billionaires alone
+2014,households,amount,50000000000,central,209,37408418767352,,,,fitted
+2014,households,amount,100000000000,list,12,22327762500000,,,,at least: the Forbes billionaires alone
+2014,households,amount,100000000000,central,93,30592832140304,,,,fitted
+2017,adults,group,top 10%,low,1125899,,56.89,58798756,886,survey records
+2017,adults,group,top 10%,list,1125899,,60.62,58798756,886,survey records plus the Forbes billionaires
+2017,adults,group,top 10%,central,1125899,,69.62,58798756,,"survey records, with the richest 1% fitted"
+2017,adults,group,top 5%,low,562949,,41.51,101136928,533,survey records
+2017,adults,group,top 5%,list,562949,,46.58,101136928,533,survey records plus the Forbes billionaires
+2017,adults,group,top 5%,central,562949,,58.78,101136928,,"survey records, with the richest 1% fitted"
+2017,adults,group,top 1%,low,112590,,16.83,265375219,140,survey records
+2017,adults,group,top 1%,list,112590,,24.03,265375219,140,survey records plus the Forbes billionaires
+2017,adults,group,top 1%,central,112590,,41.39,265375219,,"survey records, with the richest 1% fitted"
+2017,adults,group,top 0.1%,central,11259,,26.99,1839717251,,fitted
+2017,adults,group,top 0.01%,central,1126,,17.01,12765204645,,fitted
+2017,adults,amount,100000000,low,571654,60784342500000,,,539,survey records
+2017,adults,amount,100000000,list,571678,87514562500000,,,539,survey records plus the Forbes billionaires
+2017,adults,amount,100000000,central,571654,178929535430908,,,,"survey records, with the richest 1% fitted"
+2017,adults,amount,200000000,low,200787,27316286200000,,,222,survey records
+2017,adults,amount,200000000,list,200811,54044106200000,,,222,survey records plus the Forbes billionaires
+2017,adults,amount,200000000,central,200787,145461479130908,,,,"survey records, with the richest 1% fitted"
+2017,adults,amount,500000000,low,23590,4168809000000,,,37,survey records
+2017,adults,amount,500000000,list,23614,30889429000000,,,37,survey records plus the Forbes billionaires
+2017,adults,amount,500000000,central,53058,117891633768113,,,,fitted
+2017,adults,amount,1000000000,central,23270,100673805565091,,,,fitted
+2017,adults,amount,2000000000,central,10184,85571935778517,,,,fitted
+2017,adults,amount,5000000000,list,24,26612620000000,,,,at least: the Forbes billionaires alone
+2017,adults,amount,5000000000,central,3430,68418281102857,,,,fitted
+2017,adults,amount,10000000000,list,24,26492620000000,,,,at least: the Forbes billionaires alone
+2017,adults,amount,10000000000,central,1504,57280403924333,,,,fitted
+2017,adults,amount,50000000000,list,24,25532620000000,,,,at least: the Forbes billionaires alone
+2017,adults,amount,50000000000,central,222,36414927606985,,,,fitted
+2017,adults,amount,100000000000,list,24,24332620000000,,,,at least: the Forbes billionaires alone
+2017,adults,amount,100000000000,central,97,29210052765891,,,,fitted
+2017,households,group,top 10%,low,486852,,55.65,134194285,800,survey records
+2017,households,group,top 10%,list,486852,,59.49,134194285,800,survey records plus the Forbes billionaires
+2017,households,group,top 10%,central,486852,,68.95,134194285,,"survey records, with the richest 1% fitted"
+2017,households,group,top 5%,low,243426,,40.35,231538330,456,survey records
+2017,households,group,top 5%,list,243426,,45.51,231538330,456,survey records plus the Forbes billionaires
+2017,households,group,top 5%,central,243426,,58.23,231538330,,"survey records, with the richest 1% fitted"
+2017,households,group,top 1%,low,48685,,15.53,623127947,103,survey records
+2017,households,group,top 1%,list,48685,,22.84,623127947,103,survey records plus the Forbes billionaires
+2017,households,group,top 1%,central,48685,,40.85,623127947,,"survey records, with the richest 1% fitted"
+2017,households,group,top 0.1%,central,4869,,26.39,4273861365,,fitted
+2017,households,group,top 0.01%,central,487,,16.48,29338702495,,fitted
+2017,households,amount,100000000,low,677896,111149932200000,,,1031,survey records
+2017,households,amount,100000000,list,677908,137881352200000,,,1031,survey records plus the Forbes billionaires
+2017,households,amount,100000000,central,677896,231861860758702,,,,"survey records, with the richest 1% fitted"
+2017,households,amount,200000000,low,306862,66064184100000,,,548,survey records
+2017,households,amount,200000000,list,306874,92794404100000,,,548,survey records plus the Forbes billionaires
+2017,households,amount,200000000,central,306862,186776112658702,,,,"survey records, with the richest 1% fitted"
+2017,households,amount,500000000,low,74436,21170617300000,,,152,survey records
+2017,households,amount,500000000,list,74448,47897237300000,,,152,survey records plus the Forbes billionaires
+2017,households,amount,500000000,central,74436,141882545858702,,,,"survey records, with the richest 1% fitted"
+2017,households,amount,1000000000,low,11223,3980936100000,,,30,survey records
+2017,households,amount,1000000000,list,11235,30701556100000,,,30,survey records plus the Forbes billionaires
+2017,households,amount,1000000000,central,27672,120451496830761,,,,fitted
+2017,households,amount,2000000000,central,12081,102526360758872,,,,fitted
+2017,households,amount,5000000000,list,12,26672620000000,,,,at least: the Forbes billionaires alone
+2017,households,amount,5000000000,central,4035,82272302429735,,,,fitted
+2017,households,amount,10000000000,list,12,26612620000000,,,,at least: the Forbes billionaires alone
+2017,households,amount,10000000000,central,1762,69191078149256,,,,fitted
+2017,households,amount,50000000000,list,12,26132620000000,,,,at least: the Forbes billionaires alone
+2017,households,amount,50000000000,central,257,44863985072253,,,,fitted
+2017,households,amount,100000000000,list,12,25532620000000,,,,at least: the Forbes billionaires alone
+2017,households,amount,100000000000,central,112,36528866734825,,,,fitted
+2021,adults,group,top 10%,low,1298429,,55.78,78899313,778,survey records
+2021,adults,group,top 10%,list,1298429,,58.59,78899313,778,survey records plus the Forbes billionaires
+2021,adults,group,top 10%,central,1298429,,65.79,78899313,,"survey records, with the richest 1% fitted"
+2021,adults,group,top 5%,low,649215,,40.87,141255118,390,survey records
+2021,adults,group,top 5%,list,649215,,44.63,141255118,390,survey records plus the Forbes billionaires
+2021,adults,group,top 5%,central,649215,,54.26,141255118,,"survey records, with the richest 1% fitted"
+2021,adults,group,top 1%,low,129843,,17.24,358684800,86,survey records
+2021,adults,group,top 1%,list,129843,,22.51,358684800,86,survey records plus the Forbes billionaires
+2021,adults,group,top 1%,central,129843,,35.98,358684800,,"survey records, with the richest 1% fitted"
+2021,adults,group,top 0.1%,central,12984,,21.63,2131163486,,fitted
+2021,adults,group,top 0.01%,central,1298,,13.11,12651516310,,fitted
+2021,adults,amount,100000000,low,975166,125188222100000,,,600,survey records
+2021,adults,amount,100000000,list,975182,155777143100000,,,600,survey records plus the Forbes billionaires
+2021,adults,amount,100000000,central,975166,257033636927992,,,,"survey records, with the richest 1% fitted"
+2021,adults,amount,200000000,low,341133,64433155900000,,,217,survey records
+2021,adults,amount,200000000,list,341149,95020476900000,,,217,survey records plus the Forbes billionaires
+2021,adults,amount,200000000,central,341133,196278570727992,,,,"survey records, with the richest 1% fitted"
+2021,adults,amount,500000000,low,74664,17099873600000,,,48,survey records
+2021,adults,amount,500000000,list,74680,47682394600000,,,48,survey records plus the Forbes billionaires
+2021,adults,amount,500000000,central,84479,148225148334955,,,,fitted
+2021,adults,amount,1000000000,central,34496,121711372592534,,,,fitted
+2021,adults,amount,2000000000,central,14086,100063650628925,,,,fitted
+2021,adults,amount,5000000000,list,16,30510521000000,,,,at least: the Forbes billionaires alone
+2021,adults,amount,5000000000,central,4312,77420237344182,,,,fitted
+2021,adults,amount,10000000000,list,16,30430521000000,,,,at least: the Forbes billionaires alone
+2021,adults,amount,10000000000,central,1761,63901234756230,,,,fitted
+2021,adults,amount,50000000000,list,16,29790521000000,,,,at least: the Forbes billionaires alone
+2021,adults,amount,50000000000,central,220,41317818902621,,,,fitted
+2021,adults,amount,100000000000,list,16,28990521000000,,,,at least: the Forbes billionaires alone
+2021,adults,amount,100000000000,central,90,34424672721833,,,,fitted
+2021,households,group,top 10%,low,561626,,53.47,185658062,661,survey records
+2021,households,group,top 10%,list,561626,,56.43,185658062,661,survey records plus the Forbes billionaires
+2021,households,group,top 10%,central,561626,,63.94,185658062,,"survey records, with the richest 1% fitted"
+2021,households,group,top 5%,low,280813,,38.49,309854558,326,survey records
+2021,households,group,top 5%,list,280813,,42.4,309854558,326,survey records plus the Forbes billionaires
+2021,households,group,top 5%,central,280813,,52.33,309854558,,"survey records, with the richest 1% fitted"
+2021,households,group,top 1%,low,56163,,15.54,787924911,69,survey records
+2021,households,group,top 1%,list,56163,,20.91,787924911,69,survey records plus the Forbes billionaires
+2021,households,group,top 1%,central,56163,,34.55,787924911,,"survey records, with the richest 1% fitted"
+2021,households,group,top 0.1%,central,5616,,20.86,4697848330,,fitted
+2021,households,group,top 0.01%,central,562,,12.69,28034073684,,fitted
+2021,households,amount,100000000,low,1152510,204207704800000,,,1200,survey records
+2021,households,amount,100000000,list,1152518,234797425800000,,,1200,survey records plus the Forbes billionaires
+2021,households,amount,100000000,central,1152510,335048049542682,,,,"survey records, with the richest 1% fitted"
+2021,households,amount,200000000,low,507261,128967465200000,,,598,survey records
+2021,households,amount,200000000,list,507269,159556386200000,,,598,survey records plus the Forbes billionaires
+2021,households,amount,200000000,central,507261,259807809942682,,,,"survey records, with the richest 1% fitted"
+2021,households,amount,500000000,low,133860,50637986800000,,,158,survey records
+2021,households,amount,500000000,list,133868,81224507800000,,,158,survey records plus the Forbes billionaires
+2021,households,amount,500000000,central,133860,181478331542682,,,,"survey records, with the richest 1% fitted"
+2021,households,amount,1000000000,low,34514,16476580500000,,,43,survey records
+2021,households,amount,1000000000,list,34522,47059101500000,,,43,survey records plus the Forbes billionaires
+2021,households,amount,1000000000,central,41284,146396821521419,,,,fitted
+2021,households,amount,2000000000,central,16915,120452146504079,,,,fitted
+2021,households,amount,5000000000,list,8,30550521000000,,,,at least: the Forbes billionaires alone
+2021,households,amount,5000000000,central,5185,93239614241729,,,,fitted
+2021,households,amount,10000000000,list,8,30510521000000,,,,at least: the Forbes billionaires alone
+2021,households,amount,10000000000,central,2124,76947063321254,,,,fitted
+2021,households,amount,50000000000,list,8,30190521000000,,,,at least: the Forbes billionaires alone
+2021,households,amount,50000000000,central,267,49627055124717,,,,fitted
+2021,households,amount,100000000000,list,8,29790521000000,,,,at least: the Forbes billionaires alone
+2021,households,amount,100000000000,central,109,41253545472502,,,,fitted
+2024,adults,group,top 10%,low,1359672,,60.58,101668420,697,survey records
+2024,adults,group,top 10%,list,1359672,,62.68,101668420,697,survey records plus the Forbes billionaires
+2024,adults,group,top 10%,central,1359672,,69.24,101668420,,"survey records, with the richest 1% fitted"
+2024,adults,group,top 5%,low,679836,,45.09,188545111,340,survey records
+2024,adults,group,top 5%,list,679836,,48.02,188545111,340,survey records plus the Forbes billionaires
+2024,adults,group,top 5%,central,679836,,57.16,188545111,,"survey records, with the richest 1% fitted"
+2024,adults,group,top 1%,low,135967,,17.3,528082997,61,survey records
+2024,adults,group,top 1%,list,135967,,21.71,528082997,61,survey records plus the Forbes billionaires
+2024,adults,group,top 1%,central,135967,,35.48,528082997,,"survey records, with the richest 1% fitted"
+2024,adults,group,top 0.1%,central,13597,,19.43,2732148398,,fitted
+2024,adults,group,top 0.01%,central,1360,,11.12,14147358823,,fitted
+2024,adults,amount,100000000,low,1407334,220633042000000,,,715,survey records
+2024,adults,amount,100000000,list,1407344,253757316000000,,,715,survey records plus the Forbes billionaires
+2024,adults,amount,100000000,central,1407334,386437586150719,,,,"survey records, with the richest 1% fitted"
+2024,adults,amount,200000000,low,634982,129677574200000,,,310,survey records
+2024,adults,amount,200000000,list,634992,162800848200000,,,310,survey records plus the Forbes billionaires
+2024,adults,amount,200000000,central,634982,295482118350719,,,,"survey records, with the richest 1% fitted"
+2024,adults,amount,500000000,low,158682,34234947500000,,,69,survey records
+2024,adults,amount,500000000,list,158692,67355221500000,,,69,survey records plus the Forbes billionaires
+2024,adults,amount,500000000,central,158682,200039491650719,,,,"survey records, with the richest 1% fitted"
+2024,adults,amount,1000000000,central,55577,155398534608507,,,,fitted
+2024,adults,amount,2000000000,central,21051,121750429029550,,,,fitted
+2024,adults,amount,5000000000,list,10,33075274000000,,,,at least: the Forbes billionaires alone
+2024,adults,amount,5000000000,central,5838,89451003385167,,,,fitted
+2024,adults,amount,10000000000,list,10,33025274000000,,,,at least: the Forbes billionaires alone
+2024,adults,amount,10000000000,central,2212,71793442424375,,,,fitted
+2024,adults,amount,50000000000,list,10,32625274000000,,,,at least: the Forbes billionaires alone
+2024,adults,amount,50000000000,central,232,45577450352546,,,,fitted
+2024,adults,amount,100000000000,list,10,32125274000000,,,,at least: the Forbes billionaires alone
+2024,adults,amount,100000000000,central,88,38558075333465,,,,fitted
+2024,households,group,top 10%,low,669342,,59.47,208940112,629,survey records
+2024,households,group,top 10%,list,669342,,61.63,208940112,629,survey records plus the Forbes billionaires
+2024,households,group,top 10%,central,669342,,68.45,208940112,,"survey records, with the richest 1% fitted"
+2024,households,group,top 5%,low,334671,,43.48,380684530,274,survey records
+2024,households,group,top 5%,list,334671,,46.49,380684530,274,survey records plus the Forbes billionaires
+2024,households,group,top 5%,central,334671,,56.01,380684530,,"survey records, with the richest 1% fitted"
+2024,households,group,top 1%,low,66934,,16.77,1066917520,51,survey records
+2024,households,group,top 1%,list,66934,,21.21,1066917520,51,survey records plus the Forbes billionaires
+2024,households,group,top 1%,central,66934,,35.22,1066917520,,"survey records, with the richest 1% fitted"
+2024,households,group,top 0.1%,central,6693,,19.29,5525128468,,fitted
+2024,households,group,top 0.01%,central,669,,11.05,28588124695,,fitted
+2024,households,amount,100000000,low,1471168,316184661200000,,,1296,survey records
+2024,households,amount,100000000,list,1471173,349309435200000,,,1296,survey records plus the Forbes billionaires
+2024,households,amount,100000000,central,1471168,483849293219773,,,,"survey records, with the richest 1% fitted"
+2024,households,amount,200000000,low,706495,216318174300000,,,666,survey records
+2024,households,amount,200000000,list,706500,249442448300000,,,666,survey records plus the Forbes billionaires
+2024,households,amount,200000000,central,706495,383982806319773,,,,"survey records, with the richest 1% fitted"
+2024,households,amount,500000000,low,203071,96509925100000,,,180,survey records
+2024,households,amount,500000000,list,203076,129632699100000,,,180,survey records plus the Forbes billionaires
+2024,households,amount,500000000,central,203071,264174557119773,,,,"survey records, with the richest 1% fitted"
+2024,households,amount,1000000000,low,75753,32084650700000,,,58,survey records
+2024,households,amount,1000000000,list,75758,65204924700000,,,58,survey records plus the Forbes billionaires
+2024,households,amount,1000000000,central,75753,199749282719773,,,,"survey records, with the richest 1% fitted"
+2024,households,amount,2000000000,central,27793,155290086791398,,,,fitted
+2024,households,amount,5000000000,list,5,33100274000000,,,,at least: the Forbes billionaires alone
+2024,households,amount,5000000000,central,7688,112701333308960,,,,fitted
+2024,households,amount,10000000000,list,5,33075274000000,,,,at least: the Forbes billionaires alone
+2024,households,amount,10000000000,central,2917,89414927401781,,,,fitted
+2024,households,amount,50000000000,list,5,32875274000000,,,,at least: the Forbes billionaires alone
+2024,households,amount,50000000000,central,306,54834293958741,,,,fitted
+2024,households,amount,100000000000,list,5,32625274000000,,,,at least: the Forbes billionaires alone
+2024,households,amount,100000000000,central,116,45572985834428,,,,fitted

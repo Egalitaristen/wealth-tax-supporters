@@ -1,177 +1,2028 @@
-table,year,group,item,measure,value
-EFH-2024,2024,all,households,number,6693423
-EFH-2024,2024,all,household records,number,4649
-EFH-2024,2024,all,"net worth, mean",peso,87936878
-EFH-2024,2024,all,households below zero,percent,11.31
-EFH-2024,2024,all,net worth,million peso,588598719.2
-EFH-2024,2024,all,home loans,million peso,79345034.0
-EFH-2024,2024,all,other debts,million peso,20036769.3
-EFH-2024,2024,all,"net worth, p10",peso,-147814
-EFH-2024,2024,all,"net worth, p50",peso,31053072
-EFH-2024,2024,all,"net worth, p75",peso,90362963
-EFH-2024,2024,tenth 1,households,number,669342
-EFH-2024,2024,tenth 1,household records,number,427
-EFH-2024,2024,tenth 1,net worth,peso,-12593378
-EFH-2024,2024,tenth 1,"net worth, all households of the tenth",million peso,-8429280.8
-EFH-2024,2024,tenth 1,households with debt,percent,100.0
-EFH-2024,2024,tenth 1,main home,peso,4157382
-EFH-2024,2024,tenth 1,other property,peso,2358371
-EFH-2024,2024,tenth 1,vehicles,peso,2283086
-EFH-2024,2024,tenth 1,other real assets,peso,6426
-EFH-2024,2024,tenth 1,shares and funds,peso,89934
-EFH-2024,2024,tenth 1,fixed-income savings,peso,437438
-EFH-2024,2024,tenth 1,money in current accounts,peso,63788
-EFH-2024,2024,tenth 1,home loans,peso,12185708
-EFH-2024,2024,tenth 1,other debts,peso,9804095
-EFH-2024,2024,tenth 1,share of all home loans,percent,10.28
-EFH-2024,2024,tenth 1,share of all other debts,percent,32.74
-EFH-2024,2024,tenth 2,households,number,669342
-EFH-2024,2024,tenth 2,household records,number,411
-EFH-2024,2024,tenth 2,net worth,peso,-10304
-EFH-2024,2024,tenth 2,"net worth, all households of the tenth",million peso,-6896.7
-EFH-2024,2024,tenth 2,households with debt,percent,13.13
-EFH-2024,2024,tenth 2,main home,peso,5370
-EFH-2024,2024,tenth 2,other property,peso,12406
-EFH-2024,2024,tenth 2,vehicles,peso,8070
-EFH-2024,2024,tenth 2,other real assets,peso,0
-EFH-2024,2024,tenth 2,shares and funds,peso,11
-EFH-2024,2024,tenth 2,fixed-income savings,peso,5598
-EFH-2024,2024,tenth 2,money in current accounts,peso,223
-EFH-2024,2024,tenth 2,home loans,peso,13427
-EFH-2024,2024,tenth 2,other debts,peso,28553
-EFH-2024,2024,tenth 2,share of all home loans,percent,0.01
-EFH-2024,2024,tenth 2,share of all other debts,percent,0.1
-EFH-2024,2024,tenth 3,households,number,669342
-EFH-2024,2024,tenth 3,household records,number,387
-EFH-2024,2024,tenth 3,net worth,peso,474551
-EFH-2024,2024,tenth 3,"net worth, all households of the tenth",million peso,317637.1
-EFH-2024,2024,tenth 3,households with debt,percent,22.96
-EFH-2024,2024,tenth 3,main home,peso,986403
-EFH-2024,2024,tenth 3,other property,peso,203765
-EFH-2024,2024,tenth 3,vehicles,peso,945603
-EFH-2024,2024,tenth 3,other real assets,peso,7384
-EFH-2024,2024,tenth 3,shares and funds,peso,9124
-EFH-2024,2024,tenth 3,fixed-income savings,peso,158441
-EFH-2024,2024,tenth 3,money in current accounts,peso,59439
-EFH-2024,2024,tenth 3,home loans,peso,1295153
-EFH-2024,2024,tenth 3,other debts,peso,600454
-EFH-2024,2024,tenth 3,share of all home loans,percent,1.09
-EFH-2024,2024,tenth 3,share of all other debts,percent,2.01
-EFH-2024,2024,tenth 4,households,number,669342
-EFH-2024,2024,tenth 4,household records,number,442
-EFH-2024,2024,tenth 4,net worth,peso,4545364
-EFH-2024,2024,tenth 4,"net worth, all households of the tenth",million peso,3042404.7
-EFH-2024,2024,tenth 4,households with debt,percent,42.81
-EFH-2024,2024,tenth 4,main home,peso,1814851
-EFH-2024,2024,tenth 4,other property,peso,382204
-EFH-2024,2024,tenth 4,vehicles,peso,4302392
-EFH-2024,2024,tenth 4,other real assets,peso,1246
-EFH-2024,2024,tenth 4,shares and funds,peso,89356
-EFH-2024,2024,tenth 4,fixed-income savings,peso,542849
-EFH-2024,2024,tenth 4,money in current accounts,peso,111036
-EFH-2024,2024,tenth 4,home loans,peso,1389099
-EFH-2024,2024,tenth 4,other debts,peso,1309471
-EFH-2024,2024,tenth 4,share of all home loans,percent,1.17
-EFH-2024,2024,tenth 4,share of all other debts,percent,4.38
-EFH-2024,2024,tenth 5,households,number,669342
-EFH-2024,2024,tenth 5,household records,number,468
-EFH-2024,2024,tenth 5,net worth,peso,18405115
-EFH-2024,2024,tenth 5,"net worth, all households of the tenth",million peso,12319321.9
-EFH-2024,2024,tenth 5,households with debt,percent,45.56
-EFH-2024,2024,tenth 5,main home,peso,17330196
-EFH-2024,2024,tenth 5,other property,peso,2932343
-EFH-2024,2024,tenth 5,vehicles,peso,7402258
-EFH-2024,2024,tenth 5,other real assets,peso,45206
-EFH-2024,2024,tenth 5,shares and funds,peso,456069
-EFH-2024,2024,tenth 5,fixed-income savings,peso,1298826
-EFH-2024,2024,tenth 5,money in current accounts,peso,587188
-EFH-2024,2024,tenth 5,home loans,peso,8954654
-EFH-2024,2024,tenth 5,other debts,peso,2692316
-EFH-2024,2024,tenth 5,share of all home loans,percent,7.55
-EFH-2024,2024,tenth 5,share of all other debts,percent,9.0
-EFH-2024,2024,tenth 6,households,number,669342
-EFH-2024,2024,tenth 6,household records,number,410
-EFH-2024,2024,tenth 6,net worth,peso,42110917
-EFH-2024,2024,tenth 6,"net worth, all households of the tenth",million peso,28186617.9
-EFH-2024,2024,tenth 6,households with debt,percent,49.44
-EFH-2024,2024,tenth 6,main home,peso,41727186
-EFH-2024,2024,tenth 6,other property,peso,4192710
-EFH-2024,2024,tenth 6,vehicles,peso,4468599
-EFH-2024,2024,tenth 6,other real assets,peso,77083
-EFH-2024,2024,tenth 6,shares and funds,peso,660791
-EFH-2024,2024,tenth 6,fixed-income savings,peso,1192573
-EFH-2024,2024,tenth 6,money in current accounts,peso,254358
-EFH-2024,2024,tenth 6,home loans,peso,8356417
-EFH-2024,2024,tenth 6,other debts,peso,2105966
-EFH-2024,2024,tenth 6,share of all home loans,percent,7.05
-EFH-2024,2024,tenth 6,share of all other debts,percent,7.04
-EFH-2024,2024,tenth 7,households,number,669342
-EFH-2024,2024,tenth 7,household records,number,442
-EFH-2024,2024,tenth 7,net worth,peso,64211530
-EFH-2024,2024,tenth 7,"net worth, all households of the tenth",million peso,42979493.3
-EFH-2024,2024,tenth 7,households with debt,percent,47.02
-EFH-2024,2024,tenth 7,main home,peso,65036120
-EFH-2024,2024,tenth 7,other property,peso,6703618
-EFH-2024,2024,tenth 7,vehicles,peso,5215922
-EFH-2024,2024,tenth 7,other real assets,peso,5858
-EFH-2024,2024,tenth 7,shares and funds,peso,402557
-EFH-2024,2024,tenth 7,fixed-income savings,peso,1138392
-EFH-2024,2024,tenth 7,money in current accounts,peso,326329
-EFH-2024,2024,tenth 7,home loans,peso,12312638
-EFH-2024,2024,tenth 7,other debts,peso,2304628
-EFH-2024,2024,tenth 7,share of all home loans,percent,10.39
-EFH-2024,2024,tenth 7,share of all other debts,percent,7.7
-EFH-2024,2024,tenth 8,households,number,669342
-EFH-2024,2024,tenth 8,household records,number,453
-EFH-2024,2024,tenth 8,net worth,peso,90562556
-EFH-2024,2024,tenth 8,"net worth, all households of the tenth",million peso,60617349.6
-EFH-2024,2024,tenth 8,households with debt,percent,48.57
-EFH-2024,2024,tenth 8,main home,peso,80988866
-EFH-2024,2024,tenth 8,other property,peso,11128244
-EFH-2024,2024,tenth 8,vehicles,peso,6875099
-EFH-2024,2024,tenth 8,other real assets,peso,227662
-EFH-2024,2024,tenth 8,shares and funds,peso,445503
-EFH-2024,2024,tenth 8,fixed-income savings,peso,1863380
-EFH-2024,2024,tenth 8,money in current accounts,peso,169902
-EFH-2024,2024,tenth 8,home loans,peso,8556343
-EFH-2024,2024,tenth 8,other debts,peso,2579756
-EFH-2024,2024,tenth 8,share of all home loans,percent,7.22
-EFH-2024,2024,tenth 8,share of all other debts,percent,8.62
-EFH-2024,2024,tenth 9,households,number,669342
-EFH-2024,2024,tenth 9,household records,number,589
-EFH-2024,2024,tenth 9,net worth,peso,148739157
-EFH-2024,2024,tenth 9,"net worth, all households of the tenth",million peso,99557409.5
-EFH-2024,2024,tenth 9,households with debt,percent,60.77
-EFH-2024,2024,tenth 9,main home,peso,118373610
-EFH-2024,2024,tenth 9,other property,peso,35319226
-EFH-2024,2024,tenth 9,vehicles,peso,10112945
-EFH-2024,2024,tenth 9,other real assets,peso,104115
-EFH-2024,2024,tenth 9,shares and funds,peso,2993788
-EFH-2024,2024,tenth 9,fixed-income savings,peso,3362577
-EFH-2024,2024,tenth 9,money in current accounts,peso,755509
-EFH-2024,2024,tenth 9,home loans,peso,18427852
-EFH-2024,2024,tenth 9,other debts,peso,3854760
-EFH-2024,2024,tenth 9,share of all home loans,percent,15.55
-EFH-2024,2024,tenth 9,share of all other debts,percent,12.88
-EFH-2024,2024,tenth 10,households,number,669342
-EFH-2024,2024,tenth 10,household records,number,629
-EFH-2024,2024,tenth 10,net worth,peso,522923268
-EFH-2024,2024,tenth 10,"net worth, all households of the tenth",million peso,350014662.7
-EFH-2024,2024,tenth 10,households with debt,percent,63.77
-EFH-2024,2024,tenth 10,main home,peso,273098724
-EFH-2024,2024,tenth 10,other property,peso,215965540
-EFH-2024,2024,tenth 10,vehicles,peso,19977710
-EFH-2024,2024,tenth 10,other real assets,peso,5112177
-EFH-2024,2024,tenth 10,shares and funds,peso,39662648
-EFH-2024,2024,tenth 10,fixed-income savings,peso,19446689
-EFH-2024,2024,tenth 10,money in current accounts,peso,1365289
-EFH-2024,2024,tenth 10,home loans,peso,47050498
-EFH-2024,2024,tenth 10,other debts,peso,4655012
-EFH-2024,2024,tenth 10,share of all home loans,percent,39.69
-EFH-2024,2024,tenth 10,share of all other debts,percent,15.55
-EFH-report,2024,all,"net worth, mean",peso,87936880
-EFH-report,2024,all,"net worth, p50",peso,31053072
-EFH-report,2024,all,"net worth, p75",peso,90362960
-BIS-TC,2024,all,"credit to households and NPISHs, 30 September",million peso,136761659
-BCCh-loans,2024,all,"bank home loans, September",million peso,83844000
-BCCh-loans,2024,all,"bank consumer loans, September",million peso,21749000
+table,year,breakdown,group,item,measure,value
+EFH-2007,2007,all,all,households,number,3847952
+EFH-2007,2007,all,all,"households, household records",number,3828
+EFH-2007,2007,all,all,"households, net worth",million peso,95061057.4
+EFH-2007,2007,all,all,"households, net worth, mean",peso,24704325
+EFH-2007,2007,all,all,"households, below zero",percent,13.79
+EFH-2007,2007,all,all,"households, assets outside the parts listed",million peso,0.0
+EFH-2007,2007,all,all,"households, main home",million peso,75935716.3
+EFH-2007,2007,all,all,"households, other property",million peso,18983210.7
+EFH-2007,2007,all,all,"households, vehicles",million peso,7622907.2
+EFH-2007,2007,all,all,"households, shares and funds",million peso,3213821.1
+EFH-2007,2007,all,all,"households, fixed-income savings",million peso,1585966.6
+EFH-2007,2007,all,all,"households, home loans",million peso,7693843.1
+EFH-2007,2007,all,all,"households, other debts",million peso,4586721.3
+EFH-2007,2007,household tenth,tenth 1,net worth,peso,-3609063
+EFH-2007,2007,household tenth,tenth 1,household records,number,446
+EFH-2007,2007,household tenth,tenth 1,main home,peso,1970451
+EFH-2007,2007,household tenth,tenth 1,other property,peso,258790
+EFH-2007,2007,household tenth,tenth 1,vehicles,peso,536425
+EFH-2007,2007,household tenth,tenth 1,shares and funds,peso,31989
+EFH-2007,2007,household tenth,tenth 1,fixed-income savings,peso,27690
+EFH-2007,2007,household tenth,tenth 1,home loans,peso,2247827
+EFH-2007,2007,household tenth,tenth 1,other debts,peso,4186582
+EFH-2007,2007,household tenth,tenth 1,share of home loans,percent,11.238
+EFH-2007,2007,household tenth,tenth 1,share of other debts,percent,35.093
+EFH-2007,2007,household tenth,tenth 1,households with debt,percent,100.0
+EFH-2007,2007,household tenth,tenth 2,net worth,peso,-32711
+EFH-2007,2007,household tenth,tenth 2,household records,number,325
+EFH-2007,2007,household tenth,tenth 2,main home,peso,15669
+EFH-2007,2007,household tenth,tenth 2,other property,peso,821
+EFH-2007,2007,household tenth,tenth 2,vehicles,peso,72335
+EFH-2007,2007,household tenth,tenth 2,shares and funds,peso,253
+EFH-2007,2007,household tenth,tenth 2,fixed-income savings,peso,1550
+EFH-2007,2007,household tenth,tenth 2,home loans,peso,11357
+EFH-2007,2007,household tenth,tenth 2,other debts,peso,111982
+EFH-2007,2007,household tenth,tenth 2,share of home loans,percent,0.057
+EFH-2007,2007,household tenth,tenth 2,share of other debts,percent,0.939
+EFH-2007,2007,household tenth,tenth 2,households with debt,percent,37.895
+EFH-2007,2007,household tenth,tenth 3,net worth,peso,1032829
+EFH-2007,2007,household tenth,tenth 3,household records,number,333
+EFH-2007,2007,household tenth,tenth 3,main home,peso,1613474
+EFH-2007,2007,household tenth,tenth 3,other property,peso,176020
+EFH-2007,2007,household tenth,tenth 3,vehicles,peso,887110
+EFH-2007,2007,household tenth,tenth 3,shares and funds,peso,38066
+EFH-2007,2007,household tenth,tenth 3,fixed-income savings,peso,50888
+EFH-2007,2007,household tenth,tenth 3,home loans,peso,1050265
+EFH-2007,2007,household tenth,tenth 3,other debts,peso,682463
+EFH-2007,2007,household tenth,tenth 3,share of home loans,percent,5.253
+EFH-2007,2007,household tenth,tenth 3,share of other debts,percent,5.733
+EFH-2007,2007,household tenth,tenth 3,households with debt,percent,51.601
+EFH-2007,2007,household tenth,tenth 4,net worth,peso,4647658
+EFH-2007,2007,household tenth,tenth 4,household records,number,261
+EFH-2007,2007,household tenth,tenth 4,main home,peso,5453992
+EFH-2007,2007,household tenth,tenth 4,other property,peso,387641
+EFH-2007,2007,household tenth,tenth 4,vehicles,peso,783440
+EFH-2007,2007,household tenth,tenth 4,shares and funds,peso,68914
+EFH-2007,2007,household tenth,tenth 4,fixed-income savings,peso,78853
+EFH-2007,2007,household tenth,tenth 4,home loans,peso,1307351
+EFH-2007,2007,household tenth,tenth 4,other debts,peso,817832
+EFH-2007,2007,household tenth,tenth 4,share of home loans,percent,6.539
+EFH-2007,2007,household tenth,tenth 4,share of other debts,percent,6.862
+EFH-2007,2007,household tenth,tenth 4,households with debt,percent,67.235
+EFH-2007,2007,household tenth,tenth 5,net worth,peso,8414555
+EFH-2007,2007,household tenth,tenth 5,household records,number,235
+EFH-2007,2007,household tenth,tenth 5,main home,peso,9560029
+EFH-2007,2007,household tenth,tenth 5,other property,peso,622926
+EFH-2007,2007,household tenth,tenth 5,vehicles,peso,551971
+EFH-2007,2007,household tenth,tenth 5,shares and funds,peso,25858
+EFH-2007,2007,household tenth,tenth 5,fixed-income savings,peso,53238
+EFH-2007,2007,household tenth,tenth 5,home loans,peso,1674127
+EFH-2007,2007,household tenth,tenth 5,other debts,peso,725341
+EFH-2007,2007,household tenth,tenth 5,share of home loans,percent,8.372
+EFH-2007,2007,household tenth,tenth 5,share of other debts,percent,6.083
+EFH-2007,2007,household tenth,tenth 5,households with debt,percent,77.298
+EFH-2007,2007,household tenth,tenth 6,net worth,peso,12239292
+EFH-2007,2007,household tenth,tenth 6,household records,number,292
+EFH-2007,2007,household tenth,tenth 6,main home,peso,13237946
+EFH-2007,2007,household tenth,tenth 6,other property,peso,726996
+EFH-2007,2007,household tenth,tenth 6,vehicles,peso,1048214
+EFH-2007,2007,household tenth,tenth 6,shares and funds,peso,28477
+EFH-2007,2007,household tenth,tenth 6,fixed-income savings,peso,118923
+EFH-2007,2007,household tenth,tenth 6,home loans,peso,2029871
+EFH-2007,2007,household tenth,tenth 6,other debts,peso,891393
+EFH-2007,2007,household tenth,tenth 6,share of home loans,percent,10.153
+EFH-2007,2007,household tenth,tenth 6,share of other debts,percent,7.485
+EFH-2007,2007,household tenth,tenth 6,households with debt,percent,73.562
+EFH-2007,2007,household tenth,tenth 7,net worth,peso,16478077
+EFH-2007,2007,household tenth,tenth 7,household records,number,288
+EFH-2007,2007,household tenth,tenth 7,main home,peso,16329385
+EFH-2007,2007,household tenth,tenth 7,other property,peso,1261032
+EFH-2007,2007,household tenth,tenth 7,vehicles,peso,872124
+EFH-2007,2007,household tenth,tenth 7,shares and funds,peso,63159
+EFH-2007,2007,household tenth,tenth 7,fixed-income savings,peso,104956
+EFH-2007,2007,household tenth,tenth 7,home loans,peso,1432970
+EFH-2007,2007,household tenth,tenth 7,other debts,peso,719610
+EFH-2007,2007,household tenth,tenth 7,share of home loans,percent,7.167
+EFH-2007,2007,household tenth,tenth 7,share of other debts,percent,6.042
+EFH-2007,2007,household tenth,tenth 7,households with debt,percent,64.577
+EFH-2007,2007,household tenth,tenth 8,net worth,peso,23553866
+EFH-2007,2007,household tenth,tenth 8,household records,number,373
+EFH-2007,2007,household tenth,tenth 8,main home,peso,21378462
+EFH-2007,2007,household tenth,tenth 8,other property,peso,2369556
+EFH-2007,2007,household tenth,tenth 8,vehicles,peso,1810000
+EFH-2007,2007,household tenth,tenth 8,shares and funds,peso,515865
+EFH-2007,2007,household tenth,tenth 8,fixed-income savings,peso,167403
+EFH-2007,2007,household tenth,tenth 8,home loans,peso,1730876
+EFH-2007,2007,household tenth,tenth 8,other debts,peso,956544
+EFH-2007,2007,household tenth,tenth 8,share of home loans,percent,8.658
+EFH-2007,2007,household tenth,tenth 8,share of other debts,percent,8.029
+EFH-2007,2007,household tenth,tenth 8,households with debt,percent,67.267
+EFH-2007,2007,household tenth,tenth 9,net worth,peso,37642255
+EFH-2007,2007,household tenth,tenth 9,household records,number,441
+EFH-2007,2007,household tenth,tenth 9,main home,peso,32857654
+EFH-2007,2007,household tenth,tenth 9,other property,peso,3497124
+EFH-2007,2007,household tenth,tenth 9,vehicles,peso,3371008
+EFH-2007,2007,household tenth,tenth 9,shares and funds,peso,624622
+EFH-2007,2007,household tenth,tenth 9,fixed-income savings,peso,415078
+EFH-2007,2007,household tenth,tenth 9,home loans,peso,2242484
+EFH-2007,2007,household tenth,tenth 9,other debts,peso,880748
+EFH-2007,2007,household tenth,tenth 9,share of home loans,percent,11.216
+EFH-2007,2007,household tenth,tenth 9,share of other debts,percent,7.394
+EFH-2007,2007,household tenth,tenth 9,households with debt,percent,61.925
+EFH-2007,2007,household tenth,tenth 10,net worth,peso,146676495
+EFH-2007,2007,household tenth,tenth 10,household records,number,834
+EFH-2007,2007,household tenth,tenth 10,main home,peso,94923540
+EFH-2007,2007,household tenth,tenth 10,other property,peso,40032376
+EFH-2007,2007,household tenth,tenth 10,vehicles,peso,9877669
+EFH-2007,2007,household tenth,tenth 10,shares and funds,peso,6954829
+EFH-2007,2007,household tenth,tenth 10,fixed-income savings,peso,3103007
+EFH-2007,2007,household tenth,tenth 10,home loans,peso,6267516
+EFH-2007,2007,household tenth,tenth 10,other debts,peso,1947410
+EFH-2007,2007,household tenth,tenth 10,share of home loans,percent,31.347
+EFH-2007,2007,household tenth,tenth 10,share of other debts,percent,16.338
+EFH-2007,2007,household tenth,tenth 10,households with debt,percent,60.332
+EFH-2007,2007,household top,top 10%,net worth,million peso,56440411.2
+EFH-2007,2007,household top,top 10%,begins at,peso,50979442
+EFH-2007,2007,household top,top 10%,records,number,835
+EFH-2007,2007,household top,top 5%,net worth,million peso,43491047.0
+EFH-2007,2007,household top,top 5%,begins at,peso,90798241
+EFH-2007,2007,household top,top 5%,records,number,493
+EFH-2007,2007,household top,top 1%,net worth,million peso,20207853.7
+EFH-2007,2007,household top,top 1%,begins at,peso,276717114
+EFH-2007,2007,household top,top 1%,records,number,134
+EFH-2007,2007,households above,100000000,households,number,165944
+EFH-2007,2007,households above,100000000,excess,million peso,24351720.3
+EFH-2007,2007,households above,100000000,records,number,445
+EFH-2007,2007,households above,200000000,households,number,65107
+EFH-2007,2007,households above,200000000,excess,million peso,13410945.3
+EFH-2007,2007,households above,200000000,records,number,211
+EFH-2007,2007,households above,500000000,households,number,14160
+EFH-2007,2007,households above,500000000,excess,million peso,3879874.4
+EFH-2007,2007,households above,500000000,records,number,54
+EFH-2007,2007,all,all,adults,number,8792335
+EFH-2007,2007,all,all,"adults, household records",number,3828
+EFH-2007,2007,all,all,"adults, net worth",million peso,95061057.4
+EFH-2007,2007,all,all,"adults, net worth, mean",peso,10811810
+EFH-2007,2007,all,all,"adults, below zero",percent,13.465
+EFH-2007,2007,all,all,"adults, assets outside the parts listed",million peso,0.0
+EFH-2007,2007,all,all,"adults, main home",million peso,75935716.3
+EFH-2007,2007,all,all,"adults, other property",million peso,18983210.7
+EFH-2007,2007,all,all,"adults, vehicles",million peso,7622907.2
+EFH-2007,2007,all,all,"adults, shares and funds",million peso,3213821.1
+EFH-2007,2007,all,all,"adults, fixed-income savings",million peso,1585966.6
+EFH-2007,2007,all,all,"adults, home loans",million peso,7693843.1
+EFH-2007,2007,all,all,"adults, other debts",million peso,4586721.3
+EFH-2007,2007,adult tenth,tenth 1,net worth,peso,-1581664
+EFH-2007,2007,adult tenth,tenth 1,household records,number,461
+EFH-2007,2007,adult tenth,tenth 1,main home,peso,863792
+EFH-2007,2007,adult tenth,tenth 1,other property,peso,113207
+EFH-2007,2007,adult tenth,tenth 1,vehicles,peso,246770
+EFH-2007,2007,adult tenth,tenth 1,shares and funds,peso,14054
+EFH-2007,2007,adult tenth,tenth 1,fixed-income savings,peso,12188
+EFH-2007,2007,adult tenth,tenth 1,home loans,peso,984516
+EFH-2007,2007,adult tenth,tenth 1,other debts,peso,1847158
+EFH-2007,2007,adult tenth,tenth 1,share of home loans,percent,11.246
+EFH-2007,2007,adult tenth,tenth 1,share of other debts,percent,35.379
+EFH-2007,2007,adult tenth,tenth 2,net worth,peso,-11968
+EFH-2007,2007,adult tenth,tenth 2,household records,number,366
+EFH-2007,2007,adult tenth,tenth 2,main home,peso,6257
+EFH-2007,2007,adult tenth,tenth 2,other property,peso,424
+EFH-2007,2007,adult tenth,tenth 2,vehicles,peso,23134
+EFH-2007,2007,adult tenth,tenth 2,shares and funds,peso,87
+EFH-2007,2007,adult tenth,tenth 2,fixed-income savings,peso,855
+EFH-2007,2007,adult tenth,tenth 2,home loans,peso,4910
+EFH-2007,2007,adult tenth,tenth 2,other debts,peso,37815
+EFH-2007,2007,adult tenth,tenth 2,share of home loans,percent,0.056
+EFH-2007,2007,adult tenth,tenth 2,share of other debts,percent,0.725
+EFH-2007,2007,adult tenth,tenth 3,net worth,peso,688313
+EFH-2007,2007,adult tenth,tenth 3,household records,number,311
+EFH-2007,2007,adult tenth,tenth 3,main home,peso,930597
+EFH-2007,2007,adult tenth,tenth 3,other property,peso,99870
+EFH-2007,2007,adult tenth,tenth 3,vehicles,peso,410745
+EFH-2007,2007,adult tenth,tenth 3,shares and funds,peso,15882
+EFH-2007,2007,adult tenth,tenth 3,fixed-income savings,peso,23066
+EFH-2007,2007,adult tenth,tenth 3,home loans,peso,407868
+EFH-2007,2007,adult tenth,tenth 3,other debts,peso,383979
+EFH-2007,2007,adult tenth,tenth 3,share of home loans,percent,4.661
+EFH-2007,2007,adult tenth,tenth 3,share of other debts,percent,7.369
+EFH-2007,2007,adult tenth,tenth 4,net worth,peso,2102176
+EFH-2007,2007,adult tenth,tenth 4,household records,number,237
+EFH-2007,2007,adult tenth,tenth 4,main home,peso,2476107
+EFH-2007,2007,adult tenth,tenth 4,other property,peso,171812
+EFH-2007,2007,adult tenth,tenth 4,vehicles,peso,273204
+EFH-2007,2007,adult tenth,tenth 4,shares and funds,peso,14051
+EFH-2007,2007,adult tenth,tenth 4,fixed-income savings,peso,16399
+EFH-2007,2007,adult tenth,tenth 4,home loans,peso,535842
+EFH-2007,2007,adult tenth,tenth 4,other debts,peso,313554
+EFH-2007,2007,adult tenth,tenth 4,share of home loans,percent,6.125
+EFH-2007,2007,adult tenth,tenth 4,share of other debts,percent,6.011
+EFH-2007,2007,adult tenth,tenth 5,net worth,peso,3439136
+EFH-2007,2007,adult tenth,tenth 5,household records,number,228
+EFH-2007,2007,adult tenth,tenth 5,main home,peso,3871294
+EFH-2007,2007,adult tenth,tenth 5,other property,peso,180663
+EFH-2007,2007,adult tenth,tenth 5,vehicles,peso,282998
+EFH-2007,2007,adult tenth,tenth 5,shares and funds,peso,23188
+EFH-2007,2007,adult tenth,tenth 5,fixed-income savings,peso,20744
+EFH-2007,2007,adult tenth,tenth 5,home loans,peso,655437
+EFH-2007,2007,adult tenth,tenth 5,other debts,peso,284313
+EFH-2007,2007,adult tenth,tenth 5,share of home loans,percent,7.49
+EFH-2007,2007,adult tenth,tenth 5,share of other debts,percent,5.45
+EFH-2007,2007,adult tenth,tenth 6,net worth,peso,4834690
+EFH-2007,2007,adult tenth,tenth 6,household records,number,257
+EFH-2007,2007,adult tenth,tenth 6,main home,peso,4955675
+EFH-2007,2007,adult tenth,tenth 6,other property,peso,335794
+EFH-2007,2007,adult tenth,tenth 6,vehicles,peso,402287
+EFH-2007,2007,adult tenth,tenth 6,shares and funds,peso,21693
+EFH-2007,2007,adult tenth,tenth 6,fixed-income savings,peso,62753
+EFH-2007,2007,adult tenth,tenth 6,home loans,peso,577159
+EFH-2007,2007,adult tenth,tenth 6,other debts,peso,366352
+EFH-2007,2007,adult tenth,tenth 6,share of home loans,percent,6.597
+EFH-2007,2007,adult tenth,tenth 6,share of other debts,percent,7.028
+EFH-2007,2007,adult tenth,tenth 7,net worth,peso,6907636
+EFH-2007,2007,adult tenth,tenth 7,household records,number,312
+EFH-2007,2007,adult tenth,tenth 7,main home,peso,6900975
+EFH-2007,2007,adult tenth,tenth 7,other property,peso,607764
+EFH-2007,2007,adult tenth,tenth 7,vehicles,peso,570396
+EFH-2007,2007,adult tenth,tenth 7,shares and funds,peso,31559
+EFH-2007,2007,adult tenth,tenth 7,fixed-income savings,peso,48266
+EFH-2007,2007,adult tenth,tenth 7,home loans,peso,899626
+EFH-2007,2007,adult tenth,tenth 7,other debts,peso,351698
+EFH-2007,2007,adult tenth,tenth 7,share of home loans,percent,10.281
+EFH-2007,2007,adult tenth,tenth 7,share of other debts,percent,6.745
+EFH-2007,2007,adult tenth,tenth 8,net worth,peso,10162186
+EFH-2007,2007,adult tenth,tenth 8,household records,number,352
+EFH-2007,2007,adult tenth,tenth 8,main home,peso,9130824
+EFH-2007,2007,adult tenth,tenth 8,other property,peso,1036321
+EFH-2007,2007,adult tenth,tenth 8,vehicles,peso,819969
+EFH-2007,2007,adult tenth,tenth 8,shares and funds,peso,206984
+EFH-2007,2007,adult tenth,tenth 8,fixed-income savings,peso,76940
+EFH-2007,2007,adult tenth,tenth 8,home loans,peso,747548
+EFH-2007,2007,adult tenth,tenth 8,other debts,peso,361304
+EFH-2007,2007,adult tenth,tenth 8,share of home loans,percent,8.543
+EFH-2007,2007,adult tenth,tenth 8,share of other debts,percent,6.931
+EFH-2007,2007,adult tenth,tenth 9,net worth,peso,16998701
+EFH-2007,2007,adult tenth,tenth 9,household records,number,480
+EFH-2007,2007,adult tenth,tenth 9,main home,peso,14594571
+EFH-2007,2007,adult tenth,tenth 9,other property,peso,2161966
+EFH-2007,2007,adult tenth,tenth 9,vehicles,peso,1409007
+EFH-2007,2007,adult tenth,tenth 9,shares and funds,peso,309727
+EFH-2007,2007,adult tenth,tenth 9,fixed-income savings,peso,223637
+EFH-2007,2007,adult tenth,tenth 9,home loans,peso,1217049
+EFH-2007,2007,adult tenth,tenth 9,other debts,peso,483158
+EFH-2007,2007,adult tenth,tenth 9,share of home loans,percent,13.909
+EFH-2007,2007,adult tenth,tenth 9,share of other debts,percent,9.267
+EFH-2007,2007,adult tenth,tenth 10,net worth,peso,64578896
+EFH-2007,2007,adult tenth,tenth 10,household records,number,824
+EFH-2007,2007,adult tenth,tenth 10,main home,peso,42635722
+EFH-2007,2007,adult tenth,tenth 10,other property,peso,16882815
+EFH-2007,2007,adult tenth,tenth 10,vehicles,peso,4231437
+EFH-2007,2007,adult tenth,tenth 10,shares and funds,peso,3018029
+EFH-2007,2007,adult tenth,tenth 10,fixed-income savings,peso,1318959
+EFH-2007,2007,adult tenth,tenth 10,home loans,peso,2720671
+EFH-2007,2007,adult tenth,tenth 10,other debts,peso,787395
+EFH-2007,2007,adult tenth,tenth 10,share of home loans,percent,31.093
+EFH-2007,2007,adult tenth,tenth 10,share of other debts,percent,15.094
+EFH-2007,2007,adult top,top 10%,net worth,million peso,56779928.8
+EFH-2007,2007,adult top,top 10%,begins at,peso,23977652
+EFH-2007,2007,adult top,top 10%,records,number,825
+EFH-2007,2007,adult top,top 5%,net worth,million peso,43060787.3
+EFH-2007,2007,adult top,top 5%,begins at,peso,42071013
+EFH-2007,2007,adult top,top 5%,records,number,480
+EFH-2007,2007,adult top,top 1%,net worth,million peso,20227209.3
+EFH-2007,2007,adult top,top 1%,begins at,peso,121359910
+EFH-2007,2007,adult top,top 1%,records,number,136
+EFH-2007,2007,adults above,100000000,adults,number,114472
+EFH-2007,2007,adults above,100000000,excess,million peso,11785814.8
+EFH-2007,2007,adults above,100000000,records,number,169
+EFH-2007,2007,adults above,200000000,adults,number,36806
+EFH-2007,2007,adults above,200000000,excess,million peso,5021726.4
+EFH-2007,2007,adults above,200000000,records,number,65
+BIS-TC,2007,all,all,"credit to households and NPISHs, 30 September",million peso,24821584
+BCCh-loans,2007,all,all,"bank home loans, September",million peso,12722000
+SII-dollar,2007,all,all,"pesos per US dollar, annual average",peso,522.47
+Forbes-list,2007,list,all,families,number,3
+Forbes-list,2007,list,all,net worth,USD,12800000000
+Forbes-list,2007,list,all,smallest entry,USD,1200000000
+Forbes-list,2007,list,all,list's year,number,2007
+EFH-2011,2011,all,all,households,number,4233502
+EFH-2011,2011,all,all,"households, household records",number,4059
+EFH-2011,2011,all,all,"households, net worth",million peso,115622045.8
+EFH-2011,2011,all,all,"households, net worth, mean",peso,27311206
+EFH-2011,2011,all,all,"households, below zero",percent,16.671
+EFH-2011,2011,all,all,"households, assets outside the parts listed",million peso,0.0
+EFH-2011,2011,all,all,"households, main home",million peso,99695176.4
+EFH-2011,2011,all,all,"households, other property",million peso,18029957.2
+EFH-2011,2011,all,all,"households, vehicles",million peso,6742746.4
+EFH-2011,2011,all,all,"households, shares and funds",million peso,5330432.6
+EFH-2011,2011,all,all,"households, fixed-income savings",million peso,3818477.0
+EFH-2011,2011,all,all,"households, home loans",million peso,12736567.1
+EFH-2011,2011,all,all,"households, other debts",million peso,5258176.8
+EFH-2011,2011,household tenth,tenth 1,net worth,peso,-3612763
+EFH-2011,2011,household tenth,tenth 1,household records,number,442
+EFH-2011,2011,household tenth,tenth 1,main home,peso,3081793
+EFH-2011,2011,household tenth,tenth 1,other property,peso,227515
+EFH-2011,2011,household tenth,tenth 1,vehicles,peso,563101
+EFH-2011,2011,household tenth,tenth 1,shares and funds,peso,7399
+EFH-2011,2011,household tenth,tenth 1,fixed-income savings,peso,29970
+EFH-2011,2011,household tenth,tenth 1,home loans,peso,3668991
+EFH-2011,2011,household tenth,tenth 1,other debts,peso,3853550
+EFH-2011,2011,household tenth,tenth 1,share of home loans,percent,12.187
+EFH-2011,2011,household tenth,tenth 1,share of other debts,percent,31.02
+EFH-2011,2011,household tenth,tenth 1,households with debt,percent,100.0
+EFH-2011,2011,household tenth,tenth 2,net worth,peso,-96359
+EFH-2011,2011,household tenth,tenth 2,household records,number,334
+EFH-2011,2011,household tenth,tenth 2,main home,peso,54039
+EFH-2011,2011,household tenth,tenth 2,other property,peso,3790
+EFH-2011,2011,household tenth,tenth 2,vehicles,peso,64880
+EFH-2011,2011,household tenth,tenth 2,shares and funds,peso,107
+EFH-2011,2011,household tenth,tenth 2,fixed-income savings,peso,1720
+EFH-2011,2011,household tenth,tenth 2,home loans,peso,44992
+EFH-2011,2011,household tenth,tenth 2,other debts,peso,175905
+EFH-2011,2011,household tenth,tenth 2,share of home loans,percent,0.149
+EFH-2011,2011,household tenth,tenth 2,share of other debts,percent,1.417
+EFH-2011,2011,household tenth,tenth 2,households with debt,percent,66.708
+EFH-2011,2011,household tenth,tenth 3,net worth,peso,633767
+EFH-2011,2011,household tenth,tenth 3,household records,number,376
+EFH-2011,2011,household tenth,tenth 3,main home,peso,754642
+EFH-2011,2011,household tenth,tenth 3,other property,peso,70738
+EFH-2011,2011,household tenth,tenth 3,vehicles,peso,593338
+EFH-2011,2011,household tenth,tenth 3,shares and funds,peso,5929
+EFH-2011,2011,household tenth,tenth 3,fixed-income savings,peso,44083
+EFH-2011,2011,household tenth,tenth 3,home loans,peso,484977
+EFH-2011,2011,household tenth,tenth 3,other debts,peso,349985
+EFH-2011,2011,household tenth,tenth 3,share of home loans,percent,1.614
+EFH-2011,2011,household tenth,tenth 3,share of other debts,percent,2.816
+EFH-2011,2011,household tenth,tenth 3,households with debt,percent,30.065
+EFH-2011,2011,household tenth,tenth 4,net worth,peso,5310856
+EFH-2011,2011,household tenth,tenth 4,household records,number,327
+EFH-2011,2011,household tenth,tenth 4,main home,peso,6538775
+EFH-2011,2011,household tenth,tenth 4,other property,peso,357403
+EFH-2011,2011,household tenth,tenth 4,vehicles,peso,1075885
+EFH-2011,2011,household tenth,tenth 4,shares and funds,peso,76840
+EFH-2011,2011,household tenth,tenth 4,fixed-income savings,peso,85827
+EFH-2011,2011,household tenth,tenth 4,home loans,peso,1915633
+EFH-2011,2011,household tenth,tenth 4,other debts,peso,908240
+EFH-2011,2011,household tenth,tenth 4,share of home loans,percent,6.367
+EFH-2011,2011,household tenth,tenth 4,share of other debts,percent,7.314
+EFH-2011,2011,household tenth,tenth 4,households with debt,percent,67.898
+EFH-2011,2011,household tenth,tenth 5,net worth,peso,10522637
+EFH-2011,2011,household tenth,tenth 5,household records,number,280
+EFH-2011,2011,household tenth,tenth 5,main home,peso,12893715
+EFH-2011,2011,household tenth,tenth 5,other property,peso,687236
+EFH-2011,2011,household tenth,tenth 5,vehicles,peso,969312
+EFH-2011,2011,household tenth,tenth 5,shares and funds,peso,56851
+EFH-2011,2011,household tenth,tenth 5,fixed-income savings,peso,68180
+EFH-2011,2011,household tenth,tenth 5,home loans,peso,2985074
+EFH-2011,2011,household tenth,tenth 5,other debts,peso,1167582
+EFH-2011,2011,household tenth,tenth 5,share of home loans,percent,9.923
+EFH-2011,2011,household tenth,tenth 5,share of other debts,percent,9.4
+EFH-2011,2011,household tenth,tenth 5,households with debt,percent,72.776
+EFH-2011,2011,household tenth,tenth 6,net worth,peso,14487269
+EFH-2011,2011,household tenth,tenth 6,household records,number,343
+EFH-2011,2011,household tenth,tenth 6,main home,peso,16022434
+EFH-2011,2011,household tenth,tenth 6,other property,peso,500529
+EFH-2011,2011,household tenth,tenth 6,vehicles,peso,771418
+EFH-2011,2011,household tenth,tenth 6,shares and funds,peso,30550
+EFH-2011,2011,household tenth,tenth 6,fixed-income savings,peso,35025
+EFH-2011,2011,household tenth,tenth 6,home loans,peso,1943448
+EFH-2011,2011,household tenth,tenth 6,other debts,peso,929240
+EFH-2011,2011,household tenth,tenth 6,share of home loans,percent,6.459
+EFH-2011,2011,household tenth,tenth 6,share of other debts,percent,7.484
+EFH-2011,2011,household tenth,tenth 6,households with debt,percent,73.753
+EFH-2011,2011,household tenth,tenth 7,net worth,peso,19580786
+EFH-2011,2011,household tenth,tenth 7,household records,number,358
+EFH-2011,2011,household tenth,tenth 7,main home,peso,21701084
+EFH-2011,2011,household tenth,tenth 7,other property,peso,898497
+EFH-2011,2011,household tenth,tenth 7,vehicles,peso,1048539
+EFH-2011,2011,household tenth,tenth 7,shares and funds,peso,83287
+EFH-2011,2011,household tenth,tenth 7,fixed-income savings,peso,126292
+EFH-2011,2011,household tenth,tenth 7,home loans,peso,3311149
+EFH-2011,2011,household tenth,tenth 7,other debts,peso,965765
+EFH-2011,2011,household tenth,tenth 7,share of home loans,percent,11.008
+EFH-2011,2011,household tenth,tenth 7,share of other debts,percent,7.776
+EFH-2011,2011,household tenth,tenth 7,households with debt,percent,71.243
+EFH-2011,2011,household tenth,tenth 8,net worth,peso,27389009
+EFH-2011,2011,household tenth,tenth 8,household records,number,373
+EFH-2011,2011,household tenth,tenth 8,main home,peso,27726962
+EFH-2011,2011,household tenth,tenth 8,other property,peso,1048837
+EFH-2011,2011,household tenth,tenth 8,vehicles,peso,1518480
+EFH-2011,2011,household tenth,tenth 8,shares and funds,peso,85759
+EFH-2011,2011,household tenth,tenth 8,fixed-income savings,peso,194853
+EFH-2011,2011,household tenth,tenth 8,home loans,peso,2328646
+EFH-2011,2011,household tenth,tenth 8,other debts,peso,857235
+EFH-2011,2011,household tenth,tenth 8,share of home loans,percent,7.739
+EFH-2011,2011,household tenth,tenth 8,share of other debts,percent,6.904
+EFH-2011,2011,household tenth,tenth 8,households with debt,percent,64.522
+EFH-2011,2011,household tenth,tenth 9,net worth,peso,42689143
+EFH-2011,2011,household tenth,tenth 9,household records,number,448
+EFH-2011,2011,household tenth,tenth 9,main home,peso,40356887
+EFH-2011,2011,household tenth,tenth 9,other property,peso,3854419
+EFH-2011,2011,household tenth,tenth 9,vehicles,peso,2798259
+EFH-2011,2011,household tenth,tenth 9,shares and funds,peso,167598
+EFH-2011,2011,household tenth,tenth 9,fixed-income savings,peso,464608
+EFH-2011,2011,household tenth,tenth 9,home loans,peso,3789285
+EFH-2011,2011,household tenth,tenth 9,other debts,peso,1163343
+EFH-2011,2011,household tenth,tenth 9,share of home loans,percent,12.597
+EFH-2011,2011,household tenth,tenth 9,share of other debts,percent,9.365
+EFH-2011,2011,household tenth,tenth 9,households with debt,percent,70.0
+EFH-2011,2011,household tenth,tenth 10,net worth,peso,156207718
+EFH-2011,2011,household tenth,tenth 10,household records,number,778
+EFH-2011,2011,household tenth,tenth 10,main home,peso,106360703
+EFH-2011,2011,household tenth,tenth 10,other property,peso,34939790
+EFH-2011,2011,household tenth,tenth 10,vehicles,peso,6523901
+EFH-2011,2011,household tenth,tenth 10,shares and funds,peso,12076751
+EFH-2011,2011,household tenth,tenth 10,fixed-income savings,peso,7969107
+EFH-2011,2011,household tenth,tenth 10,home loans,peso,9612985
+EFH-2011,2011,household tenth,tenth 10,other debts,peso,2049549
+EFH-2011,2011,household tenth,tenth 10,share of home loans,percent,31.957
+EFH-2011,2011,household tenth,tenth 10,share of other debts,percent,16.502
+EFH-2011,2011,household tenth,tenth 10,households with debt,percent,63.092
+EFH-2011,2011,household top,top 10%,net worth,million peso,66130568.5
+EFH-2011,2011,household top,top 10%,begins at,peso,58287615
+EFH-2011,2011,household top,top 10%,records,number,779
+EFH-2011,2011,household top,top 5%,net worth,million peso,49772185.4
+EFH-2011,2011,household top,top 5%,begins at,peso,102789179
+EFH-2011,2011,household top,top 5%,records,number,460
+EFH-2011,2011,household top,top 1%,net worth,million peso,22567456.9
+EFH-2011,2011,household top,top 1%,begins at,peso,285967620
+EFH-2011,2011,household top,top 1%,records,number,125
+EFH-2011,2011,households above,100000000,households,number,218985
+EFH-2011,2011,households above,100000000,excess,million peso,28618515.4
+EFH-2011,2011,households above,100000000,records,number,474
+EFH-2011,2011,households above,200000000,households,number,78683
+EFH-2011,2011,households above,200000000,excess,million peso,15395796.1
+EFH-2011,2011,households above,200000000,records,number,203
+EFH-2011,2011,households above,500000000,households,number,17370
+EFH-2011,2011,households above,500000000,excess,million peso,4806963.3
+EFH-2011,2011,households above,500000000,records,number,55
+EFH-2011,2011,all,all,adults,number,9834555
+EFH-2011,2011,all,all,"adults, household records",number,4059
+EFH-2011,2011,all,all,"adults, net worth",million peso,115622045.8
+EFH-2011,2011,all,all,"adults, net worth, mean",peso,11756714
+EFH-2011,2011,all,all,"adults, below zero",percent,16.038
+EFH-2011,2011,all,all,"adults, assets outside the parts listed",million peso,0.0
+EFH-2011,2011,all,all,"adults, main home",million peso,99695176.4
+EFH-2011,2011,all,all,"adults, other property",million peso,18029957.2
+EFH-2011,2011,all,all,"adults, vehicles",million peso,6742746.4
+EFH-2011,2011,all,all,"adults, shares and funds",million peso,5330432.6
+EFH-2011,2011,all,all,"adults, fixed-income savings",million peso,3818477.0
+EFH-2011,2011,all,all,"adults, home loans",million peso,12736567.1
+EFH-2011,2011,all,all,"adults, other debts",million peso,5258176.8
+EFH-2011,2011,adult tenth,tenth 1,net worth,peso,-1564047
+EFH-2011,2011,adult tenth,tenth 1,household records,number,464
+EFH-2011,2011,adult tenth,tenth 1,main home,peso,1331894
+EFH-2011,2011,adult tenth,tenth 1,other property,peso,99229
+EFH-2011,2011,adult tenth,tenth 1,vehicles,peso,245631
+EFH-2011,2011,adult tenth,tenth 1,shares and funds,peso,3185
+EFH-2011,2011,adult tenth,tenth 1,fixed-income savings,peso,13012
+EFH-2011,2011,adult tenth,tenth 1,home loans,peso,1584950
+EFH-2011,2011,adult tenth,tenth 1,other debts,peso,1672049
+EFH-2011,2011,adult tenth,tenth 1,share of home loans,percent,12.23
+EFH-2011,2011,adult tenth,tenth 1,share of other debts,percent,31.267
+EFH-2011,2011,adult tenth,tenth 2,net worth,peso,-32627
+EFH-2011,2011,adult tenth,tenth 2,household records,number,378
+EFH-2011,2011,adult tenth,tenth 2,main home,peso,17995
+EFH-2011,2011,adult tenth,tenth 2,other property,peso,341
+EFH-2011,2011,adult tenth,tenth 2,vehicles,peso,24697
+EFH-2011,2011,adult tenth,tenth 2,shares and funds,peso,46
+EFH-2011,2011,adult tenth,tenth 2,fixed-income savings,peso,630
+EFH-2011,2011,adult tenth,tenth 2,home loans,peso,13816
+EFH-2011,2011,adult tenth,tenth 2,other debts,peso,62519
+EFH-2011,2011,adult tenth,tenth 2,share of home loans,percent,0.106
+EFH-2011,2011,adult tenth,tenth 2,share of other debts,percent,1.17
+EFH-2011,2011,adult tenth,tenth 3,net worth,peso,528908
+EFH-2011,2011,adult tenth,tenth 3,household records,number,363
+EFH-2011,2011,adult tenth,tenth 3,main home,peso,651610
+EFH-2011,2011,adult tenth,tenth 3,other property,peso,45831
+EFH-2011,2011,adult tenth,tenth 3,vehicles,peso,351957
+EFH-2011,2011,adult tenth,tenth 3,shares and funds,peso,3740
+EFH-2011,2011,adult tenth,tenth 3,fixed-income savings,peso,25285
+EFH-2011,2011,adult tenth,tenth 3,home loans,peso,292192
+EFH-2011,2011,adult tenth,tenth 3,other debts,peso,257323
+EFH-2011,2011,adult tenth,tenth 3,share of home loans,percent,2.257
+EFH-2011,2011,adult tenth,tenth 3,share of other debts,percent,4.812
+EFH-2011,2011,adult tenth,tenth 4,net worth,peso,2377410
+EFH-2011,2011,adult tenth,tenth 4,household records,number,290
+EFH-2011,2011,adult tenth,tenth 4,main home,peso,2961970
+EFH-2011,2011,adult tenth,tenth 4,other property,peso,106340
+EFH-2011,2011,adult tenth,tenth 4,vehicles,peso,328677
+EFH-2011,2011,adult tenth,tenth 4,shares and funds,peso,14521
+EFH-2011,2011,adult tenth,tenth 4,fixed-income savings,peso,18577
+EFH-2011,2011,adult tenth,tenth 4,home loans,peso,682848
+EFH-2011,2011,adult tenth,tenth 4,other debts,peso,369827
+EFH-2011,2011,adult tenth,tenth 4,share of home loans,percent,5.272
+EFH-2011,2011,adult tenth,tenth 4,share of other debts,percent,6.917
+EFH-2011,2011,adult tenth,tenth 5,net worth,peso,4062073
+EFH-2011,2011,adult tenth,tenth 5,household records,number,282
+EFH-2011,2011,adult tenth,tenth 5,main home,peso,4821528
+EFH-2011,2011,adult tenth,tenth 5,other property,peso,206361
+EFH-2011,2011,adult tenth,tenth 5,vehicles,peso,372121
+EFH-2011,2011,adult tenth,tenth 5,shares and funds,peso,16952
+EFH-2011,2011,adult tenth,tenth 5,fixed-income savings,peso,37780
+EFH-2011,2011,adult tenth,tenth 5,home loans,peso,1060733
+EFH-2011,2011,adult tenth,tenth 5,other debts,peso,331937
+EFH-2011,2011,adult tenth,tenth 5,share of home loans,percent,8.191
+EFH-2011,2011,adult tenth,tenth 5,share of other debts,percent,6.21
+EFH-2011,2011,adult tenth,tenth 6,net worth,peso,5829197
+EFH-2011,2011,adult tenth,tenth 6,household records,number,301
+EFH-2011,2011,adult tenth,tenth 6,main home,peso,6490881
+EFH-2011,2011,adult tenth,tenth 6,other property,peso,370304
+EFH-2011,2011,adult tenth,tenth 6,vehicles,peso,404299
+EFH-2011,2011,adult tenth,tenth 6,shares and funds,peso,21817
+EFH-2011,2011,adult tenth,tenth 6,fixed-income savings,peso,19312
+EFH-2011,2011,adult tenth,tenth 6,home loans,peso,1014495
+EFH-2011,2011,adult tenth,tenth 6,other debts,peso,462921
+EFH-2011,2011,adult tenth,tenth 6,share of home loans,percent,7.834
+EFH-2011,2011,adult tenth,tenth 6,share of other debts,percent,8.659
+EFH-2011,2011,adult tenth,tenth 7,net worth,peso,8209227
+EFH-2011,2011,adult tenth,tenth 7,household records,number,350
+EFH-2011,2011,adult tenth,tenth 7,main home,peso,9063379
+EFH-2011,2011,adult tenth,tenth 7,other property,peso,393201
+EFH-2011,2011,adult tenth,tenth 7,vehicles,peso,554769
+EFH-2011,2011,adult tenth,tenth 7,shares and funds,peso,32100
+EFH-2011,2011,adult tenth,tenth 7,fixed-income savings,peso,29545
+EFH-2011,2011,adult tenth,tenth 7,home loans,peso,1440208
+EFH-2011,2011,adult tenth,tenth 7,other debts,peso,423560
+EFH-2011,2011,adult tenth,tenth 7,share of home loans,percent,11.122
+EFH-2011,2011,adult tenth,tenth 7,share of other debts,percent,7.925
+EFH-2011,2011,adult tenth,tenth 8,net worth,peso,11826712
+EFH-2011,2011,adult tenth,tenth 8,household records,number,378
+EFH-2011,2011,adult tenth,tenth 8,main home,peso,11984219
+EFH-2011,2011,adult tenth,tenth 8,other property,peso,655171
+EFH-2011,2011,adult tenth,tenth 8,vehicles,peso,774339
+EFH-2011,2011,adult tenth,tenth 8,shares and funds,peso,36658
+EFH-2011,2011,adult tenth,tenth 8,fixed-income savings,peso,160421
+EFH-2011,2011,adult tenth,tenth 8,home loans,peso,1329713
+EFH-2011,2011,adult tenth,tenth 8,other debts,peso,454382
+EFH-2011,2011,adult tenth,tenth 8,share of home loans,percent,10.265
+EFH-2011,2011,adult tenth,tenth 8,share of other debts,percent,8.499
+EFH-2011,2011,adult tenth,tenth 9,net worth,peso,18691573
+EFH-2011,2011,adult tenth,tenth 9,household records,number,465
+EFH-2011,2011,adult tenth,tenth 9,main home,peso,17815415
+EFH-2011,2011,adult tenth,tenth 9,other property,peso,1462786
+EFH-2011,2011,adult tenth,tenth 9,vehicles,peso,1146107
+EFH-2011,2011,adult tenth,tenth 9,shares and funds,peso,161107
+EFH-2011,2011,adult tenth,tenth 9,fixed-income savings,peso,198553
+EFH-2011,2011,adult tenth,tenth 9,home loans,peso,1588330
+EFH-2011,2011,adult tenth,tenth 9,other debts,peso,504065
+EFH-2011,2011,adult tenth,tenth 9,share of home loans,percent,12.268
+EFH-2011,2011,adult tenth,tenth 9,share of other debts,percent,9.427
+EFH-2011,2011,adult tenth,tenth 10,net worth,peso,67638709
+EFH-2011,2011,adult tenth,tenth 10,household records,number,787
+EFH-2011,2011,adult tenth,tenth 10,main home,peso,46233439
+EFH-2011,2011,adult tenth,tenth 10,other property,peso,14993708
+EFH-2011,2011,adult tenth,tenth 10,vehicles,peso,2653580
+EFH-2011,2011,adult tenth,tenth 10,shares and funds,peso,5129980
+EFH-2011,2011,adult tenth,tenth 10,fixed-income savings,peso,3379600
+EFH-2011,2011,adult tenth,tenth 10,home loans,peso,3943546
+EFH-2011,2011,adult tenth,tenth 10,other debts,peso,808051
+EFH-2011,2011,adult tenth,tenth 10,share of home loans,percent,30.454
+EFH-2011,2011,adult tenth,tenth 10,share of other debts,percent,15.115
+EFH-2011,2011,adult top,top 10%,net worth,million peso,66519660.8
+EFH-2011,2011,adult top,top 10%,begins at,peso,24902479
+EFH-2011,2011,adult top,top 10%,records,number,789
+EFH-2011,2011,adult top,top 5%,net worth,million peso,50170099.6
+EFH-2011,2011,adult top,top 5%,begins at,peso,47189066
+EFH-2011,2011,adult top,top 5%,records,number,453
+EFH-2011,2011,adult top,top 1%,net worth,million peso,22315105.3
+EFH-2011,2011,adult top,top 1%,begins at,peso,123685047
+EFH-2011,2011,adult top,top 1%,records,number,120
+EFH-2011,2011,adults above,100000000,adults,number,140472
+EFH-2011,2011,adults above,100000000,excess,million peso,12928567.1
+EFH-2011,2011,adults above,100000000,records,number,161
+EFH-2011,2011,adults above,200000000,adults,number,43659
+EFH-2011,2011,adults above,200000000,excess,million peso,5095773.5
+EFH-2011,2011,adults above,200000000,records,number,55
+BIS-TC,2011,all,all,"credit to households and NPISHs, 30 September",million peso,39483095
+BCCh-loans,2011,all,all,"bank home loans, September",million peso,21160000
+SII-dollar,2011,all,all,"pesos per US dollar, annual average",peso,483.67
+Forbes-list,2011,list,all,families,number,5
+Forbes-list,2011,list,all,net worth,USD,41300000000
+Forbes-list,2011,list,all,smallest entry,USD,1200000000
+Forbes-list,2011,list,all,list's year,number,2012
+EFH-2014,2014,all,all,households,number,4701109
+EFH-2014,2014,all,all,"households, household records",number,4502
+EFH-2014,2014,all,all,"households, net worth",million peso,199453972.6
+EFH-2014,2014,all,all,"households, net worth, mean",peso,42427004
+EFH-2014,2014,all,all,"households, below zero",percent,15.078
+EFH-2014,2014,all,all,"households, assets outside the parts listed",million peso,0.2
+EFH-2014,2014,all,all,"households, main home",million peso,151462184.4
+EFH-2014,2014,all,all,"households, other property",million peso,46539868.3
+EFH-2014,2014,all,all,"households, vehicles",million peso,16229212.8
+EFH-2014,2014,all,all,"households, other real assets",million peso,1902623.7
+EFH-2014,2014,all,all,"households, shares and funds",million peso,9911816.7
+EFH-2014,2014,all,all,"households, fixed-income savings",million peso,8526045.1
+EFH-2014,2014,all,all,"households, money in current accounts",million peso,1421320.4
+EFH-2014,2014,all,all,"households, home loans",million peso,26889371.3
+EFH-2014,2014,all,all,"households, other debts",million peso,9649727.6
+EFH-2014,2014,household tenth,tenth 1,net worth,peso,-7625725
+EFH-2014,2014,household tenth,tenth 1,household records,number,384
+EFH-2014,2014,household tenth,tenth 1,main home,peso,3972512
+EFH-2014,2014,household tenth,tenth 1,other property,peso,450539
+EFH-2014,2014,household tenth,tenth 1,vehicles,peso,1161482
+EFH-2014,2014,household tenth,tenth 1,other real assets,peso,18120
+EFH-2014,2014,household tenth,tenth 1,shares and funds,peso,57982
+EFH-2014,2014,household tenth,tenth 1,fixed-income savings,peso,172451
+EFH-2014,2014,household tenth,tenth 1,money in current accounts,peso,24816
+EFH-2014,2014,household tenth,tenth 1,home loans,peso,7424579
+EFH-2014,2014,household tenth,tenth 1,other debts,peso,6059048
+EFH-2014,2014,household tenth,tenth 1,share of home loans,percent,12.979
+EFH-2014,2014,household tenth,tenth 1,share of other debts,percent,29.43
+EFH-2014,2014,household tenth,tenth 1,households with debt,percent,100.0
+EFH-2014,2014,household tenth,tenth 2,net worth,peso,-76203
+EFH-2014,2014,household tenth,tenth 2,household records,number,350
+EFH-2014,2014,household tenth,tenth 2,main home,peso,31409
+EFH-2014,2014,household tenth,tenth 2,other property,peso,244
+EFH-2014,2014,household tenth,tenth 2,vehicles,peso,66821
+EFH-2014,2014,household tenth,tenth 2,other real assets,peso,30
+EFH-2014,2014,household tenth,tenth 2,shares and funds,peso,5703
+EFH-2014,2014,household tenth,tenth 2,fixed-income savings,peso,4938
+EFH-2014,2014,household tenth,tenth 2,money in current accounts,peso,1604
+EFH-2014,2014,household tenth,tenth 2,home loans,peso,8224
+EFH-2014,2014,household tenth,tenth 2,other debts,peso,178728
+EFH-2014,2014,household tenth,tenth 2,share of home loans,percent,0.014
+EFH-2014,2014,household tenth,tenth 2,share of other debts,percent,0.871
+EFH-2014,2014,household tenth,tenth 2,households with debt,percent,50.783
+EFH-2014,2014,household tenth,tenth 3,net worth,peso,1202827
+EFH-2014,2014,household tenth,tenth 3,household records,number,410
+EFH-2014,2014,household tenth,tenth 3,main home,peso,887140
+EFH-2014,2014,household tenth,tenth 3,other property,peso,56553
+EFH-2014,2014,household tenth,tenth 3,vehicles,peso,1331882
+EFH-2014,2014,household tenth,tenth 3,other real assets,peso,1688
+EFH-2014,2014,household tenth,tenth 3,shares and funds,peso,25075
+EFH-2014,2014,household tenth,tenth 3,fixed-income savings,peso,206648
+EFH-2014,2014,household tenth,tenth 3,money in current accounts,peso,52875
+EFH-2014,2014,household tenth,tenth 3,home loans,peso,541577
+EFH-2014,2014,household tenth,tenth 3,other debts,peso,817456
+EFH-2014,2014,household tenth,tenth 3,share of home loans,percent,0.947
+EFH-2014,2014,household tenth,tenth 3,share of other debts,percent,3.984
+EFH-2014,2014,household tenth,tenth 3,households with debt,percent,60.395
+EFH-2014,2014,household tenth,tenth 4,net worth,peso,6745640
+EFH-2014,2014,household tenth,tenth 4,household records,number,417
+EFH-2014,2014,household tenth,tenth 4,main home,peso,6442578
+EFH-2014,2014,household tenth,tenth 4,other property,peso,766195
+EFH-2014,2014,household tenth,tenth 4,vehicles,peso,3411642
+EFH-2014,2014,household tenth,tenth 4,other real assets,peso,17518
+EFH-2014,2014,household tenth,tenth 4,shares and funds,peso,161163
+EFH-2014,2014,household tenth,tenth 4,fixed-income savings,peso,339848
+EFH-2014,2014,household tenth,tenth 4,money in current accounts,peso,80808
+EFH-2014,2014,household tenth,tenth 4,home loans,peso,3054627
+EFH-2014,2014,household tenth,tenth 4,other debts,peso,1419486
+EFH-2014,2014,household tenth,tenth 4,share of home loans,percent,5.341
+EFH-2014,2014,household tenth,tenth 4,share of other debts,percent,6.923
+EFH-2014,2014,household tenth,tenth 4,households with debt,percent,71.118
+EFH-2014,2014,household tenth,tenth 5,net worth,peso,14307450
+EFH-2014,2014,household tenth,tenth 5,household records,number,361
+EFH-2014,2014,household tenth,tenth 5,main home,peso,15501369
+EFH-2014,2014,household tenth,tenth 5,other property,peso,1176678
+EFH-2014,2014,household tenth,tenth 5,vehicles,peso,1740363
+EFH-2014,2014,household tenth,tenth 5,other real assets,peso,8362
+EFH-2014,2014,household tenth,tenth 5,shares and funds,peso,97921
+EFH-2014,2014,household tenth,tenth 5,fixed-income savings,peso,283674
+EFH-2014,2014,household tenth,tenth 5,money in current accounts,peso,129288
+EFH-2014,2014,household tenth,tenth 5,home loans,peso,3517226
+EFH-2014,2014,household tenth,tenth 5,other debts,peso,1112978
+EFH-2014,2014,household tenth,tenth 5,share of home loans,percent,6.148
+EFH-2014,2014,household tenth,tenth 5,share of other debts,percent,5.433
+EFH-2014,2014,household tenth,tenth 5,households with debt,percent,70.695
+EFH-2014,2014,household tenth,tenth 6,net worth,peso,21550077
+EFH-2014,2014,household tenth,tenth 6,household records,number,382
+EFH-2014,2014,household tenth,tenth 6,main home,peso,23163058
+EFH-2014,2014,household tenth,tenth 6,other property,peso,905916
+EFH-2014,2014,household tenth,tenth 6,vehicles,peso,2032703
+EFH-2014,2014,household tenth,tenth 6,other real assets,peso,46451
+EFH-2014,2014,household tenth,tenth 6,shares and funds,peso,75228
+EFH-2014,2014,household tenth,tenth 6,fixed-income savings,peso,355341
+EFH-2014,2014,household tenth,tenth 6,money in current accounts,peso,77939
+EFH-2014,2014,household tenth,tenth 6,home loans,peso,3714319
+EFH-2014,2014,household tenth,tenth 6,other debts,peso,1392240
+EFH-2014,2014,household tenth,tenth 6,share of home loans,percent,6.494
+EFH-2014,2014,household tenth,tenth 6,share of other debts,percent,6.79
+EFH-2014,2014,household tenth,tenth 6,households with debt,percent,72.755
+EFH-2014,2014,household tenth,tenth 7,net worth,peso,29786077
+EFH-2014,2014,household tenth,tenth 7,household records,number,406
+EFH-2014,2014,household tenth,tenth 7,main home,peso,29186155
+EFH-2014,2014,household tenth,tenth 7,other property,peso,3965414
+EFH-2014,2014,household tenth,tenth 7,vehicles,peso,2849333
+EFH-2014,2014,household tenth,tenth 7,other real assets,peso,11652
+EFH-2014,2014,household tenth,tenth 7,shares and funds,peso,207500
+EFH-2014,2014,household tenth,tenth 7,fixed-income savings,peso,328215
+EFH-2014,2014,household tenth,tenth 7,money in current accounts,peso,141882
+EFH-2014,2014,household tenth,tenth 7,home loans,peso,5323339
+EFH-2014,2014,household tenth,tenth 7,other debts,peso,1580734
+EFH-2014,2014,household tenth,tenth 7,share of home loans,percent,9.307
+EFH-2014,2014,household tenth,tenth 7,share of other debts,percent,7.713
+EFH-2014,2014,household tenth,tenth 7,households with debt,percent,75.935
+EFH-2014,2014,household tenth,tenth 8,net worth,peso,42846373
+EFH-2014,2014,household tenth,tenth 8,household records,number,469
+EFH-2014,2014,household tenth,tenth 8,main home,peso,40090784
+EFH-2014,2014,household tenth,tenth 8,other property,peso,6339874
+EFH-2014,2014,household tenth,tenth 8,vehicles,peso,3485849
+EFH-2014,2014,household tenth,tenth 8,other real assets,peso,32919
+EFH-2014,2014,household tenth,tenth 8,shares and funds,peso,438801
+EFH-2014,2014,household tenth,tenth 8,fixed-income savings,peso,769133
+EFH-2014,2014,household tenth,tenth 8,money in current accounts,peso,193807
+EFH-2014,2014,household tenth,tenth 8,home loans,peso,6431393
+EFH-2014,2014,household tenth,tenth 8,other debts,peso,2073401
+EFH-2014,2014,household tenth,tenth 8,share of home loans,percent,11.245
+EFH-2014,2014,household tenth,tenth 8,share of other debts,percent,10.116
+EFH-2014,2014,household tenth,tenth 8,households with debt,percent,70.257
+EFH-2014,2014,household tenth,tenth 9,net worth,peso,70962433
+EFH-2014,2014,household tenth,tenth 9,household records,number,513
+EFH-2014,2014,household tenth,tenth 9,main home,peso,62709448
+EFH-2014,2014,household tenth,tenth 9,other property,peso,10360786
+EFH-2014,2014,household tenth,tenth 9,vehicles,peso,6224742
+EFH-2014,2014,household tenth,tenth 9,other real assets,peso,201218
+EFH-2014,2014,household tenth,tenth 9,shares and funds,peso,989871
+EFH-2014,2014,household tenth,tenth 9,fixed-income savings,peso,1613414
+EFH-2014,2014,household tenth,tenth 9,money in current accounts,peso,1038381
+EFH-2014,2014,household tenth,tenth 9,home loans,peso,9938025
+EFH-2014,2014,household tenth,tenth 9,other debts,peso,2237402
+EFH-2014,2014,household tenth,tenth 9,share of home loans,percent,17.374
+EFH-2014,2014,household tenth,tenth 9,share of other debts,percent,10.913
+EFH-2014,2014,household tenth,tenth 9,households with debt,percent,77.78
+EFH-2014,2014,household tenth,tenth 10,net worth,peso,244571097
+EFH-2014,2014,household tenth,tenth 10,household records,number,809
+EFH-2014,2014,household tenth,tenth 10,main home,peso,140199493
+EFH-2014,2014,household tenth,tenth 10,other property,peso,74975440
+EFH-2014,2014,household tenth,tenth 10,vehicles,peso,12217276
+EFH-2014,2014,household tenth,tenth 10,other real assets,peso,3709222
+EFH-2014,2014,household tenth,tenth 10,shares and funds,peso,19024754
+EFH-2014,2014,household tenth,tenth 10,fixed-income savings,peso,14062581
+EFH-2014,2014,household tenth,tenth 10,money in current accounts,peso,1281973
+EFH-2014,2014,household tenth,tenth 10,home loans,peso,17244623
+EFH-2014,2014,household tenth,tenth 10,other debts,peso,3655019
+EFH-2014,2014,household tenth,tenth 10,share of home loans,percent,30.15
+EFH-2014,2014,household tenth,tenth 10,share of other debts,percent,17.826
+EFH-2014,2014,household tenth,tenth 10,households with debt,percent,69.349
+EFH-2014,2014,household top,top 10%,net worth,million peso,114975538.6
+EFH-2014,2014,household top,top 10%,begins at,peso,97460269
+EFH-2014,2014,household top,top 10%,records,number,810
+EFH-2014,2014,household top,top 5%,net worth,million peso,84917402.6
+EFH-2014,2014,household top,top 5%,begins at,peso,170997890
+EFH-2014,2014,household top,top 5%,records,number,475
+EFH-2014,2014,household top,top 1%,net worth,million peso,34799408.3
+EFH-2014,2014,household top,top 1%,begins at,peso,493970676
+EFH-2014,2014,household top,top 1%,records,number,100
+EFH-2014,2014,households above,100000000,households,number,447585
+EFH-2014,2014,households above,100000000,excess,million peso,67993823.8
+EFH-2014,2014,households above,100000000,records,number,787
+EFH-2014,2014,households above,200000000,households,number,181877
+EFH-2014,2014,households above,200000000,excess,million peso,38846489.0
+EFH-2014,2014,households above,200000000,records,number,387
+EFH-2014,2014,households above,500000000,households,number,47158
+EFH-2014,2014,households above,500000000,excess,million peso,11306582.2
+EFH-2014,2014,households above,500000000,records,number,100
+EFH-2014,2014,all,all,adults,number,11035756
+EFH-2014,2014,all,all,"adults, household records",number,4502
+EFH-2014,2014,all,all,"adults, net worth",million peso,199453972.6
+EFH-2014,2014,all,all,"adults, net worth, mean",peso,18073431
+EFH-2014,2014,all,all,"adults, below zero",percent,13.381
+EFH-2014,2014,all,all,"adults, assets outside the parts listed",million peso,0.2
+EFH-2014,2014,all,all,"adults, main home",million peso,151462184.4
+EFH-2014,2014,all,all,"adults, other property",million peso,46539868.3
+EFH-2014,2014,all,all,"adults, vehicles",million peso,16229212.8
+EFH-2014,2014,all,all,"adults, other real assets",million peso,1902623.7
+EFH-2014,2014,all,all,"adults, shares and funds",million peso,9911816.7
+EFH-2014,2014,all,all,"adults, fixed-income savings",million peso,8526045.1
+EFH-2014,2014,all,all,"adults, money in current accounts",million peso,1421320.4
+EFH-2014,2014,all,all,"adults, home loans",million peso,26889371.3
+EFH-2014,2014,all,all,"adults, other debts",million peso,9649727.6
+EFH-2014,2014,adult tenth,tenth 1,net worth,peso,-3265845
+EFH-2014,2014,adult tenth,tenth 1,household records,number,439
+EFH-2014,2014,adult tenth,tenth 1,main home,peso,1693423
+EFH-2014,2014,adult tenth,tenth 1,other property,peso,191924
+EFH-2014,2014,adult tenth,tenth 1,vehicles,peso,504982
+EFH-2014,2014,adult tenth,tenth 1,other real assets,peso,7706
+EFH-2014,2014,adult tenth,tenth 1,shares and funds,peso,25748
+EFH-2014,2014,adult tenth,tenth 1,fixed-income savings,peso,73725
+EFH-2014,2014,adult tenth,tenth 1,money in current accounts,peso,10730
+EFH-2014,2014,adult tenth,tenth 1,home loans,peso,3164114
+EFH-2014,2014,adult tenth,tenth 1,other debts,peso,2609971
+EFH-2014,2014,adult tenth,tenth 1,share of home loans,percent,12.985
+EFH-2014,2014,adult tenth,tenth 1,share of other debts,percent,29.761
+EFH-2014,2014,adult tenth,tenth 2,net worth,peso,-11734
+EFH-2014,2014,adult tenth,tenth 2,household records,number,393
+EFH-2014,2014,adult tenth,tenth 2,main home,peso,44382
+EFH-2014,2014,adult tenth,tenth 2,other property,peso,109
+EFH-2014,2014,adult tenth,tenth 2,vehicles,peso,42100
+EFH-2014,2014,adult tenth,tenth 2,other real assets,peso,39
+EFH-2014,2014,adult tenth,tenth 2,shares and funds,peso,3844
+EFH-2014,2014,adult tenth,tenth 2,fixed-income savings,peso,11671
+EFH-2014,2014,adult tenth,tenth 2,money in current accounts,peso,1084
+EFH-2014,2014,adult tenth,tenth 2,home loans,peso,11000
+EFH-2014,2014,adult tenth,tenth 2,other debts,peso,103961
+EFH-2014,2014,adult tenth,tenth 2,share of home loans,percent,0.045
+EFH-2014,2014,adult tenth,tenth 2,share of other debts,percent,1.191
+EFH-2014,2014,adult tenth,tenth 3,net worth,peso,1079756
+EFH-2014,2014,adult tenth,tenth 3,household records,number,400
+EFH-2014,2014,adult tenth,tenth 3,main home,peso,1048270
+EFH-2014,2014,adult tenth,tenth 3,other property,peso,84987
+EFH-2014,2014,adult tenth,tenth 3,vehicles,peso,825039
+EFH-2014,2014,adult tenth,tenth 3,other real assets,peso,1590
+EFH-2014,2014,adult tenth,tenth 3,shares and funds,peso,39871
+EFH-2014,2014,adult tenth,tenth 3,fixed-income savings,peso,104935
+EFH-2014,2014,adult tenth,tenth 3,money in current accounts,peso,30415
+EFH-2014,2014,adult tenth,tenth 3,home loans,peso,526930
+EFH-2014,2014,adult tenth,tenth 3,other debts,peso,528420
+EFH-2014,2014,adult tenth,tenth 3,share of home loans,percent,2.163
+EFH-2014,2014,adult tenth,tenth 3,share of other debts,percent,6.052
+EFH-2014,2014,adult tenth,tenth 4,net worth,peso,3452690
+EFH-2014,2014,adult tenth,tenth 4,household records,number,346
+EFH-2014,2014,adult tenth,tenth 4,main home,peso,3289681
+EFH-2014,2014,adult tenth,tenth 4,other property,peso,389966
+EFH-2014,2014,adult tenth,tenth 4,vehicles,peso,1025828
+EFH-2014,2014,adult tenth,tenth 4,other real assets,peso,7849
+EFH-2014,2014,adult tenth,tenth 4,shares and funds,peso,32868
+EFH-2014,2014,adult tenth,tenth 4,fixed-income savings,peso,113355
+EFH-2014,2014,adult tenth,tenth 4,money in current accounts,peso,46479
+EFH-2014,2014,adult tenth,tenth 4,home loans,peso,988513
+EFH-2014,2014,adult tenth,tenth 4,other debts,peso,464822
+EFH-2014,2014,adult tenth,tenth 4,share of home loans,percent,4.057
+EFH-2014,2014,adult tenth,tenth 4,share of other debts,percent,5.317
+EFH-2014,2014,adult tenth,tenth 5,net worth,peso,5838257
+EFH-2014,2014,adult tenth,tenth 5,household records,number,295
+EFH-2014,2014,adult tenth,tenth 5,main home,peso,6001666
+EFH-2014,2014,adult tenth,tenth 5,other property,peso,436867
+EFH-2014,2014,adult tenth,tenth 5,vehicles,peso,662085
+EFH-2014,2014,adult tenth,tenth 5,other real assets,peso,625
+EFH-2014,2014,adult tenth,tenth 5,shares and funds,peso,39158
+EFH-2014,2014,adult tenth,tenth 5,fixed-income savings,peso,66117
+EFH-2014,2014,adult tenth,tenth 5,money in current accounts,peso,22833
+EFH-2014,2014,adult tenth,tenth 5,home loans,peso,970515
+EFH-2014,2014,adult tenth,tenth 5,other debts,peso,420578
+EFH-2014,2014,adult tenth,tenth 5,share of home loans,percent,3.983
+EFH-2014,2014,adult tenth,tenth 5,share of other debts,percent,4.817
+EFH-2014,2014,adult tenth,tenth 6,net worth,peso,8448358
+EFH-2014,2014,adult tenth,tenth 6,household records,number,369
+EFH-2014,2014,adult tenth,tenth 6,main home,peso,8899803
+EFH-2014,2014,adult tenth,tenth 6,other property,peso,510718
+EFH-2014,2014,adult tenth,tenth 6,vehicles,peso,940251
+EFH-2014,2014,adult tenth,tenth 6,other real assets,peso,1679
+EFH-2014,2014,adult tenth,tenth 6,shares and funds,peso,33227
+EFH-2014,2014,adult tenth,tenth 6,fixed-income savings,peso,125734
+EFH-2014,2014,adult tenth,tenth 6,money in current accounts,peso,23913
+EFH-2014,2014,adult tenth,tenth 6,home loans,peso,1583566
+EFH-2014,2014,adult tenth,tenth 6,other debts,peso,503400
+EFH-2014,2014,adult tenth,tenth 6,share of home loans,percent,6.499
+EFH-2014,2014,adult tenth,tenth 6,share of other debts,percent,5.767
+EFH-2014,2014,adult tenth,tenth 7,net worth,peso,11860763
+EFH-2014,2014,adult tenth,tenth 7,household records,number,349
+EFH-2014,2014,adult tenth,tenth 7,main home,peso,11468996
+EFH-2014,2014,adult tenth,tenth 7,other property,peso,1081703
+EFH-2014,2014,adult tenth,tenth 7,vehicles,peso,1358204
+EFH-2014,2014,adult tenth,tenth 7,other real assets,peso,23683
+EFH-2014,2014,adult tenth,tenth 7,shares and funds,peso,48816
+EFH-2014,2014,adult tenth,tenth 7,fixed-income savings,peso,145690
+EFH-2014,2014,adult tenth,tenth 7,money in current accounts,peso,64223
+EFH-2014,2014,adult tenth,tenth 7,home loans,peso,1749001
+EFH-2014,2014,adult tenth,tenth 7,other debts,peso,581551
+EFH-2014,2014,adult tenth,tenth 7,share of home loans,percent,7.178
+EFH-2014,2014,adult tenth,tenth 7,share of other debts,percent,6.659
+EFH-2014,2014,adult tenth,tenth 8,net worth,peso,16872632
+EFH-2014,2014,adult tenth,tenth 8,household records,number,441
+EFH-2014,2014,adult tenth,tenth 8,main home,peso,16034860
+EFH-2014,2014,adult tenth,tenth 8,other property,peso,1860376
+EFH-2014,2014,adult tenth,tenth 8,vehicles,peso,1504167
+EFH-2014,2014,adult tenth,tenth 8,other real assets,peso,17921
+EFH-2014,2014,adult tenth,tenth 8,shares and funds,peso,170361
+EFH-2014,2014,adult tenth,tenth 8,fixed-income savings,peso,294841
+EFH-2014,2014,adult tenth,tenth 8,money in current accounts,peso,388791
+EFH-2014,2014,adult tenth,tenth 8,home loans,peso,2514525
+EFH-2014,2014,adult tenth,tenth 8,other debts,peso,884158
+EFH-2014,2014,adult tenth,tenth 8,share of home loans,percent,10.32
+EFH-2014,2014,adult tenth,tenth 8,share of other debts,percent,10.123
+EFH-2014,2014,adult tenth,tenth 9,net worth,peso,28654294
+EFH-2014,2014,adult tenth,tenth 9,household records,number,588
+EFH-2014,2014,adult tenth,tenth 9,main home,peso,25123269
+EFH-2014,2014,adult tenth,tenth 9,other property,peso,5086274
+EFH-2014,2014,adult tenth,tenth 9,vehicles,peso,2587108
+EFH-2014,2014,adult tenth,tenth 9,other real assets,peso,42813
+EFH-2014,2014,adult tenth,tenth 9,shares and funds,peso,399460
+EFH-2014,2014,adult tenth,tenth 9,fixed-income savings,peso,677834
+EFH-2014,2014,adult tenth,tenth 9,money in current accounts,peso,134357
+EFH-2014,2014,adult tenth,tenth 9,home loans,peso,4406103
+EFH-2014,2014,adult tenth,tenth 9,other debts,peso,990718
+EFH-2014,2014,adult tenth,tenth 9,share of home loans,percent,18.084
+EFH-2014,2014,adult tenth,tenth 9,share of other debts,percent,11.347
+EFH-2014,2014,adult tenth,tenth 10,net worth,peso,107805137
+EFH-2014,2014,adult tenth,tenth 10,household records,number,882
+EFH-2014,2014,adult tenth,tenth 10,main home,peso,63642418
+EFH-2014,2014,adult tenth,tenth 10,other property,peso,32528964
+EFH-2014,2014,adult tenth,tenth 10,vehicles,peso,5256265
+EFH-2014,2014,adult tenth,tenth 10,other real assets,peso,1620150
+EFH-2014,2014,adult tenth,tenth 10,shares and funds,peso,8188194
+EFH-2014,2014,adult tenth,tenth 10,fixed-income savings,peso,6111936
+EFH-2014,2014,adult tenth,tenth 10,money in current accounts,peso,565099
+EFH-2014,2014,adult tenth,tenth 10,home loans,peso,8451413
+EFH-2014,2014,adult tenth,tenth 10,other debts,peso,1656477
+EFH-2014,2014,adult tenth,tenth 10,share of home loans,percent,34.686
+EFH-2014,2014,adult tenth,tenth 10,share of other debts,percent,18.966
+EFH-2014,2014,adult top,top 10%,net worth,million peso,118971118.3
+EFH-2014,2014,adult top,top 10%,begins at,peso,42056090
+EFH-2014,2014,adult top,top 10%,records,number,882
+EFH-2014,2014,adult top,top 5%,net worth,million peso,88767453.3
+EFH-2014,2014,adult top,top 5%,begins at,peso,73764879
+EFH-2014,2014,adult top,top 5%,records,number,519
+EFH-2014,2014,adult top,top 1%,net worth,million peso,37679145.9
+EFH-2014,2014,adult top,top 1%,begins at,peso,207085284
+EFH-2014,2014,adult top,top 1%,records,number,124
+EFH-2014,2014,adults above,100000000,adults,number,363008
+EFH-2014,2014,adults above,100000000,excess,million peso,36513817.1
+EFH-2014,2014,adults above,100000000,records,number,373
+EFH-2014,2014,adults above,200000000,adults,number,117402
+EFH-2014,2014,adults above,200000000,excess,million peso,15652799.0
+EFH-2014,2014,adults above,200000000,records,number,132
+BIS-TC,2014,all,all,"credit to households and NPISHs, 30 September",million peso,55951343
+BCCh-loans,2014,all,all,"bank home loans, September",million peso,30181000
+SII-dollar,2014,all,all,"pesos per US dollar, annual average",peso,570.37
+Forbes-list,2014,list,all,families,number,12
+Forbes-list,2014,list,all,net worth,USD,41250000000
+Forbes-list,2014,list,all,smallest entry,USD,1350000000
+Forbes-list,2014,list,all,list's year,number,2014
+EFH-2017,2017,all,all,households,number,4868518
+EFH-2017,2017,all,all,"households, household records",number,4549
+EFH-2017,2017,all,all,"households, net worth",million peso,282002373.3
+EFH-2017,2017,all,all,"households, net worth, mean",peso,57923658
+EFH-2017,2017,all,all,"households, below zero",percent,12.759
+EFH-2017,2017,all,all,"households, assets outside the parts listed",million peso,0.0
+EFH-2017,2017,all,all,"households, main home",million peso,203316601.7
+EFH-2017,2017,all,all,"households, other property",million peso,83258468.1
+EFH-2017,2017,all,all,"households, vehicles",million peso,20253869.3
+EFH-2017,2017,all,all,"households, other real assets",million peso,2206925.9
+EFH-2017,2017,all,all,"households, shares and funds",million peso,15142424.0
+EFH-2017,2017,all,all,"households, fixed-income savings",million peso,10185365.1
+EFH-2017,2017,all,all,"households, money in current accounts",million peso,1974352.5
+EFH-2017,2017,all,all,"households, home loans",million peso,40964409.9
+EFH-2017,2017,all,all,"households, other debts",million peso,13371223.4
+EFH-2017,2017,household tenth,tenth 1,net worth,peso,-7647673
+EFH-2017,2017,household tenth,tenth 1,household records,number,402
+EFH-2017,2017,household tenth,tenth 1,main home,peso,3464202
+EFH-2017,2017,household tenth,tenth 1,other property,peso,764183
+EFH-2017,2017,household tenth,tenth 1,vehicles,peso,1440644
+EFH-2017,2017,household tenth,tenth 1,other real assets,peso,41097
+EFH-2017,2017,household tenth,tenth 1,shares and funds,peso,85877
+EFH-2017,2017,household tenth,tenth 1,fixed-income savings,peso,178259
+EFH-2017,2017,household tenth,tenth 1,money in current accounts,peso,115723
+EFH-2017,2017,household tenth,tenth 1,home loans,peso,4706373
+EFH-2017,2017,household tenth,tenth 1,other debts,peso,9031285
+EFH-2017,2017,household tenth,tenth 1,share of home loans,percent,5.591
+EFH-2017,2017,household tenth,tenth 1,share of other debts,percent,32.862
+EFH-2017,2017,household tenth,tenth 1,households with debt,percent,100.0
+EFH-2017,2017,household tenth,tenth 2,net worth,peso,-27526
+EFH-2017,2017,household tenth,tenth 2,household records,number,370
+EFH-2017,2017,household tenth,tenth 2,main home,peso,159438
+EFH-2017,2017,household tenth,tenth 2,other property,peso,71918
+EFH-2017,2017,household tenth,tenth 2,vehicles,peso,82642
+EFH-2017,2017,household tenth,tenth 2,other real assets,peso,11
+EFH-2017,2017,household tenth,tenth 2,shares and funds,peso,20671
+EFH-2017,2017,household tenth,tenth 2,fixed-income savings,peso,18614
+EFH-2017,2017,household tenth,tenth 2,money in current accounts,peso,13356
+EFH-2017,2017,household tenth,tenth 2,home loans,peso,208776
+EFH-2017,2017,household tenth,tenth 2,other debts,peso,185400
+EFH-2017,2017,household tenth,tenth 2,share of home loans,percent,0.248
+EFH-2017,2017,household tenth,tenth 2,share of other debts,percent,0.675
+EFH-2017,2017,household tenth,tenth 2,households with debt,percent,30.049
+EFH-2017,2017,household tenth,tenth 3,net worth,peso,2342972
+EFH-2017,2017,household tenth,tenth 3,household records,number,428
+EFH-2017,2017,household tenth,tenth 3,main home,peso,2395282
+EFH-2017,2017,household tenth,tenth 3,other property,peso,375482
+EFH-2017,2017,household tenth,tenth 3,vehicles,peso,2190260
+EFH-2017,2017,household tenth,tenth 3,other real assets,peso,18101
+EFH-2017,2017,household tenth,tenth 3,shares and funds,peso,80352
+EFH-2017,2017,household tenth,tenth 3,fixed-income savings,peso,390813
+EFH-2017,2017,household tenth,tenth 3,money in current accounts,peso,142469
+EFH-2017,2017,household tenth,tenth 3,home loans,peso,2171249
+EFH-2017,2017,household tenth,tenth 3,other debts,peso,1078538
+EFH-2017,2017,household tenth,tenth 3,share of home loans,percent,2.581
+EFH-2017,2017,household tenth,tenth 3,share of other debts,percent,3.928
+EFH-2017,2017,household tenth,tenth 3,households with debt,percent,55.536
+EFH-2017,2017,household tenth,tenth 4,net worth,peso,12075758
+EFH-2017,2017,household tenth,tenth 4,household records,number,389
+EFH-2017,2017,household tenth,tenth 4,main home,peso,13752112
+EFH-2017,2017,household tenth,tenth 4,other property,peso,1557220
+EFH-2017,2017,household tenth,tenth 4,vehicles,peso,3392269
+EFH-2017,2017,household tenth,tenth 4,other real assets,peso,59866
+EFH-2017,2017,household tenth,tenth 4,shares and funds,peso,264691
+EFH-2017,2017,household tenth,tenth 4,fixed-income savings,peso,367374
+EFH-2017,2017,household tenth,tenth 4,money in current accounts,peso,203259
+EFH-2017,2017,household tenth,tenth 4,home loans,peso,5380384
+EFH-2017,2017,household tenth,tenth 4,other debts,peso,2140649
+EFH-2017,2017,household tenth,tenth 4,share of home loans,percent,6.394
+EFH-2017,2017,household tenth,tenth 4,share of other debts,percent,7.793
+EFH-2017,2017,household tenth,tenth 4,households with debt,percent,64.269
+EFH-2017,2017,household tenth,tenth 5,net worth,peso,21825566
+EFH-2017,2017,household tenth,tenth 5,household records,number,376
+EFH-2017,2017,household tenth,tenth 5,main home,peso,23901873
+EFH-2017,2017,household tenth,tenth 5,other property,peso,2552509
+EFH-2017,2017,household tenth,tenth 5,vehicles,peso,1699915
+EFH-2017,2017,household tenth,tenth 5,other real assets,peso,79088
+EFH-2017,2017,household tenth,tenth 5,shares and funds,peso,211408
+EFH-2017,2017,household tenth,tenth 5,fixed-income savings,peso,365277
+EFH-2017,2017,household tenth,tenth 5,money in current accounts,peso,85953
+EFH-2017,2017,household tenth,tenth 5,home loans,peso,5278536
+EFH-2017,2017,household tenth,tenth 5,other debts,peso,1791920
+EFH-2017,2017,household tenth,tenth 5,share of home loans,percent,6.273
+EFH-2017,2017,household tenth,tenth 5,share of other debts,percent,6.53
+EFH-2017,2017,household tenth,tenth 5,households with debt,percent,66.523
+EFH-2017,2017,household tenth,tenth 6,net worth,peso,30173702
+EFH-2017,2017,household tenth,tenth 6,household records,number,371
+EFH-2017,2017,household tenth,tenth 6,main home,peso,31445663
+EFH-2017,2017,household tenth,tenth 6,other property,peso,2928344
+EFH-2017,2017,household tenth,tenth 6,vehicles,peso,2965800
+EFH-2017,2017,household tenth,tenth 6,other real assets,peso,73355
+EFH-2017,2017,household tenth,tenth 6,shares and funds,peso,216696
+EFH-2017,2017,household tenth,tenth 6,fixed-income savings,peso,273920
+EFH-2017,2017,household tenth,tenth 6,money in current accounts,peso,168240
+EFH-2017,2017,household tenth,tenth 6,home loans,peso,5810372
+EFH-2017,2017,household tenth,tenth 6,other debts,peso,2087944
+EFH-2017,2017,household tenth,tenth 6,share of home loans,percent,6.905
+EFH-2017,2017,household tenth,tenth 6,share of other debts,percent,7.606
+EFH-2017,2017,household tenth,tenth 6,households with debt,percent,65.842
+EFH-2017,2017,household tenth,tenth 7,net worth,peso,40753911
+EFH-2017,2017,household tenth,tenth 7,household records,number,423
+EFH-2017,2017,household tenth,tenth 7,main home,peso,40160519
+EFH-2017,2017,household tenth,tenth 7,other property,peso,5330682
+EFH-2017,2017,household tenth,tenth 7,vehicles,peso,3539645
+EFH-2017,2017,household tenth,tenth 7,other real assets,peso,42296
+EFH-2017,2017,household tenth,tenth 7,shares and funds,peso,564364
+EFH-2017,2017,household tenth,tenth 7,fixed-income savings,peso,681149
+EFH-2017,2017,household tenth,tenth 7,money in current accounts,peso,327274
+EFH-2017,2017,household tenth,tenth 7,home loans,peso,7595353
+EFH-2017,2017,household tenth,tenth 7,other debts,peso,2296664
+EFH-2017,2017,household tenth,tenth 7,share of home loans,percent,9.027
+EFH-2017,2017,household tenth,tenth 7,share of other debts,percent,8.366
+EFH-2017,2017,household tenth,tenth 7,households with debt,percent,69.752
+EFH-2017,2017,household tenth,tenth 8,net worth,peso,59707451
+EFH-2017,2017,household tenth,tenth 8,household records,number,454
+EFH-2017,2017,household tenth,tenth 8,main home,peso,53372131
+EFH-2017,2017,household tenth,tenth 8,other property,peso,9926785
+EFH-2017,2017,household tenth,tenth 8,vehicles,peso,5017858
+EFH-2017,2017,household tenth,tenth 8,other real assets,peso,288438
+EFH-2017,2017,household tenth,tenth 8,shares and funds,peso,758762
+EFH-2017,2017,household tenth,tenth 8,fixed-income savings,peso,1701089
+EFH-2017,2017,household tenth,tenth 8,money in current accounts,peso,374840
+EFH-2017,2017,household tenth,tenth 8,home loans,peso,9801991
+EFH-2017,2017,household tenth,tenth 8,other debts,peso,1930462
+EFH-2017,2017,household tenth,tenth 8,share of home loans,percent,11.651
+EFH-2017,2017,household tenth,tenth 8,share of other debts,percent,7.029
+EFH-2017,2017,household tenth,tenth 8,households with debt,percent,68.215
+EFH-2017,2017,household tenth,tenth 9,net worth,peso,97668652
+EFH-2017,2017,household tenth,tenth 9,household records,number,536
+EFH-2017,2017,household tenth,tenth 9,main home,peso,76197305
+EFH-2017,2017,household tenth,tenth 9,other property,peso,23769856
+EFH-2017,2017,household tenth,tenth 9,vehicles,peso,7076272
+EFH-2017,2017,household tenth,tenth 9,other real assets,peso,467179
+EFH-2017,2017,household tenth,tenth 9,shares and funds,peso,2177546
+EFH-2017,2017,household tenth,tenth 9,fixed-income savings,peso,2149895
+EFH-2017,2017,household tenth,tenth 9,money in current accounts,peso,1156972
+EFH-2017,2017,household tenth,tenth 9,home loans,peso,12784881
+EFH-2017,2017,household tenth,tenth 9,other debts,peso,2541494
+EFH-2017,2017,household tenth,tenth 9,share of home loans,percent,15.194
+EFH-2017,2017,household tenth,tenth 9,share of other debts,percent,9.259
+EFH-2017,2017,household tenth,tenth 9,households with debt,percent,60.87
+EFH-2017,2017,household tenth,tenth 10,net worth,peso,322363771
+EFH-2017,2017,household tenth,tenth 10,household records,number,800
+EFH-2017,2017,household tenth,tenth 10,main home,peso,172766449
+EFH-2017,2017,household tenth,tenth 10,other property,peso,123737009
+EFH-2017,2017,household tenth,tenth 10,vehicles,peso,14196410
+EFH-2017,2017,household tenth,tenth 10,other real assets,peso,3463623
+EFH-2017,2017,household tenth,tenth 10,shares and funds,peso,26722371
+EFH-2017,2017,household tenth,tenth 10,fixed-income savings,peso,14794484
+EFH-2017,2017,household tenth,tenth 10,money in current accounts,peso,1467260
+EFH-2017,2017,household tenth,tenth 10,home loans,peso,30403523
+EFH-2017,2017,household tenth,tenth 10,other debts,peso,4380313
+EFH-2017,2017,household tenth,tenth 10,share of home loans,percent,36.135
+EFH-2017,2017,household tenth,tenth 10,share of other debts,percent,15.953
+EFH-2017,2017,household tenth,tenth 10,households with debt,percent,68.954
+EFH-2017,2017,household top,top 10%,net worth,million peso,156943382.1
+EFH-2017,2017,household top,top 10%,begins at,peso,134194285
+EFH-2017,2017,household top,top 10%,records,number,800
+EFH-2017,2017,household top,top 5%,net worth,million peso,113775993.6
+EFH-2017,2017,household top,top 5%,begins at,peso,231538330
+EFH-2017,2017,household top,top 5%,records,number,456
+EFH-2017,2017,household top,top 1%,net worth,million peso,43781983.4
+EFH-2017,2017,household top,top 1%,begins at,peso,623127947
+EFH-2017,2017,household top,top 1%,records,number,103
+EFH-2017,2017,households above,100000000,households,number,677896
+EFH-2017,2017,households above,100000000,excess,million peso,111149932.2
+EFH-2017,2017,households above,100000000,records,number,1031
+EFH-2017,2017,households above,200000000,households,number,306862
+EFH-2017,2017,households above,200000000,excess,million peso,66064184.1
+EFH-2017,2017,households above,200000000,records,number,548
+EFH-2017,2017,households above,500000000,households,number,74436
+EFH-2017,2017,households above,500000000,excess,million peso,21170617.3
+EFH-2017,2017,households above,500000000,records,number,152
+EFH-2017,2017,households above,1000000000,households,number,11223
+EFH-2017,2017,households above,1000000000,excess,million peso,3980936.1
+EFH-2017,2017,households above,1000000000,records,number,30
+EFH-2017,2017,all,all,adults,number,11258989
+EFH-2017,2017,all,all,"adults, household records",number,4549
+EFH-2017,2017,all,all,"adults, net worth",million peso,282002373.3
+EFH-2017,2017,all,all,"adults, net worth, mean",peso,25046865
+EFH-2017,2017,all,all,"adults, below zero",percent,11.604
+EFH-2017,2017,all,all,"adults, assets outside the parts listed",million peso,0.0
+EFH-2017,2017,all,all,"adults, main home",million peso,203316601.7
+EFH-2017,2017,all,all,"adults, other property",million peso,83258468.1
+EFH-2017,2017,all,all,"adults, vehicles",million peso,20253869.3
+EFH-2017,2017,all,all,"adults, other real assets",million peso,2206925.9
+EFH-2017,2017,all,all,"adults, shares and funds",million peso,15142424.0
+EFH-2017,2017,all,all,"adults, fixed-income savings",million peso,10185365.1
+EFH-2017,2017,all,all,"adults, money in current accounts",million peso,1974352.5
+EFH-2017,2017,all,all,"adults, home loans",million peso,40964409.9
+EFH-2017,2017,all,all,"adults, other debts",million peso,13371223.4
+EFH-2017,2017,adult tenth,tenth 1,net worth,peso,-3316568
+EFH-2017,2017,adult tenth,tenth 1,household records,number,440
+EFH-2017,2017,adult tenth,tenth 1,main home,peso,1516025
+EFH-2017,2017,adult tenth,tenth 1,other property,peso,341316
+EFH-2017,2017,adult tenth,tenth 1,vehicles,peso,627625
+EFH-2017,2017,adult tenth,tenth 1,other real assets,peso,17771
+EFH-2017,2017,adult tenth,tenth 1,shares and funds,peso,39201
+EFH-2017,2017,adult tenth,tenth 1,fixed-income savings,peso,78824
+EFH-2017,2017,adult tenth,tenth 1,money in current accounts,peso,51451
+EFH-2017,2017,adult tenth,tenth 1,home loans,peso,2057715
+EFH-2017,2017,adult tenth,tenth 1,other debts,peso,3931067
+EFH-2017,2017,adult tenth,tenth 1,share of home loans,percent,5.653
+EFH-2017,2017,adult tenth,tenth 1,share of other debts,percent,33.079
+EFH-2017,2017,adult tenth,tenth 2,net worth,peso,27307
+EFH-2017,2017,adult tenth,tenth 2,household records,number,403
+EFH-2017,2017,adult tenth,tenth 2,main home,peso,86103
+EFH-2017,2017,adult tenth,tenth 2,other property,peso,21466
+EFH-2017,2017,adult tenth,tenth 2,vehicles,peso,119487
+EFH-2017,2017,adult tenth,tenth 2,other real assets,peso,619
+EFH-2017,2017,adult tenth,tenth 2,shares and funds,peso,12899
+EFH-2017,2017,adult tenth,tenth 2,fixed-income savings,peso,20396
+EFH-2017,2017,adult tenth,tenth 2,money in current accounts,peso,14327
+EFH-2017,2017,adult tenth,tenth 2,home loans,peso,84881
+EFH-2017,2017,adult tenth,tenth 2,other debts,peso,163111
+EFH-2017,2017,adult tenth,tenth 2,share of home loans,percent,0.233
+EFH-2017,2017,adult tenth,tenth 2,share of other debts,percent,1.375
+EFH-2017,2017,adult tenth,tenth 3,net worth,peso,1626586
+EFH-2017,2017,adult tenth,tenth 3,household records,number,386
+EFH-2017,2017,adult tenth,tenth 3,main home,peso,1501266
+EFH-2017,2017,adult tenth,tenth 3,other property,peso,162373
+EFH-2017,2017,adult tenth,tenth 3,vehicles,peso,1082330
+EFH-2017,2017,adult tenth,tenth 3,other real assets,peso,7241
+EFH-2017,2017,adult tenth,tenth 3,shares and funds,peso,29744
+EFH-2017,2017,adult tenth,tenth 3,fixed-income savings,peso,158080
+EFH-2017,2017,adult tenth,tenth 3,money in current accounts,peso,60213
+EFH-2017,2017,adult tenth,tenth 3,home loans,peso,878260
+EFH-2017,2017,adult tenth,tenth 3,other debts,peso,496402
+EFH-2017,2017,adult tenth,tenth 3,share of home loans,percent,2.414
+EFH-2017,2017,adult tenth,tenth 3,share of other debts,percent,4.178
+EFH-2017,2017,adult tenth,tenth 4,net worth,peso,5574607
+EFH-2017,2017,adult tenth,tenth 4,household records,number,338
+EFH-2017,2017,adult tenth,tenth 4,main home,peso,6485765
+EFH-2017,2017,adult tenth,tenth 4,other property,peso,457830
+EFH-2017,2017,adult tenth,tenth 4,vehicles,peso,1046284
+EFH-2017,2017,adult tenth,tenth 4,other real assets,peso,24019
+EFH-2017,2017,adult tenth,tenth 4,shares and funds,peso,38498
+EFH-2017,2017,adult tenth,tenth 4,fixed-income savings,peso,101493
+EFH-2017,2017,adult tenth,tenth 4,money in current accounts,peso,45441
+EFH-2017,2017,adult tenth,tenth 4,home loans,peso,1883153
+EFH-2017,2017,adult tenth,tenth 4,other debts,peso,741570
+EFH-2017,2017,adult tenth,tenth 4,share of home loans,percent,5.176
+EFH-2017,2017,adult tenth,tenth 4,share of other debts,percent,6.244
+EFH-2017,2017,adult tenth,tenth 5,net worth,peso,8832301
+EFH-2017,2017,adult tenth,tenth 5,household records,number,313
+EFH-2017,2017,adult tenth,tenth 5,main home,peso,9293713
+EFH-2017,2017,adult tenth,tenth 5,other property,peso,937893
+EFH-2017,2017,adult tenth,tenth 5,vehicles,peso,848072
+EFH-2017,2017,adult tenth,tenth 5,other real assets,peso,26600
+EFH-2017,2017,adult tenth,tenth 5,shares and funds,peso,55593
+EFH-2017,2017,adult tenth,tenth 5,fixed-income savings,peso,117501
+EFH-2017,2017,adult tenth,tenth 5,money in current accounts,peso,39595
+EFH-2017,2017,adult tenth,tenth 5,home loans,peso,1800472
+EFH-2017,2017,adult tenth,tenth 5,other debts,peso,686194
+EFH-2017,2017,adult tenth,tenth 5,share of home loans,percent,4.949
+EFH-2017,2017,adult tenth,tenth 5,share of other debts,percent,5.781
+EFH-2017,2017,adult tenth,tenth 6,net worth,peso,12075380
+EFH-2017,2017,adult tenth,tenth 6,household records,number,332
+EFH-2017,2017,adult tenth,tenth 6,main home,peso,12342487
+EFH-2017,2017,adult tenth,tenth 6,other property,peso,1574959
+EFH-2017,2017,adult tenth,tenth 6,vehicles,peso,1119833
+EFH-2017,2017,adult tenth,tenth 6,other real assets,peso,28824
+EFH-2017,2017,adult tenth,tenth 6,shares and funds,peso,91619
+EFH-2017,2017,adult tenth,tenth 6,fixed-income savings,peso,176569
+EFH-2017,2017,adult tenth,tenth 6,money in current accounts,peso,44772
+EFH-2017,2017,adult tenth,tenth 6,home loans,peso,2271046
+EFH-2017,2017,adult tenth,tenth 6,other debts,peso,1032638
+EFH-2017,2017,adult tenth,tenth 6,share of home loans,percent,6.242
+EFH-2017,2017,adult tenth,tenth 6,share of other debts,percent,8.698
+EFH-2017,2017,adult tenth,tenth 7,net worth,peso,16763812
+EFH-2017,2017,adult tenth,tenth 7,household records,number,411
+EFH-2017,2017,adult tenth,tenth 7,main home,peso,16119929
+EFH-2017,2017,adult tenth,tenth 7,other property,peso,2147825
+EFH-2017,2017,adult tenth,tenth 7,vehicles,peso,1652434
+EFH-2017,2017,adult tenth,tenth 7,other real assets,peso,24482
+EFH-2017,2017,adult tenth,tenth 7,shares and funds,peso,236389
+EFH-2017,2017,adult tenth,tenth 7,fixed-income savings,peso,263812
+EFH-2017,2017,adult tenth,tenth 7,money in current accounts,peso,89324
+EFH-2017,2017,adult tenth,tenth 7,home loans,peso,2855245
+EFH-2017,2017,adult tenth,tenth 7,other debts,peso,915139
+EFH-2017,2017,adult tenth,tenth 7,share of home loans,percent,7.847
+EFH-2017,2017,adult tenth,tenth 7,share of other debts,percent,7.709
+EFH-2017,2017,adult tenth,tenth 8,net worth,peso,24999639
+EFH-2017,2017,adult tenth,tenth 8,household records,number,481
+EFH-2017,2017,adult tenth,tenth 8,main home,peso,22469621
+EFH-2017,2017,adult tenth,tenth 8,other property,peso,4572204
+EFH-2017,2017,adult tenth,tenth 8,vehicles,peso,2156128
+EFH-2017,2017,adult tenth,tenth 8,other real assets,peso,130301
+EFH-2017,2017,adult tenth,tenth 8,shares and funds,peso,420148
+EFH-2017,2017,adult tenth,tenth 8,fixed-income savings,peso,476363
+EFH-2017,2017,adult tenth,tenth 8,money in current accounts,peso,242546
+EFH-2017,2017,adult tenth,tenth 8,home loans,peso,4603265
+EFH-2017,2017,adult tenth,tenth 8,other debts,peso,864406
+EFH-2017,2017,adult tenth,tenth 8,share of home loans,percent,12.653
+EFH-2017,2017,adult tenth,tenth 8,share of other debts,percent,7.282
+EFH-2017,2017,adult tenth,tenth 9,net worth,peso,41396877
+EFH-2017,2017,adult tenth,tenth 9,household records,number,560
+EFH-2017,2017,adult tenth,tenth 9,main home,peso,33938934
+EFH-2017,2017,adult tenth,tenth 9,other property,peso,8351124
+EFH-2017,2017,adult tenth,tenth 9,vehicles,peso,3144365
+EFH-2017,2017,adult tenth,tenth 9,other real assets,peso,292689
+EFH-2017,2017,adult tenth,tenth 9,shares and funds,peso,859482
+EFH-2017,2017,adult tenth,tenth 9,fixed-income savings,peso,1000329
+EFH-2017,2017,adult tenth,tenth 9,money in current accounts,peso,303752
+EFH-2017,2017,adult tenth,tenth 9,home loans,peso,5410459
+EFH-2017,2017,adult tenth,tenth 9,other debts,peso,1083338
+EFH-2017,2017,adult tenth,tenth 9,share of home loans,percent,14.871
+EFH-2017,2017,adult tenth,tenth 9,share of other debts,percent,9.127
+EFH-2017,2017,adult tenth,tenth 10,net worth,peso,142488704
+EFH-2017,2017,adult tenth,tenth 10,household records,number,885
+EFH-2017,2017,adult tenth,tenth 10,main home,peso,76827734
+EFH-2017,2017,adult tenth,tenth 10,other property,peso,55381451
+EFH-2017,2017,adult tenth,tenth 10,vehicles,peso,6192509
+EFH-2017,2017,adult tenth,tenth 10,other real assets,peso,1407600
+EFH-2017,2017,adult tenth,tenth 10,shares and funds,peso,11665612
+EFH-2017,2017,adult tenth,tenth 10,fixed-income savings,peso,6653062
+EFH-2017,2017,adult tenth,tenth 10,money in current accounts,peso,862156
+EFH-2017,2017,adult tenth,tenth 10,home loans,peso,14539241
+EFH-2017,2017,adult tenth,tenth 10,other debts,peso,1962179
+EFH-2017,2017,adult tenth,tenth 10,share of home loans,percent,39.962
+EFH-2017,2017,adult tenth,tenth 10,share of other debts,percent,16.528
+EFH-2017,2017,adult top,top 10%,net worth,million peso,160427875.1
+EFH-2017,2017,adult top,top 10%,begins at,peso,58798756
+EFH-2017,2017,adult top,top 10%,records,number,886
+EFH-2017,2017,adult top,top 5%,net worth,million peso,117071722.2
+EFH-2017,2017,adult top,top 5%,begins at,peso,101136928
+EFH-2017,2017,adult top,top 5%,records,number,533
+EFH-2017,2017,adult top,top 1%,net worth,million peso,47461903.0
+EFH-2017,2017,adult top,top 1%,begins at,peso,265375219
+EFH-2017,2017,adult top,top 1%,records,number,140
+EFH-2017,2017,adults above,100000000,adults,number,571654
+EFH-2017,2017,adults above,100000000,excess,million peso,60784342.5
+EFH-2017,2017,adults above,100000000,records,number,539
+EFH-2017,2017,adults above,200000000,adults,number,200787
+EFH-2017,2017,adults above,200000000,excess,million peso,27316286.2
+EFH-2017,2017,adults above,200000000,records,number,222
+EFH-2017,2017,adults above,500000000,adults,number,23590
+EFH-2017,2017,adults above,500000000,excess,million peso,4168809.0
+EFH-2017,2017,adults above,500000000,records,number,37
+BIS-TC,2017,all,all,"credit to households and NPISHs, 30 September",million peso,76349561
+BCCh-loans,2017,all,all,"bank home loans, September",million peso,42708000
+SII-dollar,2017,all,all,"pesos per US dollar, annual average",peso,648.85
+Forbes-list,2017,list,all,families,number,12
+Forbes-list,2017,list,all,net worth,USD,41200000000
+Forbes-list,2017,list,all,smallest entry,USD,1300000000
+Forbes-list,2017,list,all,list's year,number,2017
+EFH-2021,2021,all,all,households,number,5616257
+EFH-2021,2021,all,all,"households, household records",number,4400
+EFH-2021,2021,all,all,"households, net worth",million peso,450538691.2
+EFH-2021,2021,all,all,"households, net worth, mean",peso,80220455
+EFH-2021,2021,all,all,"households, below zero",percent,10.436
+EFH-2021,2021,all,all,"households, assets outside the parts listed",million peso,0.0
+EFH-2021,2021,all,all,"households, main home",million peso,336835947.7
+EFH-2021,2021,all,all,"households, other property",million peso,121587127.5
+EFH-2021,2021,all,all,"households, vehicles",million peso,32933321.0
+EFH-2021,2021,all,all,"households, other real assets",million peso,3018353.7
+EFH-2021,2021,all,all,"households, shares and funds",million peso,14694518.7
+EFH-2021,2021,all,all,"households, fixed-income savings",million peso,14409846.0
+EFH-2021,2021,all,all,"households, money in current accounts",million peso,5061372.2
+EFH-2021,2021,all,all,"households, home loans",million peso,63064986.2
+EFH-2021,2021,all,all,"households, other debts",million peso,14936809.4
+EFH-2021,2021,household tenth,tenth 1,net worth,peso,-6266356
+EFH-2021,2021,household tenth,tenth 1,household records,number,377
+EFH-2021,2021,household tenth,tenth 1,main home,peso,2116913
+EFH-2021,2021,household tenth,tenth 1,other property,peso,826731
+EFH-2021,2021,household tenth,tenth 1,vehicles,peso,1495126
+EFH-2021,2021,household tenth,tenth 1,other real assets,peso,24826
+EFH-2021,2021,household tenth,tenth 1,shares and funds,peso,117807
+EFH-2021,2021,household tenth,tenth 1,fixed-income savings,peso,352107
+EFH-2021,2021,household tenth,tenth 1,money in current accounts,peso,137967
+EFH-2021,2021,household tenth,tenth 1,home loans,peso,3825017
+EFH-2021,2021,household tenth,tenth 1,other debts,peso,7512818
+EFH-2021,2021,household tenth,tenth 1,share of home loans,percent,3.406
+EFH-2021,2021,household tenth,tenth 1,share of other debts,percent,28.241
+EFH-2021,2021,household tenth,tenth 1,households with debt,percent,100.0
+EFH-2021,2021,household tenth,tenth 2,net worth,peso,124857
+EFH-2021,2021,household tenth,tenth 2,household records,number,372
+EFH-2021,2021,household tenth,tenth 2,main home,peso,662333
+EFH-2021,2021,household tenth,tenth 2,other property,peso,43830
+EFH-2021,2021,household tenth,tenth 2,vehicles,peso,265055
+EFH-2021,2021,household tenth,tenth 2,other real assets,peso,62985
+EFH-2021,2021,household tenth,tenth 2,shares and funds,peso,4340
+EFH-2021,2021,household tenth,tenth 2,fixed-income savings,peso,58959
+EFH-2021,2021,household tenth,tenth 2,money in current accounts,peso,131280
+EFH-2021,2021,household tenth,tenth 2,home loans,peso,712353
+EFH-2021,2021,household tenth,tenth 2,other debts,peso,391572
+EFH-2021,2021,household tenth,tenth 2,share of home loans,percent,0.634
+EFH-2021,2021,household tenth,tenth 2,share of other debts,percent,1.473
+EFH-2021,2021,household tenth,tenth 2,households with debt,percent,18.589
+EFH-2021,2021,household tenth,tenth 3,net worth,peso,3352038
+EFH-2021,2021,household tenth,tenth 3,household records,number,393
+EFH-2021,2021,household tenth,tenth 3,main home,peso,1379004
+EFH-2021,2021,household tenth,tenth 3,other property,peso,439614
+EFH-2021,2021,household tenth,tenth 3,vehicles,peso,3059863
+EFH-2021,2021,household tenth,tenth 3,other real assets,peso,40922
+EFH-2021,2021,household tenth,tenth 3,shares and funds,peso,86565
+EFH-2021,2021,household tenth,tenth 3,fixed-income savings,peso,523391
+EFH-2021,2021,household tenth,tenth 3,money in current accounts,peso,468743
+EFH-2021,2021,household tenth,tenth 3,home loans,peso,1484066
+EFH-2021,2021,household tenth,tenth 3,other debts,peso,1161998
+EFH-2021,2021,household tenth,tenth 3,share of home loans,percent,1.322
+EFH-2021,2021,household tenth,tenth 3,share of other debts,percent,4.37
+EFH-2021,2021,household tenth,tenth 3,households with debt,percent,48.592
+EFH-2021,2021,household tenth,tenth 4,net worth,peso,15719726
+EFH-2021,2021,household tenth,tenth 4,household records,number,427
+EFH-2021,2021,household tenth,tenth 4,main home,peso,13957184
+EFH-2021,2021,household tenth,tenth 4,other property,peso,2229920
+EFH-2021,2021,household tenth,tenth 4,vehicles,peso,5239969
+EFH-2021,2021,household tenth,tenth 4,other real assets,peso,148164
+EFH-2021,2021,household tenth,tenth 4,shares and funds,peso,393872
+EFH-2021,2021,household tenth,tenth 4,fixed-income savings,peso,1184329
+EFH-2021,2021,household tenth,tenth 4,money in current accounts,peso,609237
+EFH-2021,2021,household tenth,tenth 4,home loans,peso,5484503
+EFH-2021,2021,household tenth,tenth 4,other debts,peso,2558445
+EFH-2021,2021,household tenth,tenth 4,share of home loans,percent,4.884
+EFH-2021,2021,household tenth,tenth 4,share of other debts,percent,9.621
+EFH-2021,2021,household tenth,tenth 4,households with debt,percent,49.916
+EFH-2021,2021,household tenth,tenth 5,net worth,peso,32296281
+EFH-2021,2021,household tenth,tenth 5,household records,number,396
+EFH-2021,2021,household tenth,tenth 5,main home,peso,33552499
+EFH-2021,2021,household tenth,tenth 5,other property,peso,2138870
+EFH-2021,2021,household tenth,tenth 5,vehicles,peso,3172684
+EFH-2021,2021,household tenth,tenth 5,other real assets,peso,70991
+EFH-2021,2021,household tenth,tenth 5,shares and funds,peso,311969
+EFH-2021,2021,household tenth,tenth 5,fixed-income savings,peso,485290
+EFH-2021,2021,household tenth,tenth 5,money in current accounts,peso,434079
+EFH-2021,2021,household tenth,tenth 5,home loans,peso,6334592
+EFH-2021,2021,household tenth,tenth 5,other debts,peso,1535510
+EFH-2021,2021,household tenth,tenth 5,share of home loans,percent,5.641
+EFH-2021,2021,household tenth,tenth 5,share of other debts,percent,5.776
+EFH-2021,2021,household tenth,tenth 5,households with debt,percent,54.585
+EFH-2021,2021,household tenth,tenth 6,net worth,peso,45675651
+EFH-2021,2021,household tenth,tenth 6,household records,number,384
+EFH-2021,2021,household tenth,tenth 6,main home,peso,47854563
+EFH-2021,2021,household tenth,tenth 6,other property,peso,3116124
+EFH-2021,2021,household tenth,tenth 6,vehicles,peso,3237453
+EFH-2021,2021,household tenth,tenth 6,other real assets,peso,54742
+EFH-2021,2021,household tenth,tenth 6,shares and funds,peso,134418
+EFH-2021,2021,household tenth,tenth 6,fixed-income savings,peso,675503
+EFH-2021,2021,household tenth,tenth 6,money in current accounts,peso,324767
+EFH-2021,2021,household tenth,tenth 6,home loans,peso,7649389
+EFH-2021,2021,household tenth,tenth 6,other debts,peso,2072531
+EFH-2021,2021,household tenth,tenth 6,share of home loans,percent,6.813
+EFH-2021,2021,household tenth,tenth 6,share of other debts,percent,7.795
+EFH-2021,2021,household tenth,tenth 6,households with debt,percent,50.345
+EFH-2021,2021,household tenth,tenth 7,net worth,peso,61902170
+EFH-2021,2021,household tenth,tenth 7,household records,number,416
+EFH-2021,2021,household tenth,tenth 7,main home,peso,58303893
+EFH-2021,2021,household tenth,tenth 7,other property,peso,5220206
+EFH-2021,2021,household tenth,tenth 7,vehicles,peso,6143179
+EFH-2021,2021,household tenth,tenth 7,other real assets,peso,124696
+EFH-2021,2021,household tenth,tenth 7,shares and funds,peso,673942
+EFH-2021,2021,household tenth,tenth 7,fixed-income savings,peso,965677
+EFH-2021,2021,household tenth,tenth 7,money in current accounts,peso,722833
+EFH-2021,2021,household tenth,tenth 7,home loans,peso,8352661
+EFH-2021,2021,household tenth,tenth 7,other debts,peso,1899594
+EFH-2021,2021,household tenth,tenth 7,share of home loans,percent,7.438
+EFH-2021,2021,household tenth,tenth 7,share of other debts,percent,7.142
+EFH-2021,2021,household tenth,tenth 7,households with debt,percent,57.897
+EFH-2021,2021,household tenth,tenth 8,net worth,peso,85843551
+EFH-2021,2021,household tenth,tenth 8,household records,number,459
+EFH-2021,2021,household tenth,tenth 8,main home,peso,76664104
+EFH-2021,2021,household tenth,tenth 8,other property,peso,13489935
+EFH-2021,2021,household tenth,tenth 8,vehicles,peso,7388233
+EFH-2021,2021,household tenth,tenth 8,other real assets,peso,467304
+EFH-2021,2021,household tenth,tenth 8,shares and funds,peso,670208
+EFH-2021,2021,household tenth,tenth 8,fixed-income savings,peso,1859268
+EFH-2021,2021,household tenth,tenth 8,money in current accounts,peso,741350
+EFH-2021,2021,household tenth,tenth 8,home loans,peso,13153965
+EFH-2021,2021,household tenth,tenth 8,other debts,peso,2282886
+EFH-2021,2021,household tenth,tenth 8,share of home loans,percent,11.714
+EFH-2021,2021,household tenth,tenth 8,share of other debts,percent,8.584
+EFH-2021,2021,household tenth,tenth 8,households with debt,percent,55.169
+EFH-2021,2021,household tenth,tenth 9,net worth,peso,134592897
+EFH-2021,2021,household tenth,tenth 9,household records,number,516
+EFH-2021,2021,household tenth,tenth 9,main home,peso,106821755
+EFH-2021,2021,household tenth,tenth 9,other property,peso,31110778
+EFH-2021,2021,household tenth,tenth 9,vehicles,peso,9870453
+EFH-2021,2021,household tenth,tenth 9,other real assets,peso,439865
+EFH-2021,2021,household tenth,tenth 9,shares and funds,peso,2862682
+EFH-2021,2021,household tenth,tenth 9,fixed-income savings,peso,4706943
+EFH-2021,2021,household tenth,tenth 9,money in current accounts,peso,2120176
+EFH-2021,2021,household tenth,tenth 9,home loans,peso,20511724
+EFH-2021,2021,household tenth,tenth 9,other debts,peso,2828032
+EFH-2021,2021,household tenth,tenth 9,share of home loans,percent,18.267
+EFH-2021,2021,household tenth,tenth 9,share of other debts,percent,10.634
+EFH-2021,2021,household tenth,tenth 9,households with debt,percent,57.905
+EFH-2021,2021,household tenth,tenth 10,net worth,peso,428963735
+EFH-2021,2021,household tenth,tenth 10,household records,number,660
+EFH-2021,2021,household tenth,tenth 10,main home,peso,258439416
+EFH-2021,2021,household tenth,tenth 10,other property,peso,157875381
+EFH-2021,2021,household tenth,tenth 10,vehicles,peso,18767254
+EFH-2021,2021,household tenth,tenth 10,other real assets,peso,3939820
+EFH-2021,2021,household tenth,tenth 10,shares and funds,peso,20908453
+EFH-2021,2021,household tenth,tenth 10,fixed-income savings,peso,14845917
+EFH-2021,2021,household tenth,tenth 10,money in current accounts,peso,3321570
+EFH-2021,2021,household tenth,tenth 10,home loans,peso,44781796
+EFH-2021,2021,household tenth,tenth 10,other debts,peso,4352280
+EFH-2021,2021,household tenth,tenth 10,share of home loans,percent,39.881
+EFH-2021,2021,household tenth,tenth 10,share of other debts,percent,16.365
+EFH-2021,2021,household tenth,tenth 10,households with debt,percent,60.082
+EFH-2021,2021,household top,top 10%,net worth,million peso,240917057.8
+EFH-2021,2021,household top,top 10%,begins at,peso,185658062
+EFH-2021,2021,household top,top 10%,records,number,661
+EFH-2021,2021,household top,top 5%,net worth,million peso,173391167.7
+EFH-2021,2021,household top,top 5%,begins at,peso,309854558
+EFH-2021,2021,household top,top 5%,records,number,326
+EFH-2021,2021,household top,top 1%,net worth,million peso,70000740.4
+EFH-2021,2021,household top,top 1%,begins at,peso,787924911
+EFH-2021,2021,household top,top 1%,records,number,69
+EFH-2021,2021,households above,100000000,households,number,1152510
+EFH-2021,2021,households above,100000000,excess,million peso,204207704.8
+EFH-2021,2021,households above,100000000,records,number,1200
+EFH-2021,2021,households above,200000000,households,number,507261
+EFH-2021,2021,households above,200000000,excess,million peso,128967465.2
+EFH-2021,2021,households above,200000000,records,number,598
+EFH-2021,2021,households above,500000000,households,number,133860
+EFH-2021,2021,households above,500000000,excess,million peso,50637986.8
+EFH-2021,2021,households above,500000000,records,number,158
+EFH-2021,2021,households above,1000000000,households,number,34514
+EFH-2021,2021,households above,1000000000,excess,million peso,16476580.5
+EFH-2021,2021,households above,1000000000,records,number,43
+EFH-2021,2021,all,all,adults,number,12984292
+EFH-2021,2021,all,all,"adults, household records",number,4400
+EFH-2021,2021,all,all,"adults, net worth",million peso,450538691.2
+EFH-2021,2021,all,all,"adults, net worth, mean",peso,34698749
+EFH-2021,2021,all,all,"adults, below zero",percent,9.11
+EFH-2021,2021,all,all,"adults, assets outside the parts listed",million peso,0.0
+EFH-2021,2021,all,all,"adults, main home",million peso,336835947.7
+EFH-2021,2021,all,all,"adults, other property",million peso,121587127.5
+EFH-2021,2021,all,all,"adults, vehicles",million peso,32933321.0
+EFH-2021,2021,all,all,"adults, other real assets",million peso,3018353.7
+EFH-2021,2021,all,all,"adults, shares and funds",million peso,14694518.7
+EFH-2021,2021,all,all,"adults, fixed-income savings",million peso,14409846.0
+EFH-2021,2021,all,all,"adults, money in current accounts",million peso,5061372.2
+EFH-2021,2021,all,all,"adults, home loans",million peso,63064986.2
+EFH-2021,2021,all,all,"adults, other debts",million peso,14936809.4
+EFH-2021,2021,adult tenth,tenth 1,net worth,peso,-2712024
+EFH-2021,2021,adult tenth,tenth 1,household records,number,436
+EFH-2021,2021,adult tenth,tenth 1,main home,peso,1015603
+EFH-2021,2021,adult tenth,tenth 1,other property,peso,359796
+EFH-2021,2021,adult tenth,tenth 1,vehicles,peso,660057
+EFH-2021,2021,adult tenth,tenth 1,other real assets,peso,10738
+EFH-2021,2021,adult tenth,tenth 1,shares and funds,peso,51006
+EFH-2021,2021,adult tenth,tenth 1,fixed-income savings,peso,154690
+EFH-2021,2021,adult tenth,tenth 1,money in current accounts,peso,60847
+EFH-2021,2021,adult tenth,tenth 1,home loans,peso,1764303
+EFH-2021,2021,adult tenth,tenth 1,other debts,peso,3260460
+EFH-2021,2021,adult tenth,tenth 1,share of home loans,percent,3.632
+EFH-2021,2021,adult tenth,tenth 1,share of other debts,percent,28.335
+EFH-2021,2021,adult tenth,tenth 2,net worth,peso,159697
+EFH-2021,2021,adult tenth,tenth 2,household records,number,364
+EFH-2021,2021,adult tenth,tenth 2,main home,peso,250145
+EFH-2021,2021,adult tenth,tenth 2,other property,peso,39009
+EFH-2021,2021,adult tenth,tenth 2,vehicles,peso,198536
+EFH-2021,2021,adult tenth,tenth 2,other real assets,peso,28362
+EFH-2021,2021,adult tenth,tenth 2,shares and funds,peso,2830
+EFH-2021,2021,adult tenth,tenth 2,fixed-income savings,peso,41622
+EFH-2021,2021,adult tenth,tenth 2,money in current accounts,peso,72973
+EFH-2021,2021,adult tenth,tenth 2,home loans,peso,245593
+EFH-2021,2021,adult tenth,tenth 2,other debts,peso,228186
+EFH-2021,2021,adult tenth,tenth 2,share of home loans,percent,0.506
+EFH-2021,2021,adult tenth,tenth 2,share of other debts,percent,1.984
+EFH-2021,2021,adult tenth,tenth 3,net worth,peso,2078567
+EFH-2021,2021,adult tenth,tenth 3,household records,number,402
+EFH-2021,2021,adult tenth,tenth 3,main home,peso,945187
+EFH-2021,2021,adult tenth,tenth 3,other property,peso,221065
+EFH-2021,2021,adult tenth,tenth 3,vehicles,peso,1648156
+EFH-2021,2021,adult tenth,tenth 3,other real assets,peso,18579
+EFH-2021,2021,adult tenth,tenth 3,shares and funds,peso,38605
+EFH-2021,2021,adult tenth,tenth 3,fixed-income savings,peso,293714
+EFH-2021,2021,adult tenth,tenth 3,money in current accounts,peso,222162
+EFH-2021,2021,adult tenth,tenth 3,home loans,peso,720193
+EFH-2021,2021,adult tenth,tenth 3,other debts,peso,588709
+EFH-2021,2021,adult tenth,tenth 3,share of home loans,percent,1.482
+EFH-2021,2021,adult tenth,tenth 3,share of other debts,percent,5.119
+EFH-2021,2021,adult tenth,tenth 4,net worth,peso,7283301
+EFH-2021,2021,adult tenth,tenth 4,household records,number,333
+EFH-2021,2021,adult tenth,tenth 4,main home,peso,6115204
+EFH-2021,2021,adult tenth,tenth 4,other property,peso,935869
+EFH-2021,2021,adult tenth,tenth 4,vehicles,peso,1702440
+EFH-2021,2021,adult tenth,tenth 4,other real assets,peso,55422
+EFH-2021,2021,adult tenth,tenth 4,shares and funds,peso,113264
+EFH-2021,2021,adult tenth,tenth 4,fixed-income savings,peso,307418
+EFH-2021,2021,adult tenth,tenth 4,money in current accounts,peso,175436
+EFH-2021,2021,adult tenth,tenth 4,home loans,peso,1437833
+EFH-2021,2021,adult tenth,tenth 4,other debts,peso,683919
+EFH-2021,2021,adult tenth,tenth 4,share of home loans,percent,2.96
+EFH-2021,2021,adult tenth,tenth 4,share of other debts,percent,5.945
+EFH-2021,2021,adult tenth,tenth 5,net worth,peso,12419298
+EFH-2021,2021,adult tenth,tenth 5,household records,number,307
+EFH-2021,2021,adult tenth,tenth 5,main home,peso,12661887
+EFH-2021,2021,adult tenth,tenth 5,other property,peso,709884
+EFH-2021,2021,adult tenth,tenth 5,vehicles,peso,1083136
+EFH-2021,2021,adult tenth,tenth 5,other real assets,peso,9783
+EFH-2021,2021,adult tenth,tenth 5,shares and funds,peso,140660
+EFH-2021,2021,adult tenth,tenth 5,fixed-income savings,peso,242954
+EFH-2021,2021,adult tenth,tenth 5,money in current accounts,peso,130308
+EFH-2021,2021,adult tenth,tenth 5,home loans,peso,1768705
+EFH-2021,2021,adult tenth,tenth 5,other debts,peso,790608
+EFH-2021,2021,adult tenth,tenth 5,share of home loans,percent,3.642
+EFH-2021,2021,adult tenth,tenth 5,share of other debts,percent,6.877
+EFH-2021,2021,adult tenth,tenth 6,net worth,peso,17648057
+EFH-2021,2021,adult tenth,tenth 6,household records,number,350
+EFH-2021,2021,adult tenth,tenth 6,main home,peso,17599873
+EFH-2021,2021,adult tenth,tenth 6,other property,peso,1045542
+EFH-2021,2021,adult tenth,tenth 6,vehicles,peso,1638712
+EFH-2021,2021,adult tenth,tenth 6,other real assets,peso,41037
+EFH-2021,2021,adult tenth,tenth 6,shares and funds,peso,86792
+EFH-2021,2021,adult tenth,tenth 6,fixed-income savings,peso,330533
+EFH-2021,2021,adult tenth,tenth 6,money in current accounts,peso,136354
+EFH-2021,2021,adult tenth,tenth 6,home loans,peso,2370311
+EFH-2021,2021,adult tenth,tenth 6,other debts,peso,860476
+EFH-2021,2021,adult tenth,tenth 6,share of home loans,percent,4.88
+EFH-2021,2021,adult tenth,tenth 6,share of other debts,percent,7.476
+EFH-2021,2021,adult tenth,tenth 7,net worth,peso,24538358
+EFH-2021,2021,adult tenth,tenth 7,household records,number,378
+EFH-2021,2021,adult tenth,tenth 7,main home,peso,23452212
+EFH-2021,2021,adult tenth,tenth 7,other property,peso,2664699
+EFH-2021,2021,adult tenth,tenth 7,vehicles,peso,2144310
+EFH-2021,2021,adult tenth,tenth 7,other real assets,peso,107330
+EFH-2021,2021,adult tenth,tenth 7,shares and funds,peso,134977
+EFH-2021,2021,adult tenth,tenth 7,fixed-income savings,peso,384159
+EFH-2021,2021,adult tenth,tenth 7,money in current accounts,peso,220826
+EFH-2021,2021,adult tenth,tenth 7,home loans,peso,3736586
+EFH-2021,2021,adult tenth,tenth 7,other debts,peso,833570
+EFH-2021,2021,adult tenth,tenth 7,share of home loans,percent,7.693
+EFH-2021,2021,adult tenth,tenth 7,share of other debts,percent,7.25
+EFH-2021,2021,adult tenth,tenth 8,net worth,peso,34907800
+EFH-2021,2021,adult tenth,tenth 8,household records,number,491
+EFH-2021,2021,adult tenth,tenth 8,main home,peso,31143956
+EFH-2021,2021,adult tenth,tenth 8,other property,peso,4590375
+EFH-2021,2021,adult tenth,tenth 8,vehicles,peso,3268976
+EFH-2021,2021,adult tenth,tenth 8,other real assets,peso,114429
+EFH-2021,2021,adult tenth,tenth 8,shares and funds,peso,447742
+EFH-2021,2021,adult tenth,tenth 8,fixed-income savings,peso,520548
+EFH-2021,2021,adult tenth,tenth 8,money in current accounts,peso,455567
+EFH-2021,2021,adult tenth,tenth 8,home loans,peso,4815512
+EFH-2021,2021,adult tenth,tenth 8,other debts,peso,818280
+EFH-2021,2021,adult tenth,tenth 8,share of home loans,percent,9.915
+EFH-2021,2021,adult tenth,tenth 8,share of other debts,percent,7.113
+EFH-2021,2021,adult tenth,tenth 9,net worth,peso,57124776
+EFH-2021,2021,adult tenth,tenth 9,household records,number,562
+EFH-2021,2021,adult tenth,tenth 9,main home,peso,45140430
+EFH-2021,2021,adult tenth,tenth 9,other property,peso,14382102
+EFH-2021,2021,adult tenth,tenth 9,vehicles,peso,4483551
+EFH-2021,2021,adult tenth,tenth 9,other real assets,peso,273550
+EFH-2021,2021,adult tenth,tenth 9,shares and funds,peso,1126422
+EFH-2021,2021,adult tenth,tenth 9,fixed-income savings,peso,2188899
+EFH-2021,2021,adult tenth,tenth 9,money in current accounts,peso,761116
+EFH-2021,2021,adult tenth,tenth 9,home loans,peso,9921779
+EFH-2021,2021,adult tenth,tenth 9,other debts,peso,1309514
+EFH-2021,2021,adult tenth,tenth 9,share of home loans,percent,20.428
+EFH-2021,2021,adult tenth,tenth 9,share of other debts,percent,11.384
+EFH-2021,2021,adult tenth,tenth 10,net worth,peso,193539663
+EFH-2021,2021,adult tenth,tenth 10,household records,number,778
+EFH-2021,2021,adult tenth,tenth 10,main home,peso,121093534
+EFH-2021,2021,adult tenth,tenth 10,other property,peso,68693367
+EFH-2021,2021,adult tenth,tenth 10,vehicles,peso,8536097
+EFH-2021,2021,adult tenth,tenth 10,other real assets,peso,1665389
+EFH-2021,2021,adult tenth,tenth 10,shares and funds,peso,9174854
+EFH-2021,2021,adult tenth,tenth 10,fixed-income savings,peso,6633369
+EFH-2021,2021,adult tenth,tenth 10,money in current accounts,peso,1662483
+EFH-2021,2021,adult tenth,tenth 10,home loans,peso,21789401
+EFH-2021,2021,adult tenth,tenth 10,other debts,peso,2130030
+EFH-2021,2021,adult tenth,tenth 10,share of home loans,percent,44.862
+EFH-2021,2021,adult tenth,tenth 10,share of other debts,percent,18.517
+EFH-2021,2021,adult top,top 10%,net worth,million peso,251297549.5
+EFH-2021,2021,adult top,top 10%,begins at,peso,78899313
+EFH-2021,2021,adult top,top 10%,records,number,778
+EFH-2021,2021,adult top,top 5%,net worth,million peso,184149321.2
+EFH-2021,2021,adult top,top 5%,begins at,peso,141255118
+EFH-2021,2021,adult top,top 5%,records,number,390
+EFH-2021,2021,adult top,top 1%,net worth,million peso,77694378.9
+EFH-2021,2021,adult top,top 1%,begins at,peso,358684800
+EFH-2021,2021,adult top,top 1%,records,number,86
+EFH-2021,2021,adults above,100000000,adults,number,975166
+EFH-2021,2021,adults above,100000000,excess,million peso,125188222.1
+EFH-2021,2021,adults above,100000000,records,number,600
+EFH-2021,2021,adults above,200000000,adults,number,341133
+EFH-2021,2021,adults above,200000000,excess,million peso,64433155.9
+EFH-2021,2021,adults above,200000000,records,number,217
+EFH-2021,2021,adults above,500000000,adults,number,74664
+EFH-2021,2021,adults above,500000000,excess,million peso,17099873.6
+EFH-2021,2021,adults above,500000000,records,number,48
+BIS-TC,2021,all,all,"credit to households and NPISHs, 30 September",million peso,103835010
+BCCh-loans,2021,all,all,"bank home loans, September",million peso,62872000
+SII-dollar,2021,all,all,"pesos per US dollar, annual average",peso,759.07
+Forbes-list,2021,list,all,families,number,8
+Forbes-list,2021,list,all,net worth,USD,40300000000
+Forbes-list,2021,list,all,smallest entry,USD,1300000000
+Forbes-list,2021,list,all,list's year,number,2021
+EFH-2024,2024,all,all,households,number,6693423
+EFH-2024,2024,all,all,"households, household records",number,4649
+EFH-2024,2024,all,all,"households, net worth",million peso,588598719.2
+EFH-2024,2024,all,all,"households, net worth, mean",peso,87936878
+EFH-2024,2024,all,all,"households, below zero",percent,11.306
+EFH-2024,2024,all,all,"households, assets outside the parts listed",million peso,0.0
+EFH-2024,2024,all,all,"households, main home",million peso,403960600.2
+EFH-2024,2024,all,all,"households, other property",million peso,186879317.0
+EFH-2024,2024,all,all,"households, vehicles",million peso,41225919.2
+EFH-2024,2024,all,all,"households, other real assets",million peso,3739719.5
+EFH-2024,2024,all,all,"households, shares and funds",million peso,29993081.3
+EFH-2024,2024,all,all,"households, fixed-income savings",million peso,19709963.9
+EFH-2024,2024,all,all,"households, money in current accounts",million peso,2471921.3
+EFH-2024,2024,all,all,"households, home loans",million peso,79345034.0
+EFH-2024,2024,all,all,"households, other debts",million peso,20036769.3
+EFH-2024,2024,household tenth,tenth 1,net worth,peso,-12593378
+EFH-2024,2024,household tenth,tenth 1,household records,number,427
+EFH-2024,2024,household tenth,tenth 1,main home,peso,4157382
+EFH-2024,2024,household tenth,tenth 1,other property,peso,2358371
+EFH-2024,2024,household tenth,tenth 1,vehicles,peso,2283086
+EFH-2024,2024,household tenth,tenth 1,other real assets,peso,6426
+EFH-2024,2024,household tenth,tenth 1,shares and funds,peso,89934
+EFH-2024,2024,household tenth,tenth 1,fixed-income savings,peso,437438
+EFH-2024,2024,household tenth,tenth 1,money in current accounts,peso,63788
+EFH-2024,2024,household tenth,tenth 1,home loans,peso,12185708
+EFH-2024,2024,household tenth,tenth 1,other debts,peso,9804095
+EFH-2024,2024,household tenth,tenth 1,share of home loans,percent,10.28
+EFH-2024,2024,household tenth,tenth 1,share of other debts,percent,32.743
+EFH-2024,2024,household tenth,tenth 1,households with debt,percent,100.0
+EFH-2024,2024,household tenth,tenth 2,net worth,peso,-10304
+EFH-2024,2024,household tenth,tenth 2,household records,number,410
+EFH-2024,2024,household tenth,tenth 2,main home,peso,5370
+EFH-2024,2024,household tenth,tenth 2,other property,peso,12406
+EFH-2024,2024,household tenth,tenth 2,vehicles,peso,8070
+EFH-2024,2024,household tenth,tenth 2,other real assets,peso,0
+EFH-2024,2024,household tenth,tenth 2,shares and funds,peso,11
+EFH-2024,2024,household tenth,tenth 2,fixed-income savings,peso,5598
+EFH-2024,2024,household tenth,tenth 2,money in current accounts,peso,223
+EFH-2024,2024,household tenth,tenth 2,home loans,peso,13427
+EFH-2024,2024,household tenth,tenth 2,other debts,peso,28553
+EFH-2024,2024,household tenth,tenth 2,share of home loans,percent,0.011
+EFH-2024,2024,household tenth,tenth 2,share of other debts,percent,0.095
+EFH-2024,2024,household tenth,tenth 2,households with debt,percent,13.126
+EFH-2024,2024,household tenth,tenth 3,net worth,peso,474551
+EFH-2024,2024,household tenth,tenth 3,household records,number,386
+EFH-2024,2024,household tenth,tenth 3,main home,peso,986403
+EFH-2024,2024,household tenth,tenth 3,other property,peso,203765
+EFH-2024,2024,household tenth,tenth 3,vehicles,peso,945603
+EFH-2024,2024,household tenth,tenth 3,other real assets,peso,7384
+EFH-2024,2024,household tenth,tenth 3,shares and funds,peso,9124
+EFH-2024,2024,household tenth,tenth 3,fixed-income savings,peso,158441
+EFH-2024,2024,household tenth,tenth 3,money in current accounts,peso,59439
+EFH-2024,2024,household tenth,tenth 3,home loans,peso,1295153
+EFH-2024,2024,household tenth,tenth 3,other debts,peso,600454
+EFH-2024,2024,household tenth,tenth 3,share of home loans,percent,1.093
+EFH-2024,2024,household tenth,tenth 3,share of other debts,percent,2.006
+EFH-2024,2024,household tenth,tenth 3,households with debt,percent,22.96
+EFH-2024,2024,household tenth,tenth 4,net worth,peso,4545364
+EFH-2024,2024,household tenth,tenth 4,household records,number,441
+EFH-2024,2024,household tenth,tenth 4,main home,peso,1814851
+EFH-2024,2024,household tenth,tenth 4,other property,peso,382204
+EFH-2024,2024,household tenth,tenth 4,vehicles,peso,4302392
+EFH-2024,2024,household tenth,tenth 4,other real assets,peso,1246
+EFH-2024,2024,household tenth,tenth 4,shares and funds,peso,89356
+EFH-2024,2024,household tenth,tenth 4,fixed-income savings,peso,542849
+EFH-2024,2024,household tenth,tenth 4,money in current accounts,peso,111036
+EFH-2024,2024,household tenth,tenth 4,home loans,peso,1389099
+EFH-2024,2024,household tenth,tenth 4,other debts,peso,1309471
+EFH-2024,2024,household tenth,tenth 4,share of home loans,percent,1.172
+EFH-2024,2024,household tenth,tenth 4,share of other debts,percent,4.376
+EFH-2024,2024,household tenth,tenth 4,households with debt,percent,42.808
+EFH-2024,2024,household tenth,tenth 5,net worth,peso,18405115
+EFH-2024,2024,household tenth,tenth 5,household records,number,467
+EFH-2024,2024,household tenth,tenth 5,main home,peso,17330196
+EFH-2024,2024,household tenth,tenth 5,other property,peso,2932343
+EFH-2024,2024,household tenth,tenth 5,vehicles,peso,7402258
+EFH-2024,2024,household tenth,tenth 5,other real assets,peso,45206
+EFH-2024,2024,household tenth,tenth 5,shares and funds,peso,456069
+EFH-2024,2024,household tenth,tenth 5,fixed-income savings,peso,1298826
+EFH-2024,2024,household tenth,tenth 5,money in current accounts,peso,587188
+EFH-2024,2024,household tenth,tenth 5,home loans,peso,8954654
+EFH-2024,2024,household tenth,tenth 5,other debts,peso,2692316
+EFH-2024,2024,household tenth,tenth 5,share of home loans,percent,7.554
+EFH-2024,2024,household tenth,tenth 5,share of other debts,percent,8.995
+EFH-2024,2024,household tenth,tenth 5,households with debt,percent,45.565
+EFH-2024,2024,household tenth,tenth 6,net worth,peso,42110917
+EFH-2024,2024,household tenth,tenth 6,household records,number,409
+EFH-2024,2024,household tenth,tenth 6,main home,peso,41727186
+EFH-2024,2024,household tenth,tenth 6,other property,peso,4192710
+EFH-2024,2024,household tenth,tenth 6,vehicles,peso,4468599
+EFH-2024,2024,household tenth,tenth 6,other real assets,peso,77083
+EFH-2024,2024,household tenth,tenth 6,shares and funds,peso,660791
+EFH-2024,2024,household tenth,tenth 6,fixed-income savings,peso,1192573
+EFH-2024,2024,household tenth,tenth 6,money in current accounts,peso,254358
+EFH-2024,2024,household tenth,tenth 6,home loans,peso,8356417
+EFH-2024,2024,household tenth,tenth 6,other debts,peso,2105966
+EFH-2024,2024,household tenth,tenth 6,share of home loans,percent,7.049
+EFH-2024,2024,household tenth,tenth 6,share of other debts,percent,7.036
+EFH-2024,2024,household tenth,tenth 6,households with debt,percent,49.443
+EFH-2024,2024,household tenth,tenth 7,net worth,peso,64211530
+EFH-2024,2024,household tenth,tenth 7,household records,number,441
+EFH-2024,2024,household tenth,tenth 7,main home,peso,65036120
+EFH-2024,2024,household tenth,tenth 7,other property,peso,6703618
+EFH-2024,2024,household tenth,tenth 7,vehicles,peso,5215922
+EFH-2024,2024,household tenth,tenth 7,other real assets,peso,5858
+EFH-2024,2024,household tenth,tenth 7,shares and funds,peso,402557
+EFH-2024,2024,household tenth,tenth 7,fixed-income savings,peso,1138392
+EFH-2024,2024,household tenth,tenth 7,money in current accounts,peso,326329
+EFH-2024,2024,household tenth,tenth 7,home loans,peso,12312638
+EFH-2024,2024,household tenth,tenth 7,other debts,peso,2304628
+EFH-2024,2024,household tenth,tenth 7,share of home loans,percent,10.387
+EFH-2024,2024,household tenth,tenth 7,share of other debts,percent,7.7
+EFH-2024,2024,household tenth,tenth 7,households with debt,percent,47.024
+EFH-2024,2024,household tenth,tenth 8,net worth,peso,90562556
+EFH-2024,2024,household tenth,tenth 8,household records,number,452
+EFH-2024,2024,household tenth,tenth 8,main home,peso,80988866
+EFH-2024,2024,household tenth,tenth 8,other property,peso,11128244
+EFH-2024,2024,household tenth,tenth 8,vehicles,peso,6875099
+EFH-2024,2024,household tenth,tenth 8,other real assets,peso,227662
+EFH-2024,2024,household tenth,tenth 8,shares and funds,peso,445503
+EFH-2024,2024,household tenth,tenth 8,fixed-income savings,peso,1863380
+EFH-2024,2024,household tenth,tenth 8,money in current accounts,peso,169902
+EFH-2024,2024,household tenth,tenth 8,home loans,peso,8556343
+EFH-2024,2024,household tenth,tenth 8,other debts,peso,2579756
+EFH-2024,2024,household tenth,tenth 8,share of home loans,percent,7.218
+EFH-2024,2024,household tenth,tenth 8,share of other debts,percent,8.618
+EFH-2024,2024,household tenth,tenth 8,households with debt,percent,48.568
+EFH-2024,2024,household tenth,tenth 9,net worth,peso,148739157
+EFH-2024,2024,household tenth,tenth 9,household records,number,588
+EFH-2024,2024,household tenth,tenth 9,main home,peso,118373610
+EFH-2024,2024,household tenth,tenth 9,other property,peso,35319226
+EFH-2024,2024,household tenth,tenth 9,vehicles,peso,10112945
+EFH-2024,2024,household tenth,tenth 9,other real assets,peso,104115
+EFH-2024,2024,household tenth,tenth 9,shares and funds,peso,2993788
+EFH-2024,2024,household tenth,tenth 9,fixed-income savings,peso,3362577
+EFH-2024,2024,household tenth,tenth 9,money in current accounts,peso,755509
+EFH-2024,2024,household tenth,tenth 9,home loans,peso,18427852
+EFH-2024,2024,household tenth,tenth 9,other debts,peso,3854760
+EFH-2024,2024,household tenth,tenth 9,share of home loans,percent,15.545
+EFH-2024,2024,household tenth,tenth 9,share of other debts,percent,12.878
+EFH-2024,2024,household tenth,tenth 9,households with debt,percent,60.771
+EFH-2024,2024,household tenth,tenth 10,net worth,peso,522923268
+EFH-2024,2024,household tenth,tenth 10,household records,number,629
+EFH-2024,2024,household tenth,tenth 10,main home,peso,273098724
+EFH-2024,2024,household tenth,tenth 10,other property,peso,215965540
+EFH-2024,2024,household tenth,tenth 10,vehicles,peso,19977710
+EFH-2024,2024,household tenth,tenth 10,other real assets,peso,5112177
+EFH-2024,2024,household tenth,tenth 10,shares and funds,peso,39662648
+EFH-2024,2024,household tenth,tenth 10,fixed-income savings,peso,19446689
+EFH-2024,2024,household tenth,tenth 10,money in current accounts,peso,1365289
+EFH-2024,2024,household tenth,tenth 10,home loans,peso,47050498
+EFH-2024,2024,household tenth,tenth 10,other debts,peso,4655012
+EFH-2024,2024,household tenth,tenth 10,share of home loans,percent,39.691
+EFH-2024,2024,household tenth,tenth 10,share of other debts,percent,15.554
+EFH-2024,2024,household tenth,tenth 10,households with debt,percent,63.77
+EFH-2024,2024,household top,top 10%,net worth,million peso,350014662.7
+EFH-2024,2024,household top,top 10%,begins at,peso,208940112
+EFH-2024,2024,household top,top 10%,records,number,629
+EFH-2024,2024,household top,top 5%,net worth,million peso,255943763.4
+EFH-2024,2024,household top,top 5%,begins at,peso,380684530
+EFH-2024,2024,household top,top 5%,records,number,274
+EFH-2024,2024,household top,top 1%,net worth,million peso,98712553.2
+EFH-2024,2024,household top,top 1%,begins at,peso,1066917520
+EFH-2024,2024,household top,top 1%,records,number,51
+EFH-2024,2024,households above,100000000,households,number,1471168
+EFH-2024,2024,households above,100000000,excess,million peso,316184661.2
+EFH-2024,2024,households above,100000000,records,number,1296
+EFH-2024,2024,households above,200000000,households,number,706495
+EFH-2024,2024,households above,200000000,excess,million peso,216318174.3
+EFH-2024,2024,households above,200000000,records,number,666
+EFH-2024,2024,households above,500000000,households,number,203071
+EFH-2024,2024,households above,500000000,excess,million peso,96509925.1
+EFH-2024,2024,households above,500000000,records,number,180
+EFH-2024,2024,households above,1000000000,households,number,75753
+EFH-2024,2024,households above,1000000000,excess,million peso,32084650.7
+EFH-2024,2024,households above,1000000000,records,number,58
+EFH-2024,2024,all,all,adults,number,13596716
+EFH-2024,2024,all,all,"adults, household records",number,4649
+EFH-2024,2024,all,all,"adults, net worth",million peso,588598719.2
+EFH-2024,2024,all,all,"adults, net worth, mean",peso,43289771
+EFH-2024,2024,all,all,"adults, below zero",percent,10.427
+EFH-2024,2024,all,all,"adults, assets outside the parts listed",million peso,0.0
+EFH-2024,2024,all,all,"adults, main home",million peso,403960600.2
+EFH-2024,2024,all,all,"adults, other property",million peso,186879317.0
+EFH-2024,2024,all,all,"adults, vehicles",million peso,41225919.2
+EFH-2024,2024,all,all,"adults, other real assets",million peso,3739719.5
+EFH-2024,2024,all,all,"adults, shares and funds",million peso,29993081.3
+EFH-2024,2024,all,all,"adults, fixed-income savings",million peso,19709963.9
+EFH-2024,2024,all,all,"adults, money in current accounts",million peso,2471921.3
+EFH-2024,2024,all,all,"adults, home loans",million peso,79345034.0
+EFH-2024,2024,all,all,"adults, other debts",million peso,20036769.3
+EFH-2024,2024,adult tenth,tenth 1,net worth,peso,-6203760
+EFH-2024,2024,adult tenth,tenth 1,household records,number,460
+EFH-2024,2024,adult tenth,tenth 1,main home,peso,2048627
+EFH-2024,2024,adult tenth,tenth 1,other property,peso,1165588
+EFH-2024,2024,adult tenth,tenth 1,vehicles,peso,1124659
+EFH-2024,2024,adult tenth,tenth 1,other real assets,peso,3163
+EFH-2024,2024,adult tenth,tenth 1,shares and funds,peso,44277
+EFH-2024,2024,adult tenth,tenth 1,fixed-income savings,peso,215717
+EFH-2024,2024,adult tenth,tenth 1,money in current accounts,peso,31480
+EFH-2024,2024,adult tenth,tenth 1,home loans,peso,6004848
+EFH-2024,2024,adult tenth,tenth 1,other debts,peso,4832424
+EFH-2024,2024,adult tenth,tenth 1,share of home loans,percent,10.29
+EFH-2024,2024,adult tenth,tenth 1,share of other debts,percent,32.784
+EFH-2024,2024,adult tenth,tenth 2,net worth,peso,-578
+EFH-2024,2024,adult tenth,tenth 2,household records,number,485
+EFH-2024,2024,adult tenth,tenth 2,main home,peso,622
+EFH-2024,2024,adult tenth,tenth 2,other property,peso,1504
+EFH-2024,2024,adult tenth,tenth 2,vehicles,peso,4321
+EFH-2024,2024,adult tenth,tenth 2,other real assets,peso,0
+EFH-2024,2024,adult tenth,tenth 2,shares and funds,peso,7
+EFH-2024,2024,adult tenth,tenth 2,fixed-income savings,peso,3256
+EFH-2024,2024,adult tenth,tenth 2,money in current accounts,peso,254
+EFH-2024,2024,adult tenth,tenth 2,home loans,peso,571
+EFH-2024,2024,adult tenth,tenth 2,other debts,peso,9972
+EFH-2024,2024,adult tenth,tenth 2,share of home loans,percent,0.001
+EFH-2024,2024,adult tenth,tenth 2,share of other debts,percent,0.068
+EFH-2024,2024,adult tenth,tenth 3,net worth,peso,540357
+EFH-2024,2024,adult tenth,tenth 3,household records,number,375
+EFH-2024,2024,adult tenth,tenth 3,main home,peso,600093
+EFH-2024,2024,adult tenth,tenth 3,other property,peso,135306
+EFH-2024,2024,adult tenth,tenth 3,vehicles,peso,793979
+EFH-2024,2024,adult tenth,tenth 3,other real assets,peso,3635
+EFH-2024,2024,adult tenth,tenth 3,shares and funds,peso,15624
+EFH-2024,2024,adult tenth,tenth 3,fixed-income savings,peso,131066
+EFH-2024,2024,adult tenth,tenth 3,money in current accounts,peso,36559
+EFH-2024,2024,adult tenth,tenth 3,home loans,peso,740095
+EFH-2024,2024,adult tenth,tenth 3,other debts,peso,435809
+EFH-2024,2024,adult tenth,tenth 3,share of home loans,percent,1.268
+EFH-2024,2024,adult tenth,tenth 3,share of other debts,percent,2.957
+EFH-2024,2024,adult tenth,tenth 4,net worth,peso,3394999
+EFH-2024,2024,adult tenth,tenth 4,household records,number,428
+EFH-2024,2024,adult tenth,tenth 4,main home,peso,1669014
+EFH-2024,2024,adult tenth,tenth 4,other property,peso,234592
+EFH-2024,2024,adult tenth,tenth 4,vehicles,peso,2548512
+EFH-2024,2024,adult tenth,tenth 4,other real assets,peso,1266
+EFH-2024,2024,adult tenth,tenth 4,shares and funds,peso,53804
+EFH-2024,2024,adult tenth,tenth 4,fixed-income savings,peso,356232
+EFH-2024,2024,adult tenth,tenth 4,money in current accounts,peso,112086
+EFH-2024,2024,adult tenth,tenth 4,home loans,peso,797775
+EFH-2024,2024,adult tenth,tenth 4,other debts,peso,782732
+EFH-2024,2024,adult tenth,tenth 4,share of home loans,percent,1.367
+EFH-2024,2024,adult tenth,tenth 4,share of other debts,percent,5.313
+EFH-2024,2024,adult tenth,tenth 5,net worth,peso,10694117
+EFH-2024,2024,adult tenth,tenth 5,household records,number,386
+EFH-2024,2024,adult tenth,tenth 5,main home,peso,9608555
+EFH-2024,2024,adult tenth,tenth 5,other property,peso,1226681
+EFH-2024,2024,adult tenth,tenth 5,vehicles,peso,2827531
+EFH-2024,2024,adult tenth,tenth 5,other real assets,peso,35656
+EFH-2024,2024,adult tenth,tenth 5,shares and funds,peso,155782
+EFH-2024,2024,adult tenth,tenth 5,fixed-income savings,peso,532951
+EFH-2024,2024,adult tenth,tenth 5,money in current accounts,peso,288956
+EFH-2024,2024,adult tenth,tenth 5,home loans,peso,2900698
+EFH-2024,2024,adult tenth,tenth 5,other debts,peso,1081296
+EFH-2024,2024,adult tenth,tenth 5,share of home loans,percent,4.971
+EFH-2024,2024,adult tenth,tenth 5,share of other debts,percent,7.339
+EFH-2024,2024,adult tenth,tenth 6,net worth,peso,19114623
+EFH-2024,2024,adult tenth,tenth 6,household records,number,333
+EFH-2024,2024,adult tenth,tenth 6,main home,peso,18387027
+EFH-2024,2024,adult tenth,tenth 6,other property,peso,2582264
+EFH-2024,2024,adult tenth,tenth 6,vehicles,peso,2398299
+EFH-2024,2024,adult tenth,tenth 6,other real assets,peso,12793
+EFH-2024,2024,adult tenth,tenth 6,shares and funds,peso,152571
+EFH-2024,2024,adult tenth,tenth 6,fixed-income savings,peso,448677
+EFH-2024,2024,adult tenth,tenth 6,money in current accounts,peso,76691
+EFH-2024,2024,adult tenth,tenth 6,home loans,peso,3951859
+EFH-2024,2024,adult tenth,tenth 6,other debts,peso,991840
+EFH-2024,2024,adult tenth,tenth 6,share of home loans,percent,6.772
+EFH-2024,2024,adult tenth,tenth 6,share of other debts,percent,6.733
+EFH-2024,2024,adult tenth,tenth 7,net worth,peso,27689967
+EFH-2024,2024,adult tenth,tenth 7,household records,number,410
+EFH-2024,2024,adult tenth,tenth 7,main home,peso,25434786
+EFH-2024,2024,adult tenth,tenth 7,other property,peso,3640109
+EFH-2024,2024,adult tenth,tenth 7,vehicles,peso,2740882
+EFH-2024,2024,adult tenth,tenth 7,other real assets,peso,87240
+EFH-2024,2024,adult tenth,tenth 7,shares and funds,peso,345002
+EFH-2024,2024,adult tenth,tenth 7,fixed-income savings,peso,855373
+EFH-2024,2024,adult tenth,tenth 7,money in current accounts,peso,98852
+EFH-2024,2024,adult tenth,tenth 7,home loans,peso,4336723
+EFH-2024,2024,adult tenth,tenth 7,other debts,peso,1175555
+EFH-2024,2024,adult tenth,tenth 7,share of home loans,percent,7.432
+EFH-2024,2024,adult tenth,tenth 7,share of other debts,percent,7.977
+EFH-2024,2024,adult tenth,tenth 8,net worth,peso,42043929
+EFH-2024,2024,adult tenth,tenth 8,household records,number,479
+EFH-2024,2024,adult tenth,tenth 8,main home,peso,39228877
+EFH-2024,2024,adult tenth,tenth 8,other property,peso,6365897
+EFH-2024,2024,adult tenth,tenth 8,vehicles,peso,3057267
+EFH-2024,2024,adult tenth,tenth 8,other real assets,peso,40450
+EFH-2024,2024,adult tenth,tenth 8,shares and funds,peso,296086
+EFH-2024,2024,adult tenth,tenth 8,fixed-income savings,peso,781575
+EFH-2024,2024,adult tenth,tenth 8,money in current accounts,peso,105892
+EFH-2024,2024,adult tenth,tenth 8,home loans,peso,6399001
+EFH-2024,2024,adult tenth,tenth 8,other debts,peso,1433114
+EFH-2024,2024,adult tenth,tenth 8,share of home loans,percent,10.965
+EFH-2024,2024,adult tenth,tenth 8,share of other debts,percent,9.724
+EFH-2024,2024,adult tenth,tenth 9,net worth,peso,73384137
+EFH-2024,2024,adult tenth,tenth 9,household records,number,596
+EFH-2024,2024,adult tenth,tenth 9,main home,peso,59377677
+EFH-2024,2024,adult tenth,tenth 9,other property,peso,16649478
+EFH-2024,2024,adult tenth,tenth 9,vehicles,peso,4902702
+EFH-2024,2024,adult tenth,tenth 9,other real assets,peso,54762
+EFH-2024,2024,adult tenth,tenth 9,shares and funds,peso,1112170
+EFH-2024,2024,adult tenth,tenth 9,fixed-income savings,peso,1666535
+EFH-2024,2024,adult tenth,tenth 9,money in current accounts,peso,326702
+EFH-2024,2024,adult tenth,tenth 9,home loans,peso,8899125
+EFH-2024,2024,adult tenth,tenth 9,other debts,peso,1806764
+EFH-2024,2024,adult tenth,tenth 9,share of home loans,percent,15.25
+EFH-2024,2024,adult tenth,tenth 9,share of other debts,percent,12.262
+EFH-2024,2024,adult tenth,tenth 10,net worth,peso,262239915
+EFH-2024,2024,adult tenth,tenth 10,household records,number,697
+EFH-2024,2024,adult tenth,tenth 10,main home,peso,140746316
+EFH-2024,2024,adult tenth,tenth 10,other property,peso,105443034
+EFH-2024,2024,adult tenth,tenth 10,vehicles,peso,9922345
+EFH-2024,2024,adult tenth,tenth 10,other real assets,peso,2511492
+EFH-2024,2024,adult tenth,tenth 10,shares and funds,peso,19883739
+EFH-2024,2024,adult tenth,tenth 10,fixed-income savings,peso,9504739
+EFH-2024,2024,adult tenth,tenth 10,money in current accounts,peso,740555
+EFH-2024,2024,adult tenth,tenth 10,home loans,peso,24325334
+EFH-2024,2024,adult tenth,tenth 10,other debts,peso,2186972
+EFH-2024,2024,adult tenth,tenth 10,share of home loans,percent,41.684
+EFH-2024,2024,adult tenth,tenth 10,share of other debts,percent,14.844
+EFH-2024,2024,adult top,top 10%,net worth,million peso,356560164.5
+EFH-2024,2024,adult top,top 10%,begins at,peso,101668420
+EFH-2024,2024,adult top,top 10%,records,number,697
+EFH-2024,2024,adult top,top 5%,net worth,million peso,265416502.6
+EFH-2024,2024,adult top,top 5%,begins at,peso,188545111
+EFH-2024,2024,adult top,top 5%,records,number,340
+EFH-2024,2024,adult top,top 1%,net worth,million peso,101847433.9
+EFH-2024,2024,adult top,top 1%,begins at,peso,528082997
+EFH-2024,2024,adult top,top 1%,records,number,61
+EFH-2024,2024,adults above,100000000,adults,number,1407334
+EFH-2024,2024,adults above,100000000,excess,million peso,220633042.0
+EFH-2024,2024,adults above,100000000,records,number,715
+EFH-2024,2024,adults above,200000000,adults,number,634982
+EFH-2024,2024,adults above,200000000,excess,million peso,129677574.2
+EFH-2024,2024,adults above,200000000,records,number,310
+EFH-2024,2024,adults above,500000000,adults,number,158682
+EFH-2024,2024,adults above,500000000,excess,million peso,34234947.5
+EFH-2024,2024,adults above,500000000,records,number,69
+BIS-TC,2024,all,all,"credit to households and NPISHs, 30 September",million peso,136761659
+BCCh-loans,2024,all,all,"bank home loans, September",million peso,83844000
+SII-dollar,2024,all,all,"pesos per US dollar, annual average",peso,943.74
+Forbes-list,2024,list,all,families,number,5
+Forbes-list,2024,list,all,net worth,USD,35100000000
+Forbes-list,2024,list,all,smallest entry,USD,1300000000
+Forbes-list,2024,list,all,list's year,number,2025
+EFH-report,2024,all,all,"net worth, mean",peso,87936880
+EFH-report,2024,all,all,"net worth, p50",peso,31053072
+EFH-report,2024,all,all,"net worth, p75",peso,90362960
+WID-imputation,2024,billionaire correction,all,share of all wealth moved to the top,per cent,2.28
+WID-imputation,2024,countries,all,observed,number,35
+WID-imputation,2024,weighted average,poorest tenth,share of all net wealth,per cent,-1.63
+WID-imputation,2024,weighted average,bottom half,share of all net wealth,per cent,2.36
+WID-imputation,2024,weighted average,top 10%,share of all net wealth,per cent,70.1
+WID-imputation,2024,weighted average,top 1%,share of all net wealth,per cent,37.31
+WID-imputation,2024,with the billionaire correction,poorest tenth,share of all net wealth,per cent,-1.6
+WID-imputation,2024,with the billionaire correction,bottom half,share of all net wealth,per cent,2.31
+WID-imputation,2024,with the billionaire correction,top 10%,share of all net wealth,per cent,70.78
+WID-imputation,2024,with the billionaire correction,top 1%,share of all net wealth,per cent,38.74
+WID-imputation,2024,without South Africa,poorest tenth,share of all net wealth,per cent,-0.56
+WID-imputation,2024,without South Africa,bottom half,share of all net wealth,per cent,4.91
+WID-imputation,2024,without South Africa,top 10%,share of all net wealth,per cent,62.81
+WID-imputation,2024,without South Africa,top 1%,share of all net wealth,per cent,30.57
+WID-imputation,2024,without South Africa or India,poorest tenth,share of all net wealth,per cent,-0.81
+WID-imputation,2024,without South Africa or India,bottom half,share of all net wealth,per cent,3.95
+WID-imputation,2024,without South Africa or India,top 10%,share of all net wealth,per cent,63.18
+WID-imputation,2024,without South Africa or India,top 1%,share of all net wealth,per cent,29.59
+WID-imputation,2024,weight,ZA,weight,per cent,31.1
+WID-imputation,2024,country,ZA,poorest tenth,per cent,-4.01
+WID-imputation,2024,country,ZA,bottom half,per cent,-3.29
+WID-imputation,2024,country,ZA,top 10%,per cent,86.25
+WID-imputation,2024,country,ZA,top 1%,per cent,52.24
+WID-imputation,2024,weight,IN,weight,per cent,25.0
+WID-imputation,2024,country,IN,poorest tenth,per cent,-0.13
+WID-imputation,2024,country,IN,bottom half,per cent,6.61
+WID-imputation,2024,country,IN,top 10%,per cent,62.16
+WID-imputation,2024,country,IN,top 1%,per cent,32.3
+WID-imputation,2024,weight,RU,weight,per cent,10.2
+WID-imputation,2024,country,RU,poorest tenth,per cent,-0.21
+WID-imputation,2024,country,RU,bottom half,per cent,5.49
+WID-imputation,2024,country,RU,top 10%,per cent,64.82
+WID-imputation,2024,country,RU,top 1%,per cent,37.03
+WID-imputation,2024,weight,US,weight,per cent,10.0
+WID-imputation,2024,country,US,poorest tenth,per cent,-1.11
+WID-imputation,2024,country,US,bottom half,per cent,0.28
+WID-imputation,2024,country,US,top 10%,per cent,69.9
+WID-imputation,2024,country,US,top 1%,per cent,33.94
+WID-imputation,2024,weight,ID,weight,per cent,3.5
+WID-imputation,2024,country,ID,poorest tenth,per cent,-0.47
+WID-imputation,2024,country,ID,bottom half,per cent,3.74
+WID-imputation,2024,country,ID,top 10%,per cent,58.07
+WID-imputation,2024,country,ID,top 1%,per cent,18.6
+WID-imputation,2024,weight,CN,weight,per cent,3.3
+WID-imputation,2024,country,CN,poorest tenth,per cent,0.15
+WID-imputation,2024,country,CN,bottom half,per cent,10.8
+WID-imputation,2024,country,CN,top 10%,per cent,56.39
+WID-imputation,2024,country,CN,top 1%,per cent,25.29
+WID-imputation,2025,"fit, 1980-2025",poorest tenth,mean gap to WID,points,0.09
+WID-imputation,2025,"fit, 1980-2025",poorest tenth,largest gap to WID,points,0.17
+WID-imputation,2025,"fit, 1980-2025",bottom half,mean gap to WID,points,0.06
+WID-imputation,2025,"fit, 1980-2025",bottom half,largest gap to WID,points,0.19
+WID-imputation,2025,"fit, 1980-2025",top 10%,mean gap to WID,points,0.13
+WID-imputation,2025,"fit, 1980-2025",top 10%,largest gap to WID,points,0.49
