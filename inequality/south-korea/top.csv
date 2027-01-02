@@ -1,0 +1,57 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2026,adults,group,top 10%,low,4373913,,46.61,540843538,,"survey, its richest 1% as read off the records"
+2026,adults,group,top 5%,low,2186957,,32.85,804301622,,"survey, its richest 1% as read off the records"
+2026,adults,group,top 1%,low,437391,,13.82,1831654333,,"survey, its richest 1% as read off the records"
+2026,adults,amount,500000000,low,4879030,2661469666937330,,,,"survey, its richest 1% as read off the records"
+2026,adults,amount,1000000000,low,1443282,1302239910883818,,,,"survey, its richest 1% as read off the records"
+2026,adults,amount,2000000000,low,359264,566922727001554,,,,"survey, its richest 1% as read off the records"
+2026,adults,amount,5000000000,low,45331,174765737295221,,,,"survey, its richest 1% as read off the records"
+2026,adults,group,top 10%,central,4373913,,52.89,540843538,,"survey, with the richest 1% fitted"
+2026,adults,group,top 5%,central,2186957,,40.74,804301622,,"survey, with the richest 1% fitted"
+2026,adults,group,top 1%,central,437391,,23.95,1833028236,,"survey, with the richest 1% fitted"
+2026,adults,group,top 0.1%,central,43739,,12.44,9515447990,,fitted
+2026,adults,group,top 0.01%,central,4374,,6.46,49469867309,,fitted
+2026,adults,amount,500000000,central,4879030,4043026695186958,,,,"survey, with the richest 1% fitted"
+2026,adults,amount,1000000000,central,1443282,2683796939133418,,,,"survey, with the richest 1% fitted"
+2026,adults,amount,2000000000,central,386516,1946093773258408,,,,fitted
+2026,adults,amount,5000000000,central,107405,1351904666902778,,,,fitted
+2026,adults,amount,10000000000,central,40785,1026181078579493,,,,fitted
+2026,adults,amount,50000000000,central,4304,540826022451555,,,,fitted
+2026,adults,amount,100000000000,central,1634,410338525587225,,,,fitted
+2026,adults,amount,500000000000,central,172,215901387343258,,,,fitted
+2026,adults,amount,1000000000000,central,100,158580000000000,,,,fitted
+2026,adults,group,top 10%,list,4373913,,47.91,540843538,,survey plus the Forbes 50
+2026,adults,group,top 5%,list,2186957,,34.48,804301622,,survey plus the Forbes 50
+2026,adults,group,top 1%,list,437391,,15.92,1831654333,,survey plus the Forbes 50
+2026,adults,amount,500000000,list,4879130,2919999666937330,,,,survey plus the Forbes 50
+2026,adults,amount,1000000000,list,1443382,1560719910883818,,,,survey plus the Forbes 50
+2026,adults,amount,2000000000,list,359364,825302727001554,,,,survey plus the Forbes 50
+2026,adults,amount,5000000000,list,45431,432845737295221,,,,survey plus the Forbes 50
+2026,households,group,top 10%,low,2260357,,48.73,1089568130,,"survey, its richest 1% as read off the records"
+2026,households,group,top 5%,low,1130178,,34.02,1684731778,,"survey, its richest 1% as read off the records"
+2026,households,group,top 1%,low,226036,,14.04,3618846524,,"survey, its richest 1% as read off the records"
+2026,households,amount,500000000,low,6165123,4756303041303185,,,,"survey, its richest 1% as read off the records"
+2026,households,amount,1000000000,low,2492043,2807971611519376,,,,"survey, its richest 1% as read off the records"
+2026,households,amount,2000000000,low,802427,1325238556136336,,,,"survey, its richest 1% as read off the records"
+2026,households,amount,5000000000,low,109021,419896468892629,,,,"survey, its richest 1% as read off the records"
+2026,households,group,top 10%,central,2260357,,54.85,1089568130,,"survey, with the richest 1% fitted"
+2026,households,group,top 5%,central,1130178,,41.89,1684731778,,"survey, with the richest 1% fitted"
+2026,households,group,top 1%,central,226036,,24.3,3618846524,,"survey, with the richest 1% fitted"
+2026,households,group,top 0.1%,central,22604,,12.58,18750002585,,fitted
+2026,households,group,top 0.01%,central,2260,,6.52,97074731763,,fitted
+2026,households,amount,500000000,central,6165123,6162131124386338,,,,"survey, with the richest 1% fitted"
+2026,households,amount,1000000000,central,2492043,4213799694602866,,,,"survey, with the richest 1% fitted"
+2026,households,amount,2000000000,central,802427,2731066639220500,,,,"survey, with the richest 1% fitted"
+2026,households,amount,5000000000,central,143784,1797221843890600,,,,fitted
+2026,households,amount,10000000000,central,54506,1362095005244628,,,,fitted
+2026,households,amount,50000000000,central,5725,715578396202267,,,,fitted
+2026,households,amount,100000000000,central,2170,542324636502321,,,,fitted
+2026,households,amount,500000000000,central,228,284902145246361,,,,fitted
+2026,households,amount,1000000000000,central,86,215917971946454,,,,fitted
+2026,households,group,top 10%,list,2260357,,49.98,1091920672,,survey plus the Forbes 50
+2026,households,group,top 5%,list,1130178,,35.62,1689208057,,survey plus the Forbes 50
+2026,households,group,top 1%,list,226036,,16.13,3661208682,,survey plus the Forbes 50
+2026,households,amount,500000000,list,6165173,5014858041303185,,,,survey plus the Forbes 50
+2026,households,amount,1000000000,list,2492093,3066501611519375,,,,survey plus the Forbes 50
+2026,households,amount,2000000000,list,802477,1583718556136336,,,,survey plus the Forbes 50
+2026,households,amount,5000000000,list,109071,678226468892629,,,,survey plus the Forbes 50

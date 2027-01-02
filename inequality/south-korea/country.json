@@ -1,0 +1,166 @@
+{
+  "code": "KR",
+  "name": "South Korea",
+  "grade": "C",
+  "script": "south_korea_tenths",
+  "currency": "KRW",
+  "unit": "adults",
+  "kind": "A sample survey of households' assets and debts at 31 March 2026, published by tenth and fifth and split among adults by us",
+  "converted": true,
+  "source_unit": "households",
+  "split_note": "Every adult in a household holds an equal share of its wealth and debts. Savings-type insurance and valuables are left out. The richest 1% is a fitted curve that ends in Forbes' 50 richest.",
+  "source": "Ministry of Data and Statistics, Survey of Household Finances and Living Conditions 2026, converted by us to adults",
+  "url": "https://mods.go.kr/board.es?mid=a10301040100&bid=215&act=view&list_no=448199",
+  "licence": "KOGL Type 0 (free use)",
+  "removed": "savings-type insurance and pensions (an assumed quarter of savings) and valuables (an assumed tenth of other physical assets)",
+  "ranking": "Households keep the source’s order when those come out; adults are then ranked by their own share.",
+  "definitions": {
+    "Homes": "Counted, at the value the household reports",
+    "Bank deposits": "Counted, with the deposits tenants pay landlords",
+    "Debt": "Loans and card debt, deposits landlords owe tenants, and part of the loans the survey misses and of overdue tax",
+    "Cars and household goods": "Cars counted; valuables taken out by an assumption; other household goods not counted",
+    "Pensions": "Public pensions not counted; savings-type insurance counted by the source and taken out by an assumption",
+    "Business shares": "Business equipment and stock counted under other physical assets",
+    "Cash": "Counted with savings",
+    "Source type": "Sample survey, its top fitted to a rich list"
+  },
+  "caveats": [
+    "The richest 1% is a model: a curve from where the survey's richest 1% starts to Forbes' 50 richest. With the survey alone the richest 1% of adults hold 14%, with the 50 added 16%, fitted 24%.",
+    "The survey records about 40% of the deposits and shares the Bank of Korea counts. Scaled up to its totals, the richest 1% would hold 21% instead of 24%.",
+    "The survey publishes households. The split into adults is ours: how many households of each size each fifth holds is fitted, not published.",
+    "How much of savings is insurance, and how much of other physical assets is valuables, is not published. Both are assumptions."
+  ],
+  "unit_names": {
+    "adults": "Adults, household split among all",
+    "adults, couples only": "Adults, split within couples only (as WID)"
+  },
+  "unit_note": "WID’s series is an estate tax study of single adults up to 2013, carried forward unchanged. Ours is the 2026 survey split among adults, without insurance savings and valuables, with missed debts and the top fitted. Ranges are deep to shallow.",
+  "wid_note": "WID’s Korean series rests on estate tax records to 2013 and repeats that year since. It counts each adult alone, with no one below zero. Our figures come from the 2026 survey, per adult.",
+  "low_head": "Survey alone",
+  "list_head": "Forbes 50 only added",
+  "top_low_excess": true,
+  "top_note": "Amounts are in won of 2026, without insurance savings and valuables. The survey publishes households by tenth; inside them the figures are a curve, and its richest 1% follows the threshold and average NH Investment & Securities read off the 2025 records, grown to 2026. The main figures replace the richest 1% with a curve that starts where the survey's does and has as many households above the smallest of Forbes' 50 richest as that list (April 2026: 50 fortunes, KRW 259tn). The other columns keep the survey alone, and add only the 50 to it.",
+  "mapping": [
+    [
+      "Homes and land",
+      "Counted at market value",
+      "Owner's own estimate",
+      "Self-assessed",
+      "Unknown"
+    ],
+    [
+      "Business assets",
+      "Counted at market value",
+      "Equipment and stock, inside other physical assets",
+      "No separate item for firms",
+      "Likely low at the top"
+    ],
+    [
+      "Cars",
+      "Counted",
+      "Inside other physical assets",
+      "Not split out",
+      "None on the headline"
+    ],
+    [
+      "Valuables and goods over KRW 3m",
+      "Left out",
+      "Counted inside other physical assets",
+      "An assumed tenth removed",
+      ""
+    ],
+    [
+      "Household goods under KRW 3m",
+      "Left out",
+      "Not counted",
+      "None",
+      ""
+    ],
+    [
+      "Savings-type insurance and private pensions",
+      "Left out",
+      "Counted inside savings",
+      "An assumed quarter of savings removed",
+      ""
+    ],
+    [
+      "Public pensions",
+      "Left out",
+      "Not counted",
+      "None",
+      ""
+    ],
+    [
+      "Rent deposits",
+      "Counted, as the tenant's asset and the landlord's debt",
+      "Counted",
+      "None",
+      ""
+    ],
+    [
+      "Loans and card debt",
+      "Debt",
+      "Counted, one-time card purchases left out",
+      "Survey records less than lenders lent",
+      "We add half the gap"
+    ],
+    [
+      "Unpaid tax",
+      "Debt, on record less write-offs",
+      "Not asked",
+      "Added",
+      "Individuals taken to owe 38%"
+    ],
+    [
+      "Unit",
+      "Adults, each with an equal share",
+      "Households",
+      "Split by us among adults of 20 and over",
+      ""
+    ],
+    [
+      "The very rich",
+      "Included",
+      "A sample survey that stops well short of them",
+      "Fitted to Forbes' 50",
+      "Richest 1% 14% to 24%"
+    ]
+  ],
+  "gaps": [
+    [
+      "Each household's members and wealth together",
+      "Would replace the fitted household sizes",
+      "Ministry of Data and Statistics (microdata service, registration)"
+    ],
+    [
+      "Savings-type insurance inside savings",
+      "An assumed share is removed",
+      "Ministry of Data and Statistics"
+    ],
+    [
+      "Cars apart from valuables and business equipment",
+      "An assumed share is removed",
+      "Ministry of Data and Statistics"
+    ],
+    [
+      "The richest 1% measured from tax records for today",
+      "What a wealth tax would fall on; the curve stands in",
+      "National Tax Service"
+    ],
+    [
+      "Deposits and shares the survey misses",
+      "About 40% are recorded",
+      "Ministry of Data and Statistics, Bank of Korea"
+    ],
+    [
+      "Loans by the borrower's wealth",
+      "The missed loans are shared by the survey's own pattern",
+      "Bank of Korea"
+    ],
+    [
+      "Individuals' part of tax debt, and unpaid health premiums",
+      "Taken from other countries; premiums not counted",
+      "National Tax Service, National Health Insurance Service"
+    ]
+  ]
+}

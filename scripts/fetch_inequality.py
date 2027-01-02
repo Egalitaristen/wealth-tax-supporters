@@ -157,15 +157,12 @@ def united_kingdom():
 
 
 def south_korea():
-    """Korea's 2026 survey: net worth by tenth, from the figures taken off the statistics portal (inequality/south-korea/figures.csv).
-    The number of households is the official projection; the tenths are the survey's own ranking, savings-type insurance and valuables in."""
-    with open(OUT.parent / "south-korea" / "figures.csv", encoding="utf-8", newline="") as f:
-        table = {(r["table"], r["group"], r["item"], r["measure"]): float(r["value"]) for r in csv.DictReader(f)}
-    households = table[("Households", "all", "projected households", "households")] / (
-        1 + table[("Households", "all", "growth from 2026", "percent")] / 100)
-    means = [table[("KOSIS-tenths", str(t), "net worth", "mean per household, 10,000 won")] * 1e4 for t in range(1, 11)]
-    for t, mean in enumerate(means, 1):
-        yield row("south-korea", 2026, t, households / 10, mean, 100 * mean / sum(means), mean * households / 10 / 1e6)
+    """Korea's 2026 survey publishes households: tenths of adults that scripts/south_korea_tenths.py makes from the survey's tables
+    (inequality/south-korea/figures.csv), as the survey counts wealth."""
+    import south_korea_tenths
+    for year, tenths in south_korea_tenths.results(south_korea_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("south-korea", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def japan():

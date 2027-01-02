@@ -17,16 +17,10 @@ def finland():
 
 
 def south_korea():
-    # savings-type insurance and pensions sit inside savings, and valuables inside other physical assets, neither split: an assumed share of
-    # each, from the fifth the tenth is in (what each net worth group owns is published by fifth only)
-    figures = read("south-korea/figures.csv")
-    value = {(r["group"], r["item"]): float(r["value"]) for r in figures if r["table"] in ("MODS-appendix", "BOK-funds")}
-    insurance = value[("all", "insurance and pension reserves, share of financial assets")] / 100
-    for t in range(1, 11):
-        fifth = f"fifth {(t + 1) // 2}"
-        total = value[(fifth, "savings")] * insurance + value[(fifth, "other physical assets")] * 0.1
-        yield ("south-korea", "2026", str(t), total * 1e4,
-               "savings-type insurance and pensions (an assumed share of savings) and valuables (an assumed tenth of other physical assets)")
+    # savings-type insurance and valuables, by tenth of adults (scripts/south_korea_tenths.py)
+    import south_korea_tenths
+    for country, year, tenth, removed, what in south_korea_tenths.standard_rows(south_korea_tenths.read_figures()):
+        yield country, str(year), str(tenth), removed, what
 
 
 def japan():
