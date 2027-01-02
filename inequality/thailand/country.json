@@ -1,0 +1,192 @@
+{
+  "code": "TH",
+  "name": "Thailand",
+  "grade": "D",
+  "script": "thailand_tenths",
+  "fitted_top": true,
+  "currency": "THB",
+  "unit": "adults",
+  "kind": "Thailand's national survey measures household wealth, but releases its records only on an official letter. These figures are our model, built from the survey's published results, with the debts and deposits it misses added from lenders' totals, split among adults, and the top fitted to the Forbes list",
+  "modelled": true,
+  "computed": true,
+  "model_note": "Modelled from published results: the survey's records are closed",
+  "split_note": "Every adult of 20 and over in a household holds an equal share of its wealth and debts. The richest 1% is a fitted curve that ends in Thailand's 50 richest on the Forbes list.",
+  "source": "National Statistical Office, Socio-Economic Survey 2025 and studies of earlier rounds, Bank of Thailand debt and the deposit insurer's table (our model)",
+  "url": "https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260505141117_55523.pdf",
+  "licence": "Figures quoted with source. The model is ours",
+  "definitions": {
+    "Homes": "As owners value them in the survey",
+    "Bank deposits": "Modelled: half of all deposits taken as people's, spread as depositors are by size",
+    "Debt": "Bank of Thailand total, shared out among borrowers",
+    "Cars and household goods": "Vehicles as the survey values them; household goods, gold and jewellery left out",
+    "Pensions": "Left out, as far as the survey's totals separate them",
+    "Business shares": "Property a business uses counted; its stock and equipment not",
+    "Cash": "Not counted",
+    "Source type": "Model built on published survey results, its top fitted to a rich list"
+  },
+  "caveats": [
+    "This is a model, not a measurement, and our lowest grade. It is rebuilt from published results, not from the survey's records.",
+    "Households report under a quarter of the debt lenders count, so the bottom depends on who holds the rest: the range for the poorest tenth runs from far below zero to above it.",
+    "The richest 1% is a curve up to Forbes' 50 richest. The model alone puts it at 29% of wealth, fitted 49%.",
+    "UBS puts Thai net wealth higher, mostly because it counts less debt than the Bank of Thailand does and more property, which nobody has measured; with UBS's property total the richest 1% would hold 45% instead of 49%."
+  ],
+  "unit_names": {
+    "adults": "Adults, household split among all"
+  },
+  "unit_note": "WID has no Thai wealth data; its figures are averaged from other countries. Ours are a model from Thailand's own survey results, lenders' totals and deposit sizes, per adult, with the top fitted to the Forbes list. Ranges are deep to shallow.",
+  "wid_note": "WID has no Thai wealth data: its Thailand is averaged from other countries, mostly the United States, India, South Africa and Russia. Our figures are a model built on Thailand's own sources, per adult.",
+  "wid_imputation": true,
+  "low_head": "Model alone",
+  "list_head": "Forbes 50 only added",
+  "top_low_excess": true,
+  "top_note": "Amounts are in baht of 2025; THB 32.4 made a US dollar. The main figures replace the richest 1% with a curve that starts where the model's does and has as many households above USD 420m as Forbes' 2025 list of Thailand's 50 richest (USD 170.5bn). The other columns keep the model alone, and add only the listed fortunes. Figures resting on fewer than 30 of the model's made households are not shown.",
+  "mapping": [
+    [
+      "Homes",
+      "Counted at market value",
+      "As owners value them, spread by the survey's published shares",
+      "Built from published results",
+      "THB 389,000 an adult in the poorest tenth"
+    ],
+    [
+      "Business property and land",
+      "Counted",
+      "As owners value it, spread the same way",
+      "Built from published results",
+      "THB 211,000 an adult in the poorest tenth"
+    ],
+    [
+      "Vehicles",
+      "Counted",
+      "As owners value them",
+      "Built from published results",
+      "THB 117,000 an adult in the poorest tenth"
+    ],
+    [
+      "Bank deposits",
+      "Counted",
+      "Half of all deposits, spread as depositors are by size",
+      "Shared out, not asked",
+      "THB 69,000 an adult in the poorest tenth"
+    ],
+    [
+      "Bonds and shares",
+      "Counted",
+      "The survey's small total",
+      "As the survey records them",
+      "The top rests on the fitted curve"
+    ],
+    [
+      "Gold, jewellery and money lent",
+      "Gold held to invest counted; jewellery left out",
+      "One figure for all three",
+      "All left out; counted in one end of the range",
+      ""
+    ],
+    [
+      "Pension savings",
+      "Left out",
+      "Government pension fund savings inside the financial total",
+      "Cannot be separated",
+      ""
+    ],
+    [
+      "Business stock and equipment",
+      "Counted",
+      "Not measured",
+      "Left out",
+      "The top is understated"
+    ],
+    [
+      "Debt the survey records",
+      "Debt",
+      "42% of households, THB 3.8tn",
+      "Paired with assets by assumption, set to the 2017 shares by fifth",
+      ""
+    ],
+    [
+      "Debt the survey misses",
+      "Debt",
+      "Not recorded",
+      "Lenders' total less the survey's, to 23.5m borrowing adults, as unevenly as the credit bureau's records",
+      "With the survey's, THB 1,049,000 an adult in the poorest tenth"
+    ],
+    [
+      "Debts to family and moneylenders, unpaid bills",
+      "Debt",
+      "Partly in the survey",
+      "Only what the survey records",
+      "The bottom would be deeper"
+    ],
+    [
+      "Unpaid tax",
+      "Debt, on record less write-offs",
+      "No total for individuals found",
+      "Left out",
+      "The bottom would be a little deeper"
+    ],
+    [
+      "Household goods",
+      "Left out",
+      "Left out",
+      "None",
+      ""
+    ],
+    [
+      "Unit",
+      "Adults, each with an equal share",
+      "Households",
+      "Split by us by the number of people in each tenth's households",
+      ""
+    ],
+    [
+      "The very rich",
+      "Included",
+      "A household survey that barely reaches them",
+      "Fitted to the Forbes list",
+      "Richest 1% 29% to 49%"
+    ]
+  ],
+  "gaps": [
+    [
+      "The survey's records",
+      "They would replace this model with measured tenths",
+      "National Statistical Office, on a signed official letter (services@nso.mail.go.th)"
+    ],
+    [
+      "A balance sheet of Thai households",
+      "Nobody measures what their property is worth in all",
+      "Office of the National Economic and Social Development Council, Bank of Thailand"
+    ],
+    [
+      "Who holds the debt households do not report",
+      "It decides how deep the bottom goes",
+      "National Credit Bureau, Bank of Thailand"
+    ],
+    [
+      "Deposits by size, people apart from firms",
+      "Half is assumed to be people's",
+      "Bank of Thailand (its table by account size was closed for an upgrade until 4 January 2027), Deposit Protection Agency"
+    ],
+    [
+      "Assets and people by tenth of net wealth",
+      "Tenths of gross assets stand in",
+      "National Statistical Office"
+    ],
+    [
+      "Fortunes between the survey and the list",
+      "The curve fills them in",
+      "Forbes, national rich lists"
+    ],
+    [
+      "Business stock and equipment, gold",
+      "The upper tenths are understated",
+      "National Statistical Office"
+    ],
+    [
+      "Unpaid tax owed by individuals",
+      "A debt left out",
+      "Revenue Department"
+    ]
+  ]
+}

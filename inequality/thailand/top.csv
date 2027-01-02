@@ -1,0 +1,71 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2025,adults,group,top 10%,low,4933915,,65.58,1052685,12570,model from published results
+2025,adults,group,top 10%,list,4933915,,71.44,1052685,12570,model from published results plus the Forbes list
+2025,adults,group,top 10%,central,4933915,,75.27,1052685,,"model, with the richest 1% fitted"
+2025,adults,group,top 5%,low,2466958,,52.41,1936422,6888,model from published results
+2025,adults,group,top 5%,list,2466958,,60.5,1936422,6888,model from published results plus the Forbes list
+2025,adults,group,top 5%,central,2466958,,65.8,1936422,,"model, with the richest 1% fitted"
+2025,adults,group,top 1%,low,493392,,29.23,5794163,1571,model from published results
+2025,adults,group,top 1%,list,493392,,41.27,5794163,1571,model from published results plus the Forbes list
+2025,adults,group,top 1%,central,493392,,49.14,5794163,,"model, with the richest 1% fitted"
+2025,adults,group,top 0.1%,low,49339,,11.54,36940177,154,model from published results
+2025,adults,group,top 0.1%,list,49339,,26.59,36940177,154,model from published results plus the Forbes list
+2025,adults,group,top 0.1%,central,49339,,34.6,39311132,,fitted
+2025,adults,group,top 0.01%,central,4934,,24.74,266475173,,fitted
+2025,adults,amount,1000000,low,5135664,12745625600000,,,13021,model from published results
+2025,adults,amount,1000000,list,5135764,18269725600000,,,13021,model from published results plus the Forbes list
+2025,adults,amount,1000000,central,5135664,23296376989178,,,,"model, with the richest 1% fitted"
+2025,adults,amount,2000000,low,2366676,9192761500000,,,6651,model from published results
+2025,adults,amount,2000000,list,2366776,14716761500000,,,6651,model from published results plus the Forbes list
+2025,adults,amount,2000000,central,2366676,19743512889178,,,,"model, with the richest 1% fitted"
+2025,adults,amount,5000000,low,636293,5464538700000,,,1995,model from published results
+2025,adults,amount,5000000,list,636393,10988238700000,,,1995,model from published results plus the Forbes list
+2025,adults,amount,5000000,central,636293,16015290089178,,,,"model, with the richest 1% fitted"
+2025,adults,amount,10000000,low,194537,3747051900000,,,616,model from published results
+2025,adults,amount,10000000,list,194637,9270251900000,,,616,model from published results plus the Forbes list
+2025,adults,amount,10000000,central,255795,14093624164094,,,,fitted
+2025,adults,amount,20000000,low,88207,2540074600000,,,256,model from published results
+2025,adults,amount,20000000,list,88307,8062274600000,,,256,model from published results plus the Forbes list
+2025,adults,amount,20000000,central,111163,12439123950511,,,,fitted
+2025,adults,amount,50000000,low,29006,826977400000,,,108,model from published results
+2025,adults,amount,50000000,list,29106,6346177400000,,,108,model from published results plus the Forbes list
+2025,adults,amount,50000000,central,36878,10580599255989,,,,fitted
+2025,adults,amount,100000000,central,16026,9387386385458,,,,fitted
+2025,adults,amount,500000000,central,2311,7186495719980,,,,fitted
+2025,adults,amount,1000000000,central,1004,6438954420523,,,,fitted
+2025,adults,amount,5000000000,central,145,5060108598116,,,,fitted
+2025,households,group,top 10%,low,2479129,,61.32,2351751,10000,model from published results
+2025,households,group,top 10%,list,2479129,,67.9,2351751,10000,model from published results plus the Forbes list
+2025,households,group,top 10%,central,2479129,,72.15,2351751,,"model, with the richest 1% fitted"
+2025,households,group,top 5%,low,1239564,,47.26,3959727,5000,model from published results
+2025,households,group,top 5%,list,1239564,,56.23,3959727,5000,model from published results plus the Forbes list
+2025,households,group,top 5%,central,1239564,,62.02,3959727,,"model, with the richest 1% fitted"
+2025,households,group,top 1%,low,247913,,25.8,10089954,1000,model from published results
+2025,households,group,top 1%,list,247913,,38.42,10089954,1000,model from published results plus the Forbes list
+2025,households,group,top 1%,central,247913,,46.56,10089954,,"model, with the richest 1% fitted"
+2025,households,group,top 0.1%,low,24791,,8.49,72490480,100,model from published results
+2025,households,group,top 0.1%,list,24791,,24.06,72490480,100,model from published results plus the Forbes list
+2025,households,group,top 0.1%,central,24791,,33.59,70944654,,fitted
+2025,households,group,top 0.01%,central,2479,,24.47,498378170,,fitted
+2025,households,amount,1000000,low,6161354,15794995300000,,,24853,model from published results
+2025,households,amount,1000000,list,6161404,21319145300000,,,24853,model from published results plus the Forbes list
+2025,households,amount,1000000,central,6161354,26267588416582,,,,"model, with the richest 1% fitted"
+2025,households,amount,2000000,low,2845222,11631585500000,,,11477,model from published results
+2025,households,amount,2000000,list,2845272,17155685500000,,,11477,model from published results plus the Forbes list
+2025,households,amount,2000000,central,2845222,22104178616582,,,,"model, with the richest 1% fitted"
+2025,households,amount,5000000,low,834425,6773390100000,,,3366,model from published results
+2025,households,amount,5000000,list,834475,12297340100000,,,3366,model from published results plus the Forbes list
+2025,households,amount,5000000,central,834425,17245983216582,,,,"model, with the richest 1% fitted"
+2025,households,amount,10000000,low,252425,4474201300000,,,1018,model from published results
+2025,households,amount,10000000,list,252475,9997901300000,,,1018,model from published results plus the Forbes list
+2025,households,amount,10000000,central,252425,14946794416582,,,,"model, with the richest 1% fitted"
+2025,households,amount,20000000,low,80869,3137290900000,,,326,model from published results
+2025,households,amount,20000000,list,80919,8660490900000,,,326,model from published results plus the Forbes list
+2025,households,amount,20000000,central,110470,13314195664924,,,,fitted
+2025,households,amount,50000000,low,47574,1443141400000,,,192,model from published results
+2025,households,amount,50000000,list,47624,6964841400000,,,192,model from published results plus the Forbes list
+2025,households,amount,50000000,central,37492,11447412641102,,,,fitted
+2025,households,amount,100000000,central,16530,10226910193804,,,,fitted
+2025,households,amount,500000000,central,2473,7918534692740,,,,fitted
+2025,households,amount,1000000000,central,1090,7113366629233,,,,fitted
+2025,households,amount,5000000000,central,163,5590526416106,,,,fitted

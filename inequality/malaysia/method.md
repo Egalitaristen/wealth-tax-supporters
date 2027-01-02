@@ -5,10 +5,10 @@ counts homes, land and financial assets and **no debts**. `scripts/malaysia_borr
 
 | Percent of an average household's wealth, 2007 | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -24.9 | **-8.9** | 0.0 |
-| Second tenth | -9.8 | **-6.2** | +1.0 |
+| Poorest tenth | -34.6 | **-8.9** | 0.0 |
+| Second tenth | -9.8 | **+1.0** | +1.0 |
 
-As a share of all net wealth the poorest tenth holds **-0.89%** (-2.49% to 0.00%).
+As a share of all net wealth the poorest tenth holds **-0.89%** (-3.46% to 0.00%).
 
 ## The steps
 
