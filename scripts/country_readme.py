@@ -148,7 +148,10 @@ def bottom(country, estimate, wid, year, wid_year, label):
 
 
 def series(folder, country, top, label):
-    """Every year we have, on one basis: the source's tenths, before any debt added to the newest year."""
+    """Every year we have, on one basis: the source's tenths, before any debt added to the newest year. Where our estimate covers every year
+    (country.json's series_from), it is shown instead."""
+    if country.get("series_from") == "estimate":
+        return estimated_series(folder, country, top, label)
     tenth = {}
     for r in read(ROOT / "tenths.csv"):
         if r["country"] == folder.name and not r["basis"]:
@@ -159,6 +162,20 @@ def series(folder, country, top, label):
                and (r["case"] == one if one else r["case"] not in ("low", "list"))}
     rows = [[label(y), number(t[1]["mean"]), percent(t[1]["share_pct"]), percent(sum(float(t[i]["share_pct"]) for i in range(1, 6))),
              percent(t[10]["share_pct"]), richest.get(y, "not measured")] for y, t in sorted(tenth.items())]
+    return table(["Year", f"Poorest tenth, {country['currency']} per adult", "its share", "Poorest half", "Richest tenth", "Richest 1%"], rows)
+
+
+def estimated_series(folder, country, top, label):
+    """Our estimate for adults, year by year."""
+    ours = {}
+    for r in read(folder / "estimate.csv"):
+        if r["unit"] == "adults" and r["step"] == "Our estimate":
+            ours.setdefault(r["year"], {})[r["measure"], r["group"]] = float(r["central"])
+    richest = {r["year"]: percent(r["share_pct"]) for r in top if r["kind"] == "group" and r["unit"] == "adults" and r["name"] == "top 1%"}
+    share = "percent of all net wealth"
+    rows = [[label(y), number(v["amount", "tenth 1"]), percent(v[share, "tenth 1"]),
+             percent(sum(v[share, f"tenth {t}"] for t in range(1, 6))), percent(v[share, "tenth 10"]), richest.get(y, "not measured")]
+            for y, v in sorted(ours.items())]
     return table(["Year", f"Poorest tenth, {country['currency']} per adult", "its share", "Poorest half", "Richest tenth", "Richest 1%"], rows)
 
 

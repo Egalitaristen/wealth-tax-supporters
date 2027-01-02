@@ -23,6 +23,13 @@ def south_korea():
         yield country, str(year), str(tenth), removed, what
 
 
+def sweden():
+    # funded pensions and insurance savings, by tenth of adults, every year (scripts/sweden_tenths.py)
+    import sweden_tenths
+    for country, year, tenth, removed, what in sweden_tenths.standard_rows(sweden_tenths.read_figures()):
+        yield country, str(year), str(tenth), removed, what
+
+
 def japan():
     # life and other insurance savings, by tenth of adults (scripts/japan_tenths.py)
     import japan_tenths
@@ -39,7 +46,7 @@ def denmark():
 
 def main():
     rows = [dict(country=c, year=y, tenth=t, removed_per_household=round(v), what=w)
-            for source in (finland, south_korea, japan, denmark) for c, y, t, v, w in source()]
+            for source in (finland, south_korea, japan, sweden, denmark) for c, y, t, v, w in source()]
     with open(ROOT / "standard_basis.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()

@@ -1,6 +1,6 @@
 # Second pass over the country folders
 
-The five pilot countries, Pakistan, Norway, Switzerland, Canada and Kenya, then the United States, the United Kingdom, Mexico, the Netherlands, Denmark, Finland, Iceland, Brazil, Argentina, Colombia, Chile, Peru, Ecuador, Thailand, Japan and South Korea are done; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
+The five pilot countries, Pakistan, Norway, Switzerland, Canada and Kenya, then the United States, the United Kingdom, Mexico, the Netherlands, Denmark, Finland, Iceland, Brazil, Argentina, Colombia, Chile, Peru, Ecuador, Thailand, Japan, South Korea and Sweden are done; the rest has not started. The plan covers `inequality/<country>/` only. **Decided** points are settled; **proposed** ones are open to change.
 
 ## Why
 
