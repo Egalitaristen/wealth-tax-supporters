@@ -93,7 +93,7 @@ All groups and amounts are in [`top.csv`](top.csv).
   1% of adults hold 60% of people's deposits.
 - **With Forbes' 50 added, 41%.** Their USD 170.5bn is THB 5.5tn, against THB 27tn for every household in the model.
 - **With the gap between them filled, 49%.** The curve puts about 1,000 adults above THB 1 billion, and about 60,000 above a million dollars.
-  UBS's 2024 report counts about 100,000 dollar millionaires, so the curve is not generous.
+  UBS counted 87,000 dollar millionaires for 2022, so the curve is not generous ([where we differ from UBS](#where-we-differ-from-ubs)).
 
 ### By unit
 
@@ -168,8 +168,8 @@ the poorest tenth below zero; adding all the changes that lift it puts it above.
 
 - No household here was surveyed: they are rebuilt from tables, one of them read from a chart.
 - Who owes the debt households do not report is inferred. It decides the bottom.
-- Homes and land are owners' own valuations. The model's total, THB 27 trillion before the rich list, is low beside UBS's estimate of Thai
-  household wealth (USD 1.6 trillion, about THB 51 trillion). If ours is too low, every share at the top is too high.
+- Homes and land are owners' own valuations. UBS puts Thai property about a fifth higher, though nobody has measured it; with its
+  total the richest 1% would hold 45% instead of 49%.
 - The deposit table counts one person once at each institution, and firms among them.
 - The credit bureau's concentration is from 2016, the asset shares from 2021, the mix of assets from 2017.
 
@@ -242,12 +242,59 @@ richest tenth of 61% instead of 63% before that step.
   and deposits by size; WID's figure uses none of them.
 - **The figure carries its lowest quality grade but is drawn like measured ones.** Every year of WID's Thailand has quality 0.
 
+## Where we differ from UBS
+
+UBS puts Thai net wealth well above ours: USD 1.4 trillion for 2022 (THB 49 trillion) against our THB 37.5 trillion for 2025. Traced in the
+2023 edition of its Global Wealth Databook, the last that names its sources country by country.
+
+**How UBS builds Thailand**
+
+- **One observed year, 2005.** Its financial figure comes from an IMF report; the databook lists no Thai balance sheet of property at all. Every
+  other year, 2006 to 2022 included, is that 2005 estimate moved with share prices, house prices and consumption per adult.
+- **Four points of distribution, from the 2006 survey:** the poorest 20, 40, 60 and 80% held 0.5, 3.5, 12.5 and 30.5%. A program fills in
+  everything else, the top tenth and the top 1% included, and the top is then reshaped to match the number of billionaires on the Forbes list.
+
+**The totals side by side**
+
+| THB trillion | UBS, 2022 | Ours, 2025 | Gap | How sure | Why |
+|---|---|---|---|---|---|
+| Property and other real assets | 40.4 | 35.0 | 5.4 | Open | Neither is measured: ours is what owners told the 2025 survey, UBS's is 2005 carried forward |
+| Financial assets | 19.3 | 19.0 | 0.3 | Likely close | Ours is 8.4 in the households and 10.6 added for the very rich |
+| Debt | 10.5 | 16.4 | 5.9 | Confirmed | The Bank of Thailand counted 15.1 trillion at the end of 2022 itself, 4.6 more than UBS |
+| Net wealth | 49.2 | 37.5 | 11.7 | | Half of it debt, nearly all the rest property |
+
+**What the totals do to the shares.** We put UBS's totals into our model and changed nothing else.
+
+| Share of all net wealth | UBS, 2022 | Ours, 2025 | Ours with UBS's debt | Ours with UBS's property | Ours with both |
+|---|---|---|---|---|---|
+| Poorest tenth | 0.1% | −3.5% | −0.04% | −2.0% | 0.2% |
+| Poorest half | 4.9% | 1.4% | 5.9% | 3.4% | 6.4% |
+| Richest tenth | 64.9% | 75.3% | 70.0% | 71.9% | 68.2% |
+| Richest 1% | 37.9% | 49.1% | 44.2% | 45.3% | 41.5% |
+
+With both of UBS's totals our model comes within 4 points of its richest 1% and richest tenth. So most of the difference is in how much Thai
+households own and owe in all, and less in how it is spread.
+
+**The very rich.** UBS counted 87,000 dollar millionaires for 2022, 5,200 of them above USD 10 million and 780 above 50 million. Our curve has
+62,000, 3,900 and 560.
+
+**What we think UBS has wrong**
+
+- **Debt.** It counts about 30% less than the central bank did for the same year: it carries a 2005 estimate forward, though the bank
+  publishes the total.
+- **The poorest.** Its poorest tenth owns slightly more than it owes. With its debt total ours comes to about nothing too; with the debt the
+  central bank counts, ours owes far more than it owns.
+- **A survey from 2006** still decides how Thai wealth is spread, although the survey has been taken many times since.
+
+The 2026 report prints no Thai total and no longer names sources by country. The comparison is rebuilt by `python scripts/thailand_ubs.py`.
+
 ## What is missing
 
 <!-- begin:gaps -->
 | Missing | Why it matters | Who holds it |
 |---|---|---|
 | The survey's records | They would replace this model with measured tenths | National Statistical Office, on a signed official letter (services@nso.mail.go.th) |
+| A balance sheet of Thai households | Nobody measures what their property is worth in all | Office of the National Economic and Social Development Council, Bank of Thailand |
 | Who holds the debt households do not report | It decides how deep the bottom goes | National Credit Bureau, Bank of Thailand |
 | Deposits by size, people apart from firms | Half is assumed to be people's | Bank of Thailand (its table by account size was closed for an upgrade until 4 January 2027), Deposit Protection Agency |
 | Assets and people by tenth of net wealth | Tenths of gross assets stand in | National Statistical Office |
@@ -276,7 +323,11 @@ richest tenth of 61% instead of 63% before that step.
 | [Mahidol Population Gazette 2025](https://ipsr.mahidol.ac.th/wp-content/uploads/2025/01/Gazette2025EN.pdf), Institute for Population and Social Research, Mahidol University | 2025 | used | The share of people who are adults | Read in a web search summary |
 | [Demographics of Thailand: population by age, 1 July 2020](https://en.wikipedia.org/wiki/Demographics_of_Thailand), Wikipedia, from national projections | 2020 | used | Those aged 15 to 19 in 2025 | Projected five years on |
 | [Thailand's 50 Richest 2025, 3 July 2025](https://www.nationthailand.com/business/economy/40052094), The Nation and Kaohoon, from Forbes | 2025 | used | Where the fitted top ends | 50 fortunes worth USD 170.5bn, the smallest USD 420m |
-| [Thailand expected to see a big jump in number of millionaires, 12 July 2024](https://nationthailand.com/news/general/40039621), The Nation, quoting UBS | 2024 | checked | A count of dollar millionaires to set beside the curve | About 100,000, more than the curve's |
+| [Global Wealth Databook 2023](https://elements.visualcapitalist.com/wp-content/uploads/2024/08/global-wealth-databook-2023-ubs.pdf), UBS and Credit Suisse, copy hosted by Visual Capitalist | 2005-2022 | checked | How UBS builds Thailand's total and its shares, and its figures for 2022 | The last edition that names sources by country; UBS no longer links it |
+| [UBS's Thai figures beside ours (scripts/thailand_ubs.py)](https://github.com/Egalitaristen/wealth-tax-supporters/blob/main/scripts/thailand_ubs.py), This database | 2022-2025 | used | The trace of our difference from UBS | Our model with UBS's totals put in, and the top fitted as before |
+| [Global Wealth Report 2026](https://www.ubs.com/global/en/wealthmanagement/insights/global-wealth-report.html), UBS | 2025 | checked | Whether a newer Thai figure or source is given | It prints no Thai total and names no source by country |
+| [Household debt at the end of 2022](https://www.bangkokpost.com/business/general/2594769), Bank of Thailand and the planning council, as reported by Bangkok Post | 2022 | checked | Debt in the same year as UBS's figures | THB 15.09tn; read in a web search summary |
+| [Baht up slightly against dollar but all eyes on Thai export data, December 2022](https://www.nationthailand.com/thailand/economy/40023330), The Nation | 2022 | checked | Turning UBS's 2022 dollars into baht | The baht stood near 34.6 to the dollar; read in a web search summary |
 | [United States tops 2025 Global Wealth Rankings, China second, Thailand ranks 31st](https://www.nationthailand.com/news/world/40054212), The Nation, quoting UBS | 2024 | checked | A total of Thai household wealth to set beside ours | USD 1.581tn, well above the model's total; read in a web search summary |
 | [Household Socio-Economic Survey 2025, household records](https://microdatacatalog.nso.go.th/index.php/catalog/47), National Statistical Office | 2025 | unavailable | Would give the tenths of net wealth | Released only on a signed letter on an agency's letterhead with a research proposal; a fee and a data-use agreement may apply |
 | [Commercial banks' deposits by size of account (FI_CB_019)](https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?reportID=188&language=ENG), Bank of Thailand |  | unavailable | Deposits by size of account | The site was closed for an upgrade until 4 January 2027 |

@@ -28,7 +28,7 @@
     "This is a model, not a measurement, and our lowest grade. It is rebuilt from published results, not from the survey's records.",
     "Households report under a quarter of the debt lenders count, so the bottom depends on who holds the rest: the range for the poorest tenth runs from far below zero to above it.",
     "The richest 1% is a curve up to Forbes' 50 richest. The model alone puts it at 29% of wealth, fitted 49%.",
-    "The survey's homes and land are owners' own valuations, and its totals may be low, which would raise every share at the top."
+    "UBS puts Thai net wealth higher, mostly because it counts less debt than the Bank of Thailand does and more property, which nobody has measured; with UBS's property total the richest 1% would hold 45% instead of 49%."
   ],
   "unit_names": {
     "adults": "Adults, household split among all"
@@ -152,6 +152,11 @@
       "The survey's records",
       "They would replace this model with measured tenths",
       "National Statistical Office, on a signed official letter (services@nso.mail.go.th)"
+    ],
+    [
+      "A balance sheet of Thai households",
+      "Nobody measures what their property is worth in all",
+      "Office of the National Economic and Social Development Council, Bank of Thailand"
     ],
     [
       "Who holds the debt households do not report",

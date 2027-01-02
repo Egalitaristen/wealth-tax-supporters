@@ -2138,3 +2138,57 @@ WID-imputation,2025,"fit, 1980-2025",bottom half,mean gap to WID,points,0.27
 WID-imputation,2025,"fit, 1980-2025",bottom half,largest gap to WID,points,0.3
 WID-imputation,2025,"fit, 1980-2025",top 10%,mean gap to WID,points,0.72
 WID-imputation,2025,"fit, 1980-2025",top 10%,largest gap to WID,points,0.77
+UBS-databook,2022,,all adults,adults,number,54741000
+UBS-databook,2022,,all adults,financial assets per adult,dollars,10181
+UBS-databook,2022,,all adults,non-financial assets per adult,dollars,21317
+UBS-databook,2022,,all adults,debt per adult,dollars,5543
+UBS-databook,2022,,all adults,net wealth per adult,dollars,25956
+UBS-databook,2022,,all adults,median net wealth per adult,dollars,9602
+UBS-databook,2022,,tenth 1,share of net wealth,percent,0.1
+UBS-databook,2022,,tenth 2,share of net wealth,percent,0.3
+UBS-databook,2022,,tenth 3,share of net wealth,percent,0.7
+UBS-databook,2022,,tenth 4,share of net wealth,percent,1.4
+UBS-databook,2022,,tenth 5,share of net wealth,percent,2.4
+UBS-databook,2022,,tenth 6,share of net wealth,percent,4.5
+UBS-databook,2022,,tenth 7,share of net wealth,percent,5.8
+UBS-databook,2022,,tenth 8,share of net wealth,percent,7.8
+UBS-databook,2022,,tenth 9,share of net wealth,percent,12.2
+UBS-databook,2022,,tenth 10,share of net wealth,percent,64.9
+UBS-databook,2022,,top 5%,share of net wealth,percent,55.3
+UBS-databook,2022,,top 1%,share of net wealth,percent,37.9
+UBS-databook,2022,,wealth of 1 to 5 million dollars,adults,number,76297
+UBS-databook,2022,,wealth of 5 to 10 million dollars,adults,number,5610
+UBS-databook,2022,,wealth of 10 to 50 million dollars,adults,number,4409
+UBS-databook,2022,,wealth of 50 to 100 million dollars,adults,number,467
+UBS-databook,2022,,wealth of 100 to 500 million dollars,adults,number,273
+UBS-databook,2022,,wealth of over 500 million dollars,adults,number,44
+UBS-databook,2006,survey the shares rest on,bottom 20%,share of net wealth,percent,0.5
+UBS-databook,2006,survey the shares rest on,bottom 40%,share of net wealth,percent,3.5
+UBS-databook,2006,survey the shares rest on,bottom 60%,share of net wealth,percent,12.5
+UBS-databook,2006,survey the shares rest on,bottom 80%,share of net wealth,percent,30.5
+UBS-databook,2005,,all adults,only year with observed totals,year,2005
+BOT-2022,2022,,"households, end of 2022",household debt,baht mn,15090000
+UBS-comparison,2025,ours,all adults,net wealth,baht mn,37500623
+UBS-comparison,2025,ours,all adults,added at the top,baht mn,10550752
+UBS-comparison,2025,ours,tenth 1,share of net wealth,percent,-3.5
+UBS-comparison,2025,ours,bottom half,share of net wealth,percent,1.4
+UBS-comparison,2025,ours,top 10%,share of net wealth,percent,75.3
+UBS-comparison,2025,ours,top 1%,share of net wealth,percent,49.1
+UBS-comparison,2025,with UBS's debt,all adults,net wealth,baht mn,43616436
+UBS-comparison,2025,with UBS's debt,all adults,added at the top,baht mn,10721552
+UBS-comparison,2025,with UBS's debt,tenth 1,share of net wealth,percent,-0.0
+UBS-comparison,2025,with UBS's debt,bottom half,share of net wealth,percent,5.9
+UBS-comparison,2025,with UBS's debt,top 10%,share of net wealth,percent,70.0
+UBS-comparison,2025,with UBS's debt,top 1%,share of net wealth,percent,44.2
+UBS-comparison,2025,with UBS's property,all adults,net wealth,baht mn,43288812
+UBS-comparison,2025,with UBS's property,all adults,added at the top,baht mn,10928009
+UBS-comparison,2025,with UBS's property,tenth 1,share of net wealth,percent,-2.0
+UBS-comparison,2025,with UBS's property,bottom half,share of net wealth,percent,3.4
+UBS-comparison,2025,with UBS's property,top 10%,share of net wealth,percent,71.9
+UBS-comparison,2025,with UBS's property,top 1%,share of net wealth,percent,45.3
+UBS-comparison,2025,with both,all adults,net wealth,baht mn,49382761
+UBS-comparison,2025,with both,all adults,added at the top,baht mn,11076945
+UBS-comparison,2025,with both,tenth 1,share of net wealth,percent,0.2
+UBS-comparison,2025,with both,bottom half,share of net wealth,percent,6.4
+UBS-comparison,2025,with both,top 10%,share of net wealth,percent,68.2
+UBS-comparison,2025,with both,top 1%,share of net wealth,percent,41.5
