@@ -44,6 +44,11 @@ class FittedTop:
     measured: object = None  # a function of figures.csv's values giving further rows of top.csv, measured ones
     list_name: str = "Forbes list"
     measured_tables: tuple = ()  # figures.csv's tables that `measured` reads
+    per_entry: int = 2  # adults an entry of the list stands for: two for a family on a rich list, one for a person in a tax register
+
+    def each(self, unit):
+        """The units one entry of the list stands for."""
+        return self.per_entry if unit == "adults" else max(self.per_entry / 2, 1)
 
     def means(self, v, unit, case=None):
         return [self.value(v, unit if case is None else f"{unit}, {case}", t, "net worth") for t in TENTHS]
@@ -53,7 +58,7 @@ class FittedTop:
 
     def fitted(self, v, unit):
         """The richest 1% with the tail up to the listed fortunes: (values, units, listed units, listed wealth, the model's top 1% wealth)."""
-        each = 2 if unit == "adults" else 1  # a listed person or family as a household of two adults
+        each = self.each(unit)
         entries = v[self.list_table, self.list_year, "", "all", "entries"]
         listed, wealth = entries * each, v[self.list_table, self.list_year, "", "all", "net worth"] * 1e9
         everyone = 0.01 * self.value(v, unit, "all", unit)
@@ -145,7 +150,7 @@ class FittedTop:
                 number, excess = self.value(v, unit, f"above {line}", unit), self.value(v, unit, f"above {line}", "excess") * 1e6
                 records = int(self.value(v, unit, f"above {line}", "household records"))
                 # above the smallest fortune on the list, its total does not say how many of its people hold that much
-                known = line <= self.list_from / (2 if unit == "adults" else 1)
+                known = line <= self.list_from / self.each(unit)
                 if records >= FEWEST:
                     row("amount", str(line), "low", number, excess=round(excess), records=records, evidence=self.evidence)
                     if known:

@@ -45,6 +45,7 @@ ABOVE = {"households": ("Households above, {cur}", "Households"), "adults": ("Ad
          "taxpayers": ("Taxpayers above, {cur}", "Taxpayers"), "families": ("Families above, {cur}", "Families"),
          "families, pensions included": ("Families above, {cur}, pensions included (the PBO's own figures)", "Families"), "individuals, taxable values": ("People above, {cur} of taxable value", "People"),
          "rich-list entries": ("Rich-list entries above, {cur}", "Entries"),
+         "individuals, declared to the 2016 levy": ("People above, {cur} declared for the levy on wealth", "People"),
          "individuals, investable wealth only": ("People above, {cur} of investable wealth", "People"),
          "individuals, survey and rich list": ("People above, {cur}, pensions included (Wealth Tax Commission)", "People"),
          "households, rich lists": ("Households above, {cur} (Tippet and Zucman, from rich lists)", "Households"),
