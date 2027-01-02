@@ -133,33 +133,6 @@
    "The very rich are not added."
   ]
  },
- "peru": {
-  "name": "Peru",
-  "currency": "PEN",
-  "unit": "households",
-  "kind": "No Peruvian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2025 national household survey, which records homes, vehicles, animals, accounts and loans, and the banking supervisor's totals",
-  "computed": true,
-  "modelled": true,
-  "source": "INEI, National Household Survey (ENAHO) 2025, and banking supervisor and central bank totals (our model)",
-  "url": "https://proyectos.inei.gob.pe/microdatos/",
-  "licence": "Source: Instituto Nacional de Estadística e Informática. The model is ours, not theirs",
-  "definitions": {
-   "Homes": "Modelled from the rent the home would fetch",
-   "Bank deposits": "Modelled: individuals' totals shared among account holders",
-   "Debt": "Household credit shared out among those who say they borrow and others drawn",
-   "Cars and household goods": "Vehicles at what was paid, less wear; animals counted; household goods left out",
-   "Pensions": "Not counted, nor severance accounts",
-   "Business shares": "A business of one's own, shares and funds not counted",
-   "Cash": "Not counted",
-   "Source type": "Model built on a household survey"
-  },
-  "caveats": [
-   "This is a model, not a measurement, and our lowest grade. No survey asks what a home is worth, or how much is saved or owed.",
-   "Home values come from the rents owners estimate, which for modest and rural homes are very low.",
-   "Businesses, farmed land, shares and the very rich are largely missing, so the top share is a floor.",
-   "Debts to family and moneylenders, business loans and unpaid bills are not counted."
-  ]
- },
  "ecuador": {
   "name": "Ecuador",
   "currency": "USD",

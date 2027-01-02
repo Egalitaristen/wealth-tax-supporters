@@ -255,14 +255,13 @@ def colombia():
 
 
 def peru():
-    """Peru has no survey of household wealth: tenths of net worth that scripts/peru_tenths.py models from INEI's household survey (ENAHO 2025)
-    and the banking supervisor's and central bank's totals (inequality/peru/figures.csv). The records themselves are not in the repository."""
-    with open(OUT.parent / "peru" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "ENAHO-2025"}
-    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-    for t in range(1, 11):
-        yield row("peru", 2025, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
-                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+    """Peru has no survey of household wealth: tenths of adults that scripts/peru_tenths.py takes from the model scripts/enaho_tenths.py builds
+    on INEI's household survey (ENAHO 2025) and the banking supervisor's and central bank's totals (inequality/peru/figures.csv). The records are
+    not in the repository."""
+    import peru_tenths
+    for year, tenths in peru_tenths.results(peru_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("peru", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def ecuador():
