@@ -275,14 +275,13 @@ def ecuador():
 
 
 def thailand():
-    """Thailand's survey records wealth but its records are closed: tenths of net worth that scripts/thailand_tenths.py models from published
-    results of the Socio-Economic Survey and lenders' totals (inequality/thailand/figures.csv)."""
-    with open(OUT.parent / "thailand" / "figures.csv", encoding="utf-8", newline="") as f:
-        value = {(r["group"], r["item"]): float(r["value"]) for r in csv.DictReader(f) if r["table"] == "SES-model"}
-    totals = [value[(f"tenth {t}", "net worth, all households of the tenth")] for t in range(1, 11)]
-    for t in range(1, 11):
-        yield row("thailand", 2025, t, round(value[(f"tenth {t}", "households")]), value[(f"tenth {t}", "net worth")],
-                  100 * totals[t - 1] / sum(totals), totals[t - 1])
+    """Thailand's survey records wealth but its records are closed: tenths of adults that scripts/thailand_tenths.py takes from the model
+    scripts/ses_tenths.py builds on the Socio-Economic Survey's published results, lenders' totals and deposit sizes
+    (inequality/thailand/figures.csv)."""
+    import thailand_tenths
+    for year, tenths in thailand_tenths.results(thailand_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("thailand", year, t, adults, mean, share, adults * mean / 1e6)
 
 
 def indonesia():

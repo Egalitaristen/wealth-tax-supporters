@@ -6,10 +6,10 @@ values are hugely under-reported. `scripts/bangladesh_borrowed.py` rebuilds our 
 
 | Percent of an average household's wealth, 2022 | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -24.9 | **-10.9** | -2.1 |
-| Second tenth | -6.2 | **+1.0** | +21.8 |
+| Poorest tenth | -34.6 | **-10.9** | -2.1 |
+| Second tenth | 0.0 | **+2.4** | +21.8 |
 
-As a share of all net wealth the poorest tenth holds **-1.09%** (-2.49% to -0.21%).
+As a share of all net wealth the poorest tenth holds **-1.09%** (-3.46% to -0.21%).
 
 ## The steps
 

@@ -4,7 +4,7 @@ WID ranks adults with a couple's wealth split equally; ours are households, and 
 
 | Share of all net wealth, 2007 | Ours | WID | The study (assets only, per person) |
 |---|---|---|---|
-| Poorest tenth | -0.89% (-2.49% to 0.00%) | -0.85% | 0.0% |
+| Poorest tenth | -0.89% (-3.46% to 0.00%) | -0.85% | 0.0% |
 | Richest tenth | | 63.6% | 35.2% |
 
 ## WID's series is filled in

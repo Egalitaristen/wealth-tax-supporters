@@ -6,10 +6,10 @@ the central bank says how much households owe banks; nothing we read says what t
 
 | Percent of an average household's wealth, 2024 | Deep | Central | Shallow |
 |---|---|---|---|
-| Poorest tenth | -24.9 | **-10.9** | -2.1 |
-| Second tenth | -6.2 | **+1.0** | +21.8 |
+| Poorest tenth | -34.6 | **-10.9** | -2.1 |
+| Second tenth | 0.0 | **+2.4** | +21.8 |
 
-As a share of all net wealth the poorest tenth holds **-1.09%** (-2.49% to -0.21%).
+As a share of all net wealth the poorest tenth holds **-1.09%** (-3.46% to -0.21%).
 
 ## The steps
 
@@ -23,14 +23,14 @@ As a share of all net wealth the poorest tenth holds **-1.09%** (-2.49% to -0.21
 2. **Whom we borrow from.** Every country here whose files record between a third and a half of households with debt: Latvia 36%,
    Germany 39%, Slovakia 40%, Poland 41%, Portugal 42%, Thailand 42%, Cyprus 44%, South Africa 47%, Belgium 49% and Chile 49%.
 3. **The centre is the median of their central shares; the ends are the lowest and highest of those.** One country's own range is too wide
-   to carry over (Thailand's runs from -12% to +5%).
+   to carry over (Thailand's runs from -14% to +6%).
 4. **No money.** Nothing read values Tunisians' property, so figures are shown against an average household's wealth.
 
 **Assumption:** where about as many households owe money, the poorest tenth holds a similar share. No Tunisian data tests it.
 
 ## Why it could be wrong
 
-- The choice of countries matters. Every country between 30% and 55% (16 of them) would put the centre at -0.54%; leaving out Chile and
+- The choice of countries matters. Every country between 30% and 55% (16 of them) would put the centre at -0.50%; leaving out Chile and
   South Africa, whose rates are means of their tenths, would put it at -0.77%. Both are inside our range.
 - The rate of borrowing comes from press reports of a 2018 survey; the institute's own page was not read.
 - Home ownership is high in Tunisia. Where many households rent, more can owe more than they own, so ours may be too low.

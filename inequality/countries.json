@@ -133,33 +133,6 @@
    "The very rich are not added."
   ]
  },
- "thailand": {
-  "name": "Thailand",
-  "currency": "THB",
-  "unit": "households",
-  "kind": "Thailand's national survey measures household wealth, but releases its records only on an official letter. These figures are our model, built from the survey's published results, with the debts and deposits it misses added from lenders' totals",
-  "computed": true,
-  "modelled": true,
-  "model_note": "Modelled from published results: the survey's records are closed",
-  "source": "National Statistical Office, Socio-Economic Survey 2025 and studies of earlier rounds, with Bank of Thailand debt (our model)",
-  "url": "https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260505141117_55523.pdf",
-  "licence": "Figures quoted with source. The model is ours",
-  "definitions": {
-   "Homes": "As owners value them in the survey",
-   "Bank deposits": "Modelled: half of all deposits taken as people's",
-   "Debt": "Bank of Thailand total, shared out among borrowers",
-   "Cars and household goods": "Vehicles as the survey values them; household goods, gold and jewellery left out",
-   "Pensions": "Left out, as far as the survey's totals separate them",
-   "Business shares": "Property a business uses counted; its stock and equipment not",
-   "Cash": "Not counted",
-   "Source type": "Model built on published survey results"
-  },
-  "caveats": [
-   "This is a model, not a measurement, and our lowest grade. It is rebuilt from published results, not from the survey's records.",
-   "Households report under a quarter of the debt lenders count, so the bottom depends on who holds the rest.",
-   "The survey misses much at the top, so the top share is a floor."
-  ]
- },
  "indonesia": {
   "name": "Indonesia",
   "currency": "IDR",
