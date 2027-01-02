@@ -165,6 +165,14 @@ def south_korea():
             yield row("south-korea", year, t, adults, mean, share, adults * mean / 1e6)
 
 
+def sweden():
+    """Sweden 1999-2020: tenths of adults from a research study's percentiles (scripts/sweden_tenths.py), pensions counted as the study does."""
+    import sweden_tenths
+    for year, tenths in sweden_tenths.results(sweden_tenths.read_figures())[2].items():
+        for t, (adults, mean, share) in enumerate(tenths, 1):
+            yield row("sweden", year, t, adults, mean, share, adults * mean / 1e6)
+
+
 def japan():
     """Japan's 2024 survey publishes households: tenths of adults that scripts/japan_tenths.py makes from the Statistics Bureau's tables by
     household (inequality/japan/figures.csv), as the survey counts wealth."""
@@ -315,7 +323,7 @@ def pakistan():
 
 
 def main():
-    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia, philippines, pakistan, switzerland)
+    sources = (norway, netherlands, iceland, finland, united_states, canada, united_kingdom, south_korea, japan, south_africa, chile, russia, mexico, brazil, argentina, colombia, peru, ecuador, thailand, indonesia, philippines, pakistan, switzerland, sweden)
     rows = [r for source in sources for r in source()]
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

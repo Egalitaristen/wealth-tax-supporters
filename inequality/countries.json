@@ -1,29 +1,4 @@
 {
- "sweden": {
-  "name": "Sweden",
-  "currency": "SEK",
-  "unit": "households",
-  "kind": "Wealth registers joined to the household survey; last measured in 2007",
-  "source": "Statistics Sweden, wealth statistics",
-  "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-inkomster-tillgangar-och-skulder/hushallens-tillgangar-och-skulder/",
-  "licence": "Terms not checked",
-  "definitions": {
-   "Homes": "Counted at estimated market value; tenant-owned flats very uncertain",
-   "Bank deposits": "Counted, small accounts missing",
-   "Debt": "Loans, student debt included; whether unpaid tax is counted is not checked",
-   "Cars and household goods": "Left out",
-   "Pensions": "Left out; taxable savings insurance counted",
-   "Business shares": "Listed shares and funds counted; unlisted shares missing",
-   "Cash": "Left out",
-   "Source type": "Registers and a sample survey"
-  },
-  "caveats": [
-   "2007 is the last year Swedish household wealth was measured. The statistics stopped with the wealth tax, and none are planned.",
-   "Cars, cash and small bank accounts are not counted, so the bottom looks somewhat poorer than it was.",
-   "A research estimate for 2020 (Hammar and others, December 2026), which counts pensions, has the poorest tenth of adults about SEK 814,000 below zero each, so without pensions it was lower still. Without them the bottom half of adults owed about SEK 172,000 each more than it owned. Debts after 2007 are estimated from interest paid.",
-   "Nothing is added for unpaid tax: no total for 2007 was found."
-  ]
- },
  "south-africa": {
   "name": "South Africa",
   "currency": "ZAR",

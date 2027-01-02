@@ -1,0 +1,147 @@
+{
+  "code": "SE",
+  "name": "Sweden",
+  "grade": "C",
+  "script": "sweden_tenths",
+  "currency": "SEK",
+  "unit": "adults",
+  "kind": "A research study’s figures for every adult, 1999-2020, from tax registers, with pensions taken out by us",
+  "modelled": true,
+  "kind_note": "A research study’s figures from tax registers, brought to our standard by us. After 2007 it estimates debts and deposits from interest paid.",
+  "split_note": "Each adult of 18 or over is counted with what is in their own name. Funded pensions are left out and cars added. Money is in kronor of 2025.",
+  "source": "Hammar, Roth, Stokke and Waldenström, SWEDINA Wealth Database 0.1.0 (December 2026), with pensions taken out by us",
+  "url": "https://ekonomihogskolan.lnu.se/vxesta/26-10_Rising_Gaps_Falling_Inequality_Wealth_in_Sweden_1999-2020.pdf",
+  "licence": "Public working-paper release, subject to revision; cite the paper",
+  "removed": "funded pensions and insurance savings",
+  "ranking": "Adults keep the study’s order, which ranks them with pensions counted.",
+  "series": true,
+  "series_from": "estimate",
+  "history_with_estimate": true,
+  "wid_year": 2020,
+  "definitions": {
+    "Homes": "Counted at estimated market value",
+    "Bank deposits": "Counted; estimated from interest received after 2007",
+    "Debt": "Loans, student debt included; estimated from interest paid after 2007. Debts at the Enforcement Authority added by us",
+    "Cars and household goods": "Cars added by us; household goods left out",
+    "Pensions": "Funded pensions and insurance savings counted by the study, taken out by us; public pensions not counted",
+    "Business shares": "Listed and unlisted shares counted",
+    "Cash": "Not counted",
+    "Source type": "Tax registers and a research model"
+  },
+  "caveats": [
+    "After 2007 no one collects what Swedes hold. The study estimates debts and deposits from the interest people paid and received, and the bottom of the distribution rests on the debts.",
+    "Pensions are taken out group by group by us. The study does not give the poorest tenth’s pensions; we use the bottom quarter’s average.",
+    "Adults keep the order they have with pensions counted. Ranked without them, the poorest tenth would be lower still.",
+    "Each adult is counted with what is in their own name, not with a household share. The study finds this changes inequality little."
+  ],
+  "unit_names": {
+    "adults": "Adults, each one’s own"
+  },
+  "unit_note": "WID’s series is the same study with a couple’s wealth split and pensions counted. Ours takes pensions out and adds cars and debts at the Enforcement Authority. Ranges are deep to shallow.",
+  "wid_note": "WID takes Sweden from the same study, with pensions counted; without them the poorest half owes more than it owns. WID’s years after 2020 are carried forward.",
+  "top_note": "Amounts are in kronor of 2025. The top is the study’s own: tax registers with unlisted shares, less pensions (the share of pensions in each group’s assets). Inside each percentile the figures are a curve. The study counts 543 adults with SEK 1bn or more in 2020, pensions in.",
+  "mapping": [
+    [
+      "Homes and property",
+      "Counted at market value",
+      "Estimated market value",
+      "Tenant-owned flats uncertain",
+      ""
+    ],
+    [
+      "Business assets",
+      "Counted at market value",
+      "Listed and unlisted shares",
+      "Unlisted valued by a model",
+      "Mostly the top"
+    ],
+    [
+      "Cars",
+      "Counted",
+      "Left out of the study’s wealth; its total given",
+      "Added by us, by half of the ranking",
+      "SEK 33,000 an adult in the poorest tenth"
+    ],
+    [
+      "Bank deposits",
+      "Counted",
+      "Estimated from interest after 2007",
+      "A model",
+      "Small"
+    ],
+    [
+      "Debts",
+      "Deducted in full",
+      "Estimated from interest after 2007",
+      "A model; defaulted debts missed",
+      "Enforcement debts added"
+    ],
+    [
+      "Funded pensions and insurance savings",
+      "Left out",
+      "Counted",
+      "Taken out group by group",
+      "SEK 183,000 an adult in the poorest tenth"
+    ],
+    [
+      "Public pensions",
+      "Left out",
+      "Not counted",
+      "None",
+      ""
+    ],
+    [
+      "Household goods and valuables",
+      "Left out",
+      "Not counted",
+      "None",
+      ""
+    ],
+    [
+      "Money held abroad",
+      "Counted",
+      "Not in the registers",
+      "About 1% of all wealth, by the study’s guess",
+      "Top"
+    ],
+    [
+      "Unit",
+      "Adults, each with an equal share of the household’s wealth",
+      "Each adult’s own, 18 and over",
+      "Not split",
+      "Little, by the study’s own comparison"
+    ]
+  ],
+  "gaps": [
+    [
+      "Any measurement after 2007",
+      "Debts and deposits are estimated",
+      "Nobody collects it (a government inquiry proposed new statistics in 2022)"
+    ],
+    [
+      "The study’s records for 2021 onwards",
+      "The figures are six years old",
+      "Hammar and others; Statistics Sweden"
+    ],
+    [
+      "Pension wealth of the poorest tenth",
+      "It is assumed",
+      "Hammar and others"
+    ],
+    [
+      "Wealth split within households",
+      "Our standard splits among all adults at home",
+      "Hammar and others (they hold the household links)"
+    ],
+    [
+      "Cars by person",
+      "Spread by assumption",
+      "Hammar and others"
+    ],
+    [
+      "What is owed at the Enforcement Authority by people in each tenth",
+      "Half is put on the poorest",
+      "Swedish Enforcement Authority"
+    ]
+  ]
+}
