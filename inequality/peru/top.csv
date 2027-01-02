@@ -1,0 +1,63 @@
+year,unit,kind,name,case,units_above,excess,share_pct,begins_at,records,evidence
+2025,adults,group,top 10%,low,2406485,,52.57,98513,3303,household survey model
+2025,adults,group,top 10%,list,2406485,,52.96,98513,3303,household survey model plus the Forbes list
+2025,adults,group,top 10%,central,2406485,,58.83,98513,,"model, with the richest 1% fitted"
+2025,adults,group,top 5%,low,1203243,,37.62,159912,1732,household survey model
+2025,adults,group,top 5%,list,1203243,,38.13,159912,1732,household survey model plus the Forbes list
+2025,adults,group,top 5%,central,1203243,,45.86,159912,,"model, with the richest 1% fitted"
+2025,adults,group,top 1%,low,240649,,15.76,357456,402,household survey model
+2025,adults,group,top 1%,list,240649,,16.45,357456,402,household survey model plus the Forbes list
+2025,adults,group,top 1%,central,240649,,26.88,357456,,"model, with the richest 1% fitted"
+2025,adults,group,top 0.1%,low,24065,,4.39,994300,41,household survey model
+2025,adults,group,top 0.1%,list,24065,,5.18,994300,41,household survey model plus the Forbes list
+2025,adults,group,top 0.1%,central,24065,,14.11,1900723,,fitted
+2025,adults,group,top 0.01%,central,2406,,7.33,10096119,,fitted
+2025,adults,amount,100000,low,2364750,284092659000,,,3246,household survey model
+2025,adults,amount,100000,list,2364752,292420459000,,,3246,household survey model plus the Forbes list
+2025,adults,amount,100000,central,2364750,435953283375,,,,"model, with the richest 1% fitted"
+2025,adults,amount,200000,low,826569,143098386000,,,1231,household survey model
+2025,adults,amount,200000,list,826571,151425986000,,,1231,household survey model plus the Forbes list
+2025,adults,amount,200000,central,826569,294959010375,,,,"model, with the richest 1% fitted"
+2025,adults,amount,500000,low,115603,47355222000,,,192,household survey model
+2025,adults,amount,500000,list,115605,55682222000,,,192,household survey model plus the Forbes list
+2025,adults,amount,500000,central,151604,195989238169,,,,fitted
+2025,adults,amount,1000000,low,23685,19897272000,,,39,household survey model
+2025,adults,amount,1000000,list,23687,28223272000,,,39,household survey model plus the Forbes list
+2025,adults,amount,1000000,central,58263,149792447838,,,,fitted
+2025,adults,amount,2000000,central,22456,114250100162,,,,fitted
+2025,adults,amount,5000000,central,6348,79521500169,,,,fitted
+2025,adults,amount,10000000,central,2440,60185940103,,,,fitted
+2025,adults,amount,50000000,central,266,30774173846,,,,fitted
+2025,adults,amount,100000000,central,102,22681320284,,,,fitted
+2025,households,group,top 10%,low,1071245,,54.61,228302,2974,household survey model
+2025,households,group,top 10%,list,1071245,,54.99,228302,2974,household survey model plus the Forbes list
+2025,households,group,top 10%,central,1071245,,61.02,228302,,"model, with the richest 1% fitted"
+2025,households,group,top 5%,low,535622,,39.04,377342,1480,household survey model
+2025,households,group,top 5%,list,535622,,39.54,377342,1480,household survey model plus the Forbes list
+2025,households,group,top 5%,central,535622,,47.65,377342,,"model, with the richest 1% fitted"
+2025,households,group,top 1%,low,107124,,15.98,867926,277,household survey model
+2025,households,group,top 1%,list,107124,,16.67,867926,277,household survey model plus the Forbes list
+2025,households,group,top 1%,central,107124,,27.84,867926,,"model, with the richest 1% fitted"
+2025,households,group,top 0.1%,low,10712,,4.47,2094907,31,household survey model
+2025,households,group,top 0.1%,list,10712,,5.26,2094907,31,household survey model plus the Forbes list
+2025,households,group,top 0.1%,central,10712,,14.32,4516477,,fitted
+2025,households,group,top 0.01%,central,1071,,7.29,23478313,,fitted
+2025,households,amount,100000,low,2595809,516389739000,,,7271,household survey model
+2025,households,amount,100000,list,2595810,524717639000,,,7271,household survey model plus the Forbes list
+2025,households,amount,100000,central,2595809,680528542753,,,,"model, with the richest 1% fitted"
+2025,households,amount,200000,low,1273871,333553314000,,,3533,household survey model
+2025,households,amount,200000,list,1273872,341881114000,,,3533,household survey model plus the Forbes list
+2025,households,amount,200000,central,1273871,497692117753,,,,"model, with the richest 1% fitted"
+2025,households,amount,500000,low,320131,136217051000,,,872,household survey model
+2025,households,amount,500000,list,320132,144544551000,,,872,household survey model plus the Forbes list
+2025,households,amount,500000,central,320131,300355854753,,,,"model, with the richest 1% fitted"
+2025,households,amount,1000000,low,74950,54653530000,,,185,household survey model
+2025,households,amount,1000000,list,74951,62980530000,,,185,household survey model plus the Forbes list
+2025,households,amount,1000000,central,87979,217805837925,,,,fitted
+2025,households,amount,2000000,low,11965,23323058000,,,33,household survey model
+2025,households,amount,2000000,list,11966,31649058000,,,33,household survey model plus the Forbes list
+2025,households,amount,2000000,central,33352,164534050243,,,,fitted
+2025,households,amount,5000000,central,9275,113228679308,,,,fitted
+2025,households,amount,10000000,central,3526,85085525813,,,,fitted
+2025,households,amount,50000000,central,373,43113313333,,,,fitted
+2025,households,amount,100000000,central,142,31817995730,,,,fitted

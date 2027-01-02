@@ -1,0 +1,69 @@
+{
+ "code": "PE",
+ "name": "Peru",
+ "grade": "D",
+ "script": "peru_tenths",
+ "fitted_top": true,
+ "currency": "PEN",
+ "unit": "adults",
+ "kind": "No Peruvian survey records what households own and owe. These figures are our model of each household's balance sheet, from the 2025 national household survey, which records homes, vehicles, animals, accounts and loans, and the banking supervisor's totals, split among adults",
+ "modelled": true,
+ "computed": true,
+ "split_note": "Every adult of 20 and over in a household holds an equal share of its wealth and debts. The richest 1% is a fitted curve that ends in the one Peruvian on the Forbes billionaire list.",
+ "source": "INEI, National Household Survey (ENAHO) 2025, and banking supervisor and central bank totals (our model)",
+ "url": "https://proyectos.inei.gob.pe/microdatos/",
+ "licence": "Source: Instituto Nacional de Estadística e Informática; Superintendencia de Banca, Seguros y AFP. The model is ours, not theirs",
+ "definitions": {
+  "Homes": "Modelled from the rent the home would fetch",
+  "Bank deposits": "Modelled: individuals' totals spread as deposits are by size of account",
+  "Debt": "Household credit shared out among those who say they borrow and others drawn",
+  "Cars and household goods": "Vehicles at what was paid, less wear; animals counted; household goods left out",
+  "Pensions": "Not counted, nor severance accounts",
+  "Business shares": "A business of one's own, shares and funds not counted below the top 1%",
+  "Cash": "Not counted",
+  "Source type": "Model built on a household survey, its top fitted to a rich list"
+ },
+ "caveats": [
+  "This is a model, not a measurement, and our lowest grade. No survey asks what a home is worth, or how much is saved or owed.",
+  "Home values come from the rents owners estimate, which for modest and rural homes are very low.",
+  "The richest 1% is a curve up to one fortune. The model alone puts it at 16% of wealth, fitted 27%; with three fortunes worth USD 11.1bn, about what Forbes listed a few years ago, it would be 33%.",
+  "Debts to family and moneylenders, business loans and unpaid bills are not counted."
+ ],
+ "unit_names": {
+  "adults": "Adults, household split among all"
+ },
+ "unit_note": "WID has no Peruvian wealth data; its figures are averaged from other countries. Ours are a model of Peru's own households, per adult, with the top fitted to the Forbes list. Ranges are deep to shallow.",
+ "wid_note": "WID has no Peruvian wealth data: its Peru is averaged from other countries, mostly South Africa and India. Our figures are a model of Peru’s own households, per adult.",
+ "wid_imputation": true,
+ "low_head": "Model alone",
+ "list_head": "Listed fortune only added",
+ "top_low_excess": true,
+ "top_excess": "billion",
+ "top_note": "Amounts are in soles of September 2025; PEN 3.47 made a US dollar. The main figures replace the richest 1% with a curve that starts where the model's does and has as many households above USD 1bn as Forbes' 2025 list (one Peruvian, USD 2.4bn). The other columns keep the model alone, and add only the listed fortune. Survey figures resting on fewer than 30 household records are not shown.",
+ "mapping": [
+  ["Homes", "Counted at market value", "The rent the owner says it would fetch, times 16.7", "Estimated from rent", "PEN 3,650 an adult in the poorest tenth"],
+  ["Homes let or lent to others, farmland let", "Counted at market value", "Worked out from rents, held by those who receive rent and others drawn", "Partly shared out by assumption", "Little at the bottom"],
+  ["Cars, motorcycles, mototaxis and other vehicles", "Counted", "What was paid for the newest, less a tenth for each year since", "Depreciated cost, not market value", "PEN 480 an adult in the poorest tenth"],
+  ["Animals kept", "Counted", "Number kept times the typical price got on sale", "Value from others' sales", "Little"],
+  ["Bank deposits", "Counted", "Individuals' totals, spread as deposits are by size, adults who report an account first", "Shared out, not asked", "PEN 970 an adult in the poorest tenth"],
+  ["Severance accounts (CTS), pensions", "Left out", "Left out", "None", ""],
+  ["Shares and funds", "Counted", "Not measured", "Left out", "Covered at the top only by the fitted curve"],
+  ["Businesses of one's own, land farmed by its owner", "Counted", "Not measured", "Left out", "The countryside is understated"],
+  ["Consumer debt", "Debt", "National total to adults who report a loan or card, and more drawn", "Shared out, not asked", "PEN 7,500 an adult in the poorest tenth"],
+  ["Home loans", "Debt", "National total to payers and further owners", "Shared out, mostly drawn", "PEN 1,740 an adult in the poorest tenth"],
+  ["Debts to family and moneylenders, business loans, unpaid bills", "Debt", "Not measured", "Left out", "The bottom would be deeper"],
+  ["Unpaid tax", "Debt, on record less write-offs", "No total for individuals found", "Left out", "The bottom would be a little deeper"],
+  ["Household goods", "Left out", "Left out", "None", ""],
+  ["Unit", "Adults, each with an equal share", "Households", "Split by us among adults of 20 and over", ""],
+  ["The very rich", "Included", "A household survey that barely reaches them", "Fitted to the Forbes list", "Richest 1% 16% to 27%"]
+ ],
+ "gaps": [
+  ["Home values from sales", "Values from rents are low for modest and rural homes", "INEI, Banco Central de Reserva del Perú"],
+  ["Amounts saved and owed, household by household", "Both are shared out", "INEI"],
+  ["Deposits by size at municipal savings banks", "Only commercial banks publish the table read", "Superintendencia de Banca, Seguros y AFP"],
+  ["Businesses, farmed land and shares", "The upper tenths are understated", "INEI, SUNAT"],
+  ["Tax records of wealth", "Nothing measured on the top", "SUNAT"],
+  ["Fortunes below USD 1bn", "The curve rests on one listed fortune", "Forbes, national rich lists"],
+  ["Unpaid tax owed by individuals", "A debt left out", "SUNAT"]
+ ]
+}
