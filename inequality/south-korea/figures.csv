@@ -1,84 +1,252 @@
-table,year,group,item,measure,value
-KOSIS-tenths,2026,1,net worth,"mean per household, 10,000 won",-574
-KOSIS-tenths,2026,1,net worth,"share, percent",-0.1
-KOSIS-tenths,2026,2,net worth,"mean per household, 10,000 won",3150
-KOSIS-tenths,2026,2,net worth,"share, percent",0.6
-KOSIS-tenths,2026,3,net worth,"mean per household, 10,000 won",7901
-KOSIS-tenths,2026,3,net worth,"share, percent",1.6
-KOSIS-tenths,2026,4,net worth,"mean per household, 10,000 won",13353
-KOSIS-tenths,2026,4,net worth,"share, percent",2.7
-KOSIS-tenths,2026,5,net worth,"mean per household, 10,000 won",20312
-KOSIS-tenths,2026,5,net worth,"share, percent",4.1
-KOSIS-tenths,2026,6,net worth,"mean per household, 10,000 won",28762
-KOSIS-tenths,2026,6,net worth,"share, percent",5.8
-KOSIS-tenths,2026,7,net worth,"mean per household, 10,000 won",40369
-KOSIS-tenths,2026,7,net worth,"share, percent",8.1
-KOSIS-tenths,2026,8,net worth,"mean per household, 10,000 won",58751
-KOSIS-tenths,2026,8,net worth,"share, percent",11.8
-KOSIS-tenths,2026,9,net worth,"mean per household, 10,000 won",91648
-KOSIS-tenths,2026,9,net worth,"share, percent",18.4
-KOSIS-tenths,2026,10,net worth,"mean per household, 10,000 won",234203
-KOSIS-tenths,2026,10,net worth,"share, percent",47.0
-KOSIS-tenths,2026,all,net worth,"mean per household, 10,000 won",49799
-KOSIS-limits,2026,P10,net worth,"limit, 10,000 won",1280
-MODS-appendix,2026,all,assets,"mean per household, 10,000 won",59477.9
-MODS-appendix,2026,all,savings,"mean per household, 10,000 won",11044.5
-MODS-appendix,2026,all,rent deposits paid to landlords,"mean per household, 10,000 won",3845.1
-MODS-appendix,2026,all,property,"mean per household, 10,000 won",41793.4
-MODS-appendix,2026,all,other physical assets,"mean per household, 10,000 won",2794.9
-MODS-appendix,2026,all,debt,"mean per household, 10,000 won",9679.0
-MODS-appendix,2026,all,financial debt,"mean per household, 10,000 won",7009.2
-MODS-appendix,2026,all,rent deposits received from tenants,"mean per household, 10,000 won",2669.8
-MODS-appendix,2026,all,net worth,"mean per household, 10,000 won",49798.8
-MODS-appendix,2026,fifth 1,assets,"mean per household, 10,000 won",3870.7
-MODS-appendix,2026,fifth 1,savings,"mean per household, 10,000 won",1009.5
-MODS-appendix,2026,fifth 1,rent deposits paid to landlords,"mean per household, 10,000 won",1354.7
-MODS-appendix,2026,fifth 1,property,"mean per household, 10,000 won",1031.5
-MODS-appendix,2026,fifth 1,other physical assets,"mean per household, 10,000 won",475.0
-MODS-appendix,2026,fifth 1,debt,"mean per household, 10,000 won",2583.2
-MODS-appendix,2026,fifth 1,financial debt,"mean per household, 10,000 won",2363.0
-MODS-appendix,2026,fifth 1,rent deposits received from tenants,"mean per household, 10,000 won",220.2
-MODS-appendix,2026,fifth 1,net worth,"mean per household, 10,000 won",1287.4
-MODS-appendix,2026,fifth 2,assets,"mean per household, 10,000 won",15538.4
-MODS-appendix,2026,fifth 2,savings,"mean per household, 10,000 won",3573.5
-MODS-appendix,2026,fifth 2,rent deposits paid to landlords,"mean per household, 10,000 won",3917.2
-MODS-appendix,2026,fifth 2,property,"mean per household, 10,000 won",6759.2
-MODS-appendix,2026,fifth 2,other physical assets,"mean per household, 10,000 won",1288.4
-MODS-appendix,2026,fifth 2,debt,"mean per household, 10,000 won",4903.9
-MODS-appendix,2026,fifth 2,financial debt,"mean per household, 10,000 won",4599.4
-MODS-appendix,2026,fifth 2,rent deposits received from tenants,"mean per household, 10,000 won",304.5
-MODS-appendix,2026,fifth 2,net worth,"mean per household, 10,000 won",10634.5
-MODS-appendix,2026,fifth 3,assets,"mean per household, 10,000 won",32117.8
-MODS-appendix,2026,fifth 3,savings,"mean per household, 10,000 won",6794.5
-MODS-appendix,2026,fifth 3,rent deposits paid to landlords,"mean per household, 10,000 won",3685.4
-MODS-appendix,2026,fifth 3,property,"mean per household, 10,000 won",19418.6
-MODS-appendix,2026,fifth 3,other physical assets,"mean per household, 10,000 won",2219.3
-MODS-appendix,2026,fifth 3,debt,"mean per household, 10,000 won",7580.2
-MODS-appendix,2026,fifth 3,financial debt,"mean per household, 10,000 won",6752.4
-MODS-appendix,2026,fifth 3,rent deposits received from tenants,"mean per household, 10,000 won",827.8
-MODS-appendix,2026,fifth 3,net worth,"mean per household, 10,000 won",24537.7
-MODS-appendix,2026,fifth 4,assets,"mean per household, 10,000 won",60230.8
-MODS-appendix,2026,fifth 4,savings,"mean per household, 10,000 won",11536.9
-MODS-appendix,2026,fifth 4,rent deposits paid to landlords,"mean per household, 10,000 won",4219.2
-MODS-appendix,2026,fifth 4,property,"mean per household, 10,000 won",40919.7
-MODS-appendix,2026,fifth 4,other physical assets,"mean per household, 10,000 won",3555.0
-MODS-appendix,2026,fifth 4,debt,"mean per household, 10,000 won",10673.5
-MODS-appendix,2026,fifth 4,financial debt,"mean per household, 10,000 won",8385.2
-MODS-appendix,2026,fifth 4,rent deposits received from tenants,"mean per household, 10,000 won",2288.4
-MODS-appendix,2026,fifth 4,net worth,"mean per household, 10,000 won",49557.2
-MODS-appendix,2026,fifth 5,assets,"mean per household, 10,000 won",185560.7
-MODS-appendix,2026,fifth 5,savings,"mean per household, 10,000 won",32295.8
-MODS-appendix,2026,fifth 5,rent deposits paid to landlords,"mean per household, 10,000 won",6046.5
-MODS-appendix,2026,fifth 5,property,"mean per household, 10,000 won",140783.6
-MODS-appendix,2026,fifth 5,other physical assets,"mean per household, 10,000 won",6434.7
-MODS-appendix,2026,fifth 5,debt,"mean per household, 10,000 won",22646.6
-MODS-appendix,2026,fifth 5,financial debt,"mean per household, 10,000 won",12942.2
-MODS-appendix,2026,fifth 5,rent deposits received from tenants,"mean per household, 10,000 won",9704.4
-MODS-appendix,2026,fifth 5,net worth,"mean per household, 10,000 won",162914.1
-BOK-credit,2026,all,"household loans at 31 March, sales credit left out",trillion won,1865.8
-BOK-funds,2025,all,"insurance and pension reserves, share of financial assets",percent,26.6
-Households,2027,all,projected households,households,22807000
-Households,2027,all,growth from 2026,percent,0.9
-NTS-arrears,2025,all,national tax arrears being collected,billion won,22474.2
-NTS-arrears,2025,all,national tax arrears suspended,billion won,91622.7
-MOIS-arrears,2025,all,local tax arrears,billion won,11100
+table,year,breakdown,group,item,measure,value
+KOSIS-tenths,2026,,tenth 1,net worth,"mean per household, 10,000 won",-574
+KOSIS-tenths,2026,,tenth 1,net worth,"share, percent",-0.1
+KOSIS-tenths,2026,,tenth 2,net worth,"mean per household, 10,000 won",3150
+KOSIS-tenths,2026,,tenth 2,net worth,"share, percent",0.6
+KOSIS-tenths,2026,,tenth 3,net worth,"mean per household, 10,000 won",7901
+KOSIS-tenths,2026,,tenth 3,net worth,"share, percent",1.6
+KOSIS-tenths,2026,,tenth 4,net worth,"mean per household, 10,000 won",13353
+KOSIS-tenths,2026,,tenth 4,net worth,"share, percent",2.7
+KOSIS-tenths,2026,,tenth 5,net worth,"mean per household, 10,000 won",20312
+KOSIS-tenths,2026,,tenth 5,net worth,"share, percent",4.1
+KOSIS-tenths,2026,,tenth 6,net worth,"mean per household, 10,000 won",28762
+KOSIS-tenths,2026,,tenth 6,net worth,"share, percent",5.8
+KOSIS-tenths,2026,,tenth 7,net worth,"mean per household, 10,000 won",40369
+KOSIS-tenths,2026,,tenth 7,net worth,"share, percent",8.1
+KOSIS-tenths,2026,,tenth 8,net worth,"mean per household, 10,000 won",58751
+KOSIS-tenths,2026,,tenth 8,net worth,"share, percent",11.8
+KOSIS-tenths,2026,,tenth 9,net worth,"mean per household, 10,000 won",91648
+KOSIS-tenths,2026,,tenth 9,net worth,"share, percent",18.4
+KOSIS-tenths,2026,,tenth 10,net worth,"mean per household, 10,000 won",234203
+KOSIS-tenths,2026,,tenth 10,net worth,"share, percent",47.0
+KOSIS-tenths,2026,,all,net worth,"mean per household, 10,000 won",49799
+KOSIS-limits,2026,,tenth 1,net worth,"ends at, 10,000 won",1280
+KOSIS-limits,2026,,tenth 2,net worth,"ends at, 10,000 won",5333
+KOSIS-limits,2026,,tenth 3,net worth,"ends at, 10,000 won",10598
+KOSIS-limits,2026,,tenth 4,net worth,"ends at, 10,000 won",16595
+KOSIS-limits,2026,,tenth 5,net worth,"ends at, 10,000 won",24256
+KOSIS-limits,2026,,tenth 6,net worth,"ends at, 10,000 won",33868
+KOSIS-limits,2026,,tenth 7,net worth,"ends at, 10,000 won",47900
+KOSIS-limits,2026,,tenth 8,net worth,"ends at, 10,000 won",71600
+KOSIS-limits,2026,,tenth 9,net worth,"ends at, 10,000 won",119500
+MODS-report,2025,,tenth 10,net worth,"share, percent",46.1
+MODS-appendix,2025,,all,net worth,"mean per household, 10,000 won",47143.703
+NH-2025,2025,,top 1%,net worth,"begins at, 10,000 won",348000
+NH-2025,2025,,top 0.5%,net worth,"begins at, 10,000 won",474000
+NH-2025,2025,,top 0.1%,net worth,"begins at, 10,000 won",971000
+NH-2025,2025,,top 1%,net worth,"mean per household, 10,000 won",608000
+NH-2025,2025,,top 1%,members,per household,2.84
+MODS-report,2026,,below -100m won,households,percent,0.1
+MODS-report,2026,,-100m to 0,households,percent,2.6
+MODS-report,2026,,0 to 100m,households,percent,25.9
+MODS-report,2026,,100m to 200m,households,percent,15.9
+MODS-report,2026,,200m to 300m,households,percent,11.8
+MODS-report,2026,,300m to 400m,households,percent,8.4
+MODS-report,2026,,400m to 500m,households,percent,6.3
+MODS-report,2026,,500m to 600m,households,percent,4.7
+MODS-report,2026,,600m to 700m,households,percent,3.6
+MODS-report,2026,,700m to 800m,households,percent,3.0
+MODS-report,2026,,800m to 900m,households,percent,2.6
+MODS-report,2026,,"900m to 1,000m",households,percent,2.4
+MODS-report,2026,,"1,000m or more",households,percent,12.7
+MODS-appendix,2026,,all,households,percent of households,100.0
+MODS-appendix,2026,,all,members,per household,2.259
+MODS-appendix,2026,,all,assets,"mean per household, 10,000 won",59477.852
+MODS-appendix,2026,,all,savings,"mean per household, 10,000 won",11044.492
+MODS-appendix,2026,,all,rent deposits paid to landlords,"mean per household, 10,000 won",3845.087
+MODS-appendix,2026,,all,property,"mean per household, 10,000 won",41793.384
+MODS-appendix,2026,,all,other physical assets,"mean per household, 10,000 won",2794.888
+MODS-appendix,2026,,all,debt,"mean per household, 10,000 won",9679.027
+MODS-appendix,2026,,all,financial debt,"mean per household, 10,000 won",7009.209
+MODS-appendix,2026,,all,rent deposits received from tenants,"mean per household, 10,000 won",2669.818
+MODS-appendix,2026,,all,net worth,"mean per household, 10,000 won",49798.825
+MODS-appendix,2026,,fifth 1,households,percent of households,19.988
+MODS-appendix,2026,,fifth 1,members,per household,1.506
+MODS-appendix,2026,,fifth 1,assets,"mean per household, 10,000 won",3870.677
+MODS-appendix,2026,,fifth 1,savings,"mean per household, 10,000 won",1009.52
+MODS-appendix,2026,,fifth 1,rent deposits paid to landlords,"mean per household, 10,000 won",1354.691
+MODS-appendix,2026,,fifth 1,property,"mean per household, 10,000 won",1031.453
+MODS-appendix,2026,,fifth 1,other physical assets,"mean per household, 10,000 won",475.013
+MODS-appendix,2026,,fifth 1,debt,"mean per household, 10,000 won",2583.241
+MODS-appendix,2026,,fifth 1,financial debt,"mean per household, 10,000 won",2363.012
+MODS-appendix,2026,,fifth 1,rent deposits received from tenants,"mean per household, 10,000 won",220.229
+MODS-appendix,2026,,fifth 1,net worth,"mean per household, 10,000 won",1287.436
+MODS-appendix,2026,,fifth 2,households,percent of households,20.01
+MODS-appendix,2026,,fifth 2,members,per household,1.918
+MODS-appendix,2026,,fifth 2,assets,"mean per household, 10,000 won",15538.371
+MODS-appendix,2026,,fifth 2,savings,"mean per household, 10,000 won",3573.505
+MODS-appendix,2026,,fifth 2,rent deposits paid to landlords,"mean per household, 10,000 won",3917.218
+MODS-appendix,2026,,fifth 2,property,"mean per household, 10,000 won",6759.213
+MODS-appendix,2026,,fifth 2,other physical assets,"mean per household, 10,000 won",1288.435
+MODS-appendix,2026,,fifth 2,debt,"mean per household, 10,000 won",4903.906
+MODS-appendix,2026,,fifth 2,financial debt,"mean per household, 10,000 won",4599.365
+MODS-appendix,2026,,fifth 2,rent deposits received from tenants,"mean per household, 10,000 won",304.541
+MODS-appendix,2026,,fifth 2,net worth,"mean per household, 10,000 won",10634.465
+MODS-appendix,2026,,fifth 3,households,percent of households,20.001
+MODS-appendix,2026,,fifth 3,members,per household,2.315
+MODS-appendix,2026,,fifth 3,assets,"mean per household, 10,000 won",32117.843
+MODS-appendix,2026,,fifth 3,savings,"mean per household, 10,000 won",6794.538
+MODS-appendix,2026,,fifth 3,rent deposits paid to landlords,"mean per household, 10,000 won",3685.438
+MODS-appendix,2026,,fifth 3,property,"mean per household, 10,000 won",19418.613
+MODS-appendix,2026,,fifth 3,other physical assets,"mean per household, 10,000 won",2219.253
+MODS-appendix,2026,,fifth 3,debt,"mean per household, 10,000 won",7580.181
+MODS-appendix,2026,,fifth 3,financial debt,"mean per household, 10,000 won",6752.421
+MODS-appendix,2026,,fifth 3,rent deposits received from tenants,"mean per household, 10,000 won",827.759
+MODS-appendix,2026,,fifth 3,net worth,"mean per household, 10,000 won",24537.662
+MODS-appendix,2026,,fifth 4,households,percent of households,19.991
+MODS-appendix,2026,,fifth 4,members,per household,2.696
+MODS-appendix,2026,,fifth 4,assets,"mean per household, 10,000 won",60230.751
+MODS-appendix,2026,,fifth 4,savings,"mean per household, 10,000 won",11536.876
+MODS-appendix,2026,,fifth 4,rent deposits paid to landlords,"mean per household, 10,000 won",4219.2
+MODS-appendix,2026,,fifth 4,property,"mean per household, 10,000 won",40919.717
+MODS-appendix,2026,,fifth 4,other physical assets,"mean per household, 10,000 won",3554.958
+MODS-appendix,2026,,fifth 4,debt,"mean per household, 10,000 won",10673.535
+MODS-appendix,2026,,fifth 4,financial debt,"mean per household, 10,000 won",8385.167
+MODS-appendix,2026,,fifth 4,rent deposits received from tenants,"mean per household, 10,000 won",2288.367
+MODS-appendix,2026,,fifth 4,net worth,"mean per household, 10,000 won",49557.216
+MODS-appendix,2026,,fifth 5,households,percent of households,20.01
+MODS-appendix,2026,,fifth 5,members,per household,2.862
+MODS-appendix,2026,,fifth 5,assets,"mean per household, 10,000 won",185560.703
+MODS-appendix,2026,,fifth 5,savings,"mean per household, 10,000 won",32295.843
+MODS-appendix,2026,,fifth 5,rent deposits paid to landlords,"mean per household, 10,000 won",6046.483
+MODS-appendix,2026,,fifth 5,property,"mean per household, 10,000 won",140783.64
+MODS-appendix,2026,,fifth 5,other physical assets,"mean per household, 10,000 won",6434.737
+MODS-appendix,2026,,fifth 5,debt,"mean per household, 10,000 won",22646.645
+MODS-appendix,2026,,fifth 5,financial debt,"mean per household, 10,000 won",12942.23
+MODS-appendix,2026,,fifth 5,rent deposits received from tenants,"mean per household, 10,000 won",9704.415
+MODS-appendix,2026,,fifth 5,net worth,"mean per household, 10,000 won",162914.058
+MODS-appendix,2026,,1 person,households,percent of households,33.382
+MODS-appendix,2026,,1 person,members,per household,1.0
+MODS-appendix,2026,,1 person,assets,"mean per household, 10,000 won",23665.671
+MODS-appendix,2026,,1 person,savings,"mean per household, 10,000 won",5075.235
+MODS-appendix,2026,,1 person,rent deposits paid to landlords,"mean per household, 10,000 won",2984.458
+MODS-appendix,2026,,1 person,property,"mean per household, 10,000 won",14649.208
+MODS-appendix,2026,,1 person,other physical assets,"mean per household, 10,000 won",956.77
+MODS-appendix,2026,,1 person,debt,"mean per household, 10,000 won",4064.298
+MODS-appendix,2026,,1 person,financial debt,"mean per household, 10,000 won",3081.376
+MODS-appendix,2026,,1 person,rent deposits received from tenants,"mean per household, 10,000 won",982.922
+MODS-appendix,2026,,1 person,net worth,"mean per household, 10,000 won",19601.373
+MODS-appendix,2026,,2 persons,households,percent of households,29.039
+MODS-appendix,2026,,2 persons,members,per household,2.0
+MODS-appendix,2026,,2 persons,assets,"mean per household, 10,000 won",63150.43
+MODS-appendix,2026,,2 persons,savings,"mean per household, 10,000 won",10930.723
+MODS-appendix,2026,,2 persons,rent deposits paid to landlords,"mean per household, 10,000 won",2905.669
+MODS-appendix,2026,,2 persons,property,"mean per household, 10,000 won",46576.644
+MODS-appendix,2026,,2 persons,other physical assets,"mean per household, 10,000 won",2737.394
+MODS-appendix,2026,,2 persons,debt,"mean per household, 10,000 won",8297.372
+MODS-appendix,2026,,2 persons,financial debt,"mean per household, 10,000 won",5700.444
+MODS-appendix,2026,,2 persons,rent deposits received from tenants,"mean per household, 10,000 won",2596.928
+MODS-appendix,2026,,2 persons,net worth,"mean per household, 10,000 won",54853.058
+MODS-appendix,2026,,3 persons,households,percent of households,19.956
+MODS-appendix,2026,,3 persons,members,per household,3.0
+MODS-appendix,2026,,3 persons,assets,"mean per household, 10,000 won",83802.088
+MODS-appendix,2026,,3 persons,savings,"mean per household, 10,000 won",15518.739
+MODS-appendix,2026,,3 persons,rent deposits paid to landlords,"mean per household, 10,000 won",5573.876
+MODS-appendix,2026,,3 persons,property,"mean per household, 10,000 won",58442.197
+MODS-appendix,2026,,3 persons,other physical assets,"mean per household, 10,000 won",4267.277
+MODS-appendix,2026,,3 persons,debt,"mean per household, 10,000 won",14275.154
+MODS-appendix,2026,,3 persons,financial debt,"mean per household, 10,000 won",10639.741
+MODS-appendix,2026,,3 persons,rent deposits received from tenants,"mean per household, 10,000 won",3635.413
+MODS-appendix,2026,,3 persons,net worth,"mean per household, 10,000 won",69526.934
+MODS-appendix,2026,,4 persons,households,percent of households,14.064
+MODS-appendix,2026,,4 persons,members,per household,4.0
+MODS-appendix,2026,,4 persons,assets,"mean per household, 10,000 won",94869.067
+MODS-appendix,2026,,4 persons,savings,"mean per household, 10,000 won",18150.891
+MODS-appendix,2026,,4 persons,rent deposits paid to landlords,"mean per household, 10,000 won",5262.932
+MODS-appendix,2026,,4 persons,property,"mean per household, 10,000 won",66912.308
+MODS-appendix,2026,,4 persons,other physical assets,"mean per household, 10,000 won",4542.937
+MODS-appendix,2026,,4 persons,debt,"mean per household, 10,000 won",17360.864
+MODS-appendix,2026,,4 persons,financial debt,"mean per household, 10,000 won",12284.273
+MODS-appendix,2026,,4 persons,rent deposits received from tenants,"mean per household, 10,000 won",5076.591
+MODS-appendix,2026,,4 persons,net worth,"mean per household, 10,000 won",77508.203
+MODS-appendix,2026,,5 or more persons,households,percent of households,3.558
+MODS-appendix,2026,,5 or more persons,members,per household,5.161
+MODS-appendix,2026,,5 or more persons,assets,"mean per household, 10,000 won",89175.87
+MODS-appendix,2026,,5 or more persons,savings,"mean per household, 10,000 won",14792.355
+MODS-appendix,2026,,5 or more persons,rent deposits paid to landlords,"mean per household, 10,000 won",4286.055
+MODS-appendix,2026,,5 or more persons,property,"mean per household, 10,000 won",64755.759
+MODS-appendix,2026,,5 or more persons,other physical assets,"mean per household, 10,000 won",5341.701
+MODS-appendix,2026,,5 or more persons,debt,"mean per household, 10,000 won",17490.52
+MODS-appendix,2026,,5 or more persons,financial debt,"mean per household, 10,000 won",13328.395
+MODS-appendix,2026,,5 or more persons,rent deposits received from tenants,"mean per household, 10,000 won",4162.126
+MODS-appendix,2026,,5 or more persons,net worth,"mean per household, 10,000 won",71685.35
+KOSIS-population,2026,,all ages,population,number,51846054
+KOSIS-population,2026,,0 to 4,population,number,1274885
+KOSIS-population,2026,,5 to 9,population,number,1607130
+KOSIS-population,2026,,10 to 14,population,number,2216679
+KOSIS-population,2026,,15 to 19,population,number,2345794
+Households,2027,,all,projected households,households,22807000
+Households,2027,,all,growth from 2026,percent,0.9
+BOK-credit,2026,,all,"household loans at 31 March, sales credit left out",trillion won,1865.8
+BOK-funds,2025,,all,financial assets of households and non-profit bodies,trillion won,6201.9
+BOK-funds,2025,,all,"deposits, share of financial assets",percent,43.2
+BOK-funds,2025,,all,"insurance and pension reserves, share of financial assets",percent,26.6
+BOK-funds,2025,,all,"equity and investment funds, share of financial assets",percent,26.5
+BOK-funds,2025,,all,"bonds, share of financial assets",percent,2.9
+NTS-arrears,2025,,all,national tax arrears being collected,billion won,22474.2
+NTS-arrears,2025,,all,national tax arrears suspended,billion won,91622.7
+MOIS-arrears,2025,,all,local tax arrears,billion won,11100
+Forbes-2026,2026,,all,entries,number,50
+Forbes-2026,2026,,all,net worth in dollars,billion dollars,175
+Forbes-2026,2026,,all,smallest entry,billion dollars,1.0
+Forbes-2026,2026,,all,exchange rate,won per dollar,1477.6
+KB-2026,2025,,1bn won of financial assets or more,people,number,545000
+KB-2026,2025,,1bn won of financial assets or more,financial assets,trillion won,3436
+WIL-2026-24,2024,,top 1%,"share of net wealth, estates, individual adults, lowest of the series since 1999",percent,21
+WIL-2026-24,2024,,top 1%,"share of net wealth, estates, individual adults, highest of the series since 1999",percent,27
+WIL-2026-24,2024,,top 0.1%,"share of net wealth, estates, individual adults",percent,12.0
+WIL-2026-24,2022,,top 1%,"share of net wealth, household survey (Luxembourg Wealth Study), lowest year",percent,9.5
+WIL-2026-24,2022,,top 1%,"share of net wealth, household survey (Luxembourg Wealth Study), highest year",percent,10.7
+UBS-databook,2022,,tenth 1,share of net wealth,percent,-0.2
+UBS-databook,2022,,tenth 2,share of net wealth,percent,0.4
+UBS-databook,2022,,tenth 3,share of net wealth,percent,1.3
+UBS-databook,2022,,tenth 4,share of net wealth,percent,2.4
+UBS-databook,2022,,tenth 5,share of net wealth,percent,3.4
+UBS-databook,2022,,tenth 6,share of net wealth,percent,5.6
+UBS-databook,2022,,tenth 7,share of net wealth,percent,7.7
+UBS-databook,2022,,tenth 8,share of net wealth,percent,10.2
+UBS-databook,2022,,tenth 9,share of net wealth,percent,15.8
+UBS-databook,2022,,tenth 10,share of net wealth,percent,53.3
+UBS-databook,2022,,top 5%,share of net wealth,percent,41.0
+UBS-databook,2022,,top 1%,share of net wealth,percent,22.3
+UBS-databook,2022,,all adults,adults,number,42859000
+Accounts-check,2026,the rebuilt households,below zero,households,percent,2.7
+Accounts-check,2026,the rebuilt households,below 100m won,households,percent,28.9
+Accounts-check,2026,the rebuilt households,below 300m won,households,percent,56.4
+Accounts-check,2026,the rebuilt households,"1,000m won or more",households,percent,12.9
+Accounts-check,2026,the rebuilt households,top 0.1%,begins at,"10,000 won",999752
+Accounts-check,2026,the rebuilt households,top 1%,share of net wealth,percent,13.2
+Accounts-check,2026,the rebuilt households,tenth 1,share of net wealth,percent,-0.1
+Accounts-check,2026,the rebuilt households,tenth 2,share of net wealth,percent,0.6
+Accounts-check,2026,the rebuilt households,tenth 3,share of net wealth,percent,1.6
+Accounts-check,2026,the rebuilt households,tenth 4,share of net wealth,percent,2.7
+Accounts-check,2026,the rebuilt households,tenth 5,share of net wealth,percent,4.1
+Accounts-check,2026,the rebuilt households,tenth 6,share of net wealth,percent,5.8
+Accounts-check,2026,the rebuilt households,tenth 7,share of net wealth,percent,8.1
+Accounts-check,2026,the rebuilt households,tenth 8,share of net wealth,percent,11.8
+Accounts-check,2026,the rebuilt households,tenth 9,share of net wealth,percent,18.4
+Accounts-check,2026,the rebuilt households,tenth 10,share of net wealth,percent,47.0
+Accounts-check,2026,fitted household sizes,fifth 1,households of one member,percent,62.0
+Accounts-check,2026,fitted household sizes,fifth 2,households of one member,percent,42.3
+Accounts-check,2026,fitted household sizes,fifth 3,households of one member,percent,28.6
+Accounts-check,2026,fitted household sizes,fifth 4,households of one member,percent,18.8
+Accounts-check,2026,fitted household sizes,fifth 5,households of one member,percent,15.3
+Accounts-check,2026,fitted household sizes,1 person,adults in a household,number,1.0
+Accounts-check,2026,fitted household sizes,2 persons,adults in a household,number,2.0
+Accounts-check,2026,fitted household sizes,3 persons,adults in a household,number,2.45
+Accounts-check,2026,fitted household sizes,4 persons,adults in a household,number,2.91
+Accounts-check,2026,fitted household sizes,5 or more persons,adults in a household,number,3.43
+Accounts-check,2026,,all,adults,number,43739135
+Accounts-check,2026,,all,"savings the flow of funds counts for each won surveyed, insurance out",times,2.46
+Accounts-check,2026,ours,all,net wealth,billion won,11761108
+Accounts-check,2026,ours,tenth 1,share of net wealth,percent,-0.14
+Accounts-check,2026,ours,bottom half,share of net wealth,percent,9.35
+Accounts-check,2026,ours,top 10%,share of net wealth,percent,52.89
+Accounts-check,2026,ours,top 1%,share of net wealth,percent,23.95
+Accounts-check,2026,ours,"top 1%, before the top is fitted",share of net wealth,percent,13.82
+Accounts-check,2026,scaled to the flow of funds,all,net wealth,billion won,14543815
+Accounts-check,2026,scaled to the flow of funds,tenth 1,share of net wealth,percent,0.09
+Accounts-check,2026,scaled to the flow of funds,bottom half,share of net wealth,percent,10.65
+Accounts-check,2026,scaled to the flow of funds,top 10%,share of net wealth,percent,48.82
+Accounts-check,2026,scaled to the flow of funds,top 1%,share of net wealth,percent,20.79
+Accounts-check,2026,scaled to the flow of funds,"top 1%, before the top is fitted",share of net wealth,percent,11.72
